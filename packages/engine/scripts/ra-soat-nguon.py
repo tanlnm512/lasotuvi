@@ -1473,8 +1473,123 @@ for f_ in ['nap-am-truong-sinh.py', 'tu-vi-ngu-hanh-sao.py', 'tu-vi-luan-dot7-ph
         loi.append((NHOM_K4, 'script', f'thiếu scripts/{f_}'))
 dem(NHOM_K4, ('script generator/oracle đợt 9',), n=6)
 
+# ═════════════════════ K5. Đợt 10 — phong thủy năm + luận vận tháng + data mệnh quẻ ═════════════════════
+print('K5. Đợt 10 — phong thủy năm + vận tháng')
+NHOM_K5 = 'K5 đợt 10 phong thủy + vận tháng'
+
+
+def _noi_dong(dong_raw, dong):
+    """Nối các dòng bản thảo theo chuỗi '634-636' hoặc '479' — đặt tên trùng _noi? không, hàm cục bộ của K5."""
+    cac = [int(x) for x in str(dong).split('-')] if '-' in str(dong) else [int(dong), int(dong)]
+    return _ws(''.join(dong_raw[x - 1] for x in range(cac[0], cac[1] + 1)))
+
+
+# 1) data/rules/van-thang-luan.json: 25 trích nằm đúng dòng raw + 9 quy tắc + sha256 nguồn
+F_VT = os.path.join(DATA, 'rules', 'van-thang-luan.json')
+if os.path.isfile(F_VT):
+    vt_ = json.load(open(F_VT, encoding='utf-8'))
+    dem(NHOM_K5, ('data van-thang-luan', 'methodFlag ' + str(vt_.get('methodFlag'))[:40]), n=1)
+    if 'METHOD-HEURISTIC' not in str(vt_.get('methodFlag', '')):
+        loi.append((NHOM_K5, 'data van-thang-luan', 'methodFlag phải ghi METHOD-HEURISTIC (quy tắc mượn nguyên văn nói về vận áp cho tháng)'))
+    vt_raw = {}
+    for f_, sha_ in (vt_.get('nguon') or {}).items():
+        raw_ = next((x for x in (os.path.join(TK, f_), os.path.join(ROOT, f_)) if os.path.isfile(x)), None)
+        if raw_ is None:
+            loi.append((NHOM_K5, 'data van-thang-luan', f'nguon: thiếu file raw {f_}'))
+            continue
+        dem(NHOM_K5, ('data van-thang-luan', 'nguon sha256 kiểm'), n=1)
+        kiem_sha(f_, sha_, 'data van-thang-luan nguon')
+        vt_raw[f_] = doc_file(raw_).split('\n')
+    so_ct = 0
+    for id_, c_ in (vt_.get('coThu') or {}).items():
+        so_ct += 1
+        dong_raw = vt_raw.get(c_.get('file', ''))
+        if dong_raw is None:
+            loi.append((NHOM_K5, f'data van-thang-luan coThu {id_}', f"file raw không có trong nguon: {c_.get('file')}"))
+            continue
+        if _noi_dong(dong_raw, c_.get('dong', 0)).find(_ws(c_.get('trich', ''))) < 0:
+            loi.append((NHOM_K5, f'data van-thang-luan coThu {id_}', f"trích không trúng dòng {c_.get('dong')} của {c_.get('file')}"))
+        if not str(c_.get('dich', '')).strip():
+            loi.append((NHOM_K5, f'data van-thang-luan coThu {id_}', 'thiếu bản dịch'))
+    dem(NHOM_K5, ('data van-thang-luan', 'coThu trích đúng dòng'), n=so_ct)
+    n_qt = len(vt_.get('quyTac', []))
+    dem(NHOM_K5, ('data van-thang-luan', 'quyTac'), n=n_qt)
+    if n_qt != 9:
+        loi.append((NHOM_K5, 'data van-thang-luan', f'quyTac phải đủ 9, có {n_qt}'))
+    if so_ct != 25:
+        loi.append((NHOM_K5, 'data van-thang-luan', f'coThu phải đủ 25 trích, có {so_ct}'))
+    id_ct = set(vt_.get('coThu', {}))
+    for q_ in vt_.get('quyTac', []):
+        thieu = [x_ for x_ in q_.get('coThu', []) if x_ not in id_ct]
+        if thieu:
+            loi.append((NHOM_K5, f"data van-thang-luan quyTac {q_.get('id')}", f'coThu không tồn tại: {thieu}'))
+        if q_.get('loai') == 'heuristic' and 'heuristic' not in str(q_.get('vanBan', '')) + str(q_.get('chuDe', '')):
+            loi.append((NHOM_K5, f"data van-thang-luan quyTac {q_.get('id')}", 'heuristic phải nhắc chữ heuristic trong câu văn'))
+else:
+    loi.append((NHOM_K5, 'data', 'THIẾU rules/van-thang-luan.json'))
+
+# 2) data/phong-thuy/phong-thuy-nam.json: mọi trích đúng dòng raw + bảng đủ + mệnh quẻ 90 năm
+F_PT10 = os.path.join(DATA, 'phong-thuy', 'phong-thuy-nam.json')
+if os.path.isfile(F_PT10):
+    p10_ = json.load(open(F_PT10, encoding='utf-8'))
+    dem(NHOM_K5, ('data phong-thuy-nam', 'methodFlag ' + str(p10_.get('methodFlag'))[:40]), n=1)
+    # data gốc CUT-MAY-FROM-RAW; phần suy từ nguồn hiện đại phải dán METHOD-HEURISTIC ở mục con (quyTacNam / menhQue)
+    if 'CUT-MAY-FROM-RAW' not in str(p10_.get('methodFlag', '')):
+        loi.append((NHOM_K5, 'data phong-thuy-nam', 'methodFlag gốc phải là CUT-MAY-FROM-RAW'))
+    for muc_ in ('quyTacNam', 'menhQue'):
+        o_ = (p10_.get('cuuTinhNam', {}).get(muc_) if muc_ == 'quyTacNam' else p10_.get('menhQue')) or {}
+        if 'METHOD-HEURISTIC' not in str(o_.get('methodFlag', '')):
+            loi.append((NHOM_K5, 'data phong-thuy-nam', f'{muc_} phải dán METHOD-HEURISTIC (nguồn hiện đại)'))
+    p10_raw = {}
+    p10_ten_file = {}   # tên file trần (trích ghi 'quyen-03.wiki.txt') → đường dẫn đầy đủ của nguon
+    for k_, n_ in (p10_.get('nguon') or {}).items():
+        f_ = n_.get('file', '')
+        raw_ = next((x for x in (os.path.join(TK, f_), os.path.join(ROOT, f_)) if os.path.isfile(x)), None)
+        if raw_ is None:
+            loi.append((NHOM_K5, 'data phong-thuy-nam', f'nguon {k_}: thiếu file raw {f_}'))
+            continue
+        p10_raw[f_] = doc_file(raw_).split('\n')
+        p10_ten_file[os.path.basename(f_)] = f_
+        dem(NHOM_K5, ('data phong-thuy-nam', 'nguon sha256 kiểm'), n=1)
+        kiem_sha(f_, n_.get('sha256'), f'data phong-thuy-nam nguon {k_}')
+    so_tr = 0
+    for duong, n_ in _duyet_trich(p10_):
+        f_ = n_['file']
+        duong_f = p10_ten_file.get(os.path.basename(f_)) or next((x for x in p10_ten_file.values() if x.endswith(f_)), None)
+        dong_raw = p10_raw.get(duong_f) if duong_f else None
+        if dong_raw is None:
+            continue  # nguồn hiện đại (menhQue*) không cắt theo dòng — đã kiểm sha256 phía trên
+        so_tr += 1
+        if _noi_dong(dong_raw, n_.get('dong', 0)).find(_ws(n_['trich'])) < 0:
+            loi.append((NHOM_K5, 'data phong-thuy-nam', f'{duong}: trích không trúng dòng {n_.get("dong")} của {f_}'))
+    dem(NHOM_K5, ('data phong-thuy-nam', 'trích đúng dòng'), n=so_tr)
+    hn = p10_.get('huongTheoNam', {})
+    if len(hn.get('tamSat', {}).get('bang', {})) != 4:
+        loi.append((NHOM_K5, 'data phong-thuy-nam', 'tamSat phải đủ 4 nhóm'))
+    for k_ in ('tucDuc', 'tucDucHop'):
+        if len(hn.get(k_, {}).get('bang', {})) != 10:
+            loi.append((NHOM_K5, 'data phong-thuy-nam', f'{k_} phải đủ 10 can'))
+    for k_ in ('taiThan', 'hyThan', 'phucThan'):
+        if len(p10_.get('thanTheoCan', {}).get(k_, {}).get('bang', {})) != 10:
+            loi.append((NHOM_K5, 'data phong-thuy-nam', f'{k_} phải đủ 10 can'))
+    if len(p10_.get('cuuTinhNam', {}).get('sao', {})) != 9:
+        loi.append((NHOM_K5, 'data phong-thuy-nam', 'cuuTinh phải đủ 9 sao'))
+    bang_mq = p10_.get('menhQue', {}).get('bang1924_2013', {})
+    dem(NHOM_K5, ('data phong-thuy-nam', 'mệnh quẻ năm'), n=len(bang_mq))
+    if len(bang_mq) != 90:
+        loi.append((NHOM_K5, 'data phong-thuy-nam', f'bang1924_2013 phải đủ 90 năm, có {len(bang_mq)}'))
+    if not p10_.get('menhQue', {}).get('canhBao'):
+        loi.append((NHOM_K5, 'data phong-thuy-nam', 'thiếu menhQue.canhBao (bảng nguồn sai số 2000–2013)'))
+else:
+    loi.append((NHOM_K5, 'data', 'THIẾU phong-thuy/phong-thuy-nam.json'))
+
+for f_ in ['phong-thuy-nam.py', 'bo-sung-van-thang-luan.py']:
+    if not os.path.isfile(os.path.join(ENGINE, 'scripts', f_)):
+        loi.append((NHOM_K5, 'script', f'thiếu scripts/{f_}'))
+dem(NHOM_K5, ('script generator đợt 10',), n=2)
+
 # ═════════════════════ I. Báo cáo ═════════════════════
-CAC_NHOM = ['A1 cổ thư thần sát', 'A2 cổ thư web', 'B nguồn Việt thần sát', 'C data thần sát', 'D Tử Vi', 'F iztro', 'H URL', 'H2 sha256'] + cac_nhom_e + ['J luận vận/năm', 'K luận Tử Vi', 'K2 luận Tử Vi đợt 7', 'K3 luận Tử Vi đợt 8', 'K4 luận Tử Vi đợt 9']
+CAC_NHOM = ['A1 cổ thư thần sát', 'A2 cổ thư web', 'B nguồn Việt thần sát', 'C data thần sát', 'D Tử Vi', 'F iztro', 'H URL', 'H2 sha256'] + cac_nhom_e + ['J luận vận/năm', 'K luận Tử Vi', 'K2 luận Tử Vi đợt 7', 'K3 luận Tử Vi đợt 8', 'K4 luận Tử Vi đợt 9', 'K5 đợt 10 phong thủy + vận tháng']
 M = []
 M.append(f'# Thống kê nguồn — sinh bởi `packages/engine/scripts/ra-soat-nguon.py` ngày {NGAY}\n')
 M.append('Mọi con số do chương trình đếm từ file data và file nghiên cứu hiện có. Mỗi đoạn trích được so với **đúng bản thảo đã tải về** '

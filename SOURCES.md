@@ -403,6 +403,19 @@ Mục tiêu đợt 9 theo yêu cầu: (1) các câu luật / cách cục "không
 
 **D. Phần còn lại của sách thứ hai** (~22,9k chữ): cắt máy `tu-vi-dot9-cat-con-lai.py` → `docs/tham-khao/tu-vi-dot9-sach2-con-lai.json` (1336 bản ghi, bỏ 2 bản mẫu Wikisource → 1334 đoạn: 論次序, 推論生歲掌法, 精粹限歌斷, 限數斷歌, ○運限定論, 太乙金井局 — bảng hình không văn giải, chỉ tham khảo; 骨肉三局賦) — dịch theo lô GLM-5.3-Flash, phiên chính đọc đối chiếu từng câu trước khi vào data. **258 đoạn có `ghiChu`** (cờ "nguyên văn khó đọc / nghi là …" và 7 chú giải điển tích): phiên chính đọc hết 258 ghi chú; máy kiểm mỗi ghi chú trích đúng chữ Hán của chính đoạn (test `tu-vi-dot9-sach2.kiem.test.ts`). Ghi chú dùng khóa `ghiChu` như đợt 8B — bản TS gắn khóa này vào kết quả (web in "ghi chú: …").
 
+### 2.10 Đợt 10 (28/12/2026) — luận năm theo từng tháng + phong thủy năm
+
+**A. Vận tháng Tử Bình** (`data/rules/van-thang-luan.json` + `engine/luan-giai-van-thang.ts`): 12 tháng của năm xem (trụ theo ngũ hổ tốc `data/rules/ngu-ho-don.json`, ranh giới là 12 TIẾT qua lunar-typescript — cùng nguồn tiết khí engine đã dùng, mốc UTC+8). 9 quy tắc dẫn 25 trích cổ thư đã cắt máy (三命通會 卷二/十/十二, 淵海子平, 五行精紀, 神峰通考 — mỗi trích assert đúng dòng raw; bảng trích: `/tmp` W1 → generator `bo-sung-van-thang-luan.py`): tháng tam hợp/xung/hợp chi năm xem (五行精紀 "運之三合處為有吉之月，運之四衝處為有兇月" + "太岁与月建相和作福"), trùng/xung trụ tháng sinh (月令 = 運元 "最怕大運並嵗君來衝"), xung trụ ngày (返吟), 戟鋒煞逐月旺干 (三命通會 卷三 "逐月旺干加临，日时带两重者，凶" — bảng nguyên văn ghi tháng 12 là 巳, nghi lỗi khắc của 己, quy tắc không phát), thập thần + dụng thần của can tháng. **7/9 quy tắc METHOD-HEURISTIC**: nguyên văn nói VẬN/DẠI VẬN, áp tương tự cho tháng — data ghi rõ.
+
+**B. Luận lưu tháng Tử Vi** (`src/tu-vi/luu-thang-luan.ts`): 12 lưu tháng (Đấu quân hiện có) → cung gốc + sao chính + độ sáng (`do-sang.json`) + tứ hóa theo can tháng (ngũ hổ tốc, đối chiếu iztro `monthly.mutagen` 144 ô) + tối đa 3 đoạn tham khảo đợt 7 (`G.menhSaoChi`, nguyên văn data).
+
+**C. Phong thủy năm** (`data/phong-thuy/phong-thuy-nam.json` + `engine/phong-thuy-nam.ts`, raw mới trong `raw/phong-thuy-co-thu/` + `raw/phong-thuy-vn/`):
+- **協紀辨方書** 欽定 (zh.wikisource 四庫全書本, 卷02/03/04–08/09/10/34, revid 787335–787382): 太歲 (卷三 "百神之統…不可向"), 歲破 = 太歲所衝之辰 ("子年在午順行十二辰"), 三煞 đủ bảng 4 nhóm (卷三 劫煞/災煞/歲煞 李鼎祚 + 考原 "申子辰合水局…三煞在南方巳午未"), 伏兵大禍 (bảng can), 歲德/歲德合 (bảng can 卷三), 九星名義 (卷二 貪狼一白屬水…右弼九紫屬火), 制煞/坐向 (卷三四 "太歳可坐不可向三煞可向不可坐"). 卷09 立成 (年神方位) bảng là ảnh chưa chép chữ — chỉ cắt được tiêu đề.
+- **玉匣記** (revid 14252043): 喜神方位歌, 福神方位歌, 財神方位歌 (bảng can→hướng; mục chọn NGÀY — áp cho can NĂM theo lệ thông thư, ghi biến thể).
+- **年紫白入中**: 協紀 không có quy tắc này; lấy từ nguồn hiện đại đối chéo khớp (zh.wikipedia [九宮飛星圖](https://zh.wikipedia.org/wiki/九宮飛星圖) revid 94009983 trích 星曆考原 "上元甲子中宮起一白，中元甲子起四綠，下元甲子起七赤" + www.163.com) — **METHOD-HEURISTIC**. Công thức: Giáp Tý 1864 = Nhất Bạch nhập trung, mỗi năm lùi 1 sao; vào trung rồi 順飛 theo Lạc thư.
+- **Mệnh quẻ (Bát Trạch, cá nhân theo lá)**: bảng + công thức 福山堂 (fushantang.com j0168, nam (100−yy)÷9, nữ (yy−4)÷9, dư 5 nam寄坤 nữ寄艮; Đông tứ mệnh 1·3·4·9) + nguồn chéo yixiansheng.com — **METHOD-HEURISTIC**. Phát hiện: **bảng nguồn sai 14/14 năm 2000–2013** (lặp hàng cũ) — data cắt nguyên + `canhBao`, engine dùng công thức và gắn cảnh báo; bảng khớp công thức 76/76 năm 1924–1999.
+- API `POST /api/phong-thuy-nam`, CLI `--phong-thuy`, web `PhongThuyNamView`.
+
 ## 3. Kiểm chứng độc lập — `packages/engine/scripts/verify-vectors.ts` + `packages/engine/tests/vectors.json`
 
 Cột trụ được xác nhận bằng **hai phép tính độc lập đồng thuận** trên 16 fixtures:

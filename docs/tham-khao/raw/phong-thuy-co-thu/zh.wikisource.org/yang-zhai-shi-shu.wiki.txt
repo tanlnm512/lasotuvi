@@ -1,0 +1,21 @@
+{{GJTSJC header
+|彙編=博物
+|典=藝術
+|卷=六百七十八
+|juan=678
+
+|彙編_prev=博物
+|典_prev=藝術
+|卷_prev=六百七十七
+|juan_prev=677
+
+|彙編_next=博物
+|典_next=藝術
+|卷_next=六百七十九
+|juan_next=679
+}}
+__NOEDITSECTION__
+<pages index="Gujin Tushu Jicheng, Volume 476 (1700-1725).djvu" from="102" to="108" />
+
+{{PD-old}}
+{{Machine punctuation|[https://seg.shenshen.wiki/ 古詩文斷句 v2.1]}}

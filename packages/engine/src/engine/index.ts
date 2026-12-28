@@ -28,6 +28,7 @@ export {
   buildLaSoTuVi,
   laSoTuViTomTat,
   luuNienTuVi,
+  luanLuuThangTuVi,
   anSao,
   chiMotSao,
   anDaiHan,
@@ -48,6 +49,7 @@ export {
   type CungTuVi,
   type DaiHan,
   type LuuNienTuViKetQua,
+  type ThangLuan,
   type SaoTatCa,
   type VongCung,
   type TuyChinhTuVi,
@@ -83,6 +85,21 @@ export { buildBaoCaoNam, type BaoCaoNam, type ThangBaoCao, type QueNam, type Luc
 export { buildLuanGiaiVanNam, VAN_NAM_LUAN } from './luan-giai-van-nam'; // kiểu LuanGiaiVanNam… đã xuất qua `export * from './types'` ở trên
 export { buildLuanGiaiTuVi, TU_VI_LUAN } from './luan-giai-tu-vi'; // kiểu LuanGiaiTuVi… đã xuất qua `export * from './types'` ở trên
 export { buildLuanDot8Dao, type DoanGocDot8Dao, type KetQuaDot8Dao } from './luan-giai-tu-vi-dot8-dao'; // đợt 8B — kiểu riêng không nằm trong types.ts nên xuất kèm
+export {
+  buildLuanVanThang,
+  VAN_THANG_LUAN,
+  type VanThangLuanData,
+  type DoanVanThang,
+  type ThangEntry,
+  type VanThangKetQua,
+} from './luan-giai-van-thang'; // đợt 10 — luận vận tháng của năm xem (12 tháng theo tiết khí)
+export {
+  phongThuyNam,
+  phongThuyNamCaNhan,
+  type HuongNam,
+  type SaoOcung,
+  type PhongThuyNamKetQua,
+} from './phong-thuy-nam'; // đợt 10 — hướng phong thủy năm (年神方位) + mệnh quẻ cá nhân
 export {
   anThanSat,
   tamHoi,

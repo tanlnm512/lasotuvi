@@ -192,7 +192,7 @@ function quanHeCan(a: string, b: string): QuanHeCanKetQua {
 }
 
 /** Trùng/tự hình → lục hợp → lục xung → hình → lục hại → bán hợp (thứ tự như chiQuanHe trong bao-cao-nam.ts) */
-function quanHeChi(a: string, b: string): QuanHeChiKetQua {
+export function quanHeChi(a: string, b: string): QuanHeChiKetQua {
   if (a === b) {
     return (TUONG_TAC_CHI_RULES.lucHinh.tuHinh as string[]).includes(a) ? 'tuHinh' : 'trung';
   }
@@ -291,7 +291,7 @@ function thapThanNhomHanh(hanh: string, hanhNhatCan: string): NhomThapThan {
 
 type QuanHeDungThan = 'tro' | 'khacDung' | 'biDungKhac' | 'trungTinh';
 
-function dungThanQuanHe(hanh: string, hanhDungThan: string): QuanHeDungThan {
+export function dungThanQuanHe(hanh: string, hanhDungThan: string): QuanHeDungThan {
   if (hanh === hanhDungThan || hanhSinhRa(hanh) === hanhDungThan) return 'tro';
   if (hanhKhac(hanh) === hanhDungThan) return 'khacDung';
   if (hanhKhac(hanhDungThan) === hanh) return 'biDungKhac';

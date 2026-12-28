@@ -522,6 +522,30 @@ describe('Tử Vi toàn tập — data', () => {
       // file nào dẫn iztro thì phải ghi đủ commit hash
       if (typeof src === 'string' && src.includes('iztro')) expect(src, f).toContain(IZTRO_COMMIT);
     }
+    // đợt 10: data phong-thuy/phong-thuy-nam.json (generator phong-thuy-nam.py) — khóa thư mục mới + methodFlag
+    const thuMucPhongThuy = fileURLToPath(new URL('../data/phong-thuy/', import.meta.url));
+    expect(readdirSync(thuMucPhongThuy).filter((f) => f.endsWith('.json')).sort()).toEqual(['phong-thuy-nam.json']);
+    const pt10 = docJson(join(thuMucPhongThuy, 'phong-thuy-nam.json')) as {
+      source: string;
+      methodFlag: string;
+      menhQue: { methodFlag: string };
+      cuuTinhNam: { quyTacNam: { methodFlag: string } };
+    };
+    expect(pt10.source).toContain('http');
+    expect(pt10.methodFlag).toContain('CUT-MAY-FROM-RAW');
+    expect(pt10.menhQue.methodFlag).toContain('METHOD-HEURISTIC');
+    expect(pt10.cuuTinhNam.quyTacNam.methodFlag).toContain('METHOD-HEURISTIC');
+    // đợt 10: data/rules/van-thang-luan.json (generator bo-sung-van-thang-luan.py) — 25 trích + 9 quy tắc
+    const vt10 = docJson(fileURLToPath(new URL('../data/rules/van-thang-luan.json', import.meta.url))) as {
+      source: string;
+      methodFlag: string;
+      coThu: Record<string, unknown>;
+      quyTac: unknown[];
+    };
+    expect(vt10.source).toContain('http');
+    expect(vt10.methodFlag).toContain('METHOD-HEURISTIC');
+    expect(Object.keys(vt10.coThu)).toHaveLength(25);
+    expect(vt10.quyTac).toHaveLength(9);
     for (const s of [...DANH_MUC_SAO, ...TU_HOA]) {
       expect(s.ten.length > 0 && typeof s.ghiChu === 'string', s.ten).toBe(true);
       expect(s.khoQuyet === null || s.khoQuyet.length > 0, s.ten).toBe(true);

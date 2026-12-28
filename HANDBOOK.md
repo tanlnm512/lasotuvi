@@ -4,7 +4,7 @@
 > Người mới (hoặc một phiên làm việc mới) chỉ cần hai file này + `SOURCES.md` khi cần nguồn; không phải đọc lại code.
 > Chốt ngày 28/12/2026 (sau đợt 9). Con số đếm (test, file, kích thước) là của thời điểm đó — cách đếm lại ghi ở từng mục.
 > Tài liệu này có thể lỗi thời. Sau khi đổi code/data chạy `python3 -I packages/engine/scripts/kiem-tai-lieu.py` — kiểm mọi đường dẫn, cờ lệnh, route, tên hàm ghi ở đây còn tồn tại (Phụ lục B).
-> Tính đến 28/12/2026 (sau đợt 9): engine ≈ 9.920 dòng TS (43 file), 50 file data JSON (26 + 18 + 6), 32 file test / 1165 test, 29 script Python ở `scripts/` (+ 9 trong `scripts/tu-vi-luan-kiem-tra/`) + 7 script TS.
+> Tính đến 28/12/2026 (sau đợt 10): engine ≈ 10.890 dòng TS (46 file), 52 file data JSON (27 + 18 + 6 + 1 phong-thuy), 35 file test / 1204 test, 31 script Python ở `scripts/` (+ 9 trong `scripts/tu-vi-luan-kiem-tra/`) + 7 script TS.
 
 ---
 
@@ -269,6 +269,7 @@ Trạng thái khóa tại 28/12/2026 sau đợt 8 (đổi thì phải cập nh�
 | Đợt 6 | 28/12 | Luận giải Tử Vi theo 《紫微斗數全書》 (550 đoạn) | `luan-giai.json`, `luan-giai-tu-vi.ts`, API `/api/tu-vi/luan-giai`, CLI `--luan-giai`, web `TuViLuanGiaiView`; SOURCES §2.6 |
 | Đợt 7 | 28/12 | Bổ sung phần còn lại của 《全書》 (539 đoạn): Mệnh theo chi, sao ở chi, lưu niên theo chi, cách cục, 论诸星同垣, phú/luận người/thập đẳng luận; thêm lớp **parser câu luật** và **oracle Python** | `luan-giai-dot7.json`, `luan-giai-tu-vi-dot7.ts`, `bo-sung-tu-vi-luan-dot7.py` + `tu-vi-luan-dot7-*.py`, audit K2; SOURCES §2.7 |
 | Đợt 8 + 8B | 28/12 | Độ sâu luận Tử Vi: **bảng luật điều kiện tay** cho 225 câu 论诸星同垣 (khung kiểm phủ từng ký tự; luật cung / luật hạn / luật lưu), 8 cách 定杂局 gắn vào đại hạn, **sách Tử Vi thứ hai** 《紫微斗數》續道藏本 (chỉ phần theo giờ sinh — 43 đoạn); sửa 3 lỗi oracle (tam phương tứ chính, cung Thân, giáp nhóm đối xứng) | `tu-vi-luan-dot7-tohop-bang.py`, `tu-vi-luan-dot7-tohop-luat.py`, oracle mục H/I, `luan-giai-dot8-dao.json`, `luan-giai-tu-vi-dot8-dao.ts`, `bo-sung-tu-vi-luan-dot8-dao.py`, audit K3; SOURCES §2.8 |
+| Đợt 10 | 28/12 | **Luận năm theo từng tháng + phong thủy năm**: vận tháng Tử Bình (12 tháng theo tiết khí, 9 quy tắc × 25 trích 三命通會/淵海子平/五行精紀/神峰通考, 7/9 METHOD-HEURISTIC); luận lưu tháng Tử Vi (cung gốc + sao + độ sáng + tứ hóa theo can tháng, đối chiếu iztro 144 ô); phong thủy năm (協紀辨方書 9 卷 + 玉匣記 cắt máy: Thái Tuế/Tuế Phá/Tam Sát/歲德/伏兵大禍/財神·喜神·福神 + Cửu Tinh năm METHOD-HEURISTIC + Mệnh quẻ Bát Trạch cá nhân — bảng nguồn sai 2000–2013, engine dùng công thức + canhBao); CLI `--van-thang`/`--phong-thuy` + `--luu-nien` thêm `luuThangLuan`, API `/api/van-thang` + `/api/phong-thuy-nam` + `luuThangLuan`, web `VanNamView` (12 tháng) + `TuViChart` (lưu tháng) + `PhongThuyNamView` | `bo-sung-van-thang-luan.py`, `van-thang-luan.json`, `luan-giai-van-thang.ts`, `luu-thang-luan.ts`, `phong-thuy-nam.py`, `data/phong-thuy/phong-thuy-nam.json`, `phong-thuy-nam.ts`, SOURCES §2.10, raw/phong-thuy-co-thu/ + raw/phong-thuy-vn/ |
 | Đợt 9 | 28/12 | **"Tìm nguồn cho đủ"** + **lá số 十八飛星**: 12 câu luật + 17 cách "không dò" có định nghĩa cắt máy (昼生/夜生 續道藏本; 空亡 = 截路空亡 + 旬空; vòng nạp âm 12 giai đoạn; ngũ hành 25 sao từ 捷览; 明禄暗禄; chú 捷览 cho cách 见前批注); quét phủ phát hiện 6 cách đợt 7 không bao giờ khớp (1 lỗi điều kiện, 3 đọc lại, 2 bất khả thi cấu trúc kèm `chungMinh`); 228/228 câu luật + 48/48 cách có lá mẫu phủ (TS so oracle sha256 trên 276 lá); lá số 十八飛星 (data 23 sao/12 cung, oracle tự kiểm thí dụ sách, TS + CLI `--phi-tinh` + API `/api/tu-vi/phi-tinh`, 20 fixtures); phần còn lại của sách thứ hai cắt máy 1334 đoạn, dịch 10 lô flash (phiên chính đọc hết), nhóm `sach2` chỉ hiển thị tham khảo | `nap-am-truong-sinh.py`, `tu-vi-ngu-hanh-sao.py`, `tu-vi-thap-bat-phi-tinh.py`, `tu-vi-thap-bat-phi-oracle.py`, `phi-tinh.ts`, `tu-vi-dot9-cat-con-lai.py`, `tu-vi-dot9-gop-dich.py`, `bo-sung-tu-vi-dot9-sach2.py`, `tu-vi-luan-dot7-phu-luat.ts` + `phu-luat.json`/`phu-cach.json`/`phu-oracle.json`, `luan-giai-tu-vi-dot9-cau-truc.test.ts`, `thap-bat-phi-tinh.json`, `tu-vi-dot9-sach2-con-lai.json`, SOURCES §2.9 |
 
 Sự cố đã xử lý (để không lặp): 27–28/12 thư mục memory của dự án từng bị chuyển vào Thùng rác (bản ghi chú đầy đủ 28 KB nằm ở `~/.Trash/draft-16f018d9-…/memory/tu-binh-project-location.md`; nội dung cần thiết đã đưa vào HANDBOOK/PLAYBOOK này).
@@ -298,6 +299,15 @@ Sự cố đã xử lý (để không lặp): 27–28/12 thư mục memory của
 - **Quy ước cát/hung áp cho cả văn xuôi**: flash dịch 吉 là "lành" (đợt 8B sửa 5 chỗ) — máy kiểm theo vế (`ra-soat-nguon.py`) rồi vẫn phải đọc.
 
 ## 7. Cạm bẫy đã gặp (mỗi dòng là một lần bị thật)
+
+**Đợt 10**
+- **Flash-analyst chỉ ĐỌC** — không có công cụ ghi file; hợp đồng bắt "lưu file JSON kết quả" cho analyst là sai procedural (W1 đợt 10 phải nhờ phiên chính lưu). Muốn analyst ghi file thì giao `flash-worker` với phạm vi đọc.
+- **"Big5" phải kiểm byte trước khi decode**: trang fushantang tải về decode strict UTF-8 sạch 100% (tên file `.big5.txt` của đợt 10 là misleading — nội dung đã là UTF-8).
+- **Bảng tra web có thể tự sai với công thức của chính nó**: bảng mệnh quẻ fushantang lặp hàng cũ cho 2000–2013 (14/14 ô lệch công thức, máy kiểm 76/76 khớp ≤1999). Cắt nguyên + ghi `canhBao` từng năm lệch; engine ưu tiên công thức của nguồn, bảng chỉ dùng để assert vùng khớp.
+- **Cổ thư chép chữ gần**: 夘/卯, 已/巳, 属/屬 trong 協紀; 已(=己) trong bảng 命卦 — giữ nguyên văn trong trích, bảng giá trị dùng chữ chuẩn, liệt kê ở `quyUoc`.
+- **Quy tắc sách KHÔNG có** (年紫白入中, mệnh quẻ): ghi METHOD-HEURISTIC + nguồn hiện đại đối chéo 2 nguồn; đừng tự chế "nguồn cổ thư".
+- **Bảng 戟鋒煞 nguyên văn ghi tháng 12 là 巳** (chữ chi, nghi lỗi khắc của 己) → quy tắc theo nguyên văn: không bao giờ phát tháng 12, ghi chú trong data.
+- Kiểm mệnh quẻ bằng công thức viết tay trong script kiểm phiên chính — hai ô "LỆCH" đầu là do phiên chính tự ghi nhầm kỳ vọng (1996 nam = 巽, 2004 nam = 乾); đối chiếu công thức trước khi kết luận engine sai.
 
 **Đợt 9**
 - `sha256(duong)` băm nhầm CHUỖI ĐƯỜNG DẪN (duong.encode()) thay vì nội dung file — cutter A-2 ghi sha sai, audit chặn kịp; helper phải luôn `open(...).read()`.

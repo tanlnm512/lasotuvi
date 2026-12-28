@@ -95,8 +95,8 @@ export interface KetQuaLuuNgay {
   cachTinh: string;
 }
 
-/** Lưu niên Tử Vi của một năm: 12 cung lưu niên + vòng Thái Tuế, vòng Tướng Tinh (+ lưu ngày/giờ nếu có `them`) */
-export async function layLuuNienTuVi(input: ChartInput, nam: number, tuyChinh?: TuyChinhTuVi, them?: ThemLuuNgay): Promise<{ luuNien: LuuNienTuViKetQua; luuNgay?: KetQuaLuuNgay }> {
+/** Lưu niên Tử Vi của một năm: 12 cung lưu niên + vòng Thái Tuế, vòng Tướng Tinh (+ lưu ngày/giờ nếu có `them`; đợt 10 thêm `luuThangLuan`) */
+export async function layLuuNienTuVi(input: ChartInput, nam: number, tuyChinh?: TuyChinhTuVi, them?: ThemLuuNgay): Promise<{ luuNien: LuuNienTuViKetQua; luuNgay?: KetQuaLuuNgay; luuThangLuan?: LuuThangLuanMuc[] }> {
   const res = await fetch('/api/tu-vi/luu-nien', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -104,7 +104,102 @@ export async function layLuuNienTuVi(input: ChartInput, nam: number, tuyChinh?: 
   });
   const data = await res.json();
   if (!res.ok) throw new Error((data as { error?: string }).error ?? `Lỗi máy chủ (${res.status})`);
-  return data as { luuNien: LuuNienTuViKetQua; luuNgay?: KetQuaLuuNgay };
+  return data as { luuNien: LuuNienTuViKetQua; luuNgay?: KetQuaLuuNgay; luuThangLuan?: LuuThangLuanMuc[] };
+}
+
+// ---- Đợt 10 — vận tháng, phong thủy năm, luận lưu tháng (kiểu local: engine chưa expose qua @tu-binh/engine) ----
+
+/** Một đoạn luận vận tháng của năm xem (giống shape DoanVanThang của engine đợt 10 W4) */
+export interface DoanVanThang {
+  chuDe: string;
+  vanBan: string;
+  ruleId: string;
+  loai: 'data' | 'heuristic';
+  tone: 'cat' | 'hung' | 'trung';
+  coThu: string[];
+}
+
+/** Kết quả POST /api/van-thang: 12 tháng của năm xem theo ranh giới TIẾT (không phải đầu tháng âm) */
+export interface VanThangKetQua {
+  nam: number;
+  namCanChi: string;
+  ghiChuTietKhi: string;
+  thang: Array<{
+    thang: number;
+    canChi: string;
+    tuNgay: string;
+    denNgay: string;
+    tenTietDau: string;
+    doan: DoanVanThang[];
+  }>;
+}
+
+/** Luận vận tháng của năm `nam` cho lá số Tử Bình (BE trả `{ vanThang }` — unwrap như layVanNam) */
+export async function layVanThang(input: ChartInput, nam: number): Promise<VanThangKetQua> {
+  const res = await fetch('/api/van-thang', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ input, nam }),
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error((data as { error?: string }).error ?? `Lỗi máy chủ (${res.status})`);
+  return (data as { vanThang: VanThangKetQua }).vanThang;
+}
+
+/** Kết quả POST /api/phong-thuy-nam (đợt 10 W5 — 年神方位; có `caNhan` khi BE nhận `input` lá số) */
+export interface PhongThuyNamKetQua {
+  nam: number;
+  canChiNam: string;
+  thaiTue: { chi: string; huong: string };
+  tuoiPha: { chi: string; huong: string };
+  tamSat: { nhomChi: string[]; kietSat: string; taiSat: string; tueSat: string; huong: string };
+  phuBinhDaiHoa: { phuBinh: string; daiHoa: string };
+  tucDuc: string;
+  tucDucHop: string;
+  thanHuong: { taiThan: string; hyThan: string; phucThan: string };
+  cuuTinh: {
+    saoTrungCung: number;
+    ten: string;
+    tenSao: string;
+    nguHanh: string;
+    bang9: Array<{ sao: number; ten: string; tenSao: string; nguHanh: string; cung: string }>;
+  };
+  caNhan?: {
+    chiNamSinh: string;
+    quanHeThaiTue: string;
+    menhQue?: {
+      que: string;
+      tenQueHan: string;
+      dongTuMenh: boolean;
+      huongTot: string[];
+      huongXau: string[];
+      canhBao?: string;
+    };
+  };
+}
+
+/** Hướng năm (年神方位) của `nam`; `input` lá số (không null) → BE thêm khối cá nhân mệnh quẻ */
+export async function layPhongThuyNam(input: ChartInput | null, nam: number): Promise<PhongThuyNamKetQua> {
+  const res = await fetch('/api/phong-thuy-nam', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ nam, ...(input ? { input } : {}) }),
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error((data as { error?: string }).error ?? `Lỗi máy chủ (${res.status})`);
+  return (data as { phongThuy: PhongThuyNamKetQua }).phongThuy;
+}
+
+/** Một tháng trong khối "Luận lưu tháng" Tử Vi (đợt 10 — BE thêm vào kết quả /api/tu-vi/luu-nien) */
+export interface LuuThangLuanMuc {
+  thang: number;
+  chi: string;
+  /** Tên cung bản mệnh đứng tại chi lưu tháng */
+  cungGoc: string;
+  saoChinh: Array<{ ten: string; doSang?: string }>;
+  hoaThang: Array<{ tenSao: string; loai: string }>;
+  canThang: string;
+  thamKhao?: Array<{ id: string; chuDe: string; vanBan: string }>;
 }
 
 /** Luận giải Tử Vi Đẩu Số theo 《紫微斗數全書》: đối chiếu tên sao, 12 cung, đại hạn + lưu niên của `nam` (mặc định năm hiện tại ở BE) */

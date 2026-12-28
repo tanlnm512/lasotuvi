@@ -6,7 +6,12 @@ import {
   buildLuanGiaiTuVi,
   buildLaSoTuVi,
   buildLaSoPhiTinh,
+  buildChart,
+  buildLuanVanThang,
+  phongThuyNam,
+  phongThuyNamCaNhan,
   luuNienTuVi,
+  luanLuuThangTuVi,
   luuNhatLuuThoi,
   thangLuuCuaNgay,
   LUU_NHAT_LUU_THOI,
@@ -41,6 +46,14 @@ function readBody(req: IncomingMessage): Promise<string> {
     req.on('end', () => resolve(body));
     req.on('error', reject);
   });
+}
+
+/** Năm âm lịch (HOA GIÁP) của người sinh — đọc từ ngày âm "d/m/yyyy" mà engine ghi trong chart
+ *  (Chart không có trường năm âm riêng; mệnh quẻ/phong thủy cá nhân cần năm ÂM LỊCH vì ranh giới Hoa Giáp khác năm dương) */
+function namAmSinh(chart: Chart): number {
+  const nam = /\/(\d{4})/.exec(chart.input.ngayAm)?.[1];
+  if (!nam) throw new Error(`Không đọc được năm âm lịch từ ngày âm "${chart.input.ngayAm}"`);
+  return Number(nam);
 }
 
 const server = createServer(async (req, res) => {
@@ -108,13 +121,58 @@ const server = createServer(async (req, res) => {
     return;
   }
 
-  // Lưu niên Tử Vi: 12 cung lưu niên + vòng Thái Tuế, vòng Tướng Tinh của năm xem
+  // Luận vận tháng của năm xem — 12 tháng theo 12 tiết trên lá số Tử Bình (đợt 10; body: { input: ChartInput, nam })
+  if (req.method === 'POST' && req.url === '/api/van-thang') {
+    try {
+      const body = await readBody(req);
+      const { input, nam } = JSON.parse(body) as { input: LaSoInput; nam: number };
+      if (!Number.isInteger(nam) || nam < 1900 || nam > 2100) throw new Error('nam phải là số nguyên từ 1900 đến 2100');
+      const chart = buildChart(input);
+      sendJson(res, 200, { vanThang: buildLuanVanThang(chart, nam) });
+    } catch (e) {
+      sendJson(res, 400, { error: (e as Error).message });
+    }
+    return;
+  }
+
+  // Hướng phong thủy năm (年神方位 — năm HOA GIÁP/âm lịch): bản chung; có input → thêm bản CÁ NHÂN (đợt 10)
+  if (req.method === 'POST' && req.url === '/api/phong-thuy-nam') {
+    try {
+      const body = await readBody(req);
+      const { nam, input } = JSON.parse(body) as { nam: number; input?: LaSoInput };
+      if (!Number.isInteger(nam) || nam < 1900 || nam > 2100) throw new Error('nam phải là số nguyên từ 1900 đến 2100');
+      if (input === undefined) {
+        sendJson(res, 200, { phongThuy: phongThuyNam(nam) });
+        return;
+      }
+      // cá nhân cần GIỚI TÍNH nam/nữ của người sinh (mệnh quẻ theo công thức nam/nữ khác nhau)
+      if (input.gender !== 'nam' && input.gender !== 'nu') {
+        sendJson(res, 501, { error: 'input.gender chỉ nhận "nam"/"nu" — giá trị khác chưa được hỗ trợ ở endpoint này' });
+        return;
+      }
+      const chart = buildChart(input);
+      sendJson(res, 200, { phongThuy: phongThuyNamCaNhan(nam, namAmSinh(chart), input.gender === 'nam') });
+    } catch (e) {
+      sendJson(res, 400, { error: (e as Error).message });
+    }
+    return;
+  }
+
+  // Lưu niên Tử Vi: 12 cung lưu niên + vòng Thái Tuế, vòng Tướng Tinh của năm xem; kèm luận lưu tháng (đợt 10)
   if (req.method === 'POST' && req.url === '/api/tu-vi/luu-nien') {
     try {
       const body = await readBody(req);
       // them: { ngayAm 1..30, thangAm 1..12, nhuan? (ngày thuộc tháng nhuận của năm xem), gio? 0..23 } → lưu nhật / lưu thời (流日/流时) của ngày giờ đó
       const { input, nam, tuyChinh, them } = JSON.parse(body) as { input: LaSoInput; nam: number; tuyChinh?: TuyChinhTuVi; them?: { ngayAm: number; thangAm: number; nhuan?: boolean; gio?: number } };
-      const luuNien = luuNienTuVi(buildLaSoTuVi(input, tuyChinh), nam, tuyChinh); // tuyChinh.luuThang: cách tính lưu tháng
+      const lsv = buildLaSoTuVi(input, tuyChinh);
+      const luuNien = luuNienTuVi(lsv, nam, tuyChinh); // tuyChinh.luuThang: cách tính lưu tháng
+      // đợt 10 — luận 12 lưu tháng (cùng cách tính tuyChinh.luuThang); năm xem trước năm sinh không đủ 12 tháng → bỏ khóa, đúng hành vi cũ
+      let luuThangLuan: ReturnType<typeof luanLuuThangTuVi> | undefined;
+      try {
+        luuThangLuan = luanLuuThangTuVi(lsv, nam, tuyChinh);
+      } catch {
+        luuThangLuan = undefined;
+      }
       let luuNgay: { ngayAm: number; thangAm: number; nhuan?: boolean; thangHieuDung?: number; gio?: number; chiLuuThang: string; luuNhat: string; luuThoi?: string; cachTinh: string } | undefined;
       if (them) {
         const { ngayAm, thangAm, nhuan, gio } = them;
@@ -128,7 +186,7 @@ const server = createServer(async (req, res) => {
           ...(gio === undefined ? { cachTinh: LUU_NHAT_LUU_THOI.luuNhat.cachTinh } : { luuThoi: kq.luuThoi, cachTinh: kq.cachTinh }),
         };
       }
-      sendJson(res, 200, { luuNien, ...(luuNgay ? { luuNgay } : {}) });
+      sendJson(res, 200, { luuNien, ...(luuThangLuan ? { luuThangLuan } : {}), ...(luuNgay ? { luuNgay } : {}) });
     } catch (e) {
       sendJson(res, 400, { error: (e as Error).message });
     }
@@ -201,13 +259,13 @@ const server = createServer(async (req, res) => {
   sendJson(res, 404, {
     error:
       'Không tìm thấy endpoint. Dùng GET /health, GET /api/la-so/loai, GET /api/kinh-dich/danh-muc, GET /api/kinh-dich/que?so=N, GET /api/kinh-dich/truyen?id=…, ' +
-      'POST /api/chart, POST /api/bao-cao-nam, POST /api/tu-vi/luu-nien, POST /api/tu-vi/luan-giai, POST /api/tu-vi/phi-tinh hoặc POST /api/van-nam.',
+      'POST /api/chart, POST /api/bao-cao-nam, POST /api/tu-vi/luu-nien, POST /api/tu-vi/luan-giai, POST /api/tu-vi/phi-tinh, POST /api/van-nam, POST /api/van-thang hoặc POST /api/phong-thuy-nam.',
   });
 });
 
 server.listen(PORT, () => {
   console.log(`Tu Binh BE đang chạy tại http://localhost:${PORT}`);
   console.log('  GET  /health · /api/la-so/loai · /api/kinh-dich/danh-muc · /api/kinh-dich/que?so=N · /api/kinh-dich/truyen?id=…');
-  console.log('  POST /api/chart, POST /api/van-nam  (body: ChartInput JSON của @tu-binh/engine)');
+  console.log('  POST /api/chart, POST /api/van-nam, POST /api/van-thang, POST /api/phong-thuy-nam  (body: ChartInput JSON của @tu-binh/engine)');
   console.log('  POST /api/bao-cao-nam · POST /api/tu-vi/luu-nien · POST /api/tu-vi/luan-giai · POST /api/tu-vi/phi-tinh');
 });

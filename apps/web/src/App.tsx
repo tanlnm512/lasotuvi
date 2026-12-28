@@ -1,6 +1,15 @@
 import { useEffect, useState } from 'react';
 import type { Chart, LaSoInput, LaSoTuVi, LoaiLaSoInfo, LuanGiaiTuVi, LuanGiaiVanNam, TuyChinhTuVi } from '@tu-binh/engine';
-import { layBaoCaoNam, layDanhMucLaSo, layLaSo, layLuanGiaiTuVi, layVanNam, type KetQuaBaoCaoNam } from './api';
+import {
+  layBaoCaoNam,
+  layDanhMucLaSo,
+  layLaSo,
+  layLuanGiaiTuVi,
+  layPhongThuyNam,
+  layVanNam,
+  type KetQuaBaoCaoNam,
+  type PhongThuyNamKetQua,
+} from './api';
 import { BaoCaoNamView } from './components/BaoCaoNamView';
 import { InputForm, chuanHoaInput, type FormState } from './components/InputForm';
 import { TuSu } from './components/TuSu';
@@ -10,6 +19,7 @@ import { TuViChart } from './components/TuViChart';
 import { TuViLuanGiaiView } from './components/TuViLuanGiaiView';
 import { VanMay } from './components/VanMay';
 import { VanNamView } from './components/VanNamView';
+import { PhongThuyNamView } from './components/PhongThuyNamView';
 import { LuanGiai } from './components/LuanGiai';
 import { KinhDichView } from './components/KinhDichView';
 
@@ -32,6 +42,12 @@ export default function App() {
   const [luanGiaiTuVi, setLuanGiaiTuVi] = useState<LuanGiaiTuVi | null>(null);
   const [loiLuanGiaiTuVi, setLoiLuanGiaiTuVi] = useState<string | null>(null);
   const [dangTaiLuanGiaiTuVi, setDangTaiLuanGiaiTuVi] = useState(false);
+  // Phong thủy năm (年神方位) — chỉ nạp khi người dùng mở khối trong tab Lập lá số
+  const [ptnMo, setPtnMo] = useState(false);
+  const [ptnNam, setPtnNam] = useState<number>(NAM_HIEN_TAI);
+  const [ptn, setPtn] = useState<PhongThuyNamKetQua | null>(null);
+  const [loiPtn, setLoiPtn] = useState<string | null>(null);
+  const [dangTaiPtn, setDangTaiPtn] = useState(false);
 
   useEffect(() => {
     layDanhMucLaSo()
@@ -50,6 +66,9 @@ export default function App() {
     setLoiVanNam(null);
     setLuanGiaiTuVi(null);
     setLoiLuanGiaiTuVi(null);
+    setPtnMo(false);
+    setPtn(null);
+    setLoiPtn(null);
     try {
       const input = chuanHoaInput(f);
       const laSo = await layLaSo(input);
@@ -126,6 +145,30 @@ export default function App() {
     } finally {
       setDangLapBaoCao(false);
     }
+  }
+
+  /** Nạp bảng hướng năm cho `nam` — chỉ chạy khi đã có lá số (BE nhận input để thêm khối cá nhân) */
+  function taiPhongThuy(nam: number) {
+    if (!chart) return;
+    setDangTaiPtn(true);
+    setLoiPtn(null);
+    layPhongThuyNam(chart.input, nam)
+      .then(setPtn)
+      .catch((e) => setLoiPtn((e as Error).message))
+      .finally(() => setDangTaiPtn(false));
+  }
+
+  /** Người dùng mở/gập khối phong thủy năm — mở lần đầu mới gọi API */
+  function doiMoPhongThuy(mo: boolean) {
+    setPtnMo(mo);
+    if (mo && !ptn && !dangTaiPtn && !loiPtn) taiPhongThuy(ptnNam);
+  }
+
+  /** Xem một năm khác cho phong thủy năm (ô nhập + nút trong view) */
+  function xemPhongThuyNam(nam: number) {
+    setPtnNam(nam);
+    setPtnMo(true);
+    taiPhongThuy(nam);
   }
 
   return (
@@ -209,7 +252,16 @@ export default function App() {
           <ThanSat chart={chart} />
           <TuSu chart={chart} />
           <VanMay chart={chart} />
-          <VanNamView vanNam={vanNam} loi={loiVanNam} namHienTai={new Date().getFullYear()} />
+          <VanNamView vanNam={vanNam} loi={loiVanNam} namHienTai={new Date().getFullYear()} input={chart.input} />
+          <PhongThuyNamView
+            nam={ptnNam}
+            mo={ptnMo}
+            kq={ptn}
+            loi={loiPtn}
+            dangTai={dangTaiPtn}
+            onDoiMo={doiMoPhongThuy}
+            onXemNam={xemPhongThuyNam}
+          />
           <LuanGiai chart={chart} />
           <section className="card">
             <h2>Khải luận năm</h2>

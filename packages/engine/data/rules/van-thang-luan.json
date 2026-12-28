@@ -1,0 +1,431 @@
+{
+ "source": "Luận VẬN THÁNG của một năm xem — trích từ cổ thư Wikisource (URL + revid ghi ở từng bản ghi `nguon`): 《三命通會》 (https://zh.wikisource.org/wiki/三命通會/卷二), 《淵海子平》 (https://zh.wikisource.org/wiki/淵海子平), 《五行精紀》 (https://zh.wikisource.org/wiki/五行精紀), 《神峰通考》 (https://zh.wikisource.org/wiki/神峰通考) (raw/than-sat-co-thu*, đã kiểm dòng: mỗi `trich` do scripts/bo-sung-van-thang-luan.py assert là chuỗi con của nối đúng các dòng ghi trong `dong` + sha256 từng file raw — 25 bản ghi trích nguồn đợt 10 · W1). Nguyên văn cổ thư nói về VẬN/DẠI VẬN; data MƯỢN áp cho THÁNG của năm xem (xem methodFlag). Sinh kèm module src/engine/luan-giai-van-thang.ts (đợt 10, 28/12/2026).",
+ "methodFlag": "METHOD-HEURISTIC ở các quy tắc mượn nguyên văn nói về VẬN áp cho THÁNG — ghi rõ ở từng quy tắc (mọi quyTac có loai = heuristic); quyTac thapThangThang + dungThanThang là data (tái dùng bảng đợt 5).",
+ "quyUoc": [
+  "Trụ tháng của NĂM XEM = trụ thứ 5 tạm thời: can theo ngũ hổ tốc từ can năm xem (data/rules/ngu-ho-don.json), chi chạy Dần…Sửu, ranh giới là 12 TIẾT (Lập Xuân(N) → Tiểu Hàn(N+1)) tính bằng lunar-typescript (cùng nguồn tiết khí engine đã dùng, mốc UTC+8 — không khẳng định phút chính xác).",
+  "Quan hệ xung/hợp/tam hợp/lục hại/lục hình lấy từ data/rules/tuong-tac-chi.json + tuong-tac-can.json (có nguồn).",
+  "Nguyên văn cổ thư nói về VẬN/DẠI VẬN; áp tương tự cho THÁNG của năm xem là mượn — mỗi quy tắc mượn đều loai:heuristic. Hai quy tắc còn lại (thập thần của can tháng, dụng thần) là data: tái dùng bảng đợt 5 của van-nam-luan.json."
+ ],
+ "coThu": {
+  "634": {
+   "ten": "《三命通會》卷二 · 論大運",
+   "nguon": "《三命通會》卷二: https://zh.wikisource.org/wiki/三命通會/卷二, revid 2292392, (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt, dòng 634-636; sha256 e58c3f48d5f9; trích nguồn đã kiểm máy đợt 10, 28/12/2026). Trích: 「行运以生月为运元，最怕行运与太岁冲克，若岁运冲月必祸；若岁运与日相对，谓之返吟，岁运压日，谓之伏吟，二者不利六亲，非横破财，不为吉兆。」",
+   "dong": "634-636",
+   "trich": "行运以生月为运元，最怕行运与太岁冲克，若岁运冲月必祸；若岁运与日相对，谓之返吟，岁运压日，谓之伏吟，二者不利六亲，非横破财，不为吉兆。",
+   "dich": "Hành vận lấy trụ tháng sinh làm 运元 (gốc của vận), điều sợ nhất là vận/năm xung khắc trụ tháng: năm-vận xung trụ tháng tất sinh họa; năm-vận đối chiều với trụ ngày gọi là phản ngâm, năm-vận đè lên ngày gọi là phục ngâm; hai điều ấy bất lợi cho lục thân, tổn tài ngoài ý muốn, không phải điềm lành.",
+   "file": "docs/tham-khao/raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt",
+   "sha256": "e58c3f48d5f983548a35783c8f4961768a5c71edfa6d88f8fb37bc07acd53e0d"
+  },
+  "539": {
+   "ten": "《三命通會》卷二 · 論大運",
+   "nguon": "《三命通會》卷二: https://zh.wikisource.org/wiki/三命通會/卷二, revid 2292392, (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt, dòng 539-541; sha256 e58c3f48d5f9; trích nguồn đã kiểm máy đợt 10, 28/12/2026). Trích: 「起于丁丑，必自十二月生日后，实经历过二十有一之日，月运方移宫，是越三岁九月之内，方是甲子十二月生，行一岁奇九月之大运也。」",
+   "dong": "539-541",
+   "trich": "起于丁丑，必自十二月生日后，实经历过二十有一之日，月运方移宫，是越三岁九月之内，方是甲子十二月生，行一岁奇九月之大运也。",
+   "dich": "Vận khởi từ Đinh Sửu: phải đếm từ ngày sinh tháng Sửu, trải đủ hai mươi mốt ngày thì vận tháng mới dời cung — mốc giao vận tính theo tháng (đoạn này nói về phép đếm số ngày giao vận, không dùng cho quy tắc nào).",
+   "file": "docs/tham-khao/raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt",
+   "sha256": "e58c3f48d5f983548a35783c8f4961768a5c71edfa6d88f8fb37bc07acd53e0d"
+  },
+  "q10-10": {
+   "ten": "《三命通會》卷十 (四庫全書本) · 論月支",
+   "nguon": "《三命通會》卷十 (四庫全書本) (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-10.wiki.txt, dòng 10; sha256 0a20dc53a415; trích nguồn đã kiểm máy đợt 10, 28/12/2026). Trích: 「忌年與時衝月支日支自衝不妨大運及嵗君來衝月支則禍」",
+   "dong": "10",
+   "trich": "忌年與時衝月支日支自衝不妨大運及嵗君來衝月支則禍",
+   "dich": "Kỵ năm và giờ xung chi tháng; chi ngày tự xung thì không sao; đại vận cùng tuế quân đến xung chi tháng thì họa.",
+   "file": "docs/tham-khao/raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-10.wiki.txt",
+   "sha256": "0a20dc53a4156211b5c8ba89dbb6a8f07f056fde573e37699e28b021b6d026b6"
+  },
+  "q10-11": {
+   "ten": "《三命通會》卷十 (四庫全書本) · 論月支",
+   "nguon": "《三命通會》卷十 (四庫全書本) (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-10.wiki.txt, dòng 11; sha256 0a20dc53a415; trích nguồn đã kiểm máy đợt 10, 28/12/2026). Trích: 「人命以當生之月為運元最怕大運並嵗君來衝為禍以當生官星為禄元最怕衝壞」",
+   "dong": "11",
+   "trich": "人命以當生之月為運元最怕大運並嵗君來衝為禍以當生官星為禄元最怕衝壞",
+   "dich": "Mệnh người lấy tháng sinh làm 运元, sợ nhất là đại vận cùng tuế quân cùng đến xung — gây họa; lấy quan tinh lúc sinh làm 禄元, sợ nhất là bị xung phá.",
+   "file": "docs/tham-khao/raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-10.wiki.txt",
+   "sha256": "0a20dc53a4156211b5c8ba89dbb6a8f07f056fde573e37699e28b021b6d026b6"
+  },
+  "404": {
+   "ten": "《三命通會》卷十二 (四庫全書本) · 四言",
+   "nguon": "《三命通會》卷十二 (四庫全書本) (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-12.wiki.txt, dòng 404; sha256 089270bfb30b; trích nguồn đã kiểm máy đợt 10, 28/12/2026). Trích: 「年衝月令離祖成家日被提衝」",
+   "dong": "404",
+   "trich": "年衝月令離祖成家日被提衝",
+   "dich": "Năm xung nguyệt lệnh thì ly tổ lập nghiệp nhà cửa; ngày bị 提 (trụ tháng) xung.",
+   "file": "docs/tham-khao/raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-12.wiki.txt",
+   "sha256": "089270bfb30b00a359ce69b282c5184c752f1cf56417db8fb42dc5946005d163"
+  },
+  "477": {
+   "ten": "《三命通會》卷十二 (四庫全書本) · 四言",
+   "nguon": "《三命通會》卷十二 (四庫全書本) (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-12.wiki.txt, dòng 477; sha256 089270bfb30b; trích nguồn đã kiểm máy đợt 10, 28/12/2026). Trích: 「提綱刑衝尅父母日時對衝妻子屯」",
+   "dong": "477",
+   "trich": "提綱刑衝尅父母日時對衝妻子屯",
+   "dich": "Trụ tháng (提綱) bị hình xung thì khắc cha mẹ; ngày-giờ đối xung thì vợ con lận đận.",
+   "file": "docs/tham-khao/raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-12.wiki.txt",
+   "sha256": "089270bfb30b00a359ce69b282c5184c752f1cf56417db8fb42dc5946005d163"
+  },
+  "479a": {
+   "ten": "《三命通會》卷十二 (四庫全書本) · 四言",
+   "nguon": "《三命通會》卷十二 (四庫全書本) (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-12.wiki.txt, dòng 479; sha256 089270bfb30b; trích nguồn đã kiểm máy đợt 10, 28/12/2026). Trích: 「提綱有用　最怕刑衝　衝運則緩　衝用則㐫」",
+   "dong": "479",
+   "trich": "提綱有用　最怕刑衝　衝運則緩　衝用則㐫",
+   "dich": "Trụ tháng (提綱) có dùng thì kỵ nhất hình xung: xung vào vận thì chỉ chậm, xung vào dùng thần thì hung.",
+   "file": "docs/tham-khao/raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-12.wiki.txt",
+   "sha256": "089270bfb30b00a359ce69b282c5184c752f1cf56417db8fb42dc5946005d163"
+  },
+  "479b": {
+   "ten": "《三命通會》卷十二 (四庫全書本) · 四言",
+   "nguon": "《三命通會》卷十二 (四庫全書本) (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-12.wiki.txt, dòng 479; sha256 089270bfb30b; trích nguồn đã kiểm máy đợt 10, 28/12/2026). Trích: 「癸日寅提　壬日亥日　莫犯提綱　禍福難推」",
+   "dong": "479",
+   "trich": "癸日寅提　壬日亥日　莫犯提綱　禍福難推",
+   "dich": "Ngày Quý lấy tháng Dần làm 提, ngày Nhâm lấy 亥 làm 提 (nguyên văn chép “壬日亥日”) — chớ phạm trụ tháng, phúc họa khó mà đoán.",
+   "file": "docs/tham-khao/raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-12.wiki.txt",
+   "sha256": "089270bfb30b00a359ce69b282c5184c752f1cf56417db8fb42dc5946005d163"
+  },
+  "152": {
+   "ten": "《淵海子平》 · 論大運",
+   "nguon": "《淵海子平》: https://zh.wikisource.org/wiki/淵海子平, revid 2593607, (bản thảo: raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt, dòng 152; sha256 a4447be5d95e; trích nguồn đã kiểm máy đợt 10, 28/12/2026). Trích: 「月令者，天元也，今运就月上起，譬之树苗，树之见苗，则知名；月之用神，则知其格，故谓交运如同接木。」",
+   "dong": "152",
+   "trich": "月令者，天元也，今运就月上起，譬之树苗，树之见苗，则知名；月之用神，则知其格，故谓交运如同接木。",
+   "dich": "Nguyệt lệnh là thiên nguyên; vận nay khởi lên từ tháng — ví như cây con: thấy mầm thì biết cây; dụng thần ở tháng thì biết được cách, nên nói giao vận như ghép cây.",
+   "file": "docs/tham-khao/raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt",
+   "sha256": "a4447be5d95eb073857cb8cba8f0e58a500de1c283016c76cfdedb0d1b2bb133"
+  },
+  "4385": {
+   "ten": "《淵海子平》 · 四言獨步",
+   "nguon": "《淵海子平》: https://zh.wikisource.org/wiki/淵海子平, revid 2593607, (bản thảo: raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt, dòng 4385; sha256 a4447be5d95e; trích nguồn đã kiểm máy đợt 10, 28/12/2026). Trích: 「莫犯提綱，禍福別推。提綱有用，最忌刑沖。沖運則吉，沖用則凶。」",
+   "dong": "4385",
+   "trich": "莫犯提綱，禍福別推。提綱有用，最忌刑沖。沖運則吉，沖用則凶。",
+   "dich": "Chớ phạm trụ tháng thì phúc họa khác đều khó đoán; trụ tháng có dùng thì kỵ nhất hình xung: xung vào vận thì lành, xung vào dùng thần thì hung.",
+   "file": "docs/tham-khao/raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt",
+   "sha256": "a4447be5d95eb073857cb8cba8f0e58a500de1c283016c76cfdedb0d1b2bb133"
+  },
+  "4473": {
+   "ten": "《淵海子平》 · 四言獨步 (bản khác)",
+   "nguon": "《淵海子平》: https://zh.wikisource.org/wiki/淵海子平, revid 2593607, (bản thảo: raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt, dòng 4473; sha256 a4447be5d95e; trích nguồn đã kiểm máy đợt 10, 28/12/2026). Trích: 「提綱有用，最怕刑沖，沖運則緩，沖用則凶。」",
+   "dong": "4473",
+   "trich": "提綱有用，最怕刑沖，沖運則緩，沖用則凶。",
+   "dich": "Trụ tháng (提綱) có dùng thì sợ nhất hình xung: xung vào vận thì chỉ chậm lại, xung vào dùng thần thì hung.",
+   "file": "docs/tham-khao/raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt",
+   "sha256": "a4447be5d95eb073857cb8cba8f0e58a500de1c283016c76cfdedb0d1b2bb133"
+  },
+  "8295": {
+   "ten": "《五行精紀》 · 論大運",
+   "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296, (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt, dòng 8295; sha256 cfcbcf2f74f6; trích nguồn đã kiểm máy đợt 10, 28/12/2026). Trích: 「又以月參初限，日參中限，時參末限，月則主源，不可衝破。」",
+   "dong": "8295",
+   "trich": "又以月參初限，日參中限，時參末限，月則主源，不可衝破。",
+   "dich": "Lại lấy tháng tham cho hạn đầu, ngày cho hạn giữa, giờ cho hạn cuối: tháng là mạch nguồn (主源), không được xung phá.",
+   "file": "docs/tham-khao/raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+   "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738"
+  },
+  "8297": {
+   "ten": "《五行精紀》 · 論大運",
+   "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296, (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt, dòng 8297; sha256 cfcbcf2f74f6; trích nguồn đã kiểm máy đợt 10, 28/12/2026). Trích: 「更以逐宮消息，最忌太歲小運衝擊，如根基有此，災福至本宮，其災福立應，在年內三合月，並太歲輦路月分之上。」",
+   "dong": "8297",
+   "trich": "更以逐宮消息，最忌太歲小運衝擊，如根基有此，災福至本宮，其災福立應，在年內三合月，並太歲輦路月分之上。",
+   "dich": "Lại xét từng cung: kỵ nhất tuế quân, tiểu vận đến xung đập; gốc rễ có vậy thì họa phúc đến ngay cung ấy, ứng trong các tháng tam hợp của năm và các tháng 輦路 của tuế — nền cho việc luận năm theo từng tháng.",
+   "file": "docs/tham-khao/raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+   "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738"
+  },
+  "8413": {
+   "ten": "《五行精紀》 · 論歲運",
+   "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296, (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt, dòng 8413; sha256 cfcbcf2f74f6; trích nguồn đã kiểm máy đợt 10, 28/12/2026). Trích: 「運至當生胎月上者，主有祖宗舊事動搖也」",
+   "dong": "8413",
+   "trich": "運至當生胎月上者，主有祖宗舊事動搖也",
+   "dich": "Vận đi đến đúng cung tháng (thai) lúc sinh thì chủ việc cũ của tổ tiên xáo trộn.",
+   "file": "docs/tham-khao/raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+   "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738"
+  },
+  "8421": {
+   "ten": "《五行精紀》 · 論厄會",
+   "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296, (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt, dòng 8421; sha256 cfcbcf2f74f6; trích nguồn đã kiểm máy đợt 10, 28/12/2026). Trích: 「（五）謂大運至生月，小運至胎月，假令癸醜三月生，大運至辰，小運至未，是也。」",
+   "dong": "8421",
+   "trich": "（五）謂大運至生月，小運至胎月，假令癸醜三月生，大運至辰，小運至未，是也。",
+   "dich": "(Thứ năm) Đại vận đến đúng tháng sinh, tiểu vận đến đúng tháng thai — ví người sinh tháng Sửu năm Quý: đại vận đến Thìn, tiểu vận đến Mùi (một trong chín hội ách nạn).",
+   "file": "docs/tham-khao/raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+   "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738"
+  },
+  "8485": {
+   "ten": "《五行精紀》 · 論歲運",
+   "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296, (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt, dòng 8485; sha256 cfcbcf2f74f6; trích nguồn đã kiểm máy đợt 10, 28/12/2026). Trích: 「得月令氣象牢固，有氣無衝破廢脫，則歲運雖有刑、克、衝、戰、殺神撃搏，雖災必解，而輕。若根本不牢，月令廢脫，則歲運雖有些小神殺沖撃，便至十分之災也。」",
+   "dong": "8485",
+   "trich": "得月令氣象牢固，有氣無衝破廢脫，則歲運雖有刑、克、衝、戰、殺神撃搏，雖災必解，而輕。若根本不牢，月令廢脫，則歲運雖有些小神殺沖撃，便至十分之災也。",
+   "dich": "Nguyệt lệnh vững chắc, có khí, không xung phá thoái nhược thì dù năm-vận có hình khắc xung chiến, sát thần dập vần, họa cũng giải được và nhẹ; gốc không vững, nguyệt lệnh thoái nhược thì xung nhẹ cũng thành đại họa.",
+   "file": "docs/tham-khao/raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+   "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738"
+  },
+  "8487": {
+   "ten": "《五行精紀》 · 論歲運",
+   "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296, (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt, dòng 8487; sha256 cfcbcf2f74f6; trích nguồn đã kiểm máy đợt 10, 28/12/2026). Trích: 「凡行運太歲與當生日、時上下合者，定發。及遇當生月中秀氣，補全造化者，尤緊。」",
+   "dong": "8487",
+   "trich": "凡行運太歲與當生日、時上下合者，定發。及遇當生月中秀氣，補全造化者，尤緊。",
+   "dich": "Phàm vận/tuế hợp thượng-hạ với ngày-giờ sinh thì tất phát; gặp chỗ tú khí của tháng sinh mà bổ khuyết tạo hóa thì càng chặt chẽ.",
+   "file": "docs/tham-khao/raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+   "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738"
+  },
+  "8529": {
+   "ten": "《五行精紀》 · 論歲運",
+   "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296, (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt, dòng 8529; sha256 cfcbcf2f74f6; trích nguồn đã kiểm máy đợt 10, 28/12/2026). Trích: 「又須當每以至福者，運之三合處為有吉之月。至禍者，運之四衝處為有兇月。」",
+   "dong": "8529",
+   "trich": "又須當每以至福者，運之三合處為有吉之月。至禍者，運之四衝處為有兇月。",
+   "dich": "Còn phải biết: chỗ đến phúc là các tháng tam hợp của vận — là tháng có lộc; chỗ đến họa là các tháng tứ xung của vận — là tháng có họa.",
+   "file": "docs/tham-khao/raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+   "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738"
+  },
+  "7079": {
+   "ten": "《五行精紀》 · 論災",
+   "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296, (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt, dòng 7079; sha256 cfcbcf2f74f6; trích nguồn đã kiểm máy đợt 10, 28/12/2026). Trích: 「災有五期者，以三元祿馬五處，遇死絕之地者，是也，一說以大歲、月建、日辰、大小運五處，皆來期會兇殺，刑克本命，斯亦謂之災有五期。」",
+   "dong": "7079",
+   "trich": "災有五期者，以三元祿馬五處，遇死絕之地者，是也，一說以大歲、月建、日辰、大小運五處，皆來期會兇殺，刑克本命，斯亦謂之災有五期。",
+   "dich": "Họa có năm kỳ: thuyết lấy lộc-mã của tam nguyên rơi vào đất tử tuyệt; một thuyết lấy Thái Tuế, nguyệt kiến, ngày, đại-tiểu vận — năm nơi cùng hội hung sát, hình khắc bản mệnh — gọi là họa có năm kỳ.",
+   "file": "docs/tham-khao/raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+   "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738"
+  },
+  "5510": {
+   "ten": "《五行精紀》 · 論行年",
+   "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296, (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt, dòng 5510; sha256 cfcbcf2f74f6; trích nguồn đã kiểm máy đợt 10, 28/12/2026). Trích: 「凡举人了当年大要太岁与月建相和作福，其馀甲戊庚乙丙丁之类，皆不定也，只以行年太岁与本生月建参而推之」",
+   "dong": "5510",
+   "trich": "凡举人了当年大要太岁与月建相和作福，其馀甲戊庚乙丙丁之类，皆不定也，只以行年太岁与本生月建参而推之",
+   "dich": "Về việc thi đỗ năm ấy: điều chính là tuế năm hòa với nguyệt kiến làm phúc; các thứ Giáp-Mậu-Canh, Ất-Bính-Đinh đều không chắc — chỉ lấy tuế hành năm đối chiếu nguyệt kiến mà xét.",
+   "file": "docs/tham-khao/raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+   "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738"
+  },
+  "7973": {
+   "ten": "《五行精紀》 · 論壽",
+   "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296, (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt, dòng 7973; sha256 cfcbcf2f74f6; trích nguồn đã kiểm máy đợt 10, 28/12/2026). Trích: 「假令癸亥水命人，四月生即無壽，以戊癸年，四月建丁巳，納音屬土，土能克水，是生月克命也。」",
+   "dong": "7973",
+   "trich": "假令癸亥水命人，四月生即無壽，以戊癸年，四月建丁巳，納音屬土，土能克水，是生月克命也。",
+   "dich": "Ví người mệnh Thủy Quý Hợi sinh tháng Tỵ là vô thọ: năm Mậu-Quý thì tháng Tỵ dựng Đinh Tỵ, na âm thuộc Thổ, Thổ khắc Thủy — tháng sinh khắc mệnh.",
+   "file": "docs/tham-khao/raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+   "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738"
+  },
+  "8391": {
+   "ten": "《五行精紀》 · 論十不過一",
+   "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296, (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt, dòng 8391; sha256 cfcbcf2f74f6; trích nguồn đã kiểm máy đợt 10, 28/12/2026). Trích: 「假令丁亥人忌壬癸，丁壬之年，正月建壬寅，二月建癸卯，若是男逆行，不能過癸卯也。」",
+   "dong": "8391",
+   "trich": "假令丁亥人忌壬癸，丁壬之年，正月建壬寅，二月建癸卯，若是男逆行，不能過癸卯也。",
+   "dich": "Ví người Đinh Hợi kỵ Nhâm-Quý: năm Đinh-Nhâm thì tháng 1 dựng Nhâm Dần, tháng 2 dựng Quý Mão; nam nghịch hành thì không qua nổi Quý Mão (cơ chế dựng can tháng để đếm vận).",
+   "file": "docs/tham-khao/raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+   "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738"
+  },
+  "5893": {
+   "ten": "《神峰通考》 · 繼善篇",
+   "nguon": "《神峰通考》: https://zh.wikisource.org/wiki/神峰通考, revid 1378606, (bản thảo: raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt, dòng 5893; sha256 c24b81c59991; trích nguồn đã kiểm máy đợt 10, 28/12/2026). Trích: 「年冲月令。离祖成家。日被提冲。弦断再续。时日对冲。伤妻克子。日通月气。得祖安身。」",
+   "dong": "5893",
+   "trich": "年冲月令。离祖成家。日被提冲。弦断再续。时日对冲。伤妻克子。日通月气。得祖安身。",
+   "dich": "Năm xung nguyệt lệnh thì rời tổ lập nghiệp; ngày bị 提 xung thì dây đàn đứt rồi mới nối; giờ-ngày đối xung thì tổn vợ hại con; ngày thông khí của tháng thì được tổ nghiệp an thân.",
+   "file": "docs/tham-khao/raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt",
+   "sha256": "c24b81c59991bcb7a9d3c7e1b4fdd14eeb483b84347777bd2e5ac39d50f0539c"
+  },
+  "3675": {
+   "ten": "《神峰通考》 · 命例",
+   "nguon": "《神峰通考》: https://zh.wikisource.org/wiki/神峰通考, revid 1378606, (bản thảo: raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt, dòng 3675; sha256 c24b81c59991; trích nguồn đã kiểm máy đợt 10, 28/12/2026). Trích: 「后运行辛丑除通判，入庚子运，庚金克甲木，又是午月，冲破甲子，乃天中杀，即空亡，夹贵不住，走了贵人，一旦坏了」",
+   "dong": "3675",
+   "trich": "后运行辛丑除通判，入庚子运，庚金克甲木，又是午月，冲破甲子，乃天中杀，即空亡，夹贵不住，走了贵人，一旦坏了",
+   "dich": "Ví mệnh thực: sau chạy vận Tân Sửu được bổ Thông phán; vào vận Canh Tý — Canh Kim khắc Giáp Mộc, lại đúng tháng Ngọ xung phá Giáp Tý, là Thiên Trung sát (tức Không Vong), kẹp quý không giữ nổi, quý nhân bỏ đi, một sớm hỏng cả (mẫu vận + tháng cùng phá nhật trụ).",
+   "file": "docs/tham-khao/raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt",
+   "sha256": "c24b81c59991bcb7a9d3c7e1b4fdd14eeb483b84347777bd2e5ac39d50f0539c"
+  },
+  "1001-1004": {
+   "ten": "《三命通會》卷三 · 戟鋒煞",
+   "nguon": "《三命通會》卷三 (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-3.wiki.txt, dòng 1001-1004; sha256 2de8fc1bf46e; trích nguồn đã kiểm máy đợt 10, 28/12/2026). Trích: 「正月起甲，二月乙，三月戊，四月丙，五月丁，六月己，七月庚，八月辛，九月戊，十月壬，十一月癸，十二月巳，逐月旺干加临，日时带两重者，凶」",
+   "dong": "1001-1004",
+   "trich": "正月起甲，二月乙，三月戊，四月丙，五月丁，六月己，七月庚，八月辛，九月戊，十月壬，十一月癸，十二月巳，逐月旺干加临，日时带两重者，凶",
+   "dich": "Giác Phong sát (戟鋒煞): tháng 1 vượng Giáp, tháng 2 Ất, tháng 3 Mậu, tháng 4 Bính, tháng 5 Đinh, tháng 6 Kỷ, tháng 7 Canh, tháng 8 Tân, tháng 9 Mậu, tháng 10 Nhâm, tháng 11 Quý, tháng 12 Tỵ — can vượng từng tháng gia lâm; trụ ngày-giờ mang trùng hai lần thì hung.",
+   "file": "docs/tham-khao/raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-3.wiki.txt",
+   "sha256": "2de8fc1bf46eb4ecc5436b6cece6d4a06e56330565f3aa6e4cfaa581f5b0488e"
+  }
+ },
+ "quyTac": [
+  {
+   "id": "thangTamHopNam",
+   "ten": "Chi tháng cùng bộ tam hợp với chi năm xem",
+   "loai": "heuristic",
+   "tone": "cat",
+   "coThu": [
+    "8529",
+    "8297"
+   ],
+   "chuDe": "Tháng {thang} ({canChi}) — tam hợp với năm {canChiNam}",
+   "params": [
+    "thang",
+    "canChi",
+    "chiThang",
+    "chiNam",
+    "canChiNam",
+    "boTamHop",
+    "hoaTamHop"
+   ],
+   "vanBan": "Chi tháng {chiThang} cùng bộ tam hợp {boTamHop} (hóa {hoaTamHop}) với chi năm xem {chiNam} — tháng {thang} là một trong hai tháng tam hợp của năm. 《五行精紀》 chép: chỗ đến phúc là các tháng tam hợp của vận — tháng ấy có lộc; lại nói họa phúc đến ngay cung gốc, ứng trên các tháng tam hợp trong năm. Quy tắc heuristic: nguyên văn nói về vận tam hợp, mượn áp cho chi tháng của năm xem; chi tháng + chi năm mới có hai phần của bộ (chưa cộng đủ ba chi)."
+  },
+  {
+   "id": "thangXungNam",
+   "ten": "Chi tháng xung chi năm xem",
+   "loai": "heuristic",
+   "tone": "hung",
+   "coThu": [
+    "8529",
+    "8297"
+   ],
+   "chuDe": "Tháng {thang} ({canChi}) — xung năm {canChiNam}",
+   "params": [
+    "thang",
+    "canChi",
+    "chiThang",
+    "chiNam",
+    "canChiNam"
+   ],
+   "vanBan": "Chi tháng {chiThang} lục xung chi năm xem {chiNam} — tháng {thang} là tháng tứ xung của năm. 《五行精紀》 chép: chỗ đến họa là các tháng tứ xung của vận — tháng ấy có họa; sách cũng kỵ nhất tuế quân, tiểu vận xung đập vào cung gốc. Quy tắc heuristic: nguyên văn nói về vận tứ xung, mượn áp cho chi tháng của năm xem."
+  },
+  {
+   "id": "thangHoaNam",
+   "ten": "Chi tháng lục hợp chi năm xem",
+   "loai": "heuristic",
+   "tone": "cat",
+   "coThu": [
+    "5510"
+   ],
+   "chuDe": "Tháng {thang} ({canChi}) — hòa với năm {canChiNam}",
+   "params": [
+    "thang",
+    "canChi",
+    "chiThang",
+    "chiNam",
+    "canChiNam",
+    "hoaLucHop"
+   ],
+   "vanBan": "Chi tháng {chiThang} lục hợp chi năm xem {chiNam} (hóa {hoaLucHop}) — tháng {thang} hòa với tuế. 《五行精紀》 chép: điều chính của năm ấy là tuế hòa với nguyệt kiến làm phúc (太岁与月建相和作福), chỉ lấy tuế hành năm đối chiếu nguyệt kiến mà xét. Quy tắc heuristic: mượn quan hệ tuế–nguyệt kiến ấy áp cho chi tháng của năm xem với chi năm."
+  },
+  {
+   "id": "thangTrungThangSinh",
+   "ten": "Chi tháng xem trùng chi trụ tháng sinh",
+   "loai": "heuristic",
+   "tone": "trung",
+   "coThu": [
+    "8413",
+    "8295"
+   ],
+   "chuDe": "Tháng {thang} ({canChi}) — trùng trụ tháng sinh",
+   "params": [
+    "thang",
+    "canChi",
+    "chiThang",
+    "chiThangSinh"
+   ],
+   "vanBan": "Chi tháng xem {chiThang} TRÙNG chi trụ tháng sinh ({chiThangSinh}) — phục ngâm vào trụ tháng gốc. 《五行精紀》 chép: vận đến đúng cung tháng (thai) lúc sinh thì việc cũ của tổ tiên xáo trộn; và tháng là mạch nguồn, không được xung phá. Quy tắc heuristic: mượn câu vận-trùng-tháng áp cho tháng của năm xem — đây là tháng phải dò xét chuyện gốc rễ."
+  },
+  {
+   "id": "thangXungThangSinh",
+   "ten": "Chi tháng xem xung chi trụ tháng sinh",
+   "loai": "heuristic",
+   "tone": "hung",
+   "coThu": [
+    "634",
+    "q10-10",
+    "q10-11"
+   ],
+   "chuDe": "Tháng {thang} ({canChi}) — xung trụ tháng sinh",
+   "params": [
+    "thang",
+    "canChi",
+    "chiThang",
+    "chiThangSinh"
+   ],
+   "vanBan": "Chi tháng xem {chiThang} lục xung chi trụ tháng sinh ({chiThangSinh}) — phản ngâm vào trụ tháng. 《三命通會》 chép: trụ tháng sinh là 运元 (gốc vận), sợ nhất vận cùng năm xung khắc — năm-vận xung trụ tháng tất sinh họa; lại kỵ đại vận cùng tuế quân đến xung chi tháng. Quy tắc heuristic: nguyên văn nói về vận/năm xung trụ tháng, mượn áp cho tháng của năm xem xung trụ tháng sinh."
+  },
+  {
+   "id": "thangXungNgaySinh",
+   "ten": "Chi tháng xem xung chi trụ ngày sinh",
+   "loai": "heuristic",
+   "tone": "hung",
+   "coThu": [
+    "634",
+    "5893"
+   ],
+   "chuDe": "Tháng {thang} ({canChi}) — xung trụ ngày sinh",
+   "params": [
+    "thang",
+    "canChi",
+    "chiThang",
+    "chiNgaySinh"
+   ],
+   "vanBan": "Chi tháng xem {chiThang} lục xung chi trụ ngày sinh ({chiNgaySinh}) — 《三命通會》 đặt trụ tháng sinh làm 运元, kỵ xung khắc; 《神峰通考》 chép: ngày bị 提 (trụ tháng) xung thì dây đàn đứt rồi mới nối lại. Quy tắc heuristic: hai câu vốn nói về xung giữa năm-vận với trụ gốc, mượn áp cho tháng xem xung chi ngày."
+  },
+  {
+   "id": "jcFengShaThang",
+   "ten": "Giác Phong sát theo can vượng từng tháng (戟鋒煞)",
+   "loai": "heuristic",
+   "tone": "hung",
+   "coThu": [
+    "1001-1004"
+   ],
+   "chuDe": "Tháng {thang} ({canChi}) — Giác Phong sát ({vuongCan})",
+   "params": [
+    "thang",
+    "canChi",
+    "vuongCan",
+    "viTriGap"
+   ],
+   "vanBan": "《三命通會》 chép Giác Phong sát (戟鋒煞): can vượng từng tháng gia lâm — tháng {thang} vượng {vuongCan} — trụ ngày-giờ mang trùng thì hung. Tứ trụ gốc có {viTriGap} trùng can vượng của tháng xem này. Quy tắc heuristic: mượn bảng cổ tính theo tháng của năm xem.",
+   "bang": {
+    "正月": "甲",
+    "二月": "乙",
+    "三月": "戊",
+    "四月": "丙",
+    "五月": "丁",
+    "六月": "己",
+    "七月": "庚",
+    "八月": "辛",
+    "九月": "戊",
+    "十月": "壬",
+    "十一月": "癸",
+    "十二月": "巳"
+   },
+   "ghiChu": "Bảng chép đúng nguyên văn, kể cả tháng 12 ghi 巳 (chữ chi, không phải can Kỷ): so can ngày/giờ với giá trị bảng thì tháng 12 không bao giờ trùng — giữ nguyên chữ để trung thành với nguyên bản."
+  },
+  {
+   "id": "thapThangThang",
+   "ten": "Thập thần của can tháng so với nhật can",
+   "loai": "data",
+   "tone": "trung",
+   "coThu": [],
+   "chuDe": "Tháng {thang} ({canChi}) — can tháng mang {thapThan}",
+   "params": [
+    "thang",
+    "canChi",
+    "canThang",
+    "nhatCan",
+    "thapThan",
+    "yNghia"
+   ],
+   "vanBan": "Can tháng {canThang} so với nhật can {nhatCan} mang {thapThan} — {yNghia}. Tháng {thang} được tính như một trụ thứ 5 tạm thời (thập thần của can tháng so với nhật can — cùng phép đợt 5).",
+   "ghiChu": "Bảng thập thần + ý nghĩa tái dùng data đợt 5 (van-nam-luan.json — quyUoc \"Trụ vận / trụ năm được tính như một trụ thứ 5…: thập thần của can so với nhật can\" + thap-than-y-nghia.json), có nguồn, không mượn heuristic."
+  },
+  {
+   "id": "dungThanThang",
+   "ten": "Hành tháng so với dụng thần",
+   "loai": "data",
+   "tone": "trung",
+   "coThu": [],
+   "chuDe": "Tháng {thang} ({canChi}) — dụng thần {dungThan}",
+   "params": [
+    "thang",
+    "canChi",
+    "tenTietDau",
+    "dungThan",
+    "hanh",
+    "quanHe",
+    "hanhChi",
+    "quanHeChi"
+   ],
+   "vanBan": "Dụng thần mệnh là {dungThan}. Tháng {canChi} (mở bằng tiết {tenTietDau}): can tháng hành {hanh} {quanHe} dụng thần; chi tháng hành {hanhChi} {quanHeChi} dụng thần — ghi cả hai để đối chiếu, không thay nhận xét dụng thần đã tính ở phần luận gốc. (Quy tắc data: phân loại trợ/khắc từ bảng ngũ hành tương sinh-khắc của can-chi.json, cùng phép dụng thần engine đã dùng cho trụ vận ở van-nam-luan.json đợt 5.)",
+   "ghiChu": "Trợ/khắc tính theo quan hệ hành với dụng thần: cùng hành hoặc sinh ra dụng thần là trợ; khắc vào dụng thần là khắc; bị dụng thần khắc là bị khắc; còn lại trung tính — cùng phép dungThanQuanHe của đợt 5."
+  }
+ ],
+ "nguon": {
+  "docs/tham-khao/raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt": "e58c3f48d5f983548a35783c8f4961768a5c71edfa6d88f8fb37bc07acd53e0d",
+  "docs/tham-khao/raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-10.wiki.txt": "0a20dc53a4156211b5c8ba89dbb6a8f07f056fde573e37699e28b021b6d026b6",
+  "docs/tham-khao/raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-12.wiki.txt": "089270bfb30b00a359ce69b282c5184c752f1cf56417db8fb42dc5946005d163",
+  "docs/tham-khao/raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt": "a4447be5d95eb073857cb8cba8f0e58a500de1c283016c76cfdedb0d1b2bb133",
+  "docs/tham-khao/raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+  "docs/tham-khao/raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt": "c24b81c59991bcb7a9d3c7e1b4fdd14eeb483b84347777bd2e5ac39d50f0539c",
+  "docs/tham-khao/raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-3.wiki.txt": "2de8fc1bf46eb4ecc5436b6cece6d4a06e56330565f3aa6e4cfaa581f5b0488e"
+ }
+}

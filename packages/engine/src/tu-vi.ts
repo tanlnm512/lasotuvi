@@ -268,6 +268,7 @@ export type {
 } from './tu-vi/types';
 export type { LaSoTuVi, CungTuVi } from './tu-vi/types';
 export { luuNienTuVi, tieuHanCuaNam, anLuuDieu, luuTuHoaCuaCan, dauQuanCuaNam, anLuuTinhViet, viTriLuuDaiHan, luuNhatLuuThoi, thangLuuCuaNgay } from './tu-vi/luu-nien';
+export { luanLuuThangTuVi, type ThangLuan } from './tu-vi/luu-thang-luan'; // đợt 10 — luận lưu tháng (流月) của một năm xem
 export { anSao, chiMotSao, CAC_SAO_AN_SAO } from './tu-vi/an-sao';
 export {
   DANH_MUC_SAO,

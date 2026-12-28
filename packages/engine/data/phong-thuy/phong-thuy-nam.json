@@ -1,0 +1,1614 @@
+{
+ "source": "Phong thủy năm (年神方位) — 《欽定協紀辨方書》 卷02 (https://zh.wikisource.org/wiki/欽定協紀辨方書_(四庫全書本)/卷02 revid 787335), 卷03 (…/卷03 revid 787338), 卷09 立成 (…/卷09 revid 787349 — bảng để trống trong raw), 卷34 (…/卷34 revid 787382); 《玉匣記》 (https://zh.wikisource.org/wiki/玉匣記 revid 14252043) 民俗吉凶日篇 喜神/福神/財神方位歌 (dòng 2599–2627); nguồn hiện đại: zh.wikipedia 九宮飛星圖 (revid 94009983) + www.163.com 流年紫白星起例 (quy tắc 年紫白入中), www.fushantang.com 命卦速查表 (công thức + bảng 1924–2013), www.yixiansheng.com (chéo 東四/西四). Đợt 10, 28/12/2026.",
+ "methodFlag": "CUT-MAY-FROM-RAW",
+ "quyUoc": [
+  "Mọi chuỗi Hán trong data là trích NGUYÊN VĂN cắt máy từ raw (hằng CUT-MAY-FROM-RAW); generator assert mỗi trích là chuỗi con của file nguồn tại đúng dòng và ghi sha256 của raw — không ô dữ liệu nào gõ tay.",
+  "Thái Tuế / Tuế Phá / Tam Sát / 伏兵大禍 theo CHI năm (âm lịch); 歲德 / 歲德合 / 喜神 / 福神 / 財神 theo CAN năm.",
+  "Giá trị hướng ghi dạng Hán(Tiếng Việt), vd. 子(正北) = chính Bắc, 艮(Đông Bắc); giá trị 正北/北 chỉ khác chữ nguồn, không khác hướng.",
+  "卷09 立成: bảng 24 sơn để trống trong raw (ảnh chưa transcribe) — chỉ cắt được tiêu đề 年神從嵗干起者 (16) / 年神隨歲支順行者 (36) làm nguồn ràng buộc trật tự; huong12Chi là ánh xạ chuẩn theo trật tự 12 chi trên vòng 24 sơn (壬子癸丑艮寅甲卯乙辰巽巳丙午丁未坤申庚酉辛戌乾亥).",
+  "Tam sát: hướng = phía đối diện nhóm chi tam hợp (考原: 申子辰 hợp thủy cục thủy vượng Bắc → tam sát Nam 巳午未; 3 nhóm còn lại nguồn dứt 餘倣此 — suy cùng phép, ghi rõ ở nguonHuong từng nhóm).",
+  "Quy tắc 年紫白入中 và công thức/bảng 命卦 là nguồn HIỆN ĐẠI → METHOD-HEURISTIC (協紀辨方書 không chép); năm tính theo năm HOA GIÁP (âm lịch).",
+  "Biến thể chữ của nguồn giữ nguyên trong trích: 夘=卯 (卷03), 已=巳 (卷03/419), 已=己 + 醜=丑 (bảng 命卦), 良=艮 (163.com), 巳年在己 = 己年在己 (卷03/91)."
+ ],
+ "note": "Đợt 10 — W2. Chỉ gồm 年神 theo NĂM (không gồm tháng/ngày/giờ). 九紫 theo năm = 年紫白入中 (METHOD-HEURISTIC); đường dẫn trích `cau[].file` là tên file trong raw (đủ đường dẫn + sha256 ở `nguon`).",
+ "nguon": {
+  "xietiJuan02": {
+   "ten": "《欽定協紀辨方書》 卷02 — 九曜/九星名義 (貪狼為一白屬水…右弼為九紫屬火)",
+   "file": "raw/phong-thuy-co-thu/zh.wikisource.org/quyen-02.wiki.txt",
+   "url": "https://zh.wikisource.org/wiki/欽定協紀辨方書_(四庫全書本)/卷02",
+   "revid": "787335",
+   "sha256": "a8fea229354aab2354c3056d9555d55ec7f65ac4f555b1ee8e2715052d5e78ad",
+   "trichDaDung": [
+    {
+     "dong": 209,
+     "trich": "其法以貪狼巨門禄存文曲廉貞武曲破軍左輔右弼為序"
+    },
+    {
+     "dong": 209,
+     "trich": "貪狼為一白屬水"
+    },
+    {
+     "dong": 209,
+     "trich": "巨門為二黑屬土"
+    },
+    {
+     "dong": 209,
+     "trich": "禄存為三碧文曲為四緑屬木"
+    },
+    {
+     "dong": 209,
+     "trich": "文曲為四緑屬木"
+    },
+    {
+     "dong": 209,
+     "trich": "廉貞為五黄屬土"
+    },
+    {
+     "dong": 209,
+     "trich": "武曲為六白破軍為七赤屬金"
+    },
+    {
+     "dong": 209,
+     "trich": "破軍為七赤屬金"
+    },
+    {
+     "dong": 209,
+     "trich": "左輔為八白屬土"
+    },
+    {
+     "dong": 209,
+     "trich": "右弼為九紫屬火"
+    }
+   ]
+  },
+  "xietiJuan03": {
+   "ten": "《欽定協紀辨方書》 卷03 — 歲德/歲德合/太歲/歲破/劫煞/災煞/歲煞/伏兵大禍",
+   "file": "raw/phong-thuy-co-thu/zh.wikisource.org/quyen-03.wiki.txt",
+   "url": "https://zh.wikisource.org/wiki/欽定協紀辨方書_(四庫全書本)/卷03",
+   "revid": "787338",
+   "sha256": "fa0bfedc49e5acfb27d69775aba7303b62caa5294a174fa26e0151ce2364c861",
+   "trichDaDung": [
+    {
+     "dong": 141,
+     "trich": "神樞經曰太歲人君之象率領諸神統正方位斡運時序總成歲功"
+    },
+    {
+     "dong": 141,
+     "trich": "營造宫闕開拓封疆不可向之"
+    },
+    {
+     "dong": 142,
+     "trich": "太歲為百神之統俗謂之年中天子"
+    },
+    {
+     "dong": 142,
+     "trich": "太歲君象其方固上吉之方而非下民之所敢用"
+    },
+    {
+     "dong": 154,
+     "trich": "廣聖厯曰歲破者太歲所衝之辰也"
+    },
+    {
+     "dong": 154,
+     "trich": "明時總要曰歲破者子年在午順行十二辰是也"
+    },
+    {
+     "dong": 142,
+     "trich": "抵太歲名曰歲下負太歲名曰歲破"
+    },
+    {
+     "dong": 406,
+     "trich": "李鼎祚曰寅午戌歲在亥亥夘未歲在申申子辰歲在巳巳酉丑歲在寅是也"
+    },
+    {
+     "dong": 419,
+     "trich": "神樞經曰災煞者五行隂氣之位也常居劫煞前一辰主災病疾厄之事所理之方不可抵向營造犯之者當有疾患○曹震圭曰災煞者三合五行胎神也洞源經曰劫煞起於絶災煞起於尅假令申子辰年合水局水絶於已故劫煞在巳胎於午又水與午火相尅故災煞在午也巳酉丑年合金局金絶於寅故劫煞在寅胎於夘又金與夘木相尅故災煞在夘也餘倣此"
+    },
+    {
+     "dong": 429,
+     "trich": "李鼎祚曰寅午戌煞在丑巳酉丑煞在辰申子辰煞在未亥夘未煞在戌"
+    },
+    {
+     "dong": 429,
+     "trich": "如申子辰合水局水旺於北方南方其衝也故三煞在南方巳午未餘倣此"
+    },
+    {
+     "dong": 406,
+     "trich": "寅午戌歲在亥"
+    },
+    {
+     "dong": 429,
+     "trich": "寅午戌煞在丑"
+    },
+    {
+     "dong": 406,
+     "trich": "申子辰歲在巳"
+    },
+    {
+     "dong": 429,
+     "trich": "申子辰煞在未"
+    },
+    {
+     "dong": 406,
+     "trich": "巳酉丑歲在寅"
+    },
+    {
+     "dong": 429,
+     "trich": "巳酉丑煞在辰"
+    },
+    {
+     "dong": 406,
+     "trich": "亥夘未歲在申"
+    },
+    {
+     "dong": 429,
+     "trich": "亥夘未煞在戌"
+    },
+    {
+     "dong": 406,
+     "trich": "神樞經曰劫煞者歲之隂氣也"
+    },
+    {
+     "dong": 406,
+     "trich": "李鼎祚曰寅午戌歲在亥亥夘未歲在申申子辰歲在巳巳酉丑歲在寅是也"
+    },
+    {
+     "dong": 419,
+     "trich": "神樞經曰災煞者五行隂氣之位也"
+    },
+    {
+     "dong": 419,
+     "trich": "常居劫煞前一辰"
+    },
+    {
+     "dong": 419,
+     "trich": "申子辰年合水局水絶於已故劫煞在巳胎於午又水與午火相尅故災煞在午也"
+    },
+    {
+     "dong": 419,
+     "trich": "巳酉丑年合金局金絶於寅故劫煞在寅胎於夘又金與夘木相尅故災煞在夘也"
+    },
+    {
+     "dong": 429,
+     "trich": "李鼎祚曰寅午戌煞在丑巳酉丑煞在辰申子辰煞在未亥夘未煞在戌"
+    },
+    {
+     "dong": 429,
+     "trich": "如申子辰合水局水旺於北方南方其衝也故三煞在南方巳午未餘倣此"
+    },
+    {
+     "dong": 451,
+     "trich": "黎幹曰寅午戌歲伏兵在壬大禍在癸亥夘未歲伏兵在庚大禍在辛申子辰歲伏兵在丙大禍在丁巳酉丑歲伏兵在甲大禍在乙是也"
+    },
+    {
+     "dong": 451,
+     "trich": "如申子辰年三煞在巳午未伏兵大禍則在丙丁是也"
+    },
+    {
+     "dong": 451,
+     "trich": "寅午戌歲伏兵在壬大禍在癸"
+    },
+    {
+     "dong": 451,
+     "trich": "申子辰歲伏兵在丙大禍在丁"
+    },
+    {
+     "dong": 451,
+     "trich": "巳酉丑歲伏兵在甲大禍在乙"
+    },
+    {
+     "dong": 451,
+     "trich": "亥夘未歲伏兵在庚大禍在辛"
+    },
+    {
+     "dong": 451,
+     "trich": "厯例曰伏兵大禍者歲之五兵也"
+    },
+    {
+     "dong": 76,
+     "trich": "廣聖厯曰甲德在甲乙德在庚丙德在丙丁德在壬戊德在戊己德在甲庚德在庚辛德在丙壬德在壬癸德在戊"
+    },
+    {
+     "dong": 91,
+     "trich": "甲年在己乙年在乙丙年在辛丁年在丁戊年在癸巳年在己庚年在乙辛年在辛壬年在丁癸年在癸"
+    }
+   ]
+  },
+  "xietiJuan09": {
+   "ten": "《欽定協紀辨方書》 卷09 — 立成 年神方位 (ràng buộc trật tự)",
+   "file": "raw/phong-thuy-co-thu/zh.wikisource.org/quyen-09.wiki.txt",
+   "url": "https://zh.wikisource.org/wiki/欽定協紀辨方書_(四庫全書本)/卷09",
+   "revid": "787349",
+   "sha256": "8c201e4007e2467dc8792c3cf25915fe25d0cc4ae4367e7cfabf7ec9f01529ec",
+   "trichDaDung": [
+    {
+     "dong": 8,
+     "trich": "立成"
+    },
+    {
+     "dong": 16,
+     "trich": "年神從嵗干起者"
+    },
+    {
+     "dong": 36,
+     "trich": "年神隨歲支順行者"
+    }
+   ],
+   "ghiChu": "ánh xạ chuẩn theo trật tự 12 chi — bảng 24 sơn trong raw để trống (không cắt được), dòng cắt = tiêu đề 年神…"
+  },
+  "xietiJuan34": {
+   "ten": "《欽定協紀辨方書》 卷34 — 太歳可坐不可向三煞可向不可坐",
+   "file": "raw/phong-thuy-co-thu/zh.wikisource.org/quyen-34.wiki.txt",
+   "url": "https://zh.wikisource.org/wiki/欽定協紀辨方書_(四庫全書本)/卷34",
+   "revid": "787382",
+   "sha256": "6c977fb3c81d5b7e1fe6e23580e1e472ee2784692a38c9f843a31debb976c050",
+   "trichDaDung": [
+    {
+     "dong": 59,
+     "trich": "太歳可坐不可向三煞可向不可坐"
+    },
+    {
+     "dong": 59,
+     "trich": "太歳可坐不可向三煞可向不可坐"
+    }
+   ]
+  },
+  "yuxiaji": {
+   "ten": "《玉匣記》 民俗吉凶日篇 — 喜神/福神/財神方位歌 (dòng 2599–2627)",
+   "file": "raw/phong-thuy-co-thu/zh.wikisource.org/yu-xia-ji.wiki.txt",
+   "url": "https://zh.wikisource.org/wiki/玉匣記",
+   "revid": "14252043",
+   "sha256": "0c169076ecde741303acbdf4c3e44783572339ff50ce2f24828e30119ae5a3c1",
+   "trichDaDung": [
+    {
+     "dong": 2599,
+     "trich": "喜神方位歌"
+    },
+    {
+     "dong": 2617,
+     "trich": "福神方位歌"
+    },
+    {
+     "dong": 2622,
+     "trich": "財神方位歌"
+    },
+    {
+     "dong": 2604,
+     "trich": "甲己在艮乙庚乾， 丙辛坤位喜神安，"
+    },
+    {
+     "dong": 2608,
+     "trich": "丁壬只在離宮坐， 戊癸遊來在巽間。"
+    },
+    {
+     "dong": 2604,
+     "trich": "甲己在艮"
+    },
+    {
+     "dong": 2604,
+     "trich": "乙庚乾"
+    },
+    {
+     "dong": 2604,
+     "trich": "丙辛坤"
+    },
+    {
+     "dong": 2608,
+     "trich": "丁壬只在離宮坐"
+    },
+    {
+     "dong": 2608,
+     "trich": "戊癸遊來在巽間"
+    },
+    {
+     "dong": 2618,
+     "trich": "甲乙東南是福神，丙丁正東是堪宜，"
+    },
+    {
+     "dong": 2620,
+     "trich": "戊北己南庚辛坤，壬在乾方癸在西。"
+    },
+    {
+     "dong": 2618,
+     "trich": "甲乙東南是福神"
+    },
+    {
+     "dong": 2618,
+     "trich": "丙丁正東是堪宜"
+    },
+    {
+     "dong": 2620,
+     "trich": "戊北"
+    },
+    {
+     "dong": 2620,
+     "trich": "己南"
+    },
+    {
+     "dong": 2620,
+     "trich": "庚辛坤"
+    },
+    {
+     "dong": 2620,
+     "trich": "壬在乾方"
+    },
+    {
+     "dong": 2620,
+     "trich": "癸在西"
+    },
+    {
+     "dong": 2623,
+     "trich": "甲乙東北是財神，丙丁向在西南尋，"
+    },
+    {
+     "dong": 2625,
+     "trich": "戊己正北坐方位，庚辛正東去安身，"
+    },
+    {
+     "dong": 2627,
+     "trich": "壬癸原來正南坐，便是財神方位真。"
+    },
+    {
+     "dong": 2623,
+     "trich": "甲乙東北是財神"
+    },
+    {
+     "dong": 2623,
+     "trich": "丙丁向在西南尋"
+    },
+    {
+     "dong": 2625,
+     "trich": "戊己正北坐方位"
+    },
+    {
+     "dong": 2625,
+     "trich": "庚辛正東去安身"
+    },
+    {
+     "dong": 2627,
+     "trich": "壬癸原來正南坐"
+    }
+   ]
+  },
+  "cuuTinhWiki": {
+   "ten": "九宮飛星圖 — Lạc thư + 三元起例 (nguồn hiện đại 1 cho quy tắc năm)",
+   "file": "raw/phong-thuy-vn/zh.wikipedia.org/cuu-tinh.wiki.txt",
+   "url": "https://zh.wikipedia.org/wiki/九宮飛星圖",
+   "revid": "94009983",
+   "sha256": "86fa15b5e7e0c529b6de05250736db436ebabbc416d627deb7aeb3b5e111bbfa",
+   "trichDaDung": [
+    {
+     "dong": 23,
+     "trich": "如一水，二土，三木，四木，五土，六金，七金，八土，九火"
+    },
+    {
+     "dong": 5,
+     "trich": "九宮者，二四為肩，六八為足，左三右七，戴九履一，五居中央"
+    },
+    {
+     "dong": 5,
+     "trich": "九宮飛星是依九宮數序所飛移，又稱順飛"
+    },
+    {
+     "dong": 5,
+     "trich": "按上元甲子中宮起一白，中元甲子起四綠，下元甲子起七赤，三元一百八十年而一周，葢一百八十者以宮數九與花甲六十俱可以度盡也"
+    },
+    {
+     "dong": 24,
+     "trich": "依座向或流年按九宮順序填入"
+    }
+   ]
+  },
+  "cuuTinh163": {
+   "file": "raw/phong-thuy-vn/www.163.com/cuu-tinh-pai-fa.html",
+   "url": "https://www.163.com/dy/article/EAA8FJNR05486IN8.html",
+   "sha256": "2cf6a618c2bd87568fe2b1f390a18a498dda2886935179fe77adeb88a3a7cad0",
+   "ten": "流年紫白星起例 (nguồn hiện đại 2 — đối chéo quy tắc năm; chữ 入中 nằm ở đây)",
+   "trichDaDung": [
+    {
+     "dong": 642,
+     "trich": "年上吉星论甲子，逐年星逆中宫取，上中下作三元汇，一上四中七下使。"
+    },
+    {
+     "dong": 642,
+     "trich": "上元从坎宫起甲子，中元从巽宫起甲子，下元从兑宫起甲子"
+    },
+    {
+     "dong": 642,
+     "trich": "六十甲子的顺序依宫逆行找出该年的紫白星，然后把该星入中顺行排山掌就可以找出八卦方位的紫白星"
+    },
+    {
+     "dong": 642,
+     "trich": "下元从兑宫起甲子，即是甲子年为7、乙丑年为6、丙寅年为5、丁卯年为4、戊辰年3……癸未年为6、甲申年为5。"
+    },
+    {
+     "dong": 642,
+     "trich": "顺逆飞排列顺序，按洛书由中一乾一兑一良一离一坎一坤一震一中排列。"
+    }
+   ]
+  },
+  "menhQue": {
+   "file": "raw/phong-thuy-vn/www.fushantang.com/menh-que-tra-qua-nam.html.big5.txt",
+   "url": "http://www.fushantang.com/menh-que-tra-qua-nam.html",
+   "sha256": "7775ea3f6635f4a2d0446e522cd444f13f933c9bace95a64967eda965434ed93",
+   "ten": "命卦速查表 — công thức + bảng 1924–2013 (dòng bảng 199–1049)",
+   "ghiChu": "nguon hien dai (Big5): tên tệp .big5.txt nhưng nội dung THỰC RA là UTF-8 — script tự dò mã (đọc thẳng utf-8), không decode Big5; NBSP ( ) trong câu công thức giữ nguyên trong trích.",
+   "trichDaDung": [
+    {
+     "dong": 132,
+     "trich": "男命：（100 - 出生年）÷9 求餘數；"
+    },
+    {
+     "dong": 134,
+     "trich": "女命：（出生年 - 4）    ÷9 求餘數。"
+    },
+    {
+     "dong": 140,
+     "trich": "男子： （100 - 54）÷9 餘數為1，1屬坎，故該年出生的男子屬坎東四命；"
+    },
+    {
+     "dong": 142,
+     "trich": "五黃無卦，男命寄坤西四命。"
+    },
+    {
+     "dong": 144,
+     "trich": "女子： （  54 -   4）÷5 餘數為5，5屬艮，故該年出生的女子屬艮西四命。"
+    },
+    {
+     "dong": 146,
+     "trich": "五黃無卦，女命寄艮西四命。"
+    },
+    {
+     "dong": 148,
+     "trich": "1、3、4、9 　 屬東四命。"
+    },
+    {
+     "dong": 150,
+     "trich": "2、5、6、7、8屬西四命。"
+    }
+   ]
+  },
+  "menhQueCheo": {
+   "file": "raw/phong-thuy-vn/www.yixiansheng.com/cong-thuc-men-que.html",
+   "url": "https://www.yixiansheng.com/article/5280.html",
+   "sha256": "0001d528a4a68dcc301c3155d8cd2a0f4b04acba721c36bf2c1b5698c3934e57",
+   "ten": "nguồn chéo 2 東四命/西四命 (giản thể 东四命/西四命)",
+   "trichDaDung": [
+    {
+     "dong": 415,
+     "trich": "八宅风水分为“东四命”和“西四命”，对应的男女看出生年，从而算出你的八宅卦命，这是有固定公式的，具体公式计算方法如下："
+    },
+    {
+     "dong": 427,
+     "trich": "查自己是东四命还是西四命的方法"
+    }
+   ]
+  }
+ },
+ "huong12Chi": {
+  "Tý": "子(正北)",
+  "Sửu": "丑(北偏東)",
+  "Dần": "寅(東偏北)",
+  "Mão": "卯(正東)",
+  "Thìn": "辰(東南偏東)",
+  "Tị": "巳(南偏東)",
+  "Ngọ": "午(正南)",
+  "Mùi": "未(南偏西)",
+  "Thân": "申(西偏南)",
+  "Dậu": "酉(正西)",
+  "Tuất": "戌(西偏北)",
+  "Hợi": "亥(北偏西)"
+ },
+ "huongTheoNam": {
+  "thaiTue": {
+   "moTa": "Thái Tuế (太歲) — thần của năm, đóng tại cung CHI của năm (âm lịch); là 百神之統 (「年中天子」), kỵ HƯỚNG (不可向) mà chỉ có thể ngồi (可坐 — 卷34: 太歳可坐不可向).",
+   "cau": [
+    {
+     "file": "quyen-03.wiki.txt",
+     "dong": 141,
+     "trich": "神樞經曰太歲人君之象率領諸神統正方位斡運時序總成歲功"
+    },
+    {
+     "file": "quyen-03.wiki.txt",
+     "dong": 141,
+     "trich": "營造宫闕開拓封疆不可向之"
+    },
+    {
+     "file": "quyen-03.wiki.txt",
+     "dong": 142,
+     "trich": "太歲為百神之統俗謂之年中天子"
+    },
+    {
+     "file": "quyen-03.wiki.txt",
+     "dong": 142,
+     "trich": "太歲君象其方固上吉之方而非下民之所敢用"
+    },
+    {
+     "file": "quyen-34.wiki.txt",
+     "dong": 59,
+     "trich": "太歳可坐不可向三煞可向不可坐"
+    }
+   ],
+   "quyTac": "chi năm xem"
+  },
+  "tuoiPha": {
+   "moTa": "Tuế Phá (歲破) — chi ĐỐI DIỆN chi Thái Tuế trên vòng 12 chi (đại xung); kỵ興造移徙嫁娶逺行, riêng 戰伐向之吉 (向歲破 = 坐太歲).",
+   "cau": [
+    {
+     "file": "quyen-03.wiki.txt",
+     "dong": 154,
+     "trich": "廣聖厯曰歲破者太歲所衝之辰也"
+    },
+    {
+     "file": "quyen-03.wiki.txt",
+     "dong": 154,
+     "trich": "明時總要曰歲破者子年在午順行十二辰是也"
+    },
+    {
+     "file": "quyen-03.wiki.txt",
+     "dong": 142,
+     "trich": "抵太歲名曰歲下負太歲名曰歲破"
+    }
+   ],
+   "quyTac": "chi đối diện chi Thái Tuế"
+  },
+  "tamSat": {
+   "moTa": "三煞 = 劫煞 + 災煞 + 歲煞 — 3 chi liên tiếp của nhóm tam hợp NGƯỢC chi năm; hướng này kỵ nhất, 不可向也不可坐 (ngược với 太歳可坐不可向 — 卷34/59).",
+   "bang": {
+    "寅午戌": {
+     "dong": "dương",
+     "nguHanh": "Hỏa",
+     "vi": {
+      "kietSat": "亥",
+      "taiSat": "子",
+      "tueSat": "丑",
+      "huong": "Bắc(亥子丑)"
+     },
+     "nguonHuong": "hướng Bắc (亥子丑 tự vậy — đối diện nhóm Hỏa)"
+    },
+    "申子辰": {
+     "dong": "dương",
+     "nguHanh": "Thủy",
+     "vi": {
+      "kietSat": "巳",
+      "taiSat": "午",
+      "tueSat": "未",
+      "huong": "Nam(巳午未)"
+     },
+     "nguonHuong": "考原 (dòng 429): 故三煞在南方巳午未"
+    },
+    "巳酉丑": {
+     "dong": "âm",
+     "nguHanh": "Kim",
+     "vi": {
+      "kietSat": "寅",
+      "taiSat": "卯",
+      "tueSat": "辰",
+      "huong": "Đông(寅卯辰)"
+     },
+     "nguonHuong": "suy theo phép 考原 (餘倣此) — đối diện nhóm Kim"
+    },
+    "亥卯未": {
+     "dong": "âm",
+     "nguHanh": "Mộc",
+     "vi": {
+      "kietSat": "申",
+      "taiSat": "酉",
+      "tueSat": "戌",
+      "huong": "Tây(申酉戌)"
+     },
+     "nguonHuong": "suy theo phép 考原 (餘倣此) — đối diện nhóm Mộc"
+    }
+   },
+   "cau": [
+    {
+     "file": "quyen-03.wiki.txt",
+     "dong": 406,
+     "trich": "神樞經曰劫煞者歲之隂氣也"
+    },
+    {
+     "file": "quyen-03.wiki.txt",
+     "dong": 406,
+     "trich": "李鼎祚曰寅午戌歲在亥亥夘未歲在申申子辰歲在巳巳酉丑歲在寅是也"
+    },
+    {
+     "file": "quyen-03.wiki.txt",
+     "dong": 419,
+     "trich": "神樞經曰災煞者五行隂氣之位也"
+    },
+    {
+     "file": "quyen-03.wiki.txt",
+     "dong": 419,
+     "trich": "常居劫煞前一辰"
+    },
+    {
+     "file": "quyen-03.wiki.txt",
+     "dong": 419,
+     "trich": "申子辰年合水局水絶於已故劫煞在巳胎於午又水與午火相尅故災煞在午也"
+    },
+    {
+     "file": "quyen-03.wiki.txt",
+     "dong": 419,
+     "trich": "巳酉丑年合金局金絶於寅故劫煞在寅胎於夘又金與夘木相尅故災煞在夘也"
+    },
+    {
+     "file": "quyen-03.wiki.txt",
+     "dong": 429,
+     "trich": "李鼎祚曰寅午戌煞在丑巳酉丑煞在辰申子辰煞在未亥夘未煞在戌"
+    },
+    {
+     "file": "quyen-03.wiki.txt",
+     "dong": 429,
+     "trich": "如申子辰合水局水旺於北方南方其衝也故三煞在南方巳午未餘倣此"
+    },
+    {
+     "file": "quyen-34.wiki.txt",
+     "dong": 59,
+     "trich": "太歳可坐不可向三煞可向不可坐"
+    }
+   ],
+   "ghiChu": "hướng = phía ĐỐI DIỆN nhóm chi (考原 dòng 429: 申子辰 hợp thủy cục, thủy vượng Bắc → tam sát Nam 巳午未 — câu nguồn dứt 餘倣此 nên 3 nhóm còn lại suy cùng phép, ghi rõ ở nguonHuong từng nhóm); nguồn chép 夘 (biến thể của 卯) và 已 (biến thể của 巳 ở câu 水絶於已) — giữ nguyên văn trích."
+  },
+  "phuBinhDaiHoa": {
+   "moTa": "伏兵 (can DƯƠNG của ngũ hành nhóm xung với chi năm) + 大禍 (can ÂM) — 夾處於三煞之間 (考原 dòng 451).",
+   "bang": {
+    "寅午戌": {
+     "phuBinh": "壬",
+     "daiHoa": "癸"
+    },
+    "申子辰": {
+     "phuBinh": "丙",
+     "daiHoa": "丁"
+    },
+    "巳酉丑": {
+     "phuBinh": "甲",
+     "daiHoa": "乙"
+    },
+    "亥卯未": {
+     "phuBinh": "庚",
+     "daiHoa": "辛"
+    }
+   },
+   "cau": [
+    {
+     "file": "quyen-03.wiki.txt",
+     "dong": 451,
+     "trich": "厯例曰伏兵大禍者歲之五兵也"
+    },
+    {
+     "file": "quyen-03.wiki.txt",
+     "dong": 451,
+     "trich": "黎幹曰寅午戌歲伏兵在壬大禍在癸亥夘未歲伏兵在庚大禍在辛申子辰歲伏兵在丙大禍在丁巳酉丑歲伏兵在甲大禍在乙是也"
+    },
+    {
+     "file": "quyen-03.wiki.txt",
+     "dong": 451,
+     "trich": "如申子辰年三煞在巳午未伏兵大禍則在丙丁是也"
+    }
+   ]
+  },
+  "tucDuc": {
+   "moTa": "歲德 — đức thần của năm theo can; 五陽干當位自得 (can dương tự tại), 五隂干取其合 (can âm lấy can hợp).",
+   "bang": {
+    "甲": "甲",
+    "乙": "庚",
+    "丙": "丙",
+    "丁": "壬",
+    "戊": "戊",
+    "己": "甲",
+    "庚": "庚",
+    "辛": "丙",
+    "壬": "壬",
+    "癸": "戊"
+   },
+   "cau": [
+    {
+     "file": "quyen-03.wiki.txt",
+     "dong": 76,
+     "trich": "廣聖厯曰甲德在甲乙德在庚丙德在丙丁德在壬戊德在戊己德在甲庚德在庚辛德在丙壬德在壬癸德在戊"
+    }
+   ],
+   "quyTac": "can năm xem"
+  },
+  "tucDucHop": {
+   "moTa": "歲德合 — can hợp (五合) của 歲德; nguồn chép 歲德屬陽歲德合屬隂.",
+   "bang": {
+    "甲": "己",
+    "乙": "乙",
+    "丙": "辛",
+    "丁": "丁",
+    "戊": "癸",
+    "己": "己",
+    "庚": "乙",
+    "辛": "辛",
+    "壬": "丁",
+    "癸": "癸"
+   },
+   "cau": [
+    {
+     "file": "quyen-03.wiki.txt",
+     "dong": 91,
+     "trich": "甲年在己乙年在乙丙年在辛丁年在丁戊年在癸巳年在己庚年在乙辛年在辛壬年在丁癸年在癸"
+    }
+   ],
+   "quyTac": "can năm xem",
+   "ghiChu": "nguồn chép 「巳年在己」 là LỖI CHỮ của trang (phải là 己年在己 — khớp bảng đối chiếu hợp đồng: 己→己); giữ nguyên văn trích."
+  }
+ },
+ "thanTheoCan": {
+  "taiThan": {
+   "moTa": "財神方位 theo can NĂM",
+   "bang": {
+    "甲": "東北(Đông Bắc)",
+    "乙": "東北(Đông Bắc)",
+    "丙": "西南(Tây Nam)",
+    "丁": "西南(Tây Nam)",
+    "戊": "正北(Bắc)",
+    "己": "正北(Bắc)",
+    "庚": "正東(Đông)",
+    "辛": "正東(Đông)",
+    "壬": "正南(Nam)",
+    "癸": "正南(Nam)"
+   },
+   "cau": [
+    {
+     "file": "yu-xia-ji.wiki.txt",
+     "dong": 2623,
+     "trich": "甲乙東北是財神，丙丁向在西南尋，"
+    },
+    {
+     "file": "yu-xia-ji.wiki.txt",
+     "dong": 2625,
+     "trich": "戊己正北坐方位，庚辛正東去安身，"
+    },
+    {
+     "file": "yu-xia-ji.wiki.txt",
+     "dong": 2627,
+     "trich": "壬癸原來正南坐，便是財神方位真。"
+    }
+   ],
+   "bienThe": "玉匣記 mục chọn NGÀY (can ngày); áp cho can NĂM theo lệ thông thư hiện đại — ghi rõ"
+  },
+  "hyThan": {
+   "moTa": "喜神方位 theo can NĂM",
+   "bang": {
+    "甲": "艮(Đông Bắc)",
+    "己": "艮(Đông Bắc)",
+    "乙": "乾(Tây Bắc)",
+    "庚": "乾(Tây Bắc)",
+    "丙": "坤(Tây Nam)",
+    "辛": "坤(Tây Nam)",
+    "丁": "離(Nam)",
+    "壬": "離(Nam)",
+    "戊": "巽(Đông Nam)",
+    "癸": "巽(Đông Nam)"
+   },
+   "cau": [
+    {
+     "file": "yu-xia-ji.wiki.txt",
+     "dong": 2604,
+     "trich": "甲己在艮乙庚乾， 丙辛坤位喜神安，"
+    },
+    {
+     "file": "yu-xia-ji.wiki.txt",
+     "dong": 2608,
+     "trich": "丁壬只在離宮坐， 戊癸遊來在巽間。"
+    }
+   ]
+  },
+  "phucThan": {
+   "moTa": "福神方位 theo can NĂM",
+   "bang": {
+    "甲": "東南(Đông Nam)",
+    "乙": "東南(Đông Nam)",
+    "丙": "正東(Đông)",
+    "丁": "正東(Đông)",
+    "戊": "北(Bắc)",
+    "己": "南(Nam)",
+    "庚": "坤(Tây Nam)",
+    "辛": "坤(Tây Nam)",
+    "壬": "乾(Tây Bắc)",
+    "癸": "西(Tây)"
+   },
+   "cau": [
+    {
+     "file": "yu-xia-ji.wiki.txt",
+     "dong": 2618,
+     "trich": "甲乙東南是福神，丙丁正東是堪宜，"
+    },
+    {
+     "file": "yu-xia-ji.wiki.txt",
+     "dong": 2620,
+     "trich": "戊北己南庚辛坤，壬在乾方癸在西。"
+    }
+   ]
+  }
+ },
+ "cuuTinhNam": {
+  "sao": {
+   "1": {
+    "ten": "Nhất Bạch",
+    "tenHan": "一白",
+    "tenSao": "貪狼",
+    "nguHanh": "Thủy",
+    "cau": [
+     {
+      "file": "quyen-02.wiki.txt",
+      "dong": 209,
+      "trich": "貪狼為一白屬水"
+     }
+    ]
+   },
+   "2": {
+    "ten": "Nhị Hắc",
+    "tenHan": "二黑",
+    "tenSao": "巨門",
+    "nguHanh": "Thổ",
+    "cau": [
+     {
+      "file": "quyen-02.wiki.txt",
+      "dong": 209,
+      "trich": "巨門為二黑屬土"
+     }
+    ]
+   },
+   "3": {
+    "ten": "Tam Bích",
+    "tenHan": "三碧",
+    "tenSao": "禄存",
+    "nguHanh": "Mộc",
+    "cau": [
+     {
+      "file": "quyen-02.wiki.txt",
+      "dong": 209,
+      "trich": "禄存為三碧文曲為四緑屬木"
+     }
+    ],
+    "ghiChu": "屬木 chỉ viết một lần cho 3碧/4綠"
+   },
+   "4": {
+    "ten": "Tứ Lục",
+    "tenHan": "四緑",
+    "tenSao": "文曲",
+    "nguHanh": "Mộc",
+    "cau": [
+     {
+      "file": "quyen-02.wiki.txt",
+      "dong": 209,
+      "trich": "文曲為四緑屬木"
+     }
+    ]
+   },
+   "5": {
+    "ten": "Ngũ Hoàng",
+    "tenHan": "五黄",
+    "tenSao": "廉貞",
+    "nguHanh": "Thổ",
+    "cau": [
+     {
+      "file": "quyen-02.wiki.txt",
+      "dong": 209,
+      "trich": "廉貞為五黄屬土"
+     }
+    ]
+   },
+   "6": {
+    "ten": "Lục Bạch",
+    "tenHan": "六白",
+    "tenSao": "武曲",
+    "nguHanh": "Kim",
+    "cau": [
+     {
+      "file": "quyen-02.wiki.txt",
+      "dong": 209,
+      "trich": "武曲為六白破軍為七赤屬金"
+     }
+    ],
+    "ghiChu": "屬金 chỉ viết một lần cho 6白/7赤"
+   },
+   "7": {
+    "ten": "Thất Xích",
+    "tenHan": "七赤",
+    "tenSao": "破軍",
+    "nguHanh": "Kim",
+    "cau": [
+     {
+      "file": "quyen-02.wiki.txt",
+      "dong": 209,
+      "trich": "破軍為七赤屬金"
+     }
+    ]
+   },
+   "8": {
+    "ten": "Bát Bạch",
+    "tenHan": "八白",
+    "tenSao": "左輔",
+    "nguHanh": "Thổ",
+    "cau": [
+     {
+      "file": "quyen-02.wiki.txt",
+      "dong": 209,
+      "trich": "左輔為八白屬土"
+     }
+    ]
+   },
+   "9": {
+    "ten": "Cửu Tử",
+    "tenHan": "九紫",
+    "tenSao": "右弼",
+    "nguHanh": "Hỏa",
+    "cau": [
+     {
+      "file": "quyen-02.wiki.txt",
+      "dong": 209,
+      "trich": "右弼為九紫屬火"
+     }
+    ]
+   }
+  },
+  "quyTacNam": {
+   "cau": [
+    {
+     "file": "cuu-tinh.wiki.txt",
+     "dong": 5,
+     "trich": "按上元甲子中宮起一白，中元甲子起四綠，下元甲子起七赤，三元一百八十年而一周，葢一百八十者以宮數九與花甲六十俱可以度盡也"
+    },
+    {
+     "file": "cuu-tinh.wiki.txt",
+     "dong": 5,
+     "trich": "九宮飛星是依九宮數序所飛移，又稱順飛"
+    },
+    {
+     "file": "cuu-tinh.wiki.txt",
+     "dong": 24,
+     "trich": "依座向或流年按九宮順序填入"
+    },
+    {
+     "file": "cuu-tinh-pai-fa.html",
+     "dong": 642,
+     "trich": "年上吉星论甲子，逐年星逆中宫取，上中下作三元汇，一上四中七下使。"
+    },
+    {
+     "file": "cuu-tinh-pai-fa.html",
+     "dong": 642,
+     "trich": "六十甲子的顺序依宫逆行找出该年的紫白星，然后把该星入中顺行排山掌就可以找出八卦方位的紫白星"
+    },
+    {
+     "file": "cuu-tinh-pai-fa.html",
+     "dong": 642,
+     "trich": "顺逆飞排列顺序，按洛书由中一乾一兑一良一离一坎一坤一震一中排列。"
+    }
+   ],
+   "ngonNgu": "Giáp Tý năm Nhất Bạch nhập trung, mỗi năm sau lùi 1 sao (乙丑 Cửu Tử, 丙寅 Bát Bạch…); nhập trung rồi 順飛 theo Lạc thư (中→乾→兌→艮→離→坎→坤→震→巽)",
+   "methodFlag": "METHOD-HEURISTIC",
+   "ghiChu": "協紀辨方書 không có quy tắc nhập trung năm; quy tắc từ 2 nguồn hiện đại (zh.wikipedia + 163.com) đối chéo khớp nhau. Lưu ý cắt máy: file wiki KHÔNG có chữ 入中 (grep toàn file) — câu 星曆考原 chép 「按上元甲子中宮起一白，中元甲子起四綠，下元甲子起七赤」 (= nhập trung theo nguyên) và chữ 入中 nằm ở câu 163.com; hai câu đối chéo khớp (163.com: 下元 甲子年为7 = 七赤, 乙丑年为6 = 六白…). Đường bay Lạc thư: câu 163.com chép 「中一乾一兑一良一离一坎一坤一震一中」 — 良 là lỗi chữ của 艮 và bước 9 (巽) nguồn chép lặp 中; trật tự khớp trật tự số Lạc thư 5→6→7→8→9→1→2→3→4 (wiki dòng 5: 依九宮數序所飛移) nên loBay ghi theo đó."
+  },
+  "loBay": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "menhQue": {
+  "methodFlag": "METHOD-HEURISTIC",
+  "congThuc": {
+   "nam": "(100 − 2 số cuối năm âm lịch) ÷ 9 lấy dư",
+   "nu": "(2 số cuối năm âm lịch − 4) ÷ 9 lấy dư",
+   "du5": "nam寄坤 nữ寄艮",
+   "du0": "dư 0 tính là 9 (vd. 1928 nam: (100−28)÷9 dư 0 → 9 = 離 — khớp bảng)",
+   "cau": [
+    {
+     "file": "menh-que-tra-qua-nam.html.big5.txt",
+     "dong": 132,
+     "trich": "男命：（100 - 出生年）÷9 求餘數；"
+    },
+    {
+     "file": "menh-que-tra-qua-nam.html.big5.txt",
+     "dong": 134,
+     "trich": "女命：（出生年 - 4）    ÷9 求餘數。"
+    },
+    {
+     "file": "menh-que-tra-qua-nam.html.big5.txt",
+     "dong": 140,
+     "trich": "男子： （100 - 54）÷9 餘數為1，1屬坎，故該年出生的男子屬坎東四命；"
+    },
+    {
+     "file": "menh-que-tra-qua-nam.html.big5.txt",
+     "dong": 142,
+     "trich": "五黃無卦，男命寄坤西四命。"
+    },
+    {
+     "file": "menh-que-tra-qua-nam.html.big5.txt",
+     "dong": 146,
+     "trich": "五黃無卦，女命寄艮西四命。"
+    }
+   ],
+   "loiChu": {
+    "cau": {
+     "file": "menh-que-tra-qua-nam.html.big5.txt",
+     "dong": 144,
+     "trich": "女子： （  54 -   4）÷5 餘數為5，5屬艮，故該年出生的女子屬艮西四命。"
+    },
+    "ghiChu": "mẫu câu ví dụ trong nguồn ghi (54-4)÷5 là LỖI CHỮ của trang — công thức khai trên cùng (dòng 134) ghi ÷9"
+   }
+  },
+  "dongTuMenh": [
+   1,
+   3,
+   4,
+   9
+  ],
+  "tayTuMenh": [
+   2,
+   5,
+   6,
+   7,
+   8
+  ],
+  "cauDongTay": [
+   {
+    "file": "menh-que-tra-qua-nam.html.big5.txt",
+    "dong": 148,
+    "trich": "1、3、4、9 　 屬東四命。"
+   },
+   {
+    "file": "menh-que-tra-qua-nam.html.big5.txt",
+    "dong": 150,
+    "trich": "2、5、6、7、8屬西四命。"
+   }
+  ],
+  "bang1924_2013": {
+   "1924": {
+    "hoaGia": "甲子",
+    "nam": "巽",
+    "nu": "坤"
+   },
+   "1954": {
+    "hoaGia": "甲午",
+    "nam": "坎",
+    "nu": "艮"
+   },
+   "1984": {
+    "hoaGia": "甲子",
+    "nam": "兌",
+    "nu": "艮"
+   },
+   "1925": {
+    "hoaGia": "乙丑",
+    "nam": "震",
+    "nu": "震"
+   },
+   "1955": {
+    "hoaGia": "乙未",
+    "nam": "離",
+    "nu": "乾"
+   },
+   "1985": {
+    "hoaGia": "乙丑",
+    "nam": "乾",
+    "nu": "離"
+   },
+   "1926": {
+    "hoaGia": "丙寅",
+    "nam": "坤",
+    "nu": "巽"
+   },
+   "1956": {
+    "hoaGia": "丙申",
+    "nam": "艮",
+    "nu": "兌"
+   },
+   "1986": {
+    "hoaGia": "丙寅",
+    "nam": "坤",
+    "nu": "坎"
+   },
+   "1927": {
+    "hoaGia": "丁卯",
+    "nam": "坎",
+    "nu": "艮"
+   },
+   "1957": {
+    "hoaGia": "丁酉",
+    "nam": "兌",
+    "nu": "艮"
+   },
+   "1987": {
+    "hoaGia": "丁卯",
+    "nam": "巽",
+    "nu": "坤"
+   },
+   "1928": {
+    "hoaGia": "戊辰",
+    "nam": "離",
+    "nu": "乾"
+   },
+   "1958": {
+    "hoaGia": "戊戌",
+    "nam": "乾",
+    "nu": "離"
+   },
+   "1988": {
+    "hoaGia": "戊辰",
+    "nam": "震",
+    "nu": "震"
+   },
+   "1929": {
+    "hoaGia": "已巳",
+    "nam": "艮",
+    "nu": "兌"
+   },
+   "1959": {
+    "hoaGia": "已亥",
+    "nam": "坤",
+    "nu": "坎"
+   },
+   "1989": {
+    "hoaGia": "已巳",
+    "nam": "坤",
+    "nu": "巽"
+   },
+   "1930": {
+    "hoaGia": "庚午",
+    "nam": "兌",
+    "nu": "艮"
+   },
+   "1960": {
+    "hoaGia": "庚子",
+    "nam": "巽",
+    "nu": "坤"
+   },
+   "1990": {
+    "hoaGia": "庚午",
+    "nam": "坎",
+    "nu": "艮"
+   },
+   "1931": {
+    "hoaGia": "辛未",
+    "nam": "乾",
+    "nu": "離"
+   },
+   "1961": {
+    "hoaGia": "辛醜",
+    "nam": "震",
+    "nu": "震"
+   },
+   "1991": {
+    "hoaGia": "辛未",
+    "nam": "離",
+    "nu": "乾"
+   },
+   "1932": {
+    "hoaGia": "壬申",
+    "nam": "坤",
+    "nu": "坎"
+   },
+   "1962": {
+    "hoaGia": "壬寅",
+    "nam": "坤",
+    "nu": "巽"
+   },
+   "1992": {
+    "hoaGia": "壬申",
+    "nam": "艮",
+    "nu": "兌"
+   },
+   "1933": {
+    "hoaGia": "癸酉",
+    "nam": "巽",
+    "nu": "坤"
+   },
+   "1963": {
+    "hoaGia": "癸卯",
+    "nam": "坎",
+    "nu": "艮"
+   },
+   "1993": {
+    "hoaGia": "癸酉",
+    "nam": "兌",
+    "nu": "艮"
+   },
+   "1934": {
+    "hoaGia": "甲戌",
+    "nam": "震",
+    "nu": "震"
+   },
+   "1964": {
+    "hoaGia": "甲辰",
+    "nam": "離",
+    "nu": "乾"
+   },
+   "1994": {
+    "hoaGia": "甲戌",
+    "nam": "乾",
+    "nu": "離"
+   },
+   "1935": {
+    "hoaGia": "乙亥",
+    "nam": "坤",
+    "nu": "巽"
+   },
+   "1965": {
+    "hoaGia": "乙巳",
+    "nam": "艮",
+    "nu": "兌"
+   },
+   "1995": {
+    "hoaGia": "乙亥",
+    "nam": "坤",
+    "nu": "坎"
+   },
+   "1936": {
+    "hoaGia": "丙子",
+    "nam": "坎",
+    "nu": "艮"
+   },
+   "1966": {
+    "hoaGia": "丙午",
+    "nam": "兌",
+    "nu": "艮"
+   },
+   "1996": {
+    "hoaGia": "丙子",
+    "nam": "巽",
+    "nu": "坤"
+   },
+   "1937": {
+    "hoaGia": "丁醜",
+    "nam": "離",
+    "nu": "乾"
+   },
+   "1967": {
+    "hoaGia": "丁未",
+    "nam": "乾",
+    "nu": "離"
+   },
+   "1997": {
+    "hoaGia": "丁醜",
+    "nam": "震",
+    "nu": "震"
+   },
+   "1938": {
+    "hoaGia": "戊寅",
+    "nam": "艮",
+    "nu": "兌"
+   },
+   "1968": {
+    "hoaGia": "戊申",
+    "nam": "坤",
+    "nu": "坎"
+   },
+   "1998": {
+    "hoaGia": "戊寅",
+    "nam": "坤",
+    "nu": "巽"
+   },
+   "1939": {
+    "hoaGia": "已卯",
+    "nam": "兌",
+    "nu": "艮"
+   },
+   "1969": {
+    "hoaGia": "已酉",
+    "nam": "巽",
+    "nu": "坤"
+   },
+   "1999": {
+    "hoaGia": "已卯",
+    "nam": "坎",
+    "nu": "艮"
+   },
+   "1940": {
+    "hoaGia": "庚辰",
+    "nam": "乾",
+    "nu": "離"
+   },
+   "1970": {
+    "hoaGia": "庚戌",
+    "nam": "震",
+    "nu": "震"
+   },
+   "2000": {
+    "hoaGia": "庚辰",
+    "nam": "離",
+    "nu": "乾"
+   },
+   "1941": {
+    "hoaGia": "辛巳",
+    "nam": "坤",
+    "nu": "坎"
+   },
+   "1971": {
+    "hoaGia": "辛亥",
+    "nam": "坤",
+    "nu": "巽"
+   },
+   "2001": {
+    "hoaGia": "辛巳",
+    "nam": "艮",
+    "nu": "兌"
+   },
+   "1942": {
+    "hoaGia": "壬午",
+    "nam": "巽",
+    "nu": "坤"
+   },
+   "1972": {
+    "hoaGia": "壬子",
+    "nam": "坎",
+    "nu": "艮"
+   },
+   "2002": {
+    "hoaGia": "壬午",
+    "nam": "兌",
+    "nu": "艮"
+   },
+   "1943": {
+    "hoaGia": "癸未",
+    "nam": "震",
+    "nu": "震"
+   },
+   "1973": {
+    "hoaGia": "癸醜",
+    "nam": "離",
+    "nu": "乾"
+   },
+   "2003": {
+    "hoaGia": "癸未",
+    "nam": "乾",
+    "nu": "離"
+   },
+   "1944": {
+    "hoaGia": "甲申",
+    "nam": "坤",
+    "nu": "巽"
+   },
+   "1974": {
+    "hoaGia": "甲寅",
+    "nam": "艮",
+    "nu": "兌"
+   },
+   "2004": {
+    "hoaGia": "甲申",
+    "nam": "坤",
+    "nu": "坎"
+   },
+   "1945": {
+    "hoaGia": "乙酉",
+    "nam": "坎",
+    "nu": "艮"
+   },
+   "1975": {
+    "hoaGia": "乙卯",
+    "nam": "兌",
+    "nu": "艮"
+   },
+   "2005": {
+    "hoaGia": "乙酉",
+    "nam": "巽",
+    "nu": "坤"
+   },
+   "1946": {
+    "hoaGia": "丙戌",
+    "nam": "離",
+    "nu": "乾"
+   },
+   "1976": {
+    "hoaGia": "丙辰",
+    "nam": "乾",
+    "nu": "離"
+   },
+   "2006": {
+    "hoaGia": "丙戌",
+    "nam": "震",
+    "nu": "震"
+   },
+   "1947": {
+    "hoaGia": "丁亥",
+    "nam": "艮",
+    "nu": "兌"
+   },
+   "1977": {
+    "hoaGia": "丁巳",
+    "nam": "坤",
+    "nu": "坎"
+   },
+   "2007": {
+    "hoaGia": "丁亥",
+    "nam": "坤",
+    "nu": "巽"
+   },
+   "1948": {
+    "hoaGia": "戊子",
+    "nam": "兌",
+    "nu": "艮"
+   },
+   "1978": {
+    "hoaGia": "戊午",
+    "nam": "巽",
+    "nu": "坤"
+   },
+   "2008": {
+    "hoaGia": "戊子",
+    "nam": "坎",
+    "nu": "艮"
+   },
+   "1949": {
+    "hoaGia": "已醜",
+    "nam": "乾",
+    "nu": "離"
+   },
+   "1979": {
+    "hoaGia": "已未",
+    "nam": "震",
+    "nu": "震"
+   },
+   "2009": {
+    "hoaGia": "己醜",
+    "nam": "離",
+    "nu": "乾"
+   },
+   "1950": {
+    "hoaGia": "庚寅",
+    "nam": "坤",
+    "nu": "坎"
+   },
+   "1980": {
+    "hoaGia": "庚申",
+    "nam": "坤",
+    "nu": "巽"
+   },
+   "2010": {
+    "hoaGia": "庚寅",
+    "nam": "艮",
+    "nu": "兌"
+   },
+   "1951": {
+    "hoaGia": "辛卯",
+    "nam": "巽",
+    "nu": "坤"
+   },
+   "1981": {
+    "hoaGia": "辛酉",
+    "nam": "坎",
+    "nu": "艮"
+   },
+   "2011": {
+    "hoaGia": "辛卯",
+    "nam": "兌",
+    "nu": "艮"
+   },
+   "1952": {
+    "hoaGia": "壬辰",
+    "nam": "震",
+    "nu": "震"
+   },
+   "1982": {
+    "hoaGia": "壬戌",
+    "nam": "離",
+    "nu": "乾"
+   },
+   "2012": {
+    "hoaGia": "壬辰",
+    "nam": "乾",
+    "nu": "離"
+   },
+   "1953": {
+    "hoaGia": "癸巳",
+    "nam": "坤",
+    "nu": "巽"
+   },
+   "1983": {
+    "hoaGia": "癸亥",
+    "nam": "艮",
+    "nu": "兌"
+   },
+   "2013": {
+    "hoaGia": "癸巳",
+    "nam": "坤",
+    "nu": "坎"
+   }
+  },
+  "ghiChu": "vd. mẫu câu trong nguồn ghi (54-4)÷5 là LỖI CHỮ của trang (công thức khai trên cùng ghi ÷9) — ghi biến thể; bảng nguồn viết 已 thay 己 (1929/1939/1949/1959/1969/1979/1989/1999) và 醜 thay 丑 trong hoaGia — giữ nguyên văn cắt, engine chuẩn hoá (已→己, 醜→丑) khi tra; 1–9 ứng 卦: 1坎 2坤 3震 4巽 6乾 7兌 8艮 9離.",
+  "bienThe": "ranh giới năm: bảng theo năm HOA GIÁP (âm lịch); engine áp theo năm âm lịch của lá số",
+  "canhBao": {
+   "ghiChu": "2000–2013 (14 năm cuối bảng) các ô LỆCH công thức của chính nguồn: mỗi ô trùng đúng công thức của một năm trước đó (trường `khopCongThucCua`, ví dụ hàng 2000–2008 lặp hàng 1991–1999) — cắt NGUYÊN theo bảng như hợp đồng, kèm giá trị suy theo công thức (`congThucTra`) để engine chọn",
+   "nam": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013
+   ],
+   "khopCongThucCua": {
+    "2000": 1991,
+    "2001": 1992,
+    "2002": 1993,
+    "2003": 1994,
+    "2004": 1995,
+    "2005": 1996,
+    "2006": 1997,
+    "2007": 1998,
+    "2008": 2000,
+    "2009": 2001,
+    "2010": 2002,
+    "2011": 2003,
+    "2012": 2004,
+    "2013": 2005
+   },
+   "congThucTra": {
+    "2000": {
+     "nam": "坎",
+     "nu": "艮"
+    },
+    "2001": {
+     "nam": "離",
+     "nu": "乾"
+    },
+    "2002": {
+     "nam": "艮",
+     "nu": "兌"
+    },
+    "2003": {
+     "nam": "兌",
+     "nu": "艮"
+    },
+    "2004": {
+     "nam": "乾",
+     "nu": "離"
+    },
+    "2005": {
+     "nam": "坤",
+     "nu": "坎"
+    },
+    "2006": {
+     "nam": "巽",
+     "nu": "坤"
+    },
+    "2007": {
+     "nam": "震",
+     "nu": "震"
+    },
+    "2008": {
+     "nam": "坤",
+     "nu": "巽"
+    },
+    "2009": {
+     "nam": "坎",
+     "nu": "艮"
+    },
+    "2010": {
+     "nam": "離",
+     "nu": "乾"
+    },
+    "2011": {
+     "nam": "艮",
+     "nu": "兌"
+    },
+    "2012": {
+     "nam": "兌",
+     "nu": "艮"
+    },
+    "2013": {
+     "nam": "乾",
+     "nu": "離"
+    }
+   }
+  }
+ }
+}

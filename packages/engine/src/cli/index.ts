@@ -1,9 +1,10 @@
 import type { ChartInput, Chart } from '../engine';
 import {
-  buildChart, buildBaoCaoNam, buildLuanGiaiVanNam, buildLuanGiaiTuVi, buildLaSoTuVi, luuNienTuVi, luuNhatLuuThoi, thangLuuCuaNgay, CAC_KIEU_LUU_THANG, CHE_DO_THANG_NHUAN, DAU_QUAN, LUU_NHAT_LUU_THOI, THU_TU_12_CUNG,
-  buildLaSoPhiTinh,
+  buildChart, buildBaoCaoNam, buildLuanGiaiVanNam, buildLuanGiaiTuVi, buildLaSoTuVi, luuNienTuVi, luanLuuThangTuVi, luuNhatLuuThoi, thangLuuCuaNgay, CAC_KIEU_LUU_THANG, CHE_DO_THANG_NHUAN, DAU_QUAN, LUU_NHAT_LUU_THOI, THU_TU_12_CUNG,
+  buildLaSoPhiTinh, buildLuanVanThang, phongThuyNamCaNhan,
   type CheDoThangNhuan, type KieuLuuThang, type LaSoTuVi, type LuuNienTuViKetQua, type LaSoPhiTinh,
   type LuanGiaiVanNam, type DoanVanNam, type LuanGiaiTuVi, type DoanTuVi, type SaoOLuanGiai, type ThamKhaoSaoTuVi,
+  type VanThangKetQua, type PhongThuyNamKetQua, type ThangLuan,
 } from '../engine';
 import {
   queTheoSo,
@@ -46,6 +47,10 @@ interface Args {
   vanNam: boolean;
   /** --van-nam-nam <năm>: chỉ in chi tiết (toàn bộ đoạn luanGiai) của năm đó (cùng --van-nam) */
   vanNamNam?: number;
+  /** --van-thang <năm>: luận vận tháng của năm đó — 12 tháng theo 12 tiết, trụ tháng ngũ hổ độn (cùng lá Tử Bình như --van-nam) */
+  vanThang?: number;
+  /** --phong-thuy <năm>: hướng năm (Thái Tuế/Tuế Phá/Tam Sát/Cửu Tinh…) — có input nên luôn kèm mệnh quẻ cá nhân */
+  phongThuy?: number;
   /** --luan-giai: in thêm "LUẬN GIẢI TỬ VI (《紫微斗數全書》)" sau lá số Tử Vi (thiếu --tu-vi thì tự bật) */
   luanGiai: boolean;
   /** --luan-giai-nam <năm>: lưu niên trong phần luận giải Tử Vi (cùng --luan-giai) */
@@ -65,6 +70,8 @@ function usage(): string {
             --tu-vi (lá số Tử Vi Đẩu Số: đủ sao, tứ hóa, đại hạn, lưu đại hạn) [--thang-nhuan theo-so-thang|nua-thang|thang-sau] [--triet-lo] [--phi-tinh (in thêm lá số 十八飛星 — Thập Bát Phi Tinh, data/tu-vi/thap-bat-phi-tinh.json)] [--luu-nien <năm> [--luu-thang dau-quan|tieu-han-nguoc|tieu-han-thuan|tieu-han] [--luu-ngay <ngày/tháng âm> [--luu-gio <giờ>] [--luu-nhuan]]
             --luan-giai (in thêm "LUẬN GIẢI TỬ VI (《紫微斗數全書》)": đối chiếu tên sao, Mệnh, 12 cung, đại hạn, lưu niên — ngầm bật --tu-vi) [--luan-giai-nam <năm> (1900-2100: luận lưu niên năm đó; thiếu → năm hiện tại)]
             --van-nam (in thêm "Luận đại vận & lưu niên": nhãn quan hệ vận/năm ↔ tứ trụ gốc, đoạn luanGiai có nguồn, bảng 10 năm) [--van-nam-nam <năm> (chỉ in chi tiết đoạn luanGiai của năm đó)]
+            --van-thang <năm> (1900-2100: luận vận tháng của năm đó — 12 tháng theo 12 tiết Lập Xuân → Tiểu Hàn, can tháng ngũ hổ độn, mỗi tháng các đoạn quy tắc có nguồn)
+            --phong-thuy <năm> (1900-2100: hướng năm — Thái Tuế, Tuế Phá, Tam Sát, 伏兵/大禍, 歲德/歲德合, Tài/Hỷ/Phúc thần, Cửu Tinh năm + mệnh quẻ cá nhân theo người nhập)
   Ghi chú: --leap dùng cho tháng nhuận khi nhập lịch âm.`;
 }
 
@@ -96,6 +103,14 @@ function parseArgs(argv: string[]): Args {
       const v = Number(argv[++i]);
       if (!Number.isInteger(v) || v < 1900 || v > 2100) throw new Error(`--van-nam-nam cần năm (1900-2100)\n${usage()}`);
       args.vanNamNam = v;
+    } else if (a === '--van-thang') {
+      const v = Number(argv[++i]);
+      if (!Number.isInteger(v) || v < 1900 || v > 2100) throw new Error(`--van-thang cần năm (1900-2100)\n${usage()}`);
+      args.vanThang = v;
+    } else if (a === '--phong-thuy') {
+      const v = Number(argv[++i]);
+      if (!Number.isInteger(v) || v < 1900 || v > 2100) throw new Error(`--phong-thuy cần năm (1900-2100)\n${usage()}`);
+      args.phongThuy = v;
     } else if (a === '--luan-giai') {
       args.luanGiai = true;
     } else if (a === '--luan-giai-nam') {
@@ -507,7 +522,7 @@ const NHOM_SAO: Array<{ nhom: LaSoTuVi['cung12'][number]['saoTatCa'][number]['nh
 ];
 
 /** Lá số Tử Vi: 12 cung với mọi nhóm sao, 4 vòng 12 cung, đại hạn; kèm lưu niên nếu có */
-function formatTuVi(lsv: LaSoTuVi, ln?: LuuNienTuViKetQua, luuNgay?: { ngay: number; thang: number; nhuan?: boolean; thangHieuDung?: number; gio?: number; chiLuuThang: string }): string {
+function formatTuVi(lsv: LaSoTuVi, ln?: LuuNienTuViKetQua, luuNgay?: { ngay: number; thang: number; nhuan?: boolean; thangHieuDung?: number; gio?: number; chiLuuThang: string }, thangLuan?: ThangLuan[]): string {
   const L: string[] = [];
   L.push('═══════════════ LÁ SỐ TỬ VI ĐẤU SỐ ═══════════════');
   L.push(`Ngày dương: ${lsv.input.ngayDuong}  | Ngày âm: ${lsv.input.ngayAm}  | Giới tính: ${lsv.input.gender} (${lsv.amDuong})`);
@@ -542,6 +557,17 @@ function formatTuVi(lsv: LaSoTuVi, ln?: LuuNienTuViKetQua, luuNgay?: { ngay: num
     L.push(`  Lưu tứ hóa  : ${Object.entries(ln.luuTuHoa).map(([sao, loai]) => `Hóa ${loai} = ${sao}`).join(' · ')} (theo can năm lưu niên, cùng bảng tứ hóa của lá số)`);
     L.push(`  Đấu quân    : ${ln.dauQuan ? `tháng Giêng tại [${ln.dauQuan.tenCung}] ${ln.dauQuan.chi} — ${DAU_QUAN.kieu[ln.dauQuan.kieu]}` : 'không tính được (cách dựa trên tiểu hạn nhưng năm xem trước năm sinh)'} — ${DAU_QUAN.luuThang}`);
     L.push(`  Lưu tháng   : ${ln.luuThang.map((t) => `tháng ${t.thang} [${t.tenCung}] ${t.chi}`).join(' · ')}`);
+    // đợt 10 — luận lưu tháng: 1 dòng/tháng (chi tiết đầy đủ trong JSON luuNien.luuThangLuan)
+    if (thangLuan?.length) {
+      L.push('  Luận lưu tháng:');
+      for (const t of thangLuan) {
+        L.push(
+          `    Tháng ${t.thang}: ${t.chi} @ ${t.cungGoc} — ` +
+            `${t.saoChinh.map((s) => `${s.ten}${s.doSang ? ` (${s.doSang})` : ''}`).join(', ') || 'vô chính tinh'} — ` +
+            `${t.hoaThang.map((h) => `Hóa ${h.loai} = ${h.tenSao}`).join(', ') || '—'}`
+        );
+      }
+    }
     if (luuNgay) {
       const g = luuNgay.gio;
       const kq = luuNhatLuuThoi(luuNgay.chiLuuThang, luuNgay.ngay, g === undefined ? 0 : Math.floor((g + 1) / 2) % 12); // thiếu giờ → iGio 0, chỉ dùng lưu ngày
@@ -572,6 +598,55 @@ function formatPhiTinh(pt: LaSoPhiTinh): string {
   return L.join('\n');
 }
 
+/** Năm âm lịch (Hoa Giáp) của người sinh — đọc từ ngày âm "d/m/yyyy" mà engine ghi trong chart
+ *  (Chart không có trường năm âm riêng; năm âm cần chính xác cho mệnh quẻ vì ranh giới Hoa Giáp khác năm dương) */
+function namAmSinhCuaChart(chart: Chart): number {
+  const nam = /\/(\d{4})/.exec(chart.input.ngayAm)?.[1];
+  if (!nam) throw new Error(`Không đọc được năm âm lịch từ ngày âm "${chart.input.ngayAm}"`);
+  return Number(nam);
+}
+
+/** Đợt 10 — luận vận tháng của một năm: 12 khối theo 12 tiết, mỗi đoạn một dòng [tone] + bản luật + nguồn */
+function formatVanThang(vt: VanThangKetQua): string {
+  const L: string[] = [`═════ Luận vận tháng của năm ${vt.nam} (${vt.namCanChi}) ═════`];
+  for (const t of vt.thang) {
+    L.push('');
+    L.push(`Tháng ${t.thang} (${t.canChi}) · từ ${t.tuNgay} (${t.tenTietDau}) đến ${t.denNgay}`);
+    for (const d of t.doan) {
+      L.push(`  [${d.tone}] ${d.chuDe}`);
+      L.push(`    ${d.vanBan}`);
+      L.push(`    (${d.ruleId} · ${d.loai} · coThu: ${d.coThu.join(', ') || '—'})`);
+    }
+  }
+  L.push('');
+  L.push(`Ghi chú: ${vt.ghiChuTietKhi}`);
+  return L.join('\n');
+}
+
+/** Đợt 10 — hướng năm: Thái Tuế/Tuế Phá/Tam Sát + 伏兵大禍, 歲德/歲德合, Tài/Hỷ/Phúc thần, Cửu Tinh 9 cung; kèm cá nhân nếu có */
+function formatPhongThuy(pt: PhongThuyNamKetQua): string {
+  const L: string[] = [`Hướng năm ${pt.nam} (${pt.canChiNam})`];
+  L.push(`  Thái Tuế: ${pt.thaiTue.chi} — hướng ${pt.thaiTue.huong}`);
+  L.push(`  Tuế Phá : ${pt.tuoiPha.chi} — hướng ${pt.tuoiPha.huong}`);
+  L.push(`  Tam Sát : ${pt.tamSat.nhomChi.join(', ')} — hướng ${pt.tamSat.huong} (Kiết Sát ${pt.tamSat.kietSat} · Tai Sát ${pt.tamSat.taiSat} · Tuế Sát ${pt.tamSat.tueSat})`);
+  L.push(`  Phục Binh (伏兵) ${pt.phuBinhDaiHoa.phuBinh} · Đại Hòa (大禍) ${pt.phuBinhDaiHoa.daiHoa}`);
+  L.push(`  Tuế Đức (歲德) ${pt.tucDuc} · Tuế Đức Hợp (歲德合) ${pt.tucDucHop}`);
+  L.push(`  Tài Thần ${pt.thanHuong.taiThan} · Hỷ Thần ${pt.thanHuong.hyThan} · Phúc Thần ${pt.thanHuong.phucThan}`);
+  L.push(`Cửu Tinh năm: sao trung cung ${pt.cuuTinh.saoTrungCung} (${pt.cuuTinh.ten} ${pt.cuuTinh.tenSao}, ${pt.cuuTinh.nguHanh})`);
+  for (const o of pt.cuuTinh.bang9) L.push(`  ${o.cung}: ${o.sao} ${o.ten} (${o.nguHanh})`);
+  if (pt.caNhan) {
+    L.push('Cá nhân:');
+    L.push(`  Chi năm sinh ${pt.caNhan.chiNamSinh} — ${pt.caNhan.quanHeThaiTue}`);
+    const q = pt.caNhan.menhQue;
+    if (q) {
+      L.push(`  Mệnh quẻ: ${q.que} (${q.tenQueHan}) — ${q.dongTuMenh ? 'Đông tứ mệnh' : 'Tây tứ mệnh'}`);
+      L.push(`  Hướng tốt: ${q.huongTot.join(', ')} · Hướng xấu: ${q.huongXau.join(', ')}`);
+      if (q.canhBao) L.push(`  ⚠ ${q.canhBao}`);
+    }
+  }
+  return L.join('\n');
+}
+
 function main(): void {
   const args = parseArgs(process.argv.slice(2));
   if (args.que) {
@@ -598,6 +673,17 @@ function main(): void {
   if (args.tuVi) {
     const lsv = buildLaSoTuVi(input, { thangNhuan: args.thangNhuan, trietLoKongVong: args.trietLo });
     const ln = args.luuNien ? luuNienTuVi(lsv, args.luuNien, { luuThang: args.luuThang }) : undefined;
+    // đợt 10 — luận lưu tháng của năm xem (cùng cách tính lưu tháng --luu-thang): JSON luuNien.luuThangLuan + khối văn bản ngắn;
+    // năm xem trước năm sinh không đủ 12 lưu tháng → bỏ khóa (đúng hành vi cũ của --luu-nien)
+    const thangLuan = (() => {
+      if (!args.luuNien) return undefined;
+      try {
+        return luanLuuThangTuVi(lsv, args.luuNien, { luuThang: args.luuThang });
+      } catch {
+        return undefined;
+      }
+    })();
+    const luuNienKq = ln ? { ...ln, ...(thangLuan ? { luuThangLuan: thangLuan } : {}) } : undefined;
     const thangHieuDung = args.luuNgay ? thangLuuCuaNgay(args.luuNien ?? 0, args.luuNgay.thang, args.luuNgay.ngay, args.luuNgay.nhuan === true) : undefined;
     const thangXem = thangHieuDung ? ln?.luuThang[thangHieuDung - 1] : undefined;
     if (args.luuNgay && !thangXem) throw new Error(`Không tính được lưu tháng ${args.luuNgay.thang} của năm ${args.luuNien} (năm xem trước năm sinh nên chưa có tiểu hạn)\n`);
@@ -616,10 +702,10 @@ function main(): void {
     const pt = args.phiTinh ? buildLaSoPhiTinh(lsv) : undefined;
     if (args.json) {
       // --luan-giai: { laSo, luanGiaiTuVi }; khi dùng thêm cờ cũ (--luu-nien/--luu-ngay) thì in kèm kết quả đó
-      if (lg) console.log(JSON.stringify({ laSo: lsv, luanGiaiTuVi: lg, ...(ln ? { luuNien: ln } : {}), ...(luuNgay ? { luuNgay: { ...luuNgay, ...luuNgayKq } } : {}), ...(pt ? { phiTinh: pt } : {}) }, null, 2));
-      else console.log(JSON.stringify({ laSo: lsv, luuNien: ln, luuNgay: luuNgay && { ...luuNgay, ...luuNgayKq }, ...(pt ? { phiTinh: pt } : {}) }, null, 2));
+      if (lg) console.log(JSON.stringify({ laSo: lsv, luanGiaiTuVi: lg, ...(luuNienKq ? { luuNien: luuNienKq } : {}), ...(luuNgay ? { luuNgay: { ...luuNgay, ...luuNgayKq } } : {}), ...(pt ? { phiTinh: pt } : {}) }, null, 2));
+      else console.log(JSON.stringify({ laSo: lsv, luuNien: luuNienKq, luuNgay: luuNgay && { ...luuNgay, ...luuNgayKq }, ...(pt ? { phiTinh: pt } : {}) }, null, 2));
     } else {
-      console.log(formatTuVi(lsv, ln, luuNgay));
+      console.log(formatTuVi(lsv, ln, luuNgay, thangLuan));
       if (lg) console.log(formatLuanGiaiTuVi(lg));
       if (pt) console.log(formatPhiTinh(pt));
     }
@@ -634,6 +720,20 @@ function main(): void {
       console.log(formatText(chart, args.luan));
       console.log(formatVanNam(vanNam, args.vanNamNam));
     }
+    return;
+  }
+  // đợt 10 — luận vận tháng của năm xem: 12 tháng theo 12 tiết trên cùng lá Tử Bình (như --van-nam)
+  if (args.vanThang) {
+    const vanThang = buildLuanVanThang(chart, args.vanThang);
+    if (args.json) console.log(JSON.stringify({ chart, vanThang }, null, 2));
+    else console.log(formatVanThang(vanThang));
+    return;
+  }
+  // đợt 10 — hướng phong thủy năm (năm HOA GIÁP/âm lịch): bản chung + bản cá nhân (mệnh quẻ theo người nhập, CLI luôn có input)
+  if (args.phongThuy) {
+    const phongThuy = phongThuyNamCaNhan(args.phongThuy, namAmSinhCuaChart(chart), input.gender === 'nam');
+    if (args.json) console.log(JSON.stringify({ chart, phongThuy }, null, 2));
+    else console.log(formatPhongThuy(phongThuy));
     return;
   }
   if (args.baocao) {

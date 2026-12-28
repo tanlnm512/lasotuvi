@@ -33,4 +33,4 @@ python3 -I packages/engine/scripts/ra-soat-nguon.py | tail -4     # LỖI 0
 npx vitest run --root packages/engine                            # tất cả pass (≈ 80 giây)
 ```
 
-Đọc dòng kết quả in ra (`cmd | tail` làm mất exit code). Chốt 28/12/2026 (sau đợt 9): 1165 test / 32 file.
+Đọc dòng kết quả in ra (`cmd | tail` làm mất exit code). Chốt 28/12/2026 (sau đợt 10): 1204 test / 35 file.

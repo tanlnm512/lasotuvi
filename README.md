@@ -9,7 +9,7 @@ tu-binh/
 │       ├── src/       #   mã nguồn engine + CLI
 │       ├── data/       #   rules/ (bảng quy tắc Tử Bình, thần sát, Mệnh cung, Thai tức/Thân cung), tu-vi/ (bảng an Tử Vi),
 │       │               #   kinh-dich/ (64 quẻ + hào từ + Thập Dực) — mọi file JSON có trường "source"
-│       ├── tests/     #   1165 test (32 file) + vectors.json (16 fixtures kiểm chứng độc lập) + fixtures/luan-giai-dot7/ (12 đáp án oracle đợt 7–8) + fixtures/luan-giai-dot8-dao/ (12 đáp án oracle đợt 8B)
+│       ├── tests/     #   1204 test (35 file) + vectors.json (16 fixtures kiểm chứng độc lập) + fixtures/luan-giai-dot7/ (12 đáp án oracle đợt 7–8) + fixtures/luan-giai-dot8-dao/ (12 đáp án oracle đợt 8B)
 │       └── scripts/   #   verify-vectors.ts (suy diễn độc lập JDN + Độn), lay-thap-duc.ts (lấy/đối chiếu
                         #   chữ Hán Kinh Dịch từ Wikisource), sinh-than-sat.py (sinh than-sat.json từ cổ thư + nguồn Việt),
                         #   bo-sung-tu-vi-dot2.py / bo-sung-tu-vi-dot3.py (nạp nguồn có đối chiếu cho data Tử Vi),

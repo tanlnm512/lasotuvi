@@ -1,13 +1,15 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import type { ReactElement } from 'react';
 import { VAN_NAM_LUAN } from '@tu-binh/engine';
 import type {
+  ChartInput,
   DoanVanNam,
   LuanGiaiNam,
   LuanGiaiVan,
   LuanGiaiVanNam,
   NhanQuanHe,
 } from '@tu-binh/engine';
+import { layVanThang, type VanThangKetQua } from '../api';
 
 /** Một mục cổ thư của van-nam-luan.json — tra theo id trong DoanVanNam.coThu */
 interface MucCoThu {
@@ -19,6 +21,92 @@ interface MucCoThu {
 
 // Kho cổ thư dùng chung (khoá → nguyên văn + bản dịch tham khảo); cast để tra bằng id bất kỳ
 const CO_THU = VAN_NAM_LUAN.coThu as unknown as Record<string, MucCoThu | undefined>;
+
+/** Nhãn tone của một đoạn vận tháng — màu tái dùng chip/thẻ của view (cát xanh, hung đỏ, trung xám) */
+const NHAN_TONE: Record<string, string> = { cat: 'cát', hung: 'hung', trung: 'trung' };
+
+/** Khoá cache vận tháng của một (lá số, năm) — mở lại cùng năm không gọi API lần nữa */
+const khoaVanThang = (input: ChartInput, nam: number): string => `${JSON.stringify(input)}|${nam}`;
+const CACHE_VAN_THANG = new Map<string, VanThangKetQua>();
+
+/** Khối "Vận tháng của năm X": mở ra mới gọi API một lần (cache), 12 hàng tháng theo ranh giới TIẾT, mỗi hàng expandable */
+function VanThangNam({ input, nam }: { input: ChartInput; nam: number }): ReactElement | null {
+  const khoa = khoaVanThang(input, nam);
+  const [kq, setKq] = useState<VanThangKetQua | null>(() => CACHE_VAN_THANG.get(khoa) ?? null);
+  const [dangTai, setDangTai] = useState(false);
+  const [loi, setLoi] = useState<string | null>(null);
+
+  useEffect(() => {
+    const daCo = CACHE_VAN_THANG.get(khoa);
+    if (daCo) {
+      setKq(daCo);
+      setLoi(null);
+      return;
+    }
+    let bo = false; // bỏ kết quả của yêu cầu cũ khi khối unmount / đổi năm nhanh
+    setDangTai(true);
+    setLoi(null);
+    layVanThang(input, nam)
+      .then((k) => {
+        CACHE_VAN_THANG.set(khoa, k);
+        if (!bo) setKq(k);
+      })
+      .catch((e) => {
+        if (!bo) setLoi((e as Error).message);
+      })
+      .finally(() => {
+        if (!bo) setDangTai(false);
+      });
+    return () => {
+      bo = true;
+    };
+  }, [input, nam, khoa]);
+
+  if (dangTai) return <p className="muted">Đang lập vận tháng của năm {nam}…</p>;
+  if (loi) return <div className="loi">⚠ {loi}</div>;
+  if (!kq) return null;
+  return (
+    <div className="vn-van-thang">
+      <p className="muted">{kq.ghiChuTietKhi}</p>
+      {kq.thang.map((t) => (
+        <details key={t.thang} className="vn-nguon">
+          <summary>
+            Tháng {t.thang} ({t.canChi}) · {t.tuNgay}→{t.denNgay} ({t.tenTietDau})
+          </summary>
+          {t.doan.length === 0 ? (
+            <p className="muted">Không có đoạn luận cho tháng này.</p>
+          ) : (
+            t.doan.map((d, i) => (
+              <div key={i} className="vn-doan">
+                <h4>{d.chuDe}</h4>
+                <p>{d.vanBan}</p>
+                <span className={`vn-the vn-the--${d.tone}`}>{NHAN_TONE[d.tone] ?? d.tone}</span>{' '}
+                <span className="vn-nguon-lead">
+                  {d.ruleId} · {d.loai === 'heuristic' ? 'diễn giải heuristic' : 'quy tắc cổ thư'}
+                </span>
+              </div>
+            ))
+          )}
+        </details>
+      ))}
+    </div>
+  );
+}
+
+/** Vỏ gập của khối vận tháng — dữ liệu chỉ nạp khi người dùng mở ra (tránh gọi lúc load trang) */
+function KhoiVanThang({ input, nam }: { input: ChartInput; nam: number }): ReactElement {
+  const [mo, setMo] = useState(false);
+  return (
+    <details
+      className="vn-quy-uoc"
+      open={mo}
+      onToggle={(e) => setMo((e.target as HTMLDetailsElement).open)}
+    >
+      <summary>Vận tháng của năm {nam} — 12 tháng theo ranh giới tiết</summary>
+      {mo && <VanThangNam input={input} nam={nam} />}
+    </details>
+  );
+}
 
 /** Nhãn quan hệ tất định — chip màu theo tone; thần sát (ma 'thanSat') thêm dấu ★ */
 function ChipQuanHe({ n }: { n: NhanQuanHe }): ReactElement {
@@ -58,17 +146,19 @@ function DoanVanNam({ d }: { d: DoanVanNam }): ReactElement {
   );
 }
 
-/** Dòng của một năm lưu niên — bấm để mở dòng chi tiết (Thái Tuế, thần sát gặp, đoạn luanGiai) */
+/** Dòng của một năm lưu niên — bấm để mở dòng chi tiết (Thái Tuế, thần sát gặp, đoạn luanGiai, vận tháng) */
 function NamHang({
   nam,
   namHienTai,
   mo,
   onDoi,
+  input,
 }: {
   nam: LuanGiaiNam;
   namHienTai: number;
   mo: boolean;
   onDoi: (nam: number) => void;
+  input: ChartInput;
 }): ReactElement {
   const laHienTai = nam.nam === namHienTai;
   return (
@@ -111,6 +201,7 @@ function NamHang({
             {nam.luanGiai.map((d, i) => (
               <DoanVanNam key={i} d={d} />
             ))}
+            <KhoiVanThang input={input} nam={nam.nam} />
           </td>
         </tr>
       )}
@@ -119,7 +210,7 @@ function NamHang({
 }
 
 /** Một đại vận — header bấm mở/đóng (mặc định đóng, riêng vận chứa năm hiện tại mở sẵn) */
-function VanKhoc({ van, namHienTai }: { van: LuanGiaiVan; namHienTai: number }): ReactElement {
+function VanKhoc({ van, namHienTai, input }: { van: LuanGiaiVan; namHienTai: number; input: ChartInput }): ReactElement {
   const chuaHienTai = namHienTai >= van.startYear && namHienTai <= van.endYear;
   const [mo, setMo] = useState(chuaHienTai);
   const [namMo, setNamMo] = useState<Set<number>>(new Set());
@@ -175,7 +266,7 @@ function VanKhoc({ van, namHienTai }: { van: LuanGiaiVan; namHienTai: number }):
             </thead>
             <tbody>
               {van.cacNam.map((nam) => (
-                <NamHang key={nam.nam} nam={nam} namHienTai={namHienTai} mo={namMo.has(nam.nam)} onDoi={doiNam} />
+                <NamHang key={nam.nam} nam={nam} namHienTai={namHienTai} mo={namMo.has(nam.nam)} onDoi={doiNam} input={input} />
               ))}
             </tbody>
           </table>
@@ -189,10 +280,13 @@ export function VanNamView({
   vanNam,
   loi,
   namHienTai,
+  input,
 }: {
   vanNam: LuanGiaiVanNam | null;
   loi: string | null;
   namHienTai: number;
+  /** Input lá số gốc — dùng cho khối "Vận tháng của năm X" trong chi tiết từng năm */
+  input: ChartInput;
 }): ReactElement | null {
   if (loi) {
     return (
@@ -227,7 +321,7 @@ export function VanNamView({
         </ul>
       </details>
       {vanNam.van.map((v) => (
-        <VanKhoc key={v.chiSo} van={v} namHienTai={namHienTai} />
+        <VanKhoc key={v.chiSo} van={v} namHienTai={namHienTai} input={input} />
       ))}
     </section>
   );

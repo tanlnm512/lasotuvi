@@ -1253,3 +1253,48 @@ h3 {
 .tvl-van-ban {
   white-space: pre-line;
 }
+
+/* Đợt 10 — khối "Vận tháng của năm X" trong chi tiết năm lưu niên (.vn-) */
+.vn-van-thang { margin-top: 10px; }
+.vn-van-thang details { margin: 6px 0; }
+.vn-van-thang details > summary { font-size: 0.86rem; }
+
+/* Đợt 10 — khối "Luận lưu tháng" trên lá số Tử Vi (dùng lại .tvl-muc, không thêm kiểu riêng) */
+
+/* ---- Phong thủy năm — hướng năm (.ptn-) ---- */
+.ptn-mo {
+  border: 1px solid var(--duong-vien);
+  border-radius: 8px;
+  padding: 8px 12px;
+  background: #fffdf8;
+}
+.ptn-mo > summary { cursor: pointer; font-weight: 600; }
+.ptn-bang { margin: 10px 0 14px; }
+.ptn-luoi {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  margin: 0 0 14px;
+}
+.ptn-o {
+  background: var(--giay-dam);
+  border: 1px solid var(--duong-vien);
+  border-radius: 8px;
+  padding: 8px;
+  text-align: center;
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+.ptn-o--trung { border-color: var(--vang); box-shadow: inset 0 0 0 1px var(--vang); }
+.ptn-o-cung { font-weight: 600; color: var(--ink-nhat); font-size: 0.72rem; }
+.ptn-o-hanh { color: var(--ink-nhat); }
+.ptn-ca-nhan { border-top: 1px dashed var(--duong-vien); padding-top: 8px; }
+.ptn-ca-nhan p { margin: 4px 0; font-size: 0.88rem; }
+.ptn-canh-bao {
+  background: #fdf6e3;
+  border: 1px solid #e6d9a8;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 0.86rem;
+  color: #7a6414;
+}

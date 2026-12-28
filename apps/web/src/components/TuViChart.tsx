@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react';
 import type { CheDoThangNhuan, KieuLuuThang, LaSoTuVi, LuuNienTuViKetQua, NhomSao, SaoTatCa, TuyChinhTuVi } from '@tu-binh/engine';
-import { layLuuNienTuVi, type KetQuaLuuNgay, type ThemLuuNgay } from '../api';
+import { layLuuNienTuVi, type KetQuaLuuNgay, type LuuThangLuanMuc, type ThemLuuNgay } from '../api';
 
 /**
  * Lá số Tử Vi bố trí 4×4 kiểu truyền thống: 12 cung quanh rìa,
@@ -28,6 +28,9 @@ const tenSao = (s: SaoTatCa) => (s.hoa ? `${s.ten} (Hóa ${s.hoa})` : s.ten);
 /** Tên sao kèm độ sáng (chỉ sao có trong bảng 庙旺 của cổ thư — 14 chính tinh + Văn Xương/Văn Khúc/Hỏa/Linh/Kình/Đà/Lộc Tồn) */
 const tenSaoSang = (s: SaoTatCa) => (s.doSang ? `${tenSao(s)} · ${s.doSang}` : tenSao(s));
 const tenChu = (c: LaSoTuVi['menhChu']) => `${c.ten}${c.viTri.length ? ` (${c.viTri.join(', ')})` : ''}`;
+/** Chuỗi sao chính tháng lưu (tên + độ sáng khi có) và tứ hóa của tháng lưu — cho khối "Luận lưu tháng" */
+const chuoiSaoChinhThang = (t: LuuThangLuanMuc) => t.saoChinh.map((s) => (s.doSang ? `${s.ten} (${s.doSang})` : s.ten)).join(', ');
+const chuoiHoaThang = (t: LuuThangLuanMuc) => t.hoaThang.map((h) => `${h.tenSao} (Hóa ${h.loai})`).join(', ');
 
 /** Nhãn lựa chọn cách tính lưu tháng (流月) — mã kieu phải trùng KieuLuuThang của engine; mô tả lấy từ kết quả BE */
 const TEN_LUU_THANG: Array<{ kieu: KieuLuuThang; nhan: string }> = [
@@ -56,6 +59,7 @@ export function TuViChart({ lsv, onDoiTuyChinh }: { lsv: LaSoTuVi; onDoiTuyChinh
   const [gioChon, setGioChon] = useState('');
   const [nhuanChon, setNhuanChon] = useState(false); // ngày cần xem thuộc tháng nhuận của năm lưu niên
   const [luuNgay, setLuuNgay] = useState<KetQuaLuuNgay | null>(null);
+  const [luuThangLuan, setLuuThangLuan] = useState<LuuThangLuanMuc[] | null>(null);
   const [dangTai, setDangTai] = useState(false);
   const [loi, setLoi] = useState('');
   const maYeuCau = useRef(0); // bỏ kết quả của yêu cầu cũ khi người dùng đổi số nhanh
@@ -87,10 +91,12 @@ export function TuViChart({ lsv, onDoiTuyChinh }: { lsv: LaSoTuVi; onDoiTuyChinh
       if (ma !== maYeuCau.current) return; // đã có yêu cầu mới hơn
       setLuuNien(kq.luuNien);
       setLuuNgay(kq.luuNgay ?? null);
+      setLuuThangLuan(kq.luuThangLuan ?? null);
     } catch (e) {
       if (ma !== maYeuCau.current) return;
       setLuuNien(null);
       setLuuNgay(null);
+      setLuuThangLuan(null);
       setLoi((e as Error).message);
     } finally {
       if (ma === maYeuCau.current) setDangTai(false);
@@ -221,6 +227,37 @@ export function TuViChart({ lsv, onDoiTuyChinh }: { lsv: LaSoTuVi; onDoiTuyChinh
           ))}
           <span className="tv-giai-thich"> — Chương 39, Phong Nguyên; iztro không có</span>
         </p>
+      )}
+      {luuNien && luuThangLuan && luuThangLuan.length > 0 && (
+        <div className="tvl-muc tv-luu-thang-luan">
+          <div className="tvl-tieu-muc">Luận lưu tháng — năm {luuNien.nam} ({luuNien.namCanChi})</div>
+          {luuThangLuan.map((t) => (
+            <div key={t.thang} className="tvl-dau" title={`Trụ tháng: ${t.canThang} ${t.chi}`}>
+              <span className="tvl-han-so">T{t.thang}</span>
+              <span>
+                · <strong>{t.chi}</strong> @ {t.cungGoc} — {chuoiSaoChinhThang(t) || '—'} —{' '}
+                <span className="tvl-sao">{chuoiHoaThang(t) || '—'}</span>
+              </span>
+            </div>
+          ))}
+          {luuThangLuan.some((t) => (t.thamKhao?.length ?? 0) > 0) && (
+            <details className="vn-nguon">
+              <summary>
+                Tham khảo cổ thư ({luuThangLuan.reduce((s, t) => s + (t.thamKhao?.length ?? 0), 0)} đoạn)
+              </summary>
+              {luuThangLuan.flatMap((t) =>
+                (t.thamKhao ?? []).map((tk, i) => (
+                  <div key={`${t.thang}-${tk.id}-${i}`} className="vn-doan">
+                    <h4>
+                      T{t.thang} · {t.chi} — {tk.chuDe}
+                    </h4>
+                    <p>{tk.vanBan}</p>
+                  </div>
+                )),
+              )}
+            </details>
+          )}
+        </div>
       )}
 
       <div className="tv-grid">
