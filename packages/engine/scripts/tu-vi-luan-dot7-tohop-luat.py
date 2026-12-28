@@ -1,0 +1,419 @@
+#!/usr/bin/env python3
+"""Đợt 8 — BẢNG LUẬT ĐIỀU KIỆN cho 268 câu 论诸星同垣 (卷三) — khung + bộ kiểm phủ (phiên chính GLM-5.4, 28/12/2026).
+
+Mục đích: thay việc "engine không kiểm điều kiện" của đợt 7 bằng một bảng luật do NGƯỜI LẬP (phiên chính đọc từng câu +
+phần chú của sách), còn chương trình chỉ KIỂM và sinh ra dữ liệu cho engine đọc.
+
+Mỗi câu 7 chữ phải được PHÂN TÁCH HẾT từng chữ:
+  · chữ thuộc token sao / can / chi (theo tach_token của tu-vi-luan-dot7-phan-tich.py);
+  · chữ thuộc PHẦN KẾT LUẬN (không phải điều kiện) — liệt kê tường minh trong `kl`;
+  · chữ thuộc TỪ ĐIỀU KIỆN (bảng TU dưới) — mỗi từ buộc luật phải có đúng loại predicate (vd '夹' → phải có `giap`).
+Chữ nào còn sót → AssertionError. Ngoài ra MỌI token sao/can/chi của câu phải được ít nhất một predicate nhắc tới
+(trừ chữ đã gán rõ là lỗi nhận diện của parser qua `bo`). Nhờ vậy không có điều kiện nào của câu bị bỏ qua mà không ai biết.
+
+Bảng luật (do người lập) ở tu-vi-luan-dot7-tohop-bang.py (LUAT). Module này cung cấp:
+  · hàm dựng predicate (T, TT, CHI, CAN, GT, DS, GIAP, DONTHU, K, LOAI, VONG, CHIVI, …) — nhận khoá Hán của câu,
+    đổi sang tên engine qua anhXaSao rồi mới ghi vào data;
+  · kiem_phu(luat, cau) — kiểm phủ từng chữ, từ ↔ predicate, token ↔ predicate;
+  · ap_dung(ds, LUAT) — gán x['phanTich']['luat'] cho mọi câu G.toHop; trả về số đếm.
+Generator bo-sung-tu-vi-luan-dot7.py gọi ap_dung(ds, LUAT) sau phan_tich(ds).
+"""
+import importlib.util
+import json
+import os
+import re
+
+GOC = '/Users/tanle/Projects/tu-binh'
+D = json.load(open(os.path.join(GOC, 'packages', 'engine', 'data', 'tu-vi', 'luan-giai-dot7.json'), encoding='utf-8'))
+
+
+def _nap(name, file_name):
+    spec = importlib.util.spec_from_file_location(name, os.path.join(GOC, 'packages', 'engine', 'scripts', file_name))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+pt = _nap('pt_dot7', 'tu-vi-luan-dot7-phan-tich.py')
+CHI_HAN = list(D['anhXaChi'].values())          # 子…亥
+CAN_HAN = list(D['anhXaCan'].values())          # 甲…癸
+CHI_VI = list(D['anhXaChi'].keys())
+CAN_VI = list(D['anhXaCan'].keys())
+DO_SANG = {'庙': ['Miếu'], '旺': ['Vượng'], '地': ['Đắc'], '得地': ['Đắc'], '利': ['Lợi'], '平': ['Bình'], '陷': ['Hãm', 'Bất'], '落陷': ['Hãm'], '落': ['Hãm'], '弱': ['Hãm', 'Bất']}
+
+# ─── từ điều kiện: cụm chữ → loại predicate BẮT BUỘC có trong luật (None = từ vị trí, không bắt buộc) ───
+# 'trong2' = phải có ≥ 2 nhóm ở cùng cung (hoặc một nhóm "đủ tất cả"); 'cung' = luật phải giới hạn cung; 'nguCanh' = luật phải là luật hạn/lưu
+TU = {
+    '同宫': 'trong2', '同度': 'trong2', '同守': 'trong2', '同临': 'trong2', '同位': 'trong2', '同乡': 'trong2', '同垣': 'trong2', '同': 'trong2',
+    '并': 'trong2', '俱': 'trong2', '双': 'trong2',
+    '会合': 'trong2', '会': 'tup', '相逢': 'tup', '相遇': 'tup', '逢': 'tup', '遇': 'tup', '遭': 'tup', '重逢': 'tup', '迭': 'tup', '凑': 'tup', '合': 'tup',
+    '拱照': 'tup', '拱': 'tup', '照': 'tup', '朝': 'tup', '守照': 'tup', '冲': 'tup', '对': 'tup',
+    '夹拱': 'giap', '夹': 'giap',
+    '居': None, '守': None, '坐': None, '又': None, '星': None, '之': None,
+    '长生': 'vong', '临': None, '于': None, '安': None, '立': None, '在': None, '位': None, '独': None, '单': None, '来': None, '加': None, '兼': None,
+    '无': 'khong', '不': 'khong', '非': 'khong', '莫': 'khong',
+    '庙': 'doSang', '旺': 'doSang', '陷': 'doSang', '入庙': 'doSang', '庙旺': 'doSang', '旺地': 'doSang', '旺宫': 'doSang', '陷宫': 'doSang', '陷地': 'doSang',
+    '女命': 'gioiTinh', '女人': 'gioiTinh', '女': 'gioiTinh', '男': 'gioiTinh',
+    '命': 'cung', '身': 'cung', '迁移': 'cung', '迁': 'cung', '财宅': 'cung', '财帛': 'cung', '财福': 'cung', '财官': 'cung', '官禄': 'cung', '福德': 'cung',
+    '疾厄': 'cung', '妻宫': 'cung', '奴仆': 'cung', '财': 'cung', '官': 'cung', '福': 'cung',
+    '限': 'nguCanh', '岁': 'nguCanh', '流年': 'nguCanh',
+    '吉曜': 'loaiSao', '吉星': 'loaiSao', '凶曜': 'loaiSao', '恶曜': 'loaiSao', '正曜': 'loaiSao', '吉': 'loaiSao',
+}
+CUNG_CUA_TU = {'迁': ['Thiên Di'], '迁移': ['Thiên Di'], '财宅': ['Tài Bạch', 'Điền Trạch'], '财帛': ['Tài Bạch'], '财福': ['Tài Bạch', 'Phúc Đức'], '财官': ['Tài Bạch', 'Quan Lộc'],
+               '官禄': ['Quan Lộc'], '福德': ['Phúc Đức'], '疾厄': ['Tật Ách'], '妻宫': ['Phu Thê'], '奴仆': ['Nô Bộc'], '命': ['Mệnh'], '身': ['Thân'],
+               '财': ['Tài Bạch'], '官': ['Quan Lộc'], '福': ['Phúc Đức']}
+CUNG_GHEP = {
+    'Mệnh': ['Mệnh'], 'Thân': ['Thân'], 'Thân Mệnh': ['Mệnh', 'Thân'], 'Mệnh Tài': ['Mệnh', 'Tài Bạch'], 'Thiên Di': ['Thiên Di'], 'Tài Bạch': ['Tài Bạch'], 'Tài Điền': ['Tài Bạch', 'Điền Trạch'],
+    'Tài Phúc': ['Tài Bạch', 'Phúc Đức'], 'Tài Quan': ['Tài Bạch', 'Quan Lộc'], 'Quan Lộc': ['Quan Lộc'], 'Phúc Đức': ['Phúc Đức'],
+    'Tật Ách': ['Tật Ách'], 'Phu Thê': ['Phu Thê'], 'Nô Bộc': ['Nô Bộc'], 'Điền Trạch': ['Điền Trạch'],
+}
+
+
+def ten_engine(khoa):
+    """Khoá Hán → tên engine. '禄' = Lộc Tồn hoặc Hóa Lộc; '诸杀' = 6 sát; '四杀' = 4 sát; '魁钺' → Khôi/Việt; nhóm viết tắt → các khoá cơ sở."""
+    if isinstance(khoa, (list, tuple)):
+        return [t for k in khoa for t in ten_engine(k)]
+    if khoa == '禄':
+        return ['Lộc Tồn', 'Hóa Lộc']
+    if khoa == '诸杀':
+        return [D['anhXaSao'][k][0] for k in pt.LUC_SAT]
+    if khoa == '四杀':
+        return [D['anhXaSao'][k][0] for k in pt.TU_SAT]
+    if khoa in pt.NHOM:
+        return [t for k in pt.NHOM[khoa] for t in D['anhXaSao'][k]]
+    if khoa in pt.MOT_CHU:
+        return [t for k in pt.MOT_CHU[khoa] for t in D['anhXaSao'][k]]
+    assert khoa in D['anhXaSao'] and D['anhXaSao'][khoa], f'khoá lạ: {khoa}'
+    return list(D['anhXaSao'][khoa])
+
+
+def _ds(khoa):
+    return [k for k in (khoa if isinstance(khoa, (list, tuple)) else [khoa])]
+
+
+def _gop(kq, an=None, chu=False):
+    if an:
+        kq['an'] = an
+    if chu:
+        kq['chu'] = True
+    return kq
+
+
+# ─── hàm dựng predicate (k = loại; oracle Python và bản TS cùng diễn theo `k`) ───
+def T(khoa, vi='trong', tat_ca=False, an=None, chu=False):
+    """Nhóm sao (một trong; tat_ca=True = đủ tất cả) ở: cung đang xét (trong) / tam phương tứ chính (tup) / cung đối (doi)."""
+    ds = [ten_engine(k) for k in _ds(khoa)]
+    kq = {'k': {'trong': 'trong', 'tup': 'tup', 'doi': 'doi'}[vi], 'sao': [t for x in ds for t in x], '_k': _ds(khoa)}
+    if tat_ca:
+        kq['tatCa'] = True
+    return _gop(kq, an, chu)
+
+
+def TT(*khoa, vi='trong', an=None, chu=False):
+    """Các khoá phải CÙNG có mặt (đủ tất cả)."""
+    return T(list(khoa), vi=vi, tat_ca=True, an=an, chu=chu)
+
+
+def TAT_CA(*ds_dk):
+    return {'k': 'tatCa', 'ds': list(ds_dk)}
+
+
+def BAT_KY(*ds_dk):
+    return {'k': 'batKy', 'ds': list(ds_dk)}
+
+
+def K(*ds_dk):
+    """PHỦ ĐỊNH: điều kiện trong ds phải SAI (nhiều điều kiện = phải sai mọi điều kiện)."""
+    return {'k': 'khong', 'ds': list(ds_dk)}
+
+
+def CHI(chuoi_han, an=None, chu=False):
+    return _gop({'k': 'chi', 'chi': [CHI_VI[CHI_HAN.index(c)] for c in chuoi_han.replace('戍', '戌')]}, an, chu)
+
+
+def CHISINH(chuoi_han, an=None):
+    """Chi NĂM SINH thuộc danh sách ('申子辰人' = sinh năm Thân/Tý/Thìn)."""
+    return _gop({'k': 'chiNamSinh', 'chi': [CHI_VI[CHI_HAN.index(c)] for c in chuoi_han]}, an, True)
+
+
+def CAN(chuoi_han, an=None, chu=False):
+    return _gop({'k': 'can', 'can': [CAN_VI[CAN_HAN.index(c)] for c in chuoi_han]}, an, chu)
+
+
+def GT(g):
+    return {'k': 'gioiTinh', 'g': g}
+
+
+def DS(cac_muc_han, khoa, an=None):
+    """Độ sáng: mọi sao của nhóm CÓ MẶT ở cung phải đạt MỘT trong các mức nêu ('庙旺' → Miếu/Vượng; '陷' → Hãm/Bất)."""
+    muc = [m for c in cac_muc_han for m in DO_SANG[c]]
+    return _gop({'k': 'doSang', 'sao': ten_engine(khoa), 'muc': list(dict.fromkeys(muc)), '_k': _ds(khoa)}, an)
+
+
+def GIAP(nhom_a, nhom_b=None, an=None):
+    """Hai nhóm ở hai cung kề (mỗi bên một). Một nhóm → cùng một nhóm ở cả hai bên."""
+    b = nhom_a if nhom_b is None else nhom_b
+    return _gop({'k': 'giap', 'sao': [ten_engine(nhom_a), ten_engine(b)], '_k': _ds(nhom_a) + _ds(b)}, an)
+
+
+def DONTHU(khoa):
+    return {'k': 'donThu', 'sao': ten_engine(khoa), '_k': _ds(khoa)}
+
+
+def MOT_NHOM(khoa, an=None):
+    """ĐÚNG MỘT sao của nhóm có mặt ở cung (vd 'đơn thủ': chỉ Tả hoặc Hữu)."""
+    return _gop({'k': 'motNhom', 'sao': ten_engine(khoa), '_k': _ds(khoa)}, an)
+
+
+def LOAI(loai, vi='trong', an=None):
+    """Loại sao: cat (cát tinh theo chú sách) · sat4 (Kình Đà Hỏa Linh) · sat6 (+ Kiếp Không) · hoaKy · hoaCat (Lộc Quyền Khoa) · chinhTinh (14 chính tinh)."""
+    assert loai in ('cat', 'sat4', 'sat6', 'hoaKy', 'hoaCat', 'chinhTinh') and vi in ('trong', 'tup')
+    return _gop({'k': 'loaiSao', 'loai': loai, 'vi': vi}, an)
+
+
+def VONG(vong, ten, an=None):
+    """Vòng 12 cung tại cung đang xét: truongSinh (Trường Sinh…) · bacSi (Lực Sĩ, Tướng Quân…) · thaiTue · tuongTinh."""
+    return _gop({'k': 'vong', 'vong': vong, 'ten': ten if isinstance(ten, list) else [ten]}, an)
+
+
+def CHIVI(vi, chuoi_han, an=None, chu=False):
+    """Ràng buộc địa chi của một vị trí khác: doi (cung đối) · ke (một trong hai cung kề) · tup (tam phương tứ chính)."""
+    return _gop({'k': 'chiVi', 'vi': vi, 'chi': [CHI_VI[CHI_HAN.index(c)] for c in chuoi_han]}, an, chu)
+
+
+def TAI(cung, khoa, an=None):
+    """Nhóm sao ở một cung nêu đích danh (tính từ cung đang xét)."""
+    return _gop({'k': 'taiCung', 'cung': cung, 'sao': ten_engine(khoa), '_k': _ds(khoa)}, an)
+
+
+def TAI_LOAI(cung, loai):
+    return {'k': 'taiLoai', 'cung': cung, 'loai': loai}
+
+
+# ─── lưu niên / hạn ───
+def LUVONG(ten, an=None):
+    """Sao vòng Thái Tuế của NĂM LƯU đến cung đang xét (Bạch Hổ, Quan Phù, Thái Tuế…)."""
+    return _gop({'k': 'luuVong', 'ten': ten}, an)
+
+
+def LUDIEU(ten, an=None):
+    """Lưu diệu của năm lưu ở cung đang xét (Lưu Kình, Lưu Đà…)."""
+    return _gop({'k': 'luuDieu', 'ten': ten}, an)
+
+
+def LUUHOA(hoa):
+    """Sao ở cung đang xét mang lưu hóa của năm (Lộc/Quyền/Khoa/Kỵ)."""
+    return {'k': 'luuHoa', 'hoa': hoa}
+
+
+def LUUCUNG(ten):
+    return {'k': 'laLuuCung', 'ten': ten}
+
+
+def HAN_TAI_GOC():
+    return {'k': 'hanTaiGoc'}
+
+
+def TIEU_HAN_TAI_GOC():
+    return {'k': 'tieuHanTaiGoc'}
+
+
+# ═══════════ kiểm phủ từng chữ của câu ═══════════
+def _span_token(cau):
+    """[(bắt đầu, kết thúc, loai, chuỗi, khoá)] của từng token sao/can/chi trong câu, theo đúng tach_token."""
+    vi = []
+    pos = 0
+    for loai, chu, khoa in pt.tach_token(cau):
+        if chu == '':
+            if pos < len(cau) and cau[pos] in '星宿':
+                pos += 1
+            continue
+        assert cau.startswith(chu, pos), (cau, chu, pos)
+        if loai in ('sao', 'can', 'chi'):
+            vi.append((pos, pos + len(chu), loai, chu, list(khoa or [])))
+        pos += len(chu)
+    assert pos == len(cau), (cau, pos)
+    return vi
+
+
+def _tach_tu(run):
+    """Chia một đoạn chữ còn lại thành các từ thuộc bảng TU; trả về danh sách từ hoặc None."""
+    n = len(run)
+    best = [None] * (n + 1)
+    best[0] = []
+    for i in range(n):
+        if best[i] is None:
+            continue
+        for t in sorted(TU, key=len, reverse=True):
+            if run.startswith(t, i) and best[i + len(t)] is None:
+                best[i + len(t)] = best[i] + [t]
+    return best[n]
+
+
+def _danh(da_danh, cau, s, ghi_chu):
+    """Đánh dấu các chữ của một chuỗi con (lần xuất hiện chưa được đánh đầu tiên)."""
+    for m in re.finditer(re.escape(s), cau):
+        if not any(da_danh[m.start():m.start() + len(s)]):
+            for i in range(m.start(), m.start() + len(s)):
+                da_danh[i] = True
+            return
+    raise AssertionError(f'{ghi_chu} "{s}" không thấy (hoặc trùng chỗ đã gán) trong câu: {cau}')
+
+
+def _mo_rong(dk):
+    """Mọi predicate lá (k không phải tatCa/batKy/khong)."""
+    if dk['k'] in ('tatCa', 'batKy', 'khong'):
+        return [y for x in dk['ds'] for y in _mo_rong(x)]
+    return [dk]
+
+
+def kiem_phu(luat, cau):
+    """Kiểm luật phủ hết câu. Ném AssertionError kèm chi tiết nếu sót chữ, thiếu predicate cho một từ, hoặc bỏ sót token."""
+    da_danh = [False] * len(cau)
+    tokens = _span_token(cau)
+    for a, b, _l, _c, _k in tokens:
+        for i in range(a, b):
+            da_danh[i] = True
+    for s in luat.get('bo', []):              # chữ parser nhận nhầm thành sao → trả lại cho phần kết luận
+        for m in re.finditer(re.escape(s), cau):
+            if any(da_danh[m.start():m.start() + len(s)]):
+                for i in range(m.start(), m.start() + len(s)):
+                    da_danh[i] = False
+    for s in luat['kl']:
+        _danh(da_danh, cau, s, 'kl')
+    ds_dk = luat.get('dk', [])
+    bt = luat.get('bt', [])
+    for dk in [y for x in bt for y in x['dk']] + ds_dk:
+        for dk_l in _mo_rong(dk):
+            for s in (dk_l['an'] if isinstance(dk_l.get('an'), list) else ([dk_l['an']] if isinstance(dk_l.get('an'), str) else [])):
+                _danh(da_danh, cau, s, 'an')
+    con = []
+    for i, ch in enumerate(cau):
+        if not da_danh[i] and ch not in '，。；：、 ':
+            con.append((i, ch))
+    doan, dang = [], []
+    for i, ch in con:
+        if dang and i != dang[-1][0] + 1:
+            doan.append(dang)
+            dang = []
+        dang.append((i, ch))
+    if dang:
+        doan.append(dang)
+    cac_tu = []
+    for d in doan:
+        run = ''.join(c for _, c in d)
+        tach = _tach_tu(run)
+        assert tach is not None, f'CHỮ SÓT "{run}" chưa được gán (kl / token / từ điều kiện): {cau}'
+        cac_tu += tach
+    # ── từ điều kiện ↔ predicate ──
+    loai_dk = [x['k'] for x in ds_dk] + [dk['k'] for x in ds_dk for dk in _mo_rong(x)]
+    loai_bt = [y['k'] for x in bt for y in x['dk']] + [dk['k'] for x in bt for y in x['dk'] for dk in _mo_rong(y)]
+    for t in dict.fromkeys(cac_tu):
+        yeu = TU[t]
+        if yeu is None:
+            continue
+        if yeu == 'trong2':
+            ok = sum(1 for dk in ds_dk if dk['k'] == 'trong') >= 2 or any(dk['k'] in ('trong', 'tup', 'doi') and dk.get('tatCa') for dk in ds_dk) \
+                or any(dk['k'] in ('donThu', 'motNhom', 'giap') for dk in ds_dk)
+        elif yeu == 'tup':
+            ok = any(k in loai_dk for k in ('tup', 'doi', 'loaiSao', 'khong', 'chiVi', 'luuVong', 'luuDieu', 'luuHoa'))
+        elif yeu == 'giap':
+            ok = 'giap' in loai_dk
+        elif yeu == 'khong':
+            ok = 'khong' in loai_dk
+        elif yeu == 'doSang':
+            ok = 'doSang' in loai_dk
+        elif yeu == 'gioiTinh':
+            ok = 'gioiTinh' in loai_dk or 'gioiTinh' in loai_bt
+        elif yeu == 'loaiSao':
+            ok = 'loaiSao' in loai_dk or 'loaiSao' in loai_bt
+        elif yeu == 'cung':
+            cua_tu = {c for t2 in cac_tu if TU[t2] == 'cung' for c in CUNG_CUA_TU[t2]}
+            # '命身'/'身命' = Mệnh HOẶC Thân: chỉ cần luật chứa MỘT trong các cung của từng từ
+            ok = bool(luat.get('cung')) and (cua_tu <= set(luat['cung']) or all(set(CUNG_CUA_TU[t2]) & set(luat['cung']) for t2 in cac_tu if TU[t2] == 'cung'))
+        elif yeu == 'nguCanh':
+            ok = luat.get('nguCanh') in ('han', 'luu')
+        elif yeu == 'vong':
+            ok = 'vong' in loai_dk or 'vong' in loai_bt
+        else:
+            ok = True
+        assert ok, f'từ "{t}" cần {yeu} nhưng luật không có: {cau} → {luat}'
+    # ── mọi token phải được predicate nhắc tới ──
+    def _ten(dk):
+        return [t for g in dk.get('sao', []) for t in (g if isinstance(g, list) else [g])]
+
+
+    da_nhac = {t for x in ds_dk + [y for xx in bt for y in xx['dk']] for dk in _mo_rong(x) for t in _ten(dk)}
+    da_nhac_k = {t for x in ds_dk + [y for xx in bt for y in xx['dk']] for dk in _mo_rong(x) for t in dk.get('_k', [])}
+    bo = ''.join(luat.get('bo', []))
+    for a, b, loai, chu, khoa in tokens:
+        if chu in bo or (loai == 'chi' and any(c in bo for c in chu)) or (loai == 'can' and any(c in bo for c in chu)):
+            continue
+        if loai == 'sao':
+            thieu = [t for k in khoa for t in (pt.NHOM.get(k) or pt.MOT_CHU.get(k) or [k]) for t in ten_engine(t) if t not in da_nhac]
+        else:
+            key = 'chi' if loai == 'chi' else 'can'
+            da_nhac_x = {y for x in ds_dk + [y for xx in bt for y in xx['dk']] for dk in _mo_rong(x) for y in dk.get(key, [])}
+            cac = [CAN_VI[CAN_HAN.index(c)] if key == 'can' else CHI_VI[CHI_HAN.index(c)] for c in chu if c in (CAN_HAN if key == 'can' else CHI_HAN)]
+            thieu = [] if any(c in da_nhac_x for c in cac) else [chu]
+        assert not thieu, f'token "{chu}" ({loai}) không được predicate nào của luật nhắc tới ({thieu}): {cau}'
+    return cac_tu
+
+
+# ═══════════ áp dụng vào data ═══════════
+def _goi_dk(dk):
+    """Bỏ trường chỉ dùng để kiểm (an, _k)."""
+    kq = {k: v for k, v in dk.items() if k not in ('an', '_k')}
+    if 'ds' in kq:
+        kq['ds'] = [_goi_dk(x) for x in kq['ds']]
+    return kq
+
+
+def ap_dung(ds, LUAT):
+    """Gán x['phanTich']['luat']. Trả về dict đếm. Ném AssertionError nếu bảng luật thiếu/thừa câu hoặc kiểm phủ lỗi."""
+    dem = {'coLuat': 0, 'khongDo': 0, 'donGian': 0, 'han': 0, 'luu': 0}
+    theo_tien_to = {}
+    for khoi in dict.fromkeys(x['tenKhoi'] for x in ds if x['nhom'] == 'G.toHop'):
+        tien_to = [t for t in LUAT if khoi.startswith(t)]
+        assert len(tien_to) == 1, ('tiền tố khoối phải khớp đúng 1 bảng luật', khoi, tien_to)
+        theo_tien_to[khoi] = tien_to[0]
+    assert set(theo_tien_to.values()) == set(LUAT), ('bảng luật có khoối không nằm trong data', set(LUAT) - set(theo_tien_to.values()))
+    for khoi, tien_to in theo_tien_to.items():
+        doan = [x for x in ds if x['nhom'] == 'G.toHop' and x['tenKhoi'] == khoi and x['phanTich']['loai'] == 'cau']
+        ds_luat = LUAT[tien_to]
+        assert len(ds_luat) == len(doan), f'khoối {khoi[:12]}… có {len(doan)} câu nhưng bảng luật ghi {len(ds_luat)} dòng'
+        for x, luat in zip(doan, ds_luat):
+            if luat.get('donGian'):
+                assert x['phanTich'].get('donGian'), (x['id'], 'bảng ghi donGian nhưng parser không xếp đơn giản')
+                dem['donGian'] += 1
+                continue
+            ngu = luat.get('nguCanh')
+            if luat.get('nd'):
+                dem['khongDo'] += 1
+                x['phanTich']['luat'] = {'nd': luat['nd'], 'nguCanh': ngu, 'kl': '|'.join(luat.get('kl', []))}
+                continue
+            luat = dict(luat)
+            luat['cung'] = CUNG_GHEP[luat['cung']] if luat.get('cung') != 'MỌI' else ['MỌI']
+            luat.setdefault('nguCanh', None)
+            luat.setdefault('dk', [])
+            luat.setdefault('bt', [])
+            kiem_phu(luat, x['phanTich']['cau'].replace('戍', '戌'))
+            x['phanTich']['luat'] = {
+                'cung': luat['cung'], 'nguCanh': ngu, 'dk': [_goi_dk(y) for y in luat['dk']],
+                'bt': [{'moTa': y['moTa'], 'dk': [_goi_dk(z) for z in y['dk']]} for y in luat['bt']],
+                'kl': '|'.join(luat['kl']),
+            }
+            if luat.get('ghiChu'):
+                x['phanTich']['luat']['ghiChu'] = luat['ghiChu']
+            dem['coLuat'] += 1
+            if ngu:
+                dem[ngu] += 1
+    return dem
+
+
+if __name__ == '__main__':
+    r = json.load(open(os.path.join(GOC, 'docs', 'tham-khao', 'tu-vi-luan-co-thu-dot7.json'), encoding='utf-8'))
+    ds = [x for x in r['doan'] if x['nhom'] == 'G.toHop']
+    bang = _nap('bang_dot7', 'tu-vi-luan-dot7-tohop-bang.py')
+    pt.phan_tich([x for x in r['doan']])
+    print(ap_dung(r['doan'], bang.LUAT))

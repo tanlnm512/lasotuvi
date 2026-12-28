@@ -80,7 +80,7 @@ def _la_sao_le(s, i, ch):
             return False
         if dau and not (sau == '' or sau in NGU_CANH):  # đầu vế: chữ sau phải là ngữ cảnh sao (破财 ≠ 破武)
             return False
-    if ch == '同' and not (sau == '' or (sau in CHU_SAO and sau not in '左右辅弼昌曲') or sau in '，。；：、'):
+    if ch == '同' and not (sau == '' or (sau in CHU_SAO and sau not in '左右辅弼昌曲文') or sau in '，。；：、'):
         return False  # 同宫/同守/同临/同度/同来/同左右 = "cùng"
     if ch == '相' and (sau in '扶助护临会合守度对逢遇值' or truoc in '对照互'):  # 相扶/相会/对照 = từ thường
         return False
@@ -254,7 +254,7 @@ def phan_tich_to_hop(x):
     p = tong_hop(tokens)
     con_lai = re.sub(r'[，。；]', '', p['conLai'])
     loai = 'cau'
-    if re.fullmatch(r'\S+\s+(?:[庙旺地陷][丑寅卯辰巳午未申酉戌亥]+\s*)+', t):
+    if re.fullmatch(r'\S+\s+(?:[庙旺地陷][子丑寅卯辰巳午未申酉戌亥]+\s*)+', t):
         loai = 'doSang'
     elif re.fullmatch(r'(左辅|右弼|伤|使)+', t):
         loai = 'tieuDe'
