@@ -233,6 +233,37 @@ function gomCachCuc(cachCuc: DoanTuVi[]): Array<{ cach: DoanTuVi; tho?: DoanTuVi
   return ketQua;
 }
 
+/** Gom các đoạn sach2 (đợt 9 — phần còn lại của sách) theo chuDe = tên mục — giữ thứ tự xuất hiện trong data */
+function gomSach2(sach2: DoanTuVi[]): Array<{ chuDe: string; doan: DoanTuVi[] }> {
+  const nhom: Array<{ chuDe: string; doan: DoanTuVi[] }> = [];
+  const viTri = new Map<string, number>();
+  for (const d of sach2) {
+    const i = viTri.get(d.chuDe);
+    if (i === undefined) {
+      viTri.set(d.chuDe, nhom.length);
+      nhom.push({ chuDe: d.chuDe, doan: [d] });
+    } else {
+      nhom[i].doan.push(d);
+    }
+  }
+  return nhom;
+}
+
+/** Một đoạn sach2: nguyên văn (trich) + bản dịch (vanBan) + ghi chú (nếu có) + id · dòng nguồn nhỏ mờ —
+ *  nằm trong nhóm <details> đóng, không dùng DoanLuan để khỏi lặp chip/hàng điều kiện của các nhóm có tính */
+function DoanSach2({ d }: { d: DoanTuVi }): ReactElement {
+  return (
+    <div className="vn-doan">
+      <p lang="zh">{d.trich}</p>
+      <p className="tvl-van-ban">{d.vanBan}</p>
+      {d.ghiChu && <p className="tvl-ghi-chu">ghi chú: {d.ghiChu}</p>}
+      <div className="muted">
+        {d.id} · dòng {d.dong}
+      </div>
+    </div>
+  );
+}
+
 /** Tên ngắn của cách cục: bỏ tiền tố "Cách cục " và cụm chữ Hán trong ngoặc đơn đầu tiên */
 function tenCach(chuDe: string): string {
   const tienTo = 'Cách cục ';
@@ -343,6 +374,18 @@ function KhoiDot7({ dot7, dot8Dao }: { dot7: LuanDot7TuVi; dot8Dao: LuanGiaiTuVi
         <div className="tvl-tieu-muc">定时刻例 — tên gọi 12 giờ (tham khảo)</div>
         {dot8Dao.thamKhao.map((d) => (
           <DoanLuan key={d.id} d={d} />
+        ))}
+        {/* đợt 9 — phần còn lại của sách: gom theo tên mục, mỗi mục một <details> đóng (quá dài để mở sẵn) */}
+        <div className="tvl-tieu-muc">Phần còn lại của sách — tham khảo ({dot8Dao.sach2.length} đoạn)</div>
+        {gomSach2(dot8Dao.sach2).map((g) => (
+          <details key={g.chuDe} className="tvl-muc">
+            <summary>
+              {g.chuDe} ({g.doan.length} đoạn)
+            </summary>
+            {g.doan.map((d) => (
+              <DoanSach2 key={d.id} d={d} />
+            ))}
+          </details>
         ))}
       </details>
     </>

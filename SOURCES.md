@@ -377,6 +377,32 @@ Cắt máy (`scripts/bo-sung-tu-vi-luan-dot8-dao.py`, tái dùng `BaiThao`/`BoDo
 
 **Giới hạn**: bản dịch là tham khảo; 17 câu 论诸星同垣 không dò (lý do từng câu ở trên); bảng luật là cách đọc của người lập — mọi điều kiện in rõ trong kết quả để đối chiếu, không kết luận tổng hợp tốt/xấu; luật hạn đánh giá tại cung của đại hạn theo 12 cung cố định của lá số; sách Đạo Tạng: chỉ phần theo giờ sinh, phần còn lại (12 cung theo sao 十八飛星, luận 18 sao, 卷二 太乙金井局, 卷三) cần dựng lá số 十八飛星 riêng — chưa làm, chờ quyết định; ranh giới khắc trong giờ sách không cho.
 
+### 2.9 Đợt 9 (28/12/2026) — "tìm nguồn cho đủ" + lá số 十八飛星 của sách thứ hai
+
+Mục tiêu đợt 9 theo yêu cầu: (1) các câu luật / cách cục "không dò" phải có NGUỒN để trở nên tính được (hoặc chứng minh không thể tính);
+(2) dựng **lá số 十八飛星** để dùng phần còn lại của 《紫微斗數》續道藏本.
+
+**A. Định nghĩa có nguồn cho các câu "không dò" của bảng luật 论诸星同垣** (file nghiên cứu `docs/tham-khao/tu-vi-cach-cuc-nguon-dot9.json` + `tu-vi-nguon-dot9-r2.json`, 231 trích dẫn tự kiểm máy 0 lỗi):
+
+- **昼生/夜生** (3 câu): `src/tu-vi/dinh-nghia-dot9.ts` — 《紫微斗數》續道藏本 "自卯至申六時爲陽爲晝，自酉至寅六時爲陰爲夜" (đối chiếu ảnh scan 冊168 + 3 nguồn khác; biến thể chia 寅–未/申–丑 ghi `bienThe`).
+- **空亡** (2 câu + cách): 截路空亡 theo can năm (甲己→申酉…) + 旬空 theo tuần của NĂM sinh — 《全書》卷二 hai 口诀 đều "论本生年"; 《捷览》 "截路最紧，旬空次之"; định nghĩa `KHONG_VONG(loai)` (triet/tuan/caHai).
+- **Vòng 12 giai đoạn theo nạp âm năm** (3 câu 纳音): `data/tu-vi/nap-am-truong-sinh.json` (generator `nap-am-truong-sinh.py` cắt máy 《張果星宗》五行長生例 "以生年纳音所取", đối chiếu 25 vị trí với 《神峰通考》) — `VONG_NAP_AM('Mộ'|'Tuyệt'|…)`.
+- **Ngũ hành từng sao** (杀临绝地 · 绝处逢生): `data/tu-vi/ngu-hanh-sao.json` (generator `tu-vi-ngu-hanh-sao.py` cắt bài 诸星属五行 của 《紫微斗数捷览》 dòng 839–965 + 《全書》卷一/卷二; 25 sao; 5 sao các sách chép khác nhau ghi đủ mọi hành vào `cacHanh`).
+- **明禄暗禄 / 科明暗禄 / 禄逢冲破 / 二官符**: diễn từ chú 《捷览》 (lục hợp `LUC_HOP` từ `data/rules/tuong-tac-chi.json`; 禄逢冲破 từ chú "却被忌来冲破"; 二官符 = sao 官符 của vòng Bác Sĩ + vòng Thái Tuế, ghi METHOD).
+- **Kết quả**: 263 câu = **21 đơn giản + 228 có luật + 14 không dò** (8 không dò là cấu hình KHÔNG THỂ xảy ra, kèm `chungMinh` = bằng chứng cấu trúc kiểm máy trên 12 bộ sắp xếp chính tinh; bảng luật `tu-vi-luan-dot7-tohop-bang.py` "31 khoối OK").
+- **Lá mẫu phủ**: `scripts/tu-vi-luan-dot7-phu-luat.ts --ghi` quét 6.000 lá → **228/228 câu luật có lá mẫu** (`tests/fixtures/luan-giai-dot7/phu-luat.json`); bản TS so oracle bằng sha256 trên **276 lá phủ** (`phu-oracle.json`, test `luan-giai-tu-vi-dot9-cau-truc.test.ts`).
+
+**B. 17 cách cục "见前批注" → có định nghĩa** (chú 《紫微斗数捷览》 định贵局/定贫贱局): 17 cách diễn thành điều kiện cơ học (七杀朝斗, 日月并明, 明珠出海, 日月同临, 科权禄拱, 府相朝垣, 紫府朝垣, 文星暗拱, 巨机居卯, 明禄暗禄, 科明暗禄, 生不逢时, 禄逢两杀, 马落空亡, 日月藏辉, 禄马佩印, 马头带剑…); quét phủ phát hiện **6 cách của đợt 7 không bao giờ khớp lá**: 1 lỗi điều kiện (禄马佩印), 3 cách đọc lại theo nguồn khác (财与囚仇 / 财印夹禄 / 金舆扶驾), 2 cách bất khả thi cấu trúc (财荫夹印 · 荫印拱身 — 天梁 luôn ở cung kế sau 天相) → **48/48 cách có lá mẫu** (`phu-cach.json`); chỉ còn 马头带剑 không dò (các nguồn mâu thuẫn nhau).
+
+**C. Lá số 十八飛星 (Thập Bát Phi Tinh)** — mục 照膽經四言十八飛星直指序 của 《紫微斗數》續道藏本 (bản thảo dòng 191–334), đối chiếu chéo từng câu với bản in ctcwri CH0856 卷一:
+
+- **Data** (`data/tu-vi/thap-bat-phi-tinh.json`, generator `tu-vi-thap-bat-phi-tinh.py` cắt máy, 45 câu 例 hai bản đối chiếu): 18 sao (12 紫微組 + 杖異毛刃 + 姚刑) + 天哭 ngoài 18 + 4 sao thêm (三台 八座 龍池 鳳閣); bảng 廟地/廟旺 của 18 sao từ bản in (dòng 850–1214, 1293–1335); thứ tự 12 cung đánh số 一…十二 (tên cuối là 相貌宮 Tướng Mạo — không đổi thành Phụ Mẫu).
+- **Thuật toán an sao** (theo chính văn 例): 紫微組 從未起子順數至 chi năm rồi 逆布 11 sao; 杖組 從子起正月逆數至 tháng sinh; 刑從酉 / 姚從丑 順數 theo tháng; 哭 tại chi lục hợp chi năm; **Mệnh** 從杖起 giờ sinh順數 đến 卯 (thí dụ sách: 杖 ở 子 + giờ 申 → Mệnh 未); **Thân** 從杖逆數 mỗi cung 2,5 ngày với quy tắc 6 ngày qua cung 3/8/13/18/23/28 "午時不過宮未時過宮" (bản in có đủ câu); **大限** 10 năm/cung (陽男陰女 từ Mệnh thuận, 陰男陽女 từ 申 nghịch), **小運** 1 năm/cung ngược lại; phân loại 陰陽 của 10 can **theo sách** (甲丙戊庚壬 = 陰 — ngược thường, ghi biến thể); sách không ghi tuổi khởi hạn (in rõ trong kết quả).
+- **Bản tham chiếu** (`tu-vi-thap-bat-phi-oracle.py`) tự kiểm đúng các thí dụ trong sách (`--kiem`); **bản TS** (`src/tu-vi/phi-tinh.ts`, port GLM-5.3-Flash theo hợp đồng, phiên chính kiểm lại deep-equal 5 lá + 20 fixtures) — `buildLaSoPhiTinh(lsv)`; test `tu-vi-thap-bat-phi.kiem.test.ts` so TS↔oracle tuyệt đối trên 20 lá phủ nhánh (tháng nhuận, Tý muộn, 6 ngày qua cung cả hai nhánh 午/未, ngày 30, dương lịch); test data `tu-vi-thap-bat-phi-du-lieu.test.ts` đối chiếu từng dòng data với hai bản thảo.
+- **CLI/API**: cờ `--phi-tinh` (JSON `.phiTinh` + văn bản); `POST /api/tu-vi/phi-tinh`.
+
+**D. Phần còn lại của sách thứ hai** (~22,9k chữ): cắt máy `tu-vi-dot9-cat-con-lai.py` → `docs/tham-khao/tu-vi-dot9-sach2-con-lai.json` (1336 bản ghi, bỏ 2 bản mẫu Wikisource → 1334 đoạn: 論次序, 推論生歲掌法, 精粹限歌斷, 限數斷歌, ○運限定論, 太乙金井局 — bảng hình không văn giải, chỉ tham khảo; 骨肉三局賦) — dịch theo lô GLM-5.3-Flash, phiên chính đọc đối chiếu từng câu trước khi vào data. **258 đoạn có `ghiChu`** (cờ "nguyên văn khó đọc / nghi là …" và 7 chú giải điển tích): phiên chính đọc hết 258 ghi chú; máy kiểm mỗi ghi chú trích đúng chữ Hán của chính đoạn (test `tu-vi-dot9-sach2.kiem.test.ts`). Ghi chú dùng khóa `ghiChu` như đợt 8B — bản TS gắn khóa này vào kết quả (web in "ghi chú: …").
+
 ## 3. Kiểm chứng độc lập — `packages/engine/scripts/verify-vectors.ts` + `packages/engine/tests/vectors.json`
 
 Cột trụ được xác nhận bằng **hai phép tính độc lập đồng thuận** trên 16 fixtures:

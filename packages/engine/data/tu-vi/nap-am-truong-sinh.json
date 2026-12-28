@@ -1,0 +1,168 @@
+{
+ "source": "Vòng 12 giai đoạn theo NGŨ HÀNH NẠP ÂM của năm sinh — 《張果星宗》 mục 五行長生例、以生年纳音所取 (https://zh.wikisource.org/wiki/張果星宗, revid 1378614; bản lưu raw/than-sat-dot3/01-truong-qua-tinh-to.wiki.txt, dòng 881–891); đối chiếu chéo 《神峰通考》 (https://zh.wikisource.org/wiki/神峰通考, revid 1378606; raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt, dòng 2345–2355: thứ tự 12 giai đoạn + 四生/四败/四官/四库/四绝). Đợt 9, 28/12/2026.",
+ "methodFlag": "CUT-MAY-FROM-RAW",
+ "khoQuyet": "五行长生例、以生年纳音所取 — lấy ngũ hành NẠP ÂM CỦA NĂM SINH tra bảng: hành nào sinh ở chi nào rồi đi THUẬN 12 cung theo thứ tự 长生, 沐浴(败), 冠带, 临官(官), 帝旺, 衰, 病, 死, 墓(库), 绝, 胎, 养. Chữ Thủy và Thổ chung một dòng của sách (水土同宮: 长生 ở Thân, 败 ở Dậu, 墓 ở Thìn, 绝 ở Tỵ).",
+ "nguon": {
+  "truongQua": {
+   "ten": "《張果星宗》 五行長生例",
+   "raw": "raw/than-sat-dot3/01-truong-qua-tinh-to.wiki.txt",
+   "url": "https://zh.wikisource.org/wiki/張果星宗",
+   "revid": "1378614",
+   "dòng": [
+    881,
+    882,
+    883,
+    884,
+    885,
+    886,
+    887,
+    888,
+    889,
+    890,
+    891
+   ],
+   "sha256": "76d337da01356290cf583d657d269fc1ee78fbd21c8d2912ed3e514411dcf524"
+  },
+  "thanPhong": {
+   "ten": "《神峰通考》 四生/四败/四官/四库/四绝",
+   "raw": "raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt",
+   "url": "https://zh.wikisource.org/wiki/神峰通考",
+   "revid": "1378606",
+   "dòng": [
+    2345,
+    2347,
+    2349,
+    2351,
+    2353,
+    2355
+   ],
+   "sha256": "c24b81c59991bcb7a9d3c7e1b4fdd14eeb483b84347777bd2e5ac39d50f0539c"
+  }
+ },
+ "giaiDoan": [
+  {
+   "han": "长生",
+   "viet": "Trường Sinh"
+  },
+  {
+   "han": "沐浴",
+   "viet": "Mộc Dục"
+  },
+  {
+   "han": "冠带",
+   "viet": "Quan Đới"
+  },
+  {
+   "han": "临官",
+   "viet": "Lâm Quan"
+  },
+  {
+   "han": "帝旺",
+   "viet": "Đế Vượng"
+  },
+  {
+   "han": "衰",
+   "viet": "Suy"
+  },
+  {
+   "han": "病",
+   "viet": "Bệnh"
+  },
+  {
+   "han": "死",
+   "viet": "Tử"
+  },
+  {
+   "han": "墓",
+   "viet": "Mộ"
+  },
+  {
+   "han": "绝",
+   "viet": "Tuyệt"
+  },
+  {
+   "han": "胎",
+   "viet": "Thai"
+  },
+  {
+   "han": "养",
+   "viet": "Dưỡng"
+  }
+ ],
+ "theoNguHanh": {
+  "Mộc": [
+   "Hợi",
+   "Tý",
+   "Sửu",
+   "Dần",
+   "Mão",
+   "Thìn",
+   "Tỵ",
+   "Ngọ",
+   "Mùi",
+   "Thân",
+   "Dậu",
+   "Tuất"
+  ],
+  "Hỏa": [
+   "Dần",
+   "Mão",
+   "Thìn",
+   "Tỵ",
+   "Ngọ",
+   "Mùi",
+   "Thân",
+   "Dậu",
+   "Tuất",
+   "Hợi",
+   "Tý",
+   "Sửu"
+  ],
+  "Thổ": [
+   "Thân",
+   "Dậu",
+   "Tuất",
+   "Hợi",
+   "Tý",
+   "Sửu",
+   "Dần",
+   "Mão",
+   "Thìn",
+   "Tỵ",
+   "Ngọ",
+   "Mùi"
+  ],
+  "Thủy": [
+   "Thân",
+   "Dậu",
+   "Tuất",
+   "Hợi",
+   "Tý",
+   "Sửu",
+   "Dần",
+   "Mão",
+   "Thìn",
+   "Tỵ",
+   "Ngọ",
+   "Mùi"
+  ],
+  "Kim": [
+   "Tỵ",
+   "Ngọ",
+   "Mùi",
+   "Thân",
+   "Dậu",
+   "Tuất",
+   "Hợi",
+   "Tý",
+   "Sửu",
+   "Dần",
+   "Mão",
+   "Thìn"
+  ]
+ },
+ "bangNguyenVan": "五行长生例、以生年纳音所取\n\t生败冠官旺衰病死墓绝胎养\n木： 亥子丑寅卯辰巳午未申酉戌。\n火： 寅卯辰巳午未申酉戌亥子丑。\n土水：申酉戌亥子丑寅卯辰巳午未。\n金： 巳午未申酉戌亥子丑寅卯辰。\n生即长生，\n败即沐浴，\n冠即冠带，\n官即临官，\n帝即帝旺。",
+ "bienThe": [
+  "Theo 10 THIÊN CAN (Tử Bình) thì 戊 sinh ở 寅 — 火土同宮 (《三命通會》; xem docs/tham-khao/tu-vi-nguon-dot9-r2.json mục napAm, trích \"阳火者，丙火也，丙生于寅…即戊土也，赖丙火而生焉\"). Engine dùng vòng ấy cho Tử Bình (data/rules/truong-sinh.json). Với NẠP ÂM (các câu 纳音 của 《全書》) thì lấy theo NGŨ HÀNH, Thổ theo Thủy — 《張果星宗》 ghi rõ \"以生年纳音所取\",《神峰通考》 xếp \"水土\" chung; chính 《全書》 卷一 lấy ví dụ \"巳為水土所絕之地\"."
+ ]
+}

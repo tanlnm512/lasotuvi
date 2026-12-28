@@ -1,0 +1,4573 @@
+{
+ "_ghiChu": "Đợt 9 — lá mẫu phủ câu luật. Mỗi câu luật: một lá số (input) làm câu ấy khớp ở nơi ghi (cung / đại hạn / lưu niên). Sinh bởi scripts/tu-vi-luan-dot7-phu-luat.ts --ghi (tất định, seed 20261228); KHÔNG sửa tay.",
+ "mau": {
+  "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_05": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_10": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_天机庙子午旺辰酉陷丑未_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_左右文昌位至台辅_04": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_命宫_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_身宫_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_天同庙巳亥旺子申陷午_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Thiên Di"
+    }
+   ]
+  },
+  "ty_擎羊庙辰戌丑未陷子午卯酉_06": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Thiên Di"
+    }
+   ]
+  },
+  "ty_天机庙子午旺辰酉陷丑未_07": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phu Thê"
+    }
+   ]
+  },
+  "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_09": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phu Thê"
+    }
+   ]
+  },
+  "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_18": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phu Thê"
+    }
+   ]
+  },
+  "ty_禄存十二宫中皆入庙_04": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phu Thê"
+    }
+   ]
+  },
+  "ty_文曲庙巳酉丑地申子辰陷寅午戌_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tật Ách"
+    }
+   ]
+  },
+  "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tật Ách"
+    }
+   ]
+  },
+  "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_08": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tật Ách"
+    }
+   ]
+  },
+  "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_13": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tật Ách"
+    }
+   ]
+  },
+  "ty_科权禄_07": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tật Ách"
+    }
+   ]
+  },
+  "ty_文昌文曲_05": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tử Tức"
+    }
+   ]
+  },
+  "ty_文昌文曲_10": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tử Tức"
+    }
+   ]
+  },
+  "ty_贪狠庙辰戌丑未旺子午陷巳亥_09": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tử Tức"
+    }
+   ]
+  },
+  "ty_擎羊庙辰戌丑未陷子午卯酉_19": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tử Tức"
+    }
+   ]
+  },
+  "ty_魁钺_04": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tử Tức"
+    }
+   ]
+  },
+  "ty_廉贞庙寅申利辰戌丑未陷巳亥_09": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Điền Trạch"
+    }
+   ]
+  },
+  "ty_擎羊庙辰戌丑未陷子午卯酉_14": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Điền Trạch"
+    }
+   ]
+  },
+  "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_04": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phụ Mẫu"
+    }
+   ]
+  },
+  "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_07": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phụ Mẫu"
+    }
+   ]
+  },
+  "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_12": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phụ Mẫu"
+    }
+   ]
+  },
+  "ty_擎羊庙辰戌丑未陷子午卯酉_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Nô Bộc"
+    }
+   ]
+  },
+  "ty_擎羊庙辰戌丑未陷子午卯酉_20": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Nô Bộc"
+    }
+   ]
+  },
+  "ty_劫空_06": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Nô Bộc"
+    }
+   ]
+  },
+  "ty_左右文昌位至台辅_06": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Quan Lộc"
+    }
+   ]
+  },
+  "ty_禄存十二宫中皆入庙_07": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Quan Lộc"
+    }
+   ]
+  },
+  "ty_科权禄_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Quan Lộc"
+    }
+   ]
+  },
+  "ty_科权禄_06": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Quan Lộc"
+    }
+   ]
+  },
+  "ty_身宫_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Quan Lộc"
+    }
+   ]
+  },
+  "ty_财帛_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Quan Lộc"
+    }
+   ]
+  },
+  "ty_劫空_04": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phúc Đức"
+    }
+   ]
+  },
+  "ty_纳音_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phúc Đức"
+    }
+   ]
+  },
+  "ty_财福_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phúc Đức"
+    }
+   ]
+  },
+  "ty_财宅_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tài Bạch"
+    }
+   ]
+  },
+  "ty_文昌文曲_06": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "han",
+     "vi": "Tử Tức"
+    }
+   ]
+  },
+  "ty_命宫_04": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "han",
+     "vi": "Tử Tức"
+    }
+   ]
+  },
+  "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_17": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "han",
+     "vi": "Phu Thê"
+    }
+   ]
+  },
+  "ty_劫空_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "han",
+     "vi": "Phu Thê"
+    }
+   ]
+  },
+  "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_11": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1986,
+     "month": 8,
+     "day": 7
+    },
+    "hour": 21,
+    "minute": 45,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tài Bạch"
+    }
+   ]
+  },
+  "ty_擎羊庙辰戌丑未陷子午卯酉_04": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1986,
+     "month": 8,
+     "day": 7
+    },
+    "hour": 21,
+    "minute": 45,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tài Bạch"
+    }
+   ]
+  },
+  "ty_天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1986,
+     "month": 8,
+     "day": 7
+    },
+    "hour": 21,
+    "minute": 45,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_廉贞庙寅申利辰戌丑未陷巳亥_13": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1986,
+     "month": 8,
+     "day": 7
+    },
+    "hour": 21,
+    "minute": 45,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_魁钺_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1986,
+     "month": 8,
+     "day": 7
+    },
+    "hour": 21,
+    "minute": 45,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_劫空_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1986,
+     "month": 8,
+     "day": 7
+    },
+    "hour": 21,
+    "minute": 45,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_命宫_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1986,
+     "month": 8,
+     "day": 7
+    },
+    "hour": 21,
+    "minute": 45,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_天机庙子午旺辰酉陷丑未_09": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1986,
+     "month": 8,
+     "day": 7
+    },
+    "hour": 21,
+    "minute": 45,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Điền Trạch"
+    }
+   ]
+  },
+  "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_12": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1986,
+     "month": 8,
+     "day": 7
+    },
+    "hour": 21,
+    "minute": 45,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Điền Trạch"
+    }
+   ]
+  },
+  "ty_科权禄_08": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1986,
+     "month": 8,
+     "day": 7
+    },
+    "hour": 21,
+    "minute": 45,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Điền Trạch"
+    }
+   ]
+  },
+  "ty_天机庙子午旺辰酉陷丑未_08": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1986,
+     "month": 8,
+     "day": 7
+    },
+    "hour": 21,
+    "minute": 45,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tật Ách"
+    }
+   ]
+  },
+  "ty_科权禄_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1986,
+     "month": 8,
+     "day": 7
+    },
+    "hour": 21,
+    "minute": 45,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tật Ách"
+    }
+   ]
+  },
+  "ty_文昌庙巳酉丑地申子辰陷寅午戌_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1986,
+     "month": 8,
+     "day": 7
+    },
+    "hour": 21,
+    "minute": 45,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phụ Mẫu"
+    }
+   ]
+  },
+  "ty_文昌庙巳酉丑地申子辰陷寅午戌_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1986,
+     "month": 8,
+     "day": 7
+    },
+    "hour": 21,
+    "minute": 45,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phụ Mẫu"
+    }
+   ]
+  },
+  "ty_文昌文曲_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1986,
+     "month": 8,
+     "day": 7
+    },
+    "hour": 21,
+    "minute": 45,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phụ Mẫu"
+    }
+   ]
+  },
+  "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_07": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1986,
+     "month": 8,
+     "day": 7
+    },
+    "hour": 21,
+    "minute": 45,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Quan Lộc"
+    }
+   ]
+  },
+  "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_12": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1986,
+     "month": 8,
+     "day": 7
+    },
+    "hour": 21,
+    "minute": 45,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Quan Lộc"
+    }
+   ]
+  },
+  "ty_贪狠庙辰戌丑未旺子午陷巳亥_12": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1986,
+     "month": 8,
+     "day": 7
+    },
+    "hour": 21,
+    "minute": 45,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phúc Đức"
+    }
+   ]
+  },
+  "ty_天马_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1986,
+     "month": 8,
+     "day": 7
+    },
+    "hour": 21,
+    "minute": 45,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phu Thê"
+    }
+   ]
+  },
+  "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_09": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1960,
+     "month": 2,
+     "day": 14
+    },
+    "hour": 22,
+    "minute": 47,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Điền Trạch"
+    }
+   ]
+  },
+  "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_06": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1960,
+     "month": 2,
+     "day": 14
+    },
+    "hour": 22,
+    "minute": 47,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phu Thê"
+    }
+   ]
+  },
+  "ty_禄存十二宫中皆入庙_05": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1960,
+     "month": 2,
+     "day": 14
+    },
+    "hour": 22,
+    "minute": 47,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phu Thê"
+    }
+   ]
+  },
+  "ty_太阳太阴拱照_06": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1960,
+     "month": 2,
+     "day": 14
+    },
+    "hour": 22,
+    "minute": 47,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_太阳太阴拱照_13": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1960,
+     "month": 2,
+     "day": 14
+    },
+    "hour": 22,
+    "minute": 47,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_文昌文曲_11": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1960,
+     "month": 2,
+     "day": 14
+    },
+    "hour": 22,
+    "minute": 47,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Huynh Đệ"
+    }
+   ]
+  },
+  "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_11": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1960,
+     "month": 2,
+     "day": 14
+    },
+    "hour": 22,
+    "minute": 47,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Huynh Đệ"
+    }
+   ]
+  },
+  "ty_文昌文曲_08": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1960,
+     "month": 2,
+     "day": 14
+    },
+    "hour": 22,
+    "minute": 47,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tật Ách"
+    }
+   ]
+  },
+  "ty_贪狠庙辰戌丑未旺子午陷巳亥_06": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1960,
+     "month": 2,
+     "day": 14
+    },
+    "hour": 22,
+    "minute": 47,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tật Ách"
+    }
+   ]
+  },
+  "ty_贪狠庙辰戌丑未旺子午陷巳亥_17": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1960,
+     "month": 2,
+     "day": 14
+    },
+    "hour": 22,
+    "minute": 47,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tật Ách"
+    }
+   ]
+  },
+  "ty_廉贞庙寅申利辰戌丑未陷巳亥_07": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1960,
+     "month": 2,
+     "day": 14
+    },
+    "hour": 22,
+    "minute": 47,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tật Ách"
+    }
+   ]
+  },
+  "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_04": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1960,
+     "month": 2,
+     "day": 14
+    },
+    "hour": 22,
+    "minute": 47,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tài Bạch"
+    }
+   ]
+  },
+  "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1991,
+     "month": 5,
+     "day": 10
+    },
+    "hour": 4,
+    "minute": 30,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phúc Đức"
+    }
+   ]
+  },
+  "ty_文昌文曲_04": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1991,
+     "month": 5,
+     "day": 10
+    },
+    "hour": 4,
+    "minute": 30,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phúc Đức"
+    }
+   ]
+  },
+  "ty_左右文昌位至台辅_05": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1991,
+     "month": 5,
+     "day": 10
+    },
+    "hour": 4,
+    "minute": 30,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phúc Đức"
+    }
+   ]
+  },
+  "ty_财宅_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1991,
+     "month": 5,
+     "day": 10
+    },
+    "hour": 4,
+    "minute": 30,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phúc Đức"
+    }
+   ]
+  },
+  "ty_廉贞庙寅申利辰戌丑未陷巳亥_11": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1991,
+     "month": 5,
+     "day": 10
+    },
+    "hour": 4,
+    "minute": 30,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Thiên Di"
+    }
+   ]
+  },
+  "ty_天马_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1991,
+     "month": 5,
+     "day": 10
+    },
+    "hour": 4,
+    "minute": 30,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phụ Mẫu"
+    }
+   ]
+  },
+  "ty_文昌庙巳酉丑地申子辰陷寅午戌_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1991,
+     "month": 5,
+     "day": 10
+    },
+    "hour": 4,
+    "minute": 30,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Quan Lộc"
+    }
+   ]
+  },
+  "ty_文昌庙巳酉丑地申子辰陷寅午戌_04": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1991,
+     "month": 5,
+     "day": 10
+    },
+    "hour": 4,
+    "minute": 30,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Quan Lộc"
+    }
+   ]
+  },
+  "ty_擎羊庙辰戌丑未陷子午卯酉_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1991,
+     "month": 5,
+     "day": 10
+    },
+    "hour": 4,
+    "minute": 30,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Quan Lộc"
+    }
+   ]
+  },
+  "ty_擎羊庙辰戌丑未陷子午卯酉_10": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1991,
+     "month": 5,
+     "day": 10
+    },
+    "hour": 4,
+    "minute": 30,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "luu",
+     "vi": "Quan Lộc",
+     "nam": 2003
+    }
+   ]
+  },
+  "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_17": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1982,
+     "month": 3,
+     "day": 8
+    },
+    "hour": 6,
+    "minute": 3,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phúc Đức"
+    }
+   ]
+  },
+  "ty_太阳太阴拱照_07": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1982,
+     "month": 3,
+     "day": 8
+    },
+    "hour": 6,
+    "minute": 3,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_文昌文曲_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1982,
+     "month": 3,
+     "day": 8
+    },
+    "hour": 6,
+    "minute": 3,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_太阴庙亥子丑旺寅酉戌陷卯辰巳_04": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1982,
+     "month": 3,
+     "day": 8
+    },
+    "hour": 6,
+    "minute": 3,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phụ Mẫu"
+    }
+   ]
+  },
+  "ty_太阳庙卯旺寅辰巳午陷子_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1982,
+     "month": 3,
+     "day": 8
+    },
+    "hour": 6,
+    "minute": 3,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Huynh Đệ"
+    }
+   ]
+  },
+  "ty_太阳太阴拱照_10": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1982,
+     "month": 3,
+     "day": 8
+    },
+    "hour": 6,
+    "minute": 3,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Huynh Đệ"
+    }
+   ]
+  },
+  "ty_廉贞庙寅申利辰戌丑未陷巳亥_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1982,
+     "month": 3,
+     "day": 8
+    },
+    "hour": 6,
+    "minute": 3,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Thiên Di"
+    }
+   ]
+  },
+  "ty_廉贞庙寅申利辰戌丑未陷巳亥_04": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1982,
+     "month": 3,
+     "day": 8
+    },
+    "hour": 6,
+    "minute": 3,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Thiên Di"
+    }
+   ]
+  },
+  "ty_廉贞庙寅申利辰戌丑未陷巳亥_05": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1982,
+     "month": 3,
+     "day": 8
+    },
+    "hour": 6,
+    "minute": 3,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Thiên Di"
+    }
+   ]
+  },
+  "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1982,
+     "month": 3,
+     "day": 8
+    },
+    "hour": 6,
+    "minute": 3,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Thiên Di"
+    }
+   ]
+  },
+  "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_13": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1982,
+     "month": 3,
+     "day": 8
+    },
+    "hour": 6,
+    "minute": 3,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Thiên Di"
+    }
+   ]
+  },
+  "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_06": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1982,
+     "month": 3,
+     "day": 8
+    },
+    "hour": 6,
+    "minute": 3,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phu Thê"
+    }
+   ]
+  },
+  "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_13": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1982,
+     "month": 3,
+     "day": 8
+    },
+    "hour": 6,
+    "minute": 3,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Điền Trạch"
+    }
+   ]
+  },
+  "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_15": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1982,
+     "month": 3,
+     "day": 8
+    },
+    "hour": 6,
+    "minute": 3,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Điền Trạch"
+    }
+   ]
+  },
+  "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_16": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1982,
+     "month": 3,
+     "day": 8
+    },
+    "hour": 6,
+    "minute": 3,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Điền Trạch"
+    }
+   ]
+  },
+  "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_05": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1982,
+     "month": 3,
+     "day": 8
+    },
+    "hour": 6,
+    "minute": 3,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "luu",
+     "vi": "Thiên Di",
+     "nam": 1991
+    }
+   ]
+  },
+  "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1959,
+     "month": 5,
+     "day": 11
+    },
+    "hour": 19,
+    "minute": 23,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Điền Trạch"
+    }
+   ]
+  },
+  "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_09": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1959,
+     "month": 5,
+     "day": 11
+    },
+    "hour": 19,
+    "minute": 23,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Điền Trạch"
+    }
+   ]
+  },
+  "ty_破军庙子午旺辰戌丑未陷卯酉_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1959,
+     "month": 5,
+     "day": 11
+    },
+    "hour": 19,
+    "minute": 23,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Điền Trạch"
+    }
+   ]
+  },
+  "ty_财宅_04": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1959,
+     "month": 5,
+     "day": 11
+    },
+    "hour": 19,
+    "minute": 23,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Điền Trạch"
+    }
+   ]
+  },
+  "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_15": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1959,
+     "month": 5,
+     "day": 11
+    },
+    "hour": 19,
+    "minute": 23,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tật Ách"
+    }
+   ]
+  },
+  "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1959,
+     "month": 5,
+     "day": 11
+    },
+    "hour": 19,
+    "minute": 23,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phu Thê"
+    }
+   ]
+  },
+  "ty_太阳庙卯旺寅辰巳午陷子_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1959,
+     "month": 5,
+     "day": 11
+    },
+    "hour": 19,
+    "minute": 23,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Quan Lộc"
+    }
+   ]
+  },
+  "ty_魁钺_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1959,
+     "month": 5,
+     "day": 11
+    },
+    "hour": 19,
+    "minute": 23,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_魁钺_05": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1959,
+     "month": 5,
+     "day": 11
+    },
+    "hour": 19,
+    "minute": 23,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_左右文昌位至台辅_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1959,
+     "month": 5,
+     "day": 11
+    },
+    "hour": 19,
+    "minute": 23,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_命宫_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1959,
+     "month": 5,
+     "day": 11
+    },
+    "hour": 19,
+    "minute": 23,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_擎羊庙辰戌丑未陷子午卯酉_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1959,
+     "month": 5,
+     "day": 11
+    },
+    "hour": 19,
+    "minute": 23,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Huynh Đệ"
+    }
+   ]
+  },
+  "ty_擎羊庙辰戌丑未陷子午卯酉_11": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1959,
+     "month": 5,
+     "day": 11
+    },
+    "hour": 19,
+    "minute": 23,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Huynh Đệ"
+    }
+   ]
+  },
+  "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_18": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2008,
+     "month": 5,
+     "day": 24
+    },
+    "hour": 3,
+    "minute": 13,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phụ Mẫu"
+    }
+   ]
+  },
+  "ty_天机庙子午旺辰酉陷丑未_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2008,
+     "month": 5,
+     "day": 24
+    },
+    "hour": 3,
+    "minute": 13,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_身宫_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2008,
+     "month": 5,
+     "day": 24
+    },
+    "hour": 3,
+    "minute": 13,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_贪狠庙辰戌丑未旺子午陷巳亥_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2008,
+     "month": 5,
+     "day": 24
+    },
+    "hour": 3,
+    "minute": 13,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tử Tức"
+    }
+   ]
+  },
+  "ty_廉贞庙寅申利辰戌丑未陷巳亥_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2008,
+     "month": 5,
+     "day": 24
+    },
+    "hour": 3,
+    "minute": 13,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Nô Bộc"
+    }
+   ]
+  },
+  "ty_擎羊庙辰戌丑未陷子午卯酉_12": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2008,
+     "month": 5,
+     "day": 24
+    },
+    "hour": 3,
+    "minute": 13,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "luu",
+     "vi": "Phúc Đức",
+     "nam": 2046
+    }
+   ]
+  },
+  "ty_太阳太阴拱照_08": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1953,
+     "month": 11,
+     "day": 25
+    },
+    "hour": 17,
+    "minute": 15,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tật Ách"
+    }
+   ]
+  },
+  "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_04": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1953,
+     "month": 11,
+     "day": 25
+    },
+    "hour": 17,
+    "minute": 15,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Thiên Di"
+    }
+   ]
+  },
+  "ty_科权禄_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1986,
+     "month": 7,
+     "day": 10
+    },
+    "hour": 6,
+    "minute": 50,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2004,
+     "month": 2,
+     "day": 13
+    },
+    "hour": 16,
+    "minute": 39,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Điền Trạch"
+    }
+   ]
+  },
+  "ty_太阳庙卯旺寅辰巳午陷子_05": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2004,
+     "month": 2,
+     "day": 13
+    },
+    "hour": 16,
+    "minute": 39,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tài Bạch"
+    }
+   ]
+  },
+  "ty_太阳太阴拱照_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2004,
+     "month": 2,
+     "day": 13
+    },
+    "hour": 16,
+    "minute": 39,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_破军庙子午旺辰戌丑未陷卯酉_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2004,
+     "month": 2,
+     "day": 13
+    },
+    "hour": 16,
+    "minute": 39,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_贪狠庙辰戌丑未旺子午陷巳亥_05": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2005,
+     "month": 1,
+     "day": 3
+    },
+    "hour": 18,
+    "minute": 3,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_贪狠庙辰戌丑未旺子午陷巳亥_07": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2005,
+     "month": 1,
+     "day": 3
+    },
+    "hour": 18,
+    "minute": 3,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_贪狠庙辰戌丑未旺子午陷巳亥_08": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2005,
+     "month": 1,
+     "day": 3
+    },
+    "hour": 18,
+    "minute": 3,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_贪狠庙辰戌丑未旺子午陷巳亥_18": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2005,
+     "month": 1,
+     "day": 3
+    },
+    "hour": 18,
+    "minute": 3,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_纳音_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2005,
+     "month": 1,
+     "day": 3
+    },
+    "hour": 18,
+    "minute": 3,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_禄存十二宫中皆入庙_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1969,
+     "month": 6,
+     "day": 21
+    },
+    "hour": 8,
+    "minute": 53,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Điền Trạch"
+    }
+   ]
+  },
+  "ty_财宅_05": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1969,
+     "month": 6,
+     "day": 21
+    },
+    "hour": 8,
+    "minute": 53,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Điền Trạch"
+    }
+   ]
+  },
+  "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_07": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1969,
+     "month": 6,
+     "day": 21
+    },
+    "hour": 8,
+    "minute": 53,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phúc Đức"
+    }
+   ]
+  },
+  "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_09": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1956,
+     "month": 4,
+     "day": 25
+    },
+    "hour": 11,
+    "minute": 36,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phu Thê"
+    }
+   ]
+  },
+  "ty_天同庙巳亥旺子申陷午_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1956,
+     "month": 4,
+     "day": 25
+    },
+    "hour": 11,
+    "minute": 36,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tật Ách"
+    }
+   ]
+  },
+  "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_19": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1972,
+     "month": 4,
+     "day": 6
+    },
+    "hour": 18,
+    "minute": 41,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_11": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1972,
+     "month": 4,
+     "day": 6
+    },
+    "hour": 18,
+    "minute": 41,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Thiên Di"
+    }
+   ]
+  },
+  "ty_廉贞庙寅申利辰戌丑未陷巳亥_06": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1972,
+     "month": 4,
+     "day": 6
+    },
+    "hour": 18,
+    "minute": 41,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Điền Trạch"
+    }
+   ]
+  },
+  "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2002,
+     "month": 3,
+     "day": 21
+    },
+    "hour": 0,
+    "minute": 22,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phu Thê"
+    }
+   ]
+  },
+  "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_05": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2002,
+     "month": 3,
+     "day": 21
+    },
+    "hour": 0,
+    "minute": 22,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phu Thê"
+    }
+   ]
+  },
+  "ty_天相庙子午丑寅申地辰戌巳亥未陷卯酉_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2002,
+     "month": 3,
+     "day": 21
+    },
+    "hour": 0,
+    "minute": 22,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phúc Đức"
+    }
+   ]
+  },
+  "ty_文昌文曲_12": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2002,
+     "month": 3,
+     "day": 21
+    },
+    "hour": 0,
+    "minute": 22,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_文昌文曲_07": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2002,
+     "month": 3,
+     "day": 21
+    },
+    "hour": 0,
+    "minute": 22,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "han",
+     "vi": "Thiên Di"
+    }
+   ]
+  },
+  "ty_贪狠庙辰戌丑未旺子午陷巳亥_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2011,
+     "month": 6,
+     "day": 26
+    },
+    "hour": 5,
+    "minute": 51,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_贪狠庙辰戌丑未旺子午陷巳亥_16": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2011,
+     "month": 6,
+     "day": 26
+    },
+    "hour": 5,
+    "minute": 51,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_天相庙子午丑寅申地辰戌巳亥未陷卯酉_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1968,
+     "month": 5,
+     "day": 5
+    },
+    "hour": 17,
+    "minute": 28,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tử Tức"
+    }
+   ]
+  },
+  "ty_左右文昌位至台辅_08": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1968,
+     "month": 5,
+     "day": 5
+    },
+    "hour": 17,
+    "minute": 28,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tử Tức"
+    }
+   ]
+  },
+  "ty_天同庙巳亥旺子申陷午_05": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1968,
+     "month": 5,
+     "day": 5
+    },
+    "hour": 17,
+    "minute": 28,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_纳音_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1968,
+     "month": 5,
+     "day": 5
+    },
+    "hour": 17,
+    "minute": 28,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_魁钺_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1948,
+     "month": 11,
+     "day": 9
+    },
+    "hour": 14,
+    "minute": 59,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_劫空_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1948,
+     "month": 11,
+     "day": 9
+    },
+    "hour": 14,
+    "minute": 59,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_天机庙子午旺辰酉陷丑未_05": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1960,
+     "month": 3,
+     "day": 10
+    },
+    "hour": 4,
+    "minute": 33,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_太阴庙亥子丑旺寅酉戌陷卯辰巳_06": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1960,
+     "month": 3,
+     "day": 10
+    },
+    "hour": 4,
+    "minute": 33,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_贪狠庙辰戌丑未旺子午陷巳亥_04": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1966,
+     "month": 8,
+     "day": 25
+    },
+    "hour": 17,
+    "minute": 15,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_08": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2007,
+     "month": 5,
+     "day": 20
+    },
+    "hour": 2,
+    "minute": 46,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phụ Mẫu"
+    }
+   ]
+  },
+  "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1961,
+     "month": 3,
+     "day": 20
+    },
+    "hour": 6,
+    "minute": 51,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_贪狠庙辰戌丑未旺子午陷巳亥_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1961,
+     "month": 3,
+     "day": 20
+    },
+    "hour": 6,
+    "minute": 51,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_贪狠庙辰戌丑未旺子午陷巳亥_15": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1961,
+     "month": 3,
+     "day": 20
+    },
+    "hour": 6,
+    "minute": 51,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1996,
+     "month": 9,
+     "day": 21
+    },
+    "hour": 7,
+    "minute": 4,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_14": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1995,
+     "month": 6,
+     "day": 10
+    },
+    "hour": 13,
+    "minute": 1,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phúc Đức"
+    }
+   ]
+  },
+  "ty_太阳庙卯旺寅辰巳午陷子_06": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1959,
+     "month": 10,
+     "day": 6
+    },
+    "hour": 19,
+    "minute": 41,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_太阳太阴拱照_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1959,
+     "month": 10,
+     "day": 6
+    },
+    "hour": 19,
+    "minute": 41,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_太阳太阴拱照_05": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1959,
+     "month": 10,
+     "day": 6
+    },
+    "hour": 19,
+    "minute": 41,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_文昌文曲_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1959,
+     "month": 10,
+     "day": 6
+    },
+    "hour": 19,
+    "minute": 41,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_左右文昌位至台辅_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1959,
+     "month": 10,
+     "day": 6
+    },
+    "hour": 19,
+    "minute": 41,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_擎羊庙辰戌丑未陷子午卯酉_05": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2011,
+     "month": 5,
+     "day": 17
+    },
+    "hour": 16,
+    "minute": 12,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_科权禄_05": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1951,
+     "month": 8,
+     "day": 27
+    },
+    "hour": 6,
+    "minute": 30,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_天相庙子午丑寅申地辰戌巳亥未陷卯酉_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1978,
+     "month": 7,
+     "day": 10
+    },
+    "hour": 5,
+    "minute": 21,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_财帛_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1978,
+     "month": 7,
+     "day": 10
+    },
+    "hour": 5,
+    "minute": 21,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tài Bạch"
+    }
+   ]
+  },
+  "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_06": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1964,
+     "month": 6,
+     "day": 21
+    },
+    "hour": 12,
+    "minute": 10,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phu Thê"
+    }
+   ]
+  },
+  "ty_科权禄_09": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1964,
+     "month": 6,
+     "day": 21
+    },
+    "hour": 12,
+    "minute": 10,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phúc Đức"
+    }
+   ]
+  },
+  "ty_财福_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1964,
+     "month": 6,
+     "day": 21
+    },
+    "hour": 12,
+    "minute": 10,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phúc Đức"
+    }
+   ]
+  },
+  "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_07": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1954,
+     "month": 5,
+     "day": 12
+    },
+    "hour": 1,
+    "minute": 24,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_财宅_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1954,
+     "month": 5,
+     "day": 12
+    },
+    "hour": 1,
+    "minute": 24,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tài Bạch"
+    }
+   ]
+  },
+  "ty_廉贞庙寅申利辰戌丑未陷巳亥_12": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1954,
+     "month": 5,
+     "day": 12
+    },
+    "hour": 1,
+    "minute": 24,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Quan Lộc"
+    }
+   ]
+  },
+  "ty_天机庙子午旺辰酉陷丑未_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1967,
+     "month": 8,
+     "day": 2
+    },
+    "hour": 1,
+    "minute": 2,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phúc Đức"
+    }
+   ]
+  },
+  "ty_天同庙巳亥旺子申陷午_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1967,
+     "month": 8,
+     "day": 2
+    },
+    "hour": 1,
+    "minute": 2,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phu Thê"
+    }
+   ]
+  },
+  "ty_太阳庙卯旺寅辰巳午陷子_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1967,
+     "month": 8,
+     "day": 2
+    },
+    "hour": 1,
+    "minute": 2,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_10": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1973,
+     "month": 8,
+     "day": 18
+    },
+    "hour": 22,
+    "minute": 38,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Huynh Đệ"
+    }
+   ]
+  },
+  "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_14": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1973,
+     "month": 8,
+     "day": 18
+    },
+    "hour": 22,
+    "minute": 38,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phúc Đức"
+    }
+   ]
+  },
+  "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_24": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1959,
+     "month": 2,
+     "day": 11
+    },
+    "hour": 2,
+    "minute": 40,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_破军庙子午旺辰戌丑未陷卯酉_05": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2002,
+     "month": 9,
+     "day": 1
+    },
+    "hour": 4,
+    "minute": 50,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_破军庙子午旺辰戌丑未陷卯酉_06": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1957,
+     "month": 11,
+     "day": 10
+    },
+    "hour": 14,
+    "minute": 2,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Quan Lộc"
+    }
+   ]
+  },
+  "ty_禄存十二宫中皆入庙_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1993,
+     "month": 3,
+     "day": 9
+    },
+    "hour": 8,
+    "minute": 31,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1984,
+     "month": 5,
+     "day": 3
+    },
+    "hour": 7,
+    "minute": 58,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_禄存十二宫中皆入庙_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1993,
+     "month": 9,
+     "day": 6
+    },
+    "hour": 8,
+    "minute": 25,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_破军庙子午旺辰戌丑未陷卯酉_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1993,
+     "month": 9,
+     "day": 6
+    },
+    "hour": 8,
+    "minute": 25,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Thiên Di"
+    }
+   ]
+  },
+  "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1970,
+     "month": 12,
+     "day": 8
+    },
+    "hour": 21,
+    "minute": 18,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_13": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1972,
+     "month": 6,
+     "day": 1
+    },
+    "hour": 15,
+    "minute": 57,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_科权禄_04": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1962,
+     "month": 5,
+     "day": 16
+    },
+    "hour": 14,
+    "minute": 48,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_太阴庙亥子丑旺寅酉戌陷卯辰巳_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2007,
+     "month": 6,
+     "day": 24
+    },
+    "hour": 20,
+    "minute": 9,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Điền Trạch"
+    }
+   ]
+  },
+  "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_06": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1973,
+     "month": 3,
+     "day": 28
+    },
+    "hour": 6,
+    "minute": 22,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phu Thê"
+    }
+   ]
+  },
+  "ty_左右文昌位至台辅_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1969,
+     "month": 5,
+     "day": 24
+    },
+    "hour": 21,
+    "minute": 37,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_10": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2011,
+     "month": 9,
+     "day": 5
+    },
+    "hour": 16,
+    "minute": 3,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_文曲庙巳酉丑地申子辰陷寅午戌_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2000,
+     "month": 2,
+     "day": 12
+    },
+    "hour": 18,
+    "minute": 6,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tật Ách"
+    }
+   ]
+  },
+  "ty_文曲庙巳酉丑地申子辰陷寅午戌_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2000,
+     "month": 2,
+     "day": 12
+    },
+    "hour": 18,
+    "minute": 6,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "han",
+     "vi": "Tật Ách"
+    }
+   ]
+  },
+  "ty_太阴庙亥子丑旺寅酉戌陷卯辰巳_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1986,
+     "month": 7,
+     "day": 5
+    },
+    "hour": 1,
+    "minute": 28,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Phu Thê"
+    }
+   ]
+  },
+  "ty_太阳太阴拱照_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1965,
+     "month": 8,
+     "day": 7
+    },
+    "hour": 15,
+    "minute": 24,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_贪狠庙辰戌丑未旺子午陷巳亥_10": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1987,
+     "month": 12,
+     "day": 12
+    },
+    "hour": 23,
+    "minute": 4,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_09": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1978,
+     "month": 2,
+     "day": 6
+    },
+    "hour": 23,
+    "minute": 43,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "luu",
+     "vi": "Điền Trạch",
+     "nam": 2078
+    }
+   ]
+  },
+  "ty_太阴庙亥子丑旺寅酉戌陷卯辰巳_05": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2008,
+     "month": 8,
+     "day": 11
+    },
+    "hour": 19,
+    "minute": 30,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_左右文昌位至台辅_07": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1964,
+     "month": 4,
+     "day": 9
+    },
+    "hour": 19,
+    "minute": 15,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_擎羊庙辰戌丑未陷子午卯酉_07": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1971,
+     "month": 9,
+     "day": 9
+    },
+    "hour": 23,
+    "minute": 38,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "luu",
+     "vi": "Mệnh",
+     "nam": 2070
+    }
+   ]
+  },
+  "ty_禄存十二宫中皆入庙_06": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2003,
+     "month": 8,
+     "day": 13
+    },
+    "hour": 18,
+    "minute": 59,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_14": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1971,
+     "month": 9,
+     "day": 28
+    },
+    "hour": 23,
+    "minute": 20,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Điền Trạch"
+    }
+   ]
+  },
+  "ty_天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷_07": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1964,
+     "month": 2,
+     "day": 2
+    },
+    "hour": 12,
+    "minute": 57,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Điền Trạch"
+    }
+   ]
+  },
+  "ty_擎羊庙辰戌丑未陷子午卯酉_09": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2010,
+     "month": 7,
+     "day": 25
+    },
+    "hour": 23,
+    "minute": 16,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_04": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1994,
+     "month": 6,
+     "day": 14
+    },
+    "hour": 17,
+    "minute": 18,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Điền Trạch"
+    }
+   ]
+  },
+  "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_16": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1992,
+     "month": 6,
+     "day": 13
+    },
+    "hour": 23,
+    "minute": 9,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_擎羊庙辰戌丑未陷子午卯酉_08": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1980,
+     "month": 1,
+     "day": 3
+    },
+    "hour": 22,
+    "minute": 58,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "luu",
+     "vi": "Mệnh",
+     "nam": 2054
+    }
+   ]
+  },
+  "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_08": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1989,
+     "month": 11,
+     "day": 16
+    },
+    "hour": 3,
+    "minute": 51,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tài Bạch"
+    }
+   ]
+  },
+  "ty_天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1989,
+     "month": 11,
+     "day": 16
+    },
+    "hour": 3,
+    "minute": 51,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_擎羊庙辰戌丑未陷子午卯酉_17": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2000,
+     "month": 10,
+     "day": 3
+    },
+    "hour": 21,
+    "minute": 47,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1978,
+     "month": 3,
+     "day": 12
+    },
+    "hour": 16,
+    "minute": 42,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_05": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1978,
+     "month": 3,
+     "day": 12
+    },
+    "hour": 16,
+    "minute": 42,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_贪狠庙辰戌丑未旺子午陷巳亥_13": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1975,
+     "month": 10,
+     "day": 2
+    },
+    "hour": 12,
+    "minute": 30,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tử Tức"
+    }
+   ]
+  },
+  "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_06": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1954,
+     "month": 7,
+     "day": 11
+    },
+    "hour": 12,
+    "minute": 13,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_科权禄_10": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1965,
+     "month": 5,
+     "day": 1
+    },
+    "hour": 2,
+    "minute": 51,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Nô Bộc"
+    }
+   ]
+  },
+  "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1967,
+     "month": 7,
+     "day": 10
+    },
+    "hour": 4,
+    "minute": 19,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_天同庙巳亥旺子申陷午_04": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1977,
+     "month": 12,
+     "day": 11
+    },
+    "hour": 6,
+    "minute": 24,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_11": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1961,
+     "month": 2,
+     "day": 12
+    },
+    "hour": 12,
+    "minute": 50,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Tật Ách"
+    }
+   ]
+  },
+  "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_10": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1987,
+     "month": 9,
+     "day": 6
+    },
+    "hour": 20,
+    "minute": 40,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "luu",
+     "vi": "Tật Ách",
+     "nam": 2047
+    }
+   ]
+  },
+  "ty_廉贞庙寅申利辰戌丑未陷巳亥_08": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1969,
+     "month": 2,
+     "day": 7
+    },
+    "hour": 1,
+    "minute": 54,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "cung",
+     "vi": "Mệnh"
+    }
+   ]
+  },
+  "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_11": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1954,
+     "month": 10,
+     "day": 14
+    },
+    "hour": 4,
+    "minute": 32,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": [
+    {
+     "loai": "luu",
+     "vi": "Mệnh",
+     "nam": 2040
+    }
+   ]
+  }
+ }
+}

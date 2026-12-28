@@ -2,9 +2,9 @@
 
 > **Đọc file này để HIỂU hệ thống** (có gì, ở đâu, vì sao vậy). Muốn biết **làm việc thế nào** thì đọc `PLAYBOOK.md`.
 > Người mới (hoặc một phiên làm việc mới) chỉ cần hai file này + `SOURCES.md` khi cần nguồn; không phải đọc lại code.
-> Chốt ngày 28/12/2026 (sau đợt 8). Con số đếm (test, file, kích thước) là của thời điểm đó — cách đếm lại ghi ở từng mục.
+> Chốt ngày 28/12/2026 (sau đợt 9). Con số đếm (test, file, kích thước) là của thời điểm đó — cách đếm lại ghi ở từng mục.
 > Tài liệu này có thể lỗi thời. Sau khi đổi code/data chạy `python3 -I packages/engine/scripts/kiem-tai-lieu.py` — kiểm mọi đường dẫn, cờ lệnh, route, tên hàm ghi ở đây còn tồn tại (Phụ lục B).
-> Tính đến 28/12/2026 (sau đợt 8): engine ≈ 9.480 dòng TS (41 file), 47 file data JSON (26 + 15 + 6), 28 file test / 521 test, 20 script Python ở `scripts/` (+ 12 trong `scripts/tu-vi-luan-kiem-tra/`) + 4 script TS.
+> Tính đến 28/12/2026 (sau đợt 9): engine ≈ 9.920 dòng TS (43 file), 50 file data JSON (26 + 18 + 6), 32 file test / 1165 test, 29 script Python ở `scripts/` (+ 9 trong `scripts/tu-vi-luan-kiem-tra/`) + 7 script TS.
 
 ---
 
@@ -269,6 +269,7 @@ Trạng thái khóa tại 28/12/2026 sau đợt 8 (đổi thì phải cập nh�
 | Đợt 6 | 28/12 | Luận giải Tử Vi theo 《紫微斗數全書》 (550 đoạn) | `luan-giai.json`, `luan-giai-tu-vi.ts`, API `/api/tu-vi/luan-giai`, CLI `--luan-giai`, web `TuViLuanGiaiView`; SOURCES §2.6 |
 | Đợt 7 | 28/12 | Bổ sung phần còn lại của 《全書》 (539 đoạn): Mệnh theo chi, sao ở chi, lưu niên theo chi, cách cục, 论诸星同垣, phú/luận người/thập đẳng luận; thêm lớp **parser câu luật** và **oracle Python** | `luan-giai-dot7.json`, `luan-giai-tu-vi-dot7.ts`, `bo-sung-tu-vi-luan-dot7.py` + `tu-vi-luan-dot7-*.py`, audit K2; SOURCES §2.7 |
 | Đợt 8 + 8B | 28/12 | Độ sâu luận Tử Vi: **bảng luật điều kiện tay** cho 225 câu 论诸星同垣 (khung kiểm phủ từng ký tự; luật cung / luật hạn / luật lưu), 8 cách 定杂局 gắn vào đại hạn, **sách Tử Vi thứ hai** 《紫微斗數》續道藏本 (chỉ phần theo giờ sinh — 43 đoạn); sửa 3 lỗi oracle (tam phương tứ chính, cung Thân, giáp nhóm đối xứng) | `tu-vi-luan-dot7-tohop-bang.py`, `tu-vi-luan-dot7-tohop-luat.py`, oracle mục H/I, `luan-giai-dot8-dao.json`, `luan-giai-tu-vi-dot8-dao.ts`, `bo-sung-tu-vi-luan-dot8-dao.py`, audit K3; SOURCES §2.8 |
+| Đợt 9 | 28/12 | **"Tìm nguồn cho đủ"** + **lá số 十八飛星**: 12 câu luật + 17 cách "không dò" có định nghĩa cắt máy (昼生/夜生 續道藏本; 空亡 = 截路空亡 + 旬空; vòng nạp âm 12 giai đoạn; ngũ hành 25 sao từ 捷览; 明禄暗禄; chú 捷览 cho cách 见前批注); quét phủ phát hiện 6 cách đợt 7 không bao giờ khớp (1 lỗi điều kiện, 3 đọc lại, 2 bất khả thi cấu trúc kèm `chungMinh`); 228/228 câu luật + 48/48 cách có lá mẫu phủ (TS so oracle sha256 trên 276 lá); lá số 十八飛星 (data 23 sao/12 cung, oracle tự kiểm thí dụ sách, TS + CLI `--phi-tinh` + API `/api/tu-vi/phi-tinh`, 20 fixtures); phần còn lại của sách thứ hai cắt máy 1334 đoạn, dịch 10 lô flash (phiên chính đọc hết), nhóm `sach2` chỉ hiển thị tham khảo | `nap-am-truong-sinh.py`, `tu-vi-ngu-hanh-sao.py`, `tu-vi-thap-bat-phi-tinh.py`, `tu-vi-thap-bat-phi-oracle.py`, `phi-tinh.ts`, `tu-vi-dot9-cat-con-lai.py`, `tu-vi-dot9-gop-dich.py`, `bo-sung-tu-vi-dot9-sach2.py`, `tu-vi-luan-dot7-phu-luat.ts` + `phu-luat.json`/`phu-cach.json`/`phu-oracle.json`, `luan-giai-tu-vi-dot9-cau-truc.test.ts`, `thap-bat-phi-tinh.json`, `tu-vi-dot9-sach2-con-lai.json`, SOURCES §2.9 |
 
 Sự cố đã xử lý (để không lặp): 27–28/12 thư mục memory của dự án từng bị chuyển vào Thùng rác (bản ghi chú đầy đủ 28 KB nằm ở `~/.Trash/draft-16f018d9-…/memory/tu-binh-project-location.md`; nội dung cần thiết đã đưa vào HANDBOOK/PLAYBOOK này).
 
@@ -291,11 +292,106 @@ Sự cố đã xử lý (để không lặp): 27–28/12 thư mục memory của
 - **Bảng luật điều kiện đợt 8** (đọc §2.8 SOURCES trước khi sửa): luật do NGƯỜI LẬP viết trong `tu-vi-luan-dot7-tohop-bang.py`, không do parser; `dk` = điều kiện bắt buộc (chú sách nói 方论 / 合格 / 合局 / 俱到), `bt` = biến thể chỉ in không chặn (chú chỉ nói mức độ), `vong` = câu nhiều vế (vế nào khớp thì lấy kết luận vế ấy). Câu ghi "mọi cung" nhưng chú của sách buộc ở Mệnh/Thân thì chuyển về Mệnh / Thân Mệnh và ghi `ghiChu` "theo chú: …" (22 câu). Luật ghi cung "Thân" được đánh giá ở cung có cờ `cuThan` (Thân cung giữ tên cung gốc). 17 câu không dò: sách không định nghĩa (sinh ngày/đêm, Không Vong, Mệnh mạnh/yếu, vòng Trường Sinh nạp âm, "二官符"…) — ghi lý do từng câu, không tự chọn ngưỡng. Điều kiện độ sáng chỉ xét sao có mặt ở cung (sao cùng tam phương tứ chính không xét).
 - **8 cách 定杂局 là cách của ĐẠI HẠN**: đánh giá tại từng đại hạn trong `cachHan`; 2 cách có định nghĩa cơ học (风云际会 = tam phương tứ chính của cung hạn có Lộc Tồn hoặc Hóa Lộc **và** có Thiên Mã; 衣锦还乡 = hạn kết thúc sau 40 tuổi **và** vòng Trường Sinh của cung hạn là Mộ), 6 cách không dò. Phần sách nói thêm không đo được ("身命虽弱") in ở dòng "thêm (engine không kiểm)".
 - **Sách Tử Vi thứ hai chỉ lấy phần theo giờ sinh**: 《紫微斗數》續道藏本 dùng hệ sao 十八飛星 với phép an riêng — không trộn vào hệ 14 chính tinh của engine; ranh giới khắc trong giờ sách không định nghĩa nên không chọn theo phút, không gắn nhãn khớp.
+- **Phân loại 陰陽 của 10 can trong lá số 十八飛星 theo SÁCH**: 「甲丙戊庚壬屬陰，乙丁己辛癸屬陽」 (ngược cách chia quen thuộc) — cả hai bản đều chép vậy; dùng cho đại hạn/tiểu vận của lá số này. Đại hạn KHÔNG có tuổi khởi hạn trong sách → kết quả chỉ ghi chuỗi cung, không bịa số tuổi.
+- **Thân cung 十八飛星 = 2,5 ngày/cung逆數 từ cung 天杖**, ngày qua cung nêu tường minh 3/8/13/18/23/28 (giờ 午 chưa qua, từ giờ 未 qua) → công thức t = (ngày−1) + 0,5 nếu giờ từ 未 trở đi; cung = chi 天杖 − ⌊t/2,5⌋.
+- **Nhóm sach2 (phần còn lại sách thứ hai) chỉ hiển thị tham khảo** — 1334 đoạn gồm các bài thơ/luận hạn của hệ 十八飛星, không gắn điều kiện tính vào engine; 太乙金井局 là bảng hình không có văn giải.
 - **Quy ước cát/hung áp cho cả văn xuôi**: flash dịch 吉 là "lành" (đợt 8B sửa 5 chỗ) — máy kiểm theo vế (`ra-soat-nguon.py`) rồi vẫn phải đọc.
 
 ## 7. Cạm bẫy đã gặp (mỗi dòng là một lần bị thật)
 
+**Đợt 9**
+- `sha256(duong)` băm nhầm CHUỖI ĐƯỜNG DẪN (duong.encode()) thay vì nội dung file — cutter A-2 ghi sha sai, audit chặn kịp; helper phải luôn `open(...).read()`.
+- `dict(sorted(...))` theo id kiểu chuỗi làm dz9_g_999 đứng sau dz9_g_1334 — sort phải theo (tiền tố, SỐ).
+- `vongNapAm` tra NGƯỢC chiều (lấy chi theo tên giai đoạn thay vì tên giai đoạn theo chi) — chỉ lộ ra khi quét phủ lá mẫu; mọi bảng tra hai chiều phải có test ở cả hai chiều.
+- Câu 例 của bản Đạo Tạng tưởng bị đứt vì đọc bằng `awk substr` 180 ký tự — kiểm nguyên văn phải in ĐỦ dòng.
+- Hàm đánh giá điều kiện cách cục cũ của oracle (danh_gia_dk — đã bỏ) đè lên `_cuoi` khi chèn hằng — chèn khối mới phải giữ nguyên hàm sẵn có; chạy oracle TRƯỚC KHI sửa bảng để sớm thấy NameError.
+- **Gộp lô dịch làm mất 239/258 ghi chú** (thấy lúc soát trước khi commit): khối ghi `ghiChu` của `tu-vi-dot9-gop-dich.py` bị thụt lề ra ngoài vòng lặp khi bổ sung bước bỏ bản mẫu wiki → chỉ lô 01 có ghi chú. Audit im lặng vì nó so data với file nghiên cứu mà cả hai cùng thiếu; sau đó ghi chú lại được chép dưới khóa `dichGhiChu`, trong khi bản TS chỉ gắn `ghiChu` như đợt 8B. Bài học: script nạp đầu vào từ ngoài (lô dịch, file người khác gửi) phải tự kiểm số mục vào = số mục ra; test phải đi tới ĐÚNG khóa người dùng thấy.
+- **Generator nối chuỗi ở mỗi lần chạy**: `bo-sung-tu-vi-dot9-sach2.py` gắn đuôi `source`/`note` mỗi lần chạy → chạy 4 lần thì phần đợt 9 lặp 4 lần. Generator phải chạy lại được (gỡ phần của lần trước rồi nối một lần); kiểm bằng cách sinh hai lần so sha và so với bản `git show HEAD:` của data. Sinh lại từ bản HEAD khi file trên đĩa đã bị lần chạy cũ làm hỏng.
+- **Sort toàn bộ theo id làm xáo thứ tự đoạn cũ**: 43 đoạn đợt 8B bị sắp lại theo mã Unicode thay vì thứ tự sách (kết quả từng nhóm không đổi nhưng file thì khác). Thêm đoạn mới vào data có thứ tự phải GIỮ thứ tự gốc của đoạn cũ, chỉ sắp theo số cho đoạn mới.
+- Quy tắc kiểm chính tả "chi 子 = Tý" viết bằng `\bTí\b` trong JS khớp nhầm "Tính" (biên từ của JS chỉ tính ASCII) — dùng `(?<![\p{L}])…(?![\p{L}])` với cờ `u`.
+
 **Dữ liệu & trích dẫn**
+- Số dòng bản thảo phải đếm bằng `split('\n')`, **không dùng `splitlines()`** (ký tự sang trang `\f` của pdftotext làm báo "số dòng SAI" oan).
+- Bản Wikisource xuống dòng giữa chừng, in đậm `'''…'''`, dùng `-{}-`, `{{另|A|B}}`, `{{*|…}}` → so chuỗi sau khi bỏ khoảng trắng và markup; đếm dòng bằng offset gốc.
+- Thêm thư mục bản thảo mới vào `docs/tham-khao/raw/` thì phải thêm vào mọi `Kho(...)`/glob của `ra-soat-nguon.py` (KHO_CT, KHO_TV, kho_e…) nếu không trích sẽ bị báo KHÔNG khớp.
+- Khi thêm quote vào `khoQuyet` (Tử Vi): mỗi dòng một đoạn dạng `<nhãn nguồn>: <nguyên văn>`; không dán nhãn giải thích vào giữa đoạn trích; giải thích dài để ở `ghiChu`.
+- Trước khi ghi "chưa tìm thấy cổ thư" cho một bảng: **grep lại toàn bộ bản thảo đã tải** (天魁天钺诀, 安斗君诀, 安截路空亡诀 từng nằm sẵn trong raw mà vẫn bị ghi "chỉ nguồn Việt").
+- `sorted()` tên Việt theo mã Unicode đặt "Quý" trước "Ất" → so danh sách can/chi bằng tập hợp hoặc theo chỉ số, không so `sorted`.
+- Trang hocvienlyso.org: thân bài nằm giữa dòng "Đánh giá post" và "Tags:"; phần còn lại là menu — đừng in cả file.
+- Tên trang Wikisource không phải lúc nào cũng `周易/<tenHan>` (2 trang dùng chữ giản thể) → tra bằng `thoan.tenTrang`. Đại tượng trong data không có tiền tố "象曰".
+
+**Generator & script**
+- Script nạp có thể **dựng lại cả một file data từ đầu** (vd `bo-sung-tu-vi-dot3.py` dựng lại `dau-quan-luu-thang.json`) → phần do script khác ghi vào cùng file phải được script đó chụp lại ở đầu (đã làm cho `thang-sau`, các mục `[đợt 4b]`). Trước khi thêm ghi vào một file data, kiểm xem script nào dựng lại file ấy. `doc()` của các script đòi file đúng định dạng `json.dumps(indent=2) + '\n'`.
+- **Không bao giờ "thử chạy" script có ghi dữ liệu** để xem nó có chạy được: 28/12 chạy nhầm script gộp bản dịch làm mất 61 sửa tay trong file nghiên cứu (phục hồi được vì data sinh ra vẫn đúng). Script gộp đợt 7 giờ cần cờ `--ghi-de`; muốn kiểm thì đọc code hoặc thêm cờ chỉ-kiểm.
+- Trích trong JSON dump có `\t` escape → regex URL phải dừng ở backslash; tên trang có ngoặc `_(四庫全書本)/` cần regex cho phép; regex lấy 「…」 phải cho lồng 1 cấp.
+- Sửa bản dịch: sửa ở **file nghiên cứu** (hoặc `dich-thap-duc/output/` với Kinh Dịch) rồi sinh lại; KHÔNG sửa data. Với luận giải đợt 5–7: sửa bằng bảng SUA (`tu-vi-luan-sua-dich*.py` — assert chuỗi cũ xuất hiện đúng 1 lần, ghi `dichGhiChu`), không sửa trực tiếp JSON.
+- Chạy `cmd | tail` làm mất exit code thật → với test/audit phải xem dòng kết quả trong output.
+
+**Kiểm chứng**
+- Vitest không kiểm kiểu: test của flash có thể xanh mà `npm run typecheck` báo lỗi kiểu hẹp ở web/BE.
+- Flash làm đúng **mức hợp đồng** thôi: đợt 6 bỏ sót cách viết tắt ("加羊火") và phủ định ("太阳同无四杀"); trước khi viết hợp đồng hãy QUÉT dữ liệu thật để biết các biến thể.
+- Ghi chú của agent nghiên cứu ("cái này không thể xảy ra") có thể sai — kiểm bằng dữ liệu trước khi viết assert.
+- Bảng tìm được ở đợt sau có thể lộ lỗi code: chạy cả ví dụ mà quy tắc phải đi theo HƯỚNG NGƯỢC với ví dụ cũ (Thân cung) trước khi kết luận "khớp".
+- Test độc lập phải suy từ nguyên văn/đặc tả, không chép từ một lần chạy của oracle (đợt 7 sửa kỳ vọng của chính mình 3 lần vì chép kết quả cũ).
+- Snapshot/oracle chỉ chứng minh "TS = oracle"; sau khi xanh vẫn phải đọc kết quả thật (CLI/web) đối chiếu nguyên văn.
+- **Port đúng oracle thì hai bản cùng sai** (28/12, đợt 8: phép giáp nhóm đối xứng sai ở oracle, bản TS port y hệt, test xanh) → sau khi xanh phải **đọc lại oracle** và viết test độc lập TỰ TÍNH lại từ lá số; test đó phải có lá mẫu kích hoạt nhánh (thêm `nu-1993-menh-thin` cho 魁钺夹命).
+- Thêm file data mới → test khóa danh sách file (`tu-vi-full.test.ts`) đỏ; flash báo đúng nhưng không được sửa test đó — phiên chính cập nhật có chủ ý (28/12).
+- Test độc lập của chính phiên chính cũng sai giả định (28/12, đợt 8: 4/12 test mới đỏ ở lần chạy đầu — đếm nhầm 2 câu lưu không dò vào số luật lưu, so danh sách sort một bên, số năm ngữ cảnh khác `cacNam`, giả định mọi cung đều có đoạn đợt 7) → sửa TEST, không nới engine; mỗi lần sửa phải hiểu vì sao.
+
+**Môi trường**
+- BE không tự nạp lại code; BE cũ vẫn trả JSON **thiếu field mới** → dễ tưởng là lỗi code. Khởi động lại bằng `npm run be` ở ROOT (script `be` chỉ tồn tại ở root).
+- Web dev server chỉ lắng nghe `[::1]:5173` → dùng `http://localhost:5173` (curl `127.0.0.1:5173` trả 000 là bình thường). Vite reload toàn trang sau khi sửa file web → phải nhập lại biểu mẫu.
+- Shell là **zsh**: biến không bọc quote không tách từ (`$co` chứa nhiều cờ sẽ thành MỘT tham số → "Tham số không nhận diện") → dùng `${=co}` hoặc mảng; tránh `echo ===`; quote glob (`--include='*.ts'`).
+- MediaWiki API (zh.wikisource) chặn theo IP khi gọi dồn dập: tải theo lô 20 tiêu đề, nghỉ 3 giây, lùi luỹ thừa; kiểm URL khi không có agent nào đang tải, nghỉ 15 s sau mỗi 429.
+- Chạy tối đa **3 nhóm agent đồng thời** (thứ 4 bị "Too many requests"); một worker đơ ~23 phút không ghi gì → dừng, giao worker mới; ~2600 chữ Hán là khối lượng dịch ổn cho một worker.
+- Viết brief cho agent ra **file** (`/tmp/tu-binh-briefs/*.md`) rồi bảo agent đọc file — prompt gõ trực tiếp từng bị lỗi ký tự. Brief dịch hào từ cần yêu cầu "văn phong trung tính học thuật" để không bị bộ lọc nội dung chặn (lỗi 1301).
+- Phiên chính tự sinh file dài cũng bị hỏng chữ → ghi thành mảnh nhỏ, kiểm cú pháp/đường dẫn ngay sau mỗi mảnh.
+
+## 8. Nợ kỹ thuật & việc chưa làm (backlog) — chưa ai yêu cầu, không tự làm
+
+| Việc | Vì sao chưa làm | Bắt đầu từ đâu |
+|---|---|---|
+| Cách cục chỉ còn kc_quy_10 (马头带剑) không dò | Các nguồn mâu thuẫn nhau về cả tính chất lẫn điều kiện (hung 擎羊 ở 卦 vs cát 天同太阴/贪狼 + 擎羊 năm 丙戊 vs "马前" không định nghĩa) — xem SOURCES §2.9B | `KHONG_DO` trong `tu-vi-luan-dot7-sinh.py` |
+| 5/8 cách 定杂局 của đại hạn không dò | Định nghĩa không có tiêu chuẩn cơ học (kc_tap_02/05/06/07/08); kc_tap_03 禄衰马困 đợt 9 đã dò được (空亡 có nguồn) | `CACH_HAN` / `KHONG_DO_HAN` trong `tu-vi-luan-dot7-sinh.py` |
+| 14 câu 论诸星同垣 không dò (giảm từ 26) | 8 câu là cấu hình KHÔNG THỂ xảy ra (kèm `chungMinh` kiểm máy); 12 câu đợt 9 đã có định nghĩa có nguồn; còn lại đòi đo Mệnh mạnh/yếu, xung phá nhiều nghĩa… | `nd` trong bảng luật `tu-vi-luan-dot7-tohop-bang.py` |
+| (đã xử lý đợt 9) 228/228 câu luật + 48/48 cách có lá mẫu | Quét phủ `tu-vi-luan-dot7-phu-luat.ts --ghi`; TS so oracle bằng sha256 trên 276 lá phủ | `tests/fixtures/luan-giai-dot7/phu-*.json` |
+| (đã xử lý đợt 9) Phần còn lại của sách thứ hai | Lá số 十八飛星 đã dựng (A-1); 1334 đoạn còn lại cắt máy + dịch 10 lô → nhóm sach2 chỉ tham khảo | `tu-vi-dot9-cat-con-lai.py`, `bo-sung-tu-vi-dot9-sach2.py` |
+| Câu 斗君 lưu niên | Sách không cho phép tính vị trí Đấu quân ngày mùng 1 tháng Giêng theo năm | — |
+| Thân cung Tử Bình chỉ có nguồn web hiện đại | Chưa tìm được cổ thư | SOURCES.md §5 |
+| Thần sát chưa nạp (Kiếm Phong Sát theo tuần, Lưu Tinh Hỏa Sát chỉ 1 nguồn; Phiên Lồng, Ám Kính, Trục Mã, Thiên Thọ, Thai Tinh, Thiên Phú) | Đã tra, chưa có nguồn thứ hai/bảng tứ trụ | SOURCES.md §5 mục 5 và 7 (có ghi những gì đã tra để không lặp) |
+| Thêm cổ thư Tử Vi ngoài 《全書》 | Chưa có yêu cầu | PLAYBOOK P1 |
+| Mobile | User tạm hoãn | Chờ user bỏ lệnh |
+
+## Phụ lục — thuật ngữ của dự án
+
+| Từ | Nghĩa |
+|---|---|
+| **đợt N** | Một đợt phát triển (batch) có tên file hậu tố `dotN`/`-dot7` (đợt 5, 6, 7, 8) hoặc `dot2/3/4` (nguồn Tử Vi, thần sát) |
+| **raw** | Thư mục bản thảo đã tải `docs/tham-khao/raw/` — bằng chứng nguồn, là dữ liệu không tin cậy (không chạy code từ đó) |
+| **file nghiên cứu** | JSON ở `docs/tham-khao/` do người lập bảng điền tiếng Việt + trích cắt máy; **nơi sửa tay duy nhất** |
+| **data** | JSON trong `packages/engine/data/` do generator sinh; engine import tĩnh |
+| **generator** | Script cắt + sinh data (`bo-sung-*.py`, `sinh-than-sat.py`), tự kiểm trước khi ghi |
+| **lô dịch** | File `*-dich-dotN-MM.json` chia nhỏ cho flash dịch (≈2600 chữ Hán/lô) |
+| **gộp / SUA** | Bước gộp bản dịch vào file nghiên cứu (`tu-vi-luan-gop-dich*.py`); **SUA** = bảng sửa tay sau khi phiên chính đọc đối chiếu (`tu-vi-luan-sua-dich*.py`) |
+| **flash** | Sub-agent GLM-5.3-Flash (`flash-worker` sửa được file, `flash-analyst` chỉ đọc); **phiên chính** = GLM-5.4 tự kiểm |
+| **oracle** | Bản tham chiếu Python của một phép đối chiếu (`tu-vi-luan-dot7-oracle.py`, `tu-vi-luan-dot8-dao-oracle.py`) — đặc tả cho bản TS |
+| **bảng luật** | Bảng điều kiện do người lập cho các câu có điều kiện (`tu-vi-luan-dot7-tohop-bang.py` → `phanTich.luat`); khác parser: người đọc câu, máy chỉ kiểm phủ và thi hành |
+| **snapshot / đáp án oracle** | Kết quả oracle ghi sẵn ở `tests/fixtures/…/*.oracle.json` để test so với TS (kèm sha256 của data) |
+| **`.kiem.test.ts`** | Test phiên chính viết độc lập với tác giả code |
+| **K / K2 / K3 / J** | Các mục kiểm của `ra-soat-nguon.py` (K = luận Tử Vi đợt 6, K2 = đợt 7, K3 = đợt 8 + sách thứ hai, J = luận vận/năm đợt 5) |
+| **cát / hung** | 吉 / 凶 — quy ước bắt buộc |
+| **tam phương tứ chính** | Cung đó + hai cung tam hợp + cung đối |
+| **dấu câu gốc** | 「…」 trong nguyên văn; bản dịch giữ nghĩa, không giữ ký tự |
+
+## Phụ lục B — kiểm tài liệu này còn đúng (và cách cập nhật)
+
+Tài liệu ở gốc repo (`AGENTS.md`, `HANDBOOK.md`, `PLAYBOOK.md`) mô tả code; code đổi thì tài liệu lệch. Hai việc giữ cho nó sống:
+
+1. **Kiểm máy** — `python3 -I packages/engine/scripts/kiem-tai-lieu.py` (chỉ đọc, thoát ≠ 0 nếu lệch). Nó kiểm: mọi đường dẫn/tên file trong backtick và trong khối lệnh tồn tại (chấp nhận đường dẫn tương đối của `packages/engine`, tên file trần, chỗ giữ chỗ `NN`/`N`/`X`/`*`, đuôi `-dot3.py`); mọi cờ `--…` có trong CLI hoặc một script; mọi route `/api/…` có trong BE; mọi `npm run <tên>` có trong `package.json`; tên hàm/hằng có trong mã nguồn (không thấy → THẮC MẮC); tham chiếu `PLAYBOOK P<n>` / `HANDBOOK §n` trỏ mục có thật. Nó **không** kiểm được: con số đếm (test, số đoạn, số sao), câu chữ mô tả hành vi, và các file ngoài repo (`/tmp/…`, `~/.Trash/…`).
+2. **Cập nhật tay theo checklist P10 của `PLAYBOOK.md`** — mỗi đợt xong phải sửa: con số "phải ra" ở P0, bảng trạng thái khóa ở §4, lịch sử ở §5, backlog ở §8; thêm quyết định mới vào §6 và cạm bẫy mới vào §7 (mỗi dòng phải là một lần bị thật, ghi ngày).
+
+Quy ước viết để lần sau không phải đọc code: mỗi bảng nêu **đường dẫn file**, **khóa dữ liệu**, **hàm**, và **cách đếm lại**; không chép nội dung code vào tài liệu.
+
 - Số dòng bản thảo phải đếm bằng `split('\n')`, **không dùng `splitlines()`** (ký tự sang trang `\f` của pdftotext làm báo "số dòng SAI" oan).
 - Bản Wikisource xuống dòng giữa chừng, in đậm `'''…'''`, dùng `-{}-`, `{{另|A|B}}`, `{{*|…}}` → so chuỗi sau khi bỏ khoảng trắng và markup; đếm dòng bằng offset gốc.
 - Thêm thư mục bản thảo mới vào `docs/tham-khao/raw/` thì phải thêm vào mọi `Kho(...)`/glob của `ra-soat-nguon.py` (KHO_CT, KHO_TV, kho_e…) nếu không trích sẽ bị báo KHÔNG khớp.

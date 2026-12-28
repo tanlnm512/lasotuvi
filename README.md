@@ -9,7 +9,7 @@ tu-binh/
 │       ├── src/       #   mã nguồn engine + CLI
 │       ├── data/       #   rules/ (bảng quy tắc Tử Bình, thần sát, Mệnh cung, Thai tức/Thân cung), tu-vi/ (bảng an Tử Vi),
 │       │               #   kinh-dich/ (64 quẻ + hào từ + Thập Dực) — mọi file JSON có trường "source"
-│       ├── tests/     #   521 test (28 file) + vectors.json (16 fixtures kiểm chứng độc lập) + fixtures/luan-giai-dot7/ (12 đáp án oracle đợt 7–8) + fixtures/luan-giai-dot8-dao/ (12 đáp án oracle đợt 8B)
+│       ├── tests/     #   1165 test (32 file) + vectors.json (16 fixtures kiểm chứng độc lập) + fixtures/luan-giai-dot7/ (12 đáp án oracle đợt 7–8) + fixtures/luan-giai-dot8-dao/ (12 đáp án oracle đợt 8B)
 │       └── scripts/   #   verify-vectors.ts (suy diễn độc lập JDN + Độn), lay-thap-duc.ts (lấy/đối chiếu
                         #   chữ Hán Kinh Dịch từ Wikisource), sinh-than-sat.py (sinh than-sat.json từ cổ thư + nguồn Việt),
                         #   bo-sung-tu-vi-dot2.py / bo-sung-tu-vi-dot3.py (nạp nguồn có đối chiếu cho data Tử Vi),
@@ -26,6 +26,10 @@ tu-binh/
                         #   tu-vi-luan-dot7-tohop-luat.py — kiểm phủ từng ký tự, 31/31 khoối; chạy file này để kiểm bảng),
                         #   bo-sung-tu-vi-luan-dot8-dao.py (đợt 8B: cắt 43 đoạn 《紫微斗數》續道藏本 theo GIỜ SINH → data/tu-vi/luan-giai-dot8-dao.json),
                         #   tu-vi-luan-dot8-dao-oracle.py + tu-vi-luan-dot8-dao-snapshot.py (bản tham chiếu + đáp án của đợt 8B),
+                        #   ĐỢT 9: nap-am-truong-sinh.py (vòng 12 giai đoạn theo nạp âm năm) · tu-vi-ngu-hanh-sao.py (ngũ hành 25 sao) ·
+                        #   tu-vi-thap-bat-phi-tinh.py (cắt máy lá số 十八飛星) · tu-vi-thap-bat-phi-oracle.py (oracle, --kiem thí dụ sách) ·
+                        #   tu-vi-luan-dot7-phu-luat.ts (quét 6.000 lá phủ 228 câu + 48 cách) · tu-vi-luan-dot7-phu-snapshot.py (đáp án 276 lá phủ) ·
+                        #   tu-vi-dot9-cat-con-lai.py + tu-vi-dot9-gop-dich.py + bo-sung-tu-vi-dot9-sach2.py (phần còn lại sách thứ hai: 1334 đoạn)
                         #   kiem-tai-lieu.py (chỉ đọc: kiểm mọi đường dẫn/cờ lệnh/route trong HANDBOOK.md + PLAYBOOK.md + AGENTS.md còn tồn tại)
 ├── apps/
 │   ├── be/            # @tu-binh/be  — API node:http (GET /health, GET /api/la-so/loai, POST /api/chart)

@@ -740,6 +740,7 @@ export function buildLuanGiaiTuVi(lsv: LaSoTuVi, cacNam: number[] = []): LuanGia
       thoiKe: dot8Dao.thoiKe.map(lapDoanDot8Dao),
       menhTinhGio: dot8Dao.menhTinhGio.map(lapDoanDot8Dao),
       thamKhao: dot8Dao.thamKhao.map(lapDoanDot8Dao),
+      sach2: dot8Dao.sach2.map(lapDoanDot8Dao),
       quyUoc: DOT8DAO_DATA.quyUoc,
     },
   };

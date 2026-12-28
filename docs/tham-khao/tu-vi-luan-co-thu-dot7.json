@@ -10069,63 +10069,94 @@
           "nguCanh": null,
           "dk": [
             {
-              "k": "trong",
-              "sao": [
-                "Tử Vi",
-                "Thiên Phủ"
-              ]
-            },
-            {
-              "k": "trong",
-              "sao": [
-                "Thái Dương",
-                "Thái Âm"
+              "k": "batKy",
+              "ds": [
+                {
+                  "k": "tatCa",
+                  "ds": [
+                    {
+                      "k": "trong",
+                      "sao": [
+                        "Tử Vi"
+                      ]
+                    },
+                    {
+                      "k": "chi",
+                      "chi": [
+                        "Ngọ"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "k": "tatCa",
+                  "ds": [
+                    {
+                      "k": "trong",
+                      "sao": [
+                        "Thiên Phủ"
+                      ]
+                    },
+                    {
+                      "k": "chi",
+                      "chi": [
+                        "Sửu"
+                      ]
+                    }
+                  ]
+                }
               ]
             },
             {
               "k": "doSang",
               "sao": [
                 "Tử Vi",
-                "Thiên Phủ",
-                "Thái Dương",
-                "Thái Âm"
+                "Thiên Phủ"
               ],
               "muc": [
-                "Vượng",
-                "Đắc"
+                "Miếu",
+                "Vượng"
               ]
-            }
-          ],
-          "bt": [
+            },
             {
-              "moTa": "chú: 紫微 Ngọ / 天府 Sửu, không sát加, lại có Hóa Lộc là vậy",
-              "dk": [
-                {
-                  "k": "khong",
-                  "ds": [
-                    {
-                      "k": "tup",
-                      "sao": [
-                        "Kình Dương",
-                        "Đà La",
-                        "Hỏa Tinh",
-                        "Linh Tinh",
-                        "Địa Kiếp",
-                        "Địa Không"
-                      ]
-                    }
-                  ]
-                },
+              "k": "khong",
+              "ds": [
                 {
                   "k": "tup",
                   "sao": [
-                    "Hóa Lộc"
+                    "Kình Dương",
+                    "Đà La",
+                    "Hỏa Tinh",
+                    "Linh Tinh",
+                    "Địa Kiếp",
+                    "Địa Không"
                   ]
                 }
               ]
+            },
+            {
+              "k": "tup",
+              "sao": [
+                "Hóa Lộc"
+              ]
             }
           ],
-          "kl": "必定出佳公卿器"
+          "bt": [],
+          "kl": "必定出佳公卿器",
+          "ghiChu": "đợt 9 — luật theo CHÚ \"紫午府丑无杀加，又化禄是也\": 紫微 ở Ngọ HOẶC 天府 ở Sửu, tam phương tứ chính không sát tinh, có Hóa Lộc. Luật đợt 8 đòi 紫府 cùng cung với 日月: theo phép an sao 紫府 và 日月 không bao giờ cùng cung nên câu không khớp lá nào; chữ 日/月 của câu theo chú là các sao \"居旺地\", engine chỉ kiểm độ sáng của sao đang có ở cung",
+          "chungMinh": [
+            {
+              "loai": "khongDongCung",
+              "a": [
+                "Tử Vi",
+                "Thiên Phủ"
+              ],
+              "b": [
+                "Thái Dương",
+                "Thái Âm"
+              ]
+            }
+          ]
         }
       }
     },
@@ -10413,39 +10444,21 @@
         "conLai": "同宫照贵不可言",
         "donGian": false,
         "luat": {
-          "cung": [
-            "MỌI"
-          ],
+          "nd": "không dò — vế \"日月(三合拱)照\": theo phép an sao của engine 太阳 luôn cách 紫微 đúng 3 cung, 太阴 cách 5 cung, nên 日月 không bao giờ ở tam hợp / đối cung của cung có 紫微 (chứng minh trên 12 bộ sắp xếp chính tinh — xem chungMinh); vế \"紫禄同宫\" kiểm được nhưng thiếu vế 日月 thì không dám áp kết luận \"贵不可言\". Luật đợt 8 (日月 ở tam phương) không khớp lá nào trong 60.000 lá",
           "nguCanh": null,
-          "dk": [
+          "kl": "",
+          "chungMinh": [
             {
-              "k": "trong",
-              "sao": [
+              "loai": "khongTuChinh",
+              "a": [
                 "Tử Vi"
-              ]
-            },
-            {
-              "k": "trong",
-              "sao": [
-                "Lộc Tồn",
-                "Hóa Lộc"
-              ]
-            },
-            {
-              "k": "tup",
-              "sao": [
+              ],
+              "b": [
                 "Thái Dương",
                 "Thái Âm"
               ]
             }
-          ],
-          "bt": [
-            {
-              "moTa": "chú: 紫微 Lộc Tồn cùng cung, 日月 tam hợp củng chiếu",
-              "dk": []
-            }
-          ],
-          "kl": "贵不可言"
+          ]
         }
       }
     },
@@ -10589,14 +10602,29 @@
               "ds": [
                 {
                   "k": "loaiSao",
-                  "loai": "cat",
+                  "loai": "catPhu",
                   "vi": "tup"
                 }
               ]
             }
           ],
           "bt": [],
-          "kl": "凶恶胥吏之徒"
+          "kl": "凶恶胥吏之徒",
+          "ghiChu": "\"无吉曜\" = không có cát tinh PHÒ TÁ (Tả Hữu Xương Khúc Khôi Việt + hóa Lộc Quyền Khoa — định nghĩa 吉星 trong iztro learn-pattern). Đợt 8 dùng `cat` (có 天相): 紫破 ở Sửu/Mùi thì 天相 luôn ở cung đối nên câu không bao giờ khớp",
+          "chungMinh": [
+            {
+              "loai": "luonQuanHe",
+              "a": [
+                "Tử Vi",
+                "Phá Quân"
+              ],
+              "b": [
+                "Thiên Tướng"
+              ],
+              "quanHe": "doi",
+              "chi": []
+            }
+          ]
         }
       }
     },
@@ -10801,19 +10829,26 @@
               "k": "trong",
               "sao": [
                 "Tử Vi",
-                "Phá Quân"
+                "Tham Lang"
               ],
               "tatCa": true
-            },
-            {
-              "k": "trong",
-              "sao": [
-                "Tham Lang"
-              ]
             }
           ],
           "bt": [],
-          "kl": "为至淫男女邪淫"
+          "kl": "为至淫男女邪淫",
+          "ghiChu": "đợt 9 — bản wikisource chép \"紫破贪狼\": 紫破 (Sửu/Mùi) và 贪狼 không bao giờ cùng cung. Bản khác chép \"紫微貪狼為至淫，男女邪淫\" (www.fushantang.com 論命要訣; shenjige trích cùng chữ) → luật theo bản kia: 紫微贪狼 cùng cung (Mão/Dậu)",
+          "chungMinh": [
+            {
+              "loai": "khongDongCung",
+              "a": [
+                "Tử Vi",
+                "Phá Quân"
+              ],
+              "b": [
+                "Tham Lang"
+              ]
+            }
+          ]
         }
       }
     },
@@ -10859,10 +10894,8 @@
             {
               "k": "trong",
               "sao": [
-                "Tử Vi",
-                "Thiên Phủ"
-              ],
-              "tatCa": true
+                "Tử Vi"
+              ]
             },
             {
               "k": "chi",
@@ -10870,10 +10903,44 @@
                 "Tỵ",
                 "Hợi"
               ]
+            },
+            {
+              "k": "doi",
+              "sao": [
+                "Thiên Phủ"
+              ]
             }
           ],
           "bt": [],
-          "kl": "一朝富贵双全"
+          "kl": "一朝富贵双全",
+          "ghiChu": "đợt 9 — \"同临\" = cùng chiếu tới: 紫微 ở Tỵ/Hợi thì 天府 luôn ở cung đối (chứng minh cấu trúc). Đợt 8 đòi 紫府 cùng cung ở Tỵ/Hợi — không bao giờ xảy ra (紫府 đồng cung chỉ ở Dần/Thân)",
+          "chungMinh": [
+            {
+              "loai": "luonQuanHe",
+              "a": [
+                "Tử Vi"
+              ],
+              "b": [
+                "Thiên Phủ"
+              ],
+              "quanHe": "doi",
+              "chi": [
+                "Tỵ",
+                "Hợi"
+              ]
+            },
+            {
+              "loai": "khongCoChi",
+              "a": [
+                "Tử Vi",
+                "Thiên Phủ"
+              ],
+              "chi": [
+                "Tỵ",
+                "Hợi"
+              ]
+            }
+          ]
         }
       }
     },
@@ -11013,37 +11080,20 @@
         "conLai": "逢一生曹吏逞英雄",
         "donGian": false,
         "luat": {
-          "cung": [
-            "MỌI"
-          ],
+          "nd": "không dò — \"紫微太阴\" cùng cung: theo phép an sao 紫微 và 太阴 không bao giờ cùng cung (太阴 chỉ đồng cung với 天机 / 天同 / 太阳 — chứng minh trên 12 bộ sắp xếp, xem chungMinh); sách không có chú, các bản khác không chép khác",
           "nguCanh": null,
-          "dk": [
+          "kl": "",
+          "chungMinh": [
             {
-              "k": "trong",
-              "sao": [
+              "loai": "khongDongCung",
+              "a": [
                 "Tử Vi"
-              ]
-            },
-            {
-              "k": "trong",
-              "sao": [
+              ],
+              "b": [
                 "Thái Âm"
               ]
-            },
-            {
-              "k": "tup",
-              "sao": [
-                "Kình Dương",
-                "Đà La",
-                "Hỏa Tinh",
-                "Linh Tinh",
-                "Địa Kiếp",
-                "Địa Không"
-              ]
             }
-          ],
-          "bt": [],
-          "kl": "一生曹吏逞英雄"
+          ]
         }
       }
     },
@@ -11127,34 +11177,22 @@
         "conLai": "君臣不义",
         "donGian": false,
         "luat": {
-          "cung": [
-            "MỌI"
-          ],
+          "nd": "không dò — \"紫破辰戍\": 紫微破军 đồng cung chỉ ở Sửu/Mùi, không bao giờ ở Thìn/Tuất (chứng minh trên 12 bộ sắp xếp — xem chungMinh); 《紫微斗数捷览》 cũng chép \"辰戌紫破最为嗔\" (hai bản cổ giống nhau nhưng không khớp phép an sao) — engine không tự đổi",
           "nguCanh": null,
-          "dk": [
+          "kl": "",
+          "chungMinh": [
             {
-              "k": "trong",
-              "sao": [
+              "loai": "khongCoChi",
+              "a": [
                 "Tử Vi",
                 "Phá Quân"
               ],
-              "tatCa": true
-            },
-            {
-              "k": "chi",
               "chi": [
                 "Thìn",
                 "Tuất"
               ]
             }
-          ],
-          "bt": [
-            {
-              "moTa": "chú: An Lạc Sơn, mệnh Triệu Cao là vậy",
-              "dk": []
-            }
-          ],
-          "kl": "君臣不义"
+          ]
         }
       },
       "ghiChu": "安乐山 nghi là 安禄山 (An Lộc Sơn) — lỗi in sách."
@@ -11204,9 +11242,59 @@
               ]
             },
             {
+              "k": "chi",
+              "chi": [
+                "Dần",
+                "Ngọ",
+                "Thân"
+              ]
+            },
+            {
+              "k": "gioiTinh",
+              "g": "nu"
+            },
+            {
               "k": "trong",
               "sao": [
-                "Thái Dương"
+                "Tử Vi"
+              ]
+            },
+            {
+              "k": "doSang",
+              "sao": [
+                "Tử Vi"
+              ],
+              "muc": [
+                "Hãm",
+                "Bất"
+              ]
+            },
+            {
+              "k": "gioiTinh",
+              "g": "nu"
+            },
+            {
+              "k": "trong",
+              "sao": [
+                "Tử Vi"
+              ]
+            },
+            {
+              "k": "chi",
+              "chi": [
+                "Tý",
+                "Dậu",
+                "Tỵ",
+                "Hợi"
+              ]
+            },
+            {
+              "k": "tup",
+              "sao": [
+                "Kình Dương",
+                "Đà La",
+                "Hỏa Tinh",
+                "Linh Tinh"
               ]
             },
             {
@@ -11214,24 +11302,45 @@
               "g": "nu"
             }
           ],
-          "bt": [
+          "bt": [],
+          "kl": "早遇贤夫信可凭",
+          "vong": [
             {
-              "moTa": "chú: nữ mệnh 紫微 ở Dần/Ngọ/Thân thì tốt",
+              "kl": [
+                "早遇贤夫信可凭"
+              ],
               "dk": [
+                {
+                  "k": "trong",
+                  "sao": [
+                    "Tử Vi"
+                  ]
+                },
                 {
                   "k": "chi",
                   "chi": [
                     "Dần",
                     "Ngọ",
                     "Thân"
-                  ],
-                  "chu": true
+                  ]
+                },
+                {
+                  "k": "gioiTinh",
+                  "g": "nu"
                 }
               ]
             },
             {
-              "moTa": "chú: ở đất hãm → người thường",
+              "kl": [
+                "chú: ở đất hãm → người thường"
+              ],
               "dk": [
+                {
+                  "k": "trong",
+                  "sao": [
+                    "Tử Vi"
+                  ]
+                },
                 {
                   "k": "doSang",
                   "sao": [
@@ -11241,12 +11350,25 @@
                     "Hãm",
                     "Bất"
                   ]
+                },
+                {
+                  "k": "gioiTinh",
+                  "g": "nu"
                 }
-              ]
+              ],
+              "klChu": true
             },
             {
-              "moTa": "chú: ở Tý/Dậu và Tỵ/Hợi thêm 四杀 → ngọc đẹp có vết",
+              "kl": [
+                "chú: ở Tý/Dậu và Tỵ/Hợi thêm 四杀 → ngọc đẹp có vết, sau không tốt"
+              ],
               "dk": [
+                {
+                  "k": "trong",
+                  "sao": [
+                    "Tử Vi"
+                  ]
+                },
                 {
                   "k": "chi",
                   "chi": [
@@ -11254,8 +11376,7 @@
                     "Dậu",
                     "Tỵ",
                     "Hợi"
-                  ],
-                  "chu": true
+                  ]
                 },
                 {
                   "k": "tup",
@@ -11265,11 +11386,16 @@
                     "Hỏa Tinh",
                     "Linh Tinh"
                   ]
+                },
+                {
+                  "k": "gioiTinh",
+                  "g": "nu"
                 }
-              ]
+              ],
+              "klChu": true
             }
           ],
-          "kl": "早遇贤夫信可凭"
+          "ghiChu": "đợt 9 — câu \"紫微太阳\" cùng cung không thể xảy ra (theo phép an sao 太阳 luôn cách 紫微 3 cung; 《紫微斗数捷览》 cũng chép \"紫微太阳同垣\") → luật theo CHÚ \"女命紫微在寅午申宫吉…陷地平常，惟子酉及巳亥加四杀\""
         }
       }
     },
@@ -12112,9 +12238,27 @@
               ]
             },
             {
+              "k": "chi",
+              "chi": [
+                "Tỵ",
+                "Hợi"
+              ]
+            },
+            {
+              "k": "gioiTinh",
+              "g": "nu"
+            },
+            {
               "k": "trong",
               "sao": [
                 "Thái Âm"
+              ]
+            },
+            {
+              "k": "chi",
+              "chi": [
+                "Dần",
+                "Thân"
               ]
             },
             {
@@ -12123,19 +12267,6 @@
             }
           ],
           "bt": [
-            {
-              "moTa": "chú: 天梁 ở Tỵ/Hợi, 太阴 ở Dần/Thân → dâm đãng",
-              "dk": [
-                {
-                  "k": "chi",
-                  "chi": [
-                    "Tỵ",
-                    "Hợi"
-                  ],
-                  "chu": true
-                }
-              ]
-            },
             {
               "moTa": "chú: không hãm thì y lộc đủ; hãm thì hạ tiện",
               "dk": [
@@ -12152,7 +12283,84 @@
               ]
             }
           ],
-          "kl": "曜女淫贫"
+          "kl": "曜女淫贫",
+          "vong": [
+            {
+              "kl": [
+                "曜女淫贫"
+              ],
+              "dk": [
+                {
+                  "k": "trong",
+                  "sao": [
+                    "Thiên Lương"
+                  ]
+                },
+                {
+                  "k": "chi",
+                  "chi": [
+                    "Tỵ",
+                    "Hợi"
+                  ]
+                },
+                {
+                  "k": "gioiTinh",
+                  "g": "nu"
+                }
+              ]
+            },
+            {
+              "kl": [
+                "chú: 太阴 ở Dần/Thân → chủ dâm đãng"
+              ],
+              "dk": [
+                {
+                  "k": "trong",
+                  "sao": [
+                    "Thái Âm"
+                  ]
+                },
+                {
+                  "k": "chi",
+                  "chi": [
+                    "Dần",
+                    "Thân"
+                  ]
+                },
+                {
+                  "k": "gioiTinh",
+                  "g": "nu"
+                }
+              ],
+              "klChu": true
+            }
+          ],
+          "ghiChu": "đợt 9 — 天梁 và 太阴 không bao giờ cùng cung; luật theo CHÚ \"梁巳亥阴寅申主淫佚\" (nữ mệnh 天梁 ở Tỵ/Hợi, hoặc 太阴 ở Dần/Thân; 太阴 ở Dần/Thân thì 天梁 luôn ở tam phương tứ chính — xem chungMinh)",
+          "chungMinh": [
+            {
+              "loai": "khongDongCung",
+              "a": [
+                "Thiên Lương"
+              ],
+              "b": [
+                "Thái Âm"
+              ]
+            },
+            {
+              "loai": "luonQuanHe",
+              "a": [
+                "Thái Âm"
+              ],
+              "b": [
+                "Thiên Lương"
+              ],
+              "quanHe": "tuChinh",
+              "chi": [
+                "Dần",
+                "Thân"
+              ]
+            }
+          ]
         }
       }
     },
@@ -12476,18 +12684,14 @@
           "nguCanh": null,
           "dk": [
             {
-              "k": "trong",
+              "k": "tup",
               "sao": [
                 "Thiên Lương",
-                "Thiên Đồng"
-              ]
-            },
-            {
-              "k": "trong",
-              "sao": [
+                "Thiên Đồng",
                 "Thiên Cơ",
                 "Thái Âm"
-              ]
+              ],
+              "tatCa": true
             },
             {
               "k": "chi",
@@ -12499,11 +12703,40 @@
           ],
           "bt": [
             {
-              "moTa": "chú: \"than nhiều\" — không luận thêm",
+              "moTa": "chú: \"声多\" — không luận thêm",
               "dk": []
             }
           ],
-          "kl": "位一生利业聪明"
+          "kl": "位一生利业聪明",
+          "ghiChu": "đợt 9 — 机月同梁 = BỐN sao cùng ở tam phương tứ chính của cung (định nghĩa iztro: \"只要命宫三方四正凑齐天机、太阴、天同、天梁这四颗星即可\"). Đợt 8 đòi một sao 梁/同 cùng cung với một sao 机/月 — không bao giờ xảy ra",
+          "chungMinh": [
+            {
+              "loai": "luonQuanHe",
+              "a": [
+                "Thiên Cơ",
+                "Thái Âm"
+              ],
+              "b": [
+                "Thiên Đồng",
+                "Thiên Lương"
+              ],
+              "quanHe": "tuChinh",
+              "chi": []
+            },
+            {
+              "loai": "luonQuanHe",
+              "a": [
+                "Thiên Đồng",
+                "Thiên Lương"
+              ],
+              "b": [
+                "Thiên Cơ",
+                "Thái Âm"
+              ],
+              "quanHe": "tuChinh",
+              "chi": []
+            }
+          ]
         }
       },
       "ghiChu": "声多不论 nghĩa chưa rõ, có thể là lỗi in (chẳng hạn 杀多不论 — nhiều sát tinh thì không luận); dịch tạm theo nguyên văn."
@@ -12878,17 +13111,12 @@
             {
               "k": "trong",
               "sao": [
-                "Thiên Đồng"
-              ]
-            },
-            {
-              "k": "trong",
-              "sao": [
+                "Thiên Đồng",
                 "Tham Lang"
               ]
             },
             {
-              "k": "tup",
+              "k": "trong",
               "sao": [
                 "Kình Dương",
                 "Đà La"
@@ -12916,7 +13144,18 @@
             }
           ],
           "kl": "镇御边疆",
-          "ghiChu": "nguyên văn \"丙戌\" đọc là 丙戊 (hai can Bính, Mậu — đúng can có Kình Dương ở Ngọ với 天同贪狼, tức cách 马头带箭 theo chú)"
+          "ghiChu": "đợt 9 — 天同 và 贪狼 không bao giờ cùng cung. Đọc theo chú hiện đại: (a) 天同 (đi với 太阴) ở Ngọ + 擎羊, năm 丙/戊 (iztro; shenjige: \"天同太阴在午宫坐命，丙戊年生人，有擎羊在命宫\"); (b) 贪狼 ở Ngọ + 擎羊, năm 丙/戊 (shenjige trích \"贪狼擎羊居午位，丙戊生人镇边疆\"). Nguyên văn \"丙戌\" đọc là 丙戊 (can Bính, Mậu: Kình Dương an ở Ngọ)",
+          "chungMinh": [
+            {
+              "loai": "khongDongCung",
+              "a": [
+                "Thiên Đồng"
+              ],
+              "b": [
+                "Tham Lang"
+              ]
+            }
+          ]
         }
       },
       "ghiChu": "丙戌 nghi là 丙戊 (Bính, Mậu) — lỗi in sách."
@@ -13490,46 +13729,23 @@
         "conLai": "冲羽客僧流命所逢",
         "donGian": false,
         "luat": {
-          "cung": [
-            "MỌI"
-          ],
+          "nd": "không dò — \"机梁\" gặp \"七杀破军\": theo phép an sao 天机 / 天梁 không bao giờ ở tam hợp hoặc đối cung với 七杀 / 破军 (chứng minh trên 12 bộ sắp xếp — xem chungMinh), nên \"机梁 [bị] 七杀破军 xung\" không thể xảy ra; cách đọc khác (một trong bốn sao thủ cung) không có nguồn. 卷一 chép câu này thành \"天机七杀破梁同…更若太阳兼帝座，伶仃孤克命方终\" — kết luận ngược với chú 卷三 (\"若兼帝座，加太阳，吉\")",
           "nguCanh": null,
-          "dk": [
+          "kl": "",
+          "chungMinh": [
             {
-              "k": "trong",
-              "sao": [
+              "loai": "khongTuChinh",
+              "aTatCa": false,
+              "a": [
                 "Thiên Cơ",
                 "Thiên Lương"
-              ]
-            },
-            {
-              "k": "tup",
-              "sao": [
+              ],
+              "b": [
                 "Thất Sát",
                 "Phá Quân"
               ]
             }
-          ],
-          "bt": [
-            {
-              "moTa": "chú: nếu thêm đế toạ (紫微), Thái Dương → cát",
-              "dk": [
-                {
-                  "k": "tup",
-                  "sao": [
-                    "Tử Vi"
-                  ]
-                },
-                {
-                  "k": "tup",
-                  "sao": [
-                    "Thái Dương"
-                  ]
-                }
-              ]
-            }
-          ],
-          "kl": "羽客僧流命所逢"
+          ]
         }
       }
     },
@@ -13576,7 +13792,7 @@
           "nguCanh": null,
           "dk": [
             {
-              "k": "trong",
+              "k": "tup",
               "sao": [
                 "Thiên Cơ",
                 "Thái Âm",
@@ -13660,7 +13876,35 @@
             }
           ],
           "kl": "作吏人",
-          "ghiChu": "địa chi theo chú (\"命在寅申方论\")"
+          "ghiChu": "địa chi theo chú (\"命在寅申方论\"); đợt 9 — 机月同梁 = bốn sao cùng ở tam phương tứ chính (định nghĩa iztro; xem chungMinh); đợt 8 đòi bốn sao cùng cung — không bao giờ xảy ra",
+          "chungMinh": [
+            {
+              "loai": "luonQuanHe",
+              "a": [
+                "Thiên Cơ",
+                "Thái Âm"
+              ],
+              "b": [
+                "Thiên Đồng",
+                "Thiên Lương"
+              ],
+              "quanHe": "tuChinh",
+              "chi": []
+            },
+            {
+              "loai": "luonQuanHe",
+              "a": [
+                "Thiên Đồng",
+                "Thiên Lương"
+              ],
+              "b": [
+                "Thiên Cơ",
+                "Thái Âm"
+              ],
+              "quanHe": "tuChinh",
+              "chi": []
+            }
+          ]
         }
       },
       "ghiChu": "加吉不论 câu chú rất ngắn, hiểu là thêm cát tinh thì khỏi bàn (đều tốt)."
@@ -13711,46 +13955,31 @@
         "conLai": "会暮夜经商无眠睡",
         "donGian": false,
         "luat": {
-          "cung": [
-            "MỌI"
-          ],
+          "nd": "không dò — \"机梁贪月同机会\": theo phép an sao 天机 / 天梁 không bao giờ ở tam hợp hoặc đối cung với 贪狼, và 贪狼 với 太阴 không bao giờ cùng cung / tam hợp / đối (chứng minh trên 12 bộ sắp xếp — xem chungMinh); cấu hình \"cùng hội\" của câu không thể xảy ra. 卷一 chép cùng một câu: \"贪月同杀会机梁，因财计利作经商…\"",
           "nguCanh": null,
-          "dk": [
+          "kl": "",
+          "chungMinh": [
             {
-              "k": "trong",
-              "sao": [
+              "loai": "khongTuChinh",
+              "aTatCa": false,
+              "a": [
                 "Thiên Cơ",
                 "Thiên Lương"
               ],
-              "tatCa": true
-            },
-            {
-              "k": "tup",
-              "sao": [
+              "b": [
                 "Tham Lang"
               ]
             },
             {
-              "k": "tup",
-              "sao": [
+              "loai": "khongTuChinh",
+              "a": [
+                "Tham Lang"
+              ],
+              "b": [
                 "Thái Âm"
               ]
             }
-          ],
-          "bt": [
-            {
-              "moTa": "chú: gặp sao hung → bôn ba",
-              "dk": [
-                {
-                  "k": "loaiSao",
-                  "loai": "sat6",
-                  "vi": "tup"
-                }
-              ]
-            }
-          ],
-          "kl": "暮夜经商无眠睡",
-          "ghiChu": "chữ \"同\" ở đây = \"cùng\" (机梁贪月同机会 = cùng hội họp); parser nhận nhầm thành sao 天同"
+          ]
         }
       }
     },
@@ -13997,9 +14226,33 @@
         "conLai": "照雷门地昼生富贵声扬",
         "donGian": false,
         "luat": {
-          "nd": "câu đòi '昼生/夜生' (sinh ban ngày hay ban đêm) — sách dùng giờ sinh để chia ngày/đêm nhưng không định nghĩa ngưỡng; engine không tự chọn",
+          "cung": [
+            "MỌI"
+          ],
           "nguCanh": null,
-          "kl": ""
+          "dk": [
+            {
+              "k": "trong",
+              "sao": [
+                "Thái Dương"
+              ]
+            },
+            {
+              "k": "chi",
+              "chi": [
+                "Tý",
+                "Thìn",
+                "Mão"
+              ]
+            },
+            {
+              "k": "ngayDem",
+              "loai": "ngay"
+            }
+          ],
+          "bt": [],
+          "kl": "富贵声扬",
+          "ghiChu": "đợt 9 — 昼生 = sinh ban NGÀY (giờ Mão–Thân): 《紫微斗數》續道藏本 \"自卯至申六時爲陽爲晝\" — src/tu-vi/dinh-nghia-dot9.ts; \"雷门\" = phương Mão. Trước đợt 9 câu không dò vì 《全書》 không định nghĩa ngưỡng ngày/đêm"
         }
       }
     },
@@ -14110,15 +14363,6 @@
               ]
             },
             {
-              "k": "doSang",
-              "sao": [
-                "Thái Dương"
-              ],
-              "muc": [
-                "Hãm"
-              ]
-            },
-            {
               "k": "chi",
               "chi": [
                 "Mùi",
@@ -14127,7 +14371,8 @@
             }
           ],
           "bt": [],
-          "kl": "为人先勤后懒"
+          "kl": "为人先勤后懒",
+          "ghiChu": "\"日落\" = tả vị trí (mặt trời lặn về phương Mùi/Thân), không phải độ sáng: 太阳 ở Mùi (đi với 太阴) và ở Thân (đi với 巨门) đều là mức Đắc; đợt 8 đòi độ sáng Hãm nên không bao giờ khớp"
         }
       }
     },
@@ -14357,9 +14602,39 @@
         "conLai": "居富贵忠良",
         "donGian": false,
         "luat": {
-          "nd": "câu đòi '昼生/夜生' (sinh ban ngày hay ban đêm) — sách dùng giờ sinh để chia ngày/đêm nhưng không định nghĩa ngưỡng; engine không tự chọn",
+          "cung": [
+            "MỌI"
+          ],
           "nguCanh": null,
-          "kl": ""
+          "dk": [
+            {
+              "k": "trong",
+              "sao": [
+                "Thái Âm"
+              ]
+            },
+            {
+              "k": "chi",
+              "chi": [
+                "Tý"
+              ]
+            },
+            {
+              "k": "can",
+              "can": [
+                "Bính",
+                "Đinh"
+              ]
+            },
+            {
+              "k": "ngayDem",
+              "loai": "dem",
+              "chu": true
+            }
+          ],
+          "bt": [],
+          "kl": "富贵忠良",
+          "ghiChu": "đợt 9 — chú \"夜生人合局\" = điều kiện BẮT BUỘC (合局): sinh ban ĐÊM (giờ Dậu–Dần) — 《紫微斗數》續道藏本 \"自酉至寅六時爲陰爲夜\", cùng ngưỡng trong 《張果星宗》通微賦 (src/tu-vi/dinh-nghia-dot9.ts; nguồn chia khác: 寅–未/申–丑 — docs/tham-khao/tu-vi-nguon-dot9-r2.json)"
         }
       },
       "dichGhiChu": "[sửa phiên chính sau khi đọc đối chiếu nguyên văn] \"Giáp người tuổi Bính, Đinh\" → \"Người sinh năm Bính, Đinh\" (đợt dịch chèn thừa chữ \"Giáp\" (nguyên văn 丙丁 không có 甲)); [sửa phiên chính sau khi đọc đối chiếu nguyên văn] \"Giáp người tuổi Bính, Đinh\" → \"Người sinh năm Bính, Đinh\" (đợt dịch chèn thừa chữ \"Giáp\" (nguyên văn 丙丁 không có 甲))"
@@ -14564,9 +14839,39 @@
         "conLai": "月朗天门于地登云职掌大权",
         "donGian": false,
         "luat": {
-          "nd": "phần chú đòi '夜时生' (sinh giờ đêm) — sách không định nghĩa ngưỡng ngày/đêm; engine không tự chọn",
+          "cung": [
+            "MỌI"
+          ],
           "nguCanh": null,
-          "kl": ""
+          "dk": [
+            {
+              "k": "trong",
+              "sao": [
+                "Thái Âm"
+              ]
+            },
+            {
+              "k": "chi",
+              "chi": [
+                "Hợi"
+              ]
+            },
+            {
+              "k": "chiNamSinh",
+              "chi": [
+                "Tý"
+              ],
+              "chu": true
+            },
+            {
+              "k": "ngayDem",
+              "loai": "dem",
+              "chu": true
+            }
+          ],
+          "bt": [],
+          "kl": "登云职掌大权",
+          "ghiChu": "đợt 9 — \"天门\" = phương Hợi; chú \"子生人夜时生合局。不贵则大富\" = điều kiện BẮT BUỘC (合局): sinh năm Tý VÀ sinh ban đêm (giờ Dậu–Dần — xem câu 太阴居子丙丁富贵忠良)"
         }
       }
     },
@@ -14615,9 +14920,17 @@
               ]
             },
             {
-              "k": "trong",
+              "k": "tup",
               "sao": [
                 "Thiên Lương"
+              ]
+            },
+            {
+              "k": "chi",
+              "chi": [
+                "Dần",
+                "Thân",
+                "Tỵ"
               ]
             },
             {
@@ -14626,20 +14939,6 @@
             }
           ],
           "bt": [
-            {
-              "moTa": "chú: 太阴 ở Dần/Thân/Tỵ → đa dâm nghèo, hoặc làm thiếp",
-              "dk": [
-                {
-                  "k": "chi",
-                  "chi": [
-                    "Dần",
-                    "Thân",
-                    "Tỵ"
-                  ],
-                  "chu": true
-                }
-              ]
-            },
             {
               "moTa": "chú: 贪狼/文昌/文曲 cùng ở Phu Thê → lấy chồng hiền minh",
               "dk": [
@@ -14655,7 +14954,68 @@
               ]
             }
           ],
-          "kl": "曜|淫贫"
+          "kl": "曜|女淫贫",
+          "vong": [
+            {
+              "kl": [
+                "曜",
+                "女淫贫"
+              ],
+              "dk": [
+                {
+                  "k": "trong",
+                  "sao": [
+                    "Thái Âm"
+                  ]
+                },
+                {
+                  "k": "tup",
+                  "sao": [
+                    "Thiên Lương"
+                  ]
+                },
+                {
+                  "k": "chi",
+                  "chi": [
+                    "Dần",
+                    "Thân",
+                    "Tỵ"
+                  ]
+                },
+                {
+                  "k": "gioiTinh",
+                  "g": "nu"
+                }
+              ]
+            }
+          ],
+          "ghiChu": "đợt 9 — 太阴 và 天梁 không bao giờ cùng cung; luật theo CHÚ \"太阴寅申巳，多主淫贫\" (chứng minh cấu trúc: 太阴 ở Dần/Thân/Tỵ thì 天梁 luôn ở tam phương tứ chính)",
+          "chungMinh": [
+            {
+              "loai": "khongDongCung",
+              "a": [
+                "Thái Âm"
+              ],
+              "b": [
+                "Thiên Lương"
+              ]
+            },
+            {
+              "loai": "luonQuanHe",
+              "a": [
+                "Thái Âm"
+              ],
+              "b": [
+                "Thiên Lương"
+              ],
+              "quanHe": "tuChinh",
+              "chi": [
+                "Dần",
+                "Thân",
+                "Tỵ"
+              ]
+            }
+          ]
         }
       }
     },
@@ -14919,56 +15279,23 @@
         "conLai": "命身居末三方无吉反为凶",
         "donGian": false,
         "luat": {
-          "cung": [
-            "Mệnh",
-            "Thân"
-          ],
+          "nd": "không dò — \"三方无吉\": theo phép an sao của engine, với MỌI can năm sinh tứ chính của cung Sửu/Mùi (nơi 日月 đồng cung) luôn có ít nhất một cát tinh phò tá — Khôi/Việt an theo can (甲戊庚 ở Sửu/Mùi, 丙丁 ở Dậu, 壬癸 ở Tỵ) hoặc sao mang hóa cát (乙: 天梁/天机, 己: 天梁, 庚: 太阳/太阴, 辛: 太阳, 癸: 太阴) — nên \"không吉\" không bao giờ đúng (chứng minh chungMinh). Luật đợt 8 dùng `cat` còn rộng hơn nữa; quét 45.000 lá đợt 9 không khớp lá nào. Đọc \"吉\" chỉ gồm sáu sao phò tá (không hóa) thì kiểm được nhưng không có nguồn",
           "nguCanh": null,
-          "dk": [
+          "kl": "",
+          "chungMinh": [
             {
-              "k": "trong",
-              "sao": [
+              "loai": "luonCoLoaiTheoCan",
+              "a": [
                 "Thái Dương",
                 "Thái Âm"
-              ]
-            },
-            {
-              "k": "chi",
+              ],
+              "loaiSao": "catPhu",
               "chi": [
                 "Sửu",
                 "Mùi"
               ]
-            },
-            {
-              "k": "khong",
-              "ds": [
-                {
-                  "k": "loaiSao",
-                  "loai": "cat",
-                  "vi": "tup"
-                }
-              ]
             }
-          ],
-          "bt": [
-            {
-              "moTa": "chú: ở Tý/Ngọ/Thìn/Tuất thì Thân/Mệnh tốt hơn",
-              "dk": [
-                {
-                  "k": "chi",
-                  "chi": [
-                    "Tý",
-                    "Ngọ",
-                    "Thìn",
-                    "Tuất"
-                  ],
-                  "chu": true
-                }
-              ]
-            }
-          ],
-          "kl": "居|三方|反为凶",
-          "ghiChu": "nguyên văn \"丑末\" = 丑未; luật theo câu \"命身居…\" nhưng phần chú ghi cả \"子午辰戌，身命更佳\""
+          ]
         }
       },
       "ghiChu": "丑末 nghi là 丑未 (Sửu, Mùi) — lỗi in sách."
@@ -15478,28 +15805,23 @@
         "conLai": "更须会男多奸盗女多淫",
         "donGian": false,
         "luat": {
-          "cung": [
-            "MỌI"
-          ],
+          "nd": "không dò — \"日月 … 贪杀会\": theo phép an sao 太阳 / 太阴 không bao giờ ở tam hợp hoặc đối cung với 贪狼 / 七杀 (chứng minh trên 12 bộ sắp xếp — xem chungMinh); sách không có chú",
           "nguCanh": null,
-          "dk": [
+          "kl": "",
+          "chungMinh": [
             {
-              "k": "trong",
-              "sao": [
+              "loai": "khongTuChinh",
+              "aTatCa": false,
+              "a": [
                 "Thái Dương",
                 "Thái Âm"
-              ]
-            },
-            {
-              "k": "tup",
-              "sao": [
+              ],
+              "b": [
                 "Tham Lang",
                 "Thất Sát"
               ]
             }
-          ],
-          "bt": [],
-          "kl": "更须|男多奸盗女多淫"
+          ]
         }
       }
     },
@@ -15534,9 +15856,27 @@
         "conLai": "疾厄命宫空腰陀目瞽",
         "donGian": false,
         "luat": {
-          "nd": "câu đòi '空亡' — sách không nói rõ là Tuần Không (旬空) hay Không Vong (截路空亡); engine không tự chọn",
+          "cung": [
+            "Tật Ách",
+            "Mệnh"
+          ],
           "nguCanh": null,
-          "kl": ""
+          "dk": [
+            {
+              "k": "trong",
+              "sao": [
+                "Thái Dương",
+                "Thái Âm"
+              ]
+            },
+            {
+              "k": "khongVong",
+              "loai": "caHai"
+            }
+          ],
+          "bt": [],
+          "kl": "腰陀目瞽",
+          "ghiChu": "đợt 9 — chú \"逢空亡\": 空亡 = 截路空亡 (theo can năm sinh) hoặc 旬空 (theo tuần của năm sinh) — 《全書》卷二 安截路空亡诀 / 安旬中空亡诀 đều \"论本生年\"; 《捷览》命坐空亡论 \"惟有截路空亡为紧\" (src/tu-vi/dinh-nghia-dot9.ts); \"命宫亦然\" → xét ở Tật Ách và Mệnh"
         }
       },
       "ghiChu": "腰陀 nghi là 腰驼 (lưng gù) — lỗi in sách."
@@ -15905,32 +16245,52 @@
           "nguCanh": null,
           "dk": [
             {
-              "k": "trong",
-              "sao": [
-                "Văn Khúc",
-                "Vũ Khúc"
-              ],
-              "tatCa": true
-            },
-            {
-              "k": "doSang",
-              "sao": [
-                "Văn Khúc",
-                "Vũ Khúc"
-              ],
-              "muc": [
-                "Vượng"
+              "k": "batKy",
+              "ds": [
+                {
+                  "k": "tatCa",
+                  "ds": [
+                    {
+                      "k": "trong",
+                      "sao": [
+                        "Văn Khúc"
+                      ]
+                    },
+                    {
+                      "k": "chi",
+                      "chi": [
+                        "Tý",
+                        "Mão",
+                        "Dậu"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "k": "tatCa",
+                  "ds": [
+                    {
+                      "k": "trong",
+                      "sao": [
+                        "Vũ Khúc"
+                      ]
+                    },
+                    {
+                      "k": "chi",
+                      "chi": [
+                        "Thìn",
+                        "Sửu",
+                        "Mùi"
+                      ]
+                    }
+                  ]
+                }
               ]
             }
           ],
-          "bt": [
-            {
-              "moTa": "chú: 文曲 ở Tý là nhất, Mão/Dậu thứ hai; 武曲 ở Thìn là nhất, Sửu/Mùi thứ hai",
-              "dk": []
-            }
-          ],
+          "bt": [],
           "kl": "宫威名赫奕",
-          "ghiChu": "\"二曲\" = 文曲 và 武曲"
+          "ghiChu": "\"二曲\" = 文曲 và 武曲; đợt 9 — luật theo CHÚ \"文曲子宫第一，卯酉宫次之。武曲辰宫第一，丑未宫次之\": 文曲 ở Tý/Mão/Dậu HOẶC 武曲 ở Thìn/Sửu/Mùi. Đợt 8 đòi cả hai cùng cung với độ sáng Vượng: 文曲 ở mức Vượng (Mão/Mùi/Hợi) thì 武曲 ở đó chỉ Lợi/Bình — không bao giờ cùng Vượng"
         }
       },
       "ghiChu": "卯西 là 卯酉, 丑末 là 丑未 — lỗi in sách."
@@ -16111,41 +16471,50 @@
               "sao": [
                 "Văn Xương",
                 "Văn Khúc"
-              ]
+              ],
+              "tatCa": true
             },
             {
               "k": "chi",
+              "chi": [
+                "Sửu",
+                "Mùi"
+              ]
+            },
+            {
+              "k": "chiGioSinh",
               "chi": [
                 "Mão",
                 "Dậu"
               ]
             },
             {
-              "k": "chiVi",
-              "vi": "doi",
-              "chi": [
-                "Sửu",
-                "Mùi"
-              ]
+              "k": "tup",
+              "sao": [
+                "Hóa Khoa",
+                "Hóa Quyền",
+                "Hóa Lộc"
+              ],
+              "chu": true
             }
           ],
-          "bt": [
+          "bt": [],
+          "kl": "近天颜",
+          "ghiChu": "đợt 9 — \"时逢卯酉\" = sinh giờ Mão/Dậu (đợt 8 đọc là Mệnh ở Mão/Dậu, mâu thuẫn với vế đối cung ở Sửu/Mùi nên không bao giờ khớp). Sinh giờ Mão → 昌曲 cùng ở Mùi, giờ Dậu → cùng ở Sửu; luật theo CHÚ \"昌曲未宫命丑宫。在命兼化吉者方论\": 昌曲 ở cung đối của Mệnh, Mệnh ở Sửu/Mùi, thêm hóa cát",
+          "chungMinh": [
             {
-              "moTa": "chú: ở Mệnh, thêm hóa cát (Lộc/Quyền/Khoa) mới luận",
-              "dk": [
-                {
-                  "k": "tup",
-                  "sao": [
-                    "Hóa Khoa",
-                    "Hóa Quyền",
-                    "Hóa Lộc"
-                  ]
-                }
+              "loai": "gioLuon",
+              "a": [
+                "Văn Xương",
+                "Văn Khúc"
+              ],
+              "quanHe": "cungCung",
+              "gio": [
+                "Mão",
+                "Dậu"
               ]
             }
-          ],
-          "kl": "临于|时|近天颜",
-          "ghiChu": "chú: 昌曲 ở cung Mùi, Mệnh ở Sửu (đối cung)"
+          ]
         }
       }
     },
@@ -18429,19 +18798,24 @@
             {
               "k": "trong",
               "sao": [
-                "Tham Lang",
+                "Tham Lang"
+              ]
+            },
+            {
+              "k": "trong",
+              "sao": [
                 "Kình Dương",
                 "Đà La",
                 "Hỏa Tinh",
                 "Linh Tinh",
                 "Địa Kiếp",
                 "Địa Không"
-              ],
-              "tatCa": true
+              ]
             }
           ],
           "bt": [],
-          "kl": "女偷香而男鼠窃"
+          "kl": "女偷香而男鼠窃",
+          "ghiChu": "\"加杀\" = thêm sát tinh (6 sát): 贪狼 ở cung VÀ ít nhất một sát tinh ở cung. Đợt 8 gộp thành một nhóm \"đủ tất cả\" (đòi cả 7 sao cùng cung) nên không bao giờ khớp"
         }
       }
     },
@@ -18495,20 +18869,16 @@
               "k": "khong",
               "ds": [
                 {
-                  "k": "loaiSao",
-                  "loai": "cat",
-                  "vi": "tup"
+                  "k": "taiLoai",
+                  "cung": "Mệnh",
+                  "loai": "catPhu"
                 }
               ]
             }
           ],
-          "bt": [
-            {
-              "moTa": "chú: Mệnh không cát tinh, Thân có 贪武 → cô nghèo",
-              "dk": []
-            }
-          ],
-          "kl": "命反不长"
+          "bt": [],
+          "kl": "反不长",
+          "ghiChu": "đợt 9 — \"命无吉曜\" = MỆNH không có cát tinh phò tá (đợt 8 xét tam phương tứ chính của cung THÂN và dùng `cat`); thân có 贪武 theo chú \"命无吉曜，身有贪武，孤贫\""
         }
       }
     },
@@ -18559,42 +18929,31 @@
         "conLai": "会财无厌作经商",
         "donGian": false,
         "luat": {
-          "cung": [
-            "MỌI"
-          ],
+          "nd": "không dò — \"贪月同杀会机梁\": theo phép an sao 贪狼 và 太阴 không bao giờ cùng cung / tam hợp / đối, 天机 / 天梁 cũng không bao giờ ở tam hợp / đối với 贪狼 (chứng minh trên 12 bộ sắp xếp — xem chungMinh); 卷一 chép cùng câu này (\"贪月同杀会机梁，因财计利作经商\")",
           "nguCanh": null,
-          "dk": [
+          "kl": "",
+          "chungMinh": [
             {
-              "k": "trong",
-              "sao": [
+              "loai": "khongTuChinh",
+              "a": [
                 "Tham Lang"
-              ]
-            },
-            {
-              "k": "tup",
-              "sao": [
-                "Thái Âm",
-                "Thất Sát"
               ],
-              "tatCa": true
-            },
-            {
-              "k": "tup",
-              "sao": [
-                "Thiên Đồng"
+              "b": [
+                "Thái Âm"
               ]
             },
             {
-              "k": "tup",
-              "sao": [
+              "loai": "khongTuChinh",
+              "aTatCa": false,
+              "a": [
                 "Thiên Cơ",
                 "Thiên Lương"
+              ],
+              "b": [
+                "Tham Lang"
               ]
             }
-          ],
-          "bt": [],
-          "kl": "贪财无厌作经商",
-          "ghiChu": "chữ \"贪\" của \"贪财\" là từ thường, parser nhận nhầm thành sao 贪狼"
+          ]
         }
       }
     },
@@ -18771,36 +19130,21 @@
         "conLai": "宫为下格",
         "donGian": false,
         "luat": {
-          "cung": [
-            "MỌI"
-          ],
+          "nd": "không dò — \"贪武申宫\": 贪狼武曲 đồng cung chỉ ở Sửu/Mùi, không bao giờ ở Thân (chứng minh trên 12 bộ sắp xếp — xem chungMinh); 《紫微斗数捷览》 cũng chép \"申宫贪武为下局\" — engine không tự đổi",
           "nguCanh": null,
-          "dk": [
+          "kl": "",
+          "chungMinh": [
             {
-              "k": "trong",
-              "sao": [
+              "loai": "khongCoChi",
+              "a": [
                 "Tham Lang",
                 "Vũ Khúc"
               ],
-              "tatCa": true
-            },
-            {
-              "k": "chi",
               "chi": [
                 "Thân"
               ]
-            },
-            {
-              "k": "tup",
-              "sao": [
-                "Hóa Kỵ"
-              ],
-              "chu": true
             }
-          ],
-          "bt": [],
-          "kl": "宫为下格",
-          "ghiChu": "Hóa Kỵ theo chú (\"化忌方论\")"
+          ]
         }
       }
     },
@@ -19470,7 +19814,6 @@
             {
               "k": "doSang",
               "sao": [
-                "Liêm Trinh",
                 "Thất Sát"
               ],
               "muc": [
@@ -19520,7 +19863,8 @@
               ]
             }
           ],
-          "kl": "反为积富之人"
+          "kl": "反为积富之人",
+          "ghiChu": "\"居庙旺\": 廉杀 đồng cung ở Sửu/Mùi — ở đó 七杀 là Miếu, 廉贞 là Lợi (bảng độ sáng); đợt 8 đòi CẢ HAI sao Miếu/Vượng nên không bao giờ khớp"
         }
       }
     },
@@ -19646,10 +19990,8 @@
             {
               "k": "trong",
               "sao": [
-                "Liêm Trinh",
-                "Thất Sát"
-              ],
-              "tatCa": true
+                "Liêm Trinh"
+              ]
             },
             {
               "k": "chi",
@@ -19657,10 +19999,44 @@
                 "Tỵ",
                 "Hợi"
               ]
+            },
+            {
+              "k": "tup",
+              "sao": [
+                "Thất Sát"
+              ]
             }
           ],
           "bt": [],
-          "kl": "居|流荡天涯"
+          "kl": "居|流荡天涯",
+          "ghiChu": "đợt 9 — 廉贞七杀 đồng cung chỉ ở Sửu/Mùi; ở Tỵ/Hợi 廉贞 đi với 贪狼 và 七杀 luôn ở tam hợp (chứng minh cấu trúc) → luật: 廉贞 ở Tỵ/Hợi với 七杀 ở tam phương tứ chính",
+          "chungMinh": [
+            {
+              "loai": "khongCoChi",
+              "a": [
+                "Liêm Trinh",
+                "Thất Sát"
+              ],
+              "chi": [
+                "Tỵ",
+                "Hợi"
+              ]
+            },
+            {
+              "loai": "luonQuanHe",
+              "a": [
+                "Liêm Trinh"
+              ],
+              "b": [
+                "Thất Sát"
+              ],
+              "quanHe": "tamHop",
+              "chi": [
+                "Tỵ",
+                "Hợi"
+              ]
+            }
+          ]
         }
       }
     },
@@ -19913,13 +20289,17 @@
             {
               "k": "trong",
               "sao": [
-                "Liêm Trinh",
+                "Liêm Trinh"
+              ]
+            },
+            {
+              "k": "trong",
+              "sao": [
                 "Kình Dương",
                 "Đà La",
                 "Hỏa Tinh",
                 "Linh Tinh"
-              ],
-              "tatCa": true
+              ]
             }
           ],
           "bt": [
@@ -19928,7 +20308,8 @@
               "dk": []
             }
           ],
-          "kl": "遭刑戮"
+          "kl": "遭刑戮",
+          "ghiChu": "\"四杀\" theo chú \"同羊陀火铃是也\": 廉贞 ở cung VÀ ít nhất một trong 羊陀火铃 ở cung. Đợt 8 gộp \"đủ tất cả\" (đòi cả 5 sao cùng cung) nên không bao giờ khớp"
         }
       }
     },
@@ -19961,9 +20342,21 @@
         "conLai": "白虎刑杖难逃",
         "donGian": false,
         "luat": {
-          "nd": "phần chú nói \"流年太岁并小限坐宫，又值白虎加临\" — trong vòng Thái Tuế, Thái Tuế và Bạch Hổ cách nhau 8 cung nên không thể cùng đến một cung; sách không nói rõ; engine không tự đoán",
+          "nd": "phần chú nói \"流年太岁并小限坐宫，又值白虎加临\": trong vòng Thái Tuế của mọi năm, Bạch Hổ luôn cách Thái Tuế đúng 8 cung nên hai sao không bao giờ cùng đến một cung (chứng minh chungMinh trên vòng Thái Tuế của 12 năm — test kiểm lại); sách không nói rõ; engine không tự đoán",
           "nguCanh": "luu",
-          "kl": ""
+          "kl": "",
+          "chungMinh": [
+            {
+              "loai": "vongThaiTueKhoangCach",
+              "a": [
+                "Thái Tuế"
+              ],
+              "b": [
+                "Bạch Hổ"
+              ],
+              "khoangCach": 8
+            }
+          ]
         }
       }
     },
@@ -21108,8 +21501,7 @@
               "sao": [
                 "Cự Môn",
                 "Thiên Cơ"
-              ],
-              "tatCa": true
+              ]
             },
             {
               "k": "chi",
@@ -21120,7 +21512,21 @@
             }
           ],
           "bt": [],
-          "kl": "为下格"
+          "kl": "为下格",
+          "ghiChu": "đợt 9 — 巨机 đồng cung chỉ ở Mão/Dậu (cách 巨机居卯), không bao giờ ở Sửu/Mùi → đọc \"巨、机 ở Sửu/Mùi\": 巨门 ở Sửu/Mùi (đi với 天同) hoặc 天机 ở Sửu/Mùi (đơn thủ, mức Hãm); 《紫微斗数捷览》 chép cùng câu \"丑未巨机为下格\"",
+          "chungMinh": [
+            {
+              "loai": "khongCoChi",
+              "a": [
+                "Cự Môn",
+                "Thiên Cơ"
+              ],
+              "chi": [
+                "Sửu",
+                "Mùi"
+              ]
+            }
+          ]
         }
       }
     },
@@ -21760,14 +22166,41 @@
             {
               "k": "trong",
               "sao": [
-                "Thất Sát",
+                "Thất Sát"
+              ]
+            },
+            {
+              "k": "tup",
+              "sao": [
                 "Phá Quân"
-              ],
-              "tatCa": true
+              ]
             }
           ],
           "bt": [],
-          "kl": "宜出外诸般手艺不能精"
+          "kl": "宜出外诸般手艺不能精",
+          "ghiChu": "đợt 9 — 七杀 và 破军 không bao giờ cùng cung nhưng luôn ở tam hợp của nhau (chứng minh cấu trúc) → luật: 七杀 ở cung với 破军 ở tam phương tứ chính",
+          "chungMinh": [
+            {
+              "loai": "khongDongCung",
+              "a": [
+                "Thất Sát"
+              ],
+              "b": [
+                "Phá Quân"
+              ]
+            },
+            {
+              "loai": "luonQuanHe",
+              "a": [
+                "Thất Sát"
+              ],
+              "b": [
+                "Phá Quân"
+              ],
+              "quanHe": "tamHop",
+              "chi": []
+            }
+          ]
         }
       }
     },
@@ -21890,9 +22323,53 @@
         "conLai": "临绝地会颜回夭折",
         "donGian": false,
         "luat": {
-          "nd": "câu đòi \"绝地\" (đất Tuyệt của NGŨ HÀNH sao) — sách không cho ngũ hành từng sao nên không tính được vòng trường sinh của sao; engine không tự suy",
+          "cung": [
+            "MỌI"
+          ],
           "nguCanh": null,
-          "kl": ""
+          "dk": [
+            {
+              "k": "trong",
+              "sao": [
+                "Thất Sát"
+              ]
+            },
+            {
+              "k": "saoGiaiDoan",
+              "sao": [
+                "Thất Sát"
+              ],
+              "giaiDoan": "Tuyệt"
+            },
+            {
+              "k": "tup",
+              "sao": [
+                "Kình Dương",
+                "Đà La"
+              ]
+            }
+          ],
+          "bt": [
+            {
+              "moTa": "《捷览》注 杀居绝地: \"命坐寅申巳亥，逢七杀加刑忌\" → thêm 天刑 / 化忌",
+              "dk": [
+                {
+                  "k": "batKy",
+                  "ds": [
+                    {
+                      "k": "trong",
+                      "sao": [
+                        "Thiên Hình",
+                        "Hóa Kỵ"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "kl": "颜回夭折",
+          "ghiChu": "đợt 9 — 绝地 của 七杀 theo NGŨ HÀNH CỦA SAO (data/tu-vi/ngu-hanh-sao.json): 《捷览》\"七杀属金\" → Kim tuyệt ở Dần; 《全書》卷二 chép \"七杀属火金\" → tính cả Hợi (dòng đánh giá in hành khớp). Vòng 12 giai đoạn theo ngũ hành: data/tu-vi/nap-am-truong-sinh.json"
         }
       }
     },
@@ -22105,9 +22582,39 @@
         "conLai": "二官符离乡遭配",
         "donGian": false,
         "luat": {
-          "nd": "câu có chữ \"二官符\" — sách không giải thích \"二\" là gì; engine không tự đoán",
+          "cung": [
+            "MỌI"
+          ],
           "nguCanh": "luu",
-          "kl": ""
+          "dk": [
+            {
+              "k": "trong",
+              "sao": [
+                "Thất Sát"
+              ]
+            },
+            {
+              "k": "luuDieu",
+              "ten": "Lưu Kình"
+            },
+            {
+              "k": "vong",
+              "vong": "bacSi",
+              "ten": [
+                "Quan Phủ"
+              ]
+            },
+            {
+              "k": "luuVong",
+              "ten": "Quan Phù"
+            },
+            {
+              "k": "hanTaiGoc"
+            }
+          ],
+          "bt": [],
+          "kl": "离乡遭配",
+          "ghiChu": "\"流羊\" = Lưu Kình; \"岁限俱到\" = đại hạn của năm lưu cũng ở cung này (HAN_TAI_GOC). \"二官符\": hai vòng 12 sao của chính sách đều có một sao tên 官符 — vòng Bác Sĩ (《全書》卷二 安博士十二神 \"…伏兵到处官符了\", engine đặt tên Quan Phủ/官府, sẵn trong lá số) và vòng Thái Tuế (安太岁十二神 \"太阴官符死符比\", đi theo năm lưu). Sách không chú \"二\" là gì; đây là cách đọc của người lập theo hai vòng sao của chính sách (cùng câu trong 《捷览》 không có chú)"
         }
       },
       "ghiChu": "Nguyên văn 二官符 chưa chắc: tạm hiểu là Thất Sát với lưu niên Kình như hai vị hung tinh gây quan phi."
@@ -22332,19 +22839,9 @@
               ]
             },
             {
-              "k": "motNhom",
+              "k": "donThu",
               "sao": [
                 "Thất Sát"
-              ]
-            },
-            {
-              "k": "khong",
-              "ds": [
-                {
-                  "k": "loaiSao",
-                  "loai": "chinhTinh",
-                  "vi": "trong"
-                }
               ]
             },
             {
@@ -22354,7 +22851,7 @@
           ],
           "bt": [],
           "kl": "切忌贱无疑",
-          "ghiChu": "nguyên văn \"幅德\" = 福德 (Phúc Đức); \"单居\" = một mình giữ cung"
+          "ghiChu": "nguyên văn \"幅德\" = 福德 (Phúc Đức); \"单居\" = 七杀 là chính tinh DUY NHẤT của cung. Đợt 8 thêm điều kiện \"không có chính tinh nào\" — mâu thuẫn với chính 七杀 nên không bao giờ khớp"
         }
       },
       "ghiChu": "Nguyên văn 幅德 là lỗi in của 福德 (Phúc Đức)."
@@ -22550,31 +23047,44 @@
         "donGian": false,
         "luat": {
           "cung": [
-            "MỌI"
+            "Mệnh"
           ],
           "nguCanh": null,
           "dk": [
             {
-              "k": "trong",
-              "sao": [
-                "Phá Quân"
+              "k": "batKy",
+              "ds": [
+                {
+                  "k": "taiCung",
+                  "cung": "Thiên Di",
+                  "sao": [
+                    "Phá Quân"
+                  ]
+                },
+                {
+                  "k": "taiCung",
+                  "cung": "Thiên Di",
+                  "sao": [
+                    "Cự Môn"
+                  ]
+                }
               ]
-            },
+            }
+          ],
+          "bt": [],
+          "kl": "同乡水中作冢",
+          "ghiChu": "\"暗巨\" = 巨门 (sao \"tối\"). Đợt 9 — luật theo CHÚ \"破与巨不同垣，恐照命宫或犯迁移\": 破军 hoặc 巨门 ở cung đối của Mệnh (= Thiên Di). 破军 và 巨门 không bao giờ cùng cung / tam hợp / đối nên cách đọc đợt 8 (tam phương tứ chính) không bao giờ khớp",
+          "chungMinh": [
             {
-              "k": "tup",
-              "sao": [
+              "loai": "khongTuChinh",
+              "a": [
+                "Phá Quân"
+              ],
+              "b": [
                 "Cự Môn"
               ]
             }
-          ],
-          "bt": [
-            {
-              "moTa": "chú: 破 và 巨 không cùng cung — hoặc chiếu Mệnh, hoặc ở Thiên Di",
-              "dk": []
-            }
-          ],
-          "kl": "同乡水中作冢",
-          "ghiChu": "\"暗巨\" = 巨门 (sao \"tối\"); luật dùng tam phương tứ chính theo chú"
+          ]
         }
       }
     },
@@ -23955,12 +24465,13 @@
                 "Linh Tinh"
               ],
               "muc": [
-                "Vượng"
+                "Miếu"
               ]
             }
           ],
           "bt": [],
-          "kl": "宫亦为福论"
+          "kl": "宫亦为福论",
+          "ghiChu": "\"旺宫\" = cung mạnh: 火星/铃星 trong bảng độ sáng không có mức Vượng, chỉ có Miếu (Dần/Ngọ/Tuất) và Đắc (Sửu/Tỵ/Dậu) → luật lấy Miếu; đợt 8 đòi mức Vượng nên không bao giờ khớp"
         }
       }
     },
@@ -24231,21 +24742,21 @@
           "nguCanh": null,
           "dk": [
             {
-              "k": "trong",
+              "k": "tup",
               "sao": [
                 "Thiên Khôi",
                 "Thiên Việt"
               ]
             },
             {
-              "k": "trong",
+              "k": "tup",
               "sao": [
                 "Văn Xương",
                 "Văn Khúc"
               ]
             },
             {
-              "k": "trong",
+              "k": "tup",
               "sao": [
                 "Lộc Tồn"
               ]
@@ -24275,7 +24786,19 @@
           ],
           "bt": [],
           "kl": "扶|台辅贵",
-          "ghiChu": "chú: \"命身妙，三方次\"; \"刑杀\" sách không định nghĩa ở đây — luật đọc theo đúng token (天刑 và 七杀 ở tam phương tứ chính); dòng kế tiếp chú \"杀乃羊铃空劫\"; theo chú: \"命身妙，三方次\""
+          "ghiChu": "đợt 9 — luật theo CHÚ \"命身妙，三方次\": 魁钺, 昌曲, 禄存 ở tam phương tứ chính của Mệnh/Thân (đợt 8 đòi cả ba cùng cung: Lộc Tồn không bao giờ cùng cung với Khôi/Việt theo bảng an sao — xem chungMinh); \"刑杀\" sách không định nghĩa ở đây — luật đọc theo đúng token (天刑 và 七杀 ở tam phương tứ chính); dòng kế tiếp chú \"杀乃羊铃空劫\"",
+          "chungMinh": [
+            {
+              "loai": "khongDongCungCan",
+              "a": [
+                "Thiên Khôi",
+                "Thiên Việt"
+              ],
+              "b": [
+                "Lộc Tồn"
+              ]
+            }
+          ]
         }
       }
     },
@@ -25308,9 +25831,29 @@
         "conLai": "明禄暗位至公卿",
         "donGian": false,
         "luat": {
-          "nd": "sách ghi cách này \"见前批注\" (xem chú trước) nhưng bản in không có chú định nghĩa; \"Lộc sáng / Lộc tối\" không tự suy",
+          "cung": [
+            "Mệnh"
+          ],
           "nguCanh": null,
-          "kl": "明禄暗禄位至公卿"
+          "dk": [
+            {
+              "k": "trong",
+              "sao": [
+                "Lộc Tồn",
+                "Hóa Lộc"
+              ]
+            },
+            {
+              "k": "lucHop",
+              "sao": [
+                "Lộc Tồn",
+                "Hóa Lộc"
+              ]
+            }
+          ],
+          "bt": [],
+          "kl": "位至公卿",
+          "ghiChu": "đợt 9 — 明禄 = Lộc Tồn hoặc Hóa Lộc ở Mệnh; 暗禄 = Lộc Tồn hoặc Hóa Lộc ở cung LỤC HỢP với Mệnh. 《捷览》注: \"甲生人立命亥宫，得化禄坐守，又得寅禄来合，盖寅与亥合之谓也\"; 墨谷: \"命宫有化禄(或禄存)，而暗合宫有禄存(或化禄)\" — docs/tham-khao/tu-vi-cach-cuc-nguon-dot9.json (kc_quy_25)"
         }
       }
     },
@@ -25390,9 +25933,29 @@
         "conLai": "逢冲吉也成凶",
         "donGian": false,
         "luat": {
-          "nd": "sách không nói sao nào là \"xung phá\" của Lộc; các chỗ khác trong sách dùng 冲破 với nhiều nhóm sao khác nhau (巨门羊陀 / 火忌 / 四杀 / 耗杀) — engine không tự chọn",
+          "cung": [
+            "Mệnh",
+            "Thân"
+          ],
           "nguCanh": null,
-          "kl": "禄逢冲破吉也成凶"
+          "dk": [
+            {
+              "k": "tup",
+              "sao": [
+                "Lộc Tồn",
+                "Hóa Lộc"
+              ]
+            },
+            {
+              "k": "tup",
+              "sao": [
+                "Hóa Kỵ"
+              ]
+            }
+          ],
+          "bt": [],
+          "kl": "吉也成凶",
+          "ghiChu": "đợt 9 — 《捷览》注 chính câu này: \"假如身、命宫逢禄存，或三合有禄，却被忌来冲破，反为凶兆。如限步到于禄位，凶星同聚，亦为凶断也\" → Lộc (Lộc Tồn / Hóa Lộc) ở cung hoặc tam phương tứ chính của Thân/Mệnh, và 化忌 đến xung phá (cùng cung / tam hợp / đối). 《捷览》 chép kết luận \"吉处藏凶\""
         }
       }
     },
@@ -25625,9 +26188,25 @@
         "conLai": "遇空亡终身奔走",
         "donGian": false,
         "luat": {
-          "nd": "câu đòi '空亡' — sách không nói rõ là Tuần Không (旬空) hay Không Vong (截路空亡); engine không tự chọn",
+          "cung": [
+            "MỌI"
+          ],
           "nguCanh": null,
-          "kl": "马遇空亡终身奔走"
+          "dk": [
+            {
+              "k": "trong",
+              "sao": [
+                "Thiên Mã"
+              ]
+            },
+            {
+              "k": "khongVong",
+              "loai": "caHai"
+            }
+          ],
+          "bt": [],
+          "kl": "终身奔走",
+          "ghiChu": "đợt 9 — 空亡 của 天马: 《全書》卷三 \"禄马不落空亡天空截空最紧，旬空次之\"; 注 太微赋 (bản 福山堂) giải thích chính câu này bằng 截路空亡 (甲年 正空 ở 申) VÀ 六甲空亡 (旬空) — \"又如安命寅申巳亥，逢六甲空亡於此，亦是\"; 《全書》 天马 \"极忌截路空亡\" (docs/tham-khao/tu-vi-cach-cuc-nguon-dot9.json mục khongVong)"
         }
       }
     },
@@ -27606,9 +28185,80 @@
         "conLai": "纳音墓库看何宫",
         "donGian": false,
         "luat": {
-          "nd": "câu đòi MỘ (khố) theo NGŨ HÀNH NẠP ÂM của năm sinh — engine chưa tính vòng 12 stage của nạp âm; sách chỉ cho ví dụ (\"水生人墓辰\")",
+          "cung": [
+            "MỌI"
+          ],
           "nguCanh": null,
-          "kl": "纳音墓库看何宫"
+          "dk": [
+            {
+              "k": "vongNapAm",
+              "ten": [
+                "Mộ"
+              ]
+            }
+          ],
+          "bt": [
+            {
+              "moTa": "《全書》/《捷览》: mộ ở cung Tài Bạch / Quan Lộc, hoặc cùng Lộc Tồn → rất hay (财库 · 官库 · 天库)",
+              "dk": [
+                {
+                  "k": "batKy",
+                  "ds": [
+                    {
+                      "k": "laCung",
+                      "cung": [
+                        "Tài Bạch",
+                        "Quan Lộc"
+                      ]
+                    },
+                    {
+                      "k": "trong",
+                      "sao": [
+                        "Lộc Tồn"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "moTa": "《全書》/《捷览》: mộ ở cung Thiên Di, hoặc cùng sao Hao / sát tinh → chẳng đẹp (破库 · 空库)",
+              "dk": [
+                {
+                  "k": "batKy",
+                  "ds": [
+                    {
+                      "k": "laCung",
+                      "cung": [
+                        "Thiên Di"
+                      ]
+                    },
+                    {
+                      "k": "vong",
+                      "vong": "bacSi",
+                      "ten": [
+                        "Đại Hao",
+                        "Tiểu Hao"
+                      ]
+                    },
+                    {
+                      "k": "trong",
+                      "sao": [
+                        "Kình Dương",
+                        "Đà La",
+                        "Hỏa Tinh",
+                        "Linh Tinh",
+                        "Địa Kiếp",
+                        "Địa Không"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "kl": "纳音墓库看何宫",
+          "ghiChu": "đợt 9 — 纳音墓库 = MỘ của vòng 12 giai đoạn theo NGŨ HÀNH NẠP ÂM năm sinh (《張果星宗》五行長生例 \"以生年纳音所取\" — data/tu-vi/nap-am-truong-sinh.json), xem nó rơi vào cung nào. 《捷览》注: \"假如水土生人，墓库在辰，若与财帛同度，为财库。与官禄同，为官库。与禄存同，为天库。耗杀同，为空库。迁移同，为破库\"; 耗 = sao Hao vòng Bác Sĩ, 杀 = sát tinh"
         }
       }
     },
@@ -27635,9 +28285,79 @@
         "conLai": "生逢败地发也虚花",
         "donGian": false,
         "luat": {
-          "nd": "câu đòi đất BẠI theo ngũ hành nạp âm của năm sinh — engine chưa tính; chú của sách không rõ (\"水土长生见甲申，乃金星为水宫之主\")",
+          "cung": [
+            "Mệnh"
+          ],
           "nguCanh": null,
-          "kl": "生逢败地发也虚花"
+          "dk": [
+            {
+              "k": "vongNapAm",
+              "ten": [
+                "Mộc Dục"
+              ]
+            }
+          ],
+          "bt": [
+            {
+              "moTa": "《全書》: lại gặp Kình/Đà, Hóa Kỵ, sao Hao, Thất Sát (một trong) cùng Mệnh → không đẹp",
+              "dk": [
+                {
+                  "k": "batKy",
+                  "ds": [
+                    {
+                      "k": "trong",
+                      "sao": [
+                        "Kình Dương",
+                        "Đà La"
+                      ]
+                    },
+                    {
+                      "k": "trong",
+                      "sao": [
+                        "Hóa Kỵ"
+                      ]
+                    },
+                    {
+                      "k": "vong",
+                      "vong": "bacSi",
+                      "ten": [
+                        "Đại Hao",
+                        "Tiểu Hao"
+                      ]
+                    },
+                    {
+                      "k": "trong",
+                      "sao": [
+                        "Thất Sát"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "moTa": "《全書》\"得禄存吉\"; 《捷览》\"又禄存、化禄扶持，反美\"",
+              "dk": [
+                {
+                  "k": "trong",
+                  "sao": [
+                    "Lộc Tồn",
+                    "Hóa Lộc"
+                  ]
+                }
+              ]
+            },
+            {
+              "moTa": "《捷览》绝处逢生论: \"土居败地，却得廉贞入庙，则火能生土…是以危而不败，余仿此\" → sao ở Mệnh mang ngũ hành SINH hành nạp âm năm",
+              "dk": [
+                {
+                  "k": "saoSinhNapAm"
+                }
+              ]
+            }
+          ],
+          "kl": "发也虚花",
+          "ghiChu": "đợt 9 — 败地 = Mộc Dục (败) của vòng 12 giai đoạn theo ngũ hành nạp âm năm sinh (《張果星宗》 — data/tu-vi/nap-am-truong-sinh.json); 注: \"安命在酉败地\" = người năm Thủy/Thổ (败 ở Dậu)"
         }
       },
       "ghiChu": "Câu 水土长生见甲申，乃金星为水宫之主 tối nghĩa; hiểu theo nghĩa nạp âm Thủy/Thổ trường sinh tại Thân, kim sinh thủy nên Kim Tinh đứng chủ."
@@ -27665,9 +28385,24 @@
         "conLai": "绝处逢生花而不败",
         "donGian": false,
         "luat": {
-          "nd": "câu đòi đất TUYỆT theo ngũ hành nạp âm của năm sinh và sao Kim tại cung — engine chưa tính vòng 12 stage của nạp âm",
+          "cung": [
+            "Mệnh"
+          ],
           "nguCanh": null,
-          "kl": "绝处逢生花而不败"
+          "dk": [
+            {
+              "k": "vongNapAm",
+              "ten": [
+                "Tuyệt"
+              ]
+            },
+            {
+              "k": "saoSinhNapAm"
+            }
+          ],
+          "bt": [],
+          "kl": "花而不败",
+          "ghiChu": "đợt 9 — 绝处 = TUYỆT của vòng 12 giai đoạn theo ngũ hành nạp âm năm sinh; 逢生 = sao ở Mệnh mang ngũ hành SINH RA hành nạp âm (注: \"水土绝在巳…却得金星在巳生水不绝\"; 《捷览》绝处逢生论 \"余仿此\") — ngũ hành từng sao: data/tu-vi/ngu-hanh-sao.json, quan hệ五行相生: hanhSinhRa() của engine"
         }
       }
     },

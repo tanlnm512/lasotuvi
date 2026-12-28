@@ -412,6 +412,8 @@ export interface LuanGiaiTuVi {
     thoiKe: DoanTuVi[];
     menhTinhGio: DoanTuVi[];
     thamKhao: DoanTuVi[];
+    /** Đợt 9 — phần còn lại của sách (1334 đoạn dz9_*): chỉ hiển thị THAM KHẢO, không tính */
+    sach2: DoanTuVi[];
     quyUoc: string[];
   };
 }

@@ -21,6 +21,17 @@
  */
 import type { CungTuVi, DaiHan, LaSoTuVi, LoaiHoa, LuuNienTuViKetQua, SaoTatCa } from '../tu-vi/types';
 import dot7Json from '../../data/tu-vi/luan-giai-dot7.json';
+import { hanhSinhRa } from './can-chi';
+import { chiGioCuaGio } from './luan-giai-tu-vi-dot8-dao';
+import {
+  cacHanhCuaSao,
+  chiGiaiDoanTheoHanh,
+  chiLucHop,
+  ngayHayDem,
+  trietLoKhongVongTheoCan,
+  tuanKhongCua,
+  vongNapAmNamSinh,
+} from '../tu-vi/dinh-nghia-dot9';
 
 // ==================== KIỂU DATA (data/tu-vi/luan-giai-dot7.json — engine chỉ đọc) ====================
 
@@ -86,22 +97,20 @@ interface DoanDot7 {
   phanTich: PhanTichDot7;
 }
 
-type LoaiDk = 'trong' | 'donThu' | 'giap' | 'tup' | 'doi' | 'chi' | 'doSang' | 'laThan';
-interface DkCach {
-  k: LoaiDk;
-  /** với k = 'giap': các nhóm, mỗi nhóm = các tên "một trong"; các k khác: danh sách tên engine */
-  sao?: string[] | string[][];
-  tatCa?: boolean;
-  chi?: string[];
-  muc?: string[];
-}
 interface CachRule {
   id: string;
   tenViet?: string;
   cung?: string[];
-  dk?: DkCach[];
+  /** đợt 9: điều kiện dùng đúng các loại của bảng luật (dg) — đủ mọi predicate: khongVong, lucHop, laCung, vongNapAm… */
+  dk?: DkLuat[];
   them?: string;
   khongKiem?: string[];
+  /** đợt 9 — biến thể của cách (mức độ theo can năm, thêm sao…): kiểm tại cung KHỚP đầu tiên và in kèm, không làm đổi trạng thái khớp */
+  bt?: Array<{ moTa: string; dk?: DkLuat[] }>;
+  /** đợt 9 — ghi chú cách đọc / biến thể các nguồn */
+  ghiChu?: string;
+  /** đợt 9 — bằng chứng cấu trúc sao của cách đọc lại / của cách không dò (chỉ để test kiểm chứng) */
+  chungMinh?: ChungMinh[];
   /** có trường này → cách KHÔNG dò được, ghi lý do */
   khongDo?: string;
 }
@@ -136,6 +145,15 @@ type KieuDkLuat =
   | 'batKy'
   | 'can'
   | 'chiNamSinh'
+  | 'chiGioSinh'
+  | 'khongVong'
+  | 'ngayDem'
+  | 'vongNapAm'
+  | 'lucHop'
+  | 'laCung'
+  | 'saoSinhNapAm'
+  | 'saoGiaiDoan'
+  | 'saoChiVi'
   | 'gioiTinh'
   | 'chiVi'
   | 'vong'
@@ -166,7 +184,7 @@ interface DkLuat {
   /** can nêu bằng tên Việt ('Giáp'…), so với can sinh của lá số */
   can?: string[];
   g?: 'nam' | 'nu';
-  /** khóa của loaiSao (cat, sat4, sat6, hoaKy, hung, hoaCat, chinhTinh) */
+  /** khóa của loaiSao (cat, sat4, sat6, hoaCat, hoaKy, hung, chinhTinh, catPhu); với khongVong: triet | tuan | caHai; với ngayDem: ngay | dem */
   loai?: string;
   vi?: 'trong' | 'tup' | 'doi' | 'ke';
   /** khóa của vongViet (vòng 12 cung trên cung đang xét) */
@@ -174,8 +192,12 @@ interface DkLuat {
   /** tên trong vòng (k = 'vong': danh sách) hay tên lưu diệu/thái tuế/lưu cung (luật lưu: một chuỗi) */
   ten?: string | string[];
   hoa?: LoaiHoa;
-  /** cung đích danh của taiCung/taiLoai */
-  cung?: string;
+  /** cung đích danh của taiCung/taiLoai (một chuỗi); laCung: các cung mà cung đang xét phải thuộc (mảng) */
+  cung?: string | string[];
+  /** chỉ k = 'saoGiaiDoan': tên giai đoạn (Trường Sinh · Mộc Dục · … · Mộ · Tuyệt · …) của NGŨ HÀNH CỦA SAO */
+  giaiDoan?: string;
+  /** chỉ k = 'saoChiVi': nếu có, cung của sao phải là cung 空亡 (triet | tuan | caHai — cùng nghĩa khoá loai của khongVong) */
+  khongVong?: string;
   /** chỉ k = 'hanSauTuoi': tuổi n — đại hạn có năm SAU tuổi n (tuoiKetThuc > n) */
   tuoi?: number;
   /** chú của sách gắn với điều kiện — oracle bỏ qua, không kiểm */
@@ -191,7 +213,37 @@ interface LuatPhanTich {
   kl: string; // các kết luận cách nhau '|'
   ghiChu?: string;
   nd?: string; // có → câu không dò, kèm lý do
-  vong?: Array<{ kl: string[]; dk?: DkLuat[]; nhan?: string }>;
+  /** đợt 9 — bằng chứng CẤU TRÚC SAO của câu không dò / của cách đọc lại; test dựng 12 bộ sắp xếp chính tinh kiểm lại từng mục */
+  chungMinh?: ChungMinh[];
+  vong?: Array<{ kl: string[]; dk?: DkLuat[]; nhan?: string; klChu?: boolean }>; // klChu: kết luận lấy từ CHÚ của sách (không nằm trong câu)
+}
+
+/**
+ * Một khẳng định về cách 14 chính tinh sắp xếp (đợt 9) — engine KHÔNG dùng để đánh giá, chỉ để test kiểm chứng:
+ *  · khongDongCung: các sao `a` (đủ tất cả; aTatCa=false → bất kỳ sao nào) không bao giờ cùng cung với sao nào của `b`
+ *  · khongTuChinh: như trên nhưng tính cả tam hợp và đối cung
+ *  · khongCoChi: các sao `a` (đủ tất cả, cùng cung) không bao giờ ở các chi `chi`
+ *  · luonQuanHe: mỗi khi các sao `a` (đủ tất cả) cùng ở một cung có chi thuộc `chi` (rỗng = mọi chi), MỖI sao của `b` luôn ở quan hệ `quanHe`
+ *  · khongDongCungCan: hai nhóm sao an theo can năm sinh không bao giờ cùng cung (kiểm trên 10 can)
+ *  · gioLuon: mỗi khi giờ sinh thuộc `gio`, các sao `a` luôn cùng một cung
+ *  · luonCoLoaiTheoCan: với mọi can năm sinh (10 can), cung có chi thuộc `chi` chứa đủ các sao `a` luôn có sao loại `loaiSao` ở tam phương tứ chính
+ *  · khongKhe: không bao giờ có sao nào của `a` ở cung kề (ngay trước / ngay sau) cung có sao nào của `b`
+ *  · khongCungTup: không cung nào có đồng thời (một sao của) `a` và `b` trong tam phương tứ chính của chính nó
+ *  · khongGiap: không cung nào [có sao `b`, nếu nêu] được hai sao của `a` (mỗi bên một) giáp ở hai cung kề
+ *  · vongThaiTueKhoangCach: trong vòng Thái Tuế của mọi năm lưu, sao `b` luôn cách sao `a` đúng `khoangCach` cung (theo chiều thuận)
+ * (luonQuanHe.quanHe = 'sauMotCung': b luôn ở cung NGAY SAU cung của a, theo chiều thuận)
+ */
+export interface ChungMinh {
+  loai: 'khongDongCung' | 'khongTuChinh' | 'khongCoChi' | 'luonQuanHe' | 'khongDongCungCan' | 'gioLuon' | 'luonCoLoaiTheoCan' | 'khongKhe' | 'khongCungTup' | 'khongGiap' | 'vongThaiTueKhoangCach';
+  a: string[];
+  /** luonCoLoaiTheoCan: khóa loaiSao (cat, catPhu…) luôn có ở tứ chính của cung có chi thuộc `chi` VÀ chứa đủ các sao `a`, với mọi can năm sinh */
+  loaiSao?: string;
+  b?: string[];
+  aTatCa?: boolean;
+  chi?: string[];
+  quanHe?: 'cungCung' | 'tamHop' | 'doi' | 'tuChinh' | 'sauMotCung';
+  gio?: string[];
+  khoangCach?: number;
 }
 
 interface DataDot7 {
@@ -322,7 +374,7 @@ function duDuong(n: number, m: number): number {
 }
 
 /**
- * `sao` của điều kiện (DkCach lẫn DkLuat của bảng luật) có hai dạng: k ≠ 'giap' → danh phẳng tên engine;
+ * `sao` của điều kiện (cách cục lẫn DkLuat của bảng luật) có hai dạng: k ≠ 'giap' → danh phẳng tên engine;
  * k = 'giap' → các nhóm tên "một trong" (Python truy thẳng d['sao'], TS tách đúng dạng để không cần cast).
  */
 function saoDkPhang(d: { sao?: string[] | string[][] }): string[] {
@@ -659,146 +711,6 @@ function namTheoChi(b: BoDem, nam: number): DoanGocDot7[] {
 
 // ═══════════ D. Cách cục ═══════════
 
-/** (đúng, dòng mô tả) của MỘT điều kiện cách cục tại cung gốc `goc`. */
-function danhGiaDk(b: BoDem, d: DkCach, goc: CungTuVi): [boolean, string] {
-  const k = d.k;
-  if (k === 'trong') {
-    const cacSao = saoDkPhang(d);
-    const co: string[] = [];
-    for (const s of cacSao) for (const t of b.khopTen(s, goc)) co.push(t);
-    const dung = d.tatCa ? cacSao.every(s => b.khopTen(s, goc).length > 0) : co.length > 0;
-    const nhan = `${cacSao.join(' + ')}${d.tatCa ? ' (đủ)' : ''}`;
-    return [
-      dung,
-      `trong ${nhan} tại ${goc.tenCung}: ${co.length > 0 ? `có ${duyNhat(co).join(', ')}` : 'không có'} → ${dung ? 'đúng' : 'sai'}`,
-    ];
-  }
-  if (k === 'donThu') {
-    const cacSao = saoDkPhang(d);
-    const chinh = goc.saoTatCa.filter(s => s.nhom === 'chính tinh').map(s => s.ten);
-    const dung = chinh.length === cacSao.length && chinh.every((t, i2) => t === cacSao[i2]);
-    return [
-      dung,
-      `donThu ${cacSao[0]} là chính tinh duy nhất tại ${goc.tenCung}: chính tinh ở cung: ${
-        chinh.join(', ') || 'không có'
-      } → ${dung ? 'đúng' : 'sai'}`,
-    ];
-  }
-  if (k === 'giap') {
-    const cacNhom = saoDkNhom(d);
-    const ketQua: string[] = [];
-    const vi: string[] = [];
-    let dung = true;
-    for (const nhom of cacNhom) {
-      let tim: [string, CungTuVi] | null = null;
-      for (const s of nhom) {
-        for (const c of b.ke(goc)) {
-          if (b.khopTen(s, c).length > 0) {
-            tim = [s, c];
-            break;
-          }
-        }
-        if (tim !== null) break;
-      }
-      if (tim === null) {
-        ketQua.push(`${nhom.join(' / ')} không ở cung kề`);
-        dung = false;
-      } else {
-        ketQua.push(`${tim[0]} ở ${tim[1].tenCung} (kề)`);
-        vi.push(tim[1].chi);
-      }
-    }
-    if (dung && new Set(vi).size !== 2) {
-      dung = false;
-      ketQua.push('hai nhóm phải ở hai cung kề khác nhau');
-    }
-    return [
-      dung,
-      `giáp ${cacNhom.map(x => x.join(' / ')).join(' | ')} quanh ${goc.tenCung}: ${ketQua.join('; ')} → ${dung ? 'đúng' : 'sai'}`,
-    ];
-  }
-  if (k === 'tup') {
-    const cacSao = saoDkPhang(d);
-    const dong: string[] = [];
-    let dung = true;
-    for (const s of cacSao) {
-      const tim: Array<[string, string]> = [];
-      for (const c of b.tph(goc)) for (const t of b.khopTen(s, c)) tim.push([t, c.tenCung]);
-      if (tim.length > 0) {
-        dong.push(`${s} — ${duyNhat(tim.map(x => x[0])).join(', ')} ở ${duyNhat(tim.map(x => x[1])).join(', ')}`);
-      } else {
-        dong.push(`${s} — không có trong tam phương tứ chính`);
-        dung = false;
-      }
-    }
-    if (!d.tatCa) dung = dong.some(x => !x.endsWith('không có trong tam phương tứ chính'));
-    const nhan = `${cacSao.join(' + ')}${d.tatCa ? ' (đủ)' : ' (ít nhất một)'}`;
-    return [
-      dung,
-      `tup ${nhan} — tam phương tứ chính của ${goc.tenCung}: ${dong.join('; ')} → ${dung ? 'đúng' : 'sai'}`,
-    ];
-  }
-  if (k === 'doi') {
-    const cacSao = saoDkPhang(d);
-    const co: string[] = [];
-    for (const s of cacSao) for (const t of b.khopTen(s, b.doi(goc))) co.push(t);
-    const dung = co.length > 0;
-    return [
-      dung,
-      `đối ${cacSao.join(' + ')} — cung đối ${b.doi(goc).tenCung}: ${co.length > 0 ? `có ${co.join(', ')}` : 'không có'} → ${
-        dung ? 'đúng' : 'sai'
-      }`,
-    ];
-  }
-  if (k === 'chi') {
-    const chi = d.chi ?? [];
-    const dung = chi.includes(goc.chi);
-    return [
-      dung,
-      `chi ${goc.tenCung} ở ${goc.chi}: ${dung ? 'thuộc' : 'không thuộc'} ${chi.join(', ')} → ${dung ? 'đúng' : 'sai'}`,
-    ];
-  }
-  if (k === 'doSang') {
-    // chỉ xét các sao trong danh sách CÓ MẶT ở cung; không sao nào có mặt → sai
-    const cacSao = saoDkPhang(d);
-    const muc = d.muc ?? [];
-    const dong: string[] = [];
-    let dung = true;
-    for (const s of cacSao) {
-      const tim: Array<[SaoTatCa, string]> = [];
-      for (const x of goc.saoTatCa) {
-        const khop = b.khopTen(s, { saoTatCa: [x] });
-        if (khop.length > 0) tim.push([x, khop[0]]);
-      }
-      if (tim.length === 0) continue;
-      for (const [x, nhanX] of tim) {
-        const ok = muc.some(m => m === x.doSang);
-        dung = dung && ok;
-        dong.push(`${nhanX} độ sáng ${x.doSang || 'không ghi'} ∈ ${muc.join(', ')} (${ok ? 'đúng' : 'sai'})`);
-      }
-    }
-    if (dong.length === 0) {
-      dung = false;
-      dong.push('không sao nào trong danh sách ở ' + goc.tenCung);
-    }
-    return [
-      dung,
-      `độ sáng ${cacSao.join(' + ')} tại ${goc.tenCung}: ${dong.join('; ')} → ${dung ? 'đúng' : 'sai'}`,
-    ];
-  }
-  if (k === 'laThan') {
-    const than = b.than;
-    const dung = than !== null && than.chi === goc.chi;
-    return [
-      dung,
-      `Thân cung tại ${goc.tenCung}: ${than ? `Thân cung là ${than.tenCung}` : 'lá số không có Thân cung'} → ${
-        dung ? 'đúng' : 'sai'
-      }`,
-    ];
-  }
-  throw new Error(`điều kiện cách cục không biết: ${k}`);
-}
-
 function cachCuc(b: BoDem): DoanGocDot7[] {
   const kq: DoanGocDot7[] = [];
   for (const [id, rule] of Object.entries(D.cachRule)) {
@@ -817,7 +729,7 @@ function cachCuc(b: BoDem): DoanGocDot7[] {
         moTa.push(`[${ten}] lá số không có cung này → sai`);
         continue;
       }
-      const ket = (rule.dk ?? []).map(dk => danhGiaDk(b, dk, goc));
+      const ket = (rule.dk ?? []).map(dk => dg(b, dk, goc, null));
       theoCung.push(ket.every(x => x[0]));
       moTa.push(...ket.map(x => `[${ten}] ${x[1]}`));
     }
@@ -827,7 +739,18 @@ function cachCuc(b: BoDem): DoanGocDot7[] {
     moTa.push(...(rule.khongKiem ?? []).map(x => `không kiểm được: ${x}`));
     const chuDe = b.dien('cachCuc', { tenViet, ten: d.ten ?? '', muc: d.tenMucViet, dinhNghiaViet: d.dich.split('\n')[0] });
     const tt: TrangThaiDot7 = khop ? 'khớp' : 'không khớp';
-    kq.push(b.doan(id, chuDe, moTa, tt));
+    const doanKq = b.doan(id, chuDe, moTa, tt);
+    if (khop && rule.bt !== undefined && rule.bt.length > 0) {
+      // đợt 9 — biến thể của cách: kiểm tại cung KHỚP ĐẦU (thứ tự rule.cung của oracle), in kèm, không làm đổi trạng thái khớp
+      const iGoc = theoCung.findIndex(x => x);
+      const goc = (rule.cung ?? [])[iGoc] === 'Thân' ? b.than : (b.cung.find(c => c.tenCung === (rule.cung ?? [])[iGoc]) ?? null);
+      doanKq.bienThe = rule.bt.map(y => {
+        const kq = goc === null ? [] : (y.dk ?? []).map(dk => dg(b, dk, goc, null));
+        return { moTa: y.moTa, dung: kq.length > 0 ? kq.every(x => x[0]) : null, ketQua: kq.map(x => x[1]) };
+      });
+    }
+    if (khop && rule.ghiChu) doanKq.ghiChu = rule.ghiChu;
+    kq.push(doanKq);
     const idTh = `${id}_t`;
     if (Object.prototype.hasOwnProperty.call(DOAN, idTh)) {
       kq.push(b.doan(idTh, `Thơ minh họa cách ${tenViet} — ${DOAN[idTh].tenMucViet}`, [`cách ${tt}`], tt));
@@ -1184,7 +1107,11 @@ function dg(b: BoDem, d: DkLuat, goc: CungTuVi, ctx: LuuNienTuViKetQua | null): 
   }
   if (k === 'khong' || k === 'tatCa' || k === 'batKy') {
     const ket = (d.ds ?? []).map(x => dg(b, x, goc, ctx));
-    if (k === 'khong') return [ket.every(x => !x[0]), `KHÔNG: ${ket.map(x => x[1]).join(' · ')}`, []];
+    if (k === 'khong') {
+      // đợt 9: in cả kết quả CỦA CẢ DÒNG ở cuối (trước đó dòng đúng vẫn kết thúc bằng "→ sai" của vế con — gây hiểu nhầm khi soát)
+      const dung = ket.every(x => !x[0]);
+      return [dung, `KHÔNG (mọi điều kiện con phải sai): ${ket.map(x => x[1]).join(' · ')} ⇒ ${dung ? 'phủ định đúng' : 'phủ định sai'}`, []];
+    }
     const dung = k === 'tatCa' ? ket.every(x => x[0]) : ket.some(x => x[0]);
     const nhan: Array<string | null> = d.nhan && d.nhan.length > 0 ? d.nhan : ket.map(() => null);
     const ghep = ket.slice(0, Math.min(nhan.length, ket.length)); // zip(nhan, ket) của Python cắt theo danh sách ngắn hơn
@@ -1207,6 +1134,138 @@ function dg(b: BoDem, d: DkLuat, goc: CungTuVi, ctx: LuuNienTuViKetQua | null): 
     const chi = d.chi ?? [];
     const dung = chi.includes(chiSinh);
     return [dung, `chi năm sinh nhắc: ${chi.join(', ')} — lá số ${chiSinh} (${dung ? 'khớp' : 'không khớp'})`, []];
+  }
+  if (k === 'chiGioSinh') {
+    const chiGio = chiGioCuaGio(b.lsv.input.hour); // cùng cách an Văn Xương/Văn Khúc: 23:00–00:59 = Tý …
+    const chi = d.chi ?? [];
+    const dung = chi.includes(chiGio);
+    return [dung, `chi giờ sinh nhắc: ${chi.join(', ')} — lá số ${chiGio} (${dung ? 'khớp' : 'không khớp'})`, []];
+  }
+  // ── đợt 9 — predicate theo định nghĩa có nguồn (xem src/tu-vi/dinh-nghia-dot9.ts mục 4–5) ──
+  if (k === 'lucHop') {
+    // nhóm sao ở cung LỤC HỢP với cung đang xét (明禄暗禄: "寅与亥合")
+    const hop = chiLucHop(goc.chi);
+    const cHop = b.cung.find(c => c.chi === hop) as CungTuVi;
+    const cacSao = saoDkPhang(d);
+    const co = duyNhat(cacSao.flatMap(s => b.khopTen(s, cHop)));
+    const dung = co.length > 0;
+    return [
+      dung,
+      `lục hợp với ${goc.tenCung} (${goc.chi}–${hop}): ${co.length > 0 ? `có ${co.join(', ')} ở ${cHop.tenCung}` : 'không có'}${cuoi(dung)}`,
+      co,
+    ];
+  }
+  if (k === 'laCung') {
+    // cung đang xét LÀ một trong các cung đích danh của lá số (Thân: so qua chi Thân cung)
+    const ds = (Array.isArray(d.cung) ? d.cung : d.cung === undefined ? [] : [d.cung]) as string[];
+    const dung = ds.some(t => t === goc.tenCung || (t === 'Thân' && b.than !== null && b.than.chi === goc.chi));
+    return [dung, `cung đang xét ${goc.tenCung} (${goc.chi}): ${dung ? 'thuộc' : 'không thuộc'} ${ds.join(', ')}${cuoi(dung)}`, []];
+  }
+  if (k === 'saoSinhNapAm') {
+    // sao ở cung có ngũ hành SINH RA ngũ hành nạp âm của năm (绝处逢生: "得金星在巳生水不绝"; 余仿此)
+    const [canNam, chiNam] = b.lsv.namCanChi.split(' ');
+    const nguHanh = vongNapAmNamSinh(canNam, chiNam).nguHanh;
+    const hanhSinh = hanhSinhRa(nguHanh);
+    const co = duyNhat(goc.saoTatCa.map(s => s.ten).filter(t => (cacHanhCuaSao(t) ?? []).includes(hanhSinh)));
+    const dung = co.length > 0;
+    return [
+      dung,
+      `sao hành ${hanhSinh} (sinh hành ${nguHanh} của nạp âm năm ${b.lsv.namCanChi}) tại ${goc.tenCung}: ${
+        co.length > 0 ? `có ${co.join(', ')}` : 'không có'
+      }${cuoi(dung)}`,
+      co,
+    ];
+  }
+  if (k === 'saoGiaiDoan') {
+    // sao (một trong danh sách) ở cung đang xét, tại đúng cung là đất <giai đoạn> của NGŨ HÀNH CỦA SAO ấy (杀临绝地)
+    const gdo = d.giaiDoan as string;
+    const dsSao = saoDkPhang(d);
+    const tim: Array<[string, string]> = [];
+    for (const s of goc.saoTatCa) {
+      if (!dsSao.includes(s.ten)) continue;
+      for (const h of cacHanhCuaSao(s.ten) ?? []) tim.push([s.ten, h]);
+    }
+    const dung = tim.filter(([, h]) => chiGiaiDoanTheoHanh(h, gdo) === goc.chi);
+    const dong =
+      tim.length === 0
+        ? [`không có sao nào trong danh sách (có ngũ hành trong bảng sách) ở ${goc.tenCung}`]
+        : tim.map(([t, h]) => `${t} (hành ${h}) → ${gdo} ở ${chiGiaiDoanTheoHanh(h, gdo)}${dung.some(x => x[0] === t && x[1] === h) ? ' (trúng)' : ''}`);
+    return [dung.length > 0, `đất ${gdo} của ngũ hành sao tại ${goc.tenCung} (${goc.chi}): ${dong.join('; ')}${cuoi(dung.length > 0)}`, duyNhat(dung.map(x => x[0]))];
+  }
+  // ── đợt 9 — ba định nghĩa có nguồn (xem src/tu-vi/dinh-nghia-dot9.ts) ──
+  if (k === 'khongVong' || k === 'saoChiVi') {
+    // 空亡 của một cung: 截路空亡 (theo can năm) + 旬空 (theo tuần năm sinh)
+    const [canNam, chiNam] = b.lsv.namCanChi.split(' ');
+    const [trietLo, khongVong] = trietLoKhongVongTheoCan(canNam);
+    const tuan = tuanKhongCua(canNam, chiNam);
+    const xetKV = (chi: string, loai: string) => {
+      const laTriet = chi === trietLo || chi === khongVong;
+      const laTuan = tuan.includes(chi);
+      return loai === 'triet' ? laTriet : loai === 'tuan' ? laTuan : laTriet || laTuan;
+    };
+    if (k === 'saoChiVi') {
+      // đợt 9 — sao ở vị trí vi (trong = cùng cung · tup = tam phương tứ chính · doi = cung đối · ke = kề) của cung đang xét,
+      // đứng tại chi ∈ chi (bỏ trống = mọi chi) và [nếu đòi] ở cung 空亡
+      const cacSao = saoDkPhang(d);
+      const vi = d.vi ?? 'trong';
+      const cac = vi === 'doi' ? [b.doi(goc)] : vi === 'ke' ? b.ke(goc) : vi === 'tup' ? b.tph(goc) : [goc];
+      const chi = d.chi ?? [];
+      const kv = d.khongVong;
+      const tim: Array<[string, CungTuVi]> = [];
+      for (const c of cac) {
+        if ((chi.length > 0 && !chi.includes(c.chi)) || (kv !== undefined && !xetKV(c.chi, kv))) continue;
+        for (const st of cacSao) {
+          const t = b.khopTen(st, c)[0];
+          if (t !== undefined) tim.push([t, c]);
+        }
+      }
+      const dung = tim.length > 0;
+      const tenVi = vi === 'doi' ? 'cung đối' : vi === 'ke' ? 'một trong hai cung kề' : vi === 'tup' ? 'tam phương tứ chính' : 'cùng cung';
+      return [
+        dung,
+        `${cacSao.join(' + ')} ở ${tenVi === 'cùng cung' ? '' : tenVi + ' của '}${goc.tenCung}` +
+          (chi.length > 0 ? ` tại chi ∈ ${chi.join(', ')}` : '') +
+          (kv !== undefined ? ` và ở cung 空亡 (${kv === 'triet' ? '截空' : kv === 'tuan' ? '旬空' : '截空 hoặc 旬空'} năm ${canNam}: 截路 ${trietLo}/${khongVong}, 旬空 ${tuan.join(', ')})` : '') +
+          `: ${tim.length > 0 ? tim.map(([t, c]) => `${t} ở ${c.tenCung} (${c.chi})`).join('; ') : 'không có'}${cuoi(dung)}`,
+        duyNhat(tim.map(x => x[0])),
+      ];
+    }
+    const laTriet = xetKV(goc.chi, 'triet');
+    const laTuan = xetKV(goc.chi, 'tuan');
+    const loai = d.loai as string;
+    const dung = xetKV(goc.chi, loai);
+    return [
+      dung,
+      `空亡 tại ${goc.tenCung} (${goc.chi}): 截路空亡 năm ${canNam} — Triệt Lộ ở ${trietLo}, Không Vong ở ${khongVong} (${laTriet ? 'trúng' : 'không trúng'}); ` +
+        `旬空 tuần năm ${b.lsv.namCanChi} — ${tuan.join(', ')} (${laTuan ? 'trúng' : 'không trúng'}); câu đòi ${loai === 'triet' ? '截空' : loai === 'tuan' ? '旬空' : '截空 hoặc 旬空'}${cuoi(dung)}`,
+      [],
+    ];
+  }
+  if (k === 'ngayDem') {
+    const laNgay = ngayHayDem(b.lsv.input.hour) === 'ngay';
+    const loai = d.loai as string;
+    const dung = loai === 'ngay' === laNgay;
+    return [
+      dung,
+      `sinh ban ${laNgay ? 'ngày' : 'đêm'}: giờ ${chiGioCuaGio(b.lsv.input.hour)} (${laNgay ? 'Mão–Thân' : 'Dậu–Dần'}); câu đòi ${loai === 'ngay' ? '昼生 (sinh ban ngày)' : '夜生 (sinh ban đêm)'} (${dung ? 'khớp' : 'không khớp'})`,
+      [],
+    ];
+  }
+  if (k === 'vongNapAm') {
+    const [canNam, chiNam] = b.lsv.namCanChi.split(' ');
+    const vong = vongNapAmNamSinh(canNam, chiNam);
+    // giai đoạn NẰM TẠI chi của cung = vị trí của chi ấy trong dãy 12 chi theo thứ tự 12 giai đoạn (đợt 9 sửa: trước đó tra ngược chiều)
+    const idx = vong.chiTheoGiaiDoan.indexOf(goc.chi);
+    const x = idx >= 0 ? vong.giaiDoan[idx] : undefined;
+    const tenDk = d.ten as string[];
+    const dung = x !== undefined && tenDk.includes(x);
+    return [
+      dung,
+      `vòng nạp âm năm ${b.lsv.namCanChi} (${vong.ten} — hành ${vong.nguHanh}) tại ${goc.tenCung}: ${x || 'không ghi'}` +
+        (dung ? ` ∈ ${tenDk.join(', ')}` : ` (câu nêu ${tenDk.join(', ')})`) +
+        cuoi(dung),
+      dung && x !== undefined ? [x] : [],
+    ];
   }
   if (k === 'gioiTinh') {
     const dung = b.laNu === (d.g === 'nu');
@@ -1611,4 +1670,28 @@ export function buildLuanDot7(
     demLuat: luat.dem,
     cachHan: cachHan(b),
   };
+}
+
+// ═══════════ đợt 9 — soát bảng luật (port của `--danh-gia` trong oracle) ═══════════
+
+/**
+ * TỪNG dòng đánh giá điều kiện của một câu luật tại cung có địa chi `chi`, KỂ CẢ khi câu không khớp (kết quả luận giải
+ * chỉ liệt kê câu khớp). Dùng bởi scripts/tu-vi-luan-dot7-phu-luat.ts để tìm xem điều kiện nào của một câu không bao giờ đúng.
+ * Chỉ nhận luật cung (luật hạn/lưu cần ngữ cảnh riêng). Trả về null nếu id không có bảng luật điều kiện.
+ */
+export function danhGiaDieuKienDot7(
+  lsv: LaSoTuVi,
+  id: string,
+  chi: string
+): Array<{ k: DkLuat['k']; dung: boolean; dong: string }> | null {
+  const d = DOAN[id];
+  const luat = d?.phanTich?.luat;
+  if (d === undefined || d.nhom !== 'G.toHop' || !luat || luat.nd || luat.nguCanh !== null) return null;
+  const b = new BoDem(lsv);
+  const goc = b.theoChi[chi];
+  const ds = (luat.vong?.length ?? 0) > 0 ? luat.vong!.flatMap(v => v.dk ?? []) : luat.dk ?? [];
+  return ds.map(x => {
+    const [dung, dong] = dg(b, x, goc, null);
+    return { k: x.k, dung, dong };
+  });
 }

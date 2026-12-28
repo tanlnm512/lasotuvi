@@ -6,6 +6,7 @@
  * hai hệ, đợt 8B chỉ dùng phần tính được từ giờ sinh (giờ Tý = 23:00–00:59, Sửu = 01:00–02:59, … — cùng
  * cách an Văn Xương/Văn Khúc của engine). Phần khắc (上/中/下) sách KHÔNG định nghĩa ranh giới khắc trong
  * giờ, nên engine in CẢ các phần của giờ sinh và không chọn theo phút — chỉ tham khảo, không gắn nhãn khớp.
+ * Đợt 9: phần còn lại của sách (mọi đoạn id `dz9_*`) chỉ in THAM KHẢO vào nhóm `sach2`, không tính.
  *
  * Engine KHÔNG tự đọc câu Hán: chỉ tra `doan` trong data/tu-vi/luan-giai-dot8-dao.json rồi điền tham số
  * vào mẫu chuDe (mauChuDe) theo giờ sinh của lá số — không suy diễn gì thêm.
@@ -20,12 +21,14 @@ import dot8DaoJson from '../../data/tu-vi/luan-giai-dot8-dao.json';
 
 // ==================== KIỂU DATA (data/tu-vi/luan-giai-dot8-dao.json — engine chỉ đọc) ====================
 
-type NhomDot8Dao = 'D.thoiKe' | 'D.menhTinhGio' | 'D.thamKhao';
+/** D.han: phần còn lại của sách (đoạn id dz9_* đợt 9 — chỉ tham khảo, đi vào nhóm sach2) */
+type NhomDot8Dao = 'D.thoiKe' | 'D.menhTinhGio' | 'D.thamKhao' | 'D.han';
 
 interface DoanDot8Dao {
   nhom: NhomDot8Dao;
   tenMuc: string;
-  tenMucViet: string;
+  /** đề mục tiếng Việt — bắt buộc ở đoạn dz9_* (điền mẫu sach2); đoạn cũ chỉ nhóm menhTinhGio dùng */
+  tenMucViet?: string;
   /** các chi giờ của câu (thoiKe: nhóm 4 chi; menhTinhGio: một chi duy nhất) */
   chiGio?: string[];
   tenViet?: string;
@@ -42,7 +45,7 @@ interface DataDot8Dao {
   anhXaChi: Record<string, string>;
   /** nhãn tiếng Việt của phần khắc (thuong → 'nửa đầu giờ' …) */
   phanKhacViet: Record<string, string>;
-  doan: Record<string, DoanDot8Dao>; // 43 đoạn, thứ tự chèn = thứ tự file
+  doan: Record<string, DoanDot8Dao>; // 1377 đoạn (dz9_* = 1334), thứ tự chèn = thứ tự file
 }
 
 // ==================== API CÔNG KHAI ====================
@@ -67,6 +70,8 @@ export interface KetQuaDot8Dao {
   menhTinhGio: DoanGocDot8Dao[];
   /** 定時刻例 — tên gọi 12 giờ, chỉ in để tham khảo */
   thamKhao: DoanGocDot8Dao[];
+  /** Đợt 9 — phần còn lại của sách thứ hai (mọi đoạn id dz9_*): chỉ in để tham khảo, không tính */
+  sach2: DoanGocDot8Dao[];
 }
 
 // ==================== DỮ LIỆU (import tĩnh, cast qua unknown đúng MỘT lần) ====================
@@ -109,7 +114,7 @@ function doan(id: string, chuDe: string, dieuKien?: string[], trangThai?: 'khớ
 }
 
 /** Giờ đồng hồ 0–23 → địa chi giờ: 23:00–00:59 = Tý, 01:00–02:59 = Sửu, … (cùng cách an Văn Xương/Văn Khúc của engine). */
-function chiGioCuaGio(gio: number): string {
+export function chiGioCuaGio(gio: number): string {
   return CHI[Math.floor((gio + 1) / 2) % 12] as string;
 }
 
@@ -119,7 +124,7 @@ export function buildLuanDot8Dao(lsv: LaSoTuVi): KetQuaDot8Dao {
   const gio = lsv.input.hour;
   if (!Number.isInteger(gio) || gio < 0 || gio > 23) throw new Error(`giờ sinh phải là số nguyên 0–23 (nhận ${gio})`);
   const chi = chiGioCuaGio(gio);
-  const kq: KetQuaDot8Dao = { chiGio: chi, gioSinh: gio, thoiKe: [], menhTinhGio: [], thamKhao: [] };
+  const kq: KetQuaDot8Dao = { chiGio: chi, gioSinh: gio, thoiKe: [], menhTinhGio: [], thamKhao: [], sach2: [] };
   for (const [id, d] of Object.entries(DOAN)) {
     if (d.nhom === 'D.thoiKe') {
       if ((d.chiGio ?? []).includes(chi)) {
@@ -139,7 +144,7 @@ export function buildLuanDot8Dao(lsv: LaSoTuVi): KetQuaDot8Dao {
         kq.menhTinhGio.push(
           doan(
             id,
-            dien('menhTinhGio', { tenViet: d.tenViet ?? '', muc: d.tenMucViet, tenSao: d.tenSao ?? '' }),
+            dien('menhTinhGio', { tenViet: d.tenViet ?? '', muc: d.tenMucViet ?? '', tenSao: d.tenSao ?? '' }),
             [
               `giờ sinh ${String(gio).padStart(2, '0')}:xx thuộc giờ ${chi} (${khungGio(chi)}); phần khắc nguyên văn: ${d.khacNguyenVan} (${D.phanKhacViet[d.khac ?? '']})`,
               'sách không định nghĩa ranh giới khắc trong giờ → in cả các phần của giờ sinh, không chọn theo phút (tham khảo)',
@@ -147,6 +152,9 @@ export function buildLuanDot8Dao(lsv: LaSoTuVi): KetQuaDot8Dao {
           )
         );
       }
+    } else if (id.startsWith('dz9_')) {
+      // đợt 9 — phần còn lại của sách: hiển thị THAM KHẢO (không tính), chuDe từ mẫu sach2 theo tenMucViet
+      kq.sach2.push(doan(id, dien('sach2', { muc: d.tenMucViet ?? '' })));
     } else if (d.nhom === 'D.thamKhao') {
       kq.thamKhao.push(doan(id, dien('thamKhao', { tenViet: d.tenViet ?? '' }), ['tên gọi 12 giờ — chỉ in để tham khảo']));
     } else {

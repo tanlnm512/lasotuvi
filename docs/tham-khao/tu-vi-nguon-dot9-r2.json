@@ -1,0 +1,707 @@
+{
+ "_ghiChu": "Nghiên cứu đợt 9 R2 — ngày/đêm, vòng nạp âm, bản Đạo Tạng đối chiếu; mọi trich nằm nguyên văn trong file raw tương ứng (sau khi bỏ khoảng trắng, NFC); `dong` = số dòng 1-based của ký tự đầu trich; mọi trich/banDangCo/banKhac được cắt và SO bằng chương trình với file raw (script build_r2.py). Nguồn cổ có sẵn trong kho thì dẫn file/dòng, không tải lại. Ảnh scan = dữ liệu, phần \"đọc bằng mắt\" ghi rõ ở ghiChu và trong raw/nguon-dot9/upload.wikimedia.org/_README-anh-NLC.txt. LƯU Ý: thư mục raw/nguon-dot9/ được DÙNG CHUNG với nhiệm vụ R1 cùng đợt (log của R2: _fetch-log-r2.txt; các file của R2 nằm ở 10return.com/, raw.githubusercontent.com/, ctcwri.org/, upload.wikimedia.org/, www.cnblogs.com/, wanlihonghu.com/, huyencobattu.com/, www.dienmayxanh.com/, baike.baidu.com/, tuvisaigon.vn/tu-hoc-tu-vi-sao-thai-duong.*).",
+ "ngayDem": [
+  {
+   "xacDinh": "《紫微斗數》續道藏本: 晝 = 6 giờ 卯→申 (Mão, Thìn, Tỵ, Ngọ, Mùi, Thân); 夜 = 6 giờ 酉→寅 (Dậu, Tuất, Hợi, Tý, Sửu, Dần).",
+   "nguon": {
+    "trich": "一日之間，自卯至申六時爲陽爲晝，自酉至寅六時爲陰爲夜。",
+    "file": "docs/tham-khao/raw/tu-vi-co-thu/zi-wei-dou-shu.wiki.txt",
+    "dong": 1493,
+    "url": "https://zh.wikisource.org/wiki/紫微斗數",
+    "cap": "co-thu",
+    "ghiChu": "Bản wikisource đang có (revid 11135824), 太乙金井局陰陽玄妙論. Ảnh scan 《續道藏》冊167/168 (bản in 明 do 中國國家圖書館藏, phát hành trên Wikimedia Commons, public domain; ctext gọi là 第1114–1115冊): docs/tham-khao/raw/nguon-dot9/upload.wikimedia.org/NLC-xu-daozang-168-p005-200dpi.jpg (冊168 tr.5) đọc bằng mắt: \"自卯至申六時為陽為晝自酉至寅六皆為陰為夜\" — đúng chỗ in \"六皆\" (bản chữ ghi 六時)."
+   }
+  },
+  {
+   "xacDinh": "Cùng bản (dòng trên), đoạn kế: sinh ở 陰宮 thì kỵ 昼生, ở 陽宮 thì kỵ 夜生; \"晝夜相半\" (giờ ranh giới) phải giảm phúc thọ.",
+   "nguon": {
+    "trich": "凡人生寓陰宮，可忌晝生；生寓陽宮，可忌夜生；二位一時。又憎晝夜相半，時有上下不同，皆須臧福臧算。",
+    "file": "docs/tham-khao/raw/tu-vi-co-thu/zi-wei-dou-shu.wiki.txt",
+    "dong": 1495,
+    "url": "https://zh.wikisource.org/wiki/紫微斗數",
+    "cap": "co-thu",
+    "ghiChu": "Ảnh scan 《續道藏》冊167/168 (bản in 明 do 中國國家圖書館藏, phát hành trên Wikimedia Commons, public domain; ctext gọi là 第1114–1115冊): docs/tham-khao/raw/nguon-dot9/upload.wikimedia.org/NLC-xu-daozang-168-p005-200dpi.jpg: bản in là \"又憎晝夜相半皆有上下不同皆須減福減筭\" (皆有 / 減福減筭) — wikisource ghi \"時有 / 臧福臧算\", Kanripo (HFL) ghi \"時有 / 減福減筭\"."
+   }
+  },
+  {
+   "xacDinh": "Cùng bản, 骨肉三局賦: các đồ theo giờ dán nhãn 陽/陰 — 卯傳屬陽, 辰時陽 … 申時陽; 酉時屬陰, 戌時陰 … 寅時陰 (cùng ngưỡng 卯–申 / 酉–寅).",
+   "nguon": {
+    "trich": "所有諸星條款，時辰刻數，鬧時於後。卯傳屬陽",
+    "file": "docs/tham-khao/raw/tu-vi-co-thu/zi-wei-dou-shu.wiki.txt",
+    "dong": 1501,
+    "url": "https://zh.wikisource.org/wiki/紫微斗數",
+    "cap": "co-thu",
+    "ghiChu": "Nhãn giờ ngay sau đó trong file: \"辰時陽\" (dòng 1507), 巳 1517, 午 1527, 未 1537, 申 1547, \"酉時屬陰\" 1557, 戌時陰 1567, 亥 1577, 子 1587, 丑 1597, 寅時陰 1607. Ảnh scan 《續道藏》冊167/168 (bản in 明 do 中國國家圖書館藏, phát hành trên Wikimedia Commons, public domain; ctext gọi là 第1114–1115冊): tương ứng 冊168 tr.7–11 (ảnh p007…p011): mỗi giờ là một ĐỒ 3 cột 7/7/4 sao, các bản chữ đã \"làm phẳng\" thành 3 dòng — xem _README-anh-NLC.txt."
+   }
+  },
+  {
+   "xacDinh": "Bản chép Kanripo (漢籍リポジトリ KR5h0055, theo 正統道藏・涵芬樓版 HFL): giống hệt — 卯→申 爲晝, 酉→寅 爲夜.",
+   "nguon": {
+    "trich": "時爲陽爲晝自酉至寅六時爲隂爲夜",
+    "file": "docs/tham-khao/raw/nguon-dot9/raw.githubusercontent.com/KR5h0055_000.txt",
+    "dong": 1204,
+    "url": "https://raw.githubusercontent.com/kanripo/KR5h0055/master/KR5h0055_000.txt",
+    "cap": "co-thu",
+    "ghiChu": "Kanripo KR5h0055 (WITNESS HFL, SOURCE 正統道藏 三家本 1988; DZID DZ1485), dong 1204; dòng trước: \"地受氣濁者矣一日之間自卯至申六\". Chép 「隂」 thay 「陰」."
+   }
+  },
+  {
+   "xacDinh": "Bản chép 道教學術資訊網站 (ctcwri.org, CH0856 紫微斗數 卷二): giống wikisource.",
+   "nguon": {
+    "trich": "一日之間，自卯至申六時為陽為晝，自酉至寅六時為陰為夜。",
+    "file": "docs/tham-khao/raw/nguon-dot9/ctcwri.org/CH0856-2-ziwei-doushu-juan2.big5.txt",
+    "dong": 37,
+    "url": "http://ctcwri.org/CTCW-CMTS/CMT08%E7%BA%8C%E9%81%93%E8%97%8F/CNDZ08-ALL/CH0856%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8/CH0856-2%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E5%8D%B7%E4%BA%8C.htm",
+    "cap": "co-thu",
+    "ghiChu": "Cùng hệ chữ với wikisource/中華道藏 (dùng 為, 같 cách câu). Còn một bản cùng hệ: docs/tham-khao/raw/nguon-dot9/10return.com/dao-xudaozang-2061-ziwei-doushu.txt dòng 1461 (10return.com, ghi 「經名：紫微鬥數。撰人不詳。三卷。底本出處：《萬曆續道藏》。」)."
+   }
+  },
+  {
+   "xacDinh": "《張果星宗》通微賦: 日喜晝 — 卯時→申時 sinh là tốt; 月愛夜生 — 酉時→寅時 là đẹp (cùng ngưỡng 卯–申 / 酉–寅).",
+   "nguon": {
+    "trich": "太阳乐昼，自卯以至于申。日喜于昼，自卯时以至申时生者佳。月魄逢宵，终寅而始于酉。月爱夜生，自酉时以至于寅时者为美。",
+    "file": "docs/tham-khao/raw/than-sat-dot3/01-truong-qua-tinh-to.wiki.txt",
+    "dong": 1345,
+    "url": "https://zh.wikisource.org/wiki/張果星宗",
+    "cap": "co-thu",
+    "ghiChu": "Zh.wikisource 張果星宗 revid 1378614 (kho than-sat-dot3, có sẵn). Là sách 七政四余, không phải Tử Vi — dùng làm đối chiếu cổ."
+   }
+  },
+  {
+   "xacDinh": "《張果星宗》 (thứ bậc \"升\"): 日在東方 hợp 寅、卯、辰、巳、午、未時 sinh; 月在西方 hợp 申、酉、戌、亥、子、丑時 sinh — NGƯỠNG KHÁC (寅–未 / 申–丑), lệch 1 giờ so với 卯–申.",
+   "nguon": {
+    "trich": "升者日在东方，宜寅、卯、辰、巳、午、未时生人；月在西方，喜申、酉、戌、亥、子、丑时生人。",
+    "file": "docs/tham-khao/raw/than-sat-dot3/01-truong-qua-tinh-to.wiki.txt",
+    "dong": 174,
+    "url": "https://zh.wikisource.org/wiki/張果星宗",
+    "cap": "co-thu",
+    "ghiChu": "Cùng sách, đoạn trước (dòng 867) còn ghi lệ thường về âm dương can: \"以甲、丙、戊、庚、壬生人为阳，以乙、丁、己、辛、癸生人为阴\" — trái với câu \"甲丙戊庚王屬陰\" của bản 道藏 紫微斗數 (xem daoTangDoiChieu (a))."
+   }
+  },
+  {
+   "xacDinh": "《星命總括》(四庫本): 天盤 卯→申 = \"當天一路\" (trên trời), 酉→寅 = \"入地六宫\" — tức 日 ở trên trời từ 卯 đến 申 (cùng ngưỡng 卯–申).",
+   "nguon": {
+    "trich": "天盤自卯至申謂之當天一路自酉至寅謂之入地六宫",
+    "file": "docs/tham-khao/raw/than-sat-dot3/08-tinh-minh-tong-quat-skqs.wiki.txt",
+    "dong": 48,
+    "url": "https://zh.wikisource.org/wiki/星命總括_(四庫全書本)",
+    "cap": "co-thu",
+    "ghiChu": "Zh.wikisource 星命總括 (四庫全書本) revid 631349, nằm trong chú nhỏ {{SK notes|…}}. Cùng dòng còn: \"太陽須在旦以前在天盤上自卯至申六宫謂之登天\"."
+   }
+  },
+  {
+   "xacDinh": "Hiện đại (fushantang.com, 論命理神煞, dẫn 果老星宗): 天乙 陽貴 \"喜晝生（自寅時至申時）\", 玉堂 陰貴 \"喜夜生（自申時至寅時）\" — NGƯỠNG KHÁC (寅–申 / 申–寅), khác cả trích 《張果星宗》 phía trên.",
+   "nguon": {
+    "trich": "果老星宗以天乙為陽貴，喜晝生（自寅時至申時），玉堂為陰貴，喜夜生（自申時至寅時）。",
+    "file": "docs/tham-khao/raw/nguon-dot4/fushantang.com/1012c-j3010-lun-mingli-shensha.big5.txt",
+    "dong": 924,
+    "url": "http://www.fushantang.com/1012/1012c/j3010.html",
+    "cap": "hien-dai",
+    "ghiChu": "Kho có sẵn nguon-dot4 (tải 2026-12-27). Trang web hiện đại, không phải cổ thư; cách dẫn \"自寅時至申時\" không khớp hai chỗ trong 《張果星宗》 wikisource (卯–申 và 寅–未)."
+   }
+  },
+  {
+   "xacDinh": "Tử Vi Giảng Minh (VN, tập 1): hai khoảng theo giờ — Dương: Mão → Thân; Âm: Dậu → Dần (cùng ngưỡng 卯–申 / 酉–寅).",
+   "nguon": {
+    "trich": "Dương: từ Mão đến Thân - Âm: từ Dậu đến Dần",
+    "file": "docs/tham-khao/raw/nguon-dot4/tuvilyso.net/tu-vi-giang-minh-tap1.pdftotext.txt",
+    "dong": 1697,
+    "url": "http://tuvilyso.net/forum/upload/files/soida/2004-08-02_225045_Tu_Vi_Giang_Minh_-_Tap1.pdf",
+    "cap": "hien-dai",
+    "ghiChu": "PDF tuvilyso.net (kho nguon-dot4, pdftotext), dòng 1697–1698: hai khoảng Dương/Âm theo giờ (in trong bảng, dòng liền nhau)."
+   }
+  },
+  {
+   "xacDinh": "Tử Vi Giảng Minh (VN, tập 2): \"các cung chỉ giờ ban ngày (từ Dần đến Thân)\" — NGƯỠNG KHÁC (Dần–Thân) cho Tam Hoá; \"Nhật ở từ Dần đến Mùi, Nguyệt ở từ Thân đến Sửu\" — ngưỡng khác nữa (Dần–Mùi / Thân–Sửu) cho Nhật/Nguyệt.",
+   "nguon": {
+    "trich": "Tam Hoá phải đóng ở các cung chỉ giờ ban ngày (từ Dần đến Thân) mới đắc lợi; nếu đóng ở các cung ban đêm, tức là áo gấm đi đêm",
+    "file": "docs/tham-khao/raw/nguon-dot4/tuvilyso.net/tu-vi-giang-minh-tap2.pdftotext.txt",
+    "dong": 1163,
+    "url": "http://tuvilyso.net/forum/upload/files/soida/2004-08-02_230502_Tu_Vi_Giang_Minh_-_Tap2.pdf",
+    "cap": "hien-dai",
+    "ghiChu": "Dòng 1163–1164. Cùng sách dòng 478: \"Nhật ở từ Dần đến Mùi, Nguyệt ở từ Thân đến Sửu, đó chỉ là yếu tố phụ. Yếu tố chính là Nhật phải ở cung Dương; Nguyệt phải ở cung Âm.\" (xem mục kế)."
+   }
+  },
+  {
+   "xacDinh": "Tử Vi Giảng Minh (VN, tập 2): Nhật ở Dần→Mùi, Nguyệt ở Thân→Sửu chỉ là yếu tố phụ; chính là Nhật ở cung Dương, Nguyệt ở cung Âm.",
+   "nguon": {
+    "trich": "Nhật ở từ Dần đến Mùi, Nguyệt ở từ Thân đến Sửu, đó chỉ là yếu tố phụ. Yếu tố chính là Nhật phải ở cung Dương; Nguyệt phải ở cung Âm.",
+    "file": "docs/tham-khao/raw/nguon-dot4/tuvilyso.net/tu-vi-giang-minh-tap2.pdftotext.txt",
+    "dong": 478,
+    "url": "http://tuvilyso.net/forum/upload/files/soida/2004-08-02_230502_Tu_Vi_Giang_Minh_-_Tap2.pdf",
+    "cap": "hien-dai",
+    "ghiChu": "Dòng 478. Là cách nói về vị trí ĐỊA BÀN (cung), không phải giờ sinh — ghi lại để thấy cùng một tác giả dùng nhiều cách chia khác nhau."
+   }
+  },
+  {
+   "xacDinh": "Giáo trình Tự học Tử Vi (Minh Tuệ, tuvisaigon.vn, bài \"Sao Thái Dương\"): sinh ban ngày = giờ Mão, Thìn, Tỵ, Ngọ, Mùi, Thân; sinh buổi tối = giờ Dậu, Tuất, Hợi, Tý, Sửu, Dần (cùng ngưỡng 卯–申 / 酉–寅).",
+   "nguon": {
+    "trich": "Nếu sinh vào ban ngày (giờ Mão Thìn Tị Ngọ Mùi Thân), Thái Dương mặc dù tại hãm cung tọa Mệnh không luận là hung; nếu sinh tại buổi tối (giờ Dậu Tuất Hợi Tý Sửu Dần)",
+    "file": "docs/tham-khao/raw/nguon-dot9/tuvisaigon.vn/tu-hoc-tu-vi-sao-thai-duong.txt",
+    "dong": 134,
+    "url": "https://tuvisaigon.vn/tu-hoc-tu-vi-sao-thai-duong.html",
+    "cap": "hien-dai",
+    "ghiChu": "Trang đăng 2017-12-01 (meta article:published_time), tác giả meta \"Minh Tuệ\" — cùng bộ với kho tu-vi-giao-trinh (phái Nam)."
+   }
+  },
+  {
+   "xacDinh": "Hiện đại Trung Quốc (令東來, cnblogs \"紫薇斗数—第十二节、太阳星\"): \"以寅卯辰巳午未六个时辰出生算白天，以申酉戌亥子丑六个时辰出生算夜晚\" — NGƯỠNG KHÁC (寅–未 / 申–丑) cho Tử Vi.",
+   "nguon": {
+    "trich": "一般说来，以寅卯辰巳午未六个时辰出生算白天，以申酉戌亥子丑六个时辰出生算夜晚。太阳喜白天生人，不喜夜晚生人",
+    "file": "docs/tham-khao/raw/nguon-dot9/www.cnblogs.com/xiongwei-p9817484-taiyang-xing.txt",
+    "dong": 39,
+    "url": "https://www.cnblogs.com/xiongwei/p/9817484.html",
+    "cap": "hien-dai",
+    "ghiChu": "Cùng trang (dòng 41) còn nhắc các phái chia theo THỜI TIẾT / MÙA sinh (không nêu ngưỡng giờ): \"港台的一些老师还认为，凡是太阳坐命的人，不仅要看昼生、夜生，还要看出生当日的天气如何…还有一些人认为，太阳守命的人，需要看出生的季节\" — tác giả bài này cho là không cần."
+   }
+  },
+  {
+   "xacDinh": "《紫微斗數全書》: chỉ DÙNG 昼生/夜生, KHÔNG định nghĩa — \"日照雷门子辰卯地昼生富贵声扬\", \"太阴居子丙丁富贵忠良 夜生人合局\", \"夜生陷日生庙旺\", \"日生最怕太阴临，夜生最怕太阳照\".",
+   "nguon": {
+    "trich": "日照雷门子辰卯地昼生富贵声扬",
+    "file": "docs/tham-khao/raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-3.wiki.txt",
+    "dong": 377,
+    "url": "https://zh.wikisource.org/wiki/紫微斗數全書/卷三",
+    "cap": "co-thu",
+    "ghiChu": "Cùng file dòng 386: \"太阴居子丙丁富贵忠良  夜生人合局。\"; 卷二 dòng 628 \"夜生陷日生庙旺\", dòng 1377 \"日生最怕太阴临，夜生最怕太阳照\", dòng 1628 \"只以人之本生时，日生者主父存，夜生者主母在\". Đã rà toàn bộ 3 quyển: không có câu nào định nghĩa 昼/夜 theo giờ chi."
+   }
+  }
+ ],
+ "napAm": [
+  {
+   "xacDinh": "《神峰通考》(bảng 四生/四敗/四官/四庫/四絕 theo NGŨ HÀNH): 土 đi cùng 水 — 水土長生居申, 敗在酉, 臨官在亥, 庫居辰, 絕在巳. (火: 生寅 敗卯 官巳 庫戌 絕亥; 金: 生巳 敗午 官申 庫丑 絕寅; 木: 生亥 敗子 官寅 庫未 絕申.)",
+   "nguon": {
+    "trich": "四生 火生在寅，金生在巳，水土长生居申，木生在亥。四败 火败在卯，金败在午，水土败在酉，木败在子。四官 火官在巳，金官在申，水土临官在亥，木官在寅。四库 火库居戌，金库居丑，水土库居辰，木库居未。四绝 火绝在亥，金绝在寅，水土绝在巳，木绝在申。",
+    "file": "docs/tham-khao/raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt",
+    "dong": 2347,
+    "url": "https://zh.wikisource.org/wiki/神峰通考",
+    "cap": "co-thu",
+    "ghiChu": "Zh.wikisource 神峰通考 revid 1378606 (kho than-sat-co-thu-web, có sẵn). Câu kế: \"右以上五行，长生、沐浴、败、官、库、绝等例，在阳顺阴逆图中考出\". Bảng 5 hành (không 10 can) → đúng loại cần cho nạp âm."
+   }
+  },
+  {
+   "xacDinh": "《張果星宗》\"五行長生例、以生年納音所取\" — bảng 12 giai đoạn theo 5 hành, 土 gộp với 水: 土水 = 申酉戌亥子丑寅卯辰巳午未 ↔ 長生(申) 沐浴(酉) 冠帶(戌) 臨官(亥) 帝旺(子) 衰(丑) 病(寅) 死(卯) 墓(辰) 絕(巳) 胎(午) 養(未).",
+   "nguon": {
+    "trich": "五行长生例、以生年纳音所取",
+    "file": "docs/tham-khao/raw/than-sat-dot3/01-truong-qua-tinh-to.wiki.txt",
+    "dong": 881,
+    "url": "https://zh.wikisource.org/wiki/張果星宗",
+    "cap": "co-thu",
+    "ghiChu": "Dòng 880–886 (nội dung bảng): \"生败冠官旺衰病死墓绝胎养 / 木： 亥子丑寅卯辰巳午未申酉戌。/ 火： 寅卯辰巳午未申酉戌亥子丑。/ 土水：申酉戌亥子丑寅卯辰巳午未。/ 金： 巳午未申酉戌亥子丑寅卯辰。\" → 墓 của 土 = 辰, 絕 = 巳, 長生 = 申. Đây là bảng nêu rõ \"theo nạp âm năm sinh\" — khớp cách dùng nạp âm trong 《全書》."
+   }
+  },
+  {
+   "xacDinh": "《五行精紀》: \"水土俱生申\" là thuyết 陰陽家; \"土生巳\" là thuyết Y gia; 土 có THỂ (sinh ở 巳) và DỤNG (sinh ở 申) — (chú của 李虛中書).",
+   "nguon": {
+    "trich": "既曰「水土俱生申」，又曰「土生巳」，何也？水土生申，陰陽家之說也，土生於巳，醫家之說也，蓋五行之中，惟土分體用，厚德載物，居中不用者，土之體也；散在四維，如旺四季一十八日，土之用也。體生於巳，乘父母之祿，用生於申，繼父母之位而生也。（李虛中書）",
+    "file": "docs/tham-khao/raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+    "dong": 2618,
+    "url": "https://zh.wikisource.org/wiki/五行精紀",
+    "cap": "co-thu",
+    "ghiChu": "Zh.wikisource 五行精紀 revid 10494296 (kho có sẵn). Nói rõ trong MỆNH LÝ (âm dương gia) thì 水土 cùng sinh ở 申."
+   }
+  },
+  {
+   "xacDinh": "《三命通會》四 (圖書集成 藝術典 596): mệnh lý lấy \"水土生申\"; 土 sinh ở 寅 là theo nghĩa \"隨母得家\"; \"獨土長生於寅，又生於申，一物而有兩生\".",
+   "nguon": {
+    "trich": "或曰：五行長生，有母而後有子，歸母成孕之說也。獨土一行分體用，厚德載物，居中不動者，土之體也。散於四維，各旺四季，土之用也。體生於巳，乘父母之祿；用生於申，維父母之位。故水土生申。陰陽家之說，土生於巳，醫家之說。考《五星書》，申為陰陽宮，故水土俱生申坤位，水土原不相離，而土隨水源之說，亦為有理。四行有一生，獨土長生於寅，又生於申，一物而有兩生",
+    "file": "docs/tham-khao/raw/than-sat-co-thu-web/03-do-thu-trung-nghe-thuat-dien-q596.render.txt",
+    "dong": 263,
+    "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第596卷",
+    "cap": "co-thu",
+    "ghiChu": "欽定古今圖書集成·博物彙編·藝術典·第五百九十六卷 \"星命部彙考三十二 三命通會四〈論天干陰陽生死〉\" revid 1942559 (kho có sẵn). Đoạn trước (cùng file) phê bình 《擬土歌》: \"後人妄作《擬土歌》，有「戊己當絕在巳懷」之句，以「戊生申酉，沐浴戌冠帶」，陰陽間隔，謬戾甚矣\" — tức phái theo 10 CAN thì 戊 sinh 寅. Bản 三命通會/卷二 trên wikisource KHÔNG có đoạn 擬土歌 này (đã rà)."
+   }
+  },
+  {
+   "xacDinh": "《三命通會》卷二 論天干陰陽生子 (theo THIÊN CAN, 陽順陰逆): 戊土 sinh ở 寅, chết ở 酉 (\"土隨火娘\"); 己土 sinh ở 酉, chết ở 寅 — đây là cách dùng cho CAN, không phải cho nạp âm.",
+   "nguon": {
+    "trich": "阳火者，丙火也，丙生于寅，寅属艮，艮为山，山为刚土，即戊土也，赖丙火而生焉。至于酉地，酉属兑，金耗盗戊土之气，乃金盛土虚，母衰子旺，又金击石碎，岂能延寿？故戊土生于寅而死于酉。",
+    "file": "docs/tham-khao/raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt",
+    "dong": 53,
+    "url": "https://zh.wikisource.org/wiki/三命通會/卷二",
+    "cap": "co-thu",
+    "ghiChu": "三命通會/卷二 (kho than-sat-co-thu, có sẵn; revid trong file .wiki.json cùng tên). Cùng quyển còn hai chỗ theo ngũ hành/nạp âm: \"申宫水土长生之地\" (dòng 166) và \"戊土生于寅，寅中有火，戊土生焉…土旺于四季，火土有如母子相生，所以戊随丙临官归禄巳\"."
+   }
+  },
+  {
+   "xacDinh": "《三命通會》卷三 論學堂詞館 (theo NGŨ HÀNH của năm, dùng cho nạp âm): \"水土长生申，临官亥\" (木 亥/寅, 火 寅/巳, 金 巳/申).",
+   "nguon": {
+    "trich": "水土长生申，临官亥，丙丁壬癸人得之；木长生亥，临官寅，戊己人得之；火长生寅，临官巳，庚辛人得之",
+    "file": "docs/tham-khao/raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-3.wiki.txt",
+    "dong": 537,
+    "url": "https://zh.wikisource.org/wiki/三命通會/卷三",
+    "cap": "co-thu",
+    "ghiChu": "Cùng quyển đầu đoạn: \"长生乃学堂之正位，如金命见辛巳，金长生在巳；辛巳，纳音又属金是也\" → cách tính theo nạp âm."
+   }
+  },
+  {
+   "xacDinh": "《選擇宗要/上編》: 四生 — 火生在寅, 金生在巳, 水土生申, 木生在亥; 四庫 — 火庫戌, 金庫丑, 水土庫辰, 木庫未 (土 đi cùng 水).",
+   "nguon": {
+    "trich": "火生在寅。金生在巳。水土生申。木生在亥。",
+    "file": "docs/tham-khao/raw/than-sat-co-thu-web/05-tuyen-trach-ky-yeu-thuong-bien.wiki.txt",
+    "dong": 176,
+    "url": "https://zh.wikisource.org/wiki/選擇宗要/上編",
+    "cap": "co-thu",
+    "ghiChu": "Zh.wikisource 選擇宗要/上編 revid 2413814 (kho có sẵn). Cùng dòng (sau \"==四庫\"): \"火庫在戌。金庫在丑。水土庫辰。木庫在未。\" và \"==四旺\": \"火旺在午。金旺在酉。水土旺子。木旺在卯。\""
+   }
+  },
+  {
+   "xacDinh": "Chính 《紫微斗數全書》 dùng theo 水土同宮: \"巳為水土所絕之地\" (卷一), \"年纳音水土长生见甲申\" và \"水土绝在巳\" (卷三 mục 纳音).",
+   "nguon": {
+    "trich": "如年纳音水土长生见甲申，乃金星为水宫之主，若安命在酉败地又逢羊陀忌耗七杀同不美。",
+    "file": "docs/tham-khao/raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-3.wiki.txt",
+    "dong": 649,
+    "url": "https://zh.wikisource.org/wiki/紫微斗數全書/卷三",
+    "cap": "co-thu",
+    "ghiChu": "Cùng mục dòng 648 \"如水生人墓辰遇财官或禄存尤妙\", dòng 650 \"如水土绝在巳安命在巳为绝地却得金星在巳生水不绝方为得禄\"; 卷一 dòng 104 \"巳午乃火位，巳為水土所絕之地\". → 全書 lấy 土 = 水: 長生申, 败酉, 墓辰, 絕巳."
+   }
+  },
+  {
+   "xacDinh": "Giáo trình Tự học Tử Vi (hocvienlyso.org, Chương 4): \"Thủy Thổ sinh Thân\" (Kim Tị, Mộc Hợi, Hỏa Dần) — an vòng Trường Sinh theo ngũ hành CỤC (nạp âm).",
+   "nguon": {
+    "trich": "Nguyên Văn:Kim sinh Tị.Mộc sinh Hợi.Hỏa sinh Dần.Thủy Thổ sinh Thân.",
+    "file": "docs/tham-khao/raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.txt",
+    "dong": 781,
+    "url": "https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html",
+    "cap": "hien-dai",
+    "ghiChu": "Kho tu-vi-giao-trinh có sẵn (tải 2026-12-27). Cùng file dòng 773: \"An Trường Sinh Thập Nhị Thần dựa theo ngũ hành, kim ở cung Tị, mộc ở cung Hợi, thủy thổ ở cung Thân, hỏa ở cung Dần.\""
+   }
+  },
+  {
+   "xacDinh": "Tuvisaigon (bài 15): \"Thủy nhị Cục và Thổ Ngũ Cục khởi Trường Sinh tại Thân\" — Thổ cục dùng chung vị trí với Thủy cục.",
+   "nguon": {
+    "trich": "Thủy nhị Cục và Thổ Ngũ Cục khởi Trường Sinh tại Thân",
+    "file": "docs/tham-khao/raw/tu-vi-giao-trinh/tuvisaigon.vn/tu-hoc-tu-vi-bai-15-cac-bo-sao-khac.txt",
+    "dong": 37,
+    "url": "https://tuvisaigon.vn/tu-hoc-tu-vi-bai-15-cac-bo-sao-khac.html",
+    "cap": "hien-dai",
+    "ghiChu": "Kho tu-vi-giao-trinh có sẵn (bản sao tại tuvisaigon.vn của bài Minh Tuệ)."
+   }
+  },
+  {
+   "xacDinh": "Tuvisaigon \"Vòng Trường sinh\": Trường Sinh luôn an ở Tứ Sinh Dần–Thân–Tỵ–Hợi \"căn cứ vào ngũ hành nạp âm của cục\"; Thủy khởi tại Thân, Mộc Hợi, Hỏa Dần, Kim Tỵ (không nhắc Thổ riêng).",
+   "nguon": {
+    "trich": "Trường Sinh luôn luôn được an tại Tứ Sinh là Dần Thân Tỵ Hợi căn cứ vào ngũ hành nạp âm của cục",
+    "file": "docs/tham-khao/raw/tu-vi-giao-trinh/tuvisaigon.vn/vong-truong-sinh-trong-tu-vi-dau-so.txt",
+    "dong": 155,
+    "url": "https://tuvisaigon.vn/vong-truong-sinh-trong-tu-vi-dau-so.html",
+    "cap": "hien-dai",
+    "ghiChu": "Kho tu-vi-giao-trinh có sẵn. Cùng dòng 161: \"Thủy khởi Trường Sinh tại Thân, Mộc khởi tại Hợi, Hỏa khởi tại Dần, Kim khởi tại Tỵ\" — trang này không nêu Thổ."
+   }
+  },
+  {
+   "xacDinh": "Hiện đại (dienmayxanh.com): bảng khởi Trường Sinh theo cục — Thủy nhị cục: Thân; Thổ ngũ cục: Thân; Mộc tam cục: Hợi; Kim tứ cục: Tỵ; Hỏa lục cục: Dần.",
+   "nguon": {
+    "trich": "| Khởi Trường Sinh | Thủy nhị và Thổ ngũ cục: Thân; Mộc tam cục: Hợi; Kim tứ cục: Tỵ; Hỏa lục cục: Dần |",
+    "file": "docs/tham-khao/raw/nguon-dot9/www.dienmayxanh.com/vong-trang-sinh-trong-tu-vi-1604111.txt",
+    "dong": 27,
+    "url": "https://www.dienmayxanh.com/kinh-nghiem-hay/vong-trang-sinh-trong-tu-vi-1604111",
+    "cap": "hien-dai",
+    "ghiChu": "Cùng trang dòng 119: \"Lỗi 2: quên rằng Thổ ngũ cục dùng chung vị trí Thân với Thủy nhị cục.\""
+   }
+  },
+  {
+   "xacDinh": "Hiện đại VN (huyencobattu.com): nạp âm Thổ có HAI trường phái — Hỏa Thổ đồng hành: Thổ Trường Sinh tại Dần; Thủy Thổ đồng hành: Thổ Trường Sinh tại Thân.",
+   "nguon": {
+    "trich": "Nếu luận Nạp Âm Thổ theo trường phái Hỏa Thổ đồng hành: Thổ Trường Sinh tại Dần.",
+    "file": "docs/tham-khao/raw/nguon-dot9/huyencobattu.com/tru-canh-ty-tai-cung-truong-sinh.txt",
+    "dong": 63,
+    "url": "https://huyencobattu.com/kienthuc/cach-luan/tru-canh-ty-tai-cung-truong-sinh-trong-vong-truong-sinh-nghia-la-gi",
+    "cap": "hien-dai",
+    "ghiChu": "Cùng file dòng 65: \"Nếu luận Nạp Âm Thổ theo trường phái Thủy Thổ đồng hành: Thổ Trường Sinh tại Thân.\""
+   }
+  },
+  {
+   "xacDinh": "Hiện đại TQ (wanlihonghu.com \"十二长生\"): 天干 thì 火土同宮 (戊土 với 丙火 cùng長生 ở 寅); 地支/五行 thì 水土同宮 (土和水長生 ở 申, 帝旺子, 墓辰); \"四柱八字中，多用火土同宫，六爻中多用水土同宫\"; tranh luận từ cổ đến nay.",
+   "nguon": {
+    "trich": "需要注意的是水和土的十二长生都是一样的，长生在申，帝旺在子，入墓在辰。",
+    "file": "docs/tham-khao/raw/nguon-dot9/wanlihonghu.com/shier-changsheng.txt",
+    "dong": 102,
+    "url": "https://wanlihonghu.com/十二长生",
+    "cap": "hien-dai",
+    "ghiChu": "Cùng file: dòng 106 \"这个问题，古代至今仍然有很多争议，不过，在实际运用中，四柱八字中，多用火土同宫，六爻中多用水土同宫\"; dòng 112 \"辰戌丑未土与亥子水长生同在申，沐浴在酉，冠带在戌\"; dòng 110 \"戊土与丙火长生同在寅，己土与丁火长生同在酉\"."
+   }
+  },
+  {
+   "xacDinh": "Baidu Baike \"生旺死绝表\" (bảng 10 CAN): 戊 長生 寅 (theo 丙), 己 長生 酉 (theo 丁) — \"土随火娘\"; dẫn 《五行大義》: \"土虽有寄王于火乡，生于巳，葬于辰\".",
+   "nguon": {
+    "trich": "| 长生 | 亥 | 寅 | 寅 | 巳 | 申 | 午 | 酉 | 酉 | 子 | 卯 |",
+    "file": "docs/tham-khao/raw/nguon-dot9/baike.baidu.com/sheng-wang-si-jue-biao-2594552.txt",
+    "dong": 65,
+    "url": "https://baike.baidu.com/item/生旺死绝表/2594552",
+    "cap": "hien-dai",
+    "ghiChu": "Cột: 甲乙丙丁戊己庚辛壬癸 → 戊=寅, 己=酉 (火土同宮 theo can). Cùng file dòng 247: \"中央戊己土本无独立十二长生之位，因丙丁火为戊己土之母，故“土随火娘”，戊土随丙火，己土随丁火\"; dòng 165 (dẫn 《五行书》): \"土虽有寄王于火乡，生于巳，葬于辰\"."
+   }
+  }
+ ],
+ "daoTangDoiChieu": [
+  {
+   "muc": "(a) 起紫微例",
+   "banDangCo": "起紫微例 凡起紫微、虛、實、印、壽、空、鸾、庫、貫、文、福、祿，並從未上起子，順數至本人生年，安紫逆數，一宮安一星假。如人命寅年生，從未一起子，順數至酉，起紫逆布虛，貴、印仿此。",
+   "banKhac": "起紫微例 凡起紫微、虛、實、印、壽、空、鸞、庫、貫、文、福、祿，並從未上起子，順數至本人生年，安紫逆數，一宮安一星假。如人命寅年生，從未一起子，順數至酉，起紫逆布虛，貴、印倣此。",
+   "nguon": {
+    "trich": "起紫微例 凡起紫微、虛、實、印、壽、空、鸞、庫、貫、文、福、祿，並從未上起子，順數至本人生年，安紫逆數，一宮安一星假。如人命寅年生，從未一起子，順數至酉，起紫逆布虛，貴、印倣此。",
+    "file": "docs/tham-khao/raw/nguon-dot9/ctcwri.org/CH0856-1-ziwei-doushu-juan1.big5.txt",
+    "dong": 243,
+    "url": "http://ctcwri.org/CTCW-CMTS/CMT08%E7%BA%8C%E9%81%93%E8%97%8F/CNDZ08-ALL/CH0856%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8/CH0856-1%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E5%8D%B7%E4%B8%80.htm",
+    "cap": "co-thu",
+    "ghiChu": "Bản ctcwri.org (giải mã big5, file .big5.txt) — CÙNG HỆ chữ với wikisource (trùng cả các chỗ lạ), không phải nhân chứng độc lập. Kanripo dòng 261–265: \"○凢起紫微虛實印壽空鸞庫貫文福禄並 / 從未上起子順數至本人生年安紫逆 / <pb:KR5h0055_HFL_000-013a> / 數一宫安一星假如人命寅年生從未 / 一起子順數至酉起紫逆布虛貴印倣\" (viết \"假如\" liền — wikisource ngắt \"假。如\" là cách đọc dấu câu của người chép; nghĩa: mỗi cung an 1 ngôi sao. Giả sử người sinh năm Dần…). ẢNH NLC 冊167 tr.29–30 (docs/tham-khao/raw/nguon-dot9/upload.wikimedia.org/NLC-xu-daozang-167-p029-200dpi.jpg, p030): \"…安紫逆 / 數一宮安一星假如人命寅年生從未 / 一起子順數至酉起紫逆布虛貴印倣 / 此\" — giống Kanripo."
+   }
+  },
+  {
+   "muc": "(a) 起紫微例 — dòng Kanripo",
+   "banDangCo": "凡起紫微、虛、實、印、壽、空、鸾、庫、貫、文、福、祿，並從未上起子，順數至本人生年，安紫逆數，一宮安一星假。如人命寅年生，從未一起子，順數至酉，起紫逆布虛，貴、印仿此。",
+   "banKhac": "○凢起紫微虛實印壽空鸞庫貫文福禄並¶ 從未上起子順數至本人生年安紫逆¶",
+   "nguon": {
+    "trich": "○凢起紫微虛實印壽空鸞庫貫文福禄並¶ 從未上起子順數至本人生年安紫逆¶",
+    "file": "docs/tham-khao/raw/nguon-dot9/raw.githubusercontent.com/KR5h0055_000.txt",
+    "dong": 261,
+    "url": "https://raw.githubusercontent.com/kanripo/KR5h0055/master/KR5h0055_000.txt",
+    "cap": "co-thu",
+    "ghiChu": "Bản Kanripo KR5h0055 (theo 涵芬樓版) — nhân chứng ĐỘC LẬP với wikisource. Trích là 1 dòng Kanripo (mỗi dòng kết thúc bằng ¶ nên chỉ trích trong một dòng). Trich giữ nguyên ký hiệu ¶ cuối dòng của file Kanripo. Dòng 264–266 (sau dấu trang <pb:…013a>): \"數一宫安一星假如人命寅年生從未 / 一起子順數至酉起紫逆布虛貴印倣 / 此\"."
+   }
+  },
+  {
+   "muc": "(a) 起天杖例",
+   "banDangCo": "起天杖例 凡起天杖、異、毛、刃，並從子上起正月，逆數至本人生月安杖，逆布異、毛、刃。 假如正月生人，在子上安杖，亥上安異，戌上安毛，酉上安刃。仿此。",
+   "banKhac": "起天杖例 凡起天杖、異、毛、刃，並從子上起正月，逆數至本人生月安杖，逆布異、毛、刃。 假如正月生人，在子上安杖，亥上安異，戌上安毛，酉上安刃。倣此。",
+   "nguon": {
+    "trich": "起天杖例 凡起天杖、異、毛、刃，並從子上起正月，逆數至本人生月安杖，逆布異、毛、刃。 假如正月生人，在子上安杖，亥上安異，戌上安毛，酉上安刃。倣此。",
+    "file": "docs/tham-khao/raw/nguon-dot9/ctcwri.org/CH0856-1-ziwei-doushu-juan1.big5.txt",
+    "dong": 247,
+    "url": "http://ctcwri.org/CTCW-CMTS/CMT08%E7%BA%8C%E9%81%93%E8%97%8F/CNDZ08-ALL/CH0856%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8/CH0856-1%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E5%8D%B7%E4%B8%80.htm",
+    "cap": "co-thu",
+    "ghiChu": "Bản ctcwri.org (giải mã big5, file .big5.txt) — CÙNG HỆ chữ với wikisource (trùng cả các chỗ lạ), không phải nhân chứng độc lập. Kanripo dòng 267–270: \"○起天杖例 / 凢起天杖異毛刃並從子上起正月逆數 / 至本人生月安杖逆布異毛刃 / 假如正月生人在子上安杖亥上安異戌\" — giống hệt. ẢNH NLC 冊167 tr.30 (docs/tham-khao/raw/nguon-dot9/upload.wikimedia.org/NLC-xu-daozang-167-p030-200dpi.jpg): \"假如正月生人在子上安杖亥上安異戌 / 上安毛酉上安刃倣此\" — giống."
+   }
+  },
+  {
+   "muc": "(a) 起天刑例",
+   "banDangCo": "起天刑例 凡起天刑，從酉上起，正月順數，至本人生月安天刑。",
+   "banKhac": "起天刑例 凡起天刑，從酉上起，正月順數，至本人生月安天刑。",
+   "nguon": {
+    "trich": "起天刑例 凡起天刑，從酉上起，正月順數，至本人生月安天刑。",
+    "file": "docs/tham-khao/raw/nguon-dot9/ctcwri.org/CH0856-1-ziwei-doushu-juan1.big5.txt",
+    "dong": 253,
+    "url": "http://ctcwri.org/CTCW-CMTS/CMT08%E7%BA%8C%E9%81%93%E8%97%8F/CNDZ08-ALL/CH0856%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8/CH0856-1%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E5%8D%B7%E4%B8%80.htm",
+    "cap": "co-thu",
+    "ghiChu": "Bản ctcwri.org (giải mã big5, file .big5.txt) — CÙNG HỆ chữ với wikisource (trùng cả các chỗ lạ), không phải nhân chứng độc lập. Kanripo dòng 272–275: \"○起天刑例 / 凢起天刑從酉上起正月順數至本人生 / <pb:KR5h0055_HFL_000-013b> / 月安天刑\" — giống. ẢNH NLC 冊167 tr.30–31 (p030, p031): \"凢起天刑從酉上起正月順數至本人生 / 月安天刑\" — giống."
+   }
+  },
+  {
+   "muc": "(a) 起天哭例",
+   "banDangCo": "起天哭例 凡起天哭，與本人生年相合，安哭。子與丑合，如子年生人，丑上安哭。",
+   "banKhac": "起天哭例 凡起天哭，與本人生年相合，安哭。子與丑合，如子年生人，丑上安哭。",
+   "nguon": {
+    "trich": "起天哭例 凡起天哭，與本人生年相合，安哭。子與丑合，如子年生人，丑上安哭。",
+    "file": "docs/tham-khao/raw/nguon-dot9/ctcwri.org/CH0856-1-ziwei-doushu-juan1.big5.txt",
+    "dong": 257,
+    "url": "http://ctcwri.org/CTCW-CMTS/CMT08%E7%BA%8C%E9%81%93%E8%97%8F/CNDZ08-ALL/CH0856%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8/CH0856-1%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E5%8D%B7%E4%B8%80.htm",
+    "cap": "co-thu",
+    "ghiChu": "Bản ctcwri.org (giải mã big5, file .big5.txt) — CÙNG HỆ chữ với wikisource (trùng cả các chỗ lạ), không phải nhân chứng độc lập. Kanripo dòng 276–278: \"○起天哭例 / 凢起天哭與本人生年相合安哭子與丑 / 合如子年生人丑上安哭\" — giống. ẢNH NLC 冊167 tr.31 (p031): \"凢起天哭與本人生年相合安哭子與丑 / 合如子年生人丑上安哭\" — giống."
+   }
+  },
+  {
+   "muc": "(a) 安命例",
+   "banDangCo": "安命例 凡從仗星順數，本人生時是印時，則從子上起申，順數至未逢卯，便是命官。",
+   "banKhac": "安命例 凡從仗星順數，本人生時是印時，則從子上起申，順數至未逢卯，便是命官。",
+   "nguon": {
+    "trich": "安命例 凡從仗星順數，本人生時是印時，則從子上起申，順數至未逢卯，便是命官。",
+    "file": "docs/tham-khao/raw/nguon-dot9/ctcwri.org/CH0856-1-ziwei-doushu-juan1.big5.txt",
+    "dong": 261,
+    "url": "http://ctcwri.org/CTCW-CMTS/CMT08%E7%BA%8C%E9%81%93%E8%97%8F/CNDZ08-ALL/CH0856%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8/CH0856-1%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E5%8D%B7%E4%B8%80.htm",
+    "cap": "co-thu",
+    "ghiChu": "Bản ctcwri.org (giải mã big5, file .big5.txt) — CÙNG HỆ chữ với wikisource (trùng cả các chỗ lạ), không phải nhân chứng độc lập. Kanripo dòng 279–281: \"○安命例 / 凢從仗星順數本人生時是印時則從子 / 上起申順數至未逢卯便是命官\" — giống wikisource (cả chữ 仗). ẢNH NLC 冊167 tr.31 (p031) đọc: \"凢從杖星順數本人生時是印時則從子 / 上起申順數至未逢卯便是命官\" — bản in là 杖 (không phải 仗). Câu này khó hiểu ở MỌI bản (\"本人生時是印時則從子上起申順數至未逢卯\") — có thể đã hư ngay trong bản in; KHÔNG diễn giải."
+   }
+  },
+  {
+   "muc": "(a) 安身例",
+   "banDangCo": "安身例 從杖上逆數，一宮兩日半，五日二宮，數至本人生日安身，不分男女皆逆。如遇初三、十三、二十三、初八、十八、二十八，此六日午時，不過宮未時過宮。",
+   "banKhac": "安身例 從杖上逆數，一宮兩日半，五日二宮，數至本人生日安身，不分男女皆逆。如遇初三、十三、二十三、初八、十八、二十八，此六日午時，不過宮未時過宮。",
+   "nguon": {
+    "trich": "安身例 從杖上逆數，一宮兩日半，五日二宮，數至本人生日安身，不分男女皆逆。如遇初三、十三、二十三、初八、十八、二十八，此六日午時，不過宮未時過宮。",
+    "file": "docs/tham-khao/raw/nguon-dot9/ctcwri.org/CH0856-1-ziwei-doushu-juan1.big5.txt",
+    "dong": 265,
+    "url": "http://ctcwri.org/CTCW-CMTS/CMT08%E7%BA%8C%E9%81%93%E8%97%8F/CNDZ08-ALL/CH0856%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8/CH0856-1%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E5%8D%B7%E4%B8%80.htm",
+    "cap": "co-thu",
+    "ghiChu": "Bản ctcwri.org (giải mã big5, file .big5.txt) — CÙNG HỆ chữ với wikisource (trùng cả các chỗ lạ), không phải nhân chứng độc lập. Kanripo dòng 282–286: \"○安身例 / 從杖上逆數一宫兩日半五日二宫數 / 至本人生日安身不分男女皆逆如遇 / <pb:KR5h0055_HFL_000-014a> / 初三十三二十三初八十八二十八此\" — giống."
+   }
+  },
+  {
+   "muc": "(a) 起大限例",
+   "banDangCo": "起大限例 陽男陰女，從命宮順數，十年行一宮；陰男陽女，從申宮逆數，十年行一宮。",
+   "banKhac": "起大限例 陽男陰女，從命宮順數，十年行一宮；陰男陽女，從申宮逆數，十年行一宮。",
+   "nguon": {
+    "trich": "起大限例 陽男陰女，從命宮順數，十年行一宮；陰男陽女，從申宮逆數，十年行一宮。",
+    "file": "docs/tham-khao/raw/nguon-dot9/ctcwri.org/CH0856-1-ziwei-doushu-juan1.big5.txt",
+    "dong": 269,
+    "url": "http://ctcwri.org/CTCW-CMTS/CMT08%E7%BA%8C%E9%81%93%E8%97%8F/CNDZ08-ALL/CH0856%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8/CH0856-1%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E5%8D%B7%E4%B8%80.htm",
+    "cap": "co-thu",
+    "ghiChu": "Bản ctcwri.org (giải mã big5, file .big5.txt) — CÙNG HỆ chữ với wikisource (trùng cả các chỗ lạ), không phải nhân chứng độc lập. Kanripo dòng 288–290: \"○起大限例 / 陽男隂女從命宫順數十年行一宫隂 / 男陽女從申宫逆數十年行一宫\" — giống (隂 = 陰). ẢNH NLC 冊167 tr.32 (docs/tham-khao/raw/nguon-dot9/upload.wikimedia.org/NLC-xu-daozang-167-p032-200dpi.jpg): \"陽男陰女從命宮順數十年行一宮陰 / 男陽女從申宮逆數十年行一宮\" — bản in là 申宮 (không phải 命宮). KHÔNG có tuổi bắt đầu đại hạn."
+   }
+  },
+  {
+   "muc": "(a) 起小運例",
+   "banDangCo": "起小運例 陽男陰女，從申宮逆數，一年一宮，陰男陽女，從命宮身，數，一年一宮。",
+   "banKhac": "起小運例 陽男陰女，從申宮逆數，一年一宮，陰男陽女，從命宮身，數，一年一宮。",
+   "nguon": {
+    "trich": "起小運例 陽男陰女，從申宮逆數，一年一宮，陰男陽女，從命宮身，數，一年一宮。",
+    "file": "docs/tham-khao/raw/nguon-dot9/ctcwri.org/CH0856-1-ziwei-doushu-juan1.big5.txt",
+    "dong": 273,
+    "url": "http://ctcwri.org/CTCW-CMTS/CMT08%E7%BA%8C%E9%81%93%E8%97%8F/CNDZ08-ALL/CH0856%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8/CH0856-1%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E5%8D%B7%E4%B8%80.htm",
+    "cap": "co-thu",
+    "ghiChu": "Bản ctcwri.org (giải mã big5, file .big5.txt) — CÙNG HỆ chữ với wikisource (trùng cả các chỗ lạ), không phải nhân chứng độc lập. Kanripo dòng 291–293: \"○起小運例 / 陽男隂女從申宫逆數一年一宫隂男 / 陽女從命宫身數一年一宫\" — giống (cả chỗ đứt \"命宮身，數\"). ẢNH NLC 冊167 tr.32 (p032): \"陽男陰女從申宮逆數一年一宮陰男 / 陽女從命宮身數一年一宮\" — giống bản in. KHÔNG có tuổi bắt đầu tiểu vận."
+   }
+  },
+  {
+   "muc": "(a) 十乾所屬陰陽",
+   "banDangCo": "十乾所屬陰陽 甲丙戊庚王屬陰，乙丁己辛癸屬陽。",
+   "banKhac": "十干所屬陰陽 甲丙戊庚王屬陰，乙丁己辛癸屬陽。",
+   "nguon": {
+    "trich": "十干所屬陰陽 甲丙戊庚王屬陰，乙丁己辛癸屬陽。",
+    "file": "docs/tham-khao/raw/nguon-dot9/ctcwri.org/CH0856-1-ziwei-doushu-juan1.big5.txt",
+    "dong": 277,
+    "url": "http://ctcwri.org/CTCW-CMTS/CMT08%E7%BA%8C%E9%81%93%E8%97%8F/CNDZ08-ALL/CH0856%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8/CH0856-1%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E5%8D%B7%E4%B8%80.htm",
+    "cap": "co-thu",
+    "ghiChu": "Bản ctcwri.org (giải mã big5, file .big5.txt) — CÙNG HỆ chữ với wikisource (trùng cả các chỗ lạ), không phải nhân chứng độc lập. (ctcwri ghi tiêu đề \"十干\", wikisource \"十乾\"). Kanripo dòng 294–296: \"○十干所屬隂陽 / 甲丙戊庚王屬隂　乙丁己辛癸屬陽 / <pb:KR5h0055_HFL_000-014b>\" — giống wikisource. ẢNH NLC 冊167 tr.32 (docs/tham-khao/raw/nguon-dot9/upload.wikimedia.org/NLC-xu-daozang-167-p032-200dpi.jpg) đã soi 330 dpi: bản in 明萬曆刻本 ghi rõ \"甲丙戊庚王屬陰 / 乙丁己辛癸屬陽\" → KHÔNG phải lỗi chép của wikisource; chữ \"王\" (không phải 壬) và vế đảo âm dương đều có trong bản in. Lệ thường thì 甲丙戊庚壬 là DƯƠNG (ví dụ 張果星宗: \"故昼生忌阳刃，夜生忌阴刃，以甲、丙、戊、庚、壬生人为阳，以乙、丁、己、辛、癸生人为阴\"), nên câu này hoặc là lỗi khắc của bản in, hoặc có ý khác — nguồn không cho phép kết luận."
+   }
+  },
+  {
+   "muc": "(a) 十乾所屬陰陽 — dòng Kanripo",
+   "banDangCo": "甲丙戊庚王屬陰，乙丁己辛癸屬陽。",
+   "banKhac": "甲丙戊庚王屬隂　乙丁己辛癸屬陽",
+   "nguon": {
+    "trich": "甲丙戊庚王屬隂　乙丁己辛癸屬陽",
+    "file": "docs/tham-khao/raw/nguon-dot9/raw.githubusercontent.com/KR5h0055_000.txt",
+    "dong": 295,
+    "url": "https://raw.githubusercontent.com/kanripo/KR5h0055/master/KR5h0055_000.txt",
+    "cap": "co-thu",
+    "ghiChu": "Bản Kanripo KR5h0055 (theo 涵芬樓版) — nhân chứng ĐỘC LẬP với wikisource. Trích là 1 dòng Kanripo (mỗi dòng kết thúc bằng ¶ nên chỉ trích trong một dòng). Kanripo chép \"王\" (không phải 壬), \"隂\" = 陰."
+   }
+  },
+  {
+   "muc": "(b) 四星分宮 — 天姚",
+   "banDangCo": "四星分宮 天杖，天異，毛頭，天刃，天姚在丑順行，天刑在酉順行，天哭合太歲。",
+   "banKhac": "四星分宮 天杖，天異，毛頭，天刃，天姚在丑順行，天刑在酉順行，天哭合太歲。",
+   "nguon": {
+    "trich": "四星分宮 天杖，天異，毛頭，天刃，天姚在丑順行，天刑在酉順行，天哭合太歲。",
+    "file": "docs/tham-khao/raw/nguon-dot9/ctcwri.org/CH0856-1-ziwei-doushu-juan1.big5.txt",
+    "dong": 213,
+    "url": "http://ctcwri.org/CTCW-CMTS/CMT08%E7%BA%8C%E9%81%93%E8%97%8F/CNDZ08-ALL/CH0856%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8/CH0856-1%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E5%8D%B7%E4%B8%80.htm",
+    "cap": "co-thu",
+    "ghiChu": "Bản ctcwri.org (giải mã big5, file .big5.txt) — CÙNG HỆ chữ với wikisource (trùng cả các chỗ lạ), không phải nhân chứng độc lập. Kanripo dòng 242–244: \"四星分宫 / 天杖　天異　毛頭　天刃 / 天姚在(且順行)天刑(在酉順行)天哭(合太歲)\" — Kanripo chép 且 (chữ trong ngoặc là CHÚ NHỎ in liền trong bản in); ẢNH NLC 冊167 tr.28 (docs/tham-khao/raw/nguon-dot9/upload.wikimedia.org/NLC-xu-daozang-167-p028-200dpi.jpg) soi 400 dpi: \"天姚在\" + chú nhỏ \"丑順行\" → bản in NLC là 丑 (Kanripo, theo bản 涵芬樓, chép 且 — hoặc khác bản, hoặc lỗi chép Kanripo: KHÔNG CHẮC). Cách an 天姚: ở 丑, ĐI THUẬN, \"數至生月\" (đếm tới tháng sinh) — xem mục kế."
+   }
+  },
+  {
+   "muc": "(b) 四星分宮 — câu khẩu quyết \"刑酉姚丑皆順行，數至生月是其星\"",
+   "banDangCo": "刑酉姚丑皆順行，數至生月是其星。",
+   "banKhac": "刑酉姚丑皆順行，數至生月是其星。",
+   "nguon": {
+    "trich": "刑酉姚丑皆順行，數至生月是其星。",
+    "file": "docs/tham-khao/raw/nguon-dot9/ctcwri.org/CH0856-1-ziwei-doushu-juan1.big5.txt",
+    "dong": 239,
+    "url": "http://ctcwri.org/CTCW-CMTS/CMT08%E7%BA%8C%E9%81%93%E8%97%8F/CNDZ08-ALL/CH0856%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8/CH0856-1%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E5%8D%B7%E4%B8%80.htm",
+    "cap": "co-thu",
+    "ghiChu": "Bản ctcwri.org (giải mã big5, file .big5.txt) — CÙNG HỆ chữ với wikisource (trùng cả các chỗ lạ), không phải nhân chứng độc lập. Kanripo dòng 258: \"刑酉姚丑皆順行　數至生月是其星\"; 10return dòng 265 giống. ẢNH NLC 冊167 tr.29 (p029): \"刑酉姚丑皆順行 數至生月是其星\" — giống. → 天姚: khởi tại 丑, thuận hành, đếm tới tháng sinh (cùng quy tắc với 天刑 ở 酉: \"凡起天刑，從酉上起，正月順數，至本人生月安天刑。\"). Bản Đạo Tạng KHÔNG có câu riêng \"起天姚例\"."
+   }
+  },
+  {
+   "muc": "(c) 大限/小運 — 運限定論 (thêm về tiểu hạn)",
+   "banDangCo": "○運限定論 自小限對沖起之，一宮安一曜，陽男陰女順行，陰男陽女逆行，本生本命宮起小限。",
+   "banKhac": "運限定論 自小限對沖起之，一宮安一曜，陽男陰女順行，陰男陽女逆行，本生本命宮起小限。",
+   "nguon": {
+    "trich": "運限定論 自小限對沖起之，一宮安一曜，陽男陰女順行，陰男陽女逆行，本生本命宮起小限。",
+    "file": "docs/tham-khao/raw/nguon-dot9/ctcwri.org/CH0856-1-ziwei-doushu-juan1.big5.txt",
+    "dong": 1435,
+    "url": "http://ctcwri.org/CTCW-CMTS/CMT08%E7%BA%8C%E9%81%93%E8%97%8F/CNDZ08-ALL/CH0856%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8/CH0856-1%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E5%8D%B7%E4%B8%80.htm",
+    "cap": "co-thu",
+    "ghiChu": "Bản ctcwri.org (giải mã big5, file .big5.txt) — CÙNG HỆ chữ với wikisource (trùng cả các chỗ lạ), không phải nhân chứng độc lập. Kanripo dòng 1147–1150: \"○運限定論 / 自小限對沖起之一宫安一曜陽男隂 / 女順行隂男陽女逆行本生本命宫起 / 小限\" — giống. TÓM TẮT (c) cho bản Đạo Tạng: 大限 10 năm 1 cung (陽男陰女 từ 命宮 thuận; 陰男陽女 từ 申宮 nghịch); 小運 1 năm 1 cung (陽男陰女 từ 申宮 nghịch; 陰男陽女 từ 命宮); KHÔNG bản nào (wikisource, ctcwri, 10return, Kanripo, ảnh NLC 冊167/168) ghi TUỔI BẮT ĐẦU đại hạn hay tiểu vận — đã rà \"歲|起限\" lân cận \"大限|小運|小限\" trong Kanripo: chỉ có các dòng này."
+   }
+  },
+  {
+   "muc": "(c) 論大小限 (bài ca ngay sau 十乾所屬陰陽)",
+   "banDangCo": "論大小限 限行限陷要爲火，惡曜加臨禍並來。 更把流年推月分，病如不死也傷才。",
+   "banKhac": "論大小限 限行限陷要為火，惡曜加臨禍併來。 更把流年推月分，病如不死也傷才。",
+   "nguon": {
+    "trich": "論大小限 限行限陷要為火，惡曜加臨禍併來。 更把流年推月分，病如不死也傷才。",
+    "file": "docs/tham-khao/raw/nguon-dot9/ctcwri.org/CH0856-1-ziwei-doushu-juan1.big5.txt",
+    "dong": 281,
+    "url": "http://ctcwri.org/CTCW-CMTS/CMT08%E7%BA%8C%E9%81%93%E8%97%8F/CNDZ08-ALL/CH0856%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8/CH0856-1%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E5%8D%B7%E4%B8%80.htm",
+    "cap": "co-thu",
+    "ghiChu": "Bản ctcwri.org (giải mã big5, file .big5.txt) — CÙNG HỆ chữ với wikisource (trùng cả các chỗ lạ), không phải nhân chứng độc lập. Chỉ là hai câu thơ, không nêu tuổi khởi hạn."
+   }
+  },
+  {
+   "muc": "(d) 太乙金井局 — câu định nghĩa 昼/夜",
+   "banDangCo": "凡諸星在陽居陽，在陰居陰，各從其類，是爲得地也。相反者，陰陽錯雜，是謂不得地。受氣濁者，矣一日之間，自卯至申六時爲陽爲晝，自酉至寅六時爲陰爲夜。",
+   "banKhac": "凡諸星在陽居陽，在陰居陰，各從其類，是為得地也。相反者，陰陽錯雜，是謂不得地。受氣濁者，矣一日之間，自卯至申六時為陽為晝，自酉至寅六時為陰為夜。",
+   "nguon": {
+    "trich": "凡諸星在陽居陽，在陰居陰，各從其類，是為得地也。相反者，陰陽錯雜，是謂不得地。受氣濁者，矣一日之間，自卯至申六時為陽為晝，自酉至寅六時為陰為夜。",
+    "file": "docs/tham-khao/raw/nguon-dot9/ctcwri.org/CH0856-2-ziwei-doushu-juan2.big5.txt",
+    "dong": 37,
+    "url": "http://ctcwri.org/CTCW-CMTS/CMT08%E7%BA%8C%E9%81%93%E8%97%8F/CNDZ08-ALL/CH0856%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8/CH0856-2%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E5%8D%B7%E4%BA%8C.htm",
+    "cap": "co-thu",
+    "ghiChu": "Bản ctcwri.org (giải mã big5, file .big5.txt) — CÙNG HỆ chữ với wikisource (trùng cả các chỗ lạ), không phải nhân chứng độc lập. Kanripo dòng 1203–1204: \"地受氣濁者矣一日之間自卯至申六 / 時爲陽爲晝自酉至寅六時爲隂爲夜\". ẢNH NLC 冊168 tr.5 (docs/tham-khao/raw/nguon-dot9/upload.wikimedia.org/NLC-xu-daozang-168-p005-200dpi.jpg): \"…一日之間自卯至申六 / 時為陽為晝自酉至寅六皆為陰為夜\" — bản in \"六皆\" (các bản chữ: 六時)."
+   }
+  },
+  {
+   "muc": "(d) 太乙金井局 — đoạn kỵ 昼生/夜生",
+   "banDangCo": "凡人生寓陰宮，可忌晝生；生寓陽宮，可忌夜生；二位一時。又憎晝夜相半，時有上下不同，皆須臧福臧算。倘若陰陽混雜，刻數不均，對合爲凶，此又非廟旺，則必福薄命短之人也。更看行限所遇善星、惡星，入於身命時刻，端確禍福，無不驗耳。",
+   "banKhac": "凡人生寓陰宮，可忌晝生；生寓陽宮，可忌夜生；二位一時。又憎晝夜相半，時有上下不同，皆須減福減筭。倘若陰陽混��，刻數不均，對合為凶，此又非廟旺，則必福薄命短之人也。更看行限所遇善星、惡星，入於身命時刻，端確禍福，無不驗耳。",
+   "nguon": {
+    "trich": "凡人生寓陰宮，可忌晝生；生寓陽宮，可忌夜生；二位一時。又憎晝夜相半，時有上下不同，皆須減福減筭。倘若陰陽混��，刻數不均，對合為凶，此又非廟旺，則必福薄命短之人也。更看行限所遇善星、惡星，入於身命時刻，端確禍福，無不驗耳。",
+    "file": "docs/tham-khao/raw/nguon-dot9/ctcwri.org/CH0856-2-ziwei-doushu-juan2.big5.txt",
+    "dong": 39,
+    "url": "http://ctcwri.org/CTCW-CMTS/CMT08%E7%BA%8C%E9%81%93%E8%97%8F/CNDZ08-ALL/CH0856%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8/CH0856-2%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E5%8D%B7%E4%BA%8C.htm",
+    "cap": "co-thu",
+    "ghiChu": "Bản ctcwri.org (giải mã big5, file .big5.txt) — CÙNG HỆ chữ với wikisource (trùng cả các chỗ lạ), không phải nhân chứng độc lập. Kanripo dòng 1205–1209: \"凡人生寓隂宫可忌晝生生寓陽宫可忌 / 夜生二位一時又憎晝夜相半時有上 / 下不同皆須減福減筭倘若隂陽混襍 / 刻數不均對合爲凶此又非廟旺則必 / 福薄命短之人也更看行限所遇善星\". ẢNH NLC 冊168 tr.5 (p005): \"凡人生寓陰宮可忌晝生生寓陽宮可忌 / 夜生二位一時又憎晝夜相半皆有上 / 下不同皆須減福減筭倘若陰陽混襍\" → bản in + Kanripo: 減福減筭; wikisource: 臧福臧算. Bản in: 皆有 (wikisource/Kanripo: 時有)."
+   }
+  },
+  {
+   "muc": "(d) 骨肉三局賦 — mở đầu + đồ 卯 + đồ 辰 (dạng chữ)",
+   "banDangCo": "骨肉三局賦 古者，玄理名爲紫微，獨據一家之妙。遂爲三局之奇，究星辰善惡之源，熟求阃奧，定宮外尊卑之位，細察存亡，夫太極肇分，三才已備，貧而夭者，曷知其本。富而魚者，曷知其義。命有興衰，情有粹駁，災祥交至。蓋窮上古之文，福祿並照，共在紫微之位。所有諸星條款，時辰刻數，鬧時於後。卯傳屬陽 紫木文木福土祿木印土壽土杖木庫土姚水貴土紅金異土毛水虛水貴土刑火刃金哭金 辰時陽 文　福　祥　印　壽　杖　庫 姚　紫　紅　異　毛　虛　貫 刑　刃　哭　貴",
+   "banKhac": "骨肉三局賦 古者，玄理名為紫微，獨據一家之妙。遂為三局之奇，究星辰善惡之源，熟求閫奧，定宮外尊卑之位，細察存亡，夫太極肇分，三才已備，貧而夭者，曷知其本。富而魚者，曷知其義。命有興衰，情有粹駁，災祥交至。蓋窮上古之文，福祿並照，共在紫微之位。所有諸星條款，時辰刻數，鬧時于後。卯傳屬陽 紫木　文木　福土　祿木　印土　壽土　杖木　庫土　姚水　貴土　紅金　異土　毛水　虛水　貴土　刑火　刃金　哭金 辰時陽 文　福　祥　印　壽　杖　庫 姚　紫　紅　異　毛　虛　貫 刑　刃　哭　貴",
+   "nguon": {
+    "trich": "骨肉三局賦 古者，玄理名為紫微，獨據一家之妙。遂為三局之奇，究星辰善惡之源，熟求閫奧，定宮外尊卑之位，細察存亡，夫太極肇分，三才已備，貧而夭者，曷知其本。富而魚者，曷知其義。命有興衰，情有粹駁，災祥交至。蓋窮上古之文，福祿並照，共在紫微之位。所有諸星條款，時辰刻數，鬧時于後。卯傳屬陽 紫木　文木　福土　祿木　印土　壽土　杖木　庫土　姚水　貴土　紅金　異土　毛水　虛水　貴土　刑火　刃金　哭金 辰時陽 文　福　祥　印　壽　杖　庫 姚　紫　紅　異　毛　虛　貫 刑　刃　哭　貴",
+    "file": "docs/tham-khao/raw/nguon-dot9/ctcwri.org/CH0856-2-ziwei-doushu-juan2.big5.txt",
+    "dong": 41,
+    "url": "http://ctcwri.org/CTCW-CMTS/CMT08%E7%BA%8C%E9%81%93%E8%97%8F/CNDZ08-ALL/CH0856%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8/CH0856-2%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E5%8D%B7%E4%BA%8C.htm",
+    "cap": "co-thu",
+    "ghiChu": "Bản ctcwri.org (giải mã big5, file .big5.txt) — CÙNG HỆ chữ với wikisource (trùng cả các chỗ lạ), không phải nhân chứng độc lập. 10return dòng 1465–1475 giống (viết liền không có khoảng cách). Kanripo dòng 1213–1230: \"骨肉三局賦 / 古者玄理名爲紫微獨攄一家之妙遂 / 爲三局之竒究星辰善惡之源熟求閫 / 奥定宫外尊卑之位細察存亡夫太極 / 肇分三才巳備貧而夭者曷知其本富 / 而□者曷知其義命有興衰情有粹駁 / 災祥交至蓋窮上古之文福禄並照共 / 在紫微之位所有諸星條款時辰刻數 / <pb:KR5h0055_HFL_000-056b> … / 卯㬍(屬/陽) / 紫(木)文(木)福(土)禄(木)印(土)壽(土)杖(木) / 庫(土)姚(水)貴(土)紅(金)異(土)毛(水)虛(水) / 貴(土)刑(火)刃(金)哭(金) / 辰峕陽 / 文　福　祥　印　壽　杖　庫 / 姚　紫　紅　異　毛　虛　貫 / 刑　刃　哭　貴\" (獨攄 — wikisource 獨據; 峕 = 時; chữ trong ngoặc là chú nhỏ). Ý NGHĨA CÁC \"BẢNG\": ẢNH NLC 冊168 tr.7–11 (docs/tham-khao/raw/nguon-dot9/upload.wikimedia.org/NLC-xu-daozang-168-p007…p011-200dpi.jpg) cho thấy đây là các ĐỒ (biểu đồ) theo giờ, mỗi đồ 3 CỘT 7+7+4 = 18 sao, nhãn \"卯(小字:傳屬)陽\", \"辰時陽\", \"巳皆陽\" … \"寅皆陰\"; đồ 卯 ghi kèm ngũ hành từng sao; các bản chữ \"làm phẳng\" mỗi đồ thành 3 dòng 7/7/4. Đã soi 500 dpi: \"祥\" (đồ 辰, tr.7) và \"得\" (đồ 酉, tr.9) CÓ TRONG BẢN IN. Nguyên văn KHÔNG giải thích 3 cột nghĩa là gì; các ký hiệu nhỏ ở góc đồ chưa giải nghĩa được — ghi \"không tìm thấy\" (xem khongTimThay)."
+   }
+  },
+  {
+   "muc": "(d) ○ 分貧雷貴貧棧 (nguyên văn, chữ có vẻ hư) — 12 sao chủ gì, ngay sau các đồ",
+   "banDangCo": "○ 分貧雷貴貧棧。 文昌主貴。天虛主貧。天姚主賤。天福主富。天刃主刑。天祿主祿。天貴主祿。天哭主刑。毛頭主耗。天杖刑父。天壽主壽。天刑主刑。",
+   "banKhac": "○ 分貧雷貴貧棧。 文昌主貴。天虛主貧。天姚主賤。天福主富。天刃主刑。天祿主祿。天貴主祿。天哭主刑。毛頭主耗。天杖刑父。天壽主壽。天刑主刑。",
+   "nguon": {
+    "trich": "○ 分貧雷貴貧棧。 文昌主貴。天虛主貧。天姚主賤。天福主富。天刃主刑。天祿主祿。天貴主祿。天哭主刑。毛頭主耗。天杖刑父。天壽主壽。天刑主刑。",
+    "file": "docs/tham-khao/raw/nguon-dot9/ctcwri.org/CH0856-2-ziwei-doushu-juan2.big5.txt",
+    "dong": 134,
+    "url": "http://ctcwri.org/CTCW-CMTS/CMT08%E7%BA%8C%E9%81%93%E8%97%8F/CNDZ08-ALL/CH0856%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8/CH0856-2%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E5%8D%B7%E4%BA%8C.htm",
+    "cap": "co-thu",
+    "ghiChu": "Bản ctcwri.org (giải mã big5, file .big5.txt) — CÙNG HỆ chữ với wikisource (trùng cả các chỗ lạ), không phải nhân chứng độc lập. Kanripo dòng 1279–1282: \"毛頭(主耗)天杖(刑父)天壽(主壽)天刑(主/刑) / ○上局貴命身命三日後輔四宫皆吉老人 / 星合對主父母高年位及人臣身命二 / 宫逢儀鳳吉祥帝符老人合對主母有\" — chữ trong ngoặc là CHÚ NHỎ của bản in; wikisource/中華道藏 đã xả thành chữ to (\"文昌主貴。天虛主貧。…\"). ẢNH NLC 冊168 tr.12 (docs/tham-khao/raw/nguon-dot9/upload.wikimedia.org/NLC-xu-daozang-168-p012-200dpi.jpg) đúng như Kanripo (chú nhỏ)."
+   }
+  },
+  {
+   "muc": "(d) 上局貴命",
+   "banDangCo": "○ 上局貴命，身命三日後，輔四宮，皆吉。老人星合對，主父母高年，位及人臣。身命二宮逢儀鳳，吉祥。帝符老人合對，主母有壽，及人臣台輔。照命鸾微印壽諸星，但遇本日生時合刻者，又遇善星入廟，三分善星，一分廟旺，上局上貴之命也。十二時中分爲百刻，精研星象纏度後，可究其吉凶，方有應驗耳。",
+   "banKhac": "上局貴命，身命三日後，輔四宮，皆吉。老人星合對，主父母高年，位及人臣。身命二宮逢儀鳳，吉祥。帝符老人合對，主母有壽，及人臣台輔。照命鸞微印壽諸星，但遇本日生時合刻者，又遇善星入廟，三分善星，一分廟旺，上局上貴之命也。十二時中分為百刻，精研星象纏度後，可究其吉凶，方有應驗耳。",
+   "nguon": {
+    "trich": "上局貴命，身命三日後，輔四宮，皆吉。老人星合對，主父母高年，位及人臣。身命二宮逢儀鳳，吉祥。帝符老人合對，主母有壽，及人臣台輔。照命鸞微印壽諸星，但遇本日生時合刻者，又遇善星入廟，三分善星，一分廟旺，上局上貴之命也。十二時中分為百刻，精研星象纏度後，可究其吉凶，方有應驗耳。",
+    "file": "docs/tham-khao/raw/nguon-dot9/ctcwri.org/CH0856-2-ziwei-doushu-juan2.big5.txt",
+    "dong": 139,
+    "url": "http://ctcwri.org/CTCW-CMTS/CMT08%E7%BA%8C%E9%81%93%E8%97%8F/CNDZ08-ALL/CH0856%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8/CH0856-2%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E5%8D%B7%E4%BA%8C.htm",
+    "cap": "co-thu",
+    "ghiChu": "Bản ctcwri.org (giải mã big5, file .big5.txt) — CÙNG HỆ chữ với wikisource (trùng cả các chỗ lạ), không phải nhân chứng độc lập. Kanripo dòng 1280–1287 giống; ẢNH NLC 冊168 tr.12 (p012) đọc được nguyên văn: \"○上局貴命身命三日後輔四宫皆吉老人 / 星合對主父母高年位及人臣身命二 / 宫逢儀鳳吉祥帝符老人合對主母有 / 壽及人臣台輔照命鸞微印壽諸星但 / 遇本日生時合刻者又遇善星入廟三 / 分善星一分廟旺上局上貴之命也十 / 二時中分爲百刻精研星象纏度後可 …\" — đúng chỗ \"十二時中分為百刻\"."
+   }
+  },
+  {
+   "muc": "(d) 陰升陽降 + bộ đồ thứ hai (酉屬陰 … 寅時陰)",
+   "banDangCo": "○ 陰升陽降，凶星對杖者，損父；吉星相尚者，皆壽。 酉屬陰 紫　文　福　祿　印　壽　杖 庫　姚　貴　紅　異　毛　虛 貫　刑　刃　哭",
+   "banKhac": "○陰升陽降，凶星對杖者，損父；吉星相尚者，皆壽。 酉屬陰 紫　文　福　祿　印　壽　杖 庫　姚　貴　紅　異　毛　虛 貫　刑　刃　哭",
+   "nguon": {
+    "trich": "○陰升陽降，凶星對杖者，損父；吉星相尚者，皆壽。 酉屬陰 紫　文　福　祿　印　壽　杖 庫　姚　貴　紅　異　毛　虛 貫　刑　刃　哭",
+    "file": "docs/tham-khao/raw/nguon-dot9/ctcwri.org/CH0856-2-ziwei-doushu-juan2.big5.txt",
+    "dong": 141,
+    "url": "http://ctcwri.org/CTCW-CMTS/CMT08%E7%BA%8C%E9%81%93%E8%97%8F/CNDZ08-ALL/CH0856%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8/CH0856-2%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E5%8D%B7%E4%BA%8C.htm",
+    "cap": "co-thu",
+    "ghiChu": "Bản ctcwri.org (giải mã big5, file .big5.txt) — CÙNG HỆ chữ với wikisource (trùng cả các chỗ lạ), không phải nhân chứng độc lập. Sau 上局 là BỘ ĐỒ THỨ HAI, ĐỦ 12 GIỜ theo thứ tự 酉屬陰 → 戌陰 → 亥陰 → 子陰 → 丑陰 → 寅陰 → 卯陽 → 辰陽 → 巳陽 → 午陽 → 未陽 → 申陽 (wikisource dòng 1627–1743), rồi mới đến 中局/下局; thứ tự 3 dòng của CÙNG một giờ khác bộ thứ nhất (vd 辰: bộ 1 \"文 福 祥 印 壽 杖 庫 / 姚 紫 紅 異 毛 虛 貫 / 刑 刃 哭 貴\", bộ 2 \"庫 姚 紫 文 福 祿 印 / 壽 杖 刃 哭 貴 紅 異 / 毛 虛 貫 刑\"). ẢNH NLC 冊168 tr.15 (đã xem tạm, KHÔNG render vào repo) thấy nhãn \"寅陰\", \"卯陽\" — khớp. Nguyên văn không nói hai bộ khác nhau thế nào."
+   }
+  },
+  {
+   "muc": "(d) 中局貴命",
+   "banDangCo": "中局貴命。善星高，惡星低，身命吉曜，文昌拱照，輔印星四方，或三合福曜，正守廟旺之宮，輔印正時分八刻，星分九曜，又在高強之位，福星廟旺對合宮，獨輔星高身命，但得一星廟旺，昭一高強之位。或在三日宮八刻內，占其六陰之域，身鸾星不對天杖，母受長年，兼廟旺，中局中貴，殷富之命也。",
+   "banKhac": "中局貴命。善星高，惡星低，身命吉曜，文昌拱照，輔印星四方，或三合福曜，正守廟旺之宮，輔印正時分八刻，星分九曜，又在高強之位，福星廟旺對合宮，獨輔星高身命，但得一星廟旺，昭一高強之位。或在三日宮八刻內，占其六陰之域，身鸞星不對天杖，母受長年，兼廟旺，中局中貴，殷富之命也。",
+   "nguon": {
+    "trich": "中局貴命。善星高，惡星低，身命吉曜，文昌拱照，輔印星四方，或三合福曜，正守廟旺之宮，輔印正時分八刻，星分九曜，又在高強之位，福星廟旺對合宮，獨輔星高身命，但得一星廟旺，昭一高強之位。或在三日宮八刻內，占其六陰之域，身鸞星不對天杖，母受長年，兼廟旺，中局中貴，殷富之命也。",
+    "file": "docs/tham-khao/raw/nguon-dot9/ctcwri.org/CH0856-2-ziwei-doushu-juan2.big5.txt",
+    "dong": 239,
+    "url": "http://ctcwri.org/CTCW-CMTS/CMT08%E7%BA%8C%E9%81%93%E8%97%8F/CNDZ08-ALL/CH0856%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8/CH0856-2%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E5%8D%B7%E4%BA%8C.htm",
+    "cap": "co-thu",
+    "ghiChu": "Bản ctcwri.org (giải mã big5, file .big5.txt) — CÙNG HỆ chữ với wikisource (trùng cả các chỗ lạ), không phải nhân chứng độc lập. Kanripo dòng 1344–1351: \"○中局貴命善星高惡星低身命吉曜文昌 / 拱照輔印星四方或三合福曜正守廟 / 旺之宫輔印正時分八刻星分九曜又 / 在高强之位福星廟旺對合宫獨輔星 / 高身命但得一星廟旺照高强之位或 / 在三日宫八刻内占其六隂之域身鸞 / 星不對天杖母受長年兼廟旺中局中 / 貴殷富之命也\" — giống. Xếp hạng: 中局中貴 = 殷富之命."
+   }
+  },
+  {
+   "muc": "(d) 下局貴命",
+   "banDangCo": "下局貴命。台輔星獨高身命，及三日宮俱得善星三合，又得善星，下局上貴之命也。福星樂旺高強，善星陷弱，下貴之命。此乃陰陽相伴，時刻得中。",
+   "banKhac": "下局貴命。台輔星獨高身命，及三日宮俱得善星三合，又得善星，下局上貴之命也。福星樂旺高強，善星陷弱，下貴之命。此乃陰陽相伴，時刻得中。",
+   "nguon": {
+    "trich": "下局貴命。台輔星獨高身命，及三日宮俱得善星三合，又得善星，下局上貴之命也。福星樂旺高強，善星陷弱，下貴之命。此乃陰陽相伴，時刻得中。",
+    "file": "docs/tham-khao/raw/nguon-dot9/ctcwri.org/CH0856-2-ziwei-doushu-juan2.big5.txt",
+    "dong": 241,
+    "url": "http://ctcwri.org/CTCW-CMTS/CMT08%E7%BA%8C%E9%81%93%E8%97%8F/CNDZ08-ALL/CH0856%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8/CH0856-2%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E5%8D%B7%E4%BA%8C.htm",
+    "cap": "co-thu",
+    "ghiChu": "Bản ctcwri.org (giải mã big5, file .big5.txt) — CÙNG HỆ chữ với wikisource (trùng cả các chỗ lạ), không phải nhân chứng độc lập. Kanripo dòng 1352–1356: \"○下局貴命台輔星獨高身命及三日宫俱 / 得善星三合又得善星下局上貴之命 / <pb:KR5h0055_HFL_000-062b> / 也福星樂旺高强善星陷弱下貴之命 / 此乃隂陽相伴時刻得中\" — giống."
+   }
+  },
+  {
+   "muc": "(d) 不入局常人之命",
+   "banDangCo": "不入局常人之命。善惡星相伴照命宮，台輔不得位，富人命。台輔陷弱，橫財正照，虛廟不照破，紅鸾對合，此爲巨富之人也。",
+   "banKhac": "不入局常人之命。善惡星相伴照命宮，台輔不得位，富人命。台輔陷弱，橫財正照，虛廟不照破，紅鸞對合，此為巨富之人也。",
+   "nguon": {
+    "trich": "不入局常人之命。善惡星相伴照命宮，台輔不得位，富人命。台輔陷弱，橫財正照，虛廟不照破，紅鸞對合，此為巨富之人也。",
+    "file": "docs/tham-khao/raw/nguon-dot9/ctcwri.org/CH0856-2-ziwei-doushu-juan2.big5.txt",
+    "dong": 243,
+    "url": "http://ctcwri.org/CTCW-CMTS/CMT08%E7%BA%8C%E9%81%93%E8%97%8F/CNDZ08-ALL/CH0856%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8/CH0856-2%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E5%8D%B7%E4%BA%8C.htm",
+    "cap": "co-thu",
+    "ghiChu": "Bản ctcwri.org (giải mã big5, file .big5.txt) — CÙNG HỆ chữ với wikisource (trùng cả các chỗ lạ), không phải nhân chứng độc lập. Kanripo dòng 1357–1361: \"不入局常人之命善惡星相伴照命宫台 / 輔不得位富人命台輔陷弱横財正照 / 虛廟不照破紅鸞對合此爲巨富之人 / 也 / 貧賤之命福星陷天姚照守身命二宫虛\" — giống. → \"入局\" = đứng vào một trong ba bậc 上/中/下局 (tức có quý), \"不入局\" là người thường."
+   }
+  }
+ ],
+ "khongTimThay": [
+  {
+   "muc": "(d) Ý nghĩa 3 cột (7/7/4 sao) của các đồ theo giờ trong 骨肉三局賦; cách xếp sao 上局/中局/下局 theo đồ",
+   "daTra": [
+    "Nguyên văn 4 bản chữ (wikisource, ctcwri, 10return, Kanripo) + ảnh NLC 冊168 tr.5–12: chỉ có định nghĩa 上局/中局/下局貴命 theo vị trí 善星/惡星 đối với 身命/三日宮/輔印 (trích ở daoTangDoiChieu (d)), KHÔNG có câu nào nối 3 cột của đồ với 上/中/下局.",
+    "WebSearch: \"骨肉三局赋\" OR \"太乙金井局\" 紫微斗数 道藏 解释 时辰 刻数 上局 中局 下局 贵命",
+    "https://www.xinyi.hk/goods-5489.html (mục lục 黄家骋《增补道藏紫微斗数》 có mục \"十二時辰（陽時）分星/分星列表/（陰時）分星\" — CHỈ thấy qua kết quả tìm kiếm, KHÔNG tải, KHÔNG dùng làm nguồn)",
+    "https://www.asklingshu.com/classics/books/zw_liangxr_taiyi_jinjing (mục lục 梁湘润《术天机·太乙金井紫微斗数》 — chỉ thấy qua tìm kiếm, không tải)",
+    "https://archive.org/details/20210924_20210924_0626 (梁湘润, epub + djvu.txt) — đã tải thử 2026-12-28: chữ OCR loạn, KHÔNG dùng, đã xoá file",
+    "https://archive.org/details/daoist-canon-daozang-zhengtong (影印 正統道藏, 36 PDF; daozang-36_djvu.txt đã tải thử: OCR loạn, đã xoá)"
+   ]
+  },
+  {
+   "muc": "(c) Tuổi bắt đầu đại hạn / tiểu vận trong 《紫微斗數》道藏本",
+   "daTra": [
+    "Rà 4 bản chữ: gần \"大限|小運|小限|大運\" chỉ có 起大限例, 起小運例, 論大小限, 運限定論 — không có số tuổi. Kết luận: bản này KHÔNG ghi tuổi khởi hạn (khác 全書: khởi hạn theo cục 2/3/4/5/6 tuổi — không thuộc phạm vi, không trích)."
+   ]
+  },
+  {
+   "muc": "Ảnh gốc (scan) của ctext.org — 《正統道藏》本《紫微斗數》(圖書館) và bản wiki 紫微斗數卷一",
+   "daTra": [
+    "https://ctext.org/wiki.pl?if=gb&res=979714 — HTTP 403 (2026-12-28, UA trình duyệt; lần 27/12/2026 cũng 403)",
+    "https://ctext.org/wiki.pl?if=gb&chapter=729141 (chỉ thấy qua tìm kiếm: nội dung giống hệt wikisource, cùng \"甲丙戊庚王屬陰\")",
+    "https://ctext.org/library.pl?if=gb&res=85160 (影印 第1114～1115冊 — không tải được)"
+   ]
+  },
+  {
+   "muc": "Ảnh 冊169 (卷之三 紫微斗數) và các trang 中局/下局 của 冊168",
+   "daTra": [
+    "https://commons.wikimedia.org/wiki/File:NLC892-411999007380-139582_續道藏_第169冊.pdf (14,9 MB — KHÔNG tải; chỉ lấy metadata)",
+    "冊168: chỉ render tr.5–12; 中局貴命/下局貴命 ở các trang sau chưa render (đã đối chiếu bằng Kanripo + ctcwri)."
+   ]
+  },
+  {
+   "muc": "Nguồn hiện đại TRUNG QUỐC nói riêng cho Tử Vi với ngưỡng 卯–申 / 酉–寅 (để đối trọng với 令東來 寅–未)",
+   "daTra": [
+    "WebSearch: 紫微斗数 \"昼生\" \"夜生\" \"卯、辰、巳、午、未、申\" OR \"卯时至申时\" OR \"卯时到申时\" 白天 晚上 出生 — không ra trang nào nêu nguyên văn ngưỡng 卯–申 cho Tử Vi (chỉ ra cnblogs 令東來 với 寅–未).",
+    "WebSearch: 紫微斗数全书 增补 \"昼生\" \"夜生\" 时辰 \"寅时\" OR \"卯时\" 白天 \"未时\" OR \"申时\" 界定 注释 — không tìm thấy bản chú nào của 全書 định nghĩa.",
+    "Nguồn 卯–申 hiện đại tìm được là TIẾNG VIỆT (tuvisaigon.vn, trích ở ngayDem)."
+   ]
+  },
+  {
+   "muc": "Nguồn chia 昼/夜 theo GIỜ ĐỒNG HỒ hoặc theo MÙA (có ngưỡng cụ thể)",
+   "daTra": [
+    "Chỉ thấy cnblogs (dòng 41) NHẮC rằng có thầy chia theo thời tiết / mùa sinh nhưng không nêu ngưỡng — không có nguồn nêu con số."
+   ]
+  },
+  {
+   "muc": "Các bản chép khác của 道藏本 chưa lấy được",
+   "daTra": [
+    "https://hksh.site/cclassic/culture/taoism/8xu_dao_cang.txt (toàn 續道藏 1 file; chứng chỉ SSL tự ký — không tải)",
+    "https://www.shidianguji.com/book/DZ1485 (影印+chữ; cần đăng nhập)",
+    "https://www.scribd.com/document/1101564473/ (《道藏紫微斗數》PDF — không tải được)"
+   ]
+  }
+ ]
+}

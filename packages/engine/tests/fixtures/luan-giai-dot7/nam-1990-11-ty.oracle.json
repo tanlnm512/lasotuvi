@@ -17,7 +17,7 @@
   1991,
   2030
  ],
- "sha256Data": "8f4f6507dfdb706d1f166d17c755fa25d689fe78fe8201682709078c6d59d5cc",
+ "sha256Data": "46ed046d5adaf8fce84c5c96ffde0aa4595bf43db83967950d282889d814cb9b",
  "laSoTomTat": {
   "namCanChi": "Canh Ngọ",
   "cuc": "Thổ Ngũ",
@@ -256,7 +256,7 @@
     "nhom": "G.cach",
     "chuDe": "Cách cục Khoa Quyền Lộc chủ cách (论科权禄主格) — Luận các cách (quyển một): Luận về cách chủ Khoa, Quyền, Lộc.",
     "dieuKien": [
-     "[Mệnh] trong Hóa Lộc + Hóa Quyền (đủ) tại Mệnh: không có → sai",
+     "[Mệnh] trong Hóa Lộc + Hóa Quyền (đủ tất cả) tại Mệnh: không có → sai",
      "thêm (engine không kiểm): Không có câu định nghĩa; theo câu thơ 禄权…命中逢 (Lộc và Quyền gặp nhau ở Mệnh). Tiêu đề nêu 科权禄 (thêm Hóa Khoa) — engine theo câu thơ."
     ],
     "trangThai": "không khớp"
@@ -294,8 +294,8 @@
     "nhom": "G.cach",
     "chuDe": "Cách cục Kiêm văn võ cách (论兼文武格) — Luận các cách (quyển một): Văn Khúc, Vũ Khúc ở Thân cung, Mệnh cung là như vậy.",
     "dieuKien": [
-     "[Mệnh] trong Văn Khúc + Vũ Khúc (đủ) tại Mệnh: không có → sai",
-     "[Thân] trong Văn Khúc + Vũ Khúc (đủ) tại Mệnh: không có → sai"
+     "[Mệnh] trong Văn Khúc + Vũ Khúc (đủ tất cả) tại Mệnh: không có → sai",
+     "[Thân] trong Văn Khúc + Vũ Khúc (đủ tất cả) tại Mệnh: không có → sai"
     ],
     "trangThai": "không khớp"
    },
@@ -313,7 +313,7 @@
     "nhom": "G.cach",
     "chuDe": "Cách cục Văn tinh triều Mệnh cách (论文星朝命格) — Luận các cách (quyển một): Luận về cách Văn tinh triều kiến Mệnh.",
     "dieuKien": [
-     "[Mệnh] trong Văn Xương + Văn Khúc (đủ) tại Mệnh: có Văn Xương → sai",
+     "[Mệnh] trong Văn Xương + Văn Khúc (đủ tất cả) tại Mệnh: có Văn Xương (thiếu: Văn Khúc) → sai",
      "thêm (engine không kiểm): Không có câu định nghĩa; lấy từ câu thơ 文昌文曲…值此."
     ],
     "trangThai": "không khớp"
@@ -368,46 +368,54 @@
    {
     "id": "kc_ban_01",
     "nhom": "G.cach",
-    "chuDe": "Cách cục Sinh bất phùng thời (生不逢时) — Định bần tiện cục: không dò",
+    "chuDe": "Cách cục Sinh bất phùng thời (生不逢时) — Định bần tiện cục: Sinh bất phùng thời — Mệnh tọa cung Không Vong, gặp Liêm Trinh là như vậy",
     "dieuKien": [
-     "không dò: Dùng Không Vong (命坐空亡) — engine không tính Không Vong."
+     "[Mệnh] trong Liêm Trinh tại Mệnh: không có → sai",
+     "[Mệnh] 空亡 tại Mệnh (Tuất): 截路空亡 năm Canh — Triệt Lộ ở Ngọ, Không Vong ở Mùi (không trúng); 旬空 tuần năm Canh Ngọ — Tuất, Hợi (trúng); câu đòi 截空 hoặc 旬空 → đúng",
+     "thêm (engine không kiểm): 墨谷: Mệnh坐空亡 HOẶC chính tinh hãm địa mà tam phương không cát tinh củng chiếu, hoặc空亡 lại gặp廉贞/破军 hãm địa; iztro: 廉贞 + sao 空亡 ở Mệnh (có tài liệu tính cả 破军) — engine theo câu của sách."
     ],
-    "trangThai": "không dò"
+    "trangThai": "không khớp"
    },
    {
     "id": "kc_ban_02",
     "nhom": "G.cach",
-    "chuDe": "Cách cục Lộc phùng lưỡng sát (禄逢两杀) — Định bần tiện cục: không dò",
+    "chuDe": "Cách cục Lộc phùng lưỡng sát (禄逢两杀) — Định bần tiện cục: Lộc gặp hai sát — Lộc tọa cung Không Vong, lại gặp Địa Không, Địa Kiếp là các sao sát là như vậy",
     "dieuKien": [
-     "không dò: Dùng Không Vong (禄坐空亡) — engine không tính Không Vong."
+     "[Mệnh] trong Lộc Tồn + Hóa Lộc tại Mệnh: không có → sai",
+     "[Mệnh] 空亡 tại Mệnh (Tuất): 截路空亡 năm Canh — Triệt Lộ ở Ngọ, Không Vong ở Mùi (không trúng); 旬空 tuần năm Canh Ngọ — Tuất, Hợi (trúng); câu đòi 截空 hoặc 旬空 → đúng",
+     "[Mệnh] một trong: trong Địa Không + Địa Kiếp tại Mệnh: không có → sai · trong Kình Dương + Đà La + Hỏa Tinh + Linh Tinh + Địa Kiếp + Địa Không tại Mệnh: không có → sai → sai",
+     "thêm (engine không kiểm): \"两杀\" chưa nguồn nào xác định là hai sao cụ thể — engine kiểm 空亡 + (Địa Không/Địa Kiếp hoặc sát tinh). 墨谷 gộp 天空/地劫 vào 空亡; iztro: 禄存 ở Mệnh 落空亡, 地空/地劫 xung hội."
     ],
-    "trangThai": "không dò"
+    "trangThai": "không khớp"
    },
    {
     "id": "kc_ban_03",
     "nhom": "G.cach",
-    "chuDe": "Cách cục Mã lạc Không Vong (马落空亡) — Định bần tiện cục: không dò",
+    "chuDe": "Cách cục Mã lạc Không Vong (马落空亡) — Định bần tiện cục: Mã lạc Không Vong — Thiên Mã đã rơi vào Không Vong, dù có Lộc củng hội cũng vô dụng, chủ về bôn ba vất vả",
     "dieuKien": [
-     "không dò: Dùng Không Vong (马落空亡) — engine không tính Không Vong."
+     "[Mệnh] trong Thiên Mã tại Mệnh: không có → sai",
+     "[Mệnh] 空亡 tại Mệnh (Tuất): 截路空亡 năm Canh — Triệt Lộ ở Ngọ, Không Vong ở Mùi (không trúng); 旬空 tuần năm Canh Ngọ — Tuất, Hợi (trúng); câu đòi 截空 hoặc 旬空 → đúng",
+     "thêm (engine không kiểm): \"虽禄冲会无用\" (dù Lộc chiếu hội cũng vô dụng) là vế nhượng bộ — engine không kiểm. 墨谷: 天马 ở Mệnh cùng cung 劫空, đối cung có 禄存, hoặc 禄坐空亡 lại gặp 空劫 sát tinh."
     ],
-    "trangThai": "không dò"
+    "trangThai": "không khớp"
    },
    {
     "id": "kc_ban_04",
     "nhom": "G.cach",
-    "chuDe": "Cách cục Nhật Nguyệt tàng huy (日月藏辉) — Định bần tiện cục: không dò",
+    "chuDe": "Cách cục Nhật Nguyệt tàng huy (日月藏辉) — Định bần tiện cục: Nhật Nguyệt tàng huy — Thái Dương, Thái Âm phản bối, lại gặp Cự Môn [sao ám] là như vậy",
     "dieuKien": [
-     "không dò: 日月反背 là khái niệm vị trí chưa được định nghĩa trong data — không diễn được."
+     "[Mệnh] một trong: [日 ở Tuất/Dậu/Hợi/Tý/Sửu, 月 ở Mão/Thìn/Tỵ/Ngọ/Mùi (注 太微赋)] đủ tất cả: Thái Dương ở tam phương tứ chính của Mệnh tại chi ∈ Tuất, Dậu, Hợi, Tý, Sửu: không có → sai · Thái Âm ở tam phương tứ chính của Mệnh tại chi ∈ Mão, Thìn, Tỵ, Ngọ, Mùi: không có → sai → sai · [日 ở Thân/Dậu/Tuất/Hợi/Tý, 月 ở Dần/Mão/Thìn/Tỵ/Ngọ (注 骨髓赋)] đủ tất cả: Thái Dương ở tam phương tứ chính của Mệnh tại chi ∈ Thân, Dậu, Tuất, Hợi, Tý: không có → sai · Thái Âm ở tam phương tứ chính của Mệnh tại chi ∈ Dần, Mão, Thìn, Tỵ, Ngọ: không có → sai → sai → sai",
+     "[Mệnh] tup Cự Môn (ít nhất một) — tam phương tứ chính của Mệnh: Cự Môn — không có trong tam phương tứ chính → sai",
+     "thêm (engine không kiểm): Các chú cổ chép lệch nhau ở cung biên (Sửu / Thân; Tý–Sửu ở bản 福山堂) → engine tính cả hai đọc. \"巨暗\" = 巨门 ở tam phương tứ chính Mệnh (iztro)."
     ],
-    "trangThai": "không dò"
+    "trangThai": "không khớp"
    },
    {
     "id": "kc_ban_05",
     "nhom": "G.cach",
     "chuDe": "Cách cục Tài dữ Tù cừu (财与囚仇) — Định bần tiện cục: Tài với Tù kết thù — Vũ Khúc và Liêm Trinh cùng cầm Thân cung, Mệnh là như vậy",
     "dieuKien": [
-     "[Mệnh] trong Vũ Khúc + Liêm Trinh (đủ) tại Mệnh: không có → sai",
-     "[Thân] trong Vũ Khúc + Liêm Trinh (đủ) tại Mệnh: không có → sai"
+     "[Mệnh] một trong: đủ tất cả: trong Vũ Khúc tại Mệnh: không có → sai · Liêm Trinh ở cung Thân: không có → sai → sai · đủ tất cả: trong Liêm Trinh tại Mệnh: không có → sai · Vũ Khúc ở cung Thân: không có → sai → sai → sai"
     ],
     "trangThai": "không khớp"
    },
@@ -447,14 +455,11 @@
    {
     "id": "kc_phu_01",
     "nhom": "G.cach",
-    "chuDe": "Cách cục Tài Ấm giáp Ấn (财荫夹印) — Định phú cục: Tài Ẩn giáp Ấn — Thiên Tướng cầm cung Mệnh, Vũ Khúc và Thiên Lương đến giáp hai bên là như vậy",
+    "chuDe": "Cách cục Tài Ấm giáp Ấn (财荫夹印) — Định phú cục: không dò",
     "dieuKien": [
-     "[Mệnh] trong Thiên Tướng tại Mệnh: không có → sai",
-     "[Mệnh] giáp Vũ Khúc | Thiên Lương quanh Mệnh: Vũ Khúc không ở cung kề; Thiên Lương không ở cung kề → sai",
-     "[Điền Trạch] trong Thiên Tướng tại Điền Trạch: không có → sai",
-     "[Điền Trạch] giáp Vũ Khúc | Thiên Lương quanh Điền Trạch: Vũ Khúc ở Phúc Đức (kề); Thiên Lương không ở cung kề → sai"
+     "không dò: \"相守命武梁来夹\" = Thiên Tướng giữ Mệnh, Vũ Khúc và Thiên Lương giáp hai bên — KHÔNG THỂ xảy ra theo phép an sao của chính sách: 天梁 luôn ở cung NGAY SAU 天相 (không bao giờ ở bên kia) và 武曲 không bao giờ ở cung kề 天相 (chứng minh chungMinh: khongKhe + sauMotCung — test kiểm trên 12 bộ sắp xếp). Không tìm được chú cổ / bản khác định nghĩa lại (dushu.com chỉ có 刑囚夹印)."
     ],
-    "trangThai": "không khớp"
+    "trangThai": "không dò"
    },
    {
     "id": "kc_phu_02",
@@ -482,20 +487,18 @@
    {
     "id": "kc_phu_04",
     "nhom": "G.cach",
-    "chuDe": "Cách cục Ấn Ấm củng Thân (荫印拱身) — Định phú cục: Ẩn Ấn củng Thân — Thân cung lâm cung Điền Trạch, Thiên Lương và Thiên Tướng củng, xung chiếu là như vậy",
+    "chuDe": "Cách cục Ấn Ấm củng Thân (荫印拱身) — Định phú cục: không dò",
     "dieuKien": [
-     "[Điền Trạch] Thân cung tại Điền Trạch: Thân cung là Mệnh → sai",
-     "[Điền Trạch] tup Thiên Lương + Thiên Tướng (đủ) — tam phương tứ chính của Điền Trạch: Thiên Lương — Thiên Lương ở Tật Ách; Thiên Tướng — không có trong tam phương tứ chính → sai",
-     "không kiểm được: Không Vong (勿坐空亡): engine không tính Không Vong"
+     "không dò: \"身临田宅梁相拱冲\" = Thân cung ở Điền Trạch, 天梁 天相 củng / xung chiếu — KHÔNG THỂ xảy ra: 天梁 luôn ở cung kế tiếp 天相 nên không cung nào có đồng thời hai sao trong tam phương tứ chính (chứng minh chungMinh khongCungTup); hai sao cũng không thể giáp một cung từ hai phía. dushu.com chép \"身宫的前面有天梁、天相来冲\" — \"前面\" không rõ là cung nào → engine không tự đoán."
     ],
-    "trangThai": "không khớp"
+    "trangThai": "không dò"
    },
    {
     "id": "kc_phu_05",
     "nhom": "G.cach",
     "chuDe": "Cách cục Nhật Nguyệt chiếu Bích (日月照璧) — Định phú cục: Nhật Nguyệt chiếu Bích — Thái Dương và Thái Âm lâm cung Điền Trạch là như vậy",
     "dieuKien": [
-     "[Điền Trạch] trong Thái Dương + Thái Âm (đủ) tại Điền Trạch: có Thái Dương, Thái Âm → đúng",
+     "[Điền Trạch] trong Thái Dương + Thái Âm (đủ tất cả) tại Điền Trạch: có Thái Dương, Thái Âm → đúng",
      "thêm (engine không kiểm): 喜居墓库 (mừng ở mộ khố) — engine không kiểm."
     ],
     "trangThai": "khớp"
@@ -516,8 +519,8 @@
     "chuDe": "Cách cục Nhật Nguyệt giáp Mệnh (日月夹命) — Định quý cục: Nhật Nguyệt giáp Mệnh — không tọa cung Không Vong, mà gặp chính cung có cát tinh là như vậy",
     "dieuKien": [
      "[Mệnh] giáp Thái Dương | Thái Âm quanh Mệnh: Thái Dương không ở cung kề; Thái Âm không ở cung kề → sai",
-     "không kiểm được: Không Vong (不坐空亡)",
-     "không kiểm được: 本宫有吉星: sách không định nghĩa bộ cát tinh"
+     "[Mệnh] KHÔNG (mọi điều kiện con phải sai): 空亡 tại Mệnh (Tuất): 截路空亡 năm Canh — Triệt Lộ ở Ngọ, Không Vong ở Mùi (không trúng); 旬空 tuần năm Canh Ngọ — Tuất, Hợi (trúng); câu đòi 截空 hoặc 旬空 → đúng ⇒ phủ định sai",
+     "[Mệnh] cát tinh phò tá (吉星: Tả Hữu Xương Khúc Khôi Việt, hóa Lộc Quyền Khoa) ở Mệnh: Văn Xương ở Mệnh → đúng"
     ],
     "trangThai": "không khớp"
    },
@@ -569,7 +572,7 @@
     "nhom": "G.cach",
     "chuDe": "Cách cục Quân Thần khánh hội (君臣庆会) — Định quý cục: Quân Thần khánh hội — Tử Vi cùng Tả Phụ, Hữu Bật cùng cầm cung Mệnh là như vậy",
     "dieuKien": [
-     "[Mệnh] trong Tử Vi + Tả Phụ + Hữu Bật (đủ) tại Mệnh: không có → sai",
+     "[Mệnh] trong Tử Vi + Tả Phụ + Hữu Bật (đủ tất cả) tại Mệnh: không có → sai",
      "thêm (engine không kiểm): 更会相武阴 (hội thêm Thiên Tướng, Vũ Khúc, Thái Âm càng hay) — engine không kiểm."
     ],
     "trangThai": "không khớp"
@@ -579,21 +582,22 @@
     "nhom": "G.cach",
     "chuDe": "Cách cục Tài Ấn giáp Lộc (财印夹禄) — Định quý cục: Tài Ấn giáp Lộc — Lộc [Lộc Tồn hoặc Hóa Lộc] cầm cung Mệnh, Thiên Lương và Thiên Tướng đến giáp là như vậy",
     "dieuKien": [
-     "[Mệnh] trong Lộc Tồn + Hóa Lộc tại Mệnh: không có → sai",
-     "[Mệnh] giáp Thiên Lương | Thiên Tướng quanh Mệnh: Thiên Lương không ở cung kề; Thiên Tướng không ở cung kề → sai",
-     "[Tài Bạch] trong Lộc Tồn + Hóa Lộc tại Tài Bạch: không có → sai",
-     "[Tài Bạch] giáp Thiên Lương | Thiên Tướng quanh Tài Bạch: Thiên Lương ở Tật Ách (kề); Thiên Tướng không ở cung kề → sai"
+     "[Mệnh] trong Lộc Tồn tại Mệnh: không có → sai",
+     "[Mệnh] giáp Vũ Khúc | Thiên Tướng quanh Mệnh: Vũ Khúc không ở cung kề; Thiên Tướng không ở cung kề → sai",
+     "[Tài Bạch] trong Lộc Tồn tại Tài Bạch: không có → sai",
+     "[Tài Bạch] giáp Vũ Khúc | Thiên Tướng quanh Tài Bạch: Vũ Khúc không ở cung kề; Thiên Tướng không ở cung kề → sai"
     ],
     "trangThai": "không khớp"
    },
    {
     "id": "kc_quy_08",
     "nhom": "G.cach",
-    "chuDe": "Cách cục Lộc Mã phối Ấn (禄马佩印) — Định quý cục: không dò",
+    "chuDe": "Cách cục Lộc Mã phối Ấn (禄马佩印) — Định quý cục: Lộc Mã đeo Ấn — Thiên Mã phía trước có Lộc, sao Ấn cùng cung là như vậy",
     "dieuKien": [
-     "không dò: Định nghĩa 马前有禄印星同宫 không rõ vị trí (mã \"trước\" là cung nào) — không diễn được."
+     "[Mệnh] đủ tất cả: trong Thiên Mã tại Mệnh: không có → sai · trong Thiên Tướng tại Mệnh: không có → sai · trong Lộc Tồn + Hóa Lộc tại Mệnh: không có → sai → sai",
+     "thêm (engine không kiểm): \"马前\" (cung trước 天马) cổ thư không giải thích — engine theo cách đọc của 墨谷: 禄存/化禄, 天马, 天相 cùng ở Mệnh. iztro dẫn \"天相禄马交驰，不落空亡，更坐生乡，可为贵论\" — câu này KHÔNG có trong bản 全書 zh.wikisource."
     ],
-    "trangThai": "không dò"
+    "trangThai": "không khớp"
    },
    {
     "id": "kc_quy_09",
@@ -610,71 +614,86 @@
     "nhom": "G.cach",
     "chuDe": "Cách cục Mã đầu đới kiếm (马头带剑) — Định quý cục: không dò",
     "dieuKien": [
-     "không dò: Định nghĩa 谓马有刃是也不是居午格 nói mâu thuẫn về cung Ngọ — không diễn được."
+     "không dò: Sách in \"谓马有刃是也不是居午格\"; 《捷览》 chép \"谓马前有刃是也，不是刃居午\". Các nguồn KHÁC NHAU về cả tính chất lẫn điều kiện: (1) 注 太微赋 \"马头带剑，非夭折则主刑伤\" — \"羊刃在午守命，卯次之，酉又次之\" = cách HÙNG; (2) 注 \"马头带箭，镇卫边疆\" — \"午宫安命，遇有天同贪狼擎羊，丙戊生人\" = cách CÁT; (3) 墨谷 tách hai tên: 馬頭帶箭 (cát) và 馬頭帶劍 (hung: 命在午，擎羊单守); (4) \"马前\" (cung nào) không nguồn nào định nghĩa — xem docs/tham-khao/tu-vi-cach-cuc-nguon-dot9.json (kc_quy_10). Engine không tự chọn."
     ],
     "trangThai": "không dò"
    },
    {
     "id": "kc_quy_11",
     "nhom": "G.cach",
-    "chuDe": "Cách cục Thất Sát triều Đẩu (七杀朝斗) — Định quý cục: không dò",
+    "chuDe": "Cách cục Thất Sát triều Đẩu (七杀朝斗) — Định quý cục: Xem chú thích phía trước",
     "dieuKien": [
-     "không dò: Sách chỉ ghi \"见前批注\"; bản Wikisource không có chú thích ấy."
+     "[Mệnh] trong Thất Sát tại Mệnh: không có → sai",
+     "[Mệnh] chi Mệnh ở Tuất: không thuộc Dần, Thân, Tý, Ngọ → sai",
+     "[Mệnh] đủ tất cả: [左右] tup Tả Phụ + Hữu Bật (ít nhất một) — tam phương tứ chính của Mệnh: Tả Phụ — không có trong tam phương tứ chính; Hữu Bật — Hữu Bật ở Quan Lộc → đúng · [魁钺] tup Thiên Khôi + Thiên Việt (ít nhất một) — tam phương tứ chính của Mệnh: Thiên Khôi — không có trong tam phương tứ chính; Thiên Việt — không có trong tam phương tứ chính → sai · [昌曲] tup Văn Xương + Văn Khúc (ít nhất một) — tam phương tứ chính của Mệnh: Văn Xương — Văn Xương ở Mệnh; Văn Khúc — Văn Khúc ở Thiên Di → đúng → sai",
+     "[Mệnh] KHÔNG (mọi điều kiện con phải sai): tup Kình Dương + Đà La + Hỏa Tinh + Linh Tinh + Địa Kiếp + Địa Không (ít nhất một) — tam phương tứ chính của Mệnh: Kình Dương — không có trong tam phương tứ chính; Đà La — không có trong tam phương tứ chính; Hỏa Tinh — không có trong tam phương tứ chính; Linh Tinh — không có trong tam phương tứ chính; Địa Kiếp — không có trong tam phương tứ chính; Địa Không — không có trong tam phương tứ chính → sai ⇒ phủ định đúng",
+     "[Thân] trong Thất Sát tại Mệnh: không có → sai",
+     "[Thân] chi Mệnh ở Tuất: không thuộc Dần, Thân, Tý, Ngọ → sai",
+     "[Thân] đủ tất cả: [左右] tup Tả Phụ + Hữu Bật (ít nhất một) — tam phương tứ chính của Mệnh: Tả Phụ — không có trong tam phương tứ chính; Hữu Bật — Hữu Bật ở Quan Lộc → đúng · [魁钺] tup Thiên Khôi + Thiên Việt (ít nhất một) — tam phương tứ chính của Mệnh: Thiên Khôi — không có trong tam phương tứ chính; Thiên Việt — không có trong tam phương tứ chính → sai · [昌曲] tup Văn Xương + Văn Khúc (ít nhất một) — tam phương tứ chính của Mệnh: Văn Xương — Văn Xương ở Mệnh; Văn Khúc — Văn Khúc ở Thiên Di → đúng → sai",
+     "[Thân] KHÔNG (mọi điều kiện con phải sai): tup Kình Dương + Đà La + Hỏa Tinh + Linh Tinh + Địa Kiếp + Địa Không (ít nhất một) — tam phương tứ chính của Mệnh: Kình Dương — không có trong tam phương tứ chính; Đà La — không có trong tam phương tứ chính; Hỏa Tinh — không có trong tam phương tứ chính; Linh Tinh — không có trong tam phương tứ chính; Địa Kiếp — không có trong tam phương tứ chính; Địa Không — không có trong tam phương tứ chính → sai ⇒ phủ định đúng",
+     "thêm (engine không kiểm): \"左右魁钺昌曲\": engine đòi đủ ba nhóm (mỗi nhóm ít nhất một sao) trong tam phương tứ chính; \"如加杀，不是\" = không sát tinh. Hiện đại chia 朝斗 (Thất Sát ở Thân/Ngọ) và 仰斗 (ở Dần/Tý) — engine không phân. 校记 捷览: bản 清文诚堂《全書》 thêm \"寅申子午安命身，值七杀是也\"."
     ],
-    "trangThai": "không dò"
+    "trangThai": "không khớp"
    },
    {
     "id": "kc_quy_12",
     "nhom": "G.cach",
-    "chuDe": "Cách cục Nhật Nguyệt tịnh minh (日月并明) — Định quý cục: không dò",
+    "chuDe": "Cách cục Nhật Nguyệt tịnh minh (日月并明) — Định quý cục: Xem chú thích phía trước",
     "dieuKien": [
-     "không dò: Sách chỉ ghi \"见前批注\"; bản Wikisource không có chú thích ấy."
+     "[Mệnh] chi Mệnh ở Tuất: không thuộc Sửu → sai",
+     "[Mệnh] Thái Dương ở tam phương tứ chính của Mệnh tại chi ∈ Tỵ: không có → sai",
+     "[Mệnh] Thái Âm ở tam phương tứ chính của Mệnh tại chi ∈ Dậu: không có → sai",
+     "thêm (engine không kiểm): Chú cổ chỉ nêu Mệnh ở Sửu (天梁 giữ cung), 日 ở Tỵ, 月 ở Dậu chiếu về. Hiện đại thêm dạng \"安命在午无正曜，寅宫巨门太阳，子宫天同太阴\" (墨谷) hoặc chỉ đòi 日月 cùng庙旺 (iztro) — engine theo cổ thư."
     ],
-    "trangThai": "không dò"
+    "trangThai": "không khớp"
    },
    {
     "id": "kc_quy_13",
     "nhom": "G.cach",
-    "chuDe": "Cách cục Minh châu xuất hải (明珠出海) — Định quý cục: không dò",
+    "chuDe": "Cách cục Minh châu xuất hải (明珠出海) — Định quý cục: Xem chú thích phía trước",
     "dieuKien": [
-     "không dò: Sách chỉ ghi \"见前批注\"; bản Wikisource không có chú thích ấy."
+     "[Mệnh] một trong: [Mệnh Mùi, 日 Mão 月 Hợi] đủ tất cả: chi Mệnh ở Tuất: không thuộc Mùi → sai · Thái Dương ở tam phương tứ chính của Mệnh tại chi ∈ Mão: không có → sai · Thái Âm ở tam phương tứ chính của Mệnh tại chi ∈ Hợi: không có → sai → sai · [Mệnh Thìn, 日 giữ cung, 月 Tuất đối] đủ tất cả: chi Mệnh ở Tuất: không thuộc Thìn → sai · trong Thái Dương tại Mệnh: không có → sai · Thái Âm ở cung đối của Mệnh tại chi ∈ Tuất: không có → sai → sai · [Mệnh Tuất, 月 giữ cung, 日 Thìn đối] đủ tất cả: chi Mệnh ở Tuất: thuộc Tuất → đúng · trong Thái Âm tại Mệnh: không có → sai · Thái Dương ở cung đối của Mệnh tại chi ∈ Thìn: không có → sai → sai → sai",
+     "thêm (engine không kiểm): Chỉ 墨谷 đòi Mệnh ở Mùi KHÔNG có chính diệu; iztro, 天机爻 không đòi — engine không đòi."
     ],
-    "trangThai": "không dò"
+    "trangThai": "không khớp"
    },
    {
     "id": "kc_quy_14",
     "nhom": "G.cach",
-    "chuDe": "Cách cục Nhật Nguyệt đồng lâm (日月同临) — Định quý cục: không dò",
+    "chuDe": "Cách cục Nhật Nguyệt đồng lâm (日月同临) — Định quý cục: Xem chú thích phía trước",
     "dieuKien": [
-     "không dò: Sách chỉ ghi \"见前批注\"; bản Wikisource không có chú thích ấy."
+     "[Mệnh] trong Thái Dương + Thái Âm (đủ tất cả) tại Mệnh: không có → sai",
+     "[Mệnh] chi Mệnh ở Tuất: không thuộc Sửu, Mùi → sai"
     ],
-    "trangThai": "không dò"
+    "trangThai": "không khớp"
    },
    {
     "id": "kc_quy_15",
     "nhom": "G.cach",
     "chuDe": "Cách cục Hình Tù giáp Ấn (刑囚夹印) — Định quý cục: Hình Tù giáp Ấn — Thiên Hình và Liêm Trinh cùng lâm Thân cung, Mệnh, chủ về người võ dũng",
     "dieuKien": [
-     "[Mệnh] trong Thiên Hình + Liêm Trinh (đủ) tại Mệnh: không có → sai",
-     "[Thân] trong Thiên Hình + Liêm Trinh (đủ) tại Mệnh: không có → sai"
+     "[Mệnh] trong Thiên Hình + Liêm Trinh (đủ tất cả) tại Mệnh: không có → sai",
+     "[Thân] trong Thiên Hình + Liêm Trinh (đủ tất cả) tại Mệnh: không có → sai"
     ],
     "trangThai": "không khớp"
    },
    {
     "id": "kc_quy_16",
     "nhom": "G.cach",
-    "chuDe": "Cách cục Khoa Quyền Lộc củng (科权禄拱) — Định quý cục: không dò",
+    "chuDe": "Cách cục Khoa Quyền Lộc củng (科权禄拱) — Định quý cục: Xem chú thích phía trước",
     "dieuKien": [
-     "không dò: Sách chỉ ghi \"见前批注\"; bản Wikisource không có chú thích ấy."
+     "[Mệnh] một trong: đủ tất cả: trong Hóa Khoa tại Mệnh: không có → sai · Hóa Quyền ở cung Tài Bạch: không có → sai · Hóa Lộc ở cung Quan Lộc: không có → sai → sai · đủ tất cả: trong Hóa Khoa tại Mệnh: không có → sai · Hóa Lộc ở cung Tài Bạch: không có → sai · Hóa Quyền ở cung Quan Lộc: không có → sai → sai · đủ tất cả: trong Hóa Quyền tại Mệnh: không có → sai · Hóa Khoa ở cung Tài Bạch: không có → sai · Hóa Lộc ở cung Quan Lộc: không có → sai → sai · đủ tất cả: trong Hóa Quyền tại Mệnh: không có → sai · Hóa Lộc ở cung Tài Bạch: không có → sai · Hóa Khoa ở cung Quan Lộc: không có → sai → sai · đủ tất cả: trong Hóa Lộc tại Mệnh: không có → sai · Hóa Khoa ở cung Tài Bạch: không có → sai · Hóa Quyền ở cung Quan Lộc: không có → sai → sai · đủ tất cả: trong Hóa Lộc tại Mệnh: không có → sai · Hóa Quyền ở cung Tài Bạch: không có → sai · Hóa Khoa ở cung Quan Lộc: không có → sai → sai → sai",
+     "[Thân] một trong: đủ tất cả: trong Hóa Khoa tại Mệnh: không có → sai · Hóa Quyền ở cung Tài Bạch: không có → sai · Hóa Lộc ở cung Quan Lộc: không có → sai → sai · đủ tất cả: trong Hóa Khoa tại Mệnh: không có → sai · Hóa Lộc ở cung Tài Bạch: không có → sai · Hóa Quyền ở cung Quan Lộc: không có → sai → sai · đủ tất cả: trong Hóa Quyền tại Mệnh: không có → sai · Hóa Khoa ở cung Tài Bạch: không có → sai · Hóa Lộc ở cung Quan Lộc: không có → sai → sai · đủ tất cả: trong Hóa Quyền tại Mệnh: không có → sai · Hóa Lộc ở cung Tài Bạch: không có → sai · Hóa Khoa ở cung Quan Lộc: không có → sai → sai · đủ tất cả: trong Hóa Lộc tại Mệnh: không có → sai · Hóa Khoa ở cung Tài Bạch: không có → sai · Hóa Quyền ở cung Quan Lộc: không có → sai → sai · đủ tất cả: trong Hóa Lộc tại Mệnh: không có → sai · Hóa Quyền ở cung Tài Bạch: không có → sai · Hóa Khoa ở cung Quan Lộc: không có → sai → sai → sai",
+     "thêm (engine không kiểm): Engine kiểm đủ 6 cách xếp 化科/化权/化禄 vào {Mệnh hoặc Thân; Tài Bạch; Quan Lộc} (tên cung TUYỆT ĐỐI của lá số). Hiện đại (三奇加会: ba hóa cùng hội tam phương tứ chính) rộng hơn — engine theo cổ thư. \"加吉，位至三公\" — engine không kiểm."
     ],
-    "trangThai": "không dò"
+    "trangThai": "không khớp"
    },
    {
     "id": "kc_quy_17",
     "nhom": "G.cach",
     "chuDe": "Cách cục Tham Hỏa tương phùng (贪火相逢) — Định quý cục: Tham, Hỏa gặp nhau — nghĩa là hai sao cầm cung Mệnh, cùng ở miếu vượng là như vậy",
     "dieuKien": [
-     "[Mệnh] trong Tham Lang + Hỏa Tinh (đủ) tại Mệnh: không có → sai",
+     "[Mệnh] trong Tham Lang + Hỏa Tinh (đủ tất cả) tại Mệnh: không có → sai",
      "[Mệnh] độ sáng Tham Lang + Hỏa Tinh tại Mệnh: không sao nào trong danh sách ở Mệnh → sai"
     ],
     "trangThai": "không khớp"
@@ -692,36 +711,39 @@
    {
     "id": "kc_quy_19",
     "nhom": "G.cach",
-    "chuDe": "Cách cục Phủ Tướng triều viên (府相朝垣) — Định quý cục: không dò",
+    "chuDe": "Cách cục Phủ Tướng triều viên (府相朝垣) — Định quý cục: Xem chú thích phía trước",
     "dieuKien": [
-     "không dò: Sách chỉ ghi \"见前批注\"; bản Wikisource không có chú thích ấy."
+     "[Mệnh] một trong: [天府 + 天相 ở tam phương tứ chính Mệnh] đủ tất cả: tup Thiên Phủ (ít nhất một) — tam phương tứ chính của Mệnh: Thiên Phủ — không có trong tam phương tứ chính → sai · tup Thiên Tướng (ít nhất một) — tam phương tứ chính của Mệnh: Thiên Tướng — Thiên Tướng ở Thiên Di → đúng → sai · [天府 ở Dần/Thân chiếu đối Mệnh] Thiên Phủ ở cung đối của Mệnh tại chi ∈ Dần, Thân: không có → sai → sai",
+     "thêm (engine không kiểm): Phạm vi khác nhau: cổ thư chỉ nói tam hợp chiếu; 墨谷 thêm 4 dạng (Mệnh Sửu/Mùi/Mão/Dậu không chính diệu, hoặc 天府/天相 ngồi Mệnh, 廉贞 ở Dần/Thân với 府相 ở Ngọ/Tuất) — engine theo ba ví dụ cổ (Sửu, Mùi, Dần↔Thân)."
     ],
-    "trangThai": "không dò"
+    "trangThai": "không khớp"
    },
    {
     "id": "kc_quy_20",
     "nhom": "G.cach",
-    "chuDe": "Cách cục Tử Phủ triều viên (紫府朝垣) — Định quý cục: không dò",
+    "chuDe": "Cách cục Tử Phủ triều viên (紫府朝垣) — Định quý cục: Xem chú thích phía trước",
     "dieuKien": [
-     "không dò: Sách chỉ ghi \"见前批注\"; bản Wikisource không có chú thích ấy."
+     "[Mệnh] một trong: [Mệnh Dần, 紫微 Ngọ + 天府 Tuất chiếu] đủ tất cả: chi Mệnh ở Tuất: không thuộc Dần → sai · Tử Vi ở tam phương tứ chính của Mệnh tại chi ∈ Ngọ: không có → sai · Thiên Phủ ở tam phương tứ chính của Mệnh tại chi ∈ Tuất: không có → sai → sai · [Mệnh Thân, 紫微 Tý + 天府 Thìn chiếu] đủ tất cả: chi Mệnh ở Tuất: không thuộc Thân → sai · Tử Vi ở tam phương tứ chính của Mệnh tại chi ∈ Tý: không có → sai · Thiên Phủ ở tam phương tứ chính của Mệnh tại chi ∈ Thìn: không có → sai → sai → sai",
+     "thêm (engine không kiểm): \"午戌紫府\" = 紫微 ở Ngọ và 天府 ở Tuất (hai sao chỉ đồng cung ở Dần/Thân — theo phép an sao). \"更遇流禄巡逢，必然位至公卿\" — engine không kiểm. Hiện đại (墨谷, 天机爻) nới thành nhiều dạng — engine theo cổ thư."
     ],
-    "trangThai": "không dò"
+    "trangThai": "không khớp"
    },
    {
     "id": "kc_quy_21",
     "nhom": "G.cach",
-    "chuDe": "Cách cục Văn tinh ám củng (文星暗拱) — Định quý cục: không dò",
+    "chuDe": "Cách cục Văn tinh ám củng (文星暗拱) — Định quý cục: Xem chú thích phía trước",
     "dieuKien": [
-     "không dò: Sách chỉ ghi \"见前批注\"; bản Wikisource không có chú thích ấy."
+     "[Mệnh] một trong: [Mệnh có吉, tam phương Thiên Di/Quan Lộc/Tài Bạch có 昌曲/化科 (捷览)] đủ tất cả: cát tinh phò tá (吉星: Tả Hữu Xương Khúc Khôi Việt, hóa Lộc Quyền Khoa) ở Mệnh: Văn Xương ở Mệnh → đúng · một trong: Văn Xương + Văn Khúc + Hóa Khoa ở cung Thiên Di: có Văn Khúc → đúng · Văn Xương + Văn Khúc + Hóa Khoa ở cung Quan Lộc: không có → sai · Văn Xương + Văn Khúc + Hóa Khoa ở cung Tài Bạch: không có → sai → đúng → đúng · [Mệnh Sửu/Mùi, 昌曲 giáp (墨谷)] đủ tất cả: chi Mệnh ở Tuất: không thuộc Sửu, Mùi → sai · giáp Văn Xương | Văn Khúc quanh Mệnh: Văn Xương không ở cung kề; Văn Khúc không ở cung kề → sai → sai → đúng",
+     "thêm (engine không kiểm): \"命宫有吉\": 吉 = cát tinh PHÒ TÁ (Tả Hữu Xương Khúc Khôi Việt, hóa Lộc Quyền Khoa). Cổ thư (tam phương chiếu) và 墨谷 (giáp) không thống nhất về \"拱\" → engine tính cả hai."
     ],
-    "trangThai": "không dò"
+    "trangThai": "khớp"
    },
    {
     "id": "kc_quy_22",
     "nhom": "G.cach",
     "chuDe": "Cách cục Quyền Lộc sinh phùng (权禄生逢) — Định quý cục: Quyền Lộc sinh phùng — hai sao cầm cung Mệnh ở miếu vượng là như vậy",
     "dieuKien": [
-     "[Mệnh] trong Hóa Quyền + Hóa Lộc (đủ) tại Mệnh: không có → sai",
+     "[Mệnh] trong Hóa Quyền + Hóa Lộc (đủ tất cả) tại Mệnh: không có → sai",
      "[Mệnh] độ sáng Hóa Quyền + Hóa Lộc tại Mệnh: không sao nào trong danh sách ở Mệnh → sai"
     ],
     "trangThai": "không khớp"
@@ -740,29 +762,35 @@
    {
     "id": "kc_quy_24",
     "nhom": "G.cach",
-    "chuDe": "Cách cục Cự Cơ cư Mão (巨机居卯) — Định quý cục: không dò",
+    "chuDe": "Cách cục Cự Cơ cư Mão (巨机居卯) — Định quý cục: Xem chú thích phía trước",
     "dieuKien": [
-     "không dò: Sách chỉ ghi \"见前批注\"; bản Wikisource không có chú thích ấy."
+     "[Mệnh] trong Cự Môn + Thiên Cơ (đủ tất cả) tại Mệnh: không có → sai",
+     "[Mệnh] chi Mệnh ở Tuất: không thuộc Mão → sai",
+     "thêm (engine không kiểm): 卷三 chép \"乙辛己丙至公卿\" (có 己) nhưng chú 捷览 không nhắc 己 — engine không đánh giá riêng năm 己. \"巨机在酉不是此格\" (các bản hiện đại đồng thuận)."
     ],
-    "trangThai": "không dò"
+    "trangThai": "không khớp"
    },
    {
     "id": "kc_quy_25",
     "nhom": "G.cach",
-    "chuDe": "Cách cục Minh Lộc ám Lộc (明禄暗禄) — Định quý cục: không dò",
+    "chuDe": "Cách cục Minh Lộc ám Lộc (明禄暗禄) — Định quý cục: Xem chú thích phía trước",
     "dieuKien": [
-     "không dò: Sách chỉ ghi \"见前批注\"; bản Wikisource không có chú thích ấy."
+     "[Mệnh] trong Lộc Tồn + Hóa Lộc tại Mệnh: không có → sai",
+     "[Mệnh] lục hợp với Mệnh (Tuất–Mão): không có → sai",
+     "thêm (engine không kiểm): Lục hợp: Tý–Sửu, Dần–Hợi, Mão–Tuất, Thìn–Dậu, Tỵ–Thân, Ngọ–Mùi (data/rules/tuong-tac-chi.json). 墨谷 / iztro đồng thuận."
     ],
-    "trangThai": "không dò"
+    "trangThai": "không khớp"
    },
    {
     "id": "kc_quy_26",
     "nhom": "G.cach",
-    "chuDe": "Cách cục Khoa minh ám Lộc (科明暗禄) — Định quý cục: không dò",
+    "chuDe": "Cách cục Khoa minh ám Lộc (科明暗禄) — Định quý cục: Xem chú thích phía trước",
     "dieuKien": [
-     "không dò: Sách chỉ ghi \"见前批注\"; bản Wikisource không có chú thích ấy."
+     "[Mệnh] trong Hóa Khoa tại Mệnh: không có → sai",
+     "[Mệnh] lục hợp với Mệnh (Tuất–Mão): không có → sai",
+     "thêm (engine không kiểm): iztro lưu ý một số trường phái chấp nhận 化禄 thay 禄存 — engine theo cổ thư (天禄 = 禄存)."
     ],
-    "trangThai": "không dò"
+    "trangThai": "không khớp"
    },
    {
     "id": "kc_quy_27",
@@ -770,7 +798,7 @@
     "chuDe": "Cách cục Kim Dư phù giá (金舆扶驾) — Định quý cục: Kim Dư phù giá — Tử Vi cầm cung Mệnh, trước sau có Thái Dương, Thái Âm đến giáp là như vậy",
     "dieuKien": [
      "[Mệnh] trong Tử Vi tại Mệnh: không có → sai",
-     "[Mệnh] giáp Thái Dương | Thái Âm quanh Mệnh: Thái Dương không ở cung kề; Thái Âm không ở cung kề → sai"
+     "[Mệnh] chi Mệnh ở Tuất: thuộc Thìn, Tuất, Sửu, Mùi → đúng"
     ],
     "trangThai": "không khớp"
    }
@@ -1934,7 +1962,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tử Vi — câu 12/24",
       "dieuKien": [
-       "câu có luật điều kiện — không khớp cung nào"
+       "không dò — không dò — vế \"日月(三合拱)照\": theo phép an sao của engine 太阳 luôn cách 紫微 đúng 3 cung, 太阴 cách 5 cung, nên 日月 không bao giờ ở tam hợp / đối cung của cung có 紫微 (chứng minh trên 12 bộ sắp xếp chính tinh — xem chungMinh); vế \"紫禄同宫\" kiểm được nhưng thiếu vế 日月 thì không dám áp kết luận \"贵不可言\". Luật đợt 8 (日月 ở tam phương) không khớp lá nào trong 60.000 lá"
       ]
      },
      {
@@ -2006,7 +2034,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tử Vi — câu 21/24",
       "dieuKien": [
-       "câu có luật điều kiện — không khớp cung nào"
+       "không dò — không dò — \"紫微太阴\" cùng cung: theo phép an sao 紫微 và 太阴 không bao giờ cùng cung (太阴 chỉ đồng cung với 天机 / 天同 / 太阳 — chứng minh trên 12 bộ sắp xếp, xem chungMinh); sách không có chú, các bản khác không chép khác"
       ]
      },
      {
@@ -2022,7 +2050,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tử Vi — câu 23/24",
       "dieuKien": [
-       "câu có luật điều kiện — không khớp cung nào"
+       "không dò — không dò — \"紫破辰戍\": 紫微破军 đồng cung chỉ ở Sửu/Mùi, không bao giờ ở Thìn/Tuất (chứng minh trên 12 bộ sắp xếp — xem chungMinh); 《紫微斗数捷览》 cũng chép \"辰戌紫破最为嗔\" (hai bản cổ giống nhau nhưng không khớp phép an sao) — engine không tự đổi"
       ]
      },
      {
@@ -2320,7 +2348,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Cơ — câu 4/9",
       "dieuKien": [
-       "câu có luật điều kiện — không khớp cung nào"
+       "không dò — không dò — \"机梁\" gặp \"七杀破军\": theo phép an sao 天机 / 天梁 không bao giờ ở tam hợp hoặc đối cung với 七杀 / 破军 (chứng minh trên 12 bộ sắp xếp — xem chungMinh), nên \"机梁 [bị] 七杀破军 xung\" không thể xảy ra; cách đọc khác (một trong bốn sao thủ cung) không có nguồn. 卷一 chép câu này thành \"天机七杀破梁同…更若太阳兼帝座，伶仃孤克命方终\" — kết luận ngược với chú 卷三 (\"若兼帝座，加太阳，吉\")"
       ]
      },
      {
@@ -2336,7 +2364,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Cơ — câu 6/9",
       "dieuKien": [
-       "câu có luật điều kiện — không khớp cung nào"
+       "không dò — không dò — \"机梁贪月同机会\": theo phép an sao 天机 / 天梁 không bao giờ ở tam hợp hoặc đối cung với 贪狼, và 贪狼 với 太阴 không bao giờ cùng cung / tam hợp / đối (chứng minh trên 12 bộ sắp xếp — xem chungMinh); cấu hình \"cùng hội\" của câu không thể xảy ra. 卷一 chép cùng một câu: \"贪月同杀会机梁，因财计利作经商…\""
       ]
      },
      {
@@ -2378,7 +2406,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Dương — câu 1/6",
       "dieuKien": [
-       "không dò — câu đòi '昼生/夜生' (sinh ban ngày hay ban đêm) — sách dùng giờ sinh để chia ngày/đêm nhưng không định nghĩa ngưỡng; engine không tự chọn"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2436,7 +2464,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Âm — câu 1/6",
       "dieuKien": [
-       "không dò — câu đòi '昼生/夜生' (sinh ban ngày hay ban đêm) — sách dùng giờ sinh để chia ngày/đêm nhưng không định nghĩa ngưỡng; engine không tự chọn"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2468,7 +2496,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Âm — câu 5/6",
       "dieuKien": [
-       "không dò — phần chú đòi '夜时生' (sinh giờ đêm) — sách không định nghĩa ngưỡng ngày/đêm; engine không tự chọn"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2519,7 +2547,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 4/13",
       "dieuKien": [
-       "câu có luật điều kiện — không khớp cung nào"
+       "không dò — không dò — \"三方无吉\": theo phép an sao của engine, với MỌI can năm sinh tứ chính của cung Sửu/Mùi (nơi 日月 đồng cung) luôn có ít nhất một cát tinh phò tá — Khôi/Việt an theo can (甲戊庚 ở Sửu/Mùi, 丙丁 ở Dậu, 壬癸 ở Tỵ) hoặc sao mang hóa cát (乙: 天梁/天机, 己: 天梁, 庚: 太阳/太阴, 辛: 太阳, 癸: 太阴) — nên \"không吉\" không bao giờ đúng (chứng minh chungMinh). Luật đợt 8 dùng `cat` còn rộng hơn nữa; quét 45.000 lá đợt 9 không khớp lá nào. Đọc \"吉\" chỉ gồm sáu sao phò tá (không hóa) thì kiểm được nhưng không có nguồn"
       ]
      },
      {
@@ -2583,7 +2611,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 12/13",
       "dieuKien": [
-       "câu có luật điều kiện — không khớp cung nào"
+       "không dò — không dò — \"日月 … 贪杀会\": theo phép an sao 太阳 / 太阴 không bao giờ ở tam hợp hoặc đối cung với 贪狼 / 七杀 (chứng minh trên 12 bộ sắp xếp — xem chungMinh); sách không có chú"
       ]
      },
      {
@@ -2591,7 +2619,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 13/13",
       "dieuKien": [
-       "không dò — câu đòi '空亡' — sách không nói rõ là Tuần Không (旬空) hay Không Vong (截路空亡); engine không tự chọn"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      }
     ]
@@ -2986,7 +3014,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tham Lang — câu 11/18",
       "dieuKien": [
-       "câu có luật điều kiện — không khớp cung nào"
+       "không dò — không dò — \"贪月同杀会机梁\": theo phép an sao 贪狼 và 太阴 không bao giờ cùng cung / tam hợp / đối, 天机 / 天梁 cũng không bao giờ ở tam hợp / đối với 贪狼 (chứng minh trên 12 bộ sắp xếp — xem chungMinh); 卷一 chép cùng câu này (\"贪月同杀会机梁，因财计利作经商\")"
       ]
      },
      {
@@ -3010,7 +3038,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tham Lang — câu 14/18",
       "dieuKien": [
-       "câu có luật điều kiện — không khớp cung nào"
+       "không dò — không dò — \"贪武申宫\": 贪狼武曲 đồng cung chỉ ở Sửu/Mùi, không bao giờ ở Thân (chứng minh trên 12 bộ sắp xếp — xem chungMinh); 《紫微斗数捷览》 cũng chép \"申宫贪武为下局\" — engine không tự đổi"
       ]
      },
      {
@@ -3132,7 +3160,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Liêm Trinh — câu 10/13",
       "dieuKien": [
-       "không dò — phần chú nói \"流年太岁并小限坐宫，又值白虎加临\" — trong vòng Thái Tuế, Thái Tuế và Bạch Hổ cách nhau 8 cung nên không thể cùng đến một cung; sách không nói rõ; engine không tự đoán"
+       "không dò — phần chú nói \"流年太岁并小限坐宫，又值白虎加临\": trong vòng Thái Tuế của mọi năm, Bạch Hổ luôn cách Thái Tuế đúng 8 cung nên hai sao không bao giờ cùng đến một cung (chứng minh chungMinh trên vòng Thái Tuế của 12 năm — test kiểm lại); sách không nói rõ; engine không tự đoán"
       ]
      },
      {
@@ -3352,7 +3380,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thất Sát — câu 4/14",
       "dieuKien": [
-       "câu có luật điều kiện — không khớp cung nào"
+       "câu có luật điều kiện — khớp ở: Tài Bạch"
       ]
      },
      {
@@ -3368,7 +3396,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thất Sát — câu 6/14",
       "dieuKien": [
-       "không dò — câu đòi \"绝地\" (đất Tuyệt của NGŨ HÀNH sao) — sách không cho ngũ hành từng sao nên không tính được vòng trường sinh của sao; engine không tự suy"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3400,7 +3428,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thất Sát — câu 10/14",
       "dieuKien": [
-       "không dò — câu có chữ \"二官符\" — sách không giải thích \"二\" là gì; engine không tự đoán"
+       "câu có luật điều kiện — không khớp cung nào (luật lưu)"
       ]
      },
      {
@@ -3831,7 +3859,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Lộc Tồn — câu 3/7",
       "dieuKien": [
-       "không dò — sách ghi cách này \"见前批注\" (xem chú trước) nhưng bản in không có chú định nghĩa; \"Lộc sáng / Lộc tối\" không tự suy"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3847,7 +3875,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Lộc Tồn — câu 5/7",
       "dieuKien": [
-       "không dò — sách không nói sao nào là \"xung phá\" của Lộc; các chỗ khác trong sách dùng 冲破 với nhiều nhóm sao khác nhau (巨门羊陀 / 火忌 / 四杀 / 耗杀) — engine không tự chọn"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3897,7 +3925,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Mã — câu 3/3",
       "dieuKien": [
-       "không dò — câu đòi '空亡' — sách không nói rõ là Tuần Không (旬空) hay Không Vong (截路空亡); engine không tự chọn"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      }
     ]
@@ -4170,7 +4198,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Nạp âm — câu 1/3",
       "dieuKien": [
-       "không dò — câu đòi MỘ (khố) theo NGŨ HÀNH NẠP ÂM của năm sinh — engine chưa tính vòng 12 stage của nạp âm; sách chỉ cho ví dụ (\"水生人墓辰\")"
+       "câu có luật điều kiện — khớp ở: Thiên Di"
       ]
      },
      {
@@ -4178,7 +4206,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Nạp âm — câu 2/3",
       "dieuKien": [
-       "không dò — câu đòi đất BẠI theo ngũ hành nạp âm của năm sinh — engine chưa tính; chú của sách không rõ (\"水土长生见甲申，乃金星为水宫之主\")"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -4186,7 +4214,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Nạp âm — câu 3/3",
       "dieuKien": [
-       "không dò — câu đòi đất TUYỆT theo ngũ hành nạp âm của năm sinh và sao Kim tại cung — engine chưa tính vòng 12 stage của nạp âm"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      }
     ]
@@ -4336,7 +4364,7 @@
      "nhom": "G.toHop",
      "chuDe": "Tổ hợp sao Hữu Bật — 论诸星同垣 (卷三)",
      "dieuKien": [
-      "một trong: đủ tất cả: đúng một trong Tả Phụ / Hữu Bật ở Mệnh: không có → sai · KHÔNG: chính tinh ở Mệnh: Phá Quân ở Mệnh → đúng → sai · đúng một trong Tả Phụ / Hữu Bật ở tam phương tứ chính của Mệnh: Hữu Bật ở Quan Lộc → đúng → đúng"
+      "một trong: đủ tất cả: đúng một trong Tả Phụ / Hữu Bật ở Mệnh: không có → sai · KHÔNG (mọi điều kiện con phải sai): chính tinh ở Mệnh: Phá Quân ở Mệnh → đúng ⇒ phủ định sai → sai · đúng một trong Tả Phụ / Hữu Bật ở tam phương tứ chính của Mệnh: Hữu Bật ở Quan Lộc → đúng → đúng"
      ],
      "trangThai": "khớp",
      "ketLuan": "宫离宗庶出",
@@ -4697,7 +4725,7 @@
      "dieuKien": [
       "trong Liêm Trinh tại Phu Thê: có Liêm Trinh → đúng",
       "chi Phu Thê ở Thân: thuộc Thân, Mùi → đúng",
-      "KHÔNG: tup Kình Dương + Đà La + Hỏa Tinh + Linh Tinh + Địa Kiếp + Địa Không (ít nhất một) — tam phương tứ chính của Phu Thê: Kình Dương — không có trong tam phương tứ chính; Đà La — không có trong tam phương tứ chính; Hỏa Tinh — không có trong tam phương tứ chính; Linh Tinh — không có trong tam phương tứ chính; Địa Kiếp — không có trong tam phương tứ chính; Địa Không — không có trong tam phương tứ chính → sai"
+      "KHÔNG (mọi điều kiện con phải sai): tup Kình Dương + Đà La + Hỏa Tinh + Linh Tinh + Địa Kiếp + Địa Không (ít nhất một) — tam phương tứ chính của Phu Thê: Kình Dương — không có trong tam phương tứ chính; Đà La — không có trong tam phương tứ chính; Hỏa Tinh — không có trong tam phương tứ chính; Linh Tinh — không có trong tam phương tứ chính; Địa Kiếp — không có trong tam phương tứ chính; Địa Không — không có trong tam phương tứ chính → sai ⇒ phủ định đúng"
      ],
      "trangThai": "khớp",
      "ketLuan": "宫|富贵声扬播远名",
@@ -4746,6 +4774,19 @@
     }
    ],
    "Tài Bạch": [
+    {
+     "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_04",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Thất Sát, Phá Quân — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Thất Sát tại Tài Bạch: có Thất Sát → đúng",
+      "tup Phá Quân (ít nhất một) — tam phương tứ chính của Tài Bạch: Phá Quân — Phá Quân ở Mệnh → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "宜出外诸般手艺不能精",
+     "bienThe": [],
+     "ghiChu": "đợt 9 — 七杀 và 破军 không bao giờ cùng cung nhưng luôn ở tam hợp của nhau (chứng minh cấu trúc) → luật: 七杀 ở cung với 破军 ở tam phương tứ chính"
+    },
     {
      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_12",
      "nhom": "G.toHop",
@@ -4911,6 +4952,35 @@
      "ketLuan": "衣禄丰隆",
      "bienThe": [],
      "ghiChu": "\"夹拱\" = Tả/Hữu giáp Tài hoặc Quan, hoặc ở tam phương tứ chính củng; cũng tính cùng ở cung (chú: \"左右同财帛宫\")"
+    }
+   ],
+   "Thiên Di": [
+    {
+     "id": "ty_纳音_01",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Mộ — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "vòng nạp âm năm Canh Ngọ (Lộ Bàng Thổ — hành Thổ) tại Thiên Di: Mộ ∈ Mộ → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "纳音墓库看何宫",
+     "bienThe": [
+      {
+       "moTa": "《全書》/《捷览》: mộ ở cung Tài Bạch / Quan Lộc, hoặc cùng Lộc Tồn → rất hay (财库 · 官库 · 天库)",
+       "dung": false,
+       "ketQua": [
+        "một trong: cung đang xét Thiên Di (Thìn): không thuộc Tài Bạch, Quan Lộc → sai · trong Lộc Tồn tại Thiên Di: không có → sai → sai"
+       ]
+      },
+      {
+       "moTa": "《全書》/《捷览》: mộ ở cung Thiên Di, hoặc cùng sao Hao / sát tinh → chẳng đẹp (破库 · 空库)",
+       "dung": true,
+       "ketQua": [
+        "một trong: cung đang xét Thiên Di (Thìn): thuộc Thiên Di → đúng · vòng Bác Sĩ tại Thiên Di: Bệnh Phù (câu nêu Đại Hao, Tiểu Hao) → sai · trong Kình Dương + Đà La + Hỏa Tinh + Linh Tinh + Địa Kiếp + Địa Không tại Thiên Di: không có → sai → đúng"
+       ]
+      }
+     ],
+     "ghiChu": "đợt 9 — 纳音墓库 = MỘ của vòng 12 giai đoạn theo NGŨ HÀNH NẠP ÂM năm sinh (《張果星宗》五行長生例 \"以生年纳音所取\" — data/tu-vi/nap-am-truong-sinh.json), xem nó rơi vào cung nào. 《捷览》注: \"假如水土生人，墓库在辰，若与财帛同度，为财库。与官禄同，为官库。与禄存同，为天库。耗杀同，为空库。迁移同，为破库\"; 耗 = sao Hao vòng Bác Sĩ, 杀 = sát tinh"
     }
    ]
   },
@@ -5113,11 +5183,11 @@
    }
   },
   "demLuat": {
-   "kiem": 1460,
-   "khop": 36,
+   "kiem": 1430,
+   "khop": 38,
    "hanKiem": 72,
    "hanKhop": 9,
-   "luuKiem": 120,
+   "luuKiem": 156,
    "luuKhop": 1
   },
   "cachHan": [
@@ -5155,9 +5225,12 @@
       "nhom": "G.cach",
       "chuDe": "Đại hạn 5–14 tuổi (Mệnh, Tuất) — cách Lộc suy Mã khốn (禄衰马困): Lộc suy, Mã khốn — hạn gặp Thất Sát, Lộc [Lộc Tồn hoặc Hóa Lộc], Thiên Mã rơi vào Không Vong là như vậy",
       "dieuKien": [
-       "không dò: Dùng Không Vong (禄马空亡) — engine không tính Không Vong."
+       "tup Thất Sát (ít nhất một) — tam phương tứ chính của Mệnh: Thất Sát — Thất Sát ở Tài Bạch → đúng",
+       "Lộc Tồn + Hóa Lộc ở tam phương tứ chính của Mệnh và ở cung 空亡 (截空 hoặc 旬空 năm Canh: 截路 Ngọ/Mùi, 旬空 Tuất, Hợi): không có → sai",
+       "Thiên Mã ở tam phương tứ chính của Mệnh và ở cung 空亡 (截空 hoặc 旬空 năm Canh: 截路 Ngọ/Mùi, 旬空 Tuất, Hợi): không có → sai",
+       "thêm (engine không kiểm): “禄马空亡” engine đọc: Lộc (Lộc Tồn / Hóa Lộc) và Thiên Mã của tam phương tứ chính cung hạn nằm ở cung 截路空亡 hoặc 旬空. Đọc khác (Lộc / Mã của lá số rơi vào空亡 ở bất kỳ cung nào) engine không kiểm."
       ],
-      "trangThai": "không dò"
+      "trangThai": "không khớp"
      },
      {
       "id": "kc_tap_04",
@@ -5242,9 +5315,12 @@
       "nhom": "G.cach",
       "chuDe": "Đại hạn 15–24 tuổi (Phụ Mẫu, Hợi) — cách Lộc suy Mã khốn (禄衰马困): Lộc suy, Mã khốn — hạn gặp Thất Sát, Lộc [Lộc Tồn hoặc Hóa Lộc], Thiên Mã rơi vào Không Vong là như vậy",
       "dieuKien": [
-       "không dò: Dùng Không Vong (禄马空亡) — engine không tính Không Vong."
+       "tup Thất Sát (ít nhất một) — tam phương tứ chính của Phụ Mẫu: Thất Sát — không có trong tam phương tứ chính → sai",
+       "Lộc Tồn + Hóa Lộc ở tam phương tứ chính của Phụ Mẫu và ở cung 空亡 (截空 hoặc 旬空 năm Canh: 截路 Ngọ/Mùi, 旬空 Tuất, Hợi): không có → sai",
+       "Thiên Mã ở tam phương tứ chính của Phụ Mẫu và ở cung 空亡 (截空 hoặc 旬空 năm Canh: 截路 Ngọ/Mùi, 旬空 Tuất, Hợi): không có → sai",
+       "thêm (engine không kiểm): “禄马空亡” engine đọc: Lộc (Lộc Tồn / Hóa Lộc) và Thiên Mã của tam phương tứ chính cung hạn nằm ở cung 截路空亡 hoặc 旬空. Đọc khác (Lộc / Mã của lá số rơi vào空亡 ở bất kỳ cung nào) engine không kiểm."
       ],
-      "trangThai": "không dò"
+      "trangThai": "không khớp"
      },
      {
       "id": "kc_tap_04",
@@ -5329,9 +5405,12 @@
       "nhom": "G.cach",
       "chuDe": "Đại hạn 25–34 tuổi (Phúc Đức, Tý) — cách Lộc suy Mã khốn (禄衰马困): Lộc suy, Mã khốn — hạn gặp Thất Sát, Lộc [Lộc Tồn hoặc Hóa Lộc], Thiên Mã rơi vào Không Vong là như vậy",
       "dieuKien": [
-       "không dò: Dùng Không Vong (禄马空亡) — engine không tính Không Vong."
+       "tup Thất Sát (ít nhất một) — tam phương tứ chính của Phúc Đức: Thất Sát — Thất Sát ở Tài Bạch → đúng",
+       "Lộc Tồn + Hóa Lộc ở tam phương tứ chính của Phúc Đức và ở cung 空亡 (截空 hoặc 旬空 năm Canh: 截路 Ngọ/Mùi, 旬空 Tuất, Hợi): không có → sai",
+       "Thiên Mã ở tam phương tứ chính của Phúc Đức và ở cung 空亡 (截空 hoặc 旬空 năm Canh: 截路 Ngọ/Mùi, 旬空 Tuất, Hợi): không có → sai",
+       "thêm (engine không kiểm): “禄马空亡” engine đọc: Lộc (Lộc Tồn / Hóa Lộc) và Thiên Mã của tam phương tứ chính cung hạn nằm ở cung 截路空亡 hoặc 旬空. Đọc khác (Lộc / Mã của lá số rơi vào空亡 ở bất kỳ cung nào) engine không kiểm."
       ],
-      "trangThai": "không dò"
+      "trangThai": "không khớp"
      },
      {
       "id": "kc_tap_04",
@@ -5416,9 +5495,12 @@
       "nhom": "G.cach",
       "chuDe": "Đại hạn 35–44 tuổi (Điền Trạch, Sửu) — cách Lộc suy Mã khốn (禄衰马困): Lộc suy, Mã khốn — hạn gặp Thất Sát, Lộc [Lộc Tồn hoặc Hóa Lộc], Thiên Mã rơi vào Không Vong là như vậy",
       "dieuKien": [
-       "không dò: Dùng Không Vong (禄马空亡) — engine không tính Không Vong."
+       "tup Thất Sát (ít nhất một) — tam phương tứ chính của Điền Trạch: Thất Sát — không có trong tam phương tứ chính → sai",
+       "Lộc Tồn + Hóa Lộc ở tam phương tứ chính của Điền Trạch và ở cung 空亡 (截空 hoặc 旬空 năm Canh: 截路 Ngọ/Mùi, 旬空 Tuất, Hợi): không có → sai",
+       "Thiên Mã ở tam phương tứ chính của Điền Trạch và ở cung 空亡 (截空 hoặc 旬空 năm Canh: 截路 Ngọ/Mùi, 旬空 Tuất, Hợi): không có → sai",
+       "thêm (engine không kiểm): “禄马空亡” engine đọc: Lộc (Lộc Tồn / Hóa Lộc) và Thiên Mã của tam phương tứ chính cung hạn nằm ở cung 截路空亡 hoặc 旬空. Đọc khác (Lộc / Mã của lá số rơi vào空亡 ở bất kỳ cung nào) engine không kiểm."
       ],
-      "trangThai": "không dò"
+      "trangThai": "không khớp"
      },
      {
       "id": "kc_tap_04",
@@ -5503,9 +5585,12 @@
       "nhom": "G.cach",
       "chuDe": "Đại hạn 45–54 tuổi (Quan Lộc, Dần) — cách Lộc suy Mã khốn (禄衰马困): Lộc suy, Mã khốn — hạn gặp Thất Sát, Lộc [Lộc Tồn hoặc Hóa Lộc], Thiên Mã rơi vào Không Vong là như vậy",
       "dieuKien": [
-       "không dò: Dùng Không Vong (禄马空亡) — engine không tính Không Vong."
+       "tup Thất Sát (ít nhất một) — tam phương tứ chính của Quan Lộc: Thất Sát — Thất Sát ở Tài Bạch → đúng",
+       "Lộc Tồn + Hóa Lộc ở tam phương tứ chính của Quan Lộc và ở cung 空亡 (截空 hoặc 旬空 năm Canh: 截路 Ngọ/Mùi, 旬空 Tuất, Hợi): không có → sai",
+       "Thiên Mã ở tam phương tứ chính của Quan Lộc và ở cung 空亡 (截空 hoặc 旬空 năm Canh: 截路 Ngọ/Mùi, 旬空 Tuất, Hợi): không có → sai",
+       "thêm (engine không kiểm): “禄马空亡” engine đọc: Lộc (Lộc Tồn / Hóa Lộc) và Thiên Mã của tam phương tứ chính cung hạn nằm ở cung 截路空亡 hoặc 旬空. Đọc khác (Lộc / Mã của lá số rơi vào空亡 ở bất kỳ cung nào) engine không kiểm."
       ],
-      "trangThai": "không dò"
+      "trangThai": "không khớp"
      },
      {
       "id": "kc_tap_04",
@@ -5590,9 +5675,12 @@
       "nhom": "G.cach",
       "chuDe": "Đại hạn 55–64 tuổi (Nô Bộc, Mão) — cách Lộc suy Mã khốn (禄衰马困): Lộc suy, Mã khốn — hạn gặp Thất Sát, Lộc [Lộc Tồn hoặc Hóa Lộc], Thiên Mã rơi vào Không Vong là như vậy",
       "dieuKien": [
-       "không dò: Dùng Không Vong (禄马空亡) — engine không tính Không Vong."
+       "tup Thất Sát (ít nhất một) — tam phương tứ chính của Nô Bộc: Thất Sát — không có trong tam phương tứ chính → sai",
+       "Lộc Tồn + Hóa Lộc ở tam phương tứ chính của Nô Bộc và ở cung 空亡 (截空 hoặc 旬空 năm Canh: 截路 Ngọ/Mùi, 旬空 Tuất, Hợi): không có → sai",
+       "Thiên Mã ở tam phương tứ chính của Nô Bộc và ở cung 空亡 (截空 hoặc 旬空 năm Canh: 截路 Ngọ/Mùi, 旬空 Tuất, Hợi): không có → sai",
+       "thêm (engine không kiểm): “禄马空亡” engine đọc: Lộc (Lộc Tồn / Hóa Lộc) và Thiên Mã của tam phương tứ chính cung hạn nằm ở cung 截路空亡 hoặc 旬空. Đọc khác (Lộc / Mã của lá số rơi vào空亡 ở bất kỳ cung nào) engine không kiểm."
       ],
-      "trangThai": "không dò"
+      "trangThai": "không khớp"
      },
      {
       "id": "kc_tap_04",
@@ -5677,9 +5765,12 @@
       "nhom": "G.cach",
       "chuDe": "Đại hạn 65–74 tuổi (Thiên Di, Thìn) — cách Lộc suy Mã khốn (禄衰马困): Lộc suy, Mã khốn — hạn gặp Thất Sát, Lộc [Lộc Tồn hoặc Hóa Lộc], Thiên Mã rơi vào Không Vong là như vậy",
       "dieuKien": [
-       "không dò: Dùng Không Vong (禄马空亡) — engine không tính Không Vong."
+       "tup Thất Sát (ít nhất một) — tam phương tứ chính của Thiên Di: Thất Sát — không có trong tam phương tứ chính → sai",
+       "Lộc Tồn + Hóa Lộc ở tam phương tứ chính của Thiên Di và ở cung 空亡 (截空 hoặc 旬空 năm Canh: 截路 Ngọ/Mùi, 旬空 Tuất, Hợi): không có → sai",
+       "Thiên Mã ở tam phương tứ chính của Thiên Di và ở cung 空亡 (截空 hoặc 旬空 năm Canh: 截路 Ngọ/Mùi, 旬空 Tuất, Hợi): không có → sai",
+       "thêm (engine không kiểm): “禄马空亡” engine đọc: Lộc (Lộc Tồn / Hóa Lộc) và Thiên Mã của tam phương tứ chính cung hạn nằm ở cung 截路空亡 hoặc 旬空. Đọc khác (Lộc / Mã của lá số rơi vào空亡 ở bất kỳ cung nào) engine không kiểm."
       ],
-      "trangThai": "không dò"
+      "trangThai": "không khớp"
      },
      {
       "id": "kc_tap_04",
@@ -5764,9 +5855,12 @@
       "nhom": "G.cach",
       "chuDe": "Đại hạn 75–84 tuổi (Tật Ách, Tỵ) — cách Lộc suy Mã khốn (禄衰马困): Lộc suy, Mã khốn — hạn gặp Thất Sát, Lộc [Lộc Tồn hoặc Hóa Lộc], Thiên Mã rơi vào Không Vong là như vậy",
       "dieuKien": [
-       "không dò: Dùng Không Vong (禄马空亡) — engine không tính Không Vong."
+       "tup Thất Sát (ít nhất một) — tam phương tứ chính của Tật Ách: Thất Sát — không có trong tam phương tứ chính → sai",
+       "Lộc Tồn + Hóa Lộc ở tam phương tứ chính của Tật Ách và ở cung 空亡 (截空 hoặc 旬空 năm Canh: 截路 Ngọ/Mùi, 旬空 Tuất, Hợi): không có → sai",
+       "Thiên Mã ở tam phương tứ chính của Tật Ách và ở cung 空亡 (截空 hoặc 旬空 năm Canh: 截路 Ngọ/Mùi, 旬空 Tuất, Hợi): không có → sai",
+       "thêm (engine không kiểm): “禄马空亡” engine đọc: Lộc (Lộc Tồn / Hóa Lộc) và Thiên Mã của tam phương tứ chính cung hạn nằm ở cung 截路空亡 hoặc 旬空. Đọc khác (Lộc / Mã của lá số rơi vào空亡 ở bất kỳ cung nào) engine không kiểm."
       ],
-      "trangThai": "không dò"
+      "trangThai": "không khớp"
      },
      {
       "id": "kc_tap_04",
@@ -5851,9 +5945,12 @@
       "nhom": "G.cach",
       "chuDe": "Đại hạn 85–94 tuổi (Tài Bạch, Ngọ) — cách Lộc suy Mã khốn (禄衰马困): Lộc suy, Mã khốn — hạn gặp Thất Sát, Lộc [Lộc Tồn hoặc Hóa Lộc], Thiên Mã rơi vào Không Vong là như vậy",
       "dieuKien": [
-       "không dò: Dùng Không Vong (禄马空亡) — engine không tính Không Vong."
+       "tup Thất Sát (ít nhất một) — tam phương tứ chính của Tài Bạch: Thất Sát — Thất Sát ở Tài Bạch → đúng",
+       "Lộc Tồn + Hóa Lộc ở tam phương tứ chính của Tài Bạch và ở cung 空亡 (截空 hoặc 旬空 năm Canh: 截路 Ngọ/Mùi, 旬空 Tuất, Hợi): không có → sai",
+       "Thiên Mã ở tam phương tứ chính của Tài Bạch và ở cung 空亡 (截空 hoặc 旬空 năm Canh: 截路 Ngọ/Mùi, 旬空 Tuất, Hợi): không có → sai",
+       "thêm (engine không kiểm): “禄马空亡” engine đọc: Lộc (Lộc Tồn / Hóa Lộc) và Thiên Mã của tam phương tứ chính cung hạn nằm ở cung 截路空亡 hoặc 旬空. Đọc khác (Lộc / Mã của lá số rơi vào空亡 ở bất kỳ cung nào) engine không kiểm."
       ],
-      "trangThai": "không dò"
+      "trangThai": "không khớp"
      },
      {
       "id": "kc_tap_04",
@@ -5938,9 +6035,12 @@
       "nhom": "G.cach",
       "chuDe": "Đại hạn 95–104 tuổi (Tử Tức, Mùi) — cách Lộc suy Mã khốn (禄衰马困): Lộc suy, Mã khốn — hạn gặp Thất Sát, Lộc [Lộc Tồn hoặc Hóa Lộc], Thiên Mã rơi vào Không Vong là như vậy",
       "dieuKien": [
-       "không dò: Dùng Không Vong (禄马空亡) — engine không tính Không Vong."
+       "tup Thất Sát (ít nhất một) — tam phương tứ chính của Tử Tức: Thất Sát — không có trong tam phương tứ chính → sai",
+       "Lộc Tồn + Hóa Lộc ở tam phương tứ chính của Tử Tức và ở cung 空亡 (截空 hoặc 旬空 năm Canh: 截路 Ngọ/Mùi, 旬空 Tuất, Hợi): không có → sai",
+       "Thiên Mã ở tam phương tứ chính của Tử Tức và ở cung 空亡 (截空 hoặc 旬空 năm Canh: 截路 Ngọ/Mùi, 旬空 Tuất, Hợi): không có → sai",
+       "thêm (engine không kiểm): “禄马空亡” engine đọc: Lộc (Lộc Tồn / Hóa Lộc) và Thiên Mã của tam phương tứ chính cung hạn nằm ở cung 截路空亡 hoặc 旬空. Đọc khác (Lộc / Mã của lá số rơi vào空亡 ở bất kỳ cung nào) engine không kiểm."
       ],
-      "trangThai": "không dò"
+      "trangThai": "không khớp"
      },
      {
       "id": "kc_tap_04",
@@ -6025,9 +6125,12 @@
       "nhom": "G.cach",
       "chuDe": "Đại hạn 105–114 tuổi (Phu Thê, Thân) — cách Lộc suy Mã khốn (禄衰马困): Lộc suy, Mã khốn — hạn gặp Thất Sát, Lộc [Lộc Tồn hoặc Hóa Lộc], Thiên Mã rơi vào Không Vong là như vậy",
       "dieuKien": [
-       "không dò: Dùng Không Vong (禄马空亡) — engine không tính Không Vong."
+       "tup Thất Sát (ít nhất một) — tam phương tứ chính của Phu Thê: Thất Sát — không có trong tam phương tứ chính → sai",
+       "Lộc Tồn + Hóa Lộc ở tam phương tứ chính của Phu Thê và ở cung 空亡 (截空 hoặc 旬空 năm Canh: 截路 Ngọ/Mùi, 旬空 Tuất, Hợi): không có → sai",
+       "Thiên Mã ở tam phương tứ chính của Phu Thê và ở cung 空亡 (截空 hoặc 旬空 năm Canh: 截路 Ngọ/Mùi, 旬空 Tuất, Hợi): không có → sai",
+       "thêm (engine không kiểm): “禄马空亡” engine đọc: Lộc (Lộc Tồn / Hóa Lộc) và Thiên Mã của tam phương tứ chính cung hạn nằm ở cung 截路空亡 hoặc 旬空. Đọc khác (Lộc / Mã của lá số rơi vào空亡 ở bất kỳ cung nào) engine không kiểm."
       ],
-      "trangThai": "không dò"
+      "trangThai": "không khớp"
      },
      {
       "id": "kc_tap_04",
@@ -6112,9 +6215,12 @@
       "nhom": "G.cach",
       "chuDe": "Đại hạn 115–124 tuổi (Huynh Đệ, Dậu) — cách Lộc suy Mã khốn (禄衰马困): Lộc suy, Mã khốn — hạn gặp Thất Sát, Lộc [Lộc Tồn hoặc Hóa Lộc], Thiên Mã rơi vào Không Vong là như vậy",
       "dieuKien": [
-       "không dò: Dùng Không Vong (禄马空亡) — engine không tính Không Vong."
+       "tup Thất Sát (ít nhất một) — tam phương tứ chính của Huynh Đệ: Thất Sát — không có trong tam phương tứ chính → sai",
+       "Lộc Tồn + Hóa Lộc ở tam phương tứ chính của Huynh Đệ và ở cung 空亡 (截空 hoặc 旬空 năm Canh: 截路 Ngọ/Mùi, 旬空 Tuất, Hợi): không có → sai",
+       "Thiên Mã ở tam phương tứ chính của Huynh Đệ và ở cung 空亡 (截空 hoặc 旬空 năm Canh: 截路 Ngọ/Mùi, 旬空 Tuất, Hợi): không có → sai",
+       "thêm (engine không kiểm): “禄马空亡” engine đọc: Lộc (Lộc Tồn / Hóa Lộc) và Thiên Mã của tam phương tứ chính cung hạn nằm ở cung 截路空亡 hoặc 旬空. Đọc khác (Lộc / Mã của lá số rơi vào空亡 ở bất kỳ cung nào) engine không kiểm."
       ],
-      "trangThai": "không dò"
+      "trangThai": "không khớp"
      },
      {
       "id": "kc_tap_04",

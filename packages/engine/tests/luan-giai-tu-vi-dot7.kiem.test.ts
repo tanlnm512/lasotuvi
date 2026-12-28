@@ -144,14 +144,14 @@ describe('Đợt 7 — tính chất độc lập với oracle', () => {
     expect(Object.keys(kq.nam)).toEqual(['1983', '1984', '2029']);
   });
 
-  it('cách cục: 55 đoạn = 31 cách dò + 7 bài thơ + 17 cách không dò (8 cách 定杂局 chuyển sang cachHan — xem ở từng đại hạn); lá mẫu không khớp cách nào; nữ 1985 khớp Tả Hữu triều viên + Tham Lang ngộ Hỏa', () => {
+  it('cách cục: 55 đoạn = 45 cách dò + 7 bài thơ + 3 cách không dò (8 cách 定杂局 chuyển sang cachHan — xem ở từng đại hạn); nam 1990 Ngọ khớp Phủ Tướng triều viên; nữ 1985 khớp Tả Hữu triều viên + Tham Lang ngộ Hỏa + Tài dữ Tù cừu + Văn tinh ám củng', () => {
     const kq = buildLuanDot7(buildLaSoTuVi(mau.input), []);
     expect(kq.cachCuc.length).toBe(55);
     const dem = { 'khớp': 0, 'không khớp': 0, 'không dò': 0 };
     for (const d of kq.cachCuc) if (d.trangThai) dem[d.trangThai]++;
-    expect(dem).toEqual({ 'khớp': 0, 'không khớp': 38, 'không dò': 17 });
+    expect(dem).toEqual({ 'khớp': 1, 'không khớp': 51, 'không dò': 3 });
     const kn = buildLuanDot7(buildLaSoTuVi(mauNu.input), []);
-    expect(kn.cachCuc.filter((d) => d.trangThai === 'khớp').map((d) => d.id).sort()).toEqual(['cg_03', 'cg_03_t', 'cg_07', 'cg_07_t']);
+    expect(kn.cachCuc.filter((d) => d.trangThai === 'khớp').map((d) => d.id).sort()).toEqual(['cg_03', 'cg_03_t', 'cg_07', 'cg_07_t', 'kc_ban_05', 'kc_quy_21']);
     // mỗi cách không dò đều ghi lý do
     for (const d of kq.cachCuc.filter((x) => x.trangThai === 'không dò')) expect(d.dieuKien?.[0]).toMatch(/^không dò: .+/);
   });
@@ -306,7 +306,7 @@ const coId = (ds: Array<{ id: string }> | undefined, id: string): boolean => (ds
 const CAU_DOT8 = Object.entries(D8.doan).filter(([, d]) => d.nhom === 'G.toHop' && d.phanTich?.loai === 'cau');
 
 describe('Đợt 8 — bảng luật điều kiện 论诸星同垣: tính chất độc lập', () => {
-  it('263 câu của 论诸星同垣 = 21 câu đơn giản (đợt 7) + 225 câu có luật điều kiện + 17 câu không dò (mỗi câu có lý do) — không câu nào bỏ trống; 6 luật hạn, 7 luật lưu', () => {
+  it('263 câu của 论诸星同垣 = 21 câu đơn giản (đợt 7) + 228 câu có luật điều kiện + 14 câu không dò (mỗi câu có lý do) — không câu nào bỏ trống; 6 luật hạn, 8 luật lưu', () => {
     expect(CAU_DOT8).toHaveLength(263);
     const dem = { donGian: 0, luat: 0, khongDo: 0 };
     for (const [id, d] of CAU_DOT8) {
@@ -324,11 +324,13 @@ describe('Đợt 8 — bảng luật điều kiện 论诸星同垣: tính chấ
         expect(L?.cung.length, id).toBeGreaterThan(0);
       }
     }
-    expect(dem).toEqual({ donGian: 21, luat: 225, khongDo: 17 });
-    // 6 luật hạn + 7 luật lưu có điều kiện; thêm 2 câu lưu không dò (có lý do) mang nhãn lưu
+    // đợt 9: 33 câu không bao giờ khớp lá nào được soát — 25 câu có luật lại, 8 câu chuyển sang không dò kèm bằng chứng cấu trúc (xem luan-giai-tu-vi-dot9-cau-truc.test.ts);
+    // sau đó 12 câu không dò nữa có định nghĩa CÓ NGUỒN (昼生/夜生 · 空亡 · 纳音墓库/败地/绝地 · 明禄暗禄 · 禄逢冲破 · 二官符) → 228 câu có luật, 14 câu không dò
+    expect(dem).toEqual({ donGian: 21, luat: 228, khongDo: 14 });
+    // 6 luật hạn + 8 luật lưu có điều kiện; thêm 1 câu lưu không dò (có lý do) mang nhãn lưu
     expect(CAU_DOT8.filter(([, d]) => d.phanTich?.luat?.nguCanh === 'han' && !d.phanTich?.luat?.nd)).toHaveLength(6);
-    expect(CAU_DOT8.filter(([, d]) => d.phanTich?.luat?.nguCanh === 'luu' && !d.phanTich?.luat?.nd)).toHaveLength(7);
-    expect(CAU_DOT8.filter(([, d]) => d.phanTich?.luat?.nguCanh === 'luu' && d.phanTich?.luat?.nd)).toHaveLength(2);
+    expect(CAU_DOT8.filter(([, d]) => d.phanTich?.luat?.nguCanh === 'luu' && !d.phanTich?.luat?.nd)).toHaveLength(8);
+    expect(CAU_DOT8.filter(([, d]) => d.phanTich?.luat?.nguCanh === 'luu' && d.phanTich?.luat?.nd)).toHaveLength(1);
   });
 
   it('danh mục loại sao (theo chú 卷三): 15 cát tinh; tứ sát = Kình, Đà, Hỏa, Linh; sát tinh = tứ sát + Kiếp, Không; hung tinh = sát tinh + Hóa Kỵ; hóa cát = Lộc, Quyền, Khoa; hoa kỳ = Hóa Kỵ', () => {
@@ -391,7 +393,7 @@ describe('Đợt 8 — bảng luật điều kiện 论诸星同垣: tính chấ
     expect(tong).toBeGreaterThan(0);
   });
 
-  it('cách Y cẩm hoàn hương (衣锦还乡 — "四十后行墓运"): đại hạn kết thúc sau 40 tuổi VÀ vòng Trường Sinh của cung hạn là Mộ; 6 cách còn lại luôn "không dò" kèm lý do (sách không cho tiêu chuẩn kiểm được)', () => {
+  it('cách Y cẩm hoàn hương (衣锦还乡 — "四十后行墓运"): đại hạn kết thúc sau 40 tuổi VÀ vòng Trường Sinh của cung hạn là Mộ; 5 cách còn lại luôn "không dò" kèm lý do (sách không cho tiêu chuẩn kiểm được)', () => {
     let tong = 0;
     for (const m of BO_MAU) {
       const lsv = buildLaSoTuVi(m.input);
@@ -404,7 +406,9 @@ describe('Đợt 8 — bảng luật điều kiện 论诸星同垣: tính chấ
         expect(ds[3].trangThai === 'khớp', `${m.ten} ${dh.tenCung}`).toBe(dung);
         expect(['khớp', 'không khớp']).toContain(ds[3].trangThai);
         if (dung) tong += 1;
-        for (const d of [ds[1], ds[2], ds[4], ds[5], ds[6], ds[7]]) {
+        // đợt 9: kc_tap_03 禄衰马困 (ds[2]) nay dò được (Thất Sát + Lộc / Thiên Mã ở tam phương tứ chính của hạn nằm ở cung 空亡)
+        expect(['khớp', 'không khớp']).toContain(ds[2].trangThai);
+        for (const d of [ds[1], ds[4], ds[5], ds[6], ds[7]]) {
           expect(d.trangThai, d.id).toBe('không dò');
           expect(d.dieuKien?.[0] ?? '', d.id).toMatch(/^không dò: .{20,}/);
         }

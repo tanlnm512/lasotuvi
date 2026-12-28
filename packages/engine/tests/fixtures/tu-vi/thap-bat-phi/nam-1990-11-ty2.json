@@ -1,0 +1,239 @@
+{
+ "ten": "nam-1990-11-ty2",
+ "input": {
+  "calendar": "duong",
+  "date": {
+   "year": 1990,
+   "month": 11,
+   "day": 5
+  },
+  "hour": 9,
+  "minute": 30,
+  "gender": "nam",
+  "tz": 7
+ },
+ "namCanChi": "Canh Ngọ",
+ "ngayAm": "19/9/1990",
+ "ketQua": {
+  "namCanChi": "Canh Ngọ",
+  "thang": 9,
+  "ngay": 19,
+  "nhuan": false,
+  "chiGio": "Tỵ",
+  "canNam": "Canh",
+  "chiNam": "Ngọ",
+  "canNhieu": "am",
+  "gioiTinh": "nam",
+  "sao": {
+   "Bát Tọa": "Ngọ",
+   "Hồng Loan": "Mùi",
+   "Long Trì": "Dậu",
+   "Mao Đầu": "Dần",
+   "Phượng Các": "Tỵ",
+   "Tam Thai": "Tý",
+   "Thiên Diêu": "Dậu",
+   "Thiên Dị": "Mão",
+   "Thiên Hình": "Tỵ",
+   "Thiên Hư": "Tý",
+   "Thiên Không": "Thân",
+   "Thiên Khố": "Ngọ",
+   "Thiên Khốc": "Mùi",
+   "Thiên Lộc": "Dần",
+   "Thiên Nhẫn": "Sửu",
+   "Thiên Phúc": "Mão",
+   "Thiên Quán": "Tỵ",
+   "Thiên Quý": "Hợi",
+   "Thiên Thọ": "Dậu",
+   "Thiên Trượng": "Thìn",
+   "Thiên Ấn": "Tuất",
+   "Tử Vi": "Sửu",
+   "Văn Xương": "Thìn"
+  },
+  "menh": "Dần",
+  "than": "Dậu",
+  "cung": [
+   {
+    "thuTu": 1,
+    "ten": "Mệnh",
+    "tenHan": "命宮",
+    "chi": "Dần",
+    "sao": [
+     "Mao Đầu",
+     "Thiên Lộc"
+    ]
+   },
+   {
+    "thuTu": 2,
+    "ten": "Tài Bạch",
+    "tenHan": "財帛宮",
+    "chi": "Sửu",
+    "sao": [
+     "Thiên Nhẫn",
+     "Tử Vi"
+    ]
+   },
+   {
+    "thuTu": 3,
+    "ten": "Huynh Đệ",
+    "tenHan": "兄弟宮",
+    "chi": "Tý",
+    "sao": [
+     "Tam Thai",
+     "Thiên Hư"
+    ]
+   },
+   {
+    "thuTu": 4,
+    "ten": "Điền Trạch",
+    "tenHan": "田宅宮",
+    "chi": "Hợi",
+    "sao": [
+     "Thiên Quý"
+    ]
+   },
+   {
+    "thuTu": 5,
+    "ten": "Tử Tức",
+    "tenHan": "男女宮",
+    "chi": "Tuất",
+    "sao": [
+     "Thiên Ấn"
+    ]
+   },
+   {
+    "thuTu": 6,
+    "ten": "Nô Bộc",
+    "tenHan": "奴僕宮",
+    "chi": "Dậu",
+    "sao": [
+     "Long Trì",
+     "Thiên Diêu",
+     "Thiên Thọ"
+    ]
+   },
+   {
+    "thuTu": 7,
+    "ten": "Phu Thê",
+    "tenHan": "妻妾宮",
+    "chi": "Thân",
+    "sao": [
+     "Thiên Không"
+    ]
+   },
+   {
+    "thuTu": 8,
+    "ten": "Tật Ách",
+    "tenHan": "疾厄宮",
+    "chi": "Mùi",
+    "sao": [
+     "Hồng Loan",
+     "Thiên Khốc"
+    ]
+   },
+   {
+    "thuTu": 9,
+    "ten": "Thiên Di",
+    "tenHan": "遷移宮",
+    "chi": "Ngọ",
+    "sao": [
+     "Bát Tọa",
+     "Thiên Khố"
+    ]
+   },
+   {
+    "thuTu": 10,
+    "ten": "Quan Lộc",
+    "tenHan": "官祿宮",
+    "chi": "Tỵ",
+    "sao": [
+     "Phượng Các",
+     "Thiên Hình",
+     "Thiên Quán"
+    ]
+   },
+   {
+    "thuTu": 11,
+    "ten": "Phúc Đức",
+    "tenHan": "福德宮",
+    "chi": "Thìn",
+    "sao": [
+     "Thiên Trượng",
+     "Văn Xương"
+    ]
+   },
+   {
+    "thuTu": 12,
+    "ten": "Tướng Mạo",
+    "tenHan": "相貌宮",
+    "chi": "Mão",
+    "sao": [
+     "Thiên Dị",
+     "Thiên Phúc"
+    ]
+   }
+  ],
+  "daiHan": {
+   "nhom": "陰男陽女",
+   "moiCung": "10 năm",
+   "tuoiKhoiHan": null,
+   "thuTu": [
+    "Phu Thê",
+    "Nô Bộc",
+    "Tử Tức",
+    "Điền Trạch",
+    "Huynh Đệ",
+    "Tài Bạch",
+    "Mệnh",
+    "Tướng Mạo",
+    "Phúc Đức",
+    "Quan Lộc",
+    "Thiên Di",
+    "Tật Ách"
+   ]
+  },
+  "tieuVan": {
+   "nhom": "陰男陽女",
+   "moiCung": "1 năm",
+   "thuTu": [
+    "Mệnh",
+    "Tài Bạch",
+    "Huynh Đệ",
+    "Điền Trạch",
+    "Tử Tức",
+    "Nô Bộc",
+    "Phu Thê",
+    "Tật Ách",
+    "Thiên Di",
+    "Quan Lộc",
+    "Phúc Đức",
+    "Tướng Mạo"
+   ]
+  },
+  "moTa": [
+   "nhóm 12 (紫微→天祿): 從未上起子 順數至 chi năm Ngọ → Tử Vi ở Sửu; 11 sao 逆布 theo thứ tự Thiên Hư · Thiên Quý · Thiên Ấn…",
+   "nhóm 4 (天杖→天刃): 從子上起正月 逆數至 tháng 9 → Thiên Trượng ở Thìn; 逆布 Thiên Dị · Mao Đầu · Thiên Nhẫn",
+   "Thiên Hình: 從酉起正月 順數 → Tỵ; Thiên Diêu: 從丑起正月 順數 → Dậu",
+   "Thiên Khốc: hợp với chi năm Ngọ → Mùi",
+   "Mệnh: 從杖 (Thìn) 起 giờ Tỵ 順數 đến 卯 → Dần",
+   "Thân: 從杖 (Thìn) 逆數 7 cung (18.0 ngày ÷ 2,5) → Dậu",
+   "12 cung: Mệnh(Dần), Tài Bạch(Sửu), Huynh Đệ(Tý), Điền Trạch(Hợi), Tử Tức(Tuất), Nô Bộc(Dậu), Phu Thê(Thân), Tật Ách(Mùi), Thiên Di(Ngọ), Quan Lộc(Tỵ), Phúc Đức(Thìn), Tướng Mạo(Mão)",
+   "đại hạn 陰男陽女: 從申宮逆數 10 năm/cung → Phu Thê → Nô Bộc → Tử Tức → Điền Trạch…; tiểu vận: 從命宮順數 → Mệnh → Tài Bạch → Huynh Đệ → Điền Trạch…",
+   "Tam Thai(Tý) · Bát Tọa(Ngọ) · Long Trì(Dậu) · Phượng Các(Tỵ)"
+  ],
+  "khoQuyet": "Bảng sao + an sao theo chính văn 例 của sách: (1) nhóm 12 紫微…天祿 — 從未上起子 順數至 chi NĂM SINH an 紫微, 逆布 11 sao còn lại theo thứ tự 虛貴印壽空鸞庫貫文福祿 (歌 dòng 237/DT 221); (2) 天杖異毛刃 — 從子上起正月 逆數至 THÁNG SINH an 天杖, 逆布 異毛刃; (3) 天刑 — 從酉起正月 順數至 tháng sinh; 天姚 — 從丑起正月 順數至 tháng sinh (歌 \"刑酉姚丑皆順行\"); (4) 天哭 — tại chi LỤC HỢP với chi năm sinh (子年生 → 丑); (5) Mệnh — 從杖星宮起 GIỜ SINH 順數 đến giờ 卯 → Mệnh (example sách: 杖 ở 子, sinh giờ 申 → Mệnh ở 未); (6) Thân — 從杖上逆數 MỖI CUNG 2,5 NGÀY đến ngày sinh, KHÔNG phân nam/nữ (ngày 3,8,13,18,23,28 là NGÀY QUA CUNG: giờ 午 chưa qua, từ giờ 未 qua cung); (7) 大限 — 陽男陰女 從命宮順數 10 năm/cung, 陰男陽女 從申宮逆數 (không ghi tuổi khởi hạn); (8) 小運 — 陽男陰女 從申宮逆數 1 năm/cung, 陰男陽女 從命宮順數; (9) phân loại 陰陽 của 10 can THEO SÁCH: 甲丙戊庚壬 屬陰, 乙丁己辛癸 屬陽 (NGƯỢC với cách chia quen thuộc — xem bienThe).",
+  "bienThe": [
+   "十干所屬陰陽 của sách: 「甲丙戊庚王屬陰，乙丁己辛癸屬陽」 (ĐT 263 = IN 279) — NGƯỢC với cách chia quen thuộc 甲丙戊庚壬 = dương của Tử Bình/Tử Vi. Engine dùng phân loại CỦA SÁCH cho đại hạn/tiểu vận của lá số này (chữ 王 là lỗi khắc của 壬 ở cả hai bản).",
+   "Câu 安身例 hai bản đều có đủ quy tắc sáu ngày qua cung: \"如遇初三、十三、二十三、初八、十八、二十八，此六日午時，不過宮未時過宮\" (DT 251 = IN 267) — engine cài đúng quy tắc này.",
+   "歌 \"兩日之半行一宮\" + 例 \"一宮兩日半\": mỗi cung 2,5 ngày; ngày nào là NGÀY QUA CUNG thì sách nêu tường minh 6 ngày 3/8/13/18/23/28 (giờ 午 chưa qua, từ giờ 未 qua cung) → engine: t = (ngày âm − 1) + 0,5 nếu giờ sinh từ 未 trở đi (未…子); Thân ở chi (chi 天杖) − floor(t / 2,5).",
+   "Bản Đạo Tạng ghi 天貫 (IN 956 ghi sao này là 貫索) — engine đặt tên Thiên Quán, kèm tên 貫索.",
+   "Bảng tóm tắt 廟旺 của 天虛 (IN 1295 \"喜五午未酉亥\") chữ 五 không đọc ra hành/chí nào khớp câu sau \"辰宮丑午，玉堂為宜\" và thơ IN 830 \"天虛丑午位宜來\" → engine lấy 丑午 (hai chỗ sau khớp nhau); dòng 1295 chép nguyên văn để đối chiếu.",
+   "天刑: bảng đầu mục IN 1214 ghi \"寅午酉戌\", bảng tóm tắt IN 1331 \"喜寅酉戌\" và IN 1333 \"天刑寅酉，戌上無迎\" — engine ghi đủ từng danh sách theo dòng, không hợp nhất.",
+   "天杖: bảng đầu mục IN 1076 \"未亥子申\", bảng tóm tắt IN 1315 \"喜子申亥\" + 1317 \"杖在子申，亥未廟旺\" — engine ghi đủ.",
+   "天庫/貫索 chung một câu tóm tắt (IN 1305 \"庫貴卯巳午未，庫喜亥位\") — engine chép nguyên cho cả hai sao.",
+   "Cung thứ 12 của sách là 相貌宮 (Tướng Mạo) — hệ hiện đại đặt tại cung này là 父母 (Phụ Mẫu); engine giữ đúng tên sách.",
+   "起紫微例 chép \"安紫逆數，一宮安一星假\" — chữ 假 của bản in (IN 245 cùng chữ) là lỗi khắc của 宮; thí dụ kèm câu (\"如人命寅年生，從未一起子，順數至酉，起紫逆布虛，貴、印倣此\") chỉ có trong bản in, bản Đạo Tạng đứt sau \"如人命寅年生\".",
+   "起小運例 chép \"陰男陽女，從命宮身，數\" (ĐT 259 = IN 275) — chữ 身 thừa giữa câu, đọc là \"從命宮起數\"; engine đọc theo nghĩa này.",
+   "Mục 九凶星入廟例 tiêu đề 九 nhưng chỉ liệt kê 8 sao (刑異刃杖虛哭毛姚); không có sao thứ chín để bổ — engine ghi đúng 8."
+  ]
+ }
+}

@@ -60,6 +60,7 @@ export {
   type SaoVongLuuNien,
   type Vong,
 } from '../tu-vi';
+export { buildLaSoPhiTinh, type LaSoPhiTinh, type CungPhiTinh } from '../tu-vi/phi-tinh'; // đợt 9b — lá số 十八飛星 (Thập Bát Phi Tinh)
 export {
   dauQuanCuaNam,
   anLuuTinhViet,

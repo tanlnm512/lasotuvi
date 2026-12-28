@@ -838,7 +838,10 @@ F_TV7_CT = os.path.join(TK, 'tu-vi-luan-co-thu-dot7.json')
 F_TV7_DL = os.path.join(DATA, 'tu-vi', 'luan-giai-dot7.json')
 F_TV7_TEN = os.path.join(TK, 'tu-vi-luan-ten-viet-dot7.json')
 TEN_CUNG_TV = ['Mệnh', 'Phụ Mẫu', 'Phúc Đức', 'Điền Trạch', 'Quan Lộc', 'Nô Bộc', 'Thiên Di', 'Tật Ách', 'Tài Bạch', 'Tử Tức', 'Phu Thê', 'Huynh Đệ']
-LOAI_DK = {'trong', 'donThu', 'giap', 'tup', 'doi', 'chi', 'doSang', 'laThan'}
+LOAI_DK = {'trong', 'donThu', 'giap', 'tup', 'doi', 'chi', 'doSang', 'laThan'}   # loại điều kiện cách cục từ đợt 7
+LOAI_DK_CACH = LOAI_DK | {'motNhom', 'loaiSao', 'khong', 'tatCa', 'batKy', 'can', 'chiNamSinh', 'chiGioSinh', 'khongVong', 'ngayDem', 'vongNapAm', 'lucHop', 'laCung',
+                         'saoSinhNapAm', 'saoGiaiDoan', 'saoChiVi', 'gioiTinh', 'chiVi', 'vong', 'taiCung', 'taiLoai'}   # đợt 9: cách dùng đúng bộ predicate của bảng luật (trừ luật lưu)
+LUU_CANH_K2 = {'luuVong', 'luuDieu', 'luuHoa', 'laLuuCung', 'hanTaiGoc', 'tieuHanTaiGoc'}
 HAN = re.compile(r'[\u4e00-\u9fff]')
 _HA_VE = re.compile(r'[，。；！？\n]')
 _VT_VE = re.compile(r'[,\.!?;\n]')
@@ -932,7 +935,7 @@ if os.path.isfile(F_TV7_DL):
         thua = set(re.findall(r'\{([a-zA-Z0-9]+)\}', chu)) - {'sao', 'chi', 'cung', 'muc', 'nam', 'canChi', 'tuoi', 'khoi', 'tenViet', 'ten', 'dinhNghiaViet', 'gioi', 'tuoiBatDau', 'tuoiKetThuc'}
         if thua:
             loi.append((NHOM_K2, f'mauChuDe {mau}', f'tham số lạ {sorted(thua)}'))
-    # bảng cách cục: mỗi cách có tenViet; điều kiện chỉ dùng loại engine biết; tên cung hợp lệ; 31 dò được / 25 không dò
+    # bảng cách cục: mỗi cách có tenViet; điều kiện chỉ dùng loại engine biết (đệ quy cả tatCa/batKy/khong và biến thể); tên cung hợp lệ — đợt 9: 47 dò được / 1 không dò
     dem(NHOM_K2, ('cách cục', 'dò được'), n=sum(1 for r in dl7.get('cachRule', {}).values() if r.get('dk')))
     dem(NHOM_K2, ('cách cục', 'không dò'), n=sum(1 for r in dl7.get('cachRule', {}).values() if r.get('khongDo')))
     for id_, r in dl7.get('cachRule', {}).items():
@@ -943,9 +946,18 @@ if os.path.isfile(F_TV7_DL):
         if r.get('dk'):
             if not str(r.get('tenViet', '')).strip():
                 loi.append((NHOM_K2, f'cachRule {id_}', 'thiếu tenViet'))
-            for d_ in r['dk']:
-                if d_.get('k') not in LOAI_DK:
+            def _kiem_dk_cach(d_, trong_bt=False):
+                if d_.get('k') not in LOAI_DK_CACH:
                     loi.append((NHOM_K2, f'cachRule {id_}', f'loại điều kiện lạ {d_.get("k")}'))
+                if d_.get('k') in LUU_CANH_K2:
+                    loi.append((NHOM_K2, f'cachRule {id_}', f'cách cục của lá số không dùng điều kiện lưu niên {d_.get("k")}'))
+                for x_ in d_.get('ds', []):
+                    _kiem_dk_cach(x_, trong_bt)
+            for d_ in r['dk']:
+                _kiem_dk_cach(d_)
+            for y_ in r.get('bt', []) or []:
+                for d_ in y_.get('dk', []):
+                    _kiem_dk_cach(d_, True)
             for ten_ in r.get('cung', []):
                 if ten_ not in TEN_CUNG_TV + ['Thân']:
                     loi.append((NHOM_K2, f'cachRule {id_}', f'tên cung lạ {ten_}'))
@@ -981,10 +993,15 @@ NHOM_K3 = 'K3 luận Tử Vi đợt 8'
 F_TV8_CT = os.path.join(TK, 'tu-vi-luan-co-thu-dot8dao.json')
 F_TV8_DL = os.path.join(DATA, 'tu-vi', 'luan-giai-dot8-dao.json')
 LOAI_DK_LUAT = {'trong', 'tup', 'doi', 'ke', 'donThu', 'giap', 'chi', 'doSang', 'laThan', 'motNhom', 'loaiSao', 'khong', 'tatCa', 'batKy', 'can',
-                'chiNamSinh', 'gioiTinh', 'chiVi', 'vong', 'taiCung', 'taiLoai', 'luuVong', 'luuDieu', 'luuHoa', 'laLuuCung', 'hanTaiGoc', 'tieuHanTaiGoc', 'hanSauTuoi'}
+                'chiNamSinh', 'chiGioSinh', 'khongVong', 'ngayDem', 'vongNapAm', 'lucHop', 'laCung', 'saoSinhNapAm', 'saoGiaiDoan', 'saoChiVi', 'gioiTinh', 'chiVi', 'vong', 'taiCung', 'taiLoai', 'luuVong', 'luuDieu', 'luuHoa', 'laLuuCung', 'hanTaiGoc', 'tieuHanTaiGoc', 'hanSauTuoi'}
 LUU_CANH = {'luuVong', 'luuDieu', 'luuHoa', 'laLuuCung', 'hanTaiGoc', 'tieuHanTaiGoc'}   # điều kiện bắt buộc có ngữ cảnh năm lưu
-LOAI_SAO_K3 = {'cat': 15, 'sat4': 4, 'sat6': 6, 'hoaKy': 1, 'hung': 7, 'hoaCat': 3, 'chinhTinh': 0}
+LOAI_SAO_K3 = {'cat': 15, 'sat4': 4, 'sat6': 6, 'hoaKy': 1, 'hung': 7, 'hoaCat': 3, 'chinhTinh': 0, 'catPhu': 9}   # catPhu (đợt 9) = cát tinh phò tá
 CAN_TV = ['Giáp', 'Ất', 'Bính', 'Đinh', 'Mậu', 'Kỷ', 'Canh', 'Tân', 'Nhâm', 'Quý']
+LOAI_NHANH_DOT9 = {'khongVong': {'triet', 'tuan', 'caHai'}, 'ngayDem': {'ngay', 'dem'}}                     # giá trị `loai` của predicate đợt 9
+# 12 giai đoạn + 5 hành của vòng nạp âm theo NGŨ HÀNH NẠP ÂM năm sinh (data/tu-vi/nap-am-truong-sinh.json, generator nap-am-truong-sinh.py)
+_NA_TS = json.load(open(os.path.join(DATA, 'tu-vi', 'nap-am-truong-sinh.json'), encoding='utf-8'))
+GIAI_DOAN_NAP_AM = [g['viet'] for g in _NA_TS['giaiDoan']]
+_NH_SAO = json.load(open(os.path.join(DATA, 'tu-vi', 'ngu-hanh-sao.json'), encoding='utf-8'))['theoSao']
 
 
 def _nap_k3(name, file_name):
@@ -1029,9 +1046,28 @@ if os.path.isfile(F_TV7_DL):
             for t_ in (nhom_ if isinstance(nhom_, list) else [nhom_]):
                 if t_ not in ten_sao_dl8:
                     loi.append((NHOM_K3, f'luat {id_}', f'tên sao lạ {t_}'))
+        if d_.get('k') == 'saoChiVi':
+            if d_.get('vi', 'trong') not in ('trong', 'tup', 'doi', 'ke'):
+                loi.append((NHOM_K3, f'luat {id_}', f"vi lạ của saoChiVi: {d_.get('vi')}"))
+            if d_.get('khongVong') not in (None, 'triet', 'tuan', 'caHai'):
+                loi.append((NHOM_K3, f'luat {id_}', f"khongVong lạ của saoChiVi: {d_.get('khongVong')}"))
+        if d_.get('k') in LOAI_NHANH_DOT9 and d_.get('loai') not in LOAI_NHANH_DOT9[d_['k']]:
+            loi.append((NHOM_K3, f'luat {id_}', f"giá trị loai lạ của {d_['k']}: {d_.get('loai')}"))
+        if d_.get('k') == 'saoGiaiDoan' and d_.get('giaiDoan') not in GIAI_DOAN_NAP_AM:
+            loi.append((NHOM_K3, f'luat {id_}', f"giai đoạn lạ {d_.get('giaiDoan')} (phải thuộc 12 giai đoạn của vòng nạp âm)"))
+        if d_.get('k') == 'saoGiaiDoan':
+            for t_ in d_.get('sao') or []:
+                if t_ not in _NH_SAO:
+                    loi.append((NHOM_K3, f'luat {id_}', f'sao {t_} không có ngũ hành trong bảng sách (ngu-hanh-sao.json)'))
+        for x_ in (d_.get('cung') or []) if d_.get('k') == 'laCung' else (([d_['cung']] if isinstance(d_.get('cung'), str) else [])):
+            if x_ not in TEN_CUNG_TV + ['Thân']:
+                loi.append((NHOM_K3, f'luat {id_}', f'tên cung lạ {x_}'))
         for x_ in (d_.get('chi') or []):
             if x_ not in chi_dl8:
                 loi.append((NHOM_K3, f'luat {id_}', f'địa chi lạ {x_}'))
+        for x_ in (d_.get('ten') or []) if isinstance(d_.get('ten'), list) else ([]):
+            if d_.get('k') == 'vongNapAm' and x_ not in GIAI_DOAN_NAP_AM:
+                loi.append((NHOM_K3, f'luat {id_}', f'giai đoạn lạ {x_} của vongNapAm'))
         for x_ in (d_.get('can') or []):
             if x_ not in CAN_TV:
                 loi.append((NHOM_K3, f'luat {id_}', f'thiên can lạ {x_}'))
@@ -1068,6 +1104,22 @@ if os.path.isfile(F_TV7_DL):
         for t_ in n_:
             if t_ not in ten_sao_dl8:
                 loi.append((NHOM_K3, f'loaiSao {loai_}', f'tên sao lạ {t_}'))
+    # 2b) cách cục của lá số (cachRule): đợt 9 dùng đúng các loại điều kiện của bảng luật — kiểm như luật
+    for id_, r in (dl8.get('cachRule') or {}).items():
+        if id_ not in dl8['doan']:
+            loi.append((NHOM_K3, f'cachRule {id_}', 'không có đoạn tương ứng'))
+        if bool(r.get('dk')) == bool(r.get('khongDo')):
+            loi.append((NHOM_K3, f'cachRule {id_}', 'phải có đúng một trong dk / khongDo'))
+        for d_ in r.get('dk', []):
+            _duyet_dk(d_, id_)
+        for y_ in r.get('bt', []) or []:
+            for d_ in y_.get('dk', []):
+                _duyet_dk(d_, id_)
+        if r.get('dk'):
+            dem(NHOM_K3, ('cách cục', 'dò được'), n=1)
+        for ten_ in r.get('cung') or []:
+            if ten_ not in TEN_CUNG_TV + ['Thân']:
+                loi.append((NHOM_K3, f'cachRule {id_}', f'tên cung lạ {ten_}'))
     # 3) cách của hạn: 8 cách định杂局; cách cục của lá số không còn kc_tap
     c_han = dl8.get('cachHanRule') or {}
     dem(NHOM_K3, ('cách của hạn', 'dò được'), n=sum(1 for r in c_han.values() if r.get('dk')))
@@ -1139,28 +1191,75 @@ else:
 if os.path.isfile(F_TV8_DL):
     dl8b = json.load(open(F_TV8_DL, encoding='utf-8'))
     _kho_dz = Kho([os.path.join(RAW, 'tu-vi-co-thu', 'zi-wei-dou-shu.wiki.txt')])
+    _f_nc9 = os.path.join(TK, 'tu-vi-dot9-sach2-con-lai.json')
+    _nc9 = {x['id']: x for x in json.load(open(_f_nc9, encoding='utf-8')).get('doan', [])} if os.path.isfile(_f_nc9) else {}
     for id_, c in dl8b.get('doan', {}).items():
         kq_ = _kho_dz.khop(c['trich'])
         dem(NHOM_K3, ('data Đạo Tạng trích', kq_[0]))
-        if kq_[0] not in ('nguyên vẹn', 'nguyên vẹn (ngắn)'):
+        # dz9_: đề mục ngắn (tên mục / nhãn cung) khớp ở mức "ngắn" — đã được kiểm CHÍNH XÁC từng dòng ở khối dz9_ riêng bên dưới
+        muc_nhan = ('nguyên vẹn', 'nguyên vẹn (ngắn)', 'ngắn') if id_.startswith('dz9_') else ('nguyên vẹn', 'nguyên vẹn (ngắn)')
+        if kq_[0] not in muc_nhan:
             loi.append((NHOM_K3, f'data dot8dao {id_}', f"trích khớp ở mức \"{kq_[0]}\": {kq_[1]}"))
-        goc = _nc8.get(id_)
+        goc = _nc9.get(id_) if id_.startswith('dz9_') else _nc8.get(id_)
+        truong_so = ('trich', 'dich', 'dong', 'ghiChu') if id_.startswith('dz9_') else ('trich', 'dich', 'dong', 'ghiChu')   # tenMucViet của dz9 do generator sinh từ bảng (không có trong file nghiên cứu)
         if goc is None:
             loi.append((NHOM_K3, f'data dot8dao {id_}', 'không có trong file nghiên cứu'))
         else:
-            for truong in ('trich', 'dich', 'dong', 'ghiChu'):
+            for truong in truong_so:
                 if goc.get(truong) != c.get(truong):
                     loi.append((NHOM_K3, f'data dot8dao {id_}', f'{truong} khác file nghiên cứu'))
-        for truong in ('tenViet', 'tenMucViet'):
-            if not str(c.get(truong, '')).strip() or HAN.search(c.get(truong, '')):
-                loi.append((NHOM_K3, f'data dot8dao {id_}', f'{truong} thiếu hoặc còn chữ Hán'))
+        if not id_.startswith('dz9_'):
+            for truong in ('tenViet', 'tenMucViet'):
+                if not str(c.get(truong, '')).strip() or HAN.search(c.get(truong, '')):
+                    loi.append((NHOM_K3, f'data dot8dao {id_}', f'{truong} thiếu hoặc còn chữ Hán'))
         if HAN.search(re.sub(r'\[[^\]]*\]', '', str(c.get('dich', '')))):
             loi.append((NHOM_K3, f'data dot8dao {id_}', 'bản dịch còn chữ Hán'))
         if c.get('khac') and c['khac'] not in dl8b.get('phanKhacViet', {}):
             loi.append((NHOM_K3, f'data dot8dao {id_}', 'khac lạ'))
     dem(NHOM_K3, ('data dot8dao đoạn',), n=len(dl8b.get('doan', {})))
-    if len(dl8b.get('doan', {})) != 43:
-        loi.append((NHOM_K3, 'data dot8dao', f'phải đủ 43 đoạn, có {len(dl8b.get("doan", {}))}'))
+    # 43 đoạn cũ (đợt 8) + 1334 đoạn dz9_ (đợt 9: phần còn lại của sách) = 1377
+    if len(dl8b.get('doan', {})) != 1377:
+        loi.append((NHOM_K3, 'data dot8dao', f'phải đủ 1377 đoạn (43 đợt 8 + 1334 đợt 9), có {len(dl8b.get("doan", {}))}'))
+    mau_8b = dl8b.get('mauChuDe', {})
+    if '{muc}' not in str(mau_8b.get('sach2', '')):
+        loi.append((NHOM_K3, 'data dot8dao', 'mauChuDe.sach2 thiếu tham số {muc}'))
+    _ws_ = lambda x_: re.sub(r'[\s\u3000\u00a0]+', '', unicodedata.normalize('NFC', x_))
+    _raw_8b = os.path.join(ROOT, 'docs/tham-khao', 'raw/tu-vi-co-thu/zi-wei-dou-shu.wiki.txt')
+    _dong_8b = doc_file(_raw_8b).split('\n') if os.path.isfile(_raw_8b) else []
+    _sha_8b_file = hashlib.sha256(open(_raw_8b, 'rb').read()).hexdigest() if os.path.isfile(_raw_8b) else ''
+    so_dz9 = 0
+    for id_, x_ in dl8b.get('doan', {}).items():
+        if not id_.startswith('dz9_'):
+            continue
+        so_dz9 += 1
+        if not x_.get('dich', '').strip():
+            loi.append((NHOM_K3, f'data dot8dao {id_}', 'đoạn dz9_ thiếu bản dịch'))
+        if HAN.search(re.sub(r'\[[^\]]*\]', '', x_.get('dich', ''))):
+            loi.append((NHOM_K3, f'data dot8dao {id_}', 'bản dịch còn chữ Hán ngoài ngoặc vuông'))
+        if HAN.search(str(x_.get('tenMucViet', ''))):
+            loi.append((NHOM_K3, f'data dot8dao {id_}', 'tenMucViet còn chữ Hán'))
+        if x_.get('trich', '').startswith('{{'):
+            loi.append((NHOM_K3, f'data dot8dao {id_}', 'bản mẫu Wikisource lọt vào data'))
+        cac_dong_ = x_.get('dòng') or []
+        if cac_dong_:
+            gh_ = _ws_(''.join(_dong_8b[k_ - 1] for k_ in cac_dong_ if 0 < k_ <= len(_dong_8b)))
+            if _ws_(x_.get('trich', '')) != gh_:
+                loi.append((NHOM_K3, f'data dot8dao {id_}', f'trích không trúng các dòng {cac_dong_[:3]}… của bản thảo'))
+        if str(x_.get('sha256')) != _sha_8b_file:
+            loi.append((NHOM_K3, f'data dot8dao {id_}', 'sha256 bản thảo ghi trong đoạn lệch file raw thật'))
+    dem(NHOM_K3, ('data dot8dao', 'đoạn dz9_ đợt 9'), n=so_dz9)
+    if so_dz9 != 1334:
+        loi.append((NHOM_K3, 'data dot8dao', f'phải đủ 1334 đoạn dz9_, có {so_dz9}'))
+    # ghi chú của lô dịch (nguyên văn khó đọc, cách hiểu tạm) phải đi tới data dưới đúng khóa `ghiChu` — khóa mà bản TS gắn vào kết quả.
+    # Đợt 9 từng làm mất 239/258 ghi chú ở bước gộp lô → nghiên cứu rồi đặt nhầm khóa `dichGhiChu`: data và file nghiên cứu
+    # cùng thiếu nên phép so từng trường ở trên vẫn im lặng. So từng trường bắt data ≠ nghiên cứu; phép đếm dưới bắt việc về 0.
+    so_ghi_9 = sum(1 for x_ in _nc9.values() if str(x_.get('ghiChu', '')).strip())
+    dem(NHOM_K3, ('data dot8dao', 'đoạn dz9_ có ghiChu'), n=so_ghi_9)
+    if so_dz9 and so_ghi_9 == 0:
+        loi.append((NHOM_K3, 'data dot8dao', 'đoạn dz9_ không còn ghi chú nào (ghiChu) — khóa ghi chú bị đổi tên hay bước gộp lô → nghiên cứu làm mất?'))
+    for id_, x_ in _nc9.items():
+        if 'dichGhiChu' in x_ or (id_ in dl8b.get('doan', {}) and 'dichGhiChu' in dl8b['doan'][id_]):
+            loi.append((NHOM_K3, f'data dot8dao {id_}', 'còn khóa dichGhiChu (đặt nhầm tên — ghi chú của dz9_ phải là ghiChu)'))
     if dl8b.get('nguon', {}).get('dz', {}).get('revid') != '11135824':
         loi.append((NHOM_K3, 'data dot8dao nguon', 'revid bản Đạo Tạng phải là 11135824'))
     if dl8b.get('provisional'):
@@ -1179,8 +1278,203 @@ for f_ in ['tu-vi-luan-dot7-tohop-luat.py', 'tu-vi-luan-dot7-tohop-bang.py', 'bo
         loi.append((NHOM_K3, 'script', f'thiếu scripts/{f_}'))
 dem(NHOM_K3, ('script generator/oracle',), n=5)
 
+# ═════════════════════ K4. Luận Tử Vi đợt 9 — nghiên cứu R1/R2, data vòng nạp âm + ngũ hành sao, lá mẫu phủ câu luật / cách cục ═════════════════════
+print('K4. Luận Tử Vi đợt 9')
+NHOM_K4 = 'K4 luận Tử Vi đợt 9'
+
+
+def _ws(s):
+    """NFC + bỏ TOÀN BỘ khoảng trắng (không casefold — chữ Hán phân biệt)."""
+    return re.sub(r'[\s\u3000\u00a0]+', '', unicodedata.normalize('NFC', s))
+
+
+def _duyet_trich(x, duong='$'):
+    """Mọi dict {trich, file[, dong]} ở bất kỳ độ sâu nào của một JSON nghiên cứu."""
+    if isinstance(x, dict):
+        if isinstance(x.get('trich'), str) and isinstance(x.get('file'), str):
+            yield duong, x
+        for k_, v_ in x.items():
+            yield from _duyet_trich(v_, f'{duong}.{k_}')
+    elif isinstance(x, list):
+        for i_, v_ in enumerate(x):
+            yield from _duyet_trich(v_, f'{duong}[{i_}]')
+
+
+# 1) file nghiên cứu đợt 9: mọi trích dẫn phải nằm nguyên văn trong bản thảo, ở ĐÚNG dòng ghi
+for ten_f, sl_toi_thieu in [('tu-vi-cach-cuc-nguon-dot9.json', 150), ('tu-vi-nguon-dot9-r2.json', 40)]:
+    f_ = os.path.join(TK, ten_f)
+    if not os.path.isfile(f_):
+        loi.append((NHOM_K4, ten_f, 'THIẾU file nghiên cứu'))
+        continue
+    r_ = json.load(open(f_, encoding='utf-8'))
+    so_trich, theo_file = 0, Counter()
+    for duong, n_ in _duyet_trich(r_):
+        so_trich += 1
+        # R1 ghi đường dẫn tính từ docs/tham-khao (raw/…), R2 tính từ gốc repo (docs/tham-khao/raw/…) — nhận cả hai
+        raw_ = next((x for x in (os.path.join(TK, n_['file']), os.path.join(ROOT, n_['file'])) if os.path.isfile(x)), None)
+        if raw_ is None:
+            loi.append((NHOM_K4, ten_f, f'{duong}: thiếu file raw {n_["file"]}'))
+            continue
+        dong_raw = doc_file(raw_).split('\n')
+        t_ = _ws(n_['trich'])
+        if n_.get('dong') is not None:
+            # trích có thể chạy qua nhiều dòng bản thảo: so với văn bản bắt đầu từ dòng ghi (cửa sổ 40 dòng)
+            van = _ws('\n'.join(dong_raw[n_['dong'] - 1:n_['dong'] + 39]))
+            kq_ = 'nguyên vẹn' if t_ in van else 'nguyên vẹn (ngắn)' if len(t_) < 12 and t_ in van else 'KHÔNG khớp'
+        else:
+            van = _ws('\n'.join(dong_raw))
+            kq_ = 'nguyên vẹn' if t_ in van else 'KHÔNG khớp'
+        dem(NHOM_K4, ('nghiên cứu', ten_f.replace('.json', ''), kq_), n=1)
+        theo_file[n_['file']] += 1
+        if kq_ == 'KHÔNG khớp':
+            loi.append((NHOM_K4, ten_f, f'{duong}: trích KHÔNG khớp bản thảo {n_["file"]} dòng {n_.get("dong")} — {n_["trich"][:40]}'))
+    dem(NHOM_K4, ('nghiên cứu', ten_f.replace('.json', ''), 'file raw dùng'), n=len(theo_file))
+    if so_trich < sl_toi_thieu:
+        loi.append((NHOM_K4, ten_f, f'số trích dẫn {so_trich} < {sl_toi_thieu}'))
+
+# 2) data đợt 9 cắt máy: vòng 12 giai đoạn theo nạp âm + ngũ hành từng sao — sha256 bản thảo + từng dòng nguyên văn nằm đúng dòng ghi
+for ten_f, sl_dong_toi_thieu in [('nap-am-truong-sinh.json', 8), ('ngu-hanh-sao.json', 40)]:
+    f_ = os.path.join(DATA, 'tu-vi', ten_f)
+    if not os.path.isfile(f_):
+        loi.append((NHOM_K4, f'data {ten_f}', 'THIẾU file data'))
+        continue
+    d_ = json.load(open(f_, encoding='utf-8'))
+    dem(NHOM_K4, ('data', ten_f, 'methodFlag ' + str(d_.get('methodFlag'))), n=1)
+    if d_.get('methodFlag') != 'CUT-MAY-FROM-RAW':
+        loi.append((NHOM_K4, f'data {ten_f}', 'methodFlag phải là CUT-MAY-FROM-RAW'))
+    if 'http' not in str(d_.get('source', '')):
+        loi.append((NHOM_K4, f'data {ten_f}', 'source thiếu URL'))
+    so_dong = 0
+    van_raw = {}
+    for k_, n_ in (d_.get('nguon') or {}).items():
+        raw_ = os.path.join(ROOT, 'docs', 'tham-khao', n_['raw'])
+        if not os.path.isfile(raw_):
+            loi.append((NHOM_K4, f'data {ten_f}', f'nguon {k_}: thiếu bản thảo {n_["raw"]}'))
+            continue
+        dem(NHOM_K4, ('data', ten_f, 'bản thảo đã kiểm sha256'), n=1)
+        kiem_sha(n_['raw'], n_.get('sha256'), f'data {ten_f} nguon {k_}')      # ghi vào nhóm H2 (khớp / SAI / THIẾU RAW)
+        dong_raw = doc_file(raw_).split('\n')
+        for so_ in n_.get('dòng', []):
+            if so_ < 1 or so_ > len(dong_raw):
+                loi.append((NHOM_K4, f'data {ten_f}', f'nguon {k_}: dòng {so_} ngoài phạm vi bản thảo'))
+        van_raw[k_] = (k_, n_.get('dòng', []), dong_raw)
+    # bảng nguyên văn: mỗi dòng ghi "số: văn bản" phải trúng ĐÚNG dòng ấy của một bản thảo trong nguon; dòng không có số phải trúng một dòng
+    # nào trong danh sách `dòng` của một bản thảo. Dòng nhãn mục do generator đặt (bắt đầu bằng 「《」) bỏ qua.
+    for dong_bv in str(d_.get('bangNguyenVan', '')).split('\n'):
+        if not dong_bv.strip() or dong_bv.lstrip().startswith('《'):
+            continue
+        m_ = re.match(r'^(\d+): (.*)$', dong_bv.strip())
+        so_yeu_cau, van = (int(m_.group(1)), _ws(m_.group(2))) if m_ else (None, _ws(dong_bv))
+        so_dong += 1
+        khop = any(so_ == so_yeu_cau or so_yeu_cau is None for _k_, ds_dong_, dr_ in van_raw.values() for so_ in ds_dong_
+                   if 0 < so_ <= len(dr_) and (_ws(dr_[so_ - 1]).startswith(van) or van in _ws(dr_[so_ - 1])))
+        dem(NHOM_K4, ('data', ten_f, 'dòng nguyên văn', 'khớp' if khop else 'KHÔNG khớp'), n=1)
+        if not khop:
+            loi.append((NHOM_K4, f'data {ten_f}', f'bangNguyenVan không trúng bản thảo nào ở dòng ghi — {dong_bv[:40]}'))
+    if so_dong < sl_dong_toi_thieu:
+        loi.append((NHOM_K4, f'data {ten_f}', f'bangNguyenVan chỉ có {so_dong} dòng < {sl_dong_toi_thieu}'))
+_na_ = json.load(open(os.path.join(DATA, 'tu-vi', 'nap-am-truong-sinh.json'), encoding='utf-8'))
+_nhs_ = json.load(open(os.path.join(DATA, 'tu-vi', 'ngu-hanh-sao.json'), encoding='utf-8'))
+dem(NHOM_K4, ('data', 'ngu-hanh-sao.json', 'sao'), n=len(_nhs_.get('theoSao', {})))
+dem(NHOM_K4, ('data', 'ngu-hanh-sao.json', 'sao nhiều hành'), n=sum(1 for v_ in _nhs_.get('theoSao', {}).values() if len(v_.get('cacHanh', [])) > 1))
+dem(NHOM_K4, ('data', 'nap-am-truong-sinh.json', 'hành'), n=len(_na_.get('theoNguHanh', {})))
+for t_ in ('Thất Sát', 'Vũ Khúc', 'Văn Xương'):
+    if t_ not in _nhs_.get('theoSao', {}):
+        loi.append((NHOM_K4, 'data ngu-hanh-sao.json', f'thiếu ngũ hành của {t_} (câu 杀临绝地 / 绝处逢生 cần)'))
+
+# 2c) data lá số 十八飛星 (thap-bat-phi-tinh.json): hai bản thảo sha256 + từng câu 例 + 18 sao + 12 cung dẫn đúng dòng bản in
+F_PT = os.path.join(DATA, 'tu-vi', 'thap-bat-phi-tinh.json')
+if os.path.isfile(F_PT):
+    pt_ = json.load(open(F_PT, encoding='utf-8'))
+    dem(NHOM_K4, ('data', 'thap-bat-phi-tinh.json', 'methodFlag ' + str(pt_.get('methodFlag'))), n=1)
+    if pt_.get('methodFlag') != 'CUT-MAY-FROM-RAW':
+        loi.append((NHOM_K4, 'data thap-bat-phi-tinh.json', 'methodFlag phải là CUT-MAY-FROM-RAW'))
+    if 'http' not in str(pt_.get('source', '')):
+        loi.append((NHOM_K4, 'data thap-bat-phi-tinh.json', 'source thiếu URL'))
+    pt_raw = {}
+    for k_, n_ in (pt_.get('nguon') or {}).items():
+        raw_ = os.path.join(ROOT, 'docs', 'tham-khao', n_['raw'])
+        if not os.path.isfile(raw_):
+            loi.append((NHOM_K4, 'data thap-bat-phi-tinh.json', f'nguon {k_}: thiếu bản thảo {n_["raw"]}'))
+            continue
+        pt_raw[k_] = doc_file(raw_).split('\n')
+        dem(NHOM_K4, ('data', 'thap-bat-phi-tinh.json', 'bản thảo đã kiểm sha256'), n=1)
+        kiem_sha(n_['raw'], n_.get('sha256'), f'data thap-bat-phi-tinh.json nguon {k_}')
+        for so_ in n_.get('dòng', []):
+            if so_ < 1 or so_ > len(pt_raw[k_]):
+                loi.append((NHOM_K4, 'data thap-bat-phi-tinh.json', f'nguon {k_}: dòng {so_} ngoài phạm vi'))
+    for dong_bv in str(pt_.get('bangNguyenVan', '')).split('\n'):
+        m_ = re.match(r'^(DT|IN) (\d+): (.*)$', dong_bv.strip())
+        if not m_:
+            continue
+        ban_ = pt_raw.get('daoTang' if m_.group(1) == 'DT' else 'banIn')
+        khop_ = ban_ is not None and 0 < int(m_.group(2)) <= len(ban_) and _ws(ban_[int(m_.group(2)) - 1]).startswith(_ws(m_.group(3))[:12])
+        dem(NHOM_K4, ('data', 'thap-bat-phi-tinh.json', 'câu 例 hai bản', 'khớp' if khop_ else 'KHÔNG khớp'), n=1)
+        if not khop_:
+            loi.append((NHOM_K4, 'data thap-bat-phi-tinh.json', f'câu 例 {m_.group(1)} {m_.group(2)} không trúng bản thảo — {m_.group(3)[:40]}'))
+    n_am12 = sum(1 for x_ in pt_.get('sao', []) if x_.get('nhom') == 'am12')
+    n_sat4 = sum(1 for x_ in pt_.get('sao', []) if x_.get('nhom') == 'sat4')
+    n_ngoai = sum(1 for x_ in pt_.get('sao', []) if x_.get('nhom') == 'ngoai')
+    dem(NHOM_K4, ('data', 'thap-bat-phi-tinh.json', '18飛星'), n=1 if n_am12 + n_sat4 + n_ngoai == 18 else 0)
+    dem(NHOM_K4, ('data', 'thap-bat-phi-tinh.json', 'sao'), n=len(pt_.get('sao', [])))
+    dem(NHOM_K4, ('data', 'thap-bat-phi-tinh.json', 'cung'), n=len(pt_.get('cung', [])))
+    if n_am12 != 12 or n_sat4 != 4 or n_ngoai != 2:
+        loi.append((NHOM_K4, 'data thap-bat-phi-tinh.json', f'18飛星 phải = 12 am + 4 sat4 + 2 ngoai (thực tế {n_am12}/{n_sat4}/{n_ngoai})'))
+    if [x_['ten'] for x_ in pt_.get('cung', [])][:1] != ['Mệnh'] or len(pt_.get('cung', [])) != 12:
+        loi.append((NHOM_K4, 'data thap-bat-phi-tinh.json', '12 cung phải bắt đầu Mệnh và đủ 12'))
+    for c_ in pt_.get('cung', []):
+        m_ = re.match(r'^(IN|DT) (\d+)$', str(c_.get('nguon', '')))
+        ban_ = pt_raw.get('banIn' if (m_ and m_.group(1) == 'IN') else 'daoTang') if m_ else None
+        if ban_ is None or not _ws(ban_[int(m_.group(2)) - 1]).endswith(_ws(c_.get('tenHan', ''))):
+            loi.append((NHOM_K4, 'data thap-bat-phi-tinh.json', f"cung {c_.get('ten')} không trúng tiêu đề bản thảo ({c_.get('nguon')})"))
+    # oracle tự kiểm thí dụ trong sách (--kiem thoát 0) + đáp án oracle phủ (fixtures)
+    _r_ = subprocess.run([sys.executable, '-I', os.path.join(ENGINE, 'scripts', 'tu-vi-thap-bat-phi-oracle.py'), '--kiem'], capture_output=True, text=True)
+    dem(NHOM_K4, ('oracle 十八飛星', 'thí dụ sách', 'khớp' if _r_.returncode == 0 else 'LỖI'))
+    if _r_.returncode != 0:
+        loi.append((NHOM_K4, 'oracle 十八飛星', f'--kiem thất bại: {_r_.stderr.strip()[-200:]}'))
+    _f_pt_ = sorted(glob.glob(os.path.join(ENGINE, 'tests', 'fixtures', 'tu-vi', 'thap-bat-phi', '*.json')))
+    dem(NHOM_K4, ('oracle 十八飛星', 'đáp án fixtures'), n=len(_f_pt_))
+    if len(_f_pt_) < 20:
+        loi.append((NHOM_K4, 'oracle 十八飛星', f'đáp án fixtures chỉ có {len(_f_pt_)} < 20 — chạy scripts/tu-vi-thap-bat-phi-snapshot.py'))
+else:
+    loi.append((NHOM_K4, 'data', f'THIẾU file {os.path.basename(F_PT)}'))
+
+# 3) lá mẫu phủ: phu-luat.json (câu luật) + phu-cach.json (cách) + đáp án oracle phu-oracle.json phải cùng phiên bản data hiện tại
+F_PHU_LUAT = os.path.join(ENGINE, 'tests', 'fixtures', 'luan-giai-dot7', 'phu-luat.json')
+F_PHU_CACH = os.path.join(ENGINE, 'tests', 'fixtures', 'luan-giai-dot7', 'phu-cach.json')
+F_PHU_ORACLE = os.path.join(ENGINE, 'tests', 'fixtures', 'luan-giai-dot7', 'phu-oracle.json')
+if os.path.isfile(F_TV7_DL) and all(os.path.isfile(x) for x in (F_PHU_LUAT, F_PHU_CACH, F_PHU_ORACLE)):
+    _sha_dl7b = hashlib.sha256(open(F_TV7_DL, 'rb').read()).hexdigest()
+    cau_co_luat = {i_ for i_, c_ in dl8['doan'].items() if c_['nhom'] == 'G.toHop' and (c_['phanTich'].get('luat') or {}).get('dk') and not c_['phanTich']['luat'].get('nd')}
+    cach_co_dk = {i_ for i_, r_ in {**dl8.get('cachRule', {}), **dl8.get('cachHanRule', {})}.items() if r_.get('dk')}
+    phu_l = json.load(open(F_PHU_LUAT, encoding='utf-8'))['mau']
+    phu_c = json.load(open(F_PHU_CACH, encoding='utf-8'))['mau']
+    dapo = json.load(open(F_PHU_ORACLE, encoding='utf-8'))
+    dem(NHOM_K4, ('đáp án oracle phủ', 'hiện tại' if dapo.get('sha256Data') == _sha_dl7b else 'LỖI THỜI'))
+    if dapo.get('sha256Data') != _sha_dl7b:
+        loi.append((NHOM_K4, 'phu-oracle.json', 'đáp án oracle cũ hơn data — chạy scripts/tu-vi-luan-dot7-phu-snapshot.py'))
+    dem(NHOM_K4, ('lá mẫu phủ', 'câu luật'), n=len(phu_l))
+    dem(NHOM_K4, ('lá mẫu phủ', 'cách'), n=len(phu_c))
+    dem(NHOM_K4, ('lá mẫu phủ', 'đáp án oracle'), n=len(dapo.get('mau', {})))
+    if set(phu_l) != cau_co_luat:
+        loi.append((NHOM_K4, 'phu-luat.json', f'lá mẫu phủ câu luật lệch với data: thiếu {sorted(cau_co_luat - set(phu_l))[:4]} thừa {sorted(set(phu_l) - cau_co_luat)[:4]} — chạy scripts/tu-vi-luan-dot7-phu-luat.ts --ghi'))
+    if set(phu_c) != cach_co_dk:
+        loi.append((NHOM_K4, 'phu-cach.json', f'lá mẫu phủ cách lệch với data: thiếu {sorted(cach_co_dk - set(phu_c))[:4]} thừa {sorted(set(phu_c) - cach_co_dk)[:4]} — chạy scripts/tu-vi-luan-dot7-phu-luat.ts --ghi'))
+    if set(dapo.get('mau', {})) != set(phu_l) | set(phu_c):
+        loi.append((NHOM_K4, 'phu-oracle.json', 'đáp án oracle không phủ đúng các lá mẫu của phu-luat.json + phu-cach.json — chạy scripts/tu-vi-luan-dot7-phu-snapshot.py'))
+    # mỗi câu luật có điều kiện / mỗi cách có điều kiện đều phải có lá mẫu (đợt 9: quét 6.000 lá không còn câu/cách nào không bao giờ khớp)
+    dem(NHOM_K4, ('data dot7', 'câu có luật được lá mẫu phủ'), n=len(set(phu_l) & cau_co_luat))
+    dem(NHOM_K4, ('data dot7', 'cách có điều kiện được lá mẫu phủ'), n=len(set(phu_c) & cach_co_dk))
+else:
+    loi.append((NHOM_K4, 'fixtures', 'THIẾU phu-luat.json / phu-cach.json / phu-oracle.json'))
+for f_ in ['nap-am-truong-sinh.py', 'tu-vi-ngu-hanh-sao.py', 'tu-vi-luan-dot7-phu-luat.ts', 'tu-vi-luan-dot7-phu-snapshot.py', 'tu-vi-luan-dot7-phu-laso.ts',
+           'tu-vi-luan-dot7-phan-tich-luat.ts']:
+    if not os.path.isfile(os.path.join(ENGINE, 'scripts', f_)):
+        loi.append((NHOM_K4, 'script', f'thiếu scripts/{f_}'))
+dem(NHOM_K4, ('script generator/oracle đợt 9',), n=6)
+
 # ═════════════════════ I. Báo cáo ═════════════════════
-CAC_NHOM = ['A1 cổ thư thần sát', 'A2 cổ thư web', 'B nguồn Việt thần sát', 'C data thần sát', 'D Tử Vi', 'F iztro', 'H URL', 'H2 sha256'] + cac_nhom_e + ['J luận vận/năm', 'K luận Tử Vi', 'K2 luận Tử Vi đợt 7', 'K3 luận Tử Vi đợt 8']
+CAC_NHOM = ['A1 cổ thư thần sát', 'A2 cổ thư web', 'B nguồn Việt thần sát', 'C data thần sát', 'D Tử Vi', 'F iztro', 'H URL', 'H2 sha256'] + cac_nhom_e + ['J luận vận/năm', 'K luận Tử Vi', 'K2 luận Tử Vi đợt 7', 'K3 luận Tử Vi đợt 8', 'K4 luận Tử Vi đợt 9']
 M = []
 M.append(f'# Thống kê nguồn — sinh bởi `packages/engine/scripts/ra-soat-nguon.py` ngày {NGAY}\n')
 M.append('Mọi con số do chương trình đếm từ file data và file nghiên cứu hiện có. Mỗi đoạn trích được so với **đúng bản thảo đã tải về** '

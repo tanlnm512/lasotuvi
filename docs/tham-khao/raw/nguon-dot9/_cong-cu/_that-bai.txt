@@ -1,0 +1,2 @@
+url=https://ctext.org/wiki.pl?if=gb&res=979714&remap=gb	http=403	"Access unavailable" (ctext chặn theo vị trí) · ghi tay vì lần gọi đầu crash trước khi ghi	2026-12-28
+https://zhuanlan.zhihu.com/p/1891162642434995262	http=403	curl:  · effective=https://zhuanlan.zhihu.com/p/1891162642434995262	2026-12-28

@@ -5,6 +5,7 @@ import {
   buildLuanGiaiVanNam,
   buildLuanGiaiTuVi,
   buildLaSoTuVi,
+  buildLaSoPhiTinh,
   luuNienTuVi,
   luuNhatLuuThoi,
   thangLuuCuaNgay,
@@ -134,6 +135,18 @@ const server = createServer(async (req, res) => {
     return;
   }
 
+  // Lá số 十八飛星 (Thập Bát Phi Tinh) của 《紫微斗數》續道藏本 — cùng input Tử Vi
+  if (req.method === 'POST' && req.url === '/api/tu-vi/phi-tinh') {
+    try {
+      const body = await readBody(req);
+      const { input, tuyChinh } = JSON.parse(body) as { input: LaSoInput; tuyChinh?: TuyChinhTuVi };
+      sendJson(res, 200, { phiTinh: buildLaSoPhiTinh(buildLaSoTuVi(input, tuyChinh)) });
+    } catch (e) {
+      sendJson(res, 400, { error: (e as Error).message });
+    }
+    return;
+  }
+
   // Luận giải Tử Vi Đẩu Số theo 《紫微斗數全書》: đối chiếu tên sao, Mệnh, 12 cung, đại hạn, lưu niên
   if (req.method === 'POST' && req.url === '/api/tu-vi/luan-giai') {
     try {
@@ -188,7 +201,7 @@ const server = createServer(async (req, res) => {
   sendJson(res, 404, {
     error:
       'Không tìm thấy endpoint. Dùng GET /health, GET /api/la-so/loai, GET /api/kinh-dich/danh-muc, GET /api/kinh-dich/que?so=N, GET /api/kinh-dich/truyen?id=…, ' +
-      'POST /api/chart, POST /api/bao-cao-nam, POST /api/tu-vi/luu-nien, POST /api/tu-vi/luan-giai hoặc POST /api/van-nam.',
+      'POST /api/chart, POST /api/bao-cao-nam, POST /api/tu-vi/luu-nien, POST /api/tu-vi/luan-giai, POST /api/tu-vi/phi-tinh hoặc POST /api/van-nam.',
   });
 });
 
@@ -196,5 +209,5 @@ server.listen(PORT, () => {
   console.log(`Tu Binh BE đang chạy tại http://localhost:${PORT}`);
   console.log('  GET  /health · /api/la-so/loai · /api/kinh-dich/danh-muc · /api/kinh-dich/que?so=N · /api/kinh-dich/truyen?id=…');
   console.log('  POST /api/chart, POST /api/van-nam  (body: ChartInput JSON của @tu-binh/engine)');
-  console.log('  POST /api/bao-cao-nam · POST /api/tu-vi/luu-nien · POST /api/tu-vi/luan-giai');
+  console.log('  POST /api/bao-cao-nam · POST /api/tu-vi/luu-nien · POST /api/tu-vi/luan-giai · POST /api/tu-vi/phi-tinh');
 });

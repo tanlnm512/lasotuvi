@@ -1,0 +1,725 @@
+{
+ "_ghiChu": "Đợt 9 — lá mẫu phủ CÁCH CỤC có điều kiện (cách của lá số + cách của đại hạn). Mỗi cách: một lá số (input) làm cách ấy khớp. Sinh bởi scripts/tu-vi-luan-dot7-phu-luat.ts --ghi; test luan-giai-tu-vi-dot9-cau-truc.test.ts đòi khớp đúng và không thiếu/Thừa.",
+ "mau": {
+  "kc_tap_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": "đại hạn Mệnh (Tỵ) 2–11 tuổi"
+  },
+  "kc_tap_04": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 16,
+    "minute": 11,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": "đại hạn Huynh Đệ (Thìn) 112–121 tuổi"
+  },
+  "kc_ban_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1986,
+     "month": 8,
+     "day": 7
+    },
+    "hour": 21,
+    "minute": 45,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_quy_19": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1986,
+     "month": 8,
+     "day": 7
+    },
+    "hour": 21,
+    "minute": 45,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_ban_08": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1960,
+     "month": 2,
+     "day": 14
+    },
+    "hour": 22,
+    "minute": 47,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_quy_13": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1960,
+     "month": 2,
+     "day": 14
+    },
+    "hour": 22,
+    "minute": 47,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_quy_21": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1960,
+     "month": 2,
+     "day": 14
+    },
+    "hour": 22,
+    "minute": 47,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_ban_07": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1991,
+     "month": 5,
+     "day": 10
+    },
+    "hour": 4,
+    "minute": 30,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_ban_04": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1959,
+     "month": 5,
+     "day": 11
+    },
+    "hour": 19,
+    "minute": 23,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_quy_09": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1959,
+     "month": 5,
+     "day": 11
+    },
+    "hour": 19,
+    "minute": 23,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "cg_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1956,
+     "month": 4,
+     "day": 25
+    },
+    "hour": 11,
+    "minute": 36,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "cg_04": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2007,
+     "month": 5,
+     "day": 20
+    },
+    "hour": 2,
+    "minute": 46,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_phu_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1961,
+     "month": 3,
+     "day": 20
+    },
+    "hour": 6,
+    "minute": 51,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "cg_07": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1955,
+     "month": 8,
+     "day": 6
+    },
+    "hour": 11,
+    "minute": 26,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_quy_18": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1955,
+     "month": 8,
+     "day": 6
+    },
+    "hour": 11,
+    "minute": 26,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_quy_14": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1959,
+     "month": 10,
+     "day": 6
+    },
+    "hour": 19,
+    "minute": 41,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_ban_05": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2011,
+     "month": 5,
+     "day": 17
+    },
+    "hour": 16,
+    "minute": 12,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_quy_23": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2011,
+     "month": 5,
+     "day": 17
+    },
+    "hour": 16,
+    "minute": 12,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_quy_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 17
+    },
+    "hour": 3,
+    "minute": 17,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_quy_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1981,
+     "month": 12,
+     "day": 17
+    },
+    "hour": 3,
+    "minute": 17,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "cg_06": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1988,
+     "month": 9,
+     "day": 24
+    },
+    "hour": 20,
+    "minute": 59,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_quy_27": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1973,
+     "month": 8,
+     "day": 18
+    },
+    "hour": 22,
+    "minute": 38,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_quy_07": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1954,
+     "month": 11,
+     "day": 6
+    },
+    "hour": 11,
+    "minute": 27,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_ban_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2002,
+     "month": 9,
+     "day": 1
+    },
+    "hour": 4,
+    "minute": 50,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_quy_25": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1993,
+     "month": 3,
+     "day": 9
+    },
+    "hour": 8,
+    "minute": 31,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_tap_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1993,
+     "month": 3,
+     "day": 9
+    },
+    "hour": 8,
+    "minute": 31,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": "đại hạn Nô Bộc (Tỵ) 54–63 tuổi"
+  },
+  "cg_05": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1949,
+     "month": 9,
+     "day": 7
+    },
+    "hour": 5,
+    "minute": 29,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "cg_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1993,
+     "month": 9,
+     "day": 6
+    },
+    "hour": 8,
+    "minute": 25,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_ban_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1970,
+     "month": 12,
+     "day": 8
+    },
+    "hour": 21,
+    "minute": 18,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_ban_06": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2007,
+     "month": 6,
+     "day": 24
+    },
+    "hour": 20,
+    "minute": 9,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_quy_04": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2007,
+     "month": 6,
+     "day": 24
+    },
+    "hour": 20,
+    "minute": 9,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_quy_16": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2007,
+     "month": 8,
+     "day": 5
+    },
+    "hour": 10,
+    "minute": 36,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_quy_12": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1973,
+     "month": 3,
+     "day": 28
+    },
+    "hour": 6,
+    "minute": 22,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_quy_24": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1978,
+     "month": 2,
+     "day": 6
+    },
+    "hour": 23,
+    "minute": 43,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_phu_05": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1971,
+     "month": 9,
+     "day": 9
+    },
+    "hour": 23,
+    "minute": 38,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_phu_06": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1972,
+     "month": 8,
+     "day": 16
+    },
+    "hour": 6,
+    "minute": 22,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "cg_02": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1989,
+     "month": 10,
+     "day": 8
+    },
+    "hour": 20,
+    "minute": 21,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_quy_01": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1989,
+     "month": 10,
+     "day": 8
+    },
+    "hour": 20,
+    "minute": 21,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_quy_22": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1989,
+     "month": 10,
+     "day": 8
+    },
+    "hour": 20,
+    "minute": 21,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_quy_15": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1994,
+     "month": 1,
+     "day": 24
+    },
+    "hour": 14,
+    "minute": 56,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_quy_26": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2008,
+     "month": 3,
+     "day": 20
+    },
+    "hour": 16,
+    "minute": 41,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_quy_20": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1977,
+     "month": 12,
+     "day": 7
+    },
+    "hour": 10,
+    "minute": 49,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_quy_05": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1974,
+     "month": 2,
+     "day": 4
+    },
+    "hour": 19,
+    "minute": 53,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_phu_03": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1999,
+     "month": 5,
+     "day": 21
+    },
+    "hour": 2,
+    "minute": 4,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_quy_17": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1956,
+     "month": 1,
+     "day": 21
+    },
+    "hour": 7,
+    "minute": 31,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_quy_08": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1950,
+     "month": 2,
+     "day": 23
+    },
+    "hour": 14,
+    "minute": 23,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_quy_06": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1992,
+     "month": 10,
+     "day": 2
+    },
+    "hour": 20,
+    "minute": 2,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
+  "kc_quy_11": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1989,
+     "month": 7,
+     "day": 13
+    },
+    "hour": 0,
+    "minute": 15,
+    "gender": "nam",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  }
+ }
+}

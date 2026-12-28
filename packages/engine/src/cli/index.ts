@@ -1,7 +1,8 @@
 import type { ChartInput, Chart } from '../engine';
 import {
   buildChart, buildBaoCaoNam, buildLuanGiaiVanNam, buildLuanGiaiTuVi, buildLaSoTuVi, luuNienTuVi, luuNhatLuuThoi, thangLuuCuaNgay, CAC_KIEU_LUU_THANG, CHE_DO_THANG_NHUAN, DAU_QUAN, LUU_NHAT_LUU_THOI, THU_TU_12_CUNG,
-  type CheDoThangNhuan, type KieuLuuThang, type LaSoTuVi, type LuuNienTuViKetQua,
+  buildLaSoPhiTinh,
+  type CheDoThangNhuan, type KieuLuuThang, type LaSoTuVi, type LuuNienTuViKetQua, type LaSoPhiTinh,
   type LuanGiaiVanNam, type DoanVanNam, type LuanGiaiTuVi, type DoanTuVi, type SaoOLuanGiai, type ThamKhaoSaoTuVi,
 } from '../engine';
 import {
@@ -49,6 +50,8 @@ interface Args {
   luanGiai: boolean;
   /** --luan-giai-nam <năm>: lưu niên trong phần luận giải Tử Vi (cùng --luan-giai) */
   luanGiaiNam?: number;
+  /** --phi-tinh: in thêm lá số 十八飛星 (Thập Bát Phi Tinh) — cùng --tu-vi */
+  phiTinh?: boolean;
 }
 
 function usage(): string {
@@ -59,7 +62,7 @@ function usage(): string {
             --luan (in thêm phần luận giải tiếng Việt)
             --que <1-64> (in nguyên văn Kinh Dịch của quẻ: quẻ từ, hào từ, tiểu tượng, Thoán, Văn ngôn)
             --truyen <he-tu-thuong|he-tu-ha|tu-quai|thuyet-quai|tap-quai> (in một truyện Thập Dực)
-            --tu-vi (lá số Tử Vi Đẩu Số: đủ sao, tứ hóa, đại hạn, lưu đại hạn) [--thang-nhuan theo-so-thang|nua-thang|thang-sau] [--triet-lo] [--luu-nien <năm> [--luu-thang dau-quan|tieu-han-nguoc|tieu-han-thuan|tieu-han] [--luu-ngay <ngày/tháng âm> [--luu-gio <giờ>] [--luu-nhuan]]
+            --tu-vi (lá số Tử Vi Đẩu Số: đủ sao, tứ hóa, đại hạn, lưu đại hạn) [--thang-nhuan theo-so-thang|nua-thang|thang-sau] [--triet-lo] [--phi-tinh (in thêm lá số 十八飛星 — Thập Bát Phi Tinh, data/tu-vi/thap-bat-phi-tinh.json)] [--luu-nien <năm> [--luu-thang dau-quan|tieu-han-nguoc|tieu-han-thuan|tieu-han] [--luu-ngay <ngày/tháng âm> [--luu-gio <giờ>] [--luu-nhuan]]
             --luan-giai (in thêm "LUẬN GIẢI TỬ VI (《紫微斗數全書》)": đối chiếu tên sao, Mệnh, 12 cung, đại hạn, lưu niên — ngầm bật --tu-vi) [--luan-giai-nam <năm> (1900-2100: luận lưu niên năm đó; thiếu → năm hiện tại)]
             --van-nam (in thêm "Luận đại vận & lưu niên": nhãn quan hệ vận/năm ↔ tứ trụ gốc, đoạn luanGiai có nguồn, bảng 10 năm) [--van-nam-nam <năm> (chỉ in chi tiết đoạn luanGiai của năm đó)]
   Ghi chú: --leap dùng cho tháng nhuận khi nhập lịch âm.`;
@@ -114,6 +117,8 @@ function parseArgs(argv: string[]): Args {
       args.truyen = v;
     } else if (a === '--tu-vi') {
       args.tuVi = true;
+    } else if (a === '--phi-tinh') {
+      args.phiTinh = true;
     } else if (a === '--thang-nhuan') {
       const v = argv[++i];
       if (!CHE_DO_THANG_NHUAN.includes(v as CheDoThangNhuan)) throw new Error(`--thang-nhuan chỉ nhận ${CHE_DO_THANG_NHUAN.join('|')}\n${usage()}`);
@@ -152,6 +157,7 @@ function parseArgs(argv: string[]): Args {
   if (args.luanGiai) args.tuVi = true;
   if (args.vanNamNam && !args.vanNam) throw new Error(`--van-nam-nam chỉ dùng cùng --van-nam\n${usage()}`);
   if (args.luuNien && !args.tuVi) throw new Error(`--luu-nien chỉ dùng cùng --tu-vi\n${usage()}`);
+  if (args.phiTinh && !args.tuVi) throw new Error(`--phi-tinh chỉ dùng cùng --tu-vi\n${usage()}`);
   if (args.thangNhuan && !args.tuVi) throw new Error(`--thang-nhuan chỉ dùng cùng --tu-vi\n${usage()}`);
   if (args.trietLo && !args.tuVi) throw new Error(`--triet-lo chỉ dùng cùng --tu-vi\n${usage()}`);
   if (args.luuThang && !args.tuVi) throw new Error(`--luu-thang chỉ dùng cùng --tu-vi\n${usage()}`);
@@ -487,6 +493,8 @@ function formatLuanGiaiTuVi(lg: LuanGiaiTuVi): string {
   for (const d of d8.menhTinhGio) inDoanTuVi(L, d);
   L.push('定时刻例 (tên gọi 12 giờ — tham khảo):');
   for (const d of d8.thamKhao) inDoanTuVi(L, d);
+  // đợt 9 — phần còn lại của sách: quá dài để in văn bản, chỉ tóm tắt một dòng (đầy đủ trong JSON/web)
+  L.push(`Phần còn lại của sách thứ hai (sach2): ${d8.sach2.length} đoạn tham khảo — xem JSON/web`);
   return L.join('\n');
 }
 
@@ -548,6 +556,22 @@ function formatTuVi(lsv: LaSoTuVi, ln?: LuuNienTuViKetQua, luuNgay?: { ngay: num
   return L.join('\n');
 }
 
+/** Đợt 9b — lá số 十八飛星: từng bước dựng số một dòng (moTa), đủ 12 cung theo thứ tự sách, Mệnh/Thân,
+ *  đại hạn/tiểu vận và khẩu quyết — port của _in() của oracle */
+function formatPhiTinh(pt: LaSoPhiTinh): string {
+  const L: string[] = [];
+  L.push('═════ LÁ SỐ THẬP BÁT PHI TINH (十八飛星) ═════');
+  for (const m of pt.moTa) L.push(`  ${m}`);
+  L.push(`  Mệnh ${pt.menh} · Thân ${pt.than} · ${pt.namCanChi} tháng ${pt.thang} ngày ${pt.ngay} giờ ${pt.chiGio} · can năm ${pt.canNhieu} theo sách`);
+  for (const c of pt.cung) L.push(`  [${String(c.thuTu).padStart(2)}] ${c.ten} (${c.chi}): ${c.sao.join(', ')}`);
+  L.push('');
+  L.push(`Đại hạn ${pt.daiHan.nhom} — ${pt.daiHan.moiCung}/cung, sách không ghi tuổi khởi hạn: ${pt.daiHan.thuTu.join(' → ')}`);
+  L.push(`Tiểu vận ${pt.tieuVan.nhom} — ${pt.tieuVan.moiCung}/cung: ${pt.tieuVan.thuTu.join(' → ')}`);
+  L.push('');
+  L.push(`Khẩu quyết: ${pt.khoQuyet.slice(0, 180)}…`);
+  return L.join('\n');
+}
+
 function main(): void {
   const args = parseArgs(process.argv.slice(2));
   if (args.que) {
@@ -589,13 +613,15 @@ function main(): void {
       : undefined;
     // thiếu --luan-giai-nam → luận lưu niên năm hiện tại (như BE và web)
     const lg = args.luanGiai ? buildLuanGiaiTuVi(lsv, [args.luanGiaiNam ?? new Date().getFullYear()]) : undefined;
+    const pt = args.phiTinh ? buildLaSoPhiTinh(lsv) : undefined;
     if (args.json) {
       // --luan-giai: { laSo, luanGiaiTuVi }; khi dùng thêm cờ cũ (--luu-nien/--luu-ngay) thì in kèm kết quả đó
-      if (lg) console.log(JSON.stringify({ laSo: lsv, luanGiaiTuVi: lg, ...(ln ? { luuNien: ln } : {}), ...(luuNgay ? { luuNgay: { ...luuNgay, ...luuNgayKq } } : {}) }, null, 2));
-      else console.log(JSON.stringify({ laSo: lsv, luuNien: ln, luuNgay: luuNgay && { ...luuNgay, ...luuNgayKq } }, null, 2));
+      if (lg) console.log(JSON.stringify({ laSo: lsv, luanGiaiTuVi: lg, ...(ln ? { luuNien: ln } : {}), ...(luuNgay ? { luuNgay: { ...luuNgay, ...luuNgayKq } } : {}), ...(pt ? { phiTinh: pt } : {}) }, null, 2));
+      else console.log(JSON.stringify({ laSo: lsv, luuNien: ln, luuNgay: luuNgay && { ...luuNgay, ...luuNgayKq }, ...(pt ? { phiTinh: pt } : {}) }, null, 2));
     } else {
       console.log(formatTuVi(lsv, ln, luuNgay));
       if (lg) console.log(formatLuanGiaiTuVi(lg));
+      if (pt) console.log(formatPhiTinh(pt));
     }
     return;
   }

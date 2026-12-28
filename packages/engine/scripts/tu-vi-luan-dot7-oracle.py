@@ -234,75 +234,8 @@ def nam_theo_chi(b, nam):
 
 
 # ═══════════ D. Cách cục ═══════════
-def danh_gia_dk(b, d, goc):
-    """(đúng, dòng mô tả) của MỘT điều kiện tại cung gốc `goc`."""
-    k = d['k']
-    if k == 'trong':
-        co = [t for s in d['sao'] for t in b.khop_ten(s, goc)]
-        dung = all(b.khop_ten(s, goc) for s in d['sao']) if d.get('tatCa') else bool(co)
-        nhan = ' + '.join(d['sao']) + (' (đủ)' if d.get('tatCa') else '')
-        return dung, f"trong {nhan} tại {goc['tenCung']}: " + (f"có {', '.join(dict.fromkeys(co))}" if co else 'không có') + f" → {'đúng' if dung else 'sai'}"
-    if k == 'donThu':
-        chinh = [s['ten'] for s in goc['saoTatCa'] if s['nhom'] == 'chính tinh']
-        dung = chinh == d['sao']
-        return dung, f"donThu {d['sao'][0]} là chính tinh duy nhất tại {goc['tenCung']}: chính tinh ở cung: {', '.join(chinh) or 'không có'} → {'đúng' if dung else 'sai'}"
-    if k == 'giap':
-        ket_qua, vi = [], []
-        dung = True
-        for nhom in d['sao']:
-            tim = next(((s, c) for s in nhom for c in b.ke(goc) if b.khop_ten(s, c)), None)
-            if tim is None:
-                ket_qua.append(f"{' / '.join(nhom)} không ở cung kề")
-                dung = False
-            else:
-                ket_qua.append(f"{tim[0]} ở {tim[1]['tenCung']} (kề)")
-                vi.append(tim[1]['chi'])
-        if dung and len(set(vi)) != 2:
-            dung = False
-            ket_qua.append('hai nhóm phải ở hai cung kề khác nhau')
-        return dung, f"giáp {' | '.join(' / '.join(x) for x in d['sao'])} quanh {goc['tenCung']}: " + '; '.join(ket_qua) + f" → {'đúng' if dung else 'sai'}"
-    if k == 'tup':
-        dong, dung = [], True
-        for s in d['sao']:
-            tim = [(t, c['tenCung']) for c in b.tph(goc) for t in b.khop_ten(s, c)]
-            if tim:
-                dong.append(f"{s} — {', '.join(dict.fromkeys(t for t, _ in tim))} ở {', '.join(dict.fromkeys(c for _, c in tim))}")
-            else:
-                dong.append(f"{s} — không có trong tam phương tứ chính")
-                dung = False
-        if not d['tatCa']:
-            dung = any(not x.endswith('không có trong tam phương tứ chính') for x in dong)
-        nhan = ' + '.join(d['sao']) + (' (đủ)' if d['tatCa'] else ' (ít nhất một)')
-        return dung, f"tup {nhan} — tam phương tứ chính của {goc['tenCung']}: " + '; '.join(dong) + f" → {'đúng' if dung else 'sai'}"
-    if k == 'doi':
-        co = [t for s in d['sao'] for t in b.khop_ten(s, b.doi(goc))]
-        dung = bool(co)
-        return dung, f"đối {' + '.join(d['sao'])} — cung đối {b.doi(goc)['tenCung']}: " + (f"có {', '.join(co)}" if co else 'không có') + f" → {'đúng' if dung else 'sai'}"
-    if k == 'chi':
-        dung = goc['chi'] in d['chi']
-        return dung, f"chi {goc['tenCung']} ở {goc['chi']}: " + (f"thuộc {', '.join(d['chi'])}" if dung else f"không thuộc {', '.join(d['chi'])}") + f" → {'đúng' if dung else 'sai'}"
-    if k == 'doSang':
-        # chỉ xét các sao trong danh sách CÓ MẶT ở cung; không sao nào có mặt → sai
-        dong = []
-        dung = True
-        for s in d['sao']:
-            tim = [(x, b.khop_ten(s, {'saoTatCa': [x]})[0]) for x in goc['saoTatCa'] if b.khop_ten(s, {'saoTatCa': [x]})]
-            if not tim:
-                continue
-            for x, nhan in tim:
-                ok = x.get('doSang') in d['muc']
-                dung = dung and ok
-                dong.append(f"{nhan} độ sáng {x.get('doSang') or 'không ghi'} ∈ {', '.join(d['muc'])} ({'đúng' if ok else 'sai'})")
-        if not dong:
-            dung = False
-            dong.append('không sao nào trong danh sách ở ' + goc['tenCung'])
-        return dung, f"độ sáng {' + '.join(d['sao'])} tại {goc['tenCung']}: " + '; '.join(dong) + f" → {'đúng' if dung else 'sai'}"
-    if k == 'laThan':
-        dung = b.than is not None and b.than['chi'] == goc['chi']
-        return dung, f"Thân cung tại {goc['tenCung']}: " + (f"Thân cung là {b.than['tenCung']}" if b.than else 'lá số không có Thân cung') + f" → {'đúng' if dung else 'sai'}"
-    raise KeyError(k)
-
-
+# đợt 9: điều kiện cách cục dùng đúng bộ đánh giá dg() của bảng luật (đủ mọi loại predicate: khongVong, lucHop, laCung, vongNapAm…);
+# trước đợt 9 có bộ riêng nên cách đòi Không Vong / 见前批注 phải ghi "không dò".
 def cach_cuc(b):
     kq = []
     for id_, rule in D['cachRule'].items():
@@ -311,14 +244,17 @@ def cach_cuc(b):
             kq.append(b.doan(id_, f"Cách cục {d['tenViet']} ({d['ten']}) — {d['tenMucViet']}: không dò", [f"không dò: {rule['khongDo']}"], 'không dò'))
             continue
         mo_ta, theo_cung = [], []
+        goc_cung_khop = None
         for ten in rule['cung']:
             goc = b.than if ten == 'Thân' else next((c for c in b.cung if c['tenCung'] == ten), None)
             if goc is None:
                 theo_cung.append(False)
                 mo_ta.append(f"[{ten}] lá số không có cung này → sai")
                 continue
-            ket = [danh_gia_dk(b, dk, goc) for dk in rule['dk']]
+            ket = [dg(b, dk, goc, None) for dk in rule['dk']]
             theo_cung.append(all(x[0] for x in ket))
+            if theo_cung[-1] and goc_cung_khop is None:
+                goc_cung_khop = goc
             mo_ta += [f"[{ten}] {x[1]}" for x in ket]
         khop = any(theo_cung)  # cách ghi ở Mệnh/Thân (身命): MỘT trong các cung thoả là đủ
         if rule.get('them'):
@@ -326,7 +262,15 @@ def cach_cuc(b):
         mo_ta += [f"không kiểm được: {x}" for x in rule.get('khongKiem', [])]
         chu_de = b.dien('cachCuc', {'tenViet': d['tenViet'], 'ten': d['ten'], 'muc': d['tenMucViet'], 'dinhNghiaViet': d['dich'].split('\n')[0]})
         tt = 'khớp' if khop else 'không khớp'
-        kq.append(b.doan(id_, chu_de, mo_ta, tt))
+        doan_ = b.doan(id_, chu_de, mo_ta, tt)
+        if khop and rule.get('bt'):
+            # đợt 9 — biến thể của cách: kiểm tại cung KHỚP ĐẦU (thứ tự rule['cung']), in kèm, không làm đổi trạng thái khớp
+            goc_ = goc_cung_khop
+            doan_['bienThe'] = [{'moTa': y['moTa'], 'dung': (all(x[0] for x in kq_) if kq_ else None), 'ketQua': [x[1] for x in kq_]}
+                                for y in rule['bt'] for kq_ in [[dg(b, z, goc_, None) for z in y.get('dk', [])]]]
+        if khop and rule.get('ghiChu'):
+            doan_['ghiChu'] = rule['ghiChu']
+        kq.append(doan_)
         if id_ + '_t' in DOAN:
             kq.append(b.doan(id_ + '_t', f"Thơ minh họa cách {d['tenViet']} — {DOAN[id_ + '_t']['tenMucViet']}", [f"cách {tt}"], tt))
     return kq
@@ -425,6 +369,44 @@ def _co_loai(b, loai, cung):
 
 def _cung_ten(b, ten):
     return b.than if ten == 'Thân' else next((c for c in b.cung if c['tenCung'] == ten), None)
+
+
+# ═══════════ đợt 9 — ba định nghĩa có nguồn (port của src/tu-vi/dinh-nghia-dot9.ts; tính ĐỘC LẬP từ data, không gọi engine TS) ═══════════
+_GOC = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..'))
+
+
+def _triet_lo_khong_vong(can_nam):
+    """[Triệt Lộ, Không Vong] theo can năm — đọc thẳng bảng của data/tu-vi/sao-tap-quy.json (hai sao tuỳ chọn)."""
+    tq = json.load(open(os.path.join(_GOC, 'packages', 'engine', 'data', 'tu-vi', 'sao-tap-quy.json'), encoding='utf-8'))['sao']
+    return [next(s for s in tq if s['ten'] == ten)['ma'][can_nam] for ten in ('Triệt Lộ', 'Không Vong')]
+
+
+def _tuan_khong(can_nam, chi_nam):
+    """Hai chi 旬空 của tuần chứa can-chi năm (甲子旬中空戌亥 …): hai chi kế tiếp sau chi ghép với can Quý."""
+    CAN = ['Giáp', 'Ất', 'Bính', 'Đinh', 'Mậu', 'Kỷ', 'Canh', 'Tân', 'Nhâm', 'Quý']
+    chi_quy = (CHI.index(chi_nam) + CAN.index('Quý') - CAN.index(can_nam)) % 12
+    return [CHI[(chi_quy + 1) % 12], CHI[(chi_quy + 2) % 12]]
+
+
+def _vong_nap_am(can_nam, chi_nam):
+    """(tên nạp âm, ngũ hành, [12 chi theo 12 giai đoạn]) của năm sinh — data/rules/na-am.json + data/tu-vi/nap-am-truong-sinh.json."""
+    na = json.load(open(os.path.join(_GOC, 'packages', 'engine', 'data', 'rules', 'na-am.json'), encoding='utf-8'))['naAm']
+    dong = next(x for x in na if f'{can_nam} {chi_nam}' in x['cacCanChi'])
+    bang = json.load(open(os.path.join(_GOC, 'packages', 'engine', 'data', 'tu-vi', 'nap-am-truong-sinh.json'), encoding='utf-8'))['theoNguHanh']
+    return dong['ten'], dong['nguHanh'], bang[dong['nguHanh']]
+
+
+def _chi_luc_hop(chi):
+    """Chi lục hợp với `chi` (Tý–Sửu, Dần–Hợi, Mão–Tuất, Thìn–Dậu, Tỵ–Thân, Ngọ–Mùi) — data/rules/tuong-tac-chi.json."""
+    cac_cap = [x['cap'] for x in json.load(open(os.path.join(_GOC, 'packages', 'engine', 'data', 'rules', 'tuong-tac-chi.json'), encoding='utf-8'))['lucHop']['cacCap']]
+    return next((b if chi == a else a) for a, b in cac_cap if chi in (a, b))
+
+
+_NAP_AM_DOT9 = json.load(open(os.path.join(_GOC, 'packages', 'engine', 'data', 'tu-vi', 'nap-am-truong-sinh.json'), encoding='utf-8'))
+_GIAI_DOAN = [g['viet'] for g in _NAP_AM_DOT9['giaiDoan']]           # Trường Sinh · Mộc Dục · … · Dưỡng (12, thứ tự của bảng)
+_BANG_NAP_AM = _NAP_AM_DOT9['theoNguHanh']                            # {hành: [12 chi theo thứ tự 12 giai đoạn]}
+_NGU_HANH_SAO = {t: v['cacHanh'] for t, v in json.load(open(os.path.join(_GOC, 'packages', 'engine', 'data', 'tu-vi', 'ngu-hanh-sao.json'), encoding='utf-8'))['theoSao'].items()}
+_HANH_SINH = {'Mộc': 'Hỏa', 'Hỏa': 'Thổ', 'Thổ': 'Kim', 'Kim': 'Thủy', 'Thủy': 'Mộc'}   # 五行相生 — cùng bảng với hanhSinhRa() của bản TS
 
 
 def _cuoi(dung):
@@ -533,7 +515,8 @@ def dg(b, d, goc, ctx):
     if k in ('khong', 'tatCa', 'batKy'):
         ket = [dg(b, x, goc, ctx) for x in d['ds']]
         if k == 'khong':
-            return all(not x[0] for x in ket), 'KHÔNG: ' + ' · '.join(x[1] for x in ket), []
+            kq_ = all(not x[0] for x in ket)
+            return kq_, 'KHÔNG (mọi điều kiện con phải sai): ' + ' · '.join(x[1] for x in ket) + (' ⇒ phủ định đúng' if kq_ else ' ⇒ phủ định sai'), []   # đợt 9: in cả kết luận của CẢ DÒNG
         dung = all(x[0] for x in ket) if k == 'tatCa' else any(x[0] for x in ket)
         nhan = d.get('nhan') or [None] * len(ket)
         return dung, ('đủ tất cả: ' if k == 'tatCa' else 'một trong: ') + ' · '.join((f"[{n}] " if n else '') + x[1] for n, x in zip(nhan, ket)) + _cuoi(dung), \
@@ -545,6 +528,95 @@ def dg(b, d, goc, ctx):
         chi_sinh = b.lsv['namCanChi'].split(' ')[1]
         dung = chi_sinh in d['chi']
         return dung, f"chi năm sinh nhắc: {', '.join(d['chi'])} — lá số {chi_sinh} ({'khớp' if dung else 'không khớp'})", []
+    if k == 'saoChiVi':
+        # đợt 9 — sao ở vị trí vi (trong = cùng cung · tup = tam phương tứ chính · doi = cung đối · ke = kề) của cung đang xét,
+        # đứng tại chi ∈ chi (bỏ trống = mọi chi) và [nếu đòi] ở cung 空亡 (日月反背 ở tam phương · 禄马空亡 của hạn)
+        can_nam, chi_nam = b.lsv['namCanChi'].split(' ')
+        triet_lo, khong_vong = _triet_lo_khong_vong(can_nam)
+        tuan = _tuan_khong(can_nam, chi_nam)
+
+        def _kv(chi_, loai_):
+            la_triet, la_tuan = chi_ in (triet_lo, khong_vong), chi_ in tuan
+            return la_triet if loai_ == 'triet' else la_tuan if loai_ == 'tuan' else la_triet or la_tuan
+        vi = d.get('vi', 'trong')
+        cac = [b.doi(goc)] if vi == 'doi' else list(b.ke(goc)) if vi == 'ke' else list(b.tph(goc)) if vi == 'tup' else [goc]
+        chi, kv = d.get('chi', []), d.get('khongVong')
+        tim = []
+        for c in cac:
+            if (chi and c['chi'] not in chi) or (kv and not _kv(c['chi'], kv)):
+                continue
+            for st in d['sao']:
+                kq_ = b.khop_ten(st, c)
+                if kq_:
+                    tim.append((kq_[0], c))
+        ten_vi = {'doi': 'cung đối', 'ke': 'một trong hai cung kề', 'tup': 'tam phương tứ chính', 'trong': 'cùng cung'}[vi]
+        nhan = '截空' if kv == 'triet' else '旬空' if kv == 'tuan' else '截空 hoặc 旬空'
+        return (bool(tim), f"{' + '.join(d['sao'])} ở " + ('' if vi == 'trong' else ten_vi + ' của ') + goc['tenCung']
+                + (f" tại chi ∈ {', '.join(chi)}" if chi else '')
+                + (f" và ở cung 空亡 ({nhan} năm {can_nam}: 截路 {triet_lo}/{khong_vong}, 旬空 {', '.join(tuan)})" if kv else '')
+                + ': ' + ('; '.join(f"{t} ở {c['tenCung']} ({c['chi']})" for t, c in tim) if tim else 'không có') + _cuoi(bool(tim)),
+                _duy_nhat([t for t, _ in tim]))
+    if k == 'khongVong':
+        # đợt 9 — 空亡 = 截路空亡 (theo can năm) + 旬空 (theo tuần năm sinh); port của src/tu-vi/dinh-nghia-dot9.ts
+        can_nam, chi_nam = b.lsv['namCanChi'].split(' ')
+        triet_lo, khong_vong = _triet_lo_khong_vong(can_nam)
+        tuan = _tuan_khong(can_nam, chi_nam)
+        la_triet = goc['chi'] in (triet_lo, khong_vong)
+        la_tuan = goc['chi'] in tuan
+        loai = d['loai']
+        dung = la_triet if loai == 'triet' else la_tuan if loai == 'tuan' else la_triet or la_tuan
+        return dung, (f"空亡 tại {goc['tenCung']} ({goc['chi']}): 截路空亡 năm {can_nam} — Triệt Lộ ở {triet_lo}, Không Vong ở {khong_vong} ({'trúng' if la_triet else 'không trúng'}); "
+                      f"旬空 tuần năm {b.lsv['namCanChi']} — {', '.join(tuan)} ({'trúng' if la_tuan else 'không trúng'}); "
+                      f"câu đòi {'截空' if loai == 'triet' else '旬空' if loai == 'tuan' else '截空 hoặc 旬空'}") + _cuoi(dung), []
+    if k == 'ngayDem':
+        chi_gio = CHI[((b.lsv['input']['hour'] + 1) // 2) % 12]
+        la_ngay = chi_gio in ('Mão', 'Thìn', 'Tỵ', 'Ngọ', 'Mùi', 'Thân')
+        loai = d['loai']
+        dung = (loai == 'ngay') == la_ngay
+        return dung, (f"sinh ban {'ngày' if la_ngay else 'đêm'}: giờ {chi_gio} ({'Mão–Thân' if la_ngay else 'Dậu–Dần'}); "
+                      f"câu đòi {'昼生 (sinh ban ngày)' if loai == 'ngay' else '夜生 (sinh ban đêm)'} ({'khớp' if dung else 'không khớp'})"), []
+    if k == 'vongNapAm':
+        can_nam, chi_nam = b.lsv['namCanChi'].split(' ')
+        ten_na, ngu_hanh, chi_theo_giai_doan = _vong_nap_am(can_nam, chi_nam)
+        x = _GIAI_DOAN[chi_theo_giai_doan.index(goc['chi'])] if goc['chi'] in chi_theo_giai_doan else None   # giai đoạn NẰM TẠI chi của cung (đợt 9 sửa: trước đó tra ngược chiều)
+        ten_dk = d['ten']
+        dung = x in ten_dk
+        return dung, (f"vòng nạp âm năm {b.lsv['namCanChi']} ({ten_na} — hành {ngu_hanh}) tại {goc['tenCung']}: {x}" +
+                      (f" ∈ {', '.join(ten_dk)}" if dung else f" (câu nêu {', '.join(ten_dk)})") + _cuoi(dung)), ([x] if dung else [])
+    if k == 'chiGioSinh':
+        chi_gio = CHI[((b.lsv['input']['hour'] + 1) // 2) % 12]      # cùng cách an Văn Xương/Văn Khúc: 23:00–00:59 = Tý …
+        dung = chi_gio in d['chi']
+        return dung, f"chi giờ sinh nhắc: {', '.join(d['chi'])} — lá số {chi_gio} ({'khớp' if dung else 'không khớp'})", []
+    if k == 'lucHop':
+        # đợt 9 — nhóm sao ở cung LỤC HỢP với cung đang xét (明禄暗禄: "寅与亥合")
+        hop = _chi_luc_hop(goc['chi'])
+        c_hop = next(c for c in b.cung if c['chi'] == hop)
+        co = _duy_nhat([t for s in d['sao'] for t in b.khop_ten(s, c_hop)])
+        dung = bool(co)
+        return dung, (f"lục hợp với {goc['tenCung']} ({goc['chi']}–{hop}): " + (f"có {', '.join(co)} ở {c_hop['tenCung']}" if co else 'không có')) + _cuoi(dung), co
+    if k == 'laCung':
+        # đợt 9 — cung đang xét LÀ một trong các cung đích danh của lá số (Thân: so qua chi Thân cung)
+        dung = any(t == goc['tenCung'] or (t == 'Thân' and b.than is not None and b.than['chi'] == goc['chi']) for t in d['cung'])
+        return dung, f"cung đang xét {goc['tenCung']} ({goc['chi']}): {'thuộc' if dung else 'không thuộc'} {', '.join(d['cung'])}" + _cuoi(dung), []
+    if k == 'saoSinhNapAm':
+        # đợt 9 — sao ở cung đang xét có ngũ hành SINH RA ngũ hành nạp âm của năm sinh (绝处逢生: "得金星在巳生水不绝"; 余仿此)
+        can_nam, chi_nam = b.lsv['namCanChi'].split(' ')
+        ngu_hanh = _vong_nap_am(can_nam, chi_nam)[1]
+        hanh_sinh = _HANH_SINH[ngu_hanh]
+        co = _duy_nhat([s['ten'] for s in goc['saoTatCa'] if hanh_sinh in _NGU_HANH_SAO.get(s['ten'], [])])
+        dung = bool(co)
+        return dung, (f"sao hành {hanh_sinh} (sinh hành {ngu_hanh} của nạp âm năm {b.lsv['namCanChi']}) tại {goc['tenCung']}: " + (f"có {', '.join(co)}" if co else 'không có')) + _cuoi(dung), co
+    if k == 'saoGiaiDoan':
+        # đợt 9 — sao (một trong danh sách) ở cung đang xét, tại đúng cung là đất <giai đoạn> của NGŨ HÀNH CỦA SAO ấy (杀临绝地)
+        gdo = d['giaiDoan']
+        tim = [(s['ten'], h) for s in goc['saoTatCa'] if s['ten'] in d['sao'] and s['ten'] in _NGU_HANH_SAO for h in _NGU_HANH_SAO[s['ten']]]
+        dung = [(t, h, _BANG_NAP_AM[h][_GIAI_DOAN.index(gdo)]) for t, h in tim if _BANG_NAP_AM[h][_GIAI_DOAN.index(gdo)] == goc['chi']]
+        if not tim:
+            dong_ = [f"không có sao nào trong danh sách (có ngũ hành trong bảng sách) ở {goc['tenCung']}"]
+        else:
+            dong_ = [f"{t} (hành {h}) → {gdo} ở {_BANG_NAP_AM[h][_GIAI_DOAN.index(gdo)]}{' (trúng)' if (t, h, goc['chi']) in dung else ''}" for t, h in tim]
+        co = _duy_nhat([t for t, _, _ in dung])
+        return bool(dung), f"đất {gdo} của ngũ hành sao tại {goc['tenCung']} ({goc['chi']}): " + '; '.join(dong_) + _cuoi(bool(dung)), co
     if k == 'gioiTinh':
         dung = b.la_nu == (d['g'] == 'nu')
         return dung, f"giới tính: câu nói {'nữ mệnh' if d['g'] == 'nu' else 'nam mệnh'} — lá số {'nữ' if b.la_nu else 'nam'} ({'khớp' if dung else 'không khớp'})", []
@@ -797,7 +869,47 @@ def _in_doan(y):
         print('     ' + ('✓' if bt['dung'] else '✗' if bt['dung'] is False else '·'), bt['moTa'], '— ', ' · '.join(bt['ketQua']))
 
 
-if __name__ == '__main__':
+def in_danh_gia(b, id_doan):
+    """--danh-gia ID: in TỪNG dòng đánh giá điều kiện của các câu luật có id chứa ID, tại mọi cung luật áp — kể cả câu KHÔNG khớp
+    (kết quả bình thường chỉ liệt kê câu khớp). Dùng để soát bảng luật khi một câu không bao giờ khớp lá nào."""
+    for id_, d in DOAN.items():
+        if id_doan not in id_ or d['nhom'] != 'G.toHop':
+            continue
+        luat = (d.get('phanTich') or {}).get('luat')
+        if luat is None:
+            continue
+        print(f"\n[#] {id_}\n  câu: {d['phanTich'].get('cau', '')}")
+        if luat.get('nd'):
+            print('  không dò:', luat['nd'])
+            continue
+        if luat['nguCanh'] == 'luu':
+            print('  luật lưu niên — cần --luu-nien-file để có ngữ cảnh năm')
+            continue
+        for c in b.cung:
+            if not _cung_ap(b, luat, c):
+                continue
+            ket = [dg_han(b, x, c, None) if luat['nguCanh'] == 'han' else dg(b, x, c, None) for x in luat['dk']]
+            if not ket:
+                print(f"  {c['tenCung']} ({c['chi']}): không có điều kiện")
+                continue
+            print(f"  {c['tenCung']} ({c['chi']}): {'KHỚP' if all(x[0] for x in ket) else 'không khớp'}")
+            for x in ket:
+                print('     ', x[1])
+
+
+def _nhan_phan_tu(x):
+    """Nhãn một phần tử của danh sách kết quả khi in: đoạn đơn có 'id'; khối gom nhiều đoạn có 'doan' (đợt 7 theo khối);
+    còn lại (đoạn đợt 7 lấy thẳng từ data, không có 'id') lấy tên có sẵn."""
+    if 'id' in x:
+        return x['id']
+    if 'doan' in x:
+        return '## ' + str(x.get('tenKhoiViet') or x.get('tenViet') or x.get('ten') or '?') + f" ({len(x['doan'])})"
+    return '~' + str(x.get('idDoan') or x.get('mauChuDe') or list(x.keys())[:4])
+
+
+def _main():
+    # Thân chương trình chạy từ dòng lệnh. Đặt ở dạng hàm và gọi Ở CUỐI FILE: dg_han/cach_han (đợt 8) định nghĩa bên dưới —
+    # nếu khối `if __name__` đứng trước chúng thì chạy `python3 oracle.py` sẽ NameError (test vẫn xanh vì import cả module).
     f = sys.argv[1]
     cac_nam = [int(x) for x in (sys.argv[sys.argv.index('--nam') + 1].split(',') if '--nam' in sys.argv else ['2027', '2028'])]
     doc = json.load(open(f, encoding='utf-8'))
@@ -817,15 +929,17 @@ if __name__ == '__main__':
             print(f'== {m}:', v if m == 'demLuat' else {k: [x['id'] for x in xs] for k, xs in v.items()} if m != 'luuLuat' else
                   {n: {k: [x['id'] for x in xs] for k, xs in mm.items()} for n, mm in v.items()})
         elif isinstance(v, dict) and m != 'nam':
-            print(f'== {m}:', {k: [x['id'] for x in xs] for k, xs in v.items()})
+            print(f'== {m}:', {k: [_nhan_phan_tu(x) for x in xs] for k, xs in v.items()})
         elif m == 'nam':
-            print('== nam:', {k: [x['id'] for x in xs] for k, xs in v.items()})
+            print('== nam:', {k: [_nhan_phan_tu(x) for x in xs] for k, xs in v.items()})
         elif m == 'thamKhaoSao':
             print(f'== {m}: {len(v)} mục ·', [(x['tenKhoiViet'], len(x['doan'])) for x in v])
         else:
-            print(f'== {m}: {len(v)} đoạn ·', [(x['id'], x.get('trangThai')) for x in v][:40])
+            print(f'== {m}: {len(v)} đoạn ·', [(_nhan_phan_tu(x), x.get('trangThai')) for x in v][:40])
     if '--xem' in sys.argv:
         _in_muc(sys.argv[sys.argv.index('--xem') + 1], kq[sys.argv[sys.argv.index('--xem') + 1]])
+    if '--danh-gia' in sys.argv:                     # soát từng điều kiện của một câu (kể cả câu không khớp)
+        in_danh_gia(BoDem(lsv), sys.argv[sys.argv.index('--danh-gia') + 1])
 
 
 # ═══════════ I. Đợt 8 — 定杂局: 8 cách của ĐẠI HẠN (cachHanRule), đánh giá tại từng đại hạn ═══════════
@@ -865,3 +979,7 @@ def cach_han(b):
                                'khớp' if khop else 'không khớp'))
         kq.append({k: han[k] for k in ('chiSo', 'tenCung', 'chiCung', 'tuoiBatDau', 'tuoiKetThuc', 'namBatDau', 'namKetThuc')} | {'doan': doan})
     return kq
+
+
+if __name__ == '__main__':
+    _main()

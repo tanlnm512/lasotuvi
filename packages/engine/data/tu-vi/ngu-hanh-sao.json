@@ -1,0 +1,414 @@
+{
+ "source": "Ngũ hành của từng sao — 《紫微斗数捷览》 bài 诸星属五行 (https://shixingji.club/public/ziweidoushujielan, bản điểm hiệu 心一堂 của 明刊本; bản lưu raw/nguon-dot9/shixingji.club/ziweidoushujielan.txt, dòng 839–965; đối chiếu thêm dòng 2121, 3603, 3813) + 《紫微斗數全書》 卷一 (https://zh.wikisource.org/wiki/紫微斗數全書/卷一 revid 13706661; raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-1.wiki.txt) mục 問…所主若何 / 歌曰 và 卷二 (https://zh.wikisource.org/wiki/紫微斗數全書/卷二 revid 1963110; raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-2.wiki.txt) mục 论诸星分属南北斗化吉凶并分属五行 (dòng 228–249). Đợt 9, 28/12/2026.",
+ "methodFlag": "CUT-MAY-FROM-RAW",
+ "khoQuyet": "Mỗi câu của bài thơ / mỗi câu 答曰 ghi \"sao 属 hành\": cắt đúng các ký tự đứng sau 属 (金木水火土) làm ngũ hành của sao. 左属土星右水星 → 左辅 Thổ, 右弼 Thủy; 火铃 = 火星 + 铃星; 劫空 = 地劫 + 天空 (Địa Không). Khi sách chép hai hành (水金 · 水木 · 火金 · 水、金) hoặc sách khác chép khác thì GHI ĐỦ vào cacHanh.",
+ "nguon": {
+  "jielan": {
+   "ten": "《紫微斗数捷览》 诸星属五行",
+   "raw": "raw/nguon-dot9/shixingji.club/ziweidoushujielan.txt",
+   "url": "https://shixingji.club/public/ziweidoushujielan",
+   "dòng": [
+    839,
+    845,
+    851,
+    857,
+    863,
+    869,
+    875,
+    881,
+    887,
+    893,
+    899,
+    905,
+    911,
+    917,
+    923,
+    929,
+    935,
+    941,
+    947,
+    953,
+    959,
+    965,
+    2121,
+    3603,
+    3813
+   ],
+   "sha256": "13d7eb7aaa07295f5ae7908828ea5978b1b908cf63d19ba801d8adb725ba1f2e"
+  },
+  "quanShu1": {
+   "ten": "《紫微斗數全書》 卷一 問…所主若何 / 歌曰",
+   "raw": "raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-1.wiki.txt",
+   "url": "https://zh.wikisource.org/wiki/紫微斗數全書/卷一",
+   "revid": "13706661",
+   "dòng": [
+    217,
+    239,
+    251,
+    266,
+    271,
+    281,
+    285,
+    290,
+    297,
+    316,
+    321,
+    326,
+    331,
+    336,
+    352
+   ],
+   "sha256": "619818cc77128ed58e44e4a73d638cdaea59be6b5aa1b0a6ab7fc8192f50520e"
+  },
+  "quanShu2": {
+   "ten": "《紫微斗數全書》 卷二 论诸星分属南北斗化吉凶并分属五行",
+   "raw": "raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-2.wiki.txt",
+   "url": "https://zh.wikisource.org/wiki/紫微斗數全書/卷二",
+   "revid": "1963110",
+   "dòng": [
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249
+   ],
+   "sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72"
+  }
+ },
+ "theoSao": {
+  "Tử Vi": {
+   "cacHanh": [
+    "Thổ"
+   ],
+   "nguon": {
+    "Thổ": [
+     "捷览 839",
+     "全書卷一 217",
+     "全書卷一 239",
+     "全書卷二 230"
+    ]
+   }
+  },
+  "Thiên Cơ": {
+   "cacHanh": [
+    "Mộc"
+   ],
+   "nguon": {
+    "Mộc": [
+     "捷览 845",
+     "全書卷一 251",
+     "全書卷二 231"
+    ]
+   }
+  },
+  "Thái Dương": {
+   "cacHanh": [
+    "Hỏa"
+   ],
+   "nguon": {
+    "Hỏa": [
+     "捷览 851",
+     "全書卷一 266",
+     "全書卷一 271",
+     "全書卷二 233"
+    ]
+   }
+  },
+  "Vũ Khúc": {
+   "cacHanh": [
+    "Kim"
+   ],
+   "nguon": {
+    "Kim": [
+     "捷览 857",
+     "全書卷一 281",
+     "全書卷二 236"
+    ]
+   }
+  },
+  "Thiên Đồng": {
+   "cacHanh": [
+    "Thủy",
+    "Kim"
+   ],
+   "nguon": {
+    "Thủy": [
+     "捷览 863",
+     "全書卷一 285",
+     "全書卷二 234"
+    ],
+    "Kim": [
+     "全書卷二 234"
+    ]
+   }
+  },
+  "Liêm Trinh": {
+   "cacHanh": [
+    "Hỏa"
+   ],
+   "nguon": {
+    "Hỏa": [
+     "捷览 869",
+     "捷览 2121",
+     "全書卷一 290",
+     "全書卷二 235"
+    ]
+   }
+  },
+  "Thiên Phủ": {
+   "cacHanh": [
+    "Thổ"
+   ],
+   "nguon": {
+    "Thổ": [
+     "捷览 875",
+     "全書卷一 297",
+     "全書卷二 237"
+    ]
+   }
+  },
+  "Thái Âm": {
+   "cacHanh": [
+    "Thủy"
+   ],
+   "nguon": {
+    "Thủy": [
+     "捷览 881",
+     "全書卷二 238"
+    ]
+   }
+  },
+  "Tham Lang": {
+   "cacHanh": [
+    "Mộc",
+    "Thủy"
+   ],
+   "nguon": {
+    "Mộc": [
+     "捷览 887",
+     "全書卷二 239"
+    ],
+    "Thủy": [
+     "全書卷二 239"
+    ]
+   }
+  },
+  "Cự Môn": {
+   "cacHanh": [
+    "Thổ",
+    "Thủy",
+    "Kim"
+   ],
+   "nguon": {
+    "Thổ": [
+     "捷览 893"
+    ],
+    "Thủy": [
+     "全書卷一 316",
+     "全書卷二 240"
+    ],
+    "Kim": [
+     "全書卷一 316"
+    ]
+   }
+  },
+  "Thiên Tướng": {
+   "cacHanh": [
+    "Thủy",
+    "Mộc"
+   ],
+   "nguon": {
+    "Thủy": [
+     "捷览 899",
+     "全書卷一 321",
+     "全書卷一 326",
+     "全書卷二 241"
+    ],
+    "Mộc": [
+     "捷览 3603"
+    ]
+   }
+  },
+  "Thiên Lương": {
+   "cacHanh": [
+    "Thổ"
+   ],
+   "nguon": {
+    "Thổ": [
+     "捷览 905",
+     "全書卷一 331",
+     "全書卷一 336",
+     "全書卷二 242"
+    ]
+   }
+  },
+  "Thất Sát": {
+   "cacHanh": [
+    "Kim",
+    "Hỏa"
+   ],
+   "nguon": {
+    "Kim": [
+     "捷览 911",
+     "捷览 2121",
+     "全書卷二 243"
+    ],
+    "Hỏa": [
+     "全書卷二 243"
+    ]
+   }
+  },
+  "Phá Quân": {
+   "cacHanh": [
+    "Thủy"
+   ],
+   "nguon": {
+    "Thủy": [
+     "捷览 917",
+     "全書卷一 352",
+     "全書卷二 244"
+    ]
+   }
+  },
+  "Tả Phụ": {
+   "cacHanh": [
+    "Thổ"
+   ],
+   "nguon": {
+    "Thổ": [
+     "捷览 923",
+     "捷览 3813"
+    ]
+   }
+  },
+  "Hữu Bật": {
+   "cacHanh": [
+    "Thủy"
+   ],
+   "nguon": {
+    "Thủy": [
+     "捷览 923",
+     "捷览 3813"
+    ]
+   }
+  },
+  "Văn Khúc": {
+   "cacHanh": [
+    "Thủy"
+   ],
+   "nguon": {
+    "Thủy": [
+     "捷览 929",
+     "全書卷二 246"
+    ]
+   }
+  },
+  "Văn Xương": {
+   "cacHanh": [
+    "Kim"
+   ],
+   "nguon": {
+    "Kim": [
+     "捷览 935",
+     "全書卷二 245"
+    ]
+   }
+  },
+  "Lộc Tồn": {
+   "cacHanh": [
+    "Thổ"
+   ],
+   "nguon": {
+    "Thổ": [
+     "捷览 941",
+     "全書卷二 232"
+    ]
+   }
+  },
+  "Kình Dương": {
+   "cacHanh": [
+    "Kim"
+   ],
+   "nguon": {
+    "Kim": [
+     "捷览 947"
+    ]
+   }
+  },
+  "Đà La": {
+   "cacHanh": [
+    "Hỏa"
+   ],
+   "nguon": {
+    "Hỏa": [
+     "捷览 953"
+    ]
+   }
+  },
+  "Hỏa Tinh": {
+   "cacHanh": [
+    "Hỏa"
+   ],
+   "nguon": {
+    "Hỏa": [
+     "捷览 959"
+    ]
+   }
+  },
+  "Linh Tinh": {
+   "cacHanh": [
+    "Hỏa"
+   ],
+   "nguon": {
+    "Hỏa": [
+     "捷览 959"
+    ]
+   }
+  },
+  "Địa Kiếp": {
+   "cacHanh": [
+    "Hỏa"
+   ],
+   "nguon": {
+    "Hỏa": [
+     "捷览 965"
+    ]
+   }
+  },
+  "Địa Không": {
+   "cacHanh": [
+    "Hỏa"
+   ],
+   "nguon": {
+    "Hỏa": [
+     "捷览 965"
+    ]
+   }
+  }
+ },
+ "bangNguyenVan": "《紫微斗数捷览》 诸星属五行 (dòng 839–965)\n839: 紫微属土化贵星\n845: 天机属木化善星\n851: 太阳属火化贵星\n857: 武曲属金化权星\n863: 天同属水化福星\n869: 廉贞属火化囚星\n875: 天府属土化富星\n881: 太阴属水化富星\n887: 贪狼属木化喜星\n893: 巨门属土化暗星\n899: 天相属水化印星\n905: 天梁属土化荫星\n911: 七杀属金化权星\n917: 破军属水化耗星\n923: 左属土星右水星\n929: 文曲属水化科星\n935: 文昌属金化魁星\n941: 禄存属土富贵星\n947: 羊刃属金化刑星\n953: 陀罗属火化忌星\n959: 火铃属火化暴星\n965: 劫空属火耗败星\n2121: 廉贞属火，七杀属金\n3603: 天相原属木\n3813: 左辅原属土，右弼水为根\n《紫微斗數全書》 卷一 問…所主若何 / 歌曰\n217: 答曰：紫微屬土\n239: 紫微原屬土\n251: 答曰：天機屬木\n266: 答曰：太陽星屬火\n271: 太陽原屬火\n281: 希夷先生曰：武曲屬金\n285: 答曰：天同星屬水\n290: 答曰：廉貞屬火\n297: 答曰：天府屬土\n316: 答曰：巨門屬水、金\n321: 答曰：天相屬水\n326: 天相原屬水\n331: 答曰：天梁屬土\n336: 天梁原屬土\n352: 答曰：破軍屬水\n《紫微斗數全書》 卷二 论诸星分属南北斗化吉凶并分属五行 (dòng 228–249)\n230: 紫微属土\n231: 天机属木\n232: 禄存属土\n233: 太阳属火\n234: 天同属水金\n235: 廉真属火\n236: 武曲属金\n237: 天府属土\n238: 太阴属水\n239: 贪狼属水木\n240: 巨门属水\n241: 天相属水\n242: 天梁属土\n243: 七杀属火金\n244: 破军属水\n245: 文昌属金\n246: 文曲属水\n247: 辅弼二星北斗善住雨令星\n249: 以上自紫微至辅弼一十八星俱南北斗正曜，魁钺天马亦是吉星俱不入正曜。",
+ "bienThe": [
+  "Thiên Đồng: (Thủy) 捷览 863, 全書卷一 285, 全書卷二 234；(Kim) 全書卷二 234 — engine tính cả mọi hành, dòng đánh giá in hành khớp.",
+  "Tham Lang: (Mộc) 捷览 887, 全書卷二 239；(Thủy) 全書卷二 239 — engine tính cả mọi hành, dòng đánh giá in hành khớp.",
+  "Cự Môn: (Thổ) 捷览 893；(Thủy) 全書卷一 316, 全書卷二 240；(Kim) 全書卷一 316 — engine tính cả mọi hành, dòng đánh giá in hành khớp.",
+  "Thiên Tướng: (Thủy) 捷览 899, 全書卷一 321, 全書卷一 326, 全書卷二 241；(Mộc) 捷览 3603 — engine tính cả mọi hành, dòng đánh giá in hành khớp.",
+  "Thất Sát: (Kim) 捷览 911, 捷览 2121, 全書卷二 243；(Hỏa) 全書卷二 243 — engine tính cả mọi hành, dòng đánh giá in hành khớp."
+ ]
+}

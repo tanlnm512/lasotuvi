@@ -48,7 +48,7 @@ def chay(lsv):
     gio = int(lsv['input']['hour'])
     assert 0 <= gio <= 23, gio
     chi = chi_gio(gio)
-    kq = {'chiGio': chi, 'gioSinh': gio, 'thoiKe': [], 'menhTinhGio': [], 'thamKhao': []}
+    kq = {'chiGio': chi, 'gioSinh': gio, 'thoiKe': [], 'menhTinhGio': [], 'thamKhao': [], 'sach2': []}
     for id_, d in D['doan'].items():
         if d['nhom'] == 'D.thoiKe':
             if chi in d['chiGio']:
@@ -59,6 +59,9 @@ def chay(lsv):
                 kq['menhTinhGio'].append(doan(id_, dien('menhTinhGio', {'tenViet': d['tenViet'], 'muc': d['tenMucViet'], 'tenSao': d['tenSao']}),
                                              [f"giờ sinh {gio:02d}:xx thuộc giờ {chi} ({khung_gio(chi)}); phần khắc nguyên văn: {d['khacNguyenVan']} ({D['phanKhacViet'][d['khac']]})",
                                               'sách không định nghĩa ranh giới khắc trong giờ → in cả các phần của giờ sinh, không chọn theo phút (tham khảo)']))
+        elif id_.startswith('dz9_'):
+            # đợt 9 — phần còn lại của sách: hiển thị THAM KHẢO (không tính), chuDe từ mẫu sach2 theo tenMucViet
+            kq['sach2'].append(doan(id_, dien('sach2', {'muc': d['tenMucViet']})))
         elif d['nhom'] == 'D.thamKhao':
             kq['thamKhao'].append(doan(id_, dien('thamKhao', {'tenViet': d['tenViet']}), ['tên gọi 12 giờ — chỉ in để tham khảo']))
         else:
