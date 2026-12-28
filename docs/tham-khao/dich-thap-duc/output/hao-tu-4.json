@@ -1,0 +1,434 @@
+[
+ {
+  "so": 32,
+  "label": "初六",
+  "han": "浚恆，貞凶，无攸利。",
+  "viet": "Mới đầu đã đòi bền sâu — dù giữ chính bền cũng hung, chẳng có lợi gì."
+ },
+ {
+  "so": 32,
+  "label": "九二",
+  "han": "悔亡。",
+  "viet": "Hối tiếc tan."
+ },
+ {
+  "so": 32,
+  "label": "九三",
+  "han": "不恆其德，或承之羞，貞吝。",
+  "viet": "Không giữ bền đức của mình — có khi phải chịu điều nhục; dù giữ chính bền cũng lúng túng."
+ },
+ {
+  "so": 32,
+  "label": "九四",
+  "han": "田无禽。",
+  "viet": "Đi săn mà không bắt được thú gì."
+ },
+ {
+  "so": 32,
+  "label": "六五",
+  "han": "恆其德，貞，婦人吉，夫子凶。",
+  "viet": "Giữ bền đức, giữ chính bền: người vợ thì cát, người chồng thì hung."
+ },
+ {
+  "so": 32,
+  "label": "上六",
+  "han": "震恆，凶。",
+  "viet": "Động chậy mà cho là bền — hung."
+ },
+ {
+  "so": 33,
+  "label": "初六",
+  "han": "遯尾，厲，勿用有攸往。",
+  "viet": "Ẩn lui mà ở cuối đuôi — nguy; chớ nên có chỗ đi."
+ },
+ {
+  "so": 33,
+  "label": "六二",
+  "han": "執之用黃牛之革，莫之勝說。",
+  "viet": "Ghim bằng da bò vàng — không gì gỡ nổi."
+ },
+ {
+  "so": 33,
+  "label": "九三",
+  "han": "係遯，有疾厲，畜臣妾吉。",
+  "viet": "Ẩn lui mà còn vướng mắc — mang bệnh, nguy; nuôi tôi tớ thì cát."
+ },
+ {
+  "so": 33,
+  "label": "九四",
+  "han": "好遯君子吉，小人否。",
+  "viet": "Có điều quyến luyến mà vẫn ẩn lui được — quân tử thì cát, tiểu nhân thì không."
+ },
+ {
+  "so": 33,
+  "label": "九五",
+  "han": "嘉遯，貞吉。",
+  "viet": "Ẩn lui đẹp đẽ — giữ chính bền thì cát."
+ },
+ {
+  "so": 33,
+  "label": "上九",
+  "han": "肥遯，无不利。",
+  "viet": "Ẩn lui khoan thai tự tại — không gì bất lợi."
+ },
+ {
+  "so": 34,
+  "label": "初九",
+  "han": "壯于趾，征凶，有孚。",
+  "viet": "Mạnh ở ngón chân — tiến lên thì hung, có lòng tin (chắc chắn là vậy)."
+ },
+ {
+  "so": 34,
+  "label": "九二",
+  "han": "貞吉。",
+  "viet": "Giữ chính bền thì cát."
+ },
+ {
+  "so": 34,
+  "label": "九三",
+  "han": "小人用壯，君子用罔，貞厲。羝羊觸藩，羸其角。",
+  "viet": "Tiểu nhân thì dùng sức mạnh, còn với quân tử đó là lưới trói mình — dù giữ chính bền cũng nguy. Dê đực húc hàng rào, sừng bị vướng."
+ },
+ {
+  "so": 34,
+  "label": "九四",
+  "han": "貞吉悔亡，藩決不羸，壯于大轝之腹。",
+  "viet": "Giữ chính bền thì cát, hối tiếc tan — hàng rào đã vỡ ra, sừng không còn vướng, mạnh như thân xe lớn."
+ },
+ {
+  "so": 34,
+  "label": "六五",
+  "han": "喪羊于易，无悔。",
+  "viet": "Mất dê một cách dễ dàng — không hối tiếc."
+ },
+ {
+  "so": 34,
+  "label": "上六",
+  "han": "羝羊觸藩，不能退，不能遂，无攸利，艱則吉。",
+  "viet": "Dê đực húc hàng rào — không lui được, không tiến được, chẳng có lợi gì; chịu được gian khó thì cát."
+ },
+ {
+  "so": 35,
+  "label": "初六",
+  "han": "晉如，摧如，貞吉。罔孚，裕无咎。",
+  "viet": "Tiến lên mà bị đẩy lùi — giữ chính bền thì cát. Chưa được người ta tin — cứ khoan dung thì không có lỗi lầm."
+ },
+ {
+  "so": 35,
+  "label": "六二",
+  "han": "晉如，愁如，貞吉。受茲介福，于其王母。",
+  "viet": "Tiến lên mà lo buồn — giữ chính bền thì cát. Nhận được phúc lớn này từ vị vương mẫu của mình."
+ },
+ {
+  "so": 35,
+  "label": "六三",
+  "han": "眾允，悔亡。",
+  "viet": "Mọi người tin theo — hối tiếc tan."
+ },
+ {
+  "so": 35,
+  "label": "九四",
+  "han": "晉如鼫鼠，貞厲。",
+  "viet": "Tiến lên như con chuột tham ăn mà nhát sợ — dù giữ chính bền cũng nguy."
+ },
+ {
+  "so": 35,
+  "label": "六五",
+  "han": "悔亡，矢得勿恤，往吉无不利。",
+  "viet": "Hối tiếc tan — được hay mất cũng đừng lo âu; cứ tiến thì cát, không gì bất lợi."
+ },
+ {
+  "so": 35,
+  "label": "上九",
+  "han": "晉其角，維用伐邑，厲吉无咎，貞吝。",
+  "viet": "Tiến lên tận đầu sừng — chỉ dùng vào việc đánh ấp; nguy nhưng cát, không có lỗi lầm; dù giữ chính bền cũng lúng túng."
+ },
+ {
+  "so": 36,
+  "label": "初九",
+  "han": "明夷于飛，垂其翼。君子于行，三日不食，有攸往，主人有言。",
+  "viet": "Minh Di trong lúc bay — rủ cánh xuống. Quân tử trên đường đi, ba ngày không ăn; có chỗ đi thì chủ nhà có lời trách móc."
+ },
+ {
+  "so": 36,
+  "label": "六二",
+  "han": "明夷，夷于左股，用拯馬壯，吉。",
+  "viet": "Minh Di, bị thương ở đùi trái — dùng ngựa khỏe mà cứu thì cát."
+ },
+ {
+  "so": 36,
+  "label": "九三",
+  "han": "明夷于南狩，得其大首，不可疾貞。",
+  "viet": "Minh Di mà đi săn phương Nam, bắt được kẻ cầm đầu — nhưng không thể vội vàng mà làm cho chính bền."
+ },
+ {
+  "so": 36,
+  "label": "六四",
+  "han": "入于左腹，獲明夷之心，于出門庭。",
+  "viet": "Vào tận trái bụng (chốn kín đáo), nắm được tâm ý của Minh Di, rồi đi ra khỏi cửa nhà."
+ },
+ {
+  "so": 36,
+  "label": "六五",
+  "han": "箕子之明夷，利貞。",
+  "viet": "Cảnh Minh Di của Cơ Tử — lợi ở chỗ giữ chính bền."
+ },
+ {
+  "so": 36,
+  "label": "上六",
+  "han": "不明晦，初登于天，後入于地。",
+  "viet": "Không sáng mà tối: trước lên trời, sau xuống đất."
+ },
+ {
+  "so": 37,
+  "label": "初九",
+  "han": "閑有家，悔亡。",
+  "viet": "Rào giữ gia đình — hối tiếc tan."
+ },
+ {
+  "so": 37,
+  "label": "六二",
+  "han": "无攸遂，在中饋，貞吉。",
+  "viet": "Không tự ý chuyên quyết, chỉ lo việc cơm nước trong nhà — giữ chính bền thì cát."
+ },
+ {
+  "so": 37,
+  "label": "九三",
+  "han": "家人嗃嗃，悔厲吉；婦子嘻嘻，終吝。",
+  "viet": "Người trong nhà nghiêm khắc chặt chẽ — dù có hối tiếc, có nguy nhưng cát; vợ con cười đùa quá trớn — cuối cùng lúng túng."
+ },
+ {
+  "so": 37,
+  "label": "六四",
+  "han": "富家，大吉。",
+  "viet": "Làm giàu cho gia đình — đại cát."
+ },
+ {
+  "so": 37,
+  "label": "九五",
+  "han": "王假有家，勿恤。吉。",
+  "viet": "Vua đến với gia đình — đừng lo âu, cát."
+ },
+ {
+  "so": 37,
+  "label": "上九",
+  "han": "有孚威如，終吉。",
+  "viet": "Có lòng tin và oai nghiêm — cuối cùng cát."
+ },
+ {
+  "so": 38,
+  "label": "初九",
+  "han": "悔亡，喪馬勿逐，自復；見惡人无咎。",
+  "viet": "Hối tiếc tan: ngựa mất đừng đuổi, tự về; gặp kẻ dữ — không có lỗi lầm."
+ },
+ {
+  "so": 38,
+  "label": "九二",
+  "han": "遇主于巷，无咎。",
+  "viet": "Gặp chủ trong ngõ — không có lỗi lầm."
+ },
+ {
+  "so": 38,
+  "label": "六三",
+  "han": "見輿曳，其牛𧤊，其人天且劓，无初有終。",
+  "viet": "Thấy xe bị kéo lại, con bò bị giật túm, người đánh xe bị cạo đầu và cắt mũi — ban đầu chẳng được gì, sau cùng có kết quả."
+ },
+ {
+  "so": 38,
+  "label": "九四",
+  "han": "睽孤，遇元夫，交孚，厲无咎。",
+  "viet": "Cô đơn trong cảnh chia lẻ, gặp được người lương thiện — tin cậy lẫn nhau; tuy nguy nhưng không có lỗi lầm."
+ },
+ {
+  "so": 38,
+  "label": "六五",
+  "han": "悔亡，厥宗噬膚，往何咎。",
+  "viet": "Hối tiếc tan — người cùng tông cắn vào lớp da mềm (việc dễ dàng); cứ tiến thì còn lỗi gì."
+ },
+ {
+  "so": 38,
+  "label": "上九",
+  "han": "睽孤，見豕負涂，載鬼一車，先張之弧，後說之弧，匪寇婚媾，往遇雨則吉。",
+  "viet": "Cô đơn trong cảnh chia lẻ: thấy con lợn lấm bùn, xe chở đầy ma — lúc đầu giương cung, sau lại hạ cung; không phải giặc mà là người đến cầu hôn; cứ tiến, gặp mưa thì cát."
+ },
+ {
+  "so": 39,
+  "label": "初六",
+  "han": "往蹇，來譽。",
+  "viet": "Đi tới thì gặp cảnh khổ, quay về thì được tiếng khen."
+ },
+ {
+  "so": 39,
+  "label": "六二",
+  "han": "王臣蹇蹇，匪躬之故。",
+  "viet": "Bề tôi của vua hết lòng giữa cảnh khốn khó — không phải vì thân mình."
+ },
+ {
+  "so": 39,
+  "label": "九三",
+  "han": "往蹇來反。",
+  "viet": "Đi tới thì gặp cảnh khổ, quay về thì trở lại chỗ cũ."
+ },
+ {
+  "so": 39,
+  "label": "六四",
+  "han": "往蹇來連。",
+  "viet": "Đi tới thì gặp cảnh khổ, quay về thì được hợp sức."
+ },
+ {
+  "so": 39,
+  "label": "九五",
+  "han": "大蹇朋來。",
+  "viet": "Gặp cảnh khổ lớn — bạn bè tìm đến."
+ },
+ {
+  "so": 39,
+  "label": "上六",
+  "han": "往蹇來碩，吉；利見大人。",
+  "viet": "Đi tới thì gặp cảnh khổ, quay về thì thành việc lớn — cát; lợi gặp đại nhân."
+ },
+ {
+  "so": 40,
+  "label": "初六",
+  "han": "无咎。",
+  "viet": "Không có lỗi lầm."
+ },
+ {
+  "so": 40,
+  "label": "九二",
+  "han": "田獲三狐，得黃矢，貞吉。",
+  "viet": "Đi săn bắt được ba con cáo, được mũi tên vàng — giữ chính bền thì cát."
+ },
+ {
+  "so": 40,
+  "label": "六三",
+  "han": "負且乘，致寇至，貞吝。",
+  "viet": "Vừa vác gánh vừa ngồi xe — tự khiến kẻ cướp tìm đến; dù giữ chính bền cũng lúng túng."
+ },
+ {
+  "so": 40,
+  "label": "九四",
+  "han": "解而拇，朋至斯孚。",
+  "viet": "Cởi được cái ngón chân cái — bạn bè đến, lúc ấy mới có lòng tin."
+ },
+ {
+  "so": 40,
+  "label": "六五",
+  "han": "君子惟有解，吉；有孚于小人。",
+  "viet": "Quân tử chỉ có giải trừ — cát; có bằng chứng nơi tiểu nhân (thấy tiểu nhân lui đi)."
+ },
+ {
+  "so": 40,
+  "label": "上六",
+  "han": "公用射隼，于高墉之上，獲之，无不利。",
+  "viet": "Bậc công bắn chim ưng trên tường cao — bắt được, không gì bất lợi."
+ },
+ {
+  "so": 41,
+  "label": "初九",
+  "han": "祀事遄往，无咎，酌損之。",
+  "viet": "Có việc tế lễ thì đi ngay — không có lỗi lầm; nên giảm bớt vừa phải."
+ },
+ {
+  "so": 41,
+  "label": "九二",
+  "han": "利貞，征凶，弗損益之。",
+  "viet": "Lợi ở chỗ giữ chính bền, tiến lên thì hung — không tổn giảm mình mà vẫn làm lợi cho bậc trên."
+ },
+ {
+  "so": 41,
+  "label": "六三",
+  "han": "三人行，則損一人；一人行，則得其友。",
+  "viet": "Ba người đi thì mất một; một người đi thì được bạn."
+ },
+ {
+  "so": 41,
+  "label": "六四",
+  "han": "損其疾，使遄有喜，无咎。",
+  "viet": "Bớt được cái bệnh (khiếm khuyết) — làm mau thì có niềm vui, không có lỗi lầm."
+ },
+ {
+  "so": 41,
+  "label": "六五",
+  "han": "或益之，十朋之龜弗克違，元吉。",
+  "viet": "Có người đem lợi đến cho mình — đến mười cặp rùa thiêng cũng không thể trái, đại cát."
+ },
+ {
+  "so": 41,
+  "label": "上九",
+  "han": "弗損益之，无咎，貞吉，利有攸往，得臣无家。",
+  "viet": "Không tổn giảm mình mà vẫn làm lợi cho người — không có lỗi lầm; giữ chính bền thì cát, lợi có chỗ đi; được bề tôi mà không còn giới hạn trong một nhà."
+ },
+ {
+  "so": 42,
+  "label": "初九",
+  "han": "利用為大作，元吉，无咎。",
+  "viet": "Lợi dùng để làm việc lớn — đại cát, không có lỗi lầm."
+ },
+ {
+  "so": 42,
+  "label": "六二",
+  "han": "或益之，十朋之龜弗克違，永貞吉。王用享于帝，吉。",
+  "viet": "Có người đem lợi đến cho mình — đến mười cặp rùa thiêng cũng không thể trái; giữ chính bền lâu dài thì cát. Vua dâng tế Thiên đế — cát."
+ },
+ {
+  "so": 42,
+  "label": "六三",
+  "han": "益之用凶事，无咎。有孚中行，告公用圭。",
+  "viet": "Được lợi nhờ việc hung (tai họa, việc không may) — không có lỗi lầm. Có lòng tin, giữ giữa mà hành, dùng ngọc khuê trình với bậc công."
+ },
+ {
+  "so": 42,
+  "label": "六四",
+  "han": "中行，告公從。利用為依遷國。",
+  "viet": "Giữ giữa mà hành, bày với bậc công thì được theo — lợi việc dời nước đến chỗ nương tựa."
+ },
+ {
+  "so": 42,
+  "label": "九五",
+  "han": "有孚惠心，勿問元吉。有孚惠我德。",
+  "viet": "Có lòng tin và tấm lòng ban ơn — khỏi hỏi cũng biết là đại cát. Có lòng tin và đem lợi đáp lại đức của ta."
+ },
+ {
+  "so": 42,
+  "label": "上九",
+  "han": "莫益之，或擊之，立心勿恆，凶。",
+  "viet": "Chẳng ai đem lợi cho mình, thậm chí có kẻ đánh mình — lập tâm không bền, hung."
+ },
+ {
+  "so": 43,
+  "label": "初九",
+  "han": "壯于前趾，往不勝為咎。",
+  "viet": "Mạnh ở ngón chân trước — tiến lên mà không thắng thì là lỗi."
+ },
+ {
+  "so": 43,
+  "label": "九二",
+  "han": "惕號，莫夜有戎，勿恤。",
+  "viet": "Cảnh giác mà kêu lên — dù đêm có binh tới cũng đừng lo âu."
+ },
+ {
+  "so": 43,
+  "label": "九三",
+  "han": "壯于頄，有凶。君子夬夬，獨行遇雨，若濡有慍，无咎。",
+  "viet": "Mạnh lộ ở gò má — có hung. Quân tử quyết đoán dứt khoát, một mình đi gặp mưa, như thể ướt cả người mà có điều uất giận — không có lỗi lầm."
+ },
+ {
+  "so": 43,
+  "label": "九四",
+  "han": "臀无膚，其行次且。牽羊悔亡，聞言不信。",
+  "viet": "Mông không còn da, bước đi chần chừ — dắt dê thì hối tiếc tan; nghe lời mà không tin."
+ },
+ {
+  "so": 43,
+  "label": "九五",
+  "han": "莧陸夬夬，中行无咎。",
+  "viet": "Như cỏ rau sam (mềm yếu), quyết đoán dứt khoát — giữ giữa mà hành thì không có lỗi lầm."
+ },
+ {
+  "so": 43,
+  "label": "上六",
+  "han": "无號，終有凶。",
+  "viet": "Không kêu cứu — cuối cùng vẫn có hung."
+ }
+]

@@ -1,0 +1,40 @@
+iztro — bản lưu nguyên văn mã nguồn dùng làm ORACLE đối chiếu (chỉ test, runtime engine KHÔNG import)
+======================================================================================================
+
+Repository : https://github.com/SylarLong/iztro  (MIT)
+Tag        : v2.7.1
+Commit     : 1a7f2a9e37b0eef91d4928e37aa3c768102a6f39
+Ngày commit: 2026-12-14T16:42:24Z  ("chore(release): 发布 v2.7.1")
+Kiểm tra tag→commit qua GitHub API:
+  https://api.github.com/repos/SylarLong/iztro/git/ref/tags/v2.7.1
+  → object.type = "commit", object.sha = 1a7f2a9e37b0eef91d4928e37aa3c768102a6f39 (tag lightweight)
+
+Ngày tải  : 27/12/2026 00:02 GMT+7  (= 26/12/2026 17:02 UTC)
+Cách tải  : curl https://raw.githubusercontent.com/SylarLong/iztro/<commit>/<path>
+            cho từng file tại commit cố định ở trên (không theo nhánh main).
+
+Toàn vẹn : mỗi file được hash lại theo git-blob (sha1("blob <size>\0" + nội dung))
+           và khớp trường sha của GitHub Trees API:
+           https://api.github.com/repos/SylarLong/iztro/git/trees/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39?recursive=1
+           → 126/126 file khớp. Bản đầy đủ của Trees API lưu ở _tree-api.json,
+           danh sách file đã tải lưu ở _files.txt.
+
+Nội dung lưu (126 file):
+  - src/star/*.ts        (9 file)  an toàn bộ sao — location.ts là bảng/ công thức an sao chính
+  - src/astro/*.ts      (11 file)  lập lá số: 12 cung, ngũ hành cục, đại hạn, lưu niên, thái tuế...
+  - src/data/**         (11 file)  hằng số, tên sao, type
+  - src/i18n/**         (77 file)  tên sao/cung theo ngôn ngữ — vi-VN dùng cho bảng map tên khi test
+  - src/utils/**        (12 file)  tiện ích lịch/ngày
+  - src/index.ts, src/version.ts
+  - package.json, tsconfig.json, LICENSE, README.md (gốc repository)
+  KHÔNG lưu: src/__tests__/** (test của iztro), docs/**, examples/**, scripts/** của repository.
+
+Ghi chú bố cục: ở tag v2.7.1 mã an sao nằm ở src/star/ (không phải src/lib/star/ như brief ghi);
+                bản npm iztro@2.7.1 biên dịch tương ứng ở node_modules/iztro/lib/star/.
+
+Bản npm dùng trong test:
+  lệnh    : npm install -D iztro@2.7.1 -w @tu-binh/engine   (27/12/2026 00:01 GMT+7)
+  package.json (packages/engine) ghi devDependencies.iztro = "^2.7.1"; package-lock.json khóa version = 2.7.1
+  resolved: https://registry.npmjs.org/iztro/-/iztro-2.7.1.tgz
+  integrity: sha512-VFVt+flARu7sA+yL0Uv+gkzVkuv1+EJIn3h6YxotIpBRaSPWJ0yYXiUCb7RS3xReIMCAY0AM1MLRFESar70u4A==
+  (hai dòng trên chép nguyên văn từ package-lock.json, mục "node_modules/iztro")

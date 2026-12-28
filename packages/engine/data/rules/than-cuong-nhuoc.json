@@ -1,0 +1,29 @@
+{
+  "source": "Căn cứ xét Thân Cường/Nhược theo ba trụ cột cổ điển: Đắc Lệnh (được nguyệt lệnh), Đắc Địa (được chi tàng can trợ), Đắc Thế (được thiên can khác trợ) — thuật ngữ chuẩn trong 《渊海子平》 và sách Tử Bình Việt Nam. PHƯƠNG PHÁP CHO ĐIỂM là heuristic tổng hợp (kết hợp trường phái phù dực), có tham số hiệu chỉnh, KHÔNG phải bảng kinh điển tuyệt đối — các trường phái đánh giá cường nhược có thể khác nhau. Được đánh dấu METHOD-HEURISTIC và cấu hình được.",
+  "methodFlag": "METHOD-HEURISTIC",
+  "trongSo": {
+    "dacLenh": 0.4,
+    "dacDia": 0.3,
+    "dacThe": 0.3
+  },
+  "diemTrangThaiLenh": {
+    "vượng": 1.0,
+    "tương": 0.6,
+    "hưu": 0.2,
+    "tù": 0.0,
+    "tử": 0.0
+  },
+  "diemHoTro": {
+    "chinhKhi": 1.0,
+    "phuKhi": 0.4
+  },
+  "cacNguong": {
+    "cuong": 0.5,
+    "nhuoc": 0.35
+  },
+  "khungQuyTac": {
+    "dacLenh": "Xét trạng thái của ngũ hành Nhật Can theo nguyệt lệnh qua bảng Vượng Tương Hưu Tù Tử; lấy điểm trạng thái đó (chuẩn hóa 0-1).",
+    "dacDia": "Xét 4 chi: mỗi tàng can cùng hành Nhật Can hoặc sinh ra Nhật Can được điểm hỗ trợ (chính khí điểm đầy, phụ khí điểm thấp); chuẩn hóa trên tổng tối đa.",
+    "dacThe": "Xét 3 thiên can khác Nhật Can: cùng hành Nhật Can (Tỷ Kiên/Kiếp Tài) hoặc hành sinh Nhật Can (Chính Ấn/Thiên Ấn) được điểm hỗ trợ; chuẩn hóa."
+  }
+}

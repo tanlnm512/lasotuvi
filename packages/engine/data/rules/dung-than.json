@@ -1,0 +1,9 @@
+{
+  "source": "Phương pháp chọn Dụng Thần theo trường phái Phù Dực (扶抑, đầy đốt lão/bằng thuyền chính võ): thân cường lấy hành khắc hoặc tiết/tả Nhật Can; thân nhược lấy hành sinh hoặc trợ Nhật Can — nguyên tắc cổ điển được giảng rộng trong các sách Tử Bình Việt Nam. Cách chọn giữa các ứng viên là heuristic, KHÔNG phải quy tắc kinh điển tuyệt đối (trường phái khác như bệnh thuốc/có thể chọn khác). Được đánh dấu METHOD-HEURISTIC và cấu hình được.",
+  "methodFlag": "METHOD-HEURISTIC",
+  "khungQuyTac": {
+    "cuong": "Ứng viên dụng thần = các hành KHẮC Nhật Can (quan sát) hoặc hành Nhật Can SINH RA (thực thương, tiết tú); ưu tiên hành có mật độ cao trong lá số.",
+    "nhuoc": "Ứng viên dụng thần = hành SINH Nhật Can (Ấn tinh) hoặc hành CÙNG với Nhật Can (tỷ kiếp); ưu tiên hành có mật độ cao trong lá số.",
+    "canBang": "Dụng thần theo hành thiếu cân bằng nhất (hành có mật độ thấp nhất cần được bổ)."
+  }
+}

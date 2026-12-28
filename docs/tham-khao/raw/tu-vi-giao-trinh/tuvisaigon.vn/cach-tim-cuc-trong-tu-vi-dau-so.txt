@@ -1,0 +1,173 @@
+TIÊU ĐỀ: Cách tìm cục trong Tử vi đẩu số
+TÁC GIẢ (meta): Minh Tuệ
+ĐĂNG (meta): 2022-07-11T14:11:37+00:00
+CANONICAL: https://tuvisaigon.vn/cach-tim-cuc-trong-tu-vi-dau-so.html
+Nguồn HTML: cach-tim-cuc-trong-tu-vi-dau-so.html
+================================================================================
+Cách tìm cục trong tử vi đẩu số có khó hay không? thông thường đối với những người mới học và muốn tìm hiểu tử vi đẩu số rất khó trong việc tìm cục. Trong bài viết này, Tử vi Sài Gòn sẽ giới thiệu với các bạn một trong những cách tìm cục ấy.
+
+Hướng dẫn cách tìm cục trong Tử vi đẩu số
+
+Có tổng cộng 5 CỤC với các tên gọi như sau:
+
+Thủy Nhị cục (2)
+
+Mộc Tam cục (3)
+
+Kim Tứ cục (4)
+
+Thổ Ngủ cục (5)
+
+Hỏa Lục cục (6)
+
+Để xác định Cục số ta căn cứ vào cung an Mệnh và hành Can của năm sinh
+
+Có thể tra theo bảng sau:
+
+| MỆNH CUNG
+
+CAN năm sinh
+|
+
+TÝ
+
+SỬU
+|
+
+DẦN
+
+MÃO
+|
+
+THÌN
+
+TỴ
+|
+
+NGỌ
+
+MÙI
+|
+
+THÂN
+
+DẬU
+|
+
+TUẤT
+
+HỢI
+
+| Giáp Kỹ
+| Thủy nhị cục
+| Hỏa lục cục
+| Mộc tam cục
+| Thổ ngủ cục
+| Kim tứ cục
+| Hỏa lục cục
+
+| Ất Canh
+| Hỏa lục cục
+| Thổ ngủ cục
+| Kim tứ cục
+| Mộc tam cục
+| Thủy nhị cục
+| Thổ ngủ cục
+
+| Bính Tân
+| Thổ ngủ cục
+| Mộc tam cục
+| Thủy nhị cục
+| Kim tứ cục
+| Hỏa lục cục
+| Mộc tam cục
+
+| Đinh Nhâm
+| Mộc tam cục
+| Kim tứ cục
+| Hỏa lục cục
+| Thủy nhị cục
+| Thổ ngủ cục
+| Kim tứ cục
+
+| Mậu Quý
+| Kim tứ cục
+| Thủy nhị cục
+| Thổ ngủ cục
+| Hỏa lục cục
+| Mộc tam cục
+| Thủy nhị cục
+
+Có thể tính cục theo cách sau:
+
+Tìm ngủ hành nạp âm của cung Mệnh
+
+Tìm can tháng Giêng dựa vào can năm sinh
+
+Giáp Kỹ chi Niên Bính tác thủ
+
+Ất Canh chi tuế Mậu Dần cầu
+
+Bính Tân định thị Canh Dần khởi
+
+Đinh Nhâm Nhâm Dần cầu
+
+Mậu Quý tiên khởi Giáp
+
+Dần cung định số lưu.
+
+Tìm Can tháng cung an Mệnh
+
+Sau khi tìm được Can tháng giêng (tháng Dần) ta đếm thuận đến cung Mệnh xem cung an Mệnh có Can là gì, sau đó tìm ngủ hành nạp âm của Can chi cung đó.
+
+Ví dụ: người sinh 12/07/2017 giờ Thìn
+
+Như ở trên ta tính được Mệnh an tại Thìn, Thân tại Tý
+
+Năm 2017 là năm Đinh Dậu, theo bài thơ trên Đinh Nhâm Nhâm Dần cầu, vậy cung Dần là Nhâm Dần, đếm thuận đến cung Mệnh, Quý Mão, Giáp Thìn.
+
+| Tỵ
+
+| Ngọ
+
+| Mùi
+
+| Thân
+
+| Giáp Thìn
+
+Mệnh
+
+| Ví dụ:
+
+12/07/2017 giờ Thìn
+
+Mệnh an tại Thìn
+| Dậu
+
+| Quý Mão
+
+| Tuất
+
+| Nhâm Dần
+
+| Sửu
+| Tý
+
+Thân
+| Hợi
+
+Tiếp theo ta tìm ngủ hành nạp âm Giáp Thìn là gì?
+
+Tra bảng ngủ hành nạp âm: Giáp Thìn thuộc hành Hỏa
+
+Vậy cục số là Hỏa Lục Cục
+
+Ta có thể tìm ngũ hành để tìm cục nhanh trên bàn tay như sau:
+
+[HÌNH ẢNH: https://tuvisaigon.vn/wp-content/uploads/2022/07/cuc.png]
+Chi ở đâu khởi Can đôi tại đó, đi nghịch tới Can cần tìm dừng lại ở đó. Ngũ hành tương ứng với ngón
+
+Ví dụ: Giáp Thìn, ta thấy Thìn nằm ở ngón trỏ, từ ngón trỏ khởi Giáp-Ất, vậy Giáp Thìn nằm ở ngón trỏ, thuộc hành Hỏa
+
+Năm 2017 là Bính Thân: ta thấy Thân ở ngón giữa, khởi Giáp – Ất, ngón trỏ là Bính –Đinh, Can cần tìm là Bính, vậy Bính Thân ở ngón trỏ thuộc hành Hỏa

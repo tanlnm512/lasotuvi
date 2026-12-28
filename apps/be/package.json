@@ -1,0 +1,14 @@
+{
+  "name": "@tu-binh/be",
+  "version": "0.1.0",
+  "description": "Backend API Tử Bình — bọc @tu-binh/engine qua HTTP (node:http, không framework)",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@tu-binh/engine": "*"
+  }
+}

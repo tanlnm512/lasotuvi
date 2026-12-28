@@ -1,0 +1,2 @@
+url	file	http	bytes	sha256	last-modified	ngay_tai
+# 2026-12-27: 2 URL của tuvi.cohoc.net (menh-chu-than-chu-nid-148, xet-ve-dai-tieu-han...-nid-122) trả HTTP 200 nhưng redirect tới https://tuvi.cohoc.net/404.html?from=bai-viet&ref=ip-spam (chống bot) — không có nội dung, KHÔNG lưu html/txt; dừng site này.

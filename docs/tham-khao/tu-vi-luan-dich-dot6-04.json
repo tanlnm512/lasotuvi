@@ -1,0 +1,342 @@
+[
+ {
+  "id": "m_nu_破军",
+  "nhom": "M.nu",
+  "sao": "破军",
+  "cung": null,
+  "ten": "破军入女命吉凶诀：",
+  "trich": "破军子午为入庙，女命逢之福寿昌，性格有能偏出众，旺夫益子姓名香。\n破军女命不宜逢，擎羊加陷便为凶，克害良人非一次，须教悲哭度朝昏。",
+  "dich": "Phá Quân ở cung Tý, Ngọ là nhập miếu,\nnữ mệnh gặp nó phúc thọ thịnh vượng,\ntính cách có tài năng xuất chúng khác thường,\ngiúp chồng lợi con, tên tuổi thơm danh.\nNữ mệnh chẳng nên gặp Phá Quân,\nKình Dương thêm vào mà rơi hãm thì lập tức thành hung,\nkhắc hại người chồng lành chẳng phải một lần,\nbắt phải khóc than bi thương qua sớm hôm."
+ },
+ {
+  "id": "m_han_破军",
+  "nhom": "M.han",
+  "sao": "破军",
+  "cung": null,
+  "ten": "破军入限吉凶诀：",
+  "trich": "破军入限要推详，庙地方知福禄昌，更遇文昌同魁钺，限临此地极风光。\n破军入限细推详，庙地无凶少损伤，杀凑破军防破耗，更防妻子自身亡。\n破军主限多浓血，失脱乖张不可说，更值女人主孝服，血光产难灾殃节。",
+  "dich": "Phá Quân vào hạn cần suy xét kỹ,\nở đất miếu mới biết phúc lộc thịnh vượng,\nlại gặp Văn Xương cùng Thiên Khôi, Thiên Việt,\nhạn đến chốn ấy hết sức vẻ vang.\nPhá Quân vào hạn suy xét kỹ lưỡng,\nđất miếu không sao hung thì ít tổn hại,\nsát tinh quây quần với Phá Quân phải đề phòng hao tán,\nlại còn đề phòng vợ con và chính mình chết chóc.\nPhá Quân làm chủ hạn thì nhiều mủ máu,\nmất mát, trớ trêu trắc trở chẳng thể kể xiết,\nnếu gặp ở đàn bà thì chủ tang phục,\nhuyết quang, sinh nở khó khăn, tai họa nối liền.",
+  "ghiChu": "Chữ cuối câu thơ [nguyên văn: 灾殃节] khả năng là lỗi in (chữ 节 lủng củng ở cuối câu); dịch theo nghĩa tai họa đến nối liền."
+ },
+ {
+  "id": "m_van_文昌",
+  "nhom": "M.van",
+  "sao": "文昌",
+  "cung": null,
+  "ten": "",
+  "trich": "文昌金，南北斗，乃文魁星，眉目清秀分明，机巧多学多能，会阳梁禄存财官昭卓，富贵声扬，\n陷地先难后易，加擎羊火铃巧艺之人，陷地独守加杀带疾，亦能延寿，旺有暗痣，陷有斑痕。\n女命入庙平常，加吉曜富贵，陷地遇羊火巨机杀忌，则下贱淫娼使婢。",
+  "dich": "Văn Xương thuộc Kim, thuộc Nam Bắc Đẩu, là sao Văn Khôi. Người có sao này ở Mệnh lông mày mắt sáng, dung mạo thanh tú rõ ràng, khéo léo, học nhiều, giỏi nhiều; hội Thái Dương, Thiên Lương, Lộc Tồn thì cách tài quan rực rỡ nổi bật, giàu sang, danh tiếng rạng rỡ,\nở đất hãm thì trước khó sau dễ; thêm Kình Dương, Hỏa Tinh, Linh Tinh thì là người có nghề khéo tay; đất hãm một mình thủ Mệnh lại thêm sát tinh thì mang bệnh tật, nhưng cũng kéo dài được tuổi thọ; vượng thì có nốt ruồi ẩn, hãm thì có vết sẹo chấm.\nNữ mệnh nhập miếu thì bình thường; thêm sao cát thì giàu sang; đất hãm gặp Kình Dương, Hỏa Tinh, Cự Môn, Thiên Cơ cùng sát tinh, Hóa Kỵ thì thấp hèn dâm đãng, làm kỹ nữ, làm tớ hầu."
+ },
+ {
+  "id": "m_chi_文昌_1",
+  "nhom": "M.chi",
+  "sao": "文昌",
+  "cung": null,
+  "ten": "",
+  "trich": "寅午戌宫得地，丁己甲庚生人财官格。",
+  "dich": "Ở cung Dần, Ngọ, Tuất là đắc địa; người sinh năm Đinh, Kỷ, Giáp, Canh được cách tài quan."
+ },
+ {
+  "id": "m_chi_文昌_2",
+  "nhom": "M.chi",
+  "sao": "文昌",
+  "cung": null,
+  "ten": "",
+  "trich": "申子辰宫得地，癸甲庚生人贵格。",
+  "dich": "Ở cung Thân, Tý, Thìn là đắc địa; người sinh năm Quý, Giáp, Canh được cách quý."
+ },
+ {
+  "id": "m_chi_文昌_3",
+  "nhom": "M.chi",
+  "sao": "文昌",
+  "cung": null,
+  "ten": "",
+  "trich": "巳酉丑宫入庙，乙戊辛生人大贵。",
+  "dich": "Ở cung Tỵ, Dậu, Sửu là nhập miếu; người sinh năm Ất, Mậu, Tân được đại quý."
+ },
+ {
+  "id": "m_chi_文昌_4",
+  "nhom": "M.chi",
+  "sao": "文昌",
+  "cung": null,
+  "ten": "",
+  "trich": "亥卯未宫利益，乙戊生人财官格。",
+  "dich": "Ở cung Hợi, Mão, Mùi là lợi ích; người sinh năm Ất, Mậu được cách tài quan."
+ },
+ {
+  "id": "m_nam_文昌",
+  "nhom": "M.nam",
+  "sao": "文昌",
+  "cung": null,
+  "ten": "文昌入男命吉凶诀：",
+  "trich": "文昌坐命旺宫临，志大财高抵万金，文艺精华心壮大，须教平步上青云。\n文昌守命亦非常，限不夭伤福寿长，只怕限冲逢火忌，须教夭折带刑伤。",
+  "dich": "Văn Xương tọa Mệnh đến ở cung vượng,\nchí lớn tài cao đáng vạn vàng,\nvăn nghệ tinh hoa, tâm chí lớn mạnh,\nắt khiến bước êm thẳng lên nền mây xanh.\nVăn Xương thủ Mệnh cũng chẳng tầm thường,\nhạn không chết yểu tổn thương thì phúc thọ dài,\nchỉ sợ hạn bị xung mà gặp Hỏa Tinh, Hóa Kỵ,\nắt khiến yểu mệnh, mang hình thương."
+ },
+ {
+  "id": "m_nu_文昌",
+  "nhom": "M.nu",
+  "sao": "文昌",
+  "cung": null,
+  "ten": "文昌入女命吉凶诀：",
+  "trich": "女人身命值文昌，秀丽清奇福更长，紫府对冲三合照，管教富贵着霞裳。\n文昌女命遇廉贞，陷地擎羊火忌星，若不为娼终寿夭，偏房犹得主人轻。",
+  "dich": "Nữ mệnh Thân cung, Mệnh cung gặp Văn Xương,\nxinh đẹp thanh kỳ, phúc càng dài lâu,\nTử Vi, Thiên Phủ ở cung đối chiếu, tam hợp củng hội,\nắt khiến giàu sang, khoác áo xiêm đẹp.\nNữ mệnh Văn Xương gặp Liêm Trinh,\nđất hãm thêm Kình Dương, Hỏa Tinh, Hóa Kỵ,\nnếu chẳng làm kỹ nữ thì cũng yểu mệnh,\nlàm thiếp (lẽ) vẫn bị chủ nhà khinh rẻ."
+ },
+ {
+  "id": "m_han_文昌",
+  "nhom": "M.han",
+  "sao": "文昌",
+  "cung": null,
+  "ten": "文昌入限吉凶诀：",
+  "trich": "文昌之星最为清，斗数之中第二星，若遇太岁与二限，士人值此占科名。\n限遇文昌不得地，更有羊陀火铃忌，官非口舌破家财，未免刑伤多晦滞。",
+  "dich": "Sao Văn Xương trong thanh bậc nhất,\ntrong Đẩu Số là ngôi sao thứ hai,\nnếu gặp Thái Tuế và hai hạn (đại hạn, tiểu hạn),\nnho sĩ gặp đây chiếm được danh khoa.\nHạn gặp Văn Xương mà bất đắc địa,\nlại có Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Hóa Kỵ,\nquan phi miệng tiếng, hao tán của nhà,\nkhông tránh hình thương, nhiều trắc trở u tối."
+ },
+ {
+  "id": "m_van_文曲",
+  "nhom": "M.van",
+  "sao": "文曲",
+  "cung": null,
+  "ten": "",
+  "trich": "文曲水，北斗，司科甲星。与文昌逢吉主科第，\n单居身命更逢恶杀凑合，无名便佞之人，喜六甲生人居巳酉丑宫，侯伯官贵。\n与贪狼火星同垣三合者，将相之命。武贞羊杀破狼，居陷地则丧命夭折，\n若与同梁武曲会旺宫，聪明果决，如羊陀火铃冲破，只宜空门。\n旺有暗痣，陷有斑痕。\n女命入庙清秀，陷地与巨火忌机会，及贪狼破军同垣冲破，则孤寒下贱淫欲论。",
+  "dich": "Văn Khúc thuộc Thủy, thuộc Bắc Đẩu, là sao chúa về khoa giáp. Gặp Văn Xương cùng sao cát thì chủ đậu đạt khoa bảng,\nmột mình ở Thân cung, Mệnh cung lại gặp các ác sát quây quần thì là kẻ vô danh, khéo ăn nói nịnh bợ; thích hợp với người sinh năm Giáp (sáu năm Giáp) khi ở cung Tỵ, Dậu, Sửu thì chức tước hầu bá, quan quý hiển,\nVới Tham Lang, Hỏa Tinh đồng cung hay tam hợp thì là mệnh làm tướng, làm tể tướng; Vũ Khúc, Liêm Trinh, Kình Dương, Thất Sát, Phá Quân, Tham Lang ở đất hãm thì chết chóc, yểu mệnh,\nnếu với Thiên Đồng, Thiên Lương, Vũ Khúc hội ở cung vượng thì thông minh, quả quyết; nếu bị Kình Dương, Đà La, Hỏa Tinh, Linh Tinh xung phá thì chỉ hợp cửa không (hàng ngũ xuất gia).\nvượng thì có nốt ruồi ẩn, hãm thì có vết sẹo chấm.\nNữ mệnh nhập miếu thì thanh tú; đất hãm mà hội với Cự Môn, Hỏa Tinh, Hóa Kỵ, cùng Tham Lang, Phá Quân đồng cung bị xung phá thì luận là cô độc bần hàn, hạ tiện, dâm dục.",
+  "ghiChu": "Chỗ [nguyên văn: 武贞羊杀破狼] là cách viết tắt: Vũ Khúc, Liêm Trinh (廉贞), Kình Dương (羊), Thất Sát, Phá Quân, Tham Lang. Chữ 机会 hiểu theo nghĩa hội ngộ, hội hợp."
+ },
+ {
+  "id": "m_chi_文曲_1",
+  "nhom": "M.chi",
+  "sao": "文曲",
+  "cung": null,
+  "ten": "",
+  "trich": "寅宫和平，午戌陷地，甲庚生人财官格。",
+  "dich": "Ở cung Dần là bình hòa, cung Ngọ, Tuất là đất hãm; người sinh năm Giáp, Canh được cách tài quan."
+ },
+ {
+  "id": "m_chi_文曲_2",
+  "nhom": "M.chi",
+  "sao": "文曲",
+  "cung": null,
+  "ten": "",
+  "trich": "申子辰宫得地，丁癸辛生人福厚。",
+  "dich": "Ở cung Thân, Tý, Thìn là đắc địa; người sinh năm Đinh, Quý, Tân được phúc dày."
+ },
+ {
+  "id": "m_chi_文曲_3",
+  "nhom": "M.chi",
+  "sao": "文曲",
+  "cung": null,
+  "ten": "",
+  "trich": "巳酉丑宫入庙，辛生人遇紫微同宫大富贵格。",
+  "dich": "Ở cung Tỵ, Dậu, Sửu là nhập miếu; người sinh năm Tân gặp Tử Vi đồng cung thì cách đại phú quý."
+ },
+ {
+  "id": "m_chi_文曲_4",
+  "nhom": "M.chi",
+  "sao": "文曲",
+  "cung": null,
+  "ten": "",
+  "trich": "亥卯未宫旺地，丙壬戊生人财官格。",
+  "dich": "Ở cung Hợi, Mão, Mùi là đất vượng; người sinh năm Bính, Nhâm, Mậu được cách tài quan."
+ },
+ {
+  "id": "m_nam_文曲",
+  "nhom": "M.nam",
+  "sao": "文曲",
+  "cung": null,
+  "ten": "文曲入男命吉凶诀：",
+  "trich": "文曲守命最为良，相貌堂堂志气昂，士庶逢之应福厚，丈夫得此受金章。\n文曲守垣逢火忌，不喜三方恶杀聚，此人虽巧口能言，惟在空门可遇贵。",
+  "dich": "Văn Khúc thủ Mệnh là tốt lành nhất,\ndung mạo đường hoàng, chí khí cao hăng,\nkẻ sĩ người thường gặp được ắt phúc dày,\ntrượng phu đắc đây chịu ấn chương vàng.\nVăn Khúc thủ cung gặp Hỏa Tinh, Hóa Kỵ,\nchẳng ưa tam phương ác sát tụ họp,\nngười này tuy khéo miệng, nói năng giỏi,\nchỉ ở cửa không (hàng ngũ xuất gia) mới gặp quý."
+ },
+ {
+  "id": "m_nu_文曲",
+  "nhom": "M.nu",
+  "sao": "文曲",
+  "cung": null,
+  "ten": "文曲入女命吉凶诀：",
+  "trich": "女人命里逢文曲，相貌清奇多有福，聪明伶俐不寻常，有杀偏房也淫欲。",
+  "dich": "Nữ mệnh trong Mệnh gặp Văn Khúc,\ndung mạo thanh kỳ, nhiều phúc,\nthông minh lanh lợi chẳng tầm thường,\ncó sát tinh thì dù làm lẽ vẫn dâm dục."
+ },
+ {
+  "id": "m_han_文曲",
+  "nhom": "M.han",
+  "sao": "文曲",
+  "cung": null,
+  "ten": "文曲入限吉凶诀：",
+  "trich": "二限相逢文曲星，士庶斯年须发福，更添左右会天同，财禄滔滔为上局。\n文曲限遇廉陀羊，陷地非灾惹祸殃，更兼命里星辰弱，须知此岁入泉乡。",
+  "dich": "Hai hạn (đại hạn, tiểu hạn) gặp sao Văn Khúc,\nkẻ sĩ người thường năm ấy ắt phát phúc,\nlại thêm Tả Phụ, Hữu Bật hội Thiên Đồng,\ntài lộc cuồn cuộn là thượng cục.\nVăn Khúc vào hạn gặp Liêm Trinh, Đà La, Kình Dương,\nđất hãm thì chẳng tai nạn cũng chuốc vạ họa,\nlại thêm các sao trong Mệnh suy yếu,\nnên biết năm ấy xuống cõi suối (qua đời)."
+ },
+ {
+  "id": "m_van_左辅",
+  "nhom": "M.van",
+  "sao": "左辅",
+  "cung": null,
+  "ten": "",
+  "trich": "左辅土，南北斗善星，佐帝令尤佳，\n若府相机昌贪狼武曲会，再加右弼同垣，富贵不小，财官双美，\n若见羊陀火忌中局，旺宫有暗痣，三杀如陷地加巨门七杀天机下局。\n女命会吉星旺夫益子，僧道清洁。",
+  "dich": "Tả Phụ thuộc Thổ, là thiện tinh của Nam Bắc Đẩu, phù tá mệnh lệnh đế chủ càng tốt,\nnếu hội Thiên Phủ, Thiên Tướng, Thiên Cơ, Văn Xương, Tham Lang, Vũ Khúc, lại thêm Hữu Bật đồng cung, thì giàu sang chẳng nhỏ, tài quan song mỹ,\nnếu gặp Kình Dương, Đà La, Hỏa Tinh, Hóa Kỵ thì trung cục; cung vượng có nốt ruồi ẩn; ba sát tinh nếu ở đất hãm, thêm Cự Môn, Thất Sát, Thiên Cơ thì hạ cục (bậc dưới).\nNữ mệnh hội sao cát thì giúp chồng lợi con; xuất gia làm nhà sư, đạo sĩ thì trong sạch."
+ },
+ {
+  "id": "m_nam_左辅",
+  "nhom": "M.nam",
+  "sao": "左辅",
+  "cung": null,
+  "ten": "左辅入男命吉凶诀：",
+  "trich": "左辅尊星能降福，风流敦厚通今古，紫府禄权贪武会，文官武职多清贵。\n羊陀火铃三方照，纵有财官非吉兆，廉贞破巨更来冲，若不伤残终是夭。",
+  "dich": "Tả Phụ sao tôn quý có thể hàng phúc,\nphong lưu đôn hậu, thông suốt xưa nay,\nhội Tử Vi, Thiên Phủ, Hóa Lộc, Hóa Quyền, Tham Lang, Vũ Khúc,\nquan văn chức võ đều nhiều thanh quý.\nKình Dương, Đà La, Hỏa Tinh, Linh Tinh tam phương chiếu,\ndù có tài quan cũng chẳng phải điềm cát,\nLiêm Trinh, Phá Quân, Cự Môn lại đến xung,\nchẳng tàn tật thì rốt cuộc cũng yểu mệnh."
+ },
+ {
+  "id": "m_nu_左辅",
+  "nhom": "M.nu",
+  "sao": "左辅",
+  "cung": null,
+  "ten": "左辅入女命吉凶诀：",
+  "trich": "女命左辅主贤豪，能干能为又气高，更与紫微天府合，金冠封赠过滔滔。\n火陀相会不为良，七杀破军寿不长，只可偏房方富足，聪明得宠过时光。",
+  "dich": "Nữ mệnh Tả Phụ chủ về hiền hào,\ngiỏi giang đảm đang lại khí chất cao,\nlại hợp với Tử Vi, Thiên Phủ,\nmũ kim quan phong tặng tràn trề nối tiếp.\nHỏa Tinh, Đà La hội nhau chẳng lành,\nThất Sát, Phá Quân thì thọ không dài,\nchỉ làm lẽ (thiếp) mới được giàu đủ,\nthông minh được sủng, qua ngày qua tháng."
+ },
+ {
+  "id": "m_han_左辅",
+  "nhom": "M.han",
+  "sao": "左辅",
+  "cung": null,
+  "ten": "左辅入限吉凶诀：",
+  "trich": "左辅限行福气深，常人富足累千金，官员更得科权照，职位高迁佐圣君\n左辅之星入限来，不宜杀凑主悲哀，火铃空劫来相凑，财破人亡事事哀。",
+  "dich": "Tả Phụ hành hạn phúc khí sâu,\nngười thường giàu đủ, chất ngàn vàng,\nquan lại lại được Hóa Khoa, Hóa Quyền chiếu,\nchức vị thăng cao, phò tá vua thánh.\nSao Tả Phụ vào hạn đến,\nchẳng nên sát tinh quây quần, chủ bi thương,\nHỏa Tinh, Linh Tinh, Địa Không, Địa Kiếp quây quần đến,\ntiền tán người chết, việc gì cũng bi ai.",
+  "ghiChu": "Câu cuối của câu thơ đầu trong nguyên văn kết thúc thiếu dấu chấm (职位高迁佐圣君) — lỗi in nhỏ."
+ },
+ {
+  "id": "m_van_右弼",
+  "nhom": "M.van",
+  "sao": "右弼",
+  "cung": null,
+  "ten": "",
+  "trich": "右弼水，南北斗善星，佐帝令。入庙厚重清秀耿直，心怀宽恕好施济，有机谋。\n诸宫 降福，居四墓尤佳，若会紫微天府天相昌曲，终身福厚。\n若与诸杀同缠及羊陀火铃忌冲合者仅主福薄亦不为凶，惟有斑痕暗痣或伤残带疾。\n女命会吉星旺夫益子，僧道清洁。",
+  "dich": "Hữu Bật thuộc Thủy, thiện tinh của Nam Bắc Đẩu, phù tá mệnh lệnh đế chủ. Nhập miếu thì đôn hậu, thanh tú, thẳng thắn, lòng khoan dung biết thứ tha, thích cứu tế giúp người, có mưu lược.\nỞ các cung nào cũng hàng phúc, ở tứ mộ càng tốt; nếu hội Tử Vi, Thiên Phủ, Thiên Tướng, Văn Xương, Văn Khúc thì phúc dày suốt đời.\nNếu cùng các sát tinh đồng cung chiếu giữ, và Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Hóa Kỵ xung hợp thì chỉ chủ phúc mỏng, cũng chẳng thành hung, chỉ có vết sẹo chấm, nốt ruồi ẩn, hoặc thương tật mang bệnh.\nNữ mệnh hội sao cát thì giúp chồng lợi con; nhà sư, đạo sĩ thì trong sạch.",
+  "ghiChu": "Nguyên văn có chỗ 诸宫 降福 chừa một khoảng trắng thừa giữa 诸宫 và 降福 (lỗi in/chép); hiểu là 诸宫降福 (các cung đều hàng phúc)."
+ },
+ {
+  "id": "m_nam_右弼",
+  "nhom": "M.nam",
+  "sao": "右弼",
+  "cung": null,
+  "ten": "右弼入男命吉凶诀：",
+  "trich": "右弼天机上宰星，命逢重厚最聪明，若无火忌羊陀会，加吉财官冠世英。\n右弼尊星入命宫，若还杀凑主常庸，羊陀空劫三方凑，须知带疾免灾凶。",
+  "dich": "Hữu Bật là sao tể tướng trên trời,\nMệnh gặp thì đôn hậu, thông minh bậc nhất,\nnếu chẳng có Hỏa Tinh, Hóa Kỵ, Kình Dương, Đà La hội,\nthêm sao cát thì tài quan, anh kiệt bậc nhất đời.\nHữu Bật sao tôn quý nhập cung Mệnh,\nnếu có sát tinh quây quần thì chủ tầm thường,\nKình Dương, Đà La, Địa Không, Địa Kiếp tam phương quây quần,\nnên biết chỉ mang bệnh mà tránh được hung tai."
+ },
+ {
+  "id": "m_han_右弼",
+  "nhom": "M.han",
+  "sao": "右弼",
+  "cung": null,
+  "ten": "右弼入限吉凶诀：",
+  "trich": "右弼入限最为荣，入财兴旺必多能，官员迁擢僧道喜，士子攻书必显名。\n右弼主限遇凶星，扫尽家资百不成，士遭伤败奴欺主，更教家破主伶仃。",
+  "dich": "Hữu Bật vào hạn hết sức vinh hiển,\nvào tài lộc hưng vượng ắt nhiều tài năng,\nquan lại thăng chuyển chức, nhà sư đạo sĩ vui mừng,\nnho sinh chăm chú sách vở ắt danh tiếng hiển.\nHữu Bật làm chủ hạn mà gặp hung tinh,\nquét sạch gia tài, trăm việc chẳng thành,\nkẻ sĩ chịu tổn hại thất bại, nô tài ức hiếp chủ,\nlại khiến nhà tan, người cô quạnh."
+ },
+ {
+  "id": "m_van_禄存",
+  "nhom": "M.van",
+  "sao": "禄存",
+  "cung": null,
+  "ten": "",
+  "trich": "禄存土，北斗司爵贵星。老成持重心慈耿直，有机变多学多能，命遇主富贵，文人有声名，诸宫降福消灾，逢诸杀弃祖重拜父母。\n喜紫府相同梁日月及武曲同宫为妙，单守命身，看财之奴。怕空劫火铃冲照则为下局，巧艺多精之人，陷地减福。\n在命宫官禄田宅为福。女命清白秀丽，有男子之志。",
+  "dich": "Lộc Tồn thuộc Thổ, là sao Bắc Đẩu chúa về tước quý. Người ấy trưởng thành, cần mẫn giữ mình, tâm từ bi, thẳng thắn, biết cơ biến, học nhiều, giỏi nhiều; Mệnh gặp thì chủ giàu sang, người văn có danh tiếng; ở cung nào cũng hàng phúc tiêu tai; gặp các sát tinh thì bỏ tổ nghiệp, tái bái cha mẹ khác (nhập họ khác).\nThích đồng cung với Tử Vi, Thiên Phủ, Thiên Tướng, Thiên Lương, Thái Dương, Thái Âm và Vũ Khúc là hay nhất; một mình thủ Mệnh, Thân cung thì thành kẻ trông của cho người (nô tài giữ của). Sợ Địa Không, Địa Kiếp, Hỏa Tinh, Linh Tinh xung chiếu thì thành hạ cục (bậc dưới), là người nhiều nghề khéo tay; đất hãm thì giảm phúc.\nỞ cung Mệnh, Quan Lộc, Điền Trạch là phúc. Nữ mệnh trong sạch xinh đẹp, có chí khí nam nhi."
+ },
+ {
+  "id": "m_nam_禄存",
+  "nhom": "M.nam",
+  "sao": "禄存",
+  "cung": null,
+  "ten": "禄存入男命吉凶诀：",
+  "trich": "人生若遇禄存星，性格刚强百事成，官员迁兮昌曲会，滔滔衣禄显门庭。\n禄存守命莫逢冲，陀火交加福不全，天机空劫忌相会，空门僧道得清闲。",
+  "dich": "Đời người nếu gặp sao Lộc Tồn,\ntính cách cương cường trăm việc nên,\nquan lại thăng chuyển, hội Văn Xương, Văn Khúc,\ncơm áo lộc bổng dồi dào, sáng cửa nhà.\nLộc Tồn thủ Mệnh chớ gặp xung,\nĐà La, Hỏa Tinh chồng chất phúc chẳng toàn,\nThiên Cơ, Địa Không, Địa Kiếp, Hóa Kỵ hội nhau,\nchỉ cửa không, hàng sư đạo mới được nhàn tĩnh."
+ },
+ {
+  "id": "m_nu_禄存",
+  "nhom": "M.nu",
+  "sao": "禄存",
+  "cung": null,
+  "ten": "禄存入女命吉凶诀：",
+  "trich": "女命若遇禄存星，紫府加临百事宁，更遇同贞相凑合，必然注定是夫人。\n禄存入命陷宫来，空劫火铃必为灾，若无吉曜来相凑，夫妻分离永不谐。",
+  "dich": "Nữ mệnh nếu gặp sao Lộc Tồn,\nTử Vi, Thiên Phủ thêm đến trăm việc bình yên,\nlại gặp Thiên Đồng, Liêm Trinh quây quần hội hợp,\nắt là mệnh định phu nhân.\nLộc Tồn nhập Mệnh mà ở cung hãm,\nĐịa Không, Địa Kiếp, Hỏa Tinh, Linh Tinh ắt thành tai,\nnếu chẳng có sao cát đến hội,\nvợ chồng ly biệt chẳng bao giờ hòa."
+ },
+ {
+  "id": "m_han_禄存",
+  "nhom": "M.han",
+  "sao": "禄存",
+  "cung": null,
+  "ten": "禄存入限吉凶诀：",
+  "trich": "禄存主限最为良，作事求谋尽吉祥，仕吏逢之多转职，庶人遇此足钱粮。\n禄存主限寿延长，作事营谋万事昌，更有科权兼左右，定知此限富仓厢。\n禄存禄主多富足，婚姻嫁娶添嗣续，更兼科禄又同宫，必主荣华享厚福。\n禄存交驰限步逢，最怕劫空相遇同，更兼太岁恶星冲，限倒其年入墓中。",
+  "dich": "Lộc Tồn làm chủ hạn là lành nhất,\nlàm việc cầu toan đều cát tường,\nquan lại, lại tá gặp nhiều lần chuyển chức,\nngười thường gặp đây đủ tiền của, lương thực.\nLộc Tồn làm chủ hạn thọ kéo dài,\nlàm việc kinh doanh vạn sự hưng thịnh,\nlại thêm Hóa Khoa, Hóa Quyền cùng Tả Phụ, Hữu Bật,\nắt biết hạn này giàu có, kho thóc đầy ắp.\nLộc Tồn là chủ lộc, nhiều giàu đủ,\nhôn nhân cưới hỏi thêm nối dõi tông đường,\nlại thêm Hóa Khoa, Hóa Lộc lại đồng cung,\nắt chủ vinh hoa, hưởng phúc dày.\nLộc Tồn giao trì gặp ở bước hạn,\nnhất là sợ Địa Kiếp, Địa Không gặp cùng nhau,\nlại thêm Thái Tuế với ác tinh xung chiếu,\nhạn đổ, năm ấy vào cõi mộ (qua đời).",
+  "ghiChu": "Chỗ [nguyên văn: 禄存交驰] hiểu là Lộc Tồn gặp Hóa Lộc (song lộc giao trì)."
+ },
+ {
+  "id": "m_van_魁钺",
+  "nhom": "M.van",
+  "sao": "魁钺",
+  "cung": null,
+  "ten": "",
+  "trich": "魁钺火，即天乙贵人，若人身命逢之，更得诸吉加临，三合吉星守照，必少年登科及第，\n逢凶忌不为文章秀士，可为弟子之师，限步逢之必主清高，名成利就。\n大抵此星若身命逢之，虽不富贵亦主聪明，为人秀丽清白，有威可畏，有仪可象。\n女命逢吉多为宰相妇，逢凶杀也主富贵。",
+  "dich": "Khôi Việt thuộc Hỏa, tức là sao Quý Nhân Thiên Ất; nếu Thân cung, Mệnh cung gặp được, lại được các sao cát thêm đến, sao cát tam hợp thủ chiếu, tất năm nhỏ đã đậu đạt khoa bảng,\ngặp hung tinh, Hóa Kỵ thì chẳng thành kẻ sĩ văn chương xuất sắc, nhưng có thể làm thầy dạy học trò; bước hạn gặp được ắt chủ thanh cao, danh thành, lợi tựu.\nNói chung sao này nếu Thân cung, Mệnh cung gặp, dù không giàu sang cũng chủ thông minh; là người thanh tú trong sạch, có uy oai đáng nể, có phong thái đáng noi theo.\nNữ mệnh gặp cát phần nhiều làm vợ tể tướng; gặp hung sát cũng chủ giàu sang."
+ },
+ {
+  "id": "m_menh_han_魁钺",
+  "nhom": "M.menh_han",
+  "sao": "魁钺",
+  "cung": null,
+  "ten": "魁钺入命限吉凶诀：",
+  "trich": "魁钺命身限遇昌，常人得此足钱粮，官员遇此高迁擢，必定当年面帝王。",
+  "dich": "Khôi Việt ở Mệnh, Thân cung, hạn gặp Văn Xương, người thường đắc đây đủ tiền của, quan lại gặp đây được thăng chức cao, ắt năm ấy diện kiến đế vương."
+ },
+ {
+  "id": "m_van_擎羊",
+  "nhom": "M.van",
+  "sao": "擎羊",
+  "cung": null,
+  "ten": "",
+  "trich": "擎羊火金，北斗浮星，化气为刑。入庙权贵，身旺形粗破相，刚强果决，好勇斗狠，机谋狡诈，横立功名，能夺君子之权，\n喜西北生人为福，宜命在四墓宫庙地，亦喜四墓生人，会日月男克妻而女克夫，会昌曲左右有暗痣斑痕，\n居卯酉陷宫作祸兴殃，伤残带疾目眇，六甲六戊寅申生人守命，主其人孤单，不守祖业，二姓延生，巧艺为活，\n廉贞火巨忌星陷地同宫，则带暗疾，或面手足有伤残，且不善终，一生多招刑祸，否则为僧道。\n女命入庙权贵，陷地伤夫克子，孤刑破相淫荡。",
+  "dich": "Kình Dương thuộc Hỏa và Kim, là sao nổi của Bắc Đẩu, hóa khí thành hình phạt. Nhập miếu thì quyền quý; thân vượng mà hình dáng thô, mặt mũi phá tướng; cương cường quyết đoán, hiếu thắng hiếu đấu, gan lì hung dữ; mưu mô xảo trá; lập công danh bằng đường tắt phi thường, có thể đoạt quyền hành của người quân tử,\nthích người sinh hướng Tây Bắc thì được phúc; nên Mệnh ở cung tứ mộ là đất miếu, cũng thích người sinh năm Thìn, Tuất, Sửu, Mùi; hội Thái Dương, Thái Âm thì nam khắc vợ mà nữ khắc chồng; hội Văn Xương, Văn Khúc, Tả Phụ, Hữu Bật thì có nốt ruồi ẩn, vết sẹo chấm,\nở cung Mão, Dậu đất hãm thì tạo tai họa, thương tật mang bệnh, một mắt mờ mù; người sinh năm Giáp (sáu năm Giáp), người sinh năm Mậu (sáu năm Mậu), người sinh năm Dần, Thân mà sao này thủ Mệnh thì chủ người ấy cô đơn, chẳng giữ được nghiệp tổ, hai họ nối dõi (nuôi ở họ khác), sống bằng nghề khéo tay,\nLiêm Trinh, Hỏa Tinh, Cự Môn, Hóa Kỵ ở đất hãm đồng cung thì mang bệnh âm thầm, hoặc mặt, tay chân có thương tật, và không được chết lành; một đời nhiều chuốc hình phạt tai họa, nếu không thì làm nhà sư, đạo sĩ.\nNữ mệnh nhập miếu thì quyền quý; đất hãm thì thương chồng khắc con, cô độc hình khắc, phá tướng, dâm đãng.",
+  "ghiChu": "Nguyên văn viết tắt: 六甲六戊 = người sinh sáu năm Giáp, sáu năm Mậu; dịch thành người sinh năm Giáp (sáu năm Giáp), người sinh năm Mậu (sáu năm Mậu)."
+ },
+ {
+  "id": "m_chi_擎羊_1",
+  "nhom": "M.chi",
+  "sao": "擎羊",
+  "cung": null,
+  "ten": "",
+  "trich": "辰戌丑未入庙，亦宜辰戌丑未生人财官格。",
+  "dich": "Ở Thìn, Tuất, Sửu, Mùi là nhập miếu; cũng hợp với người sinh năm Thìn, Tuất, Sửu, Mùi được cách tài quan."
+ },
+ {
+  "id": "m_chi_擎羊_2",
+  "nhom": "M.chi",
+  "sao": "擎羊",
+  "cung": null,
+  "ten": "",
+  "trich": "子午卯酉陷地。",
+  "dich": "Ở Tý, Ngọ, Mão, Dậu là đất hãm."
+ },
+ {
+  "id": "m_nam_擎羊",
+  "nhom": "M.nam",
+  "sao": "擎羊",
+  "cung": null,
+  "ten": "擎羊入男命吉凶诀：",
+  "trich": "禄前一位安擎羊，上将逢之福禄加，更得贵人相守照，兵权万里壮皇家。\n擎羊守命性刚强，四墓生人福寿长，若得紫府来会合，须知财谷富仓箱。\n擎羊一曜落闲宫，陀火冲兮便是凶，更若身命同劫杀，定然夭绝在途中。",
+  "dich": "An Kình Dương ở cung trước Lộc Tồn một vị,\ndanh tướng gặp được thêm phúc thêm lộc,\nlại được sao Quý Nhân đồng thủ củng chiếu,\nquyền chỉ huy binh vạn dặm, làm mạnh nhà vua.\nKình Dương thủ Mệnh tính cương cường,\nngười sinh năm tứ mộ phúc thọ dài,\nnếu được Tử Vi, Thiên Phủ đến hội hợp,\nnên biết của thóc giàu có, lẫm đầy.\nKình Dương một sao rơi cung nhàn,\nĐà La, Hỏa Tinh xung chiếu lập tức là hung,\nnữa nếu Thân cung, Mệnh cung cùng Địa Kiếp, sát tinh,\nchắc chắn yểu tử tuyệt mạng giữa đường."
+ },
+ {
+  "id": "m_nu_擎羊",
+  "nhom": "M.nu",
+  "sao": "擎羊",
+  "cung": null,
+  "ten": "擎羊入女命吉凶诀：",
+  "trich": "北斗浮星女命逢，火机巨忌必常庸，三方凶杀兼来凑，不夭终须浪滚涛。",
+  "dich": "Nữ mệnh gặp sao nổi của Bắc Đẩu (Kình Dương),\nHỏa Tinh, Thiên Cơ, Cự Môn, Hóa Kỵ ắt người tầm thường,\ntam phương hung sát lại còn quây quần đến,\nchẳng yểu mệnh thì cũng phải lênh đênh như sóng cuộn."
+ },
+ {
+  "id": "m_han_擎羊",
+  "nhom": "M.han",
+  "sao": "擎羊",
+  "cung": null,
+  "ten": "擎羊入男命吉凶诀：",
+  "trich": "擎羊守限细推详，四墓生人免灾殃，若遇紫微昌府会，财官显达福悠长。\n天罗地网遇擎羊，二限冲兮祸患戕，若是命中主星弱，定教一疾梦黄泉。\n擎羊加杀最为凶，二限休教落陷逢，克子刑妻卖田庄，徙流贬配去从戎。",
+  "dich": "Kình Dương thủ hạn suy xét kỹ,\nngười sinh năm tứ mộ khỏi tai ương,\nnếu gặp Tử Vi, Văn Xương, Thiên Phủ hội,\ntài quan hiển đạt, phúc lâu dài.\nThiên La Địa Võng gặp Kình Dương,\nhai hạn (đại hạn, tiểu hạn) xung nhau, họa hại tàn phá,\nnếu chủ tinh trong Mệnh suy yếu,\nắt khiến một cơn bệnh mà mộng xuống Hoàng Tuyền (qua đời).\nKình Dương thêm sát tinh là hung nhất,\nhai hạn (đại hạn, tiểu hạn) chớ để rơi hãm mà gặp,\nkhắc con hình vợ, bán điền trang,\nlưu đày, giáng chức, phải đi theo quân ngũ.",
+  "ghiChu": "Tiêu đề nguyên văn [擎羊入男命吉凶诀] trùng với bài诀 nam mệnh, trong khi nội dung là诀 vào hạn; khả năng sách in nhầm (đáng lẽ là 入限)."
+ }
+]

@@ -1,0 +1,11 @@
+{
+  "source": "Vượng Tương Hưu Tù Tử (旺相休囚死) theo nguyệt lệnh — 《渊海子平》: lệnh tháng nào thì hành đó vượng, hành ta sinh ra là tương, hành sinh ta là hưu, hành khắc ta là tù, hành ta khắc là tử. Đối chiếu chuẩn chung các kinh điển Tử Bình.",
+  "note": "Mùa Xuân = Dần + Mão; Hạ = Tỵ + Ngọ; Thu = Thân + Dậu; Đông = Hợi + Tý; Tứ Quý (thổ vượng) = Thìn + Tuất + Sửu + Mùi.",
+  "mua": {
+    "Xuân": { "vượng": "Mộc", "tương": "Hỏa", "hưu": "Thủy", "tù": "Kim", "tử": "Thổ" },
+    "Hạ": { "vượng": "Hỏa", "tương": "Thổ", "hưu": "Mộc", "tù": "Thủy", "tử": "Kim" },
+    "Thu": { "vượng": "Kim", "tương": "Thủy", "hưu": "Thổ", "tù": "Hỏa", "tử": "Mộc" },
+    "Đông": { "vượng": "Thủy", "tương": "Mộc", "hưu": "Kim", "tù": "Thổ", "tử": "Hỏa" },
+    "Tứ Quý": { "vượng": "Thổ", "tương": "Kim", "hưu": "Hỏa", "tù": "Mộc", "tử": "Thủy" }
+  }
+}

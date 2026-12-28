@@ -1,0 +1,7 @@
+# phụ thuộc & artefact sinh lại được
+node_modules/
+dist/
+*.log
+__pycache__/
+*.pyc
+.DS_Store

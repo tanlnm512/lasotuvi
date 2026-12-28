@@ -1,0 +1,267 @@
+import { useEffect, useState } from 'react';
+import type { Chart, LaSoInput, LaSoTuVi, LoaiLaSoInfo, LuanGiaiTuVi, LuanGiaiVanNam, TuyChinhTuVi } from '@tu-binh/engine';
+import { layBaoCaoNam, layDanhMucLaSo, layLaSo, layLuanGiaiTuVi, layVanNam, type KetQuaBaoCaoNam } from './api';
+import { BaoCaoNamView } from './components/BaoCaoNamView';
+import { InputForm, chuanHoaInput, type FormState } from './components/InputForm';
+import { TuSu } from './components/TuSu';
+import { TuTru } from './components/TuTru';
+import { ThanSat } from './components/ThanSat';
+import { TuViChart } from './components/TuViChart';
+import { TuViLuanGiaiView } from './components/TuViLuanGiaiView';
+import { VanMay } from './components/VanMay';
+import { VanNamView } from './components/VanNamView';
+import { LuanGiai } from './components/LuanGiai';
+import { KinhDichView } from './components/KinhDichView';
+
+type The = 'la-so' | 'kinh-dich';
+
+const NAM_HIEN_TAI = new Date().getFullYear();
+
+export default function App() {
+  const [the, setThe] = useState<The>('la-so');
+  const [soQueXem, setSoQueXem] = useState(1);
+  const [chart, setChart] = useState<Chart | LaSoTuVi | null>(null);
+  const [loi, setLoi] = useState<string | null>(null);
+  const [loading, setLoading] = useState(false);
+  const [danhMuc, setDanhMuc] = useState<LoaiLaSoInfo[]>([]);
+  const [namBaoCao, setNamBaoCao] = useState<number>(new Date().getFullYear() + 1);
+  const [baoCao, setBaoCao] = useState<KetQuaBaoCaoNam | null>(null);
+  const [dangLapBaoCao, setDangLapBaoCao] = useState(false);
+  const [vanNam, setVanNam] = useState<LuanGiaiVanNam | null>(null);
+  const [loiVanNam, setLoiVanNam] = useState<string | null>(null);
+  const [luanGiaiTuVi, setLuanGiaiTuVi] = useState<LuanGiaiTuVi | null>(null);
+  const [loiLuanGiaiTuVi, setLoiLuanGiaiTuVi] = useState<string | null>(null);
+  const [dangTaiLuanGiaiTuVi, setDangTaiLuanGiaiTuVi] = useState(false);
+
+  useEffect(() => {
+    layDanhMucLaSo()
+      .then(setDanhMuc)
+      .catch(() => {
+        // BE chưa chạy — UI vẫn hiển thị form, lỗi sẽ hiện khi submit
+      });
+  }, []);
+
+  async function submit(f: FormState) {
+    setLoading(true);
+    setLoi(null);
+    setChart(null);
+    setBaoCao(null);
+    setVanNam(null);
+    setLoiVanNam(null);
+    setLuanGiaiTuVi(null);
+    setLoiLuanGiaiTuVi(null);
+    try {
+      const input = chuanHoaInput(f);
+      const laSo = await layLaSo(input);
+      setChart(laSo);
+      // Luận giải đại vận & lưu niên — chỉ với lá số Tử Bình; nạp nền, không chặn việc hiện lá số
+      if (laSo.loai === 'tu-binh') {
+        const inputTuBinh: LaSoInput = {
+          calendar: input.calendar,
+          date: input.date,
+          hour: input.hour,
+          minute: input.minute,
+          gender: input.gender,
+          tz: input.tz,
+          loai: 'tu-binh',
+        };
+        layVanNam(inputTuBinh)
+          .then(setVanNam)
+          .catch((e) => setLoiVanNam((e as Error).message));
+      }
+      // Luận giải Tử Vi Đẩu Số — chỉ với lá số Tử Vi; nạp nền, không chặn việc hiện lá số
+      if (laSo.loai === 'tu-vi') {
+        layLuanGiaiTuVi({ ...input, loai: 'tu-vi' })
+          .then(setLuanGiaiTuVi)
+          .catch((e) => setLoiLuanGiaiTuVi((e as Error).message));
+      }
+    } catch (e) {
+      setLoi((e as Error).message);
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  /** Đổi tùy chọn của lá số Tử Vi (vd bật Triệt Lộ + Không Vong) → lập lại lá số qua BE */
+  async function doiTuyChinhTuVi(tc: TuyChinhTuVi) {
+    if (!chart || chart.loai !== 'tu-vi') return;
+    setLoading(true);
+    setLoi(null);
+    try {
+      setChart(await layLaSo({ ...chart.input, tuyChinh: tc }));
+      // Lập lại luận giải Tử Vi với tùy chọn mới (nạp nền, dùng lại input + tuyChinh mới)
+      setLuanGiaiTuVi(null);
+      setLoiLuanGiaiTuVi(null);
+      layLuanGiaiTuVi(chart.input, tc)
+        .then(setLuanGiaiTuVi)
+        .catch((e) => setLoiLuanGiaiTuVi((e as Error).message));
+    } catch (e) {
+      setLoi((e as Error).message);
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  /** Luận lưu niên Tử Vi cho một năm khác (ô nhập trong khối "Lưu niên" của luận giải Tử Vi) */
+  function xemNamLuanGiaiTuVi(nam: number) {
+    if (!chart || chart.loai !== 'tu-vi') return;
+    const tuyChinh = (chart.input as LaSoTuVi['input'] & { tuyChinh?: TuyChinhTuVi }).tuyChinh;
+    setDangTaiLuanGiaiTuVi(true);
+    setLoiLuanGiaiTuVi(null);
+    layLuanGiaiTuVi(chart.input, tuyChinh, nam)
+      .then(setLuanGiaiTuVi)
+      .catch((e) => setLoiLuanGiaiTuVi((e as Error).message))
+      .finally(() => setDangTaiLuanGiaiTuVi(false));
+  }
+
+  async function lapBaoCao() {
+    if (!chart || chart.loai !== 'tu-binh') return;
+    setDangLapBaoCao(true);
+    setLoi(null);
+    setBaoCao(null);
+    try {
+      setBaoCao(await layBaoCaoNam(chart.input, namBaoCao));
+    } catch (e) {
+      setLoi((e as Error).message);
+    } finally {
+      setDangLapBaoCao(false);
+    }
+  }
+
+  return (
+    <div className="khung">
+      <header>
+        <h1>Tu Bình</h1>
+        <p className="tagline">Lập lá số Tử Bình Tứ Trụ — dữ kiện kinh điển có nguồn, không suy đoán</p>
+      </header>
+
+      <div className="tabs" role="tablist">
+        <button type="button" role="tab" aria-selected={the === 'la-so'} className={`tab ${the === 'la-so' ? 'active' : ''}`} onClick={() => setThe('la-so')}>
+          Lập lá số
+        </button>
+        <button
+          type="button"
+          role="tab"
+          aria-selected={the === 'kinh-dich'}
+          className={`tab ${the === 'kinh-dich' ? 'active' : ''}`}
+          onClick={() => setThe('kinh-dich')}
+        >
+          Kinh Dịch
+        </button>
+      </div>
+
+      {the === 'kinh-dich' ? (
+        <KinhDichView so={soQueXem} onDoiSo={setSoQueXem} />
+      ) : (
+        <>
+      <InputForm danhMuc={danhMuc} onSubmit={submit} loading={loading} />
+
+      {loi && <div className="loi">⚠ {loi}</div>}
+
+      {chart && chart.loai === 'tu-vi' ? (
+        <>
+          <section className="card chart-head">
+            <div className="ngay">
+              <div>
+                Dương lịch: <strong>{chart.input.ngayDuong}</strong>
+              </div>
+              <div>
+                Âm lịch: <strong>{chart.input.ngayAm}</strong>
+              </div>
+              <div>
+                Giới tính: <strong>{chart.input.gender}</strong> · Múi giờ:{' '}
+                <strong>
+                  {chart.input.tz >= 0 ? '+' : ''}
+                  {chart.input.tz}
+                </strong>
+              </div>
+            </div>
+          </section>
+          <TuViChart lsv={chart} onDoiTuyChinh={doiTuyChinhTuVi} />
+          <TuViLuanGiaiView
+            luanGiai={luanGiaiTuVi}
+            loi={loiLuanGiaiTuVi}
+            namHienTai={NAM_HIEN_TAI}
+            dangTai={dangTaiLuanGiaiTuVi}
+            onXemNam={xemNamLuanGiaiTuVi}
+          />
+        </>
+      ) : chart ? (
+        <>
+          <section className="card chart-head">
+            <div className="ngay">
+              <div>
+                Dương lịch: <strong>{chart.input.ngayDuong}</strong>
+              </div>
+              <div>
+                Âm lịch: <strong>{chart.input.ngayAm}</strong>
+              </div>
+              <div>
+                Giới tính: <strong>{chart.input.gender}</strong> · Múi giờ:{' '}
+                <strong>
+                  {chart.input.tz >= 0 ? '+' : ''}
+                  {chart.input.tz}
+                </strong>
+              </div>
+            </div>
+          </section>
+          <TuTru chart={chart} />
+          <ThanSat chart={chart} />
+          <TuSu chart={chart} />
+          <VanMay chart={chart} />
+          <VanNamView vanNam={vanNam} loi={loiVanNam} namHienTai={new Date().getFullYear()} />
+          <LuanGiai chart={chart} />
+          <section className="card">
+            <h2>Khải luận năm</h2>
+            <p className="muted">
+              Báo cáo phong cách "giấy dó & ấn son": tương tác lưu niên ↔ tứ trụ, lực ngũ hành, bốn
+              phương diện, ma trận 12 tháng theo tiết khí (chấm ★ heuristic) và quẻ năm Mai Hoa mệnh–vận.
+            </p>
+            <div className="form-row">
+              <label>
+                Năm cần luận
+                <input
+                  type="number"
+                  min={1900}
+                  max={2100}
+                  value={namBaoCao}
+                  onChange={(e) => setNamBaoCao(Number(e.target.value))}
+                />
+              </label>
+              <button className="btn-primary" type="button" onClick={lapBaoCao} disabled={dangLapBaoCao}>
+                {dangLapBaoCao ? 'Đang lập...' : 'Lập báo cáo năm'}
+              </button>
+            </div>
+          </section>
+          {baoCao && (
+            <BaoCaoNamView
+              chart={chart}
+              baoCao={baoCao.baoCao}
+              onXemQue={(so) => {
+                setSoQueXem(so);
+                setThe('kinh-dich');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+              }}
+            />
+          )}
+          <section className="card quy-uoc">
+            <h2>Quy ước engine</h2>
+            <ul>
+              <li>{chart.quyUoc.tyMuon}</li>
+              <li>{chart.quyUoc.ranhGioiThang}</li>
+              <li>{chart.quyUoc.doTuoiDapVan}</li>
+              <li>{chart.quyUoc.thaiNguyen}</li>
+            </ul>
+          </section>
+        </>
+      ) : null}
+        </>
+      )}
+
+      <footer className="footer">
+        Phase 2 · gọi <code>POST /api/chart</code>, <code>GET /api/kinh-dich/*</code> của <code>apps/be</code> · engine{' '}
+        <code>@tu-binh/engine</code> — toàn bộ bảng tính toán có nguồn trong SOURCES.md
+      </footer>
+    </div>
+  );
+}

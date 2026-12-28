@@ -1,0 +1,3 @@
+url	file	http	bytes	sha256	last-modified	ngay_tai
+https://www.sohu.com/a/465999433_406476	shi-ling-ri.html	200	23201	fc810c2e8282e8b811b748059e58b4ebab9a78f6cd15026854f846ab6b284965		2026-12-27 22:24 +0700
+https://www.sohu.com/a/473832356_121138760	ba-zi-shen-sha-53.html	200	53743	8e32bdb95c8d1e619f533fd23fd94eb7cd6b6f9a2a5757384198f557aac5ce3c		2026-12-27 22:24 +0700

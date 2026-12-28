@@ -1,0 +1,29 @@
+{
+  "source": "Quy tắc Ngũ Hổ Độn (五虎遁) an can tháng: 'Giáp Kỷ chi niên Bính tác thủ, Ất Canh chi tuế Mậu vi đầu, Bính Tân tất tất tầm Canh khởi, Đinh Nhâm Nhâm vị thuận hành lưu, Mậu Quý Giáp Dần hảo truy cầu' — nghĩa là năm can Giáp/Kỷ thì tháng Dần mở đầu bằng can Bính, v.v. Ranh giới đổi tháng Tử Bình là TIẾT KHÍ (Lập Xuân, Kinh Trập, Thanh Minh...) chứ không phải ngày đầu tháng âm lịch — chuẩn 《渊海子平》. Đối chiếu logic nguyệt trụ Exact của lunar-typescript 1.8.8.",
+  "nguHoDon": {
+    "Giáp": "Bính",
+    "Kỷ": "Bính",
+    "Ất": "Mậu",
+    "Canh": "Mậu",
+    "Bính": "Canh",
+    "Tân": "Canh",
+    "Đinh": "Nhâm",
+    "Nhâm": "Nhâm",
+    "Mậu": "Giáp",
+    "Quý": "Giáp"
+  },
+  "tietKhaiThang": {
+    "Dần": "Lập Xuân",
+    "Mão": "Kinh Trập",
+    "Thìn": "Thanh Minh",
+    "Tỵ": "Lập Hạ",
+    "Ngọ": "Mang Chủng",
+    "Mùi": "Tiểu Thử",
+    "Thân": "Lập Thu",
+    "Dậu": "Bạch Lộ",
+    "Tuất": "Hàn Lộ",
+    "Hợi": "Lập Đông",
+    "Tý": "Đại Tuyết",
+    "Sửu": "Tiểu Hàn"
+  }
+}

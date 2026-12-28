@@ -1,0 +1,37 @@
+TIÊU ĐỀ: Tự học tử vi đẩu số bài 13: an các sao theo tháng sinh
+TÁC GIẢ (meta): Minh Tuệ
+ĐĂNG (meta): 2017-11-20T09:05:16+00:00
+CANONICAL: https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-13-cac-sao-theo-thang-sinh.html
+Nguồn HTML: tu-hoc-tu-vi-dau-bai-13-cac-sao-theo-thang-sinh.html
+================================================================================
+Tự học tử vi đẩu số bài 13: an các sao theo tháng sinh
+
+GỒM CÓ CÁC SAO SAU:
+
+1. Tả Phụ – Hữu Bật:
+
+2. Thiên Hình – Thiên Riêu – Thiên Y
+
+3. Thiên Giải – Địa Giải – Giải Thần
+
+ An bộ sao Tả Phụ – Hữu Bật
+
+• Sao Tả Phụ− Bắt đầu từ cung Thìn, kể là tháng Giêng, đếm theo chiều thuận, đến tháng sinh, ngừng lại ở cung nào, an Tả Phụ ở cung đó.
+
+• Sao Hữu Bật − Bắt đầu từ cung Tuất, kể là tháng Giêng, đếm theo chiều nghịch, đến tháng sinh, ngừng lại ở cung nào, an Hữu Bật ở cung đó.
+
+ An bộ sao Thiên Hình – Thiên Riêu – Thiên Y
+
+• Thiên Hình: Bắt đầu từ cung Dậu, kể là tháng Giêng, đếm theo chiều thuận đến tháng sinh, ngừng lại ở cung nào, an Thiên Hình ở cung đó.
+
+• Thiên Diêu (Riêu): Bắt đầu từ cung Sửu, kể là tháng Giêng, đếm theo chiều thuận đến tháng sinh, ngừng lại ở cung nào, an Thiên Diêu ở cung đó.
+
+• Thiên Y: Thiên Riêu ở cung nào, an Thiên Y ngay ở cung đó.
+
+ An bộ sao Thiên Giải – Địa Giải – Giải Thần
+
+• Thiên Giải: Bắt đầu từ Thân, kể là tháng Giêng, đếm theo chiều thuận đến tháng sinh, ngừng lại ở cung nào, an Thiên Giải ở cung đó.
+
+• Địa Giải: Bắt đầu từ cung Mùi, kể là tháng Giêng, đếm theo chiều thuận đến tháng sinh, ngừng lại ở cung nào, an Địa Giải ở cung đó.
+
+• Giải Thần: Phượng Các ở cung nào, an Giải Thần ở cung đó.

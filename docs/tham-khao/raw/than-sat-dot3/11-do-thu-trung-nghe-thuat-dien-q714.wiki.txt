@@ -1,0 +1,21 @@
+{{GJTSJC header
+|彙編=博物
+|典=藝術
+|卷=七百十四
+|juan=714
+
+|彙編_prev=博物
+|典_prev=藝術
+|卷_prev=七百十三
+|juan_prev=713
+
+|彙編_next=博物
+|典_next=藝術
+|卷_next=七百十五
+|juan_next=715
+}}
+__NOEDITSECTION__
+<pages index="Gujin Tushu Jicheng, Volume 479 (1700-1725).djvu" from="99" to="107" />
+
+{{PD-old}}
+{{Machine punctuation|[https://seg.shenshen.wiki/ 古詩文斷句 v2.1]}}

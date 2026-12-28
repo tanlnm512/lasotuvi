@@ -1,0 +1,396 @@
+{
+  "source": "Tiểu hạn (小限): 《紫微斗數全書》卷二 安小限诀 / 安童限诀 (https://zh.wikisource.org/wiki/紫微斗數全書/卷二, revid 1963110); Toàn Tập (QNB) §50–§51 (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html); ncc.com.tw 起小限訣 (https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm); hocvienlyso.org Chương 8 (https://hocvienlyso.org/chuong-8-luu-nien-tieu-han.html). Lưu diệu của năm: hocvienlyso.org Chương 39, Chương 4 (44)(45) (https://hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.html); Toàn Tập §53 §56 §57; 《紫微斗數全書》卷二 安流禄流羊流陀诀. Đối chiếu iztro 2.7.1 @1a7f2a9e37b0eef91d4928e37aa3c768102a6f39 (src/utils/index.ts getAgeIndex; src/astro/palace.ts getHoroscope; horoscope().age / yearly.yearlyDecStar). Bảng sinh bởi packages/engine/scripts/bo-sung-tu-vi-dot2.py từ docs/tham-khao/tu-vi-nguon-dot2.json Đợt 3 (27/12/2026): thêm khóa luuTinhViet (Lưu Thiên Khốc, Lưu Thiên Hư, Lưu Tuần, Lưu Triệt) — sinh bởi packages/engine/scripts/bo-sung-tu-vi-dot3.py. Đợt 3 (bổ sung): nguồn thứ hai cho lưu tinh Việt (lasotuvi.com.vn, cổ thư 卷二 安天哭天虚星诀 / 四飞星诀) — nạp từ docs/tham-khao/tu-vi-nguon-dot3.json. Đợt 4 (27/12/2026)b: nguồn chữ xác nhận Lưu Khôi / Lưu Việt an như bản mệnh theo can năm — nạp từ docs/tham-khao/tu-binh-nguon-dot4b.json (mục C4).",
+  "tieuHan": {
+    "khoQuyet": "《紫微斗數全書》卷二 安小限诀: 安小限诀 不论阴阳男俱顺数不论阴阳女俱逆数 寅午戌人起辰宫，申子辰人自戌宫，巳酉丑人起未宫，亥卯未人起丑宫。 ‖ 《紫微斗數全書》卷二 安童限诀: 安童限诀 一命二财三疾厄，四妻五福六官禄，余年一派顺流行，十五命宫看端的。 ‖ Toàn Tập (QNB) §50: 50. Định Tiểu Hạn quyết Dần Ngọ Tuất nhân Thìn thượng khởi, Thân Tý Thần nhân Tuất thượng thôi, Hợi Mão Mùi nhân Sửu thượng thị, Tị Dậu Sửu nhân Mùi thượng quy. Lấy Địa Chi năm sinh làm chủ, giả như người sinh vào các năm Dần Ngọ Tuất thì đều tại cung Thìn mà khởi 1 tuổi, mỗi năm một cung, nam thì đi thuận nữ đi nghịch. Ngoài ra cứ phỏng theo đó. ‖ Toàn Tập (QNB) §51: 51. Định Tiểu Nhi Đồng Hạn quyết (xác định hạn của trẻ con) Nhất Mệnh nhị Tài tam Tật Ách, Tứ tuế Phu Thê ngũ Phúc Đức, Lục tuế Quan Lộc thuận lưu hành, Thất Bát Cửu tuế vô gian cách. Phàm mệnh của trẻ con thì chẳng kể nam nữ, đều tại cung Mệnh là cung hạn 1 tuổi, tại cung Tài Bạch là cung hạn 2 tuổi, tại Tật Ách là cung hạn 3 tuổi, tại cung Phu Thê là cung hạn 4 tuổi, tại cung Phúc Đức là cung hạn 5 tuổi, ngoài ra cứ phỏng theo đó, mỗi cung theo các sao cát hung mà đoán, xem Lưu Niên Thái Tuế có cát hung thần sát cùng đoán. ‖ ncc.com.tw 起小限訣: 小限一年一度逢, 男順女逆不相同, 寅午戍人辰上起, 申子辰人自戍宮, 巳酉丑人未宮始, 亥卯未人起丑宮.",
+    "nguon": [
+      "cổ thư — \"紫微斗數全書 卷二 — 安小限诀 / 安童限诀 (Wikisource, revid 1963110) (đoạn 1/2)\" (https://zh.wikisource.org/wiki/紫微斗數全書/卷二), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-co-thu/",
+      "cổ thư — \"紫微斗數全書 卷二 — 安小限诀 / 安童限诀 (Wikisource, revid 1963110) (đoạn 2/2)\" (https://zh.wikisource.org/wiki/紫微斗數全書/卷二), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-co-thu/",
+      "giáo trình — \"Toàn Tập (bản dịch QNB) §50 Định Tiểu Hạn quyết, §51 Định Tiểu Nhi Đồng Hạn quyết (đoạn 1/2)\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "giáo trình — \"Toàn Tập (bản dịch QNB) §50 Định Tiểu Hạn quyết, §51 Định Tiểu Nhi Đồng Hạn quyết (đoạn 2/2)\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "trang web — \"ncc.com.tw — 紫微教學「安星訣」: 起小限訣\" (https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "trang web — \"hocvienlyso.org — Chương 8: Lưu Niên Tiểu Hạn (Dương Lương, 2022-08-19; dẫn huyenhocvadoisong.com) (đoạn 1/3)\" (https://hocvienlyso.org/chuong-8-luu-nien-tieu-han.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "trang web — \"hocvienlyso.org — Chương 8: Lưu Niên Tiểu Hạn (Dương Lương, 2022-08-19; dẫn huyenhocvadoisong.com) (đoạn 2/3)\" (https://hocvienlyso.org/chuong-8-luu-nien-tieu-han.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "trang web — \"hocvienlyso.org — Chương 8: Lưu Niên Tiểu Hạn (Dương Lương, 2022-08-19; dẫn huyenhocvadoisong.com) (đoạn 3/3)\" (https://hocvienlyso.org/chuong-8-luu-nien-tieu-han.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "giáo trình — \"Minh Tuệ — Kinh nghiệm luận đoán tiểu hạn (2017-11-15): ví dụ tiểu hạn năm Mão + Lưu Thiên Mã\" (https://tuvisaigon.vn/kinh-nghiem-luan-doan-tieu-han.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "trang web — \"hocvienlyso.org — Ghi chú về phép định Tiểu hạn (Vương Đình Chi/Trung Châu; dẫn phongthuythuatso.vn): ví dụ hạn 1–4 tuổi\" (https://hocvienlyso.org/ghi-chu-ve-phep-dinh-tieu-han-trong-tu-vi-dau-so.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/"
+    ],
+    "cungKhoiTheoChiNam": {
+      "Tý": "Tuất",
+      "Sửu": "Mùi",
+      "Dần": "Thìn",
+      "Mão": "Sửu",
+      "Thìn": "Tuất",
+      "Tỵ": "Mùi",
+      "Ngọ": "Thìn",
+      "Mùi": "Sửu",
+      "Thân": "Tuất",
+      "Dậu": "Mùi",
+      "Tuất": "Thìn",
+      "Hợi": "Sửu"
+    },
+    "chieu": {
+      "nam": "thuận",
+      "nu": "nghịch"
+    },
+    "tuoiKhoi": 1,
+    "chuKyNam": 12,
+    "dongHanTuoiNho": {
+      "1": "Mệnh",
+      "2": "Tài Bạch",
+      "3": "Tật Ách",
+      "4": "Phu Thê",
+      "5": "Phúc Đức",
+      "6": "Quan Lộc"
+    },
+    "ghiChu": "Cung khởi 1 tuổi theo nhóm chi NĂM SINH (4 nguồn khớp 12/12): Dần Ngọ Tuất → Thìn, Thân Tý Thìn → Tuất, Tỵ Dậu Sửu → Mùi, Hợi Mão Mùi → Sửu; nam đi thuận, nữ đi nghịch (không kể âm dương năm), mỗi năm một cung, chu kỳ 12 năm; tuổi là TUỔI MỤ (Chương 8 và ví dụ Minh Tuệ). Cung khởi theo chi năm: Wikisource 12/12, Toàn Tập 12/12, ncc 12/12, Chương 8 12/12 — trùng khớp hoàn toàn (4 nhóm × 3 chi). Chiều nam thuận/nữ nghịch: khớp ở cả 4 nguồn. Tuổi mụ 1 tại cung khởi: cổ thư/Toàn Tập nói rõ (\"khởi 1 tuổi\"). Chu kỳ 12 năm: chỉ Chương 8 mô tả tường minh (12 chi năm → 12 cung). Ví dụ Minh Tuệ (năm Mão): nam Dần (2 tuổi), nam Hợi (5 tuổi), nữ Sửu (3 tuổi) đều ở Tỵ — quy tắc iztro cho Tỵ ở cả 3 trường hợp (3/3). Đồng hạn 1–6 tuổi (Mệnh, Tài, Tật, Thê, Phúc, Quan) khớp iztro 6/6. «Đồng hạn 1–6 tuổi» (安童限诀 / §51: 1 Mệnh, 2 Tài Bạch, 3 Tật Ách, 4 Phu Thê, 5 Phúc Đức, 6 Quan Lộc — là cách xem hạn cho trẻ chưa vào đại hạn, không phải vị trí tiểu hạn; engine chỉ ghi lại để tham khảo."
+  },
+  "luuDieu": {
+    "khoQuyet": "hocvienlyso Chương 39: (3) Lưu Lộc Tồn, Lưu Kình Dương, Lưu Đà La Để tìm Lưu Lộc Tồn, phải biết rõ tên của năm xem Hạn (theo thứ tự 10 Can). Nếu Lưu Lộc Tồn gặp nhiều sao sáng sủa tốt đẹp hội hợp, nhất là Lộc Tồn và Thiên Mã cố định, tất mọi sự hành thông, danh tài hưng vượng. Trái lại, gặp nhiều Sát tinh hay Bại tinh như Không, Kiếp, Song Hao, tất bị hao tán tiền bạc, và gặp nhiều sự phiền lòng. Coi bảng dưới đây: [TABLE] | Năm Xem Hạn | Lưu Lộc Tồn | | Giáp | Dần | | Ất | Mão | | Bính, Mậu | Tỵ | | Đinh, Kỷ | Ngọ | | Canh | Thân | | Tân | Dậu | | Nhâm | Hợi | | Quý | Tý | [/TABLE] Lưu Kình Dường tại cung đằng trước cung có Lưu Lộc Tồn. Lưu Đà La tại cung đằng sau cung có Lưu Lộc Tồn. Lưu Kình Dương, Lưu Đà La gặp nhiều Sát tinh hay Bại tinh, thường gây nên tai ương họa hại. Lưu Kình Dương gặp Kình Dương cố định đồng cung, hay Lưu Đà La gặp Đà La cố định đồng cung, thật là khó tránh được những tai họa khủng khiếp. Đáng lo ngại nhất là Lưu Kình Dương hay Lưu Đà La gặp Thất Sát đồng cung. Thí dụ: Tiểu hạn năm Ất Mùi, Lưu Lộc Tồn tại cung Mão, Lưu Kình Dương tại cung Thìn, Lưu Đà La tại cung Dần. ‖ hocvienlyso Chương 39 (bảng Lưu Lộc Tồn): (4) Lưu Thiên Mã Để tìm Lưu Thiên Mã, phải biết rõ tên của năm xem Hạn (theo thứ tự 12 Chi). Coi bảng dưới đây: [TABLE] | Năm Xem Hạn | Lưu Thiên Mã | | Dần – Ngọ – Tuất | Thân | | Thân – Tý – Thìn | Dần | | Tỵ – Dậu – Sửu | Hợi | | Hợi – Mão – Mùi | Tỵ | [/TABLE] Lưu Thiên Mã cũng như Thiên Mã cố định, rất cần gặp Lộc và rất kỵ gặp Tuần, Triệt án ngữ, Lưu Thiên Mã gặp Thiên Mã cố định đồng cung, hay gặp Lộc Tồn cố định đồng cung, hay Lưu Lộc Tồn đồng cung, tất danh tài hưng vượng. Lưu Thiên Mã tại cung nào, tất trong tiểu hạn có sự di chuyển hay thay đổi có liên quan đến cung đó. Thí dụ: Tiểu hạn năm Tý, Lưu Thiên Mã tại cung Dần là cung Phụ Mẫu. Vậy trong năm Tý thường có sự di chuyển hay thay đổi có liên quan đến cha mẹ, như đổi chỗ ở, đổi nghề nghiệp hay đi xa. ‖ hocvienlyso Chương 39 (bảng Lưu Thiên Mã): (1) Lưu Thái Tuế, Lưu Tang Môn, Lưu Bạch Hổ Tiểu hạn năm nào, tất có Lưu Thái Tuế tại cung có tên của năm đó, theo thứ tự 12 địa chi. Lưu Thái Tuế tại cung nào, phải đặc biệt chú ý đến cung đó. Mọi sự hay dở của năm xem Hạn đều có liên quan mật thiết đến cung có Lưu Thái Tuế. Lưu Thái Tuế gặp nhiều sao sáng sủa tốt đẹp lại càng rực rỡ. Trái lại mờ ám nếu gặp nhiều sao xấu xa. Lưu Thái Tuế tại cung nào, Lưu Tang Môn sau đó hai cung theo chiều thuận, Lưu Bạch Hổ tại cung xung chiếu cung có Lưu Tang Môn. Nếu Lưu Tang Môn, Lưu Bạch Hổ gặp nhiều Sát tinh hay Bại tinh, tất trong Hạn phải gặp nhiều sự chẳng lành như ốm đau, tang tóc. Nguy hại nhất là Luu Tang Môn gặp Tang Môn cố định đồng cung, hay Lưu Bạch Hổ gặp Bạch Hổ cố định đồng cung. Trong trường hợp này, nếu gốc đại hạn xấu xa mờ ám, tiểu hạn cũng đen tối tất phải mạng vong, không thể cứu giải được. Thí dụ: Tiểu hạn năm Mùi, Lưu Thái Tuế tại cung Mùi, Lưu Tang Môn tại cung Dậu, Lưu Bạch Hổ tại cung Mão. Lưu Thái Tuế tại cung Mùi là cung Tài Bạch, vậy trong năm Mùi những sự hay dở xảy ra đều có liên quan đến tiền bạc, của cải. (2) Lưu Thiên Khốc, Lưu Thiên Hư Bắt đầu từ cung Ngọ, kể là năm Tý, đếm theo chiều nghịch đến cung có tên của năm xem Hạn (theo thứ tự 12 địa chi) đến cung nào Lưu Thiên Khốc tại cung đó, đếm theo chiều thuận đến cung có tên của năm xem Hạn (theo thứ tự 12 địa chi) đến cung nào Lưu Thiên Hư tại cung đó Lưu Thiên Khốc, Lưu Thiên Hư, giống như Sát tinh hay Bại tinh, thường gây nên những sự buồn phiền, đau ốm. Nguy hại nhất là Lưu Thiên Khốc lại gặp Thiên Khốc cố định đồng cung, hay Lưu Thiên Hư lại gặp Thiên Hư cố định đồng cung, thật là khó tránh được tai ương, họa hại, nếu không gặp nhiều sao tốt đẹp hội hợp cứu giải. Thí dụ: Tiểu hạn năm Mùi, Lưu Thiên Khốc tại cung Hợi, Lưu Thiên Hư tại cung Sửu. ‖ hocvienlyso Chương 4 (44): (44) An Lưu Văn Xương, Lưu Văn Khúc Khẩu quyết an Lưu Xương, Lưu Khúc. Nguyên Văn: Lưu Xương khởi Tị vị, Giáp Ất thuận lưu khú. Bất dụng Tứ Mộ cung; Nhật Nguyệt đồng niên tuế. Lưu Khúc khởi Dậu vị; Giáp Ất nghịch hành tung. Diệc bất dụng tứ Mộ; Niên Nhật Nguyệt tương đồng. Dịch nghĩa: Lưu Xương khởi ở cung Tị, Giáp Ất đi thuận. Không dùng Tứ Mộ cung, lưu niên, lưu nhật, lưu nguyệt cũng an như vậy. Lưu Khúc khởi ở cung Dậu, Giáp Ất đi nghịch. Cũng không dùng Tứ Mộ cung, lưu niên, lưu nhật, lưu nguyệt cũng an như vậy. Hai câu khẩu quyết cuối cùng nói, khi an Lưu Xương, Lưu Khúc của lưu niên, lưu nguyệt, lưu nhật, lưu thời, đều lấy theo Thiên Can. Các phái khác vốn không có Niên Giải và Lưu Khúc, đây là bí truyền của phái Trung Châu Vương Đình Chi. ‖ hocvienlyso Chương 4 (44) bảng: [TABLE] | Lưu Niên | Lưu Xương | Lưu Khúc | | Giáp | Tị | Dậu | | Ất | Ngọ | Thân | | Bính | Thân | Ngọ | | Đinh | Dậu | Tị | | Mậu | Thân | Ngọ | | Kỉ | Dậu | Tị | | Canh | Hợi | Mão | | Tân | Tí | Dần | | Nhâm | Dần | Tí | | Quý | Mão | Hợi | [/TABLE] ‖ hocvienlyso Chương 4 (45): (45) Lưu Diệu Phái Trung Châu dùng các sao trong đại hạn, lưu niên, lưu nguyệt, lưu nhật, lưu thời, gồm có: Lưu Khôi, Lưu Việt, Lưu Lọc, Lưu Dương (Kình Dương), Lưu Đà (La), Lưu Xương, Lưu Khúc, Lưu Tứ Hóa (Lộc-Quyền-Khoa-Kị). Trong đó, các lưu diệu như “Thiên Khôi, Thiên Việt, Kình Dương, Đà La, Lộc Tồn”, và các sao Lưu Tứ Hóa đều an giống như phương pháp an sao ở nguyên cục. ‖ Toàn Tập (QNB) §53: 53. Định Lưu niên Văn Xương tinh quyết Giáp xà Ất mã báo quân tri, Bính Mậu thân cung Đinh Kỷ kê, Canh trư Tân thử Nhâm phùng hổ, Quý nhân kiến thỏ bộ vân thê. Lấy Thiên Can lưu niên làm chủ, như năm Giáp Tý thì LN Văn Xương an tại cung Tị (xà), còn như lưu niên Ất Sửu thì LN Văn Xương an tại cung Ngọ (mã). Ngoài ra cứ phỏng theo đó. ‖ Toàn Tập (QNB) §56: Hồng Loan chủ hỉ: ………………………….mão…dần…..sửu……tý……..hợi……tuất….dậu…..thân…..mùi…..ngọ…..tị…..thìn ‖ Thiên Hỉ chủ khánh: ………………………….dậu…thân….mùi…..ngọ……..tị…….thìn….mão……dần…..sửu……tý…….hợi…tuất ‖ Giải Thần giải ách: ………………………….tuất…dậu…..thân…..mùi……ngọ…..tị……thìn….mão…..dần…….sửu…..tý……hợi ‖ Toàn Tập (QNB) §57 Dịch Mã: Dịch Mã viễn hành: lần lượt từ năm Tý đến năm Hợi nhảy các vị trí Dần – Hợi – Thân – Tị ‖ 《紫微斗數全書》卷二: 安流禄流羊流陀诀 论流年太岁 假如己丑流年流禄在午、流羊在未、流陀在巳，如甲子生人安命巳，小限又行在亥，小限擎羊。 ‖ ncc.com.tw 流昌流曲: 流昌流曲： 訣曰：「 流昌起巳位 甲乙順流去 不用四墓宮 日月同年歲 流曲起酉位 甲乙逆行蹤 亦不用四墓 年日月相同」 流曜：魁鉞祿羊陀昌曲四化加流馬 和天盤一樣；流馬是以大限地支",
+    "nguon": [
+      "trang web — \"hocvienlyso.org — Chương 39: Nhận Định Ảnh Hưởng Của Những Sao Lưu Động (dẫn huyenhocvadoisong.com): 2 BẢNG Lưu Lộc Tồn / Lưu Thiên Mã (đoạn 1/6)\" (https://hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "trang web — \"hocvienlyso.org — Chương 39: Nhận Định Ảnh Hưởng Của Những Sao Lưu Động (dẫn huyenhocvadoisong.com): 2 BẢNG Lưu Lộc Tồn / Lưu Thiên Mã (đoạn 2/6)\" (https://hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "trang web — \"hocvienlyso.org — Chương 39: Nhận Định Ảnh Hưởng Của Những Sao Lưu Động (dẫn huyenhocvadoisong.com): 2 BẢNG Lưu Lộc Tồn / Lưu Thiên Mã (đoạn 3/6)\" (https://hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "trang web — \"hocvienlyso.org — Chương 39: Nhận Định Ảnh Hưởng Của Những Sao Lưu Động (dẫn huyenhocvadoisong.com): 2 BẢNG Lưu Lộc Tồn / Lưu Thiên Mã (đoạn 4/6)\" (https://hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "trang web — \"hocvienlyso.org — Chương 39: Nhận Định Ảnh Hưởng Của Những Sao Lưu Động (dẫn huyenhocvadoisong.com): 2 BẢNG Lưu Lộc Tồn / Lưu Thiên Mã (đoạn 5/6)\" (https://hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "trang web — \"hocvienlyso.org — Chương 39: Nhận Định Ảnh Hưởng Của Những Sao Lưu Động (dẫn huyenhocvadoisong.com): 2 BẢNG Lưu Lộc Tồn / Lưu Thiên Mã (đoạn 6/6)\" (https://hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "trang web — \"hocvienlyso.org — Chương 4 (44) An Lưu Văn Xương, Lưu Văn Khúc (bảng) + (45) Lưu Diệu (đoạn 1/3)\" (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "trang web — \"hocvienlyso.org — Chương 4 (44) An Lưu Văn Xương, Lưu Văn Khúc (bảng) + (45) Lưu Diệu (đoạn 2/3)\" (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "trang web — \"hocvienlyso.org — Chương 4 (44) An Lưu Văn Xương, Lưu Văn Khúc (bảng) + (45) Lưu Diệu (đoạn 3/3)\" (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "giáo trình — \"Toàn Tập (QNB) §53 Định Lưu niên Văn Xương; §56 bảng Hồng Loan/Thiên Hỉ/Giải Thần; §57 Dịch Mã, Phi liêm, Thiên Không (đoạn 1/6)\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "giáo trình — \"Toàn Tập (QNB) §53 Định Lưu niên Văn Xương; §56 bảng Hồng Loan/Thiên Hỉ/Giải Thần; §57 Dịch Mã, Phi liêm, Thiên Không (đoạn 2/6)\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "giáo trình — \"Toàn Tập (QNB) §53 Định Lưu niên Văn Xương; §56 bảng Hồng Loan/Thiên Hỉ/Giải Thần; §57 Dịch Mã, Phi liêm, Thiên Không (đoạn 3/6)\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "giáo trình — \"Toàn Tập (QNB) §53 Định Lưu niên Văn Xương; §56 bảng Hồng Loan/Thiên Hỉ/Giải Thần; §57 Dịch Mã, Phi liêm, Thiên Không (đoạn 4/6)\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "giáo trình — \"Toàn Tập (QNB) §53 Định Lưu niên Văn Xương; §56 bảng Hồng Loan/Thiên Hỉ/Giải Thần; §57 Dịch Mã, Phi liêm, Thiên Không (đoạn 5/6)\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "giáo trình — \"Toàn Tập (QNB) §53 Định Lưu niên Văn Xương; §56 bảng Hồng Loan/Thiên Hỉ/Giải Thần; §57 Dịch Mã, Phi liêm, Thiên Không (đoạn 6/6)\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "cổ thư — \"紫微斗數全書 卷二 — 安流禄流羊流陀诀 论流年太岁 (chỉ 1 ví dụ 己丑)\" (https://zh.wikisource.org/wiki/紫微斗數全書/卷二), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-co-thu/",
+      "trang web — \"ncc.com.tw — 安星訣: 流昌流曲訣 + ghi chú 流曜\" (https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/"
+    ],
+    "danhSach": [
+      {
+        "ten": "Lưu Khôi",
+        "tenHan": "流魁",
+        "anTheo": "can năm",
+        "ma": {
+          "Giáp": "Sửu",
+          "Ất": "Tý",
+          "Bính": "Hợi",
+          "Đinh": "Hợi",
+          "Mậu": "Sửu",
+          "Kỷ": "Tý",
+          "Canh": "Sửu",
+          "Tân": "Ngọ",
+          "Nhâm": "Mão",
+          "Quý": "Mão"
+        },
+        "giongSaoBanMenh": "Thiên Khôi",
+        "nguon": "trang web — \"hocvienlyso.org — Chương 4 (44) An Lưu Văn Xương, Lưu Văn Khúc (bảng) + (45) Lưu Diệu (đoạn 3/3)\" (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/ — câu: «(45) Lưu Diệu Phái Trung Châu dùng các sao trong đại hạn, lưu niên, lưu nguyệt, lưu nhật, lưu thời, gồm có: Lưu Khôi, Lưu Việt, Lưu Lọc, Lưu Dương (Kình Dương), Lưu Đà (La), Lưu Xương, Lưu Khúc, Lưu Tứ Hóa (Lộc-Quyền-Khoa-Kị). Trong đó, các lưu diệu như “Thiên Khôi, Thiên Việt, Kình Dương, Đà La, Lộc Tồn”, và các sao Lưu Tứ Hóa đều an giống như phương pháp an sao ở nguyên cục.»; trang web — \"ncc.com.tw — 安星訣: 流昌流曲訣 + ghi chú 流曜\" (https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/ — câu: «流昌流曲： 訣曰：「 流昌起巳位 甲乙順流去 不用四墓宮 日月同年歲 流曲起酉位 甲乙逆行蹤 亦不用四墓 年日月相同」 流曜：魁鉞祿羊陀昌曲四化加流馬 和天盤一樣；流馬是以大限地支»; [đợt 4b] Học viện lý số hocvienlyso.org — Lưu Nguyệt, lưu Nhật, lưu thời (2022-08-19) (https://hocvienlyso.org/luu-nguyet-luu-nhat-luu-thoi.html; bản lưu: docs/tham-khao/raw/tu-vi-dot3/hocvienlyso.org/luu-nguyet-luu-nhat-luu-thoi.txt, dòng 26-27; sha256 c443c0ea5943; truy cập 27/12/2026). Trích: 「4, phương pháp suy tính lưu tinh như sau:\nCăn cứ đại nạn, lưu niên, lưu Nguyệt, lưu Nhật, lưu Thời tra lưu tinh. Trong đó lưu khôi, lưu việt, lưu lộc, lưu dương, lưu đà, cùng lưu Tứ hóa đều theo đại nạn, lưu niên, lưu Nguyệt, lưu Nhật, lưu Thời Thiên can làm chuẩn để an giống như an nguyên Mệnh Bàn. Lưu loan, lưu hỉ thì lại lấy lưu chi làm chuẩn để an.」; 99986luck.com — 紫微斗数岁限的分析推断 (bản gốc tiếng Trung) (http://www.99986luck.com/Newsshow.asp?id=483; bản lưu: docs/tham-khao/raw/nguon-dot4b/99986luck.com/news-483.txt, dòng 100; sha256 a555128ac4e5; truy cập 27/12/2026). Trích: 「根椐大限、流年、流月、流日、流时来推查流星。其中流魁、流钺、流禄、流羊、流陀、及流化星，均可依大限、流年、流月、流日、流时的天干为准来推查，查法和原命盘推查方法一样。流鸾、流喜则以流支为准来推查。」; Học viện lý số hocvienlyso.org — Chương 4: An Sao Lá Số Tử Vi (Phần 2), (45) Lưu Diệu (2022-08-15) (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.txt, dòng 915-921; sha256 0ff129b7c894; truy cập 27/12/2026). Trích: 「(45) Lưu Diệu\n\nPhái Trung Châu dùng các sao trong đại hạn, lưu niên, lưu nguyệt, lưu nhật, lưu thời, gồm có:\n\nLưu Khôi, Lưu Việt, Lưu Lọc, Lưu Dương (Kình Dương), Lưu Đà (La), Lưu Xương, Lưu Khúc, Lưu Tứ Hóa (Lộc-Quyền-Khoa-Kị).\n\nTrong đó, các lưu diệu như “Thiên Khôi, Thiên Việt, Kình Dương, Đà La, Lộc Tồn”, và các sao Lưu Tứ Hóa đều an giống như phương pháp an sao ở nguyên cục.」; Học viện lý số hocvienlyso.org — Lưu tinh (2022-08-15) (https://hocvienlyso.org/luu-tinh.html; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/hocvienlyso.org/luu-tinh.txt, dòng 11; sha256 57dccfbb6a26; truy cập 27/12/2026). Trích: 「Sao lưu chủ yếu là lấy thiên can địa chi của lưu niên mà tra xuất ra lưu Lưu Xương, Lưu Khúc, Lưu Khôi, Lưu Việt, Lưu Mã, Lưu Loan, Lưu Hỉ, Lưu Lộc, Lưu Kình, Lưu Đà. Yếu nghĩa của sao lưu cùng với cách xem cát hung cơ bản giống với các sao nguyên cục, chỉ là mức độ tốt xấu nhẹ hơn, chủ yếu ứng với tiểu cát hoặc tiểu hung, qua năm đó sẽ hết tác dụng.」; 国学典籍网 ab.newdu.com — 《紫微斗数精成》第02章: 安天魁天钺诀 (bảng BẢN MỆNH) (http://ab.newdu.com/book/s199617.html; bản lưu: docs/tham-khao/raw/nguon-dot4b/ab.newdu.com/book-s199617.txt, dòng 159; sha256 659d58204e9d; truy cập 27/12/2026). Trích: 「安天魁天钺诀：甲戊庚丑未，乙己子申乡，辛逢午寅是，丙丁亥酉位，壬癸卯巳藏，此是贵人方。(每句天干为出生年天干，前一地支为天魁所在宫，后一地支为天钺所在宫)」"
+      },
+      {
+        "ten": "Lưu Việt",
+        "tenHan": "流鉞",
+        "anTheo": "can năm",
+        "ma": {
+          "Giáp": "Mùi",
+          "Ất": "Thân",
+          "Bính": "Dậu",
+          "Đinh": "Dậu",
+          "Mậu": "Mùi",
+          "Kỷ": "Thân",
+          "Canh": "Mùi",
+          "Tân": "Dần",
+          "Nhâm": "Tỵ",
+          "Quý": "Tỵ"
+        },
+        "giongSaoBanMenh": "Thiên Việt",
+        "nguon": "trang web — \"hocvienlyso.org — Chương 4 (44) An Lưu Văn Xương, Lưu Văn Khúc (bảng) + (45) Lưu Diệu (đoạn 3/3)\" (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/ — câu: «(45) Lưu Diệu Phái Trung Châu dùng các sao trong đại hạn, lưu niên, lưu nguyệt, lưu nhật, lưu thời, gồm có: Lưu Khôi, Lưu Việt, Lưu Lọc, Lưu Dương (Kình Dương), Lưu Đà (La), Lưu Xương, Lưu Khúc, Lưu Tứ Hóa (Lộc-Quyền-Khoa-Kị). Trong đó, các lưu diệu như “Thiên Khôi, Thiên Việt, Kình Dương, Đà La, Lộc Tồn”, và các sao Lưu Tứ Hóa đều an giống như phương pháp an sao ở nguyên cục.»; trang web — \"ncc.com.tw — 安星訣: 流昌流曲訣 + ghi chú 流曜\" (https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/ — câu: «流昌流曲： 訣曰：「 流昌起巳位 甲乙順流去 不用四墓宮 日月同年歲 流曲起酉位 甲乙逆行蹤 亦不用四墓 年日月相同」 流曜：魁鉞祿羊陀昌曲四化加流馬 和天盤一樣；流馬是以大限地支»; [đợt 4b] Học viện lý số hocvienlyso.org — Lưu Nguyệt, lưu Nhật, lưu thời (2022-08-19) (https://hocvienlyso.org/luu-nguyet-luu-nhat-luu-thoi.html; bản lưu: docs/tham-khao/raw/tu-vi-dot3/hocvienlyso.org/luu-nguyet-luu-nhat-luu-thoi.txt, dòng 26-27; sha256 c443c0ea5943; truy cập 27/12/2026). Trích: 「4, phương pháp suy tính lưu tinh như sau:\nCăn cứ đại nạn, lưu niên, lưu Nguyệt, lưu Nhật, lưu Thời tra lưu tinh. Trong đó lưu khôi, lưu việt, lưu lộc, lưu dương, lưu đà, cùng lưu Tứ hóa đều theo đại nạn, lưu niên, lưu Nguyệt, lưu Nhật, lưu Thời Thiên can làm chuẩn để an giống như an nguyên Mệnh Bàn. Lưu loan, lưu hỉ thì lại lấy lưu chi làm chuẩn để an.」; 99986luck.com — 紫微斗数岁限的分析推断 (bản gốc tiếng Trung) (http://www.99986luck.com/Newsshow.asp?id=483; bản lưu: docs/tham-khao/raw/nguon-dot4b/99986luck.com/news-483.txt, dòng 100; sha256 a555128ac4e5; truy cập 27/12/2026). Trích: 「根椐大限、流年、流月、流日、流时来推查流星。其中流魁、流钺、流禄、流羊、流陀、及流化星，均可依大限、流年、流月、流日、流时的天干为准来推查，查法和原命盘推查方法一样。流鸾、流喜则以流支为准来推查。」; Học viện lý số hocvienlyso.org — Chương 4: An Sao Lá Số Tử Vi (Phần 2), (45) Lưu Diệu (2022-08-15) (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.txt, dòng 915-921; sha256 0ff129b7c894; truy cập 27/12/2026). Trích: 「(45) Lưu Diệu\n\nPhái Trung Châu dùng các sao trong đại hạn, lưu niên, lưu nguyệt, lưu nhật, lưu thời, gồm có:\n\nLưu Khôi, Lưu Việt, Lưu Lọc, Lưu Dương (Kình Dương), Lưu Đà (La), Lưu Xương, Lưu Khúc, Lưu Tứ Hóa (Lộc-Quyền-Khoa-Kị).\n\nTrong đó, các lưu diệu như “Thiên Khôi, Thiên Việt, Kình Dương, Đà La, Lộc Tồn”, và các sao Lưu Tứ Hóa đều an giống như phương pháp an sao ở nguyên cục.」; Học viện lý số hocvienlyso.org — Lưu tinh (2022-08-15) (https://hocvienlyso.org/luu-tinh.html; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/hocvienlyso.org/luu-tinh.txt, dòng 11; sha256 57dccfbb6a26; truy cập 27/12/2026). Trích: 「Sao lưu chủ yếu là lấy thiên can địa chi của lưu niên mà tra xuất ra lưu Lưu Xương, Lưu Khúc, Lưu Khôi, Lưu Việt, Lưu Mã, Lưu Loan, Lưu Hỉ, Lưu Lộc, Lưu Kình, Lưu Đà. Yếu nghĩa của sao lưu cùng với cách xem cát hung cơ bản giống với các sao nguyên cục, chỉ là mức độ tốt xấu nhẹ hơn, chủ yếu ứng với tiểu cát hoặc tiểu hung, qua năm đó sẽ hết tác dụng.」; 国学典籍网 ab.newdu.com — 《紫微斗数精成》第02章: 安天魁天钺诀 (bảng BẢN MỆNH) (http://ab.newdu.com/book/s199617.html; bản lưu: docs/tham-khao/raw/nguon-dot4b/ab.newdu.com/book-s199617.txt, dòng 159; sha256 659d58204e9d; truy cập 27/12/2026). Trích: 「安天魁天钺诀：甲戊庚丑未，乙己子申乡，辛逢午寅是，丙丁亥酉位，壬癸卯巳藏，此是贵人方。(每句天干为出生年天干，前一地支为天魁所在宫，后一地支为天钺所在宫)」"
+      },
+      {
+        "ten": "Lưu Lộc",
+        "tenHan": "流祿",
+        "anTheo": "can năm",
+        "ma": {
+          "Giáp": "Dần",
+          "Ất": "Mão",
+          "Bính": "Tỵ",
+          "Đinh": "Ngọ",
+          "Mậu": "Tỵ",
+          "Kỷ": "Ngọ",
+          "Canh": "Thân",
+          "Tân": "Dậu",
+          "Nhâm": "Hợi",
+          "Quý": "Tý"
+        },
+        "giongSaoBanMenh": "Lộc Tồn",
+        "nguon": "trang web — \"hocvienlyso.org — Chương 39: Nhận Định Ảnh Hưởng Của Những Sao Lưu Động (dẫn huyenhocvadoisong.com): 2 BẢNG Lưu Lộc Tồn / Lưu Thiên Mã (đoạn 2/6)\" (https://hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ncổ thư — \"紫微斗數全書 卷二 — 安流禄流羊流陀诀 论流年太岁 (chỉ 1 ví dụ 己丑)\" (https://zh.wikisource.org/wiki/紫微斗數全書/卷二), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-co-thu/"
+      },
+      {
+        "ten": "Lưu Kình",
+        "tenHan": "流羊",
+        "anTheo": "theo sao khác",
+        "khoiTu": "Lưu Lộc",
+        "cach": 1,
+        "nguon": "Kình = Lộc + 1 cung (Chương 39; cổ thư ví dụ 己丑: 流禄在午、流羊在未、流陀在巳) — trang web — \"hocvienlyso.org — Chương 39: Nhận Định Ảnh Hưởng Của Những Sao Lưu Động (dẫn huyenhocvadoisong.com): 2 BẢNG Lưu Lộc Tồn / Lưu Thiên Mã (đoạn 2/6)\" (https://hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ncổ thư — \"紫微斗數全書 卷二 — 安流禄流羊流陀诀 论流年太岁 (chỉ 1 ví dụ 己丑)\" (https://zh.wikisource.org/wiki/紫微斗數全書/卷二), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-co-thu/"
+      },
+      {
+        "ten": "Lưu Đà",
+        "tenHan": "流陀",
+        "anTheo": "theo sao khác",
+        "khoiTu": "Lưu Lộc",
+        "cach": -1,
+        "nguon": "Đà = Lộc − 1 cung (Chương 39; cổ thư ví dụ 己丑) — trang web — \"hocvienlyso.org — Chương 39: Nhận Định Ảnh Hưởng Của Những Sao Lưu Động (dẫn huyenhocvadoisong.com): 2 BẢNG Lưu Lộc Tồn / Lưu Thiên Mã (đoạn 2/6)\" (https://hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ncổ thư — \"紫微斗數全書 卷二 — 安流禄流羊流陀诀 论流年太岁 (chỉ 1 ví dụ 己丑)\" (https://zh.wikisource.org/wiki/紫微斗數全書/卷二), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-co-thu/"
+      },
+      {
+        "ten": "Lưu Xương",
+        "tenHan": "流昌",
+        "anTheo": "can năm",
+        "ma": {
+          "Giáp": "Tỵ",
+          "Ất": "Ngọ",
+          "Bính": "Thân",
+          "Đinh": "Dậu",
+          "Mậu": "Thân",
+          "Kỷ": "Dậu",
+          "Canh": "Hợi",
+          "Tân": "Tý",
+          "Nhâm": "Dần",
+          "Quý": "Mão"
+        },
+        "nguon": "trang web — \"hocvienlyso.org — Chương 4 (44) An Lưu Văn Xương, Lưu Văn Khúc (bảng) + (45) Lưu Diệu (đoạn 1/3)\" (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hocvienlyso.org — Chương 4 (44) An Lưu Văn Xương, Lưu Văn Khúc (bảng) + (45) Lưu Diệu (đoạn 2/3)\" (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ngiáo trình — \"Toàn Tập (QNB) §53 Định Lưu niên Văn Xương; §56 bảng Hồng Loan/Thiên Hỉ/Giải Thần; §57 Dịch Mã, Phi liêm, Thiên Không (đoạn 1/6)\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"ncc.com.tw — 安星訣: 流昌流曲訣 + ghi chú 流曜\" (https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/"
+      },
+      {
+        "ten": "Lưu Khúc",
+        "tenHan": "流曲",
+        "anTheo": "can năm",
+        "ma": {
+          "Giáp": "Dậu",
+          "Ất": "Thân",
+          "Bính": "Ngọ",
+          "Đinh": "Tỵ",
+          "Mậu": "Ngọ",
+          "Kỷ": "Tỵ",
+          "Canh": "Mão",
+          "Tân": "Dần",
+          "Nhâm": "Tý",
+          "Quý": "Hợi"
+        },
+        "nguon": "trang web — \"hocvienlyso.org — Chương 4 (44) An Lưu Văn Xương, Lưu Văn Khúc (bảng) + (45) Lưu Diệu (đoạn 1/3)\" (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hocvienlyso.org — Chương 4 (44) An Lưu Văn Xương, Lưu Văn Khúc (bảng) + (45) Lưu Diệu (đoạn 2/3)\" (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"ncc.com.tw — 安星訣: 流昌流曲訣 + ghi chú 流曜\" (https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/"
+      },
+      {
+        "ten": "Lưu Mã",
+        "tenHan": "流馬",
+        "anTheo": "chi năm",
+        "ma": {
+          "Tý": "Dần",
+          "Sửu": "Hợi",
+          "Dần": "Thân",
+          "Mão": "Tỵ",
+          "Thìn": "Dần",
+          "Tỵ": "Hợi",
+          "Ngọ": "Thân",
+          "Mùi": "Tỵ",
+          "Thân": "Dần",
+          "Dậu": "Hợi",
+          "Tuất": "Thân",
+          "Hợi": "Tỵ"
+        },
+        "giongSaoBanMenh": "Thiên Mã",
+        "nguon": "trang web — \"hocvienlyso.org — Chương 39: Nhận Định Ảnh Hưởng Của Những Sao Lưu Động (dẫn huyenhocvadoisong.com): 2 BẢNG Lưu Lộc Tồn / Lưu Thiên Mã (đoạn 5/6)\" (https://hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hocvienlyso.org — Chương 39: Nhận Định Ảnh Hưởng Của Những Sao Lưu Động (dẫn huyenhocvadoisong.com): 2 BẢNG Lưu Lộc Tồn / Lưu Thiên Mã (đoạn 6/6)\" (https://hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ngiáo trình — \"Toàn Tập (QNB) §53 Định Lưu niên Văn Xương; §56 bảng Hồng Loan/Thiên Hỉ/Giải Thần; §57 Dịch Mã, Phi liêm, Thiên Không (đoạn 5/6)\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/"
+      },
+      {
+        "ten": "Lưu Loan",
+        "tenHan": "流鸞",
+        "anTheo": "chi năm",
+        "ma": {
+          "Tý": "Mão",
+          "Sửu": "Dần",
+          "Dần": "Sửu",
+          "Mão": "Tý",
+          "Thìn": "Hợi",
+          "Tỵ": "Tuất",
+          "Ngọ": "Dậu",
+          "Mùi": "Thân",
+          "Thân": "Mùi",
+          "Dậu": "Ngọ",
+          "Tuất": "Tỵ",
+          "Hợi": "Thìn"
+        },
+        "giongSaoBanMenh": "Hồng Loan",
+        "nguon": "giáo trình — \"Toàn Tập (QNB) §53 Định Lưu niên Văn Xương; §56 bảng Hồng Loan/Thiên Hỉ/Giải Thần; §57 Dịch Mã, Phi liêm, Thiên Không (đoạn 2/6)\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/"
+      },
+      {
+        "ten": "Lưu Hỷ",
+        "tenHan": "流喜",
+        "anTheo": "chi năm",
+        "ma": {
+          "Tý": "Dậu",
+          "Sửu": "Thân",
+          "Dần": "Mùi",
+          "Mão": "Ngọ",
+          "Thìn": "Tỵ",
+          "Tỵ": "Thìn",
+          "Ngọ": "Mão",
+          "Mùi": "Dần",
+          "Thân": "Sửu",
+          "Dậu": "Tý",
+          "Tuất": "Hợi",
+          "Hợi": "Tuất"
+        },
+        "giongSaoBanMenh": "Thiên Hỷ",
+        "nguon": "giáo trình — \"Toàn Tập (QNB) §53 Định Lưu niên Văn Xương; §56 bảng Hồng Loan/Thiên Hỉ/Giải Thần; §57 Dịch Mã, Phi liêm, Thiên Không (đoạn 3/6)\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/"
+      },
+      {
+        "ten": "Lưu Niên Giải",
+        "tenHan": "流年解",
+        "anTheo": "chi năm",
+        "ma": {
+          "Tý": "Tuất",
+          "Sửu": "Dậu",
+          "Dần": "Thân",
+          "Mão": "Mùi",
+          "Thìn": "Ngọ",
+          "Tỵ": "Tỵ",
+          "Ngọ": "Thìn",
+          "Mùi": "Mão",
+          "Thân": "Dần",
+          "Dậu": "Sửu",
+          "Tuất": "Tý",
+          "Hợi": "Hợi"
+        },
+        "giongSaoBanMenh": "Niên Giải",
+        "nguon": "giáo trình — \"Toàn Tập (QNB) §53 Định Lưu niên Văn Xương; §56 bảng Hồng Loan/Thiên Hỉ/Giải Thần; §57 Dịch Mã, Phi liêm, Thiên Không (đoạn 4/6)\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/"
+      }
+    ],
+    "ghiChu": "Lưu diệu = sao lưu động của năm xem hạn, an theo CAN/CHI NĂM LƯU NIÊN bằng đúng bảng của sao bản mệnh (Chương 4 (45): \"các lưu diệu như Thiên Khôi, Thiên Việt, Kình Dương, Đà La, Lộc Tồn … an giống như phương pháp an sao ở nguyên cục\"; ncc: «流曜：魁鉞祿羊陀昌曲四化加流馬 和天盤一樣»). KHÔNG có bảng riêng cho Lưu Khôi/Lưu Việt (chỉ có câu tổng quát) và Lưu Kình/Lưu Đà (quy tắc Lộc ± 1). Truyền thống Việt (Chương 39) còn dùng Lưu Khốc/Hư/Tang/Hổ/Tuần/Triệt — không có bảng riêng, không nạp. Lưu Lộc (10 can; bảng Chương 39 gộp Bính–Mậu, Đinh–Kỷ): 10/10; quy tắc Kình=Lộc+1, Đà=Lộc−1: Chương 39 và Wikisource ghi y hệt. Ví dụ Wikisource Kỷ Sửu: Lộc Ngọ/Kình Mùi/Đà Tỵ = iztro (3/3). Lưu Mã: Chương 39 bảng 12/12, Toàn Tập §57 12/12. Lưu Xương/Lưu Khúc: Chương 4 bảng 10/10 và 10/10; Toàn Tập §53 ví dụ Giáp→Tỵ, Ất→Ngọ khớp Lưu Xương (2/2). Lưu Loan/Hỷ: Toàn Tập §56 12/12, 12/12. Niên Giải: Toàn Tập §56 12/12. KHÔNG tìm được bảng riêng cho Lưu Khôi/Lưu Việt (chỉ có câu tổng quát 'an giống nguyên cục' — Chương 4 (45), ncc '流曜…和天盤一樣'). [đợt 4b] Lưu Khôi / Lưu Việt: KHÔNG có bảng riêng và cổ thư Tử Vi đã tải không có 流魁/流鉞 (0/35 file); 4 trang chữ nói phép \"an như nguyên cục\" theo THIÊN CAN của đại hạn / lưu niên: hocvienlyso.org \"Lưu Nguyệt, lưu Nhật, lưu thời\" (「lưu khôi, lưu việt… đều theo đại nạn, lưu niên… Thiên can làm chuẩn để an giống như an nguyên Mệnh Bàn」), bản gốc tiếng Trung 99986luck.com (「流魁、流钺…均可依大限、流年…的天干为准来推查，查法和原命盘推查方法一样」), hocvienlyso.org Chương 4 (45) và trang \"Lưu tinh\". Bảng bản mệnh 安天魁天钺诀 (国学典籍网 ab.newdu.com) khớp 10/10 can với bảng Lưu Khôi / Lưu Việt của engine."
+  },
+  "luuTinhViet": {
+    "source": "Lưu tinh truyền thống Việt (các sao lưu động của năm xem hạn — không có trong iztro và cổ thư Toàn Thư, chỉ có ở giáo trình Việt): Lưu Thiên Khốc, Lưu Thiên Hư theo Chương 39 (hocvienlyso.org, dẫn theo huyenhocvadoisong.com; bản lưu docs/tham-khao/raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.txt, dòng 35, 39); Lưu Tuần, Lưu Triệt theo Phong Nguyên (hocvienlyso.org; bản lưu …/cach-xem-dai-han-tieu-han-trong-tu-vi.txt, dòng 71) — bảng Lưu Triệt lấy từ 安截路空亡诀 cổ thư vì nguồn Việt chỉ nêu cách an \"như cách thông thường\" kèm một thí dụ. Mục xacNhan: bảng của Chương 39 cho Lưu Lộc Tồn, Lưu Kình Dương, Lưu Đà La, Lưu Thiên Mã, Lưu Thái Tuế, Lưu Tang Môn, Lưu Bạch Hổ đã SO MÁY khớp với các lưu diệu và vòng Thái Tuế engine đã có. Sinh bởi packages/engine/scripts/bo-sung-tu-vi-dot3.py — khẩu quyết cắt bằng chương trình từ file raw.",
+    "danhSach": [
+      {
+        "ten": "Lưu Thiên Khốc",
+        "tenHan": "天哭",
+        "anTheo": "chi năm",
+        "khoi": "Ngọ",
+        "chieu": "nghịch",
+        "khoQuyet": "Bắt đầu từ cung Ngọ, kể là năm Tý, đếm theo chiều nghịch đến cung có tên của năm xem Hạn (theo thứ tự 12 địa chi) đến cung nào Lưu Thiên Khốc tại cung đó, đếm theo chiều thuận đến cung có tên của năm xem Hạn (theo thứ tự 12 địa chi) đến cung nào Lưu Thiên Hư tại cung đó — (Lưu Thiên Khốc: đếm NGHỊCH)",
+        "nguon": "giáo trình Việt — hocvienlyso.org \"Chương 39: Nhận Định Ảnh Hưởng Của Những Sao Lưu Động\" (https://hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.html; dẫn theo trang www.huyenhocvadoisong.com), tải 2026-12-27 10:57 +0700; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.txt — dòng 35",
+        "cachTinh": "Từ cung Ngọ kể là năm Tý, đếm theo chiều NGHỊCH đến cung có tên chi của năm xem (Tý = Ngọ, Sửu = Tỵ, Dần = Thìn, …) — cùng bảng với sao Thiên Khốc bản mệnh (Bài 13), tra theo chi NĂM XEM.",
+        "viDu": "Nguồn: 「Thí dụ: Tiểu hạn năm Mùi, Lưu Thiên Khốc tại cung Hợi, Lưu Thiên Hư tại cung Sửu.」",
+        "ghiChu": "iztro không có sao lưu này. Cùng công thức với sao Thiên Khốc bản mệnh của engine (khớp bảng \"Cách an sao lá số Tử Vi trên giấy\": 天哭 Tý→Ngọ, Sửu→Tỵ, …)."
+      },
+      {
+        "ten": "Lưu Thiên Hư",
+        "tenHan": "天虚",
+        "anTheo": "chi năm",
+        "khoi": "Ngọ",
+        "chieu": "thuận",
+        "khoQuyet": "Bắt đầu từ cung Ngọ, kể là năm Tý, đếm theo chiều nghịch đến cung có tên của năm xem Hạn (theo thứ tự 12 địa chi) đến cung nào Lưu Thiên Khốc tại cung đó, đếm theo chiều thuận đến cung có tên của năm xem Hạn (theo thứ tự 12 địa chi) đến cung nào Lưu Thiên Hư tại cung đó — (Lưu Thiên Hư: đếm THUẬN)",
+        "nguon": "giáo trình Việt — hocvienlyso.org \"Chương 39: Nhận Định Ảnh Hưởng Của Những Sao Lưu Động\" (https://hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.html; dẫn theo trang www.huyenhocvadoisong.com), tải 2026-12-27 10:57 +0700; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.txt — dòng 35",
+        "cachTinh": "Từ cung Ngọ kể là năm Tý, đếm theo chiều THUẬN đến cung có tên chi của năm xem (Tý = Ngọ, Sửu = Mùi, Dần = Thân, …) — cùng bảng với sao Thiên Hư bản mệnh (Bài 13), tra theo chi NĂM XEM.",
+        "viDu": "Nguồn: 「Thí dụ: Tiểu hạn năm Mùi, Lưu Thiên Khốc tại cung Hợi, Lưu Thiên Hư tại cung Sửu.」",
+        "ghiChu": "iztro không có sao lưu này. Cùng công thức với sao Thiên Hư bản mệnh của engine."
+      },
+      {
+        "ten": "Lưu Tuần",
+        "tenHan": "旬空",
+        "anTheo": "tuần năm",
+        "khoQuyet": "Sau hết, ngoài các phi tinh kể trên, ta còn cần chú trọng đến Lưu Tuần, Triệt mà ít sách đề cập tới mặc dầu rất quan trọng (Cách an 2 sao lưu động này cũng như cách thông thường, tỷ dụ như năm nay Giáp Dần thì Tuần ở Tý Sửu và Triệt ở Thân Dậu). Thực thế, nhiều khi Lưu Tuần, Triệt còn ảnh hưởng mạnh mẽ hơn Tuần Triệt cố định, nếu luận đoán về tiểu hạn. Tỷ dụ như cung nhập hạn có Tử Phủ cư Thân hội nhiều sao tốt đẹp và hợp với đại hạn cũng như Mệnh nhưng vẫn không thấy hanh thông, đó cũng chỉ vì Lưu Tuần hoặc Lưu Triệt đã án ngữ làm mất gần hết cách tốt đẹp đó đi. Nhưng gặp trường hợp hạn quá xấu nếu may mắn được Lưu Tuần, Triệt án ngữ thời vẫn có thể chắc qua khỏi được. Như vậy quý bạn thấy mỗi tiểu hạn trùng nhau đã có khá nhiều yếu tố khác nhau.",
+        "nguon": "trang Việt — hocvienlyso.org \"Cách xem đại hạn, tiểu hạn, nguyệt hạn, mệnh hạn trong tử vi\" (Phong Nguyên) (https://hocvienlyso.org/cach-xem-dai-han-tieu-han-trong-tu-vi.html), tải 2026-12-27 10:59 +0700; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/hocvienlyso.org/cach-xem-dai-han-tieu-han-trong-tu-vi.txt — dòng 71",
+        "cachTinh": "An như Tuần Không bản mệnh nhưng theo tuần của CAN CHI NĂM XEM: 2 cung kế tiếp sau can Quý kể từ chi năm xem (旬中空亡 cổ thư 安旬中空亡诀).",
+        "viDu": "Nguồn: năm Giáp Dần → Tuần ở Tý Sửu, Triệt ở Thân Dậu",
+        "ghiChu": "Nguồn nói \"cách an 2 sao lưu động này cũng như cách thông thường\" và nêu 1 thí dụ (đã so máy: khớp công thức Tuần Không). iztro không có sao lưu này."
+      },
+      {
+        "ten": "Lưu Triệt",
+        "tenHan": "截路空亡",
+        "anTheo": "can năm",
+        "ma": {
+          "Giáp": "Thân Dậu",
+          "Ất": "Ngọ Mùi",
+          "Bính": "Thìn Tỵ",
+          "Đinh": "Dần Mão",
+          "Mậu": "Tý Sửu",
+          "Kỷ": "Thân Dậu",
+          "Canh": "Ngọ Mùi",
+          "Tân": "Thìn Tỵ",
+          "Nhâm": "Dần Mão",
+          "Quý": "Tý Sửu"
+        },
+        "khoQuyet": "Việt: Sau hết, ngoài các phi tinh kể trên, ta còn cần chú trọng đến Lưu Tuần, Triệt mà ít sách đề cập tới mặc dầu rất quan trọng (Cách an 2 sao lưu động này cũng như cách thông thường, tỷ dụ như năm nay Giáp Dần thì Tuần ở Tý Sửu và Triệt ở Thân Dậu). Thực thế, nhiều khi Lưu Tuần, Triệt còn ảnh hưởng mạnh mẽ hơn Tuần Triệt cố định, nếu luận đoán về tiểu hạn. Tỷ dụ như cung nhập hạn có Tử Phủ cư Thân hội nhiều sao tốt đẹp và hợp với đại hạn cũng như Mệnh nhưng vẫn không thấy hanh thông, đó cũng chỉ vì Lưu Tuần hoặc Lưu Triệt đã án ngữ làm mất gần hết cách tốt đẹp đó đi. Nhưng gặp trường hợp hạn quá xấu nếu may mắn được Lưu Tuần, Triệt án ngữ thời vẫn có thể chắc qua khỏi được. Như vậy quý bạn thấy mỗi tiểu hạn trùng nhau đã có khá nhiều yếu tố khác nhau. ‖ Cổ thư (bảng): 安截路空亡诀 论本生年 甲己申酉宫，乙庚午未宫，丙辛辰巳宫，丁壬寅卯宫，戊癸子丑宫。",
+        "nguon": "trang Việt — hocvienlyso.org \"Cách xem đại hạn, tiểu hạn, nguyệt hạn, mệnh hạn trong tử vi\" (Phong Nguyên) (https://hocvienlyso.org/cach-xem-dai-han-tieu-han-trong-tu-vi.html), tải 2026-12-27 10:59 +0700; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/hocvienlyso.org/cach-xem-dai-han-tieu-han-trong-tu-vi.txt — dòng 71",
+        "nguonBang": "cổ thư — 《紫微斗數全書》卷二 (https://zh.wikisource.org/wiki/紫微斗數全書/卷二, revid 1963110), truy cập 2026-12-27; bản lưu: docs/tham-khao/raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-2.wiki.txt — dòng 164, 166",
+        "cachTinh": "An như 截路空亡 cổ thư nhưng theo CAN NĂM XEM: 2 cung của cặp chi ứng với can năm xem (甲己申酉宫，乙庚午未宫，丙辛辰巳宫，丁壬寅卯宫，戊癸子丑宫).",
+        "viDu": "Nguồn: năm Giáp Dần → Triệt ở Thân Dậu",
+        "ghiChu": "Bảng đầy đủ lấy từ 安截路空亡诀 cổ thư (iztro mặc định an đúng bảng này cho bản mệnh); nguồn Việt chỉ nêu cách an \"như cách thông thường\" + 1 thí dụ (khớp bảng). KHÁC sao Triệt Không mặc định của engine (an theo THÁNG, Bài 15). iztro không có sao lưu này."
+      }
+    ],
+    "xacNhan": [
+      {
+        "kho": "Lưu Lộc Tồn",
+        "ketQua": "Chương 39 bảng theo can năm xem khớp bảng Lưu Lộc của engine 8/8 dòng",
+        "nguon": "giáo trình Việt — hocvienlyso.org \"Chương 39: Nhận Định Ảnh Hưởng Của Những Sao Lưu Động\" (https://hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.html; dẫn theo trang www.huyenhocvadoisong.com), tải 2026-12-27 10:57 +0700; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.txt — dòng 43"
+      },
+      {
+        "kho": "Lưu Kình Dương / Lưu Đà La",
+        "ketQua": "Chương 39: Kình ở cung đằng trước Lưu Lộc, Đà ở cung đằng sau = engine (+1 / −1)",
+        "nguon": "giáo trình Việt — hocvienlyso.org \"Chương 39: Nhận Định Ảnh Hưởng Của Những Sao Lưu Động\" (https://hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.html; dẫn theo trang www.huyenhocvadoisong.com), tải 2026-12-27 10:57 +0700; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.txt — dòng 67, 69"
+      },
+      {
+        "kho": "Lưu Thiên Mã",
+        "ketQua": "Chương 39 bảng theo nhóm chi năm xem khớp bảng Lưu Mã của engine 4/4 dòng",
+        "nguon": "giáo trình Việt — hocvienlyso.org \"Chương 39: Nhận Định Ảnh Hưởng Của Những Sao Lưu Động\" (https://hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.html; dẫn theo trang www.huyenhocvadoisong.com), tải 2026-12-27 10:57 +0700; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.txt — dòng 73, 91"
+      },
+      {
+        "kho": "Lưu Thái Tuế / Lưu Tang Môn / Lưu Bạch Hổ",
+        "ketQua": "Chương 39: Thái Tuế tại chi năm, Tang Môn +2, Bạch Hổ = đối cung Tang Môn (+8) = vòng Thái Tuế lưu niên của engine (thứ tự 0 / 2 / 8) = cổ thư 四飞星诀",
+        "nguon": "giáo trình Việt — hocvienlyso.org \"Chương 39: Nhận Định Ảnh Hưởng Của Những Sao Lưu Động\" (https://hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.html; dẫn theo trang www.huyenhocvadoisong.com), tải 2026-12-27 10:57 +0700; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.txt — dòng 15, 19, 31"
+      },
+      {
+        "kho": "Lưu Xương/Khúc/Khôi/Việt/Mã/Loan/Hỷ/Lộc/Kình/Đà",
+        "ketQua": "Trang \"Lưu tinh\" (Tử vi đẩu số tinh hoa tập thành – Đại Đức Sơn Nhân) kể cùng bộ sao lưu tra theo can chi lưu niên — không có bảng riêng, chỉ xác nhận danh sách",
+        "nguon": "giáo trình Việt — hocvienlyso.org \"Lưu tinh\" (https://hocvienlyso.org/luu-tinh.html), tải 2026-12-27 10:59 +0700; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/hocvienlyso.org/luu-tinh.txt"
+      },
+      {
+        "kho": "Lưu Tang Môn / Lưu Bạch Hổ (nguồn thứ hai)",
+        "ketQua": "lasotuvi.com.vn: năm 2024 (Thìn) → Lưu Tang Môn Ngọ, Lưu Bạch Hổ Tý = Chương 39 = công thức (chi năm +2 / +8) = cổ thư 四飞星诀",
+        "nguon": "lasotuvi.com.vn — \"Ý nghĩa các sao lưu niên khi giải đoán tiểu hạn năm\" (25/02/2025) — nguồn thứ HAI, văn bản rõ, có thí dụ năm 2024 (Thìn) và năm Mão (đoạn 2/3) (https://lasotuvi.com.vn/y-nghia-cac-sao-luu-nien-khi-giai-doan-tieu-han-nam.html; bản lưu: docs/tham-khao/raw/tu-vi-dot3/lasotuvi.com.vn/y-nghia-cac-sao-luu-nien-khi-giai-doan-tieu-han-nam.txt, dòng 61–67; sha256 ec9ef9c534ee…)",
+        "trich": "Sao Lưu Tang Môn, Lưu Bạch Hổ Sao Lưu niên Thái Tuế tại cung nào, Lưu Tang Môn tại cung cách cung đó 1 cung theo chiều thuận kim đồng hồ. Ví dụ: Năm 2024 Lưu Thái Tuế tại cung Thìn, Lưu Tang Môn tại cung Ngọ. Lưu Bạch Hổ tại cung xung chiếu cung có Lưu Tang Môn, tức cung Tý."
+      },
+      {
+        "kho": "Lưu Thiên Khốc / Lưu Thiên Hư (nguồn thứ hai)",
+        "ketQua": "lasotuvi.com.vn: từ Ngọ kể Tý, Thiên Khốc đếm NGHỊCH, Thiên Hư đếm THUẬN; năm Mão → Thiên Khốc Mão = Chương 39 = cổ thư 安天哭天虚星诀「哭逆巳兮虚顺未」(phép nguyên mệnh, cùng hướng)",
+        "nguon": "lasotuvi.com.vn — \"Ý nghĩa các sao lưu niên khi giải đoán tiểu hạn năm\" (25/02/2025) — nguồn thứ HAI, văn bản rõ, có thí dụ năm 2024 (Thìn) và năm Mão (đoạn 3/3) (https://lasotuvi.com.vn/y-nghia-cac-sao-luu-nien-khi-giai-doan-tieu-han-nam.html; bản lưu: docs/tham-khao/raw/tu-vi-dot3/lasotuvi.com.vn/y-nghia-cac-sao-luu-nien-khi-giai-doan-tieu-han-nam.txt, dòng 75–83; sha256 ec9ef9c534ee…)",
+        "trich": "Sao Lưu Thiên Hư, Lưu Thiên Khốc Từ cung Ngọ, tính là năm Tý, đếm theo chiều nghịch đến cung Địa chi năm xem hạn theo thứ tự 12 địa chi, tới năm nào an Lưu Thiên Khốc tại cung đó. Ví dụ: Tiểu Hạn năm Mão Lưu Thiên Khốc tại cung Mão Từ cung Ngọ kể là cung Tý, đếm theo chiều thuận đến cung Địa chi năm xem Hạn theo thứ tự 12 địa chi. Tới năm nào an Lưu Thiên Hư tại cung đó. Ví dụ: Tiểu Hạn năm Mão thì sao Lưu Thiên Hư tại cung Dậu. ‖ '''安天哭天虚星诀''' 论本生年支 天哭天虚起午宫。午宫起子两分踪。哭逆巳兮虚顺未。数到生年便居中。"
+      },
+      {
+        "kho": "Lưu Bạch Hổ (cổ thư)",
+        "ketQua": "《紫微斗數全書》卷二 安丧门白虎吊客官府四飞星诀: 「流年太岁前二位是丧门…丧门对照安白虎」 — nói về TRỌNG NĂM LƯU NIÊN, khớp +2 / +8; 《紫微斗數》(全集) 順排流年例 đếm 太歲 = 1 … 白虎 = 9 (tức +8)",
+        "nguon": "《紫微斗數全書》卷二 — 安丧门白虎吊客官府四飞星诀 (nói về 流年太岁: 丧门 = Thái Tuế + 2, 白虎 = xung chiếu 丧门) (https://zh.wikisource.org/wiki/紫微斗數全書/卷二; bản lưu: docs/tham-khao/raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-2.wiki.txt, dòng 139–143; sha256 1e255c6ae99e…)",
+        "trich": "'''安丧门白虎吊客官府四飞星诀''' 流年太岁前二位是丧门，后二位是吊客，丧门对照安白虎，吊客对照安官府。 岁君前二是丧门，后二宫中吊客存，对照丧门安白虎，吊客对照安官府。"
+      },
+      {
+        "kho": "Dị bản 天哭 của 《紫微斗數》(全集)",
+        "ketQua": "起天哭例「與本人生年生年相合，安哭。子與丑合，如子年生人，丑上安哭」 — phép KHÁC (lục hợp với chi năm), chỉ ở bản 全集; engine không theo",
+        "nguon": "《紫微斗數》(bản 全集) — 順排流年例 (九白虎 = vị trí thứ 9 kể từ 太歲) và 起天哭例 (DỊ BIỆT: 天哭 an theo lục hợp với chi năm sinh) (đoạn 2/2) (https://zh.wikisource.org/wiki/紫微斗數; bản lưu: docs/tham-khao/raw/tu-vi-co-thu/zi-wei-dou-shu.wiki.txt, dòng 241–243; sha256 223de663bfa4…)",
+        "trich": "起天哭例 凡起天哭，與本人生年相合，安哭。子與丑合，如子年生人，丑上安哭。"
+      },
+      {
+        "kho": "Lưu Tuần / Lưu Triệt — hai cách",
+        "ketQua": "Triệt theo CAN năm xem (Phong Nguyên; cổ thư 安截路空亡诀; thangpham bảng Triệt Không theo can tuổi; bài lyso) vs. giáo trình Bài 15 an theo THÁNG (đã ghi ở ghiChu Lưu Triệt). Bài lyso 2010 (Canh Dần) ghi \"Lưu Tuần ở Thân-Dậu, Lưu Triệt ở Ngọ-Mùi\" — lệch bảng 旬中空亡 (Canh Dần thuộc tuần Giáp Thân → Ngọ-Mùi): giá trị KHÔNG khớp duy nhất (1/19); bài khác cùng chủ đề ghi Canh Dần \"tuần triệt đồng cung ở ngọ mùi\" — khớp 截路空亡, không khớp 旬中空亡.",
+        "nguon": "Diễn đàn Lý Số Việt Nam — \"Xin các bác chỉ giúp em về sao lưu tuần -triệt!\" (2010): 2 cách trả lời cho Lưu Tuần (Canh Dần → \"đồng cung ở ngọ mùi\" vs \"Thân-Dậu\"), Lưu Triệt → Ngọ-Mùi; danh sách sao lưu năm Canh Dần của crystal_orb (đoạn 3/4) (https://lyso.vn/xem-tu-vi/xin-cac-bac-chi-giup-em-ve-sao-luu-tuan-triet-t5812/; bản lưu: docs/tham-khao/raw/tu-vi-dot3/lyso.vn/xin-cac-bac-chi-giup-em-ve-sao-luu-tuan-triet-t5812.txt, dòng 211–223; sha256 10a5f20586ee…)",
+        "trich": "ví dụ: năm 2010, tất cả các sao lưu sau đây là như nhau cho tất cả mọi ngưòi: - Lưu Tuế ở Dần - Lưu Tang Ở Thìn - Lưu Hổ ở Tuất - Lưu Mã ở Thân - Lưu Đào Hoa ở Mão - Lưu Tộc Tồn ở Thân - Lưu Quốc Ấn ở Thìn - Lưu Đưòng Phù ở Sửu - Lưu Khôi ở Dần - Lưu Việt ở Ngọ - Lưu Tuần ở Thân-Dậu - Lưu Triệt ở Ngọ - Mùi ‖ Một số ng lưu tuần triệt theo Can của năm muốn xem . Khi tuần triệt lưu đóng vào cung nào thì xem như các cung bình thường bị tuần triệt . Cung chính trên lá số lúc ấy không còn bị tuần triệt nữa ‖ | Triệt Không | | Thân-Dậu | Ngọ-Mùi | Thìn-Tỵ | Dần-Mão | Tý-Sửu | Thân-Dậu | Ngọ-Mùi | Thìn-Tỵ | Dần-Mão | Tý-Sửu |"
+      },
+      {
+        "kho": "Bảng 12 chi năm xem × 5 lưu tinh",
+        "ketQua": "Bảng trong nghiên cứu đợt 3 (docs/tham-khao/tu-vi-nguon-dot3.json → mucTieu.luuTinhViet.bang) khớp công thức 12/12 chi: Thái Tuế = y, Tang Môn = y+2, Bạch Hổ = y+8, Thiên Khốc = 6−y, Thiên Hư = 6+y.",
+        "nguon": "lasotuvi.com.vn — \"Ý nghĩa các sao lưu niên khi giải đoán tiểu hạn năm\" (25/02/2025) — nguồn thứ HAI, văn bản rõ, có thí dụ năm 2024 (Thìn) và năm Mão (đoạn 1/3) (https://lasotuvi.com.vn/y-nghia-cac-sao-luu-nien-khi-giai-doan-tieu-han-nam.html; bản lưu: docs/tham-khao/raw/tu-vi-dot3/lasotuvi.com.vn/y-nghia-cac-sao-luu-nien-khi-giai-doan-tieu-han-nam.txt, dòng 17; sha256 ec9ef9c534ee…)"
+      }
+    ],
+    "khongCoNguon": [
+      "Cổ thư chỉ có phép cho NGUYÊN MỆNH (论本生年); tiền tố \"Lưu\" là cách gọi của giáo trình Việt. Từ khóa 流曜/流空/流截/流年天空 không gặp trong 2 wikitext đã lưu.",
+      "Lưu Bạch Hổ: ngoài Chương 39 + lasotuvi còn tuvihiendai.vn (\"luôn xung chiếu với Lưu Tang Môn\") và 2 bài lyso (Canh Tý → Thân; Canh Dần → Tuất). Lưu Thiên Hư: không có thí dụ lưu ở nguồn nào khác lasotuvi.",
+      "Lưu Tuần: 1 bài đăng lệch (lyso t5812: Canh Dần ghi Tuần ở Thân-Dậu) — xem xacNhan.",
+      "Lưu nhật / lưu thời: xem dau-quan-luu-thang.json → luuNhatLuuThoi."
+    ],
+    "ghiChuDot3": "Nguồn thứ hai tốt nhất là lasotuvi.com.vn (văn bản đầy đủ, thí dụ kiểm được). Site hieunguyen711.wordpress.com có bài \"Cách an các sao lưu trong Tử Vi Lý Số!\" (2021) cùng phép nhưng trả 403 cho curl (và public-api.wordpress.com bị JS challenge) → dừng, chỉ đọc được qua công cụ web_reader, KHÔNG dùng làm trích dẫn. Về Lưu Triệt: giữa cổ thư (theo CAN) và giáo trình Bài 15 (theo THÁNG) có hai cách; nguồn Việt nói về \"lưu\" (Phong Nguyên, Trần Nhật Thành) đi theo cách CAN — ghi cả hai, không chọn thay. Từ khóa tiếng Trung 流年白虎/流年天哭/流年天虚/流年旬空/流年截空: cổ thư Wikisource đã lưu không có mục \"lưu\" cho các sao này (chỉ có 流年太岁 trong 安丧门白虎…四飞星诀 và các câu luận như \"流年白虎灾伤\"); WebSearch không ra trang an法 riêng."
+  }
+}

@@ -1,0 +1,21 @@
+{{GJTSJC header
+|彙編=博物
+|典=藝術
+|卷=六百十九
+|juan=619
+
+|彙編_prev=博物
+|典_prev=藝術
+|卷_prev=六百十八
+|juan_prev=618
+
+|彙編_next=博物
+|典_next=藝術
+|卷_next=六百二十
+|juan_next=620
+}}
+__NOEDITSECTION__
+<pages index="Gujin Tushu Jicheng, Volume 472 (1700-1725).djvu" from="22" to="27" />
+
+{{PD-old}}
+{{Machine punctuation|[https://seg.shenshen.wiki/ 古詩文斷句 v2.1]}}

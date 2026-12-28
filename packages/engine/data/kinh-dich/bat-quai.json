@@ -1,0 +1,14 @@
+{
+  "source": "Bát quái (八卦) — chuẩn kinh điển Thuyết Quái truyện: tên, tượng (thiên/địa/lôi/sơn/hỏa/thủy/trạch/phong), ngũ hành (gán hành theo quái là quy ước phổ biến trong sách phong thủy/tử vi), thành viên gia đình (hậu thiên bát quái). Không có biến thể về 6 hào nhị phân.",
+  "note": "Hào ghi từ DƯỚI LÊN (hào 1 trước): 1 = hào dương, 0 = hào âm.",
+  "batQuai": [
+    { "ten": "Càn", "han": "乾", "tuong": "Thiên", "nguHanh": "Kim", "hao": [1, 1, 1], "thanhVien": "cha" },
+    { "ten": "Đoài", "han": "兌", "tuong": "Trạch", "nguHanh": "Kim", "hao": [1, 1, 0], "thanhVien": "thiếu nữ" },
+    { "ten": "Ly", "han": "離", "tuong": "Hỏa", "nguHanh": "Hỏa", "hao": [1, 0, 1], "thanhVien": "trung nữ" },
+    { "ten": "Chấn", "han": "震", "tuong": "Lôi", "nguHanh": "Mộc", "hao": [1, 0, 0], "thanhVien": "trưởng nam" },
+    { "ten": "Tốn", "han": "巽", "tuong": "Phong", "nguHanh": "Mộc", "hao": [0, 1, 1], "thanhVien": "trưởng nữ" },
+    { "ten": "Khảm", "han": "坎", "tuong": "Thủy", "nguHanh": "Thủy", "hao": [0, 1, 0], "thanhVien": "trung nam" },
+    { "ten": "Cấn", "han": "艮", "tuong": "Sơn", "nguHanh": "Thổ", "hao": [0, 0, 1], "thanhVien": "thiếu nam" },
+    { "ten": "Khôn", "han": "坤", "tuong": "Địa", "nguHanh": "Thổ", "hao": [0, 0, 0], "thanhVien": "mẫu" }
+  ]
+}

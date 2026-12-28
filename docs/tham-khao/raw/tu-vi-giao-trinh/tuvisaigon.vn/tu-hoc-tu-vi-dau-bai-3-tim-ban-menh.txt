@@ -1,0 +1,39 @@
+TIÊU ĐỀ: Tự học tử vi đẩu số bài 3: Tìm bản mệnh
+TÁC GIẢ (meta): Minh Tuệ
+ĐĂNG (meta): 2017-10-21T02:47:47+00:00
+CANONICAL: https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-3-tim-ban-menh.html
+Nguồn HTML: tu-hoc-tu-vi-dau-bai-3-tim-ban-menh.html
+================================================================================
+Tự học tử vi đẩu số bài 3: Tìm bản mệnh
+
+TÌM BẢN MỆNH
+
+Bản mệnh phụ thuộc vào năm sinh, tìm Bản Mệnh chính là tìm Ngũ Hành của bản mệnh và Nạp âm Ngũ hành của Mệnh theo can chi năm sinh. Xin giới thiệu 03 cách thông dụng
+
+Cách 1: Tra bảng. Ví dụ Sinh năm Bính Thìn là Mệnh Thổ, Nạp âm là Sa Trung Thổ.
+
+[HÌNH ẢNH: http://hocvienlyso.org/wp-content/uploads/2017/10/lục-thập-hoa-giáp-1.png]
+
+[HÌNH ẢNH: http://hocvienlyso.org/wp-content/uploads/2017/10/lục-thập-hoa-giáp-2.png]
+
+Cách 2: Quy ước đánh số như bên dưới rồi tính (SỐ CAN +SỐ CHI) Chia 5 lấy phần Dư
+
+[HÌNH ẢNH: http://hocvienlyso.org/wp-content/uploads/2017/10/tìm-bản-mệnh.png]
+
+PHÂN ÂM – DƯƠNG, NGŨ HÀNH
+
+Từ Chi Năm Sinh hay Can Năm sinh để xem thuộc ÂM hay DƯƠNG
+
+THIÊN CAN:
+
+[HÌNH ẢNH: http://hocvienlyso.org/wp-content/uploads/2017/10/địa-chi-1.png]
+
+ĐỊA CHI
+
+[HÌNH ẢNH: http://hocvienlyso.org/wp-content/uploads/2017/10/địa-chi-2.png]
+
+Ví dụ: Nam tuổi Giáp Dần là Dương Nam, Nữ tuổi Bính Ngọ là Dương Nữ, Nam tuổi Ất Mão là Âm Nam, Nữ tuổi Đinh Mùi là Âm Nữ.
+
+Sau khi tìm được Âm Dương của năm sinh, ta ghi vào thiên bàn của lá số
+
+nguồn bài viết tại: http://hocvienlyso.org/tu-hoc-tu-vi-dau-bai-3-tim-ban-menh.html

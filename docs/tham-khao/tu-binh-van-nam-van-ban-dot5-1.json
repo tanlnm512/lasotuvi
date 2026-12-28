@@ -1,0 +1,75 @@
+{
+  "van.cauTruc": {
+    "macDinh": "Xét trụ vận {canChiVan}: can vận {canVan} (hành {hanhCan}) đối với nhật can {nhatCan} mang {thapThanCan}, còn chi vận {chiVan} (hành {hanhChi}) chứa tàng can {tangCan} mang {thapThanTangCan}. 《三命通會》 chép phàm hành vận: vận ở thiên can thì kiêm dùng cả thần của địa chi, vận ở địa chi thì bỏ hẳn thần của thiên can, vì đại vận coi trọng địa chi; 《淵海子平》 cũng nói phép Tử Bình là đại vận xem chi, tuế quân xem can."
+  },
+  "van.thapThan": {
+    "tyKiep": "{viTri} mang nhóm {nhomThapThan} (hành {hanh}) so với nhật can {nhatCan}: theo 《淵海子平》, ví như Giáp Ất gặp vận Dần Mão gọi là Kiếp Tài, bại tài, chủ khắc cha mẹ cùng khắc vợ, chuyện phá tài tranh đấu. Đây là phép ví dụ cố định của cổ thư, phải theo hỷ kỵ của cách cục mà suy, không thể bám một cách.",
+    "xuat": "{viTri} mang nhóm {nhomThapThan} (hành {hanh}) so với nhật can {nhatCan}: theo 《淵海子平》, vận này gọi là Thương Quan, chủ khắc con cái, kiện tụng, tù ngục; nhưng 《神峰通考》 chép dị bản cùng vận ấy lại chủ cát khánh, tăng thêm sản nghiệp — hai sách không đồng ý, nêu cả hai. Đây là phép ví dụ cố định của cổ thư, phải theo hỷ kỵ của cách cục mà suy, không thể bám một cách.",
+    "quanSat": "{viTri} mang nhóm {nhomThapThan} (hành {hanh}) so với nhật can {nhatCan}: theo 《淵海子平》, xứ quan sát này chủ được danh, nhưng phát vượt quá mức thì tai bệnh, ác tật. Đây là phép ví dụ cố định của cổ thư, phải theo hỷ kỵ của cách cục mà suy, không thể bám một cách.",
+    "an": "{viTri} mang nhóm {nhomThapThan} (hành {hanh}) so với nhật can {nhatCan}: theo 《淵海子平》, hành vận sinh khí ấn thụ chủ cát khánh, tăng thêm sản nghiệp. Đây là phép ví dụ cố định của cổ thư, phải theo hỷ kỵ của cách cục mà suy, không thể bám một cách.",
+    "tai": "{viTri} mang nhóm {nhomThapThan} (hành {hanh}) so với nhật can {nhatCan}: theo 《淵海子平》, vận Tài chủ danh lợi đều thông. Đây là phép ví dụ cố định của cổ thư, phải theo hỷ kỵ của cách cục mà suy, không thể bám một cách."
+  },
+  "van.cuongNhuc": {
+    "cuong_hop": "{viTri} mang hành {hanh} có quan hệ {quanHe} với nhật can {nhatCan}, trong khi engine heuristic xét thân {verdict}: thân cường mà vận đi hướng khắc tiết là hợp phép 《淵海子平》 chép can vượng nên hành vận suy, khi dư thừa thì bù cho chỗ thiếu. Lưu ý: nhãn cường nhược là phần heuristic của engine, câu cổ thư dùng để diễn giải.",
+    "cuong_lech": "{viTri} mang hành {hanh} có quan hệ {quanHe} với nhật can {nhatCan}, trong khi engine heuristic xét thân {verdict}: thân cường lại được vận thêm sức là trái phép, 《五行精紀》 chép ngũ hành thịnh mà lại đi vận thịnh thì gọi là thái quá. Lưu ý: nhãn cường nhược là phần heuristic của engine.",
+    "nhuoc_hop": "{viTri} mang hành {hanh} có quan hệ {quanHe} với nhật can {nhatCan}, trong khi engine heuristic xét thân {verdict}: thân nhược cần mượn khí vượng, hợp phép 《淵海子平》 chép can nhược nên hành vận vượng, và 《五行精紀》 chép trong mệnh ngũ hành suy thì vận nên thịnh. Lưu ý: nhãn cường nhược là phần heuristic của engine.",
+    "nhuoc_lech": "{viTri} mang hành {hanh} có quan hệ {quanHe} với nhật can {nhatCan}, trong khi engine heuristic xét thân {verdict}: thân nhược mà vận lại đi hướng khắc tiết là trái phép, 《五行精紀》 chép suy mà lại đi vận suy thì gọi là bất cập, ngũ hành bất cập thì trệ tắc, chìm đắm trì trệ. Lưu ý: nhãn cường nhược là phần heuristic của engine."
+  },
+  "van.thieuThai": {
+    "thieu": "{viTri} mang hành {hanh} — theo cách đếm heuristic của engine, đây là hành {thieuThai} trong tứ trụ gốc: 《五行精紀》 chép tứ trụ gốc vốn thiếu hành nào thì vận gặp hành ấy ắt vượng, gốc thiếu hành thì đi vận phải nhờ hành ấy mới thịnh, vậy vận này được bồi đắp cho chỗ thiếu của gốc.",
+    "thai": "{viTri} mang hành {hanh} — theo cách đếm heuristic của engine, đây là hành {thieuThai} trong tứ trụ gốc: 《五行精紀》 chép gốc vốn thịnh mà vận lại nhập vào chỗ thịnh thì hành ấy nhất định trì trệ, như Thủy ắt tràn lan, Mộc ắt tắc nghẽn, Kim ắt gãy, Hỏa ắt khô, Thổ ắt trì trệ."
+  },
+  "van.truongSinh": {
+    "truongSinh": "Nhật can {nhatCan} tại chi vận {chiVan} bước vào giai đoạn {truongSinh}: 《三命通會》 chép phàm hành vận đến Trường Sinh chủ có việc kiến tạo, làm điều mới; theo ý 《五行精紀》, một vận như vậy là vận hanh thông.",
+    "lamQuanDeVuong": "Nhật can {nhatCan} tại chi vận {chiVan} bước vào giai đoạn {truongSinh}: 《三命通會》 chép đến Lâm Quan, Đế Vượng chủ hưng thịnh vui mừng, phát phúc tiến tài, có điềm vui sinh con, sum họp ruột thịt; 《五行精紀》 cũng nói đại vận đến đất ấy chủ người thịnh vượng vui vẻ, phát quyền tiến của, trong một vận hanh thông.",
+    "suyBenh": "Nhật can {nhatCan} tại chi vận {chiVan} bước vào giai đoạn {truongSinh}: 《三命通會》 chép đến đất suy bệnh thì nhiều việc thoái bại, phá tài, bệnh tật; 《五行精紀》 cũng nói trong một vận nhiều thụt lùi, phá tài, việc bệnh tật suy hỏa.",
+    "tuTuyet": "Nhật can {nhatCan} tại chi vận {chiVan} bước vào giai đoạn {truongSinh}: 《三命通會》 chép đến đất tử tuyệt chủ ruột thịt chết chóc, bản thân suy yếu gặp họa, u uất, trăm sự trắc trở tắc nghẽn; 《五行精紀》 cũng nói trong một vận ruột thịt chết tang, thân mình suy hỏa, trì độn u uất, trăm việc trở ngại.",
+    "bai": "Nhật can {nhatCan} tại chi vận {chiVan} bước vào giai đoạn {truongSinh} (Mộc Dục): 《三命通會》 chép đến vận bại chủ khốn đốn tuột dốc, lười biếng, say đắm rượu sắc, u mê; 《五行精紀》 cũng nói đại vận đến nơi bại của ngũ hành chủ người sa sút, lười biếng, mê loạn rượu sắc.",
+    "thaiMocDuongQuanDai": "Nhật can {nhatCan} tại chi vận {chiVan} bước vào giai đoạn {truongSinh}: 《三命通會》 chép đến chỗ Thai, kho (Mộ), thành hình, Quan Đới thì trăm sự vừa phải, an khang bình dị; 《五行精紀》 cũng nói trong một vận trăm việc đều vừa phải, an khang bình dị. Quy ước của engine: cổ thư gộp Thai, kho (Mộ), thành hình, Quan Đới chung một nhóm, còn giai đoạn Dưỡng được xếp vào nhóm này theo cách đọc thành hình là Dưỡng."
+  },
+  "van.tuoi": {
+    "hop": "Lứa tuổi {tuoi} thuộc nhóm {nhomTuoi}: theo 《五行精紀》, sinh vượng tuy cát mà chưa chắc cát, suy diệt tuy hung mà chưa chắc hung, lứa này chỉ nên đi nhóm giai đoạn {giaiHop}. Nay vận {canChiVan} thuộc nhóm {giaiDoanChi} nên là vận hợp lứa tuổi.",
+    "lech": "Lứa tuổi {tuoi} thuộc nhóm {nhomTuoi}, vốn chỉ nên đi nhóm giai đoạn {giaiHop} theo 《五行精紀》, nay vận {canChiVan} lại thuộc nhóm {giaiDoanChi} nên là vận trái lứa: sách ấy ví như già mà được mạch người trẻ, trẻ mà được mạch người già, không phải điều nên; và gọi đáng đi sinh vượng mà không sinh vượng, đáng đi suy tuyệt mà không suy tuyệt là vận ngược (運背), hạng ấy ba hạn cực khổ, lận đật nhất."
+  },
+  "van.cacThan": {
+    "quan_sinh": "{viTri} mang hành {hanh} sinh ra cho {tenThan} vốn có trong tứ trụ gốc tại {truCuaThan}: 《三命通會》 chép Quan muốn vận sinh nó, không muốn vận làm tổn nó — vậy vận này đúng ý Quan tinh.",
+    "quan_thuong": "{viTri} mang hành {hanh} khắc tổn {tenThan} vốn có trong tứ trụ gốc tại {truCuaThan}: 《三命通會》 chép Quan muốn vận sinh nó, không muốn vận làm tổn nó — vậy vận này làm tổn thương Quan tinh.",
+    "sat_che": "{viTri} mang hành {hanh} chế ngự {tenThan} vốn có trong tứ trụ gốc tại {truCuaThan}: 《三命通會》 chép Sát muốn vận chế ngự nó, không muốn vận trợ giúp nó — vậy vận này chế phục được Sát tinh.",
+    "sat_tro": "{viTri} mang hành {hanh} sinh trợ {tenThan} vốn có trong tứ trụ gốc tại {truCuaThan}: 《三命通會》 chép Sát muốn vận chế ngự nó, không muốn vận trợ giúp nó — vậy vận này lại trợ mạnh Sát tinh.",
+    "tai_phu": "{viTri} mang hành {hanh} sinh phù {tenThan} vốn có trong tứ trụ gốc tại {truCuaThan}: 《三命通會》 chép Tài muốn vận phù trợ, không muốn vận cướp đoạt — vậy vận này phù trợ Tài tinh.",
+    "tai_kiep": "{viTri} mang hành {hanh} khắc {tenThan} vốn có trong tứ trụ gốc tại {truCuaThan}: 《三命通會》 chép Tài muốn vận phù trợ, không muốn vận cướp đoạt — vậy vận này như cướp đoạt Tài tinh.",
+    "an_vuong": "{viTri} mang hành {hanh} sinh nuôi {tenThan} vốn có trong tứ trụ gốc tại {truCuaThan}: 《三命通會》 chép Ấn muốn vận làm nó vượng, không muốn vận làm nó suy — vậy vận này làm vượng Ấn tinh.",
+    "an_suy": "{viTri} mang hành {hanh} khắc {tenThan} vốn có trong tứ trụ gốc tại {truCuaThan}: 《三命通會》 chép Ấn muốn vận làm nó vượng, không muốn vận làm nó suy — vậy vận này làm suy Ấn tinh.",
+    "thuc_sinh": "{viTri} mang hành {hanh} sinh giúp {tenThan} vốn có trong tứ trụ gốc tại {truCuaThan}: 《三命通會》 chép Thực thần muốn vận sinh nó, không muốn vận mang Kiêu mà tuyệt — vậy vận này sinh cho Thực thần.",
+    "thuc_tieu": "{viTri} mang hành {hanh} khắc {tenThan} vốn có trong tứ trụ gốc tại {truCuaThan}: 《三命通會》 chép Thực thần muốn vận sinh nó, không muốn vận mang Kiêu (Thiên Ấn) mà tuyệt — vậy vận này như khiến Thực thần bị tiêu tuyệt.",
+    "coQuan_lenQuan": "Gốc tứ trụ vốn có {tenThan} tại {truCuaThan}, nay {viTri} mang hành {hanh} lại đứng trên {tenThan}: 《三命通會》 chép mệnh gốc vốn có Quan thì đi vận Quan phát Quan — vận này là vận phát Quan.",
+    "coTai_lenTai": "Gốc tứ trụ vốn có {tenThan} tại {truCuaThan}, nay {viTri} mang hành {hanh} lại đứng trên {tenThan}: 《三命通會》 chép mệnh gốc vốn có Tài thì đi vận Tài phát Tài — vận này là vận phát Tài."
+  },
+  "van.chiGoc": {
+    "lucHop": "Chi vận {chiVan} tạo cặp {nhan} với chi {chiTru} của {tenTru} ({cungTru}): 《三命通會》 chép phàm hành vận đến trên lục hợp đều chủ điều tốt lành; 《五行精紀》 cũng nói vận đi đến Lộc hợp Mệnh, lục hợp là vận hanh thông, và tam hợp lục hợp mà gặp thì cát nặng, hung nhẹ.",
+    "tamHop": "Chi vận {chiVan} {nhan} với chi {chiTru} của {tenTru} ({cungTru}) — cùng hai chi trong tứ trụ gốc đủ một bộ tam hợp: 《三命通會》 bản Tứ Khố chép tam hợp, lục hợp mà gặp thì cát nặng, hung nhẹ.",
+    "banHop": "Chi vận {chiVan} tạo cặp {nhan} với chi {chiTru} của {tenTru} ({cungTru}): cổ thư đã dẫn ở đây chỉ chép về tam hợp đủ và lục hợp, không có câu riêng cho bán hợp, nên đoạn này chỉ ghi nhận dữ kiện cặp bán hợp.",
+    "hinh": "Chi vận {chiVan} tạo cặp {nhan} với chi {chiTru} của {tenTru} ({cungTru}): 《五行精紀》 chép đại vận đi đến tam hình, lục hại, chỗ hung sát dồn dập đều là vận hung — cặp hình giữa chi vận và chi trụ gốc rơi đúng vào ý ấy.",
+    "lucHai": "Chi vận {chiVan} tạo cặp {nhan} với chi {chiTru} của {tenTru} ({cungTru}): 《五行精紀》 chép đại vận đi đến lục hại, tam hình, chỗ hung sát dồn dập đều là vận hung — cặp hại giữa chi vận và chi trụ gốc rơi đúng vào ý ấy.",
+    "phucNgam": "Chi vận {chiVan} trùng chi {chiTru} của {tenTru} ({cungTru}), tạo cặp {nhan}: 《神峰通考》 giải phục ngâm là đối chiếu từng chữ (cùng chữ) mà suy, và cổ ca chép “phản ngâm phục ngâm, khóc lóc ròng rã; không hại mình thì cũng tổn hại người khác”, vận hạn gặp sát phục ngâm thì luận như nhau; 《五行精紀》 cũng chép vận đến trên phục ngâm mà gặp Tang – Điếu, Bạch Y, Phi Liêm, Cô – Quả, tuế hình khắc thân thì nhất định chủ tai ương, bất lợi cho họ hàng, chủ có tang phục.",
+    "phanNgam": "Chi vận {chiVan} xung chi {chiTru} của {tenTru} ({cungTru}), tạo cặp {nhan}: 《神峰通考》 giải phản ngâm là đối chiếu cung xung mà suy, và cổ ca chép “phản ngâm phục ngâm, khóc lóc ròng rã; không hại mình thì cũng tổn hại người khác”, lại nói phản ngâm không chỉ hại vợ con, cơ nghiệp khó thành, lập thân muộn; 《五行精紀》 cũng chép xung tức là phản ngâm, đại vận đi đến phản ngâm là vận hung."
+  },
+  "van.thanSatGap": {
+    "cat": "{viTri} đi tới đúng chỗ cát sát {dsCat} an sẵn trong lá số: 《五行精紀》 chép chỗ tới gặp Lộc Mã quý nhân thì cát, đại vận ở trên Lộc, Trường Sinh, kho, Dịch mã, Mã hợp, Lộc hợp, Mệnh hợp là năm người được phúc; mười vị như Trường Sinh, Lâm Quan, Đế Vượng, kho, Dịch mã, quý thần đều là vận đại hanh thông. 《三命通會》 cũng chép hành vận đến quý nhân, trên lục hợp và mang khí sinh vượng đều chủ điều tốt lành.",
+    "hung": "{viTri} đi tới đúng chỗ hung sát {dsHung} an sẵn trong lá số: 《五行精紀》 chép gặp hình sát thì hung, đại vận đi đến phục ngâm, phản ngâm, Không Vong, tam hình, lục hại, chỗ hung sát dồn dập đều là vận hung; 《淵海子平》 cũng chép phục ngâm phản ngâm cùng Tử, Tuyệt, Suy, Bại thì hung. Kết theo chú của 《五行精紀》: cái gặp đó nếu năm sinh có sẵn thì cát hung đều nặng, không có thì nhẹ — ở đây gốc tứ trụ {gocCo} mang sẵn các sát này.",
+    "khongVong": "{viTri} đi tới đúng chỗ Không Vong {dsHung} của lá số: 《五行精紀》 chép vận đi trong Không Vong, lúc muốn ra mà chưa ra, kỵ gặp Thái Tuế hình xung kèm hại thì chín chết một sống, gặp ác sát cũng vậy; muốn biết năm gặp tai phải là đại vận ở trên phục ngâm, phản ngâm, Không Vong, hung sát. 《淵海子平》 cũng chép như gặp không vong thì hung."
+  },
+  "van.nguHanh": {
+    "sinhNhat": "Theo cách xét ngũ hành vận với nhật chủ: {viTri} mang hành {hanh}, {quanHe} nhật can {nhatCan} (hành {hanhNhatCan}). 《五行精紀》 chép năm và vận đến nơi tương sinh, tỷ hợp thì cát, mà năm và vận sinh mệnh ta thì cát sâu.",
+    "cungNhat": "Theo cách xét ngũ hành vận với nhật chủ: {viTri} mang hành {hanh} {quanHe} với nhật can {nhatCan} (hành {hanhNhatCan}) — cùng hành chính là tỷ hợp. 《五行精紀》 chép năm và vận đến nơi tương sinh, tỷ hợp thì cát.",
+    "nhatSinh": "Theo cách xét ngũ hành vận với nhật chủ: {viTri} mang hành {hanh} {quanHe} nhật can {nhatCan} (hành {hanhNhatCan}). 《五行精紀》 chép mệnh ta sinh ngũ hành của năm và vận thì cát cạn.",
+    "khacNhat": "Theo cách xét ngũ hành vận với nhật chủ: {viTri} mang hành {hanh}, {quanHe} nhật can {nhatCan} (hành {hanhNhatCan}). 《五行精紀》 chép năm và vận đến nơi tương khắc, không tỷ hợp thì hung, mà ngũ hành của năm và vận khắc mệnh ta thì hung nhiều.",
+    "biNhatKhac": "Theo cách xét ngũ hành vận với nhật chủ: {viTri} mang hành {hanh} {quanHe} nhật can {nhatCan} (hành {hanhNhatCan}). 《五行精紀》 chép mệnh ta khắc ngũ hành của năm và vận thì hung ít."
+  },
+  "van.dungThan": {
+    "tro": "{viTri} mang hành {hanh} cùng hành hoặc sinh ra hành dụng thần {dungThan} của lá số: vận này trợ cho dụng thần. Việc xét quan hệ vận với dụng thần là diễn giải heuristic của engine, có thể đối chiếu 《三命通會》 chép người có dụng thần thì muốn vận sinh nó cho thân.",
+    "khacDung": "{viTri} mang hành {hanh} khắc vào hành dụng thần {dungThan} của lá số: định hướng phản dụng, mọi việc trong vận này cần cẩn trọng hơn. Việc xét quan hệ vận với dụng thần là diễn giải heuristic của engine.",
+    "biDungKhac": "{viTri} mang hành {hanh} bị hành dụng thần {dungThan} khắc: dụng thần đang kiềm chế vận, không phá dụng thần nhưng cũng không trợ dụng. Việc xét quan hệ vận với dụng thần là diễn giải heuristic của engine.",
+    "trungTinh": "{viTri} mang hành {hanh} trung tính với dụng thần {dungThan} của lá số, không sinh trợ cũng không khắc phá. Việc xét quan hệ vận với dụng thần là diễn giải heuristic của engine."
+  }
+}

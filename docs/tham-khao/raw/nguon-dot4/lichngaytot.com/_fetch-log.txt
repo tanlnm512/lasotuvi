@@ -1,0 +1,3 @@
+url	file	http	bytes	sha256	last-modified	ngay_tai
+https://lichngaytot.com/12-con-giap/thai-nguyen-va-thai-tuc-276-154377.html	thai-nguyen-va-thai-tuc-276-154377.html	200	88126	42dd2b39812c7719a6d5fa0fa81469f57a976f6d7397010e93d48d3683c06712	Sun, 27 Dec 2026 15:05:15 GMT	2026-12-27 22:05 +0700
+https://lichngaytot.com/12-con-giap/bang-doi-chieu-thai-tuc-276-153922.html	bang-doi-chieu-thai-tuc-276-153922.html	200	107371	a6cf84e4032ca389d3b090ce0fe1ff2c69951a8fb083a757ecead7ae8814da81	Sun, 27 Dec 2026 15:05:15 GMT	2026-12-27 22:05 +0700

@@ -1,0 +1,673 @@
+{
+  "source": "Bốn vòng 12 cung. Vòng Trường Sinh, vòng Bác Sĩ, vòng Thái Tuế: giáo trình Minh Tuệ Bài 9: Cách an vòng Lộc Tồn – Kình Dương – Đà La – Thiên khôi – Thiên Việt (https://tuvisaigon.vn/cach-an-vong-loc-ton-kinh-duong-da-la-thien-khoi-thien-viet.html), Bài 15: an các bộ sao khác (https://tuvisaigon.vn/tu-hoc-tu-vi-bai-15-cac-bo-sao-khac.html), \"Vòng Thái Tuế – ý nghĩa thập nhị vận niên Thái tuế\" (https://tuvisaigon.vn/vong-thai-tue-y-nghia-thap-nhi-van-nien-thai-tue.html); cổ thư Toàn Tập phần 1 §17, §47–48 (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html); truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/Bảng/công thức máy đọc: iztro 2.7.1, commit 1a7f2a9e37b0eef91d4928e37aa3c768102a6f39 — https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts (MIT). Vòng Tướng Tinh chỉ có trong iztro. Đợt 3 (27/12/2026): thêm nguyên văn cổ thư 四飞星诀 cho 4 sao vòng Thái Tuế — sinh bởi packages/engine/scripts/bo-sung-tu-vi-dot3.py.",
+  "note": "Mỗi vòng có 12 sao, mỗi sao đúng một cung. truongSinh: khởi theo số cục, dương nam–âm nữ thuận / âm nam–dương nữ nghịch (Bài 15, cổ thư §17). bacSi: khởi tại Lộc Tồn, cùng quy tắc thuận/nghịch (Bài 9, cổ thư §48). thaiTuế: Thái Tuế ở cung chi năm, đi thuận (cổ thư §47) — dùng cho cả bản mệnh (chi năm sinh) và lưu niên (chi năm lưu). tuongTinh: Tướng Tinh khởi theo nhóm tam hợp của chi năm, đi thuận (iztro). Mỗi sao trong vòng mang anTheo = \"vòng\" cùng tên vòng và thứ tự thuTu (0..11) tính từ sao khởi.",
+  "vong": [
+    {
+      "ten": "Trường Sinh",
+      "anTheo": "theo cục",
+      "maCuc": {
+        "2": "Thân",
+        "3": "Hợi",
+        "4": "Tỵ",
+        "5": "Thân",
+        "6": "Dần"
+      },
+      "chieuAmDuong": {
+        "duongNamAmNu": "thuận",
+        "amNamDuongNu": "nghịch"
+      },
+      "khoQuyet": "Trước hết phải khởi an sao Trường Sinh, phụ thuộc vào CỤC SỐ mà khởi Trường Sinh\nKim Tứ Cục khởi Trường Sinh tại Tỵ\nMộc Tam Cục khởi Trường sinh tại Hợi\nHỏa Lục Cục khởi Trường sinh tại Dần\nThủy nhị Cục và Thổ Ngũ Cục khởi Trường sinh tại Thân\nSau khi an được Trường Sinh, DƯƠNG NAM – ÂM NỮ theo chiều THUẬN mà ÂM NAM – DƯƠNG NỮ theo chiều NGHỊCH, lần lượt an theo thứ tự:\nTrường Sinh – Mộc Dục – Quan Đới – Lâm Quan – Đế Vượng – Suy – Bệnh – Tử – Mộ – Tuyệt – Thai – Dưỡng.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 15: an các bộ sao khác\" (https://tuvisaigon.vn/tu-hoc-tu-vi-bai-15-cac-bo-sao-khac.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §17), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getChangesheng12StartIndex (L32–60), getchangsheng12 (L70–114) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+      "ghiChu": "",
+      "sao": [
+        {
+          "ten": "Trường Sinh",
+          "tenHan": "长生",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Trường Sinh",
+          "thuTu": 0,
+          "khoQuyet": "Trước hết phải khởi an sao Trường Sinh, phụ thuộc vào CỤC SỐ mà khởi Trường Sinh\nKim Tứ Cục khởi Trường Sinh tại Tỵ\nMộc Tam Cục khởi Trường sinh tại Hợi\nHỏa Lục Cục khởi Trường sinh tại Dần\nThủy nhị Cục và Thổ Ngũ Cục khởi Trường sinh tại Thân\nSau khi an được Trường Sinh, DƯƠNG NAM – ÂM NỮ theo chiều THUẬN mà ÂM NAM – DƯƠNG NỮ theo chiều NGHỊCH, lần lượt an theo thứ tự:\nTrường Sinh – Mộc Dục – Quan Đới – Lâm Quan – Đế Vượng – Suy – Bệnh – Tử – Mộ – Tuyệt – Thai – Dưỡng.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 15: an các bộ sao khác\" (https://tuvisaigon.vn/tu-hoc-tu-vi-bai-15-cac-bo-sao-khac.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §17), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getchangsheng12 (L70–114) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": ""
+        },
+        {
+          "ten": "Mộc Dục",
+          "tenHan": "沐浴",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Trường Sinh",
+          "thuTu": 1,
+          "khoQuyet": "Trước hết phải khởi an sao Trường Sinh, phụ thuộc vào CỤC SỐ mà khởi Trường Sinh\nKim Tứ Cục khởi Trường Sinh tại Tỵ\nMộc Tam Cục khởi Trường sinh tại Hợi\nHỏa Lục Cục khởi Trường sinh tại Dần\nThủy nhị Cục và Thổ Ngũ Cục khởi Trường sinh tại Thân\nSau khi an được Trường Sinh, DƯƠNG NAM – ÂM NỮ theo chiều THUẬN mà ÂM NAM – DƯƠNG NỮ theo chiều NGHỊCH, lần lượt an theo thứ tự:\nTrường Sinh – Mộc Dục – Quan Đới – Lâm Quan – Đế Vượng – Suy – Bệnh – Tử – Mộ – Tuyệt – Thai – Dưỡng.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 15: an các bộ sao khác\" (https://tuvisaigon.vn/tu-hoc-tu-vi-bai-15-cac-bo-sao-khac.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §17), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getchangsheng12 (L70–114) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": ""
+        },
+        {
+          "ten": "Quan Đới",
+          "tenHan": "冠带",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Trường Sinh",
+          "thuTu": 2,
+          "khoQuyet": "Trước hết phải khởi an sao Trường Sinh, phụ thuộc vào CỤC SỐ mà khởi Trường Sinh\nKim Tứ Cục khởi Trường Sinh tại Tỵ\nMộc Tam Cục khởi Trường sinh tại Hợi\nHỏa Lục Cục khởi Trường sinh tại Dần\nThủy nhị Cục và Thổ Ngũ Cục khởi Trường sinh tại Thân\nSau khi an được Trường Sinh, DƯƠNG NAM – ÂM NỮ theo chiều THUẬN mà ÂM NAM – DƯƠNG NỮ theo chiều NGHỊCH, lần lượt an theo thứ tự:\nTrường Sinh – Mộc Dục – Quan Đới – Lâm Quan – Đế Vượng – Suy – Bệnh – Tử – Mộ – Tuyệt – Thai – Dưỡng.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 15: an các bộ sao khác\" (https://tuvisaigon.vn/tu-hoc-tu-vi-bai-15-cac-bo-sao-khac.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §17), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getchangsheng12 (L70–114) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": ""
+        },
+        {
+          "ten": "Lâm Quan",
+          "tenHan": "临官",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Trường Sinh",
+          "thuTu": 3,
+          "khoQuyet": "Trước hết phải khởi an sao Trường Sinh, phụ thuộc vào CỤC SỐ mà khởi Trường Sinh\nKim Tứ Cục khởi Trường Sinh tại Tỵ\nMộc Tam Cục khởi Trường sinh tại Hợi\nHỏa Lục Cục khởi Trường sinh tại Dần\nThủy nhị Cục và Thổ Ngũ Cục khởi Trường sinh tại Thân\nSau khi an được Trường Sinh, DƯƠNG NAM – ÂM NỮ theo chiều THUẬN mà ÂM NAM – DƯƠNG NỮ theo chiều NGHỊCH, lần lượt an theo thứ tự:\nTrường Sinh – Mộc Dục – Quan Đới – Lâm Quan – Đế Vượng – Suy – Bệnh – Tử – Mộ – Tuyệt – Thai – Dưỡng.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 15: an các bộ sao khác\" (https://tuvisaigon.vn/tu-hoc-tu-vi-bai-15-cac-bo-sao-khac.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §17), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getchangsheng12 (L70–114) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": ""
+        },
+        {
+          "ten": "Đế Vượng",
+          "tenHan": "帝旺",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Trường Sinh",
+          "thuTu": 4,
+          "khoQuyet": "Trước hết phải khởi an sao Trường Sinh, phụ thuộc vào CỤC SỐ mà khởi Trường Sinh\nKim Tứ Cục khởi Trường Sinh tại Tỵ\nMộc Tam Cục khởi Trường sinh tại Hợi\nHỏa Lục Cục khởi Trường sinh tại Dần\nThủy nhị Cục và Thổ Ngũ Cục khởi Trường sinh tại Thân\nSau khi an được Trường Sinh, DƯƠNG NAM – ÂM NỮ theo chiều THUẬN mà ÂM NAM – DƯƠNG NỮ theo chiều NGHỊCH, lần lượt an theo thứ tự:\nTrường Sinh – Mộc Dục – Quan Đới – Lâm Quan – Đế Vượng – Suy – Bệnh – Tử – Mộ – Tuyệt – Thai – Dưỡng.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 15: an các bộ sao khác\" (https://tuvisaigon.vn/tu-hoc-tu-vi-bai-15-cac-bo-sao-khac.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §17), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getchangsheng12 (L70–114) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": ""
+        },
+        {
+          "ten": "Suy",
+          "tenHan": "衰",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Trường Sinh",
+          "thuTu": 5,
+          "khoQuyet": "Trước hết phải khởi an sao Trường Sinh, phụ thuộc vào CỤC SỐ mà khởi Trường Sinh\nKim Tứ Cục khởi Trường Sinh tại Tỵ\nMộc Tam Cục khởi Trường sinh tại Hợi\nHỏa Lục Cục khởi Trường sinh tại Dần\nThủy nhị Cục và Thổ Ngũ Cục khởi Trường sinh tại Thân\nSau khi an được Trường Sinh, DƯƠNG NAM – ÂM NỮ theo chiều THUẬN mà ÂM NAM – DƯƠNG NỮ theo chiều NGHỊCH, lần lượt an theo thứ tự:\nTrường Sinh – Mộc Dục – Quan Đới – Lâm Quan – Đế Vượng – Suy – Bệnh – Tử – Mộ – Tuyệt – Thai – Dưỡng.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 15: an các bộ sao khác\" (https://tuvisaigon.vn/tu-hoc-tu-vi-bai-15-cac-bo-sao-khac.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §17), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getchangsheng12 (L70–114) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": ""
+        },
+        {
+          "ten": "Bệnh",
+          "tenHan": "病",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Trường Sinh",
+          "thuTu": 6,
+          "khoQuyet": "Trước hết phải khởi an sao Trường Sinh, phụ thuộc vào CỤC SỐ mà khởi Trường Sinh\nKim Tứ Cục khởi Trường Sinh tại Tỵ\nMộc Tam Cục khởi Trường sinh tại Hợi\nHỏa Lục Cục khởi Trường sinh tại Dần\nThủy nhị Cục và Thổ Ngũ Cục khởi Trường sinh tại Thân\nSau khi an được Trường Sinh, DƯƠNG NAM – ÂM NỮ theo chiều THUẬN mà ÂM NAM – DƯƠNG NỮ theo chiều NGHỊCH, lần lượt an theo thứ tự:\nTrường Sinh – Mộc Dục – Quan Đới – Lâm Quan – Đế Vượng – Suy – Bệnh – Tử – Mộ – Tuyệt – Thai – Dưỡng.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 15: an các bộ sao khác\" (https://tuvisaigon.vn/tu-hoc-tu-vi-bai-15-cac-bo-sao-khac.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §17), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getchangsheng12 (L70–114) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": ""
+        },
+        {
+          "ten": "Tử",
+          "tenHan": "死",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Trường Sinh",
+          "thuTu": 7,
+          "khoQuyet": "Trước hết phải khởi an sao Trường Sinh, phụ thuộc vào CỤC SỐ mà khởi Trường Sinh\nKim Tứ Cục khởi Trường Sinh tại Tỵ\nMộc Tam Cục khởi Trường sinh tại Hợi\nHỏa Lục Cục khởi Trường sinh tại Dần\nThủy nhị Cục và Thổ Ngũ Cục khởi Trường sinh tại Thân\nSau khi an được Trường Sinh, DƯƠNG NAM – ÂM NỮ theo chiều THUẬN mà ÂM NAM – DƯƠNG NỮ theo chiều NGHỊCH, lần lượt an theo thứ tự:\nTrường Sinh – Mộc Dục – Quan Đới – Lâm Quan – Đế Vượng – Suy – Bệnh – Tử – Mộ – Tuyệt – Thai – Dưỡng.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 15: an các bộ sao khác\" (https://tuvisaigon.vn/tu-hoc-tu-vi-bai-15-cac-bo-sao-khac.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §17), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getchangsheng12 (L70–114) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": ""
+        },
+        {
+          "ten": "Mộ",
+          "tenHan": "墓",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Trường Sinh",
+          "thuTu": 8,
+          "khoQuyet": "Trước hết phải khởi an sao Trường Sinh, phụ thuộc vào CỤC SỐ mà khởi Trường Sinh\nKim Tứ Cục khởi Trường Sinh tại Tỵ\nMộc Tam Cục khởi Trường sinh tại Hợi\nHỏa Lục Cục khởi Trường sinh tại Dần\nThủy nhị Cục và Thổ Ngũ Cục khởi Trường sinh tại Thân\nSau khi an được Trường Sinh, DƯƠNG NAM – ÂM NỮ theo chiều THUẬN mà ÂM NAM – DƯƠNG NỮ theo chiều NGHỊCH, lần lượt an theo thứ tự:\nTrường Sinh – Mộc Dục – Quan Đới – Lâm Quan – Đế Vượng – Suy – Bệnh – Tử – Mộ – Tuyệt – Thai – Dưỡng.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 15: an các bộ sao khác\" (https://tuvisaigon.vn/tu-hoc-tu-vi-bai-15-cac-bo-sao-khac.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §17), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getchangsheng12 (L70–114) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": ""
+        },
+        {
+          "ten": "Tuyệt",
+          "tenHan": "绝",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Trường Sinh",
+          "thuTu": 9,
+          "khoQuyet": "Trước hết phải khởi an sao Trường Sinh, phụ thuộc vào CỤC SỐ mà khởi Trường Sinh\nKim Tứ Cục khởi Trường Sinh tại Tỵ\nMộc Tam Cục khởi Trường sinh tại Hợi\nHỏa Lục Cục khởi Trường sinh tại Dần\nThủy nhị Cục và Thổ Ngũ Cục khởi Trường sinh tại Thân\nSau khi an được Trường Sinh, DƯƠNG NAM – ÂM NỮ theo chiều THUẬN mà ÂM NAM – DƯƠNG NỮ theo chiều NGHỊCH, lần lượt an theo thứ tự:\nTrường Sinh – Mộc Dục – Quan Đới – Lâm Quan – Đế Vượng – Suy – Bệnh – Tử – Mộ – Tuyệt – Thai – Dưỡng.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 15: an các bộ sao khác\" (https://tuvisaigon.vn/tu-hoc-tu-vi-bai-15-cac-bo-sao-khac.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §17), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getchangsheng12 (L70–114) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": ""
+        },
+        {
+          "ten": "Thai",
+          "tenHan": "胎",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Trường Sinh",
+          "thuTu": 10,
+          "khoQuyet": "Trước hết phải khởi an sao Trường Sinh, phụ thuộc vào CỤC SỐ mà khởi Trường Sinh\nKim Tứ Cục khởi Trường Sinh tại Tỵ\nMộc Tam Cục khởi Trường sinh tại Hợi\nHỏa Lục Cục khởi Trường sinh tại Dần\nThủy nhị Cục và Thổ Ngũ Cục khởi Trường sinh tại Thân\nSau khi an được Trường Sinh, DƯƠNG NAM – ÂM NỮ theo chiều THUẬN mà ÂM NAM – DƯƠNG NỮ theo chiều NGHỊCH, lần lượt an theo thứ tự:\nTrường Sinh – Mộc Dục – Quan Đới – Lâm Quan – Đế Vượng – Suy – Bệnh – Tử – Mộ – Tuyệt – Thai – Dưỡng.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 15: an các bộ sao khác\" (https://tuvisaigon.vn/tu-hoc-tu-vi-bai-15-cac-bo-sao-khac.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §17), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getchangsheng12 (L70–114) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": ""
+        },
+        {
+          "ten": "Dưỡng",
+          "tenHan": "养",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Trường Sinh",
+          "thuTu": 11,
+          "khoQuyet": "Trước hết phải khởi an sao Trường Sinh, phụ thuộc vào CỤC SỐ mà khởi Trường Sinh\nKim Tứ Cục khởi Trường Sinh tại Tỵ\nMộc Tam Cục khởi Trường sinh tại Hợi\nHỏa Lục Cục khởi Trường sinh tại Dần\nThủy nhị Cục và Thổ Ngũ Cục khởi Trường sinh tại Thân\nSau khi an được Trường Sinh, DƯƠNG NAM – ÂM NỮ theo chiều THUẬN mà ÂM NAM – DƯƠNG NỮ theo chiều NGHỊCH, lần lượt an theo thứ tự:\nTrường Sinh – Mộc Dục – Quan Đới – Lâm Quan – Đế Vượng – Suy – Bệnh – Tử – Mộ – Tuyệt – Thai – Dưỡng.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 15: an các bộ sao khác\" (https://tuvisaigon.vn/tu-hoc-tu-vi-bai-15-cac-bo-sao-khac.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §17), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getchangsheng12 (L70–114) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": ""
+        }
+      ]
+    },
+    {
+      "ten": "Bác Sĩ",
+      "anTheo": "theo sao khác",
+      "khoiTu": "Lộc Tồn",
+      "chieuAmDuong": {
+        "duongNamAmNu": "thuận",
+        "amNamDuongNu": "nghịch"
+      },
+      "khoQuyet": "Sau khi an Lộc Tồn DƯƠNG NAM – ÂM NỮ theo chiều THUẬN mà ÂM NAM – DƯƠNG NỮ theo chiều NGHỊCH, lần lượt mỗi cung an 1 sao theo thứ tự:\nLộc Tồn – Lực Sĩ – Thanh Long – Tiểu hao – Tướng quân – Tấu Thư – Phi Liêm – Hỉ Thần – Bệnh Phù – Đại Hao – Phục Binh – Quan Phủ.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 9: Cách an vòng Lộc Tồn – Kình Dương – Đà La – Thiên khôi – Thiên Việt\" (https://tuvisaigon.vn/cach-an-vong-loc-ton-kinh-duong-da-la-thien-khoi-thien-viet.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §48), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getBoShi12 (L125–160) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+      "ghiChu": "",
+      "sao": [
+        {
+          "ten": "Bác Sĩ",
+          "tenHan": "博士",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Bác Sĩ",
+          "thuTu": 0,
+          "khoQuyet": "Sau khi an Lộc Tồn DƯƠNG NAM – ÂM NỮ theo chiều THUẬN mà ÂM NAM – DƯƠNG NỮ theo chiều NGHỊCH, lần lượt mỗi cung an 1 sao theo thứ tự:\nLộc Tồn – Lực Sĩ – Thanh Long – Tiểu hao – Tướng quân – Tấu Thư – Phi Liêm – Hỉ Thần – Bệnh Phù – Đại Hao – Phục Binh – Quan Phủ.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 9: Cách an vòng Lộc Tồn – Kình Dương – Đà La – Thiên khôi – Thiên Việt\" (https://tuvisaigon.vn/cach-an-vong-loc-ton-kinh-duong-da-la-thien-khoi-thien-viet.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §48), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getBoShi12 (L125–160) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": "",
+          "tenIztroVi": "Bác Sỹ"
+        },
+        {
+          "ten": "Lực Sĩ",
+          "tenHan": "力士",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Bác Sĩ",
+          "thuTu": 1,
+          "khoQuyet": "Sau khi an Lộc Tồn DƯƠNG NAM – ÂM NỮ theo chiều THUẬN mà ÂM NAM – DƯƠNG NỮ theo chiều NGHỊCH, lần lượt mỗi cung an 1 sao theo thứ tự:\nLộc Tồn – Lực Sĩ – Thanh Long – Tiểu hao – Tướng quân – Tấu Thư – Phi Liêm – Hỉ Thần – Bệnh Phù – Đại Hao – Phục Binh – Quan Phủ.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 9: Cách an vòng Lộc Tồn – Kình Dương – Đà La – Thiên khôi – Thiên Việt\" (https://tuvisaigon.vn/cach-an-vong-loc-ton-kinh-duong-da-la-thien-khoi-thien-viet.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §48), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getBoShi12 (L125–160) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": "",
+          "tenIztroVi": "Lực Sỹ"
+        },
+        {
+          "ten": "Thanh Long",
+          "tenHan": "青龙",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Bác Sĩ",
+          "thuTu": 2,
+          "khoQuyet": "Sau khi an Lộc Tồn DƯƠNG NAM – ÂM NỮ theo chiều THUẬN mà ÂM NAM – DƯƠNG NỮ theo chiều NGHỊCH, lần lượt mỗi cung an 1 sao theo thứ tự:\nLộc Tồn – Lực Sĩ – Thanh Long – Tiểu hao – Tướng quân – Tấu Thư – Phi Liêm – Hỉ Thần – Bệnh Phù – Đại Hao – Phục Binh – Quan Phủ.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 9: Cách an vòng Lộc Tồn – Kình Dương – Đà La – Thiên khôi – Thiên Việt\" (https://tuvisaigon.vn/cach-an-vong-loc-ton-kinh-duong-da-la-thien-khoi-thien-viet.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §48), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getBoShi12 (L125–160) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": ""
+        },
+        {
+          "ten": "Tiểu Hao",
+          "tenHan": "小耗",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Bác Sĩ",
+          "thuTu": 3,
+          "khoQuyet": "Sau khi an Lộc Tồn DƯƠNG NAM – ÂM NỮ theo chiều THUẬN mà ÂM NAM – DƯƠNG NỮ theo chiều NGHỊCH, lần lượt mỗi cung an 1 sao theo thứ tự:\nLộc Tồn – Lực Sĩ – Thanh Long – Tiểu hao – Tướng quân – Tấu Thư – Phi Liêm – Hỉ Thần – Bệnh Phù – Đại Hao – Phục Binh – Quan Phủ.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 9: Cách an vòng Lộc Tồn – Kình Dương – Đà La – Thiên khôi – Thiên Việt\" (https://tuvisaigon.vn/cach-an-vong-loc-ton-kinh-duong-da-la-thien-khoi-thien-viet.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §48), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getBoShi12 (L125–160) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": ""
+        },
+        {
+          "ten": "Tướng Quân",
+          "tenHan": "将军",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Bác Sĩ",
+          "thuTu": 4,
+          "khoQuyet": "Sau khi an Lộc Tồn DƯƠNG NAM – ÂM NỮ theo chiều THUẬN mà ÂM NAM – DƯƠNG NỮ theo chiều NGHỊCH, lần lượt mỗi cung an 1 sao theo thứ tự:\nLộc Tồn – Lực Sĩ – Thanh Long – Tiểu hao – Tướng quân – Tấu Thư – Phi Liêm – Hỉ Thần – Bệnh Phù – Đại Hao – Phục Binh – Quan Phủ.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 9: Cách an vòng Lộc Tồn – Kình Dương – Đà La – Thiên khôi – Thiên Việt\" (https://tuvisaigon.vn/cach-an-vong-loc-ton-kinh-duong-da-la-thien-khoi-thien-viet.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §48), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getBoShi12 (L125–160) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": ""
+        },
+        {
+          "ten": "Tấu Thư",
+          "tenHan": "奏书",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Bác Sĩ",
+          "thuTu": 5,
+          "khoQuyet": "Sau khi an Lộc Tồn DƯƠNG NAM – ÂM NỮ theo chiều THUẬN mà ÂM NAM – DƯƠNG NỮ theo chiều NGHỊCH, lần lượt mỗi cung an 1 sao theo thứ tự:\nLộc Tồn – Lực Sĩ – Thanh Long – Tiểu hao – Tướng quân – Tấu Thư – Phi Liêm – Hỉ Thần – Bệnh Phù – Đại Hao – Phục Binh – Quan Phủ.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 9: Cách an vòng Lộc Tồn – Kình Dương – Đà La – Thiên khôi – Thiên Việt\" (https://tuvisaigon.vn/cach-an-vong-loc-ton-kinh-duong-da-la-thien-khoi-thien-viet.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §48), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getBoShi12 (L125–160) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": ""
+        },
+        {
+          "ten": "Phi Liêm (vòng Bác Sĩ)",
+          "tenHan": "飞廉",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Bác Sĩ",
+          "thuTu": 6,
+          "khoQuyet": "Sau khi an Lộc Tồn DƯƠNG NAM – ÂM NỮ theo chiều THUẬN mà ÂM NAM – DƯƠNG NỮ theo chiều NGHỊCH, lần lượt mỗi cung an 1 sao theo thứ tự:\nLộc Tồn – Lực Sĩ – Thanh Long – Tiểu hao – Tướng quân – Tấu Thư – Phi Liêm – Hỉ Thần – Bệnh Phù – Đại Hao – Phục Binh – Quan Phủ.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 9: Cách an vòng Lộc Tồn – Kình Dương – Đà La – Thiên khôi – Thiên Việt\" (https://tuvisaigon.vn/cach-an-vong-loc-ton-kinh-duong-da-la-thien-khoi-thien-viet.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §48), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getBoShi12 (L125–160) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": "Trùng tên tiếng Việt \"Phi Liêm\" với sao 蜚廉 (tạp quỹ, an theo chi năm) nên engine gọi kèm tên vòng.",
+          "tenIztroVi": "Phi Liêm"
+        },
+        {
+          "ten": "Hỷ Thần",
+          "tenHan": "喜神",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Bác Sĩ",
+          "thuTu": 7,
+          "khoQuyet": "Sau khi an Lộc Tồn DƯƠNG NAM – ÂM NỮ theo chiều THUẬN mà ÂM NAM – DƯƠNG NỮ theo chiều NGHỊCH, lần lượt mỗi cung an 1 sao theo thứ tự:\nLộc Tồn – Lực Sĩ – Thanh Long – Tiểu hao – Tướng quân – Tấu Thư – Phi Liêm – Hỉ Thần – Bệnh Phù – Đại Hao – Phục Binh – Quan Phủ.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 9: Cách an vòng Lộc Tồn – Kình Dương – Đà La – Thiên khôi – Thiên Việt\" (https://tuvisaigon.vn/cach-an-vong-loc-ton-kinh-duong-da-la-thien-khoi-thien-viet.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §48), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getBoShi12 (L125–160) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": ""
+        },
+        {
+          "ten": "Bệnh Phù",
+          "tenHan": "病符",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Bác Sĩ",
+          "thuTu": 8,
+          "khoQuyet": "Sau khi an Lộc Tồn DƯƠNG NAM – ÂM NỮ theo chiều THUẬN mà ÂM NAM – DƯƠNG NỮ theo chiều NGHỊCH, lần lượt mỗi cung an 1 sao theo thứ tự:\nLộc Tồn – Lực Sĩ – Thanh Long – Tiểu hao – Tướng quân – Tấu Thư – Phi Liêm – Hỉ Thần – Bệnh Phù – Đại Hao – Phục Binh – Quan Phủ.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 9: Cách an vòng Lộc Tồn – Kình Dương – Đà La – Thiên khôi – Thiên Việt\" (https://tuvisaigon.vn/cach-an-vong-loc-ton-kinh-duong-da-la-thien-khoi-thien-viet.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §48), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getBoShi12 (L125–160) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": ""
+        },
+        {
+          "ten": "Đại Hao",
+          "tenHan": "大耗",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Bác Sĩ",
+          "thuTu": 9,
+          "khoQuyet": "Sau khi an Lộc Tồn DƯƠNG NAM – ÂM NỮ theo chiều THUẬN mà ÂM NAM – DƯƠNG NỮ theo chiều NGHỊCH, lần lượt mỗi cung an 1 sao theo thứ tự:\nLộc Tồn – Lực Sĩ – Thanh Long – Tiểu hao – Tướng quân – Tấu Thư – Phi Liêm – Hỉ Thần – Bệnh Phù – Đại Hao – Phục Binh – Quan Phủ.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 9: Cách an vòng Lộc Tồn – Kình Dương – Đà La – Thiên khôi – Thiên Việt\" (https://tuvisaigon.vn/cach-an-vong-loc-ton-kinh-duong-da-la-thien-khoi-thien-viet.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §48), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getBoShi12 (L125–160) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": ""
+        },
+        {
+          "ten": "Phục Binh",
+          "tenHan": "伏兵",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Bác Sĩ",
+          "thuTu": 10,
+          "khoQuyet": "Sau khi an Lộc Tồn DƯƠNG NAM – ÂM NỮ theo chiều THUẬN mà ÂM NAM – DƯƠNG NỮ theo chiều NGHỊCH, lần lượt mỗi cung an 1 sao theo thứ tự:\nLộc Tồn – Lực Sĩ – Thanh Long – Tiểu hao – Tướng quân – Tấu Thư – Phi Liêm – Hỉ Thần – Bệnh Phù – Đại Hao – Phục Binh – Quan Phủ.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 9: Cách an vòng Lộc Tồn – Kình Dương – Đà La – Thiên khôi – Thiên Việt\" (https://tuvisaigon.vn/cach-an-vong-loc-ton-kinh-duong-da-la-thien-khoi-thien-viet.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §48), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getBoShi12 (L125–160) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": ""
+        },
+        {
+          "ten": "Quan Phủ",
+          "tenHan": "官府",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Bác Sĩ",
+          "thuTu": 11,
+          "khoQuyet": "Sau khi an Lộc Tồn DƯƠNG NAM – ÂM NỮ theo chiều THUẬN mà ÂM NAM – DƯƠNG NỮ theo chiều NGHỊCH, lần lượt mỗi cung an 1 sao theo thứ tự:\nLộc Tồn – Lực Sĩ – Thanh Long – Tiểu hao – Tướng quân – Tấu Thư – Phi Liêm – Hỉ Thần – Bệnh Phù – Đại Hao – Phục Binh – Quan Phủ.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 9: Cách an vòng Lộc Tồn – Kình Dương – Đà La – Thiên khôi – Thiên Việt\" (https://tuvisaigon.vn/cach-an-vong-loc-ton-kinh-duong-da-la-thien-khoi-thien-viet.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §48), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getBoShi12 (L125–160) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": ""
+        }
+      ]
+    },
+    {
+      "ten": "Thái Tuế",
+      "anTheo": "chi năm",
+      "khoiTu": "chi năm",
+      "chieu": "thuận",
+      "khoQuyet": "47. An sinh niên Thái Tuế thập nhị thần quyết — Thái Tuế, Thái Dương, Tang Môn khởi, Thái Âm, Quan Phù, Tử Phù hóa, Tuế Phá, Long Đức, Bạch Hổ thần, Phúc Đức, Điếu Khách, Bệnh Phù chỉ. Lấy Địa Chi năm sinh làm chủ, giả như người sinh năm Tý thì chẳng kể nam nữ đều tại Tý an Thái Tuế, sau đó đi thuận mỗi cung an một sao như trên. QNB chú: các sao “Thái Dương” và “Thái Âm” trong vòng Thái Tuế này, chính là các sao Thiếu Dương và Thiếu Âm mà chúng ta vẫn biết.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Vòng Thái Tuế – ý nghĩa thập nhị vận niên Thái tuế\" (https://tuvisaigon.vn/vong-thai-tue-y-nghia-thap-nhi-van-nien-thai-tue.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §47), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nDanh sách tên tiếng Việt \"các sao lưu niên\" (Tướng Tinh, Bàn An, Tuế Dịch, Tức Thần, Chỉ Bối, Nguyệt Sát, Vong Thần...): \"Học Tử Vi Đẩu Số và những điều cần phải biết\" (https://tuvisaigon.vn/hoc-tu-vi-dau-so-va-nhung-dieu-can-phai-biet.html), cùng ngày truy cập",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getYearly12 (L247–251) — ts12shen (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+      "ghiChu": "",
+      "sao": [
+        {
+          "ten": "Thái Tuế",
+          "tenHan": "太岁",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Thái Tuế",
+          "thuTu": 0,
+          "khoQuyet": "47. An sinh niên Thái Tuế thập nhị thần quyết — Thái Tuế, Thái Dương, Tang Môn khởi, Thái Âm, Quan Phù, Tử Phù hóa, Tuế Phá, Long Đức, Bạch Hổ thần, Phúc Đức, Điếu Khách, Bệnh Phù chỉ. Lấy Địa Chi năm sinh làm chủ, giả như người sinh năm Tý thì chẳng kể nam nữ đều tại Tý an Thái Tuế, sau đó đi thuận mỗi cung an một sao như trên. QNB chú: các sao “Thái Dương” và “Thái Âm” trong vòng Thái Tuế này, chính là các sao Thiếu Dương và Thiếu Âm mà chúng ta vẫn biết.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Vòng Thái Tuế – ý nghĩa thập nhị vận niên Thái tuế\" (https://tuvisaigon.vn/vong-thai-tue-y-nghia-thap-nhi-van-nien-thai-tue.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §47), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nDanh sách tên tiếng Việt \"các sao lưu niên\" (Tướng Tinh, Bàn An, Tuế Dịch, Tức Thần, Chỉ Bối, Nguyệt Sát, Vong Thần...): \"Học Tử Vi Đẩu Số và những điều cần phải biết\" (https://tuvisaigon.vn/hoc-tu-vi-dau-so-va-nhung-dieu-can-phai-biet.html), cùng ngày truy cập",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getYearly12 (L206–277) — ts12shen (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": "",
+          "tenIztroVi": "Tuế Kiện"
+        },
+        {
+          "ten": "Thiếu Dương",
+          "tenHan": "太阳",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Thái Tuế",
+          "thuTu": 1,
+          "khoQuyet": "47. An sinh niên Thái Tuế thập nhị thần quyết — Thái Tuế, Thái Dương, Tang Môn khởi, Thái Âm, Quan Phù, Tử Phù hóa, Tuế Phá, Long Đức, Bạch Hổ thần, Phúc Đức, Điếu Khách, Bệnh Phù chỉ. Lấy Địa Chi năm sinh làm chủ, giả như người sinh năm Tý thì chẳng kể nam nữ đều tại Tý an Thái Tuế, sau đó đi thuận mỗi cung an một sao như trên. QNB chú: các sao “Thái Dương” và “Thái Âm” trong vòng Thái Tuế này, chính là các sao Thiếu Dương và Thiếu Âm mà chúng ta vẫn biết.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Vòng Thái Tuế – ý nghĩa thập nhị vận niên Thái tuế\" (https://tuvisaigon.vn/vong-thai-tue-y-nghia-thap-nhi-van-nien-thai-tue.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §47), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nDanh sách tên tiếng Việt \"các sao lưu niên\" (Tướng Tinh, Bàn An, Tuế Dịch, Tức Thần, Chỉ Bối, Nguyệt Sát, Vong Thần...): \"Học Tử Vi Đẩu Số và những điều cần phải biết\" (https://tuvisaigon.vn/hoc-tu-vi-dau-so-va-nhung-dieu-can-phai-biet.html), cùng ngày truy cập",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getYearly12 (L206–277) — ts12shen (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": "Cổ thư §47 gọi là Thái Dương/Thái Âm; QNB chú: \"chính là các sao Thiếu Dương và Thiếu Âm mà chúng ta vẫn biết\".",
+          "tenKhac": [
+            "Thái Dương"
+          ],
+          "tenIztroVi": "Hối Khí"
+        },
+        {
+          "ten": "Tang Môn",
+          "tenHan": "丧门",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Thái Tuế",
+          "thuTu": 2,
+          "khoQuyet": "47. An sinh niên Thái Tuế thập nhị thần quyết — Thái Tuế, Thái Dương, Tang Môn khởi, Thái Âm, Quan Phù, Tử Phù hóa, Tuế Phá, Long Đức, Bạch Hổ thần, Phúc Đức, Điếu Khách, Bệnh Phù chỉ. Lấy Địa Chi năm sinh làm chủ, giả như người sinh năm Tý thì chẳng kể nam nữ đều tại Tý an Thái Tuế, sau đó đi thuận mỗi cung an một sao như trên. QNB chú: các sao “Thái Dương” và “Thái Âm” trong vòng Thái Tuế này, chính là các sao Thiếu Dương và Thiếu Âm mà chúng ta vẫn biết.\n\nKèm nguyên văn cổ thư 《紫微斗數全書》卷二 安丧门白虎吊客官府四飞星诀 (zh.wikisource revid 1963110; bản lưu docs/tham-khao/raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-2.wiki.txt, dòng 139–143): 安丧门白虎吊客官府四飞星诀 ‖ 流年太岁前二位是丧门，后二位是吊客，丧门对照安白虎，吊客对照安官府。 ‖ 岁君前二是丧门，后二宫中吊客存，对照丧门安白虎，吊客对照安官府。",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Vòng Thái Tuế – ý nghĩa thập nhị vận niên Thái tuế\" (https://tuvisaigon.vn/vong-thai-tue-y-nghia-thap-nhi-van-nien-thai-tue.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §47), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nDanh sách tên tiếng Việt \"các sao lưu niên\" (Tướng Tinh, Bàn An, Tuế Dịch, Tức Thần, Chỉ Bối, Nguyệt Sát, Vong Thần...): \"Học Tử Vi Đẩu Số và những điều cần phải biết\" (https://tuvisaigon.vn/hoc-tu-vi-dau-so-va-nhung-dieu-can-phai-biet.html), cùng ngày truy cập\ncổ thư — 《紫微斗數全書》卷二 (https://zh.wikisource.org/wiki/紫微斗數全書/卷二, revid 1963110), truy cập 2026-12-27; bản lưu: docs/tham-khao/raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-2.wiki.txt — dòng 139, 141, 143",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getYearly12 (L206–277) — ts12shen (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": "Đợt 3 (27/12/2026): cổ thư 四飞星诀 cho đúng vị trí 4 sao này trong vòng (丧门 = Thái Tuế +2, 吊客 = Thái Tuế −2, 白虎 = đối cung 丧门 = +8, 官府 = đối cung 吊客 = +4) — đã so máy với thuTu của vòng."
+        },
+        {
+          "ten": "Thiếu Âm",
+          "tenHan": "太阴",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Thái Tuế",
+          "thuTu": 3,
+          "khoQuyet": "47. An sinh niên Thái Tuế thập nhị thần quyết — Thái Tuế, Thái Dương, Tang Môn khởi, Thái Âm, Quan Phù, Tử Phù hóa, Tuế Phá, Long Đức, Bạch Hổ thần, Phúc Đức, Điếu Khách, Bệnh Phù chỉ. Lấy Địa Chi năm sinh làm chủ, giả như người sinh năm Tý thì chẳng kể nam nữ đều tại Tý an Thái Tuế, sau đó đi thuận mỗi cung an một sao như trên. QNB chú: các sao “Thái Dương” và “Thái Âm” trong vòng Thái Tuế này, chính là các sao Thiếu Dương và Thiếu Âm mà chúng ta vẫn biết.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Vòng Thái Tuế – ý nghĩa thập nhị vận niên Thái tuế\" (https://tuvisaigon.vn/vong-thai-tue-y-nghia-thap-nhi-van-nien-thai-tue.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §47), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nDanh sách tên tiếng Việt \"các sao lưu niên\" (Tướng Tinh, Bàn An, Tuế Dịch, Tức Thần, Chỉ Bối, Nguyệt Sát, Vong Thần...): \"Học Tử Vi Đẩu Số và những điều cần phải biết\" (https://tuvisaigon.vn/hoc-tu-vi-dau-so-va-nhung-dieu-can-phai-biet.html), cùng ngày truy cập",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getYearly12 (L206–277) — ts12shen (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": "Cổ thư §47 gọi là Thái Dương/Thái Âm; QNB chú: \"chính là các sao Thiếu Dương và Thiếu Âm mà chúng ta vẫn biết\".",
+          "tenKhac": [
+            "Thái Âm"
+          ],
+          "tenIztroVi": "Quán Tác"
+        },
+        {
+          "ten": "Quan Phù",
+          "tenHan": "官符",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Thái Tuế",
+          "thuTu": 4,
+          "khoQuyet": "47. An sinh niên Thái Tuế thập nhị thần quyết — Thái Tuế, Thái Dương, Tang Môn khởi, Thái Âm, Quan Phù, Tử Phù hóa, Tuế Phá, Long Đức, Bạch Hổ thần, Phúc Đức, Điếu Khách, Bệnh Phù chỉ. Lấy Địa Chi năm sinh làm chủ, giả như người sinh năm Tý thì chẳng kể nam nữ đều tại Tý an Thái Tuế, sau đó đi thuận mỗi cung an một sao như trên. QNB chú: các sao “Thái Dương” và “Thái Âm” trong vòng Thái Tuế này, chính là các sao Thiếu Dương và Thiếu Âm mà chúng ta vẫn biết.\n\nKèm nguyên văn cổ thư 《紫微斗數全書》卷二 安丧门白虎吊客官府四飞星诀 (zh.wikisource revid 1963110; bản lưu docs/tham-khao/raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-2.wiki.txt, dòng 139–143): 安丧门白虎吊客官府四飞星诀 ‖ 流年太岁前二位是丧门，后二位是吊客，丧门对照安白虎，吊客对照安官府。 ‖ 岁君前二是丧门，后二宫中吊客存，对照丧门安白虎，吊客对照安官府。",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Vòng Thái Tuế – ý nghĩa thập nhị vận niên Thái tuế\" (https://tuvisaigon.vn/vong-thai-tue-y-nghia-thap-nhi-van-nien-thai-tue.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §47), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nDanh sách tên tiếng Việt \"các sao lưu niên\" (Tướng Tinh, Bàn An, Tuế Dịch, Tức Thần, Chỉ Bối, Nguyệt Sát, Vong Thần...): \"Học Tử Vi Đẩu Số và những điều cần phải biết\" (https://tuvisaigon.vn/hoc-tu-vi-dau-so-va-nhung-dieu-can-phai-biet.html), cùng ngày truy cập\ncổ thư — 《紫微斗數全書》卷二 (https://zh.wikisource.org/wiki/紫微斗數全書/卷二, revid 1963110), truy cập 2026-12-27; bản lưu: docs/tham-khao/raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-2.wiki.txt — dòng 139, 141, 143",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getYearly12 (L206–277) — ts12shen (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": "Đợt 3 (27/12/2026): cổ thư 四飞星诀 cho đúng vị trí 4 sao này trong vòng (丧门 = Thái Tuế +2, 吊客 = Thái Tuế −2, 白虎 = đối cung 丧门 = +8, 官府 = đối cung 吊客 = +4) — đã so máy với thuTu của vòng."
+        },
+        {
+          "ten": "Tử Phù",
+          "tenHan": "死符",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Thái Tuế",
+          "thuTu": 5,
+          "khoQuyet": "47. An sinh niên Thái Tuế thập nhị thần quyết — Thái Tuế, Thái Dương, Tang Môn khởi, Thái Âm, Quan Phù, Tử Phù hóa, Tuế Phá, Long Đức, Bạch Hổ thần, Phúc Đức, Điếu Khách, Bệnh Phù chỉ. Lấy Địa Chi năm sinh làm chủ, giả như người sinh năm Tý thì chẳng kể nam nữ đều tại Tý an Thái Tuế, sau đó đi thuận mỗi cung an một sao như trên. QNB chú: các sao “Thái Dương” và “Thái Âm” trong vòng Thái Tuế này, chính là các sao Thiếu Dương và Thiếu Âm mà chúng ta vẫn biết.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Vòng Thái Tuế – ý nghĩa thập nhị vận niên Thái tuế\" (https://tuvisaigon.vn/vong-thai-tue-y-nghia-thap-nhi-van-nien-thai-tue.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §47), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nDanh sách tên tiếng Việt \"các sao lưu niên\" (Tướng Tinh, Bàn An, Tuế Dịch, Tức Thần, Chỉ Bối, Nguyệt Sát, Vong Thần...): \"Học Tử Vi Đẩu Số và những điều cần phải biết\" (https://tuvisaigon.vn/hoc-tu-vi-dau-so-va-nhung-dieu-can-phai-biet.html), cùng ngày truy cập",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getYearly12 (L206–277) — ts12shen (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": "",
+          "tenIztroVi": "Tiểu Hao"
+        },
+        {
+          "ten": "Tuế Phá",
+          "tenHan": "岁破",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Thái Tuế",
+          "thuTu": 6,
+          "khoQuyet": "47. An sinh niên Thái Tuế thập nhị thần quyết — Thái Tuế, Thái Dương, Tang Môn khởi, Thái Âm, Quan Phù, Tử Phù hóa, Tuế Phá, Long Đức, Bạch Hổ thần, Phúc Đức, Điếu Khách, Bệnh Phù chỉ. Lấy Địa Chi năm sinh làm chủ, giả như người sinh năm Tý thì chẳng kể nam nữ đều tại Tý an Thái Tuế, sau đó đi thuận mỗi cung an một sao như trên. QNB chú: các sao “Thái Dương” và “Thái Âm” trong vòng Thái Tuế này, chính là các sao Thiếu Dương và Thiếu Âm mà chúng ta vẫn biết.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Vòng Thái Tuế – ý nghĩa thập nhị vận niên Thái tuế\" (https://tuvisaigon.vn/vong-thai-tue-y-nghia-thap-nhi-van-nien-thai-tue.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §47), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nDanh sách tên tiếng Việt \"các sao lưu niên\" (Tướng Tinh, Bàn An, Tuế Dịch, Tức Thần, Chỉ Bối, Nguyệt Sát, Vong Thần...): \"Học Tử Vi Đẩu Số và những điều cần phải biết\" (https://tuvisaigon.vn/hoc-tu-vi-dau-so-va-nhung-dieu-can-phai-biet.html), cùng ngày truy cập",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getYearly12 (L206–277) — ts12shen (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": "",
+          "tenIztroVi": "Đại Hao"
+        },
+        {
+          "ten": "Long Đức",
+          "tenHan": "龙德",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Thái Tuế",
+          "thuTu": 7,
+          "khoQuyet": "47. An sinh niên Thái Tuế thập nhị thần quyết — Thái Tuế, Thái Dương, Tang Môn khởi, Thái Âm, Quan Phù, Tử Phù hóa, Tuế Phá, Long Đức, Bạch Hổ thần, Phúc Đức, Điếu Khách, Bệnh Phù chỉ. Lấy Địa Chi năm sinh làm chủ, giả như người sinh năm Tý thì chẳng kể nam nữ đều tại Tý an Thái Tuế, sau đó đi thuận mỗi cung an một sao như trên. QNB chú: các sao “Thái Dương” và “Thái Âm” trong vòng Thái Tuế này, chính là các sao Thiếu Dương và Thiếu Âm mà chúng ta vẫn biết.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Vòng Thái Tuế – ý nghĩa thập nhị vận niên Thái tuế\" (https://tuvisaigon.vn/vong-thai-tue-y-nghia-thap-nhi-van-nien-thai-tue.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §47), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nDanh sách tên tiếng Việt \"các sao lưu niên\" (Tướng Tinh, Bàn An, Tuế Dịch, Tức Thần, Chỉ Bối, Nguyệt Sát, Vong Thần...): \"Học Tử Vi Đẩu Số và những điều cần phải biết\" (https://tuvisaigon.vn/hoc-tu-vi-dau-so-va-nhung-dieu-can-phai-biet.html), cùng ngày truy cập",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getYearly12 (L206–277) — ts12shen (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": ""
+        },
+        {
+          "ten": "Bạch Hổ",
+          "tenHan": "白虎",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Thái Tuế",
+          "thuTu": 8,
+          "khoQuyet": "47. An sinh niên Thái Tuế thập nhị thần quyết — Thái Tuế, Thái Dương, Tang Môn khởi, Thái Âm, Quan Phù, Tử Phù hóa, Tuế Phá, Long Đức, Bạch Hổ thần, Phúc Đức, Điếu Khách, Bệnh Phù chỉ. Lấy Địa Chi năm sinh làm chủ, giả như người sinh năm Tý thì chẳng kể nam nữ đều tại Tý an Thái Tuế, sau đó đi thuận mỗi cung an một sao như trên. QNB chú: các sao “Thái Dương” và “Thái Âm” trong vòng Thái Tuế này, chính là các sao Thiếu Dương và Thiếu Âm mà chúng ta vẫn biết.\n\nKèm nguyên văn cổ thư 《紫微斗數全書》卷二 安丧门白虎吊客官府四飞星诀 (zh.wikisource revid 1963110; bản lưu docs/tham-khao/raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-2.wiki.txt, dòng 139–143): 安丧门白虎吊客官府四飞星诀 ‖ 流年太岁前二位是丧门，后二位是吊客，丧门对照安白虎，吊客对照安官府。 ‖ 岁君前二是丧门，后二宫中吊客存，对照丧门安白虎，吊客对照安官府。",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Vòng Thái Tuế – ý nghĩa thập nhị vận niên Thái tuế\" (https://tuvisaigon.vn/vong-thai-tue-y-nghia-thap-nhi-van-nien-thai-tue.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §47), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nDanh sách tên tiếng Việt \"các sao lưu niên\" (Tướng Tinh, Bàn An, Tuế Dịch, Tức Thần, Chỉ Bối, Nguyệt Sát, Vong Thần...): \"Học Tử Vi Đẩu Số và những điều cần phải biết\" (https://tuvisaigon.vn/hoc-tu-vi-dau-so-va-nhung-dieu-can-phai-biet.html), cùng ngày truy cập\ncổ thư — 《紫微斗數全書》卷二 (https://zh.wikisource.org/wiki/紫微斗數全書/卷二, revid 1963110), truy cập 2026-12-27; bản lưu: docs/tham-khao/raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-2.wiki.txt — dòng 139, 141, 143",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getYearly12 (L206–277) — ts12shen (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": "Đợt 3 (27/12/2026): cổ thư 四飞星诀 cho đúng vị trí 4 sao này trong vòng (丧门 = Thái Tuế +2, 吊客 = Thái Tuế −2, 白虎 = đối cung 丧门 = +8, 官府 = đối cung 吊客 = +4) — đã so máy với thuTu của vòng."
+        },
+        {
+          "ten": "Phúc Đức",
+          "tenHan": "天德",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Thái Tuế",
+          "thuTu": 9,
+          "khoQuyet": "47. An sinh niên Thái Tuế thập nhị thần quyết — Thái Tuế, Thái Dương, Tang Môn khởi, Thái Âm, Quan Phù, Tử Phù hóa, Tuế Phá, Long Đức, Bạch Hổ thần, Phúc Đức, Điếu Khách, Bệnh Phù chỉ. Lấy Địa Chi năm sinh làm chủ, giả như người sinh năm Tý thì chẳng kể nam nữ đều tại Tý an Thái Tuế, sau đó đi thuận mỗi cung an một sao như trên. QNB chú: các sao “Thái Dương” và “Thái Âm” trong vòng Thái Tuế này, chính là các sao Thiếu Dương và Thiếu Âm mà chúng ta vẫn biết.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Vòng Thái Tuế – ý nghĩa thập nhị vận niên Thái tuế\" (https://tuvisaigon.vn/vong-thai-tue-y-nghia-thap-nhi-van-nien-thai-tue.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §47), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nDanh sách tên tiếng Việt \"các sao lưu niên\" (Tướng Tinh, Bàn An, Tuế Dịch, Tức Thần, Chỉ Bối, Nguyệt Sát, Vong Thần...): \"Học Tử Vi Đẩu Số và những điều cần phải biết\" (https://tuvisaigon.vn/hoc-tu-vi-dau-so-va-nhung-dieu-can-phai-biet.html), cùng ngày truy cập",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getYearly12 (L206–277) — ts12shen (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": "Cổ thư §47 gọi là Thiên Đức; bài thơ \"Vòng Thái Tuế\" gọi là Phước đức.",
+          "tenKhac": [
+            "Thiên Đức"
+          ],
+          "tenIztroVi": "Thiên Đức"
+        },
+        {
+          "ten": "Điếu Khách",
+          "tenHan": "吊客",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Thái Tuế",
+          "thuTu": 10,
+          "khoQuyet": "47. An sinh niên Thái Tuế thập nhị thần quyết — Thái Tuế, Thái Dương, Tang Môn khởi, Thái Âm, Quan Phù, Tử Phù hóa, Tuế Phá, Long Đức, Bạch Hổ thần, Phúc Đức, Điếu Khách, Bệnh Phù chỉ. Lấy Địa Chi năm sinh làm chủ, giả như người sinh năm Tý thì chẳng kể nam nữ đều tại Tý an Thái Tuế, sau đó đi thuận mỗi cung an một sao như trên. QNB chú: các sao “Thái Dương” và “Thái Âm” trong vòng Thái Tuế này, chính là các sao Thiếu Dương và Thiếu Âm mà chúng ta vẫn biết.\n\nKèm nguyên văn cổ thư 《紫微斗數全書》卷二 安丧门白虎吊客官府四飞星诀 (zh.wikisource revid 1963110; bản lưu docs/tham-khao/raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-2.wiki.txt, dòng 139–143): 安丧门白虎吊客官府四飞星诀 ‖ 流年太岁前二位是丧门，后二位是吊客，丧门对照安白虎，吊客对照安官府。 ‖ 岁君前二是丧门，后二宫中吊客存，对照丧门安白虎，吊客对照安官府。",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Vòng Thái Tuế – ý nghĩa thập nhị vận niên Thái tuế\" (https://tuvisaigon.vn/vong-thai-tue-y-nghia-thap-nhi-van-nien-thai-tue.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §47), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nDanh sách tên tiếng Việt \"các sao lưu niên\" (Tướng Tinh, Bàn An, Tuế Dịch, Tức Thần, Chỉ Bối, Nguyệt Sát, Vong Thần...): \"Học Tử Vi Đẩu Số và những điều cần phải biết\" (https://tuvisaigon.vn/hoc-tu-vi-dau-so-va-nhung-dieu-can-phai-biet.html), cùng ngày truy cập\ncổ thư — 《紫微斗數全書》卷二 (https://zh.wikisource.org/wiki/紫微斗數全書/卷二, revid 1963110), truy cập 2026-12-27; bản lưu: docs/tham-khao/raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-2.wiki.txt — dòng 139, 141, 143",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getYearly12 (L206–277) — ts12shen (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": "Đợt 3 (27/12/2026): cổ thư 四飞星诀 cho đúng vị trí 4 sao này trong vòng (丧门 = Thái Tuế +2, 吊客 = Thái Tuế −2, 白虎 = đối cung 丧门 = +8, 官府 = đối cung 吊客 = +4) — đã so máy với thuTu của vòng."
+        },
+        {
+          "ten": "Trực Phù",
+          "tenHan": "病符",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Thái Tuế",
+          "thuTu": 11,
+          "khoQuyet": "47. An sinh niên Thái Tuế thập nhị thần quyết — Thái Tuế, Thái Dương, Tang Môn khởi, Thái Âm, Quan Phù, Tử Phù hóa, Tuế Phá, Long Đức, Bạch Hổ thần, Phúc Đức, Điếu Khách, Bệnh Phù chỉ. Lấy Địa Chi năm sinh làm chủ, giả như người sinh năm Tý thì chẳng kể nam nữ đều tại Tý an Thái Tuế, sau đó đi thuận mỗi cung an một sao như trên. QNB chú: các sao “Thái Dương” và “Thái Âm” trong vòng Thái Tuế này, chính là các sao Thiếu Dương và Thiếu Âm mà chúng ta vẫn biết.",
+          "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Vòng Thái Tuế – ý nghĩa thập nhị vận niên Thái tuế\" (https://tuvisaigon.vn/vong-thai-tue-y-nghia-thap-nhi-van-nien-thai-tue.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §47), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nDanh sách tên tiếng Việt \"các sao lưu niên\" (Tướng Tinh, Bàn An, Tuế Dịch, Tức Thần, Chỉ Bối, Nguyệt Sát, Vong Thần...): \"Học Tử Vi Đẩu Số và những điều cần phải biết\" (https://tuvisaigon.vn/hoc-tu-vi-dau-so-va-nhung-dieu-can-phai-biet.html), cùng ngày truy cập",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getYearly12 (L206–277) — ts12shen (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": "Cổ thư §47 và bài thơ \"Vòng Thái Tuế\" gọi là Bệnh Phù; engine dùng tên Trực Phù (theo brief) để không trùng tên với sao Bệnh Phù của vòng Bác Sĩ.",
+          "tenKhac": [
+            "Bệnh Phù"
+          ],
+          "tenIztroVi": "Bệnh Phù"
+        }
+      ]
+    },
+    {
+      "ten": "Tướng Tinh",
+      "anTheo": "chi năm",
+      "maNhomChi": {
+        "Dần Ngọ Tuất": "Ngọ",
+        "Thân Tý Thìn": "Tý",
+        "Tỵ Dậu Sửu": "Dậu",
+        "Hợi Mão Mùi": "Mão"
+      },
+      "chieu": "thuận",
+      "khoQuyet": "ncc.com.tw 安星訣: 安流年將前諸星 (按流年地支起將星) 寅午戍年將星午, 申子辰年子將星, 巳酉丑將酉上駐, 亥卯未將卯上停 攀鞍歲驛並息神, 華蓋劫煞災煞輕, 天煞指背咸池續, 月煞亡神次第行 ‖ 108s.tw: ★「生年」安將前十二星，先依據生年地支起將星，對照表如下： 生年地支為寅、午、戌，將星定位在午位。 生年地支為申、子、辰，將星定位在子位。 生年地支為巳、酉、丑，將星定位在酉位。 生年地支為亥、卯、未，將星定位在卯位。 不分男女陰陽，一律順行，將星>攀鞍>歲驛>息神>華蓋>劫煞>災煞>天煞>指背>咸池>月煞>亡神。 ‖ hocvienlyso Chương 4 (42): (42) An Tướng Tiền Chư Tinh Khẩu quyết an Tướng Tiền Chư Tinh theo chi của năm lưu niên. Nguyên Văn: Tướng Tinh tam hợp khởi vượng địa; Phan An Tuế Dịch Tức Thần phương. Hoa Cái Kiếp Tai tam sát; Chỉ Bối Hàm Trì Nguyệt Sát Vong. Dịch Nghĩa: Tướng Tinh khởi ở cung vượng tam hợp; Rồi đến Phan An, Tuế Dịch, Tức Thần. Hoa Cái, Kiếp Sát, Tai Sát, Thiên Sát; Chỉ Bối, Hàm Trì, Nguyệt Sát, Vong Thần.",
+      "nguonGiaoTrinh": "trang web — \"ncc.com.tw — 安星訣: 安流年將前諸星 (按流年地支起將星)\" (https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"星林學苑 108s.tw — 紫微斗數手工排盤，第十五步驟：安將前十二星\" (https://www.108s.tw/article/info/101), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hokming.com — 紫微斗數總訣註解 (chỉ danh sách thứ tự 將前諸星)\" (https://www.hokming.com/zi-wei-1.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hocvienlyso.org — Chương 4 (42) An Tướng Tiền Chư Tinh (quyết + dịch nghĩa)\" (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getJiangqian12StartIndex (L172–187), getYearly12 (L253–274) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+      "ghiChu": "Đợt 2 (27/12/2026): có nguồn văn bản. KHÔNG có khẩu quyết 將前 trong cổ thư Wikisource (全書 và 全集). Khẩu quyết ncc.com.tw + 108s.tw + diễn nghĩa Chương 4 (42) khớp iztro 144/144 ô, thứ tự 12 sao 12/12. Bảng §57 của Toàn Tập là danh sách thần sát khác hệ tên/vị trí (Thiên Sát↔Tai Sát, Địa Sát↔Thiên Sát, Nguyệt Sát↔Hàm Trì, Vong Thần↔Nguyệt Sát, Phan An↔Tướng Tinh) — không dùng để an vòng này.",
+      "sao": [
+        {
+          "ten": "Tướng Tinh",
+          "tenHan": "将星",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Tướng Tinh",
+          "thuTu": 0,
+          "khoQuyet": "ncc.com.tw 安星訣: 安流年將前諸星 (按流年地支起將星) 寅午戍年將星午, 申子辰年子將星, 巳酉丑將酉上駐, 亥卯未將卯上停 攀鞍歲驛並息神, 華蓋劫煞災煞輕, 天煞指背咸池續, 月煞亡神次第行 ‖ 108s.tw: ★「生年」安將前十二星，先依據生年地支起將星，對照表如下： 生年地支為寅、午、戌，將星定位在午位。 生年地支為申、子、辰，將星定位在子位。 生年地支為巳、酉、丑，將星定位在酉位。 生年地支為亥、卯、未，將星定位在卯位。 不分男女陰陽，一律順行，將星>攀鞍>歲驛>息神>華蓋>劫煞>災煞>天煞>指背>咸池>月煞>亡神。 ‖ hocvienlyso Chương 4 (42): (42) An Tướng Tiền Chư Tinh Khẩu quyết an Tướng Tiền Chư Tinh theo chi của năm lưu niên. Nguyên Văn: Tướng Tinh tam hợp khởi vượng địa; Phan An Tuế Dịch Tức Thần phương. Hoa Cái Kiếp Tai tam sát; Chỉ Bối Hàm Trì Nguyệt Sát Vong. Dịch Nghĩa: Tướng Tinh khởi ở cung vượng tam hợp; Rồi đến Phan An, Tuế Dịch, Tức Thần. Hoa Cái, Kiếp Sát, Tai Sát, Thiên Sát; Chỉ Bối, Hàm Trì, Nguyệt Sát, Vong Thần.",
+          "nguonGiaoTrinh": "trang web — \"ncc.com.tw — 安星訣: 安流年將前諸星 (按流年地支起將星)\" (https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"星林學苑 108s.tw — 紫微斗數手工排盤，第十五步驟：安將前十二星\" (https://www.108s.tw/article/info/101), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hokming.com — 紫微斗數總訣註解 (chỉ danh sách thứ tự 將前諸星)\" (https://www.hokming.com/zi-wei-1.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hocvienlyso.org — Chương 4 (42) An Tướng Tiền Chư Tinh (quyết + dịch nghĩa)\" (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getYearly12 (L253–274) — jq12shen (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": "Đợt 2 (27/12/2026): có nguồn văn bản. KHÔNG có khẩu quyết 將前 trong cổ thư Wikisource (全書 và 全集). Khẩu quyết ncc.com.tw + 108s.tw + diễn nghĩa Chương 4 (42) khớp iztro 144/144 ô, thứ tự 12 sao 12/12. Bảng §57 của Toàn Tập là danh sách thần sát khác hệ tên/vị trí (Thiên Sát↔Tai Sát, Địa Sát↔Thiên Sát, Nguyệt Sát↔Hàm Trì, Vong Thần↔Nguyệt Sát, Phan An↔Tướng Tinh) — không dùng để an vòng này. Tên trùng với sao bản mệnh (Hoa Cái, Hàm Trì, Kiếp Sát) nên engine gọi kèm tên vòng."
+        },
+        {
+          "ten": "Bàn An",
+          "tenHan": "攀鞍",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Tướng Tinh",
+          "thuTu": 1,
+          "khoQuyet": "ncc.com.tw 安星訣: 安流年將前諸星 (按流年地支起將星) 寅午戍年將星午, 申子辰年子將星, 巳酉丑將酉上駐, 亥卯未將卯上停 攀鞍歲驛並息神, 華蓋劫煞災煞輕, 天煞指背咸池續, 月煞亡神次第行 ‖ 108s.tw: ★「生年」安將前十二星，先依據生年地支起將星，對照表如下： 生年地支為寅、午、戌，將星定位在午位。 生年地支為申、子、辰，將星定位在子位。 生年地支為巳、酉、丑，將星定位在酉位。 生年地支為亥、卯、未，將星定位在卯位。 不分男女陰陽，一律順行，將星>攀鞍>歲驛>息神>華蓋>劫煞>災煞>天煞>指背>咸池>月煞>亡神。 ‖ hocvienlyso Chương 4 (42): (42) An Tướng Tiền Chư Tinh Khẩu quyết an Tướng Tiền Chư Tinh theo chi của năm lưu niên. Nguyên Văn: Tướng Tinh tam hợp khởi vượng địa; Phan An Tuế Dịch Tức Thần phương. Hoa Cái Kiếp Tai tam sát; Chỉ Bối Hàm Trì Nguyệt Sát Vong. Dịch Nghĩa: Tướng Tinh khởi ở cung vượng tam hợp; Rồi đến Phan An, Tuế Dịch, Tức Thần. Hoa Cái, Kiếp Sát, Tai Sát, Thiên Sát; Chỉ Bối, Hàm Trì, Nguyệt Sát, Vong Thần.",
+          "nguonGiaoTrinh": "trang web — \"ncc.com.tw — 安星訣: 安流年將前諸星 (按流年地支起將星)\" (https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"星林學苑 108s.tw — 紫微斗數手工排盤，第十五步驟：安將前十二星\" (https://www.108s.tw/article/info/101), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hokming.com — 紫微斗數總訣註解 (chỉ danh sách thứ tự 將前諸星)\" (https://www.hokming.com/zi-wei-1.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hocvienlyso.org — Chương 4 (42) An Tướng Tiền Chư Tinh (quyết + dịch nghĩa)\" (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getYearly12 (L253–274) — jq12shen (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": "Đợt 2 (27/12/2026): có nguồn văn bản. KHÔNG có khẩu quyết 將前 trong cổ thư Wikisource (全書 và 全集). Khẩu quyết ncc.com.tw + 108s.tw + diễn nghĩa Chương 4 (42) khớp iztro 144/144 ô, thứ tự 12 sao 12/12. Bảng §57 của Toàn Tập là danh sách thần sát khác hệ tên/vị trí (Thiên Sát↔Tai Sát, Địa Sát↔Thiên Sát, Nguyệt Sát↔Hàm Trì, Vong Thần↔Nguyệt Sát, Phan An↔Tướng Tinh) — không dùng để an vòng này. Tên trùng với sao bản mệnh (Hoa Cái, Hàm Trì, Kiếp Sát) nên engine gọi kèm tên vòng.",
+          "tenIztroVi": "Phan Án"
+        },
+        {
+          "ten": "Tuế Dịch",
+          "tenHan": "岁驿",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Tướng Tinh",
+          "thuTu": 2,
+          "khoQuyet": "ncc.com.tw 安星訣: 安流年將前諸星 (按流年地支起將星) 寅午戍年將星午, 申子辰年子將星, 巳酉丑將酉上駐, 亥卯未將卯上停 攀鞍歲驛並息神, 華蓋劫煞災煞輕, 天煞指背咸池續, 月煞亡神次第行 ‖ 108s.tw: ★「生年」安將前十二星，先依據生年地支起將星，對照表如下： 生年地支為寅、午、戌，將星定位在午位。 生年地支為申、子、辰，將星定位在子位。 生年地支為巳、酉、丑，將星定位在酉位。 生年地支為亥、卯、未，將星定位在卯位。 不分男女陰陽，一律順行，將星>攀鞍>歲驛>息神>華蓋>劫煞>災煞>天煞>指背>咸池>月煞>亡神。 ‖ hocvienlyso Chương 4 (42): (42) An Tướng Tiền Chư Tinh Khẩu quyết an Tướng Tiền Chư Tinh theo chi của năm lưu niên. Nguyên Văn: Tướng Tinh tam hợp khởi vượng địa; Phan An Tuế Dịch Tức Thần phương. Hoa Cái Kiếp Tai tam sát; Chỉ Bối Hàm Trì Nguyệt Sát Vong. Dịch Nghĩa: Tướng Tinh khởi ở cung vượng tam hợp; Rồi đến Phan An, Tuế Dịch, Tức Thần. Hoa Cái, Kiếp Sát, Tai Sát, Thiên Sát; Chỉ Bối, Hàm Trì, Nguyệt Sát, Vong Thần.",
+          "nguonGiaoTrinh": "trang web — \"ncc.com.tw — 安星訣: 安流年將前諸星 (按流年地支起將星)\" (https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"星林學苑 108s.tw — 紫微斗數手工排盤，第十五步驟：安將前十二星\" (https://www.108s.tw/article/info/101), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hokming.com — 紫微斗數總訣註解 (chỉ danh sách thứ tự 將前諸星)\" (https://www.hokming.com/zi-wei-1.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hocvienlyso.org — Chương 4 (42) An Tướng Tiền Chư Tinh (quyết + dịch nghĩa)\" (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getYearly12 (L253–274) — jq12shen (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": "Đợt 2 (27/12/2026): có nguồn văn bản. KHÔNG có khẩu quyết 將前 trong cổ thư Wikisource (全書 và 全集). Khẩu quyết ncc.com.tw + 108s.tw + diễn nghĩa Chương 4 (42) khớp iztro 144/144 ô, thứ tự 12 sao 12/12. Bảng §57 của Toàn Tập là danh sách thần sát khác hệ tên/vị trí (Thiên Sát↔Tai Sát, Địa Sát↔Thiên Sát, Nguyệt Sát↔Hàm Trì, Vong Thần↔Nguyệt Sát, Phan An↔Tướng Tinh) — không dùng để an vòng này. Tên trùng với sao bản mệnh (Hoa Cái, Hàm Trì, Kiếp Sát) nên engine gọi kèm tên vòng."
+        },
+        {
+          "ten": "Tức Thần",
+          "tenHan": "息神",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Tướng Tinh",
+          "thuTu": 3,
+          "khoQuyet": "ncc.com.tw 安星訣: 安流年將前諸星 (按流年地支起將星) 寅午戍年將星午, 申子辰年子將星, 巳酉丑將酉上駐, 亥卯未將卯上停 攀鞍歲驛並息神, 華蓋劫煞災煞輕, 天煞指背咸池續, 月煞亡神次第行 ‖ 108s.tw: ★「生年」安將前十二星，先依據生年地支起將星，對照表如下： 生年地支為寅、午、戌，將星定位在午位。 生年地支為申、子、辰，將星定位在子位。 生年地支為巳、酉、丑，將星定位在酉位。 生年地支為亥、卯、未，將星定位在卯位。 不分男女陰陽，一律順行，將星>攀鞍>歲驛>息神>華蓋>劫煞>災煞>天煞>指背>咸池>月煞>亡神。 ‖ hocvienlyso Chương 4 (42): (42) An Tướng Tiền Chư Tinh Khẩu quyết an Tướng Tiền Chư Tinh theo chi của năm lưu niên. Nguyên Văn: Tướng Tinh tam hợp khởi vượng địa; Phan An Tuế Dịch Tức Thần phương. Hoa Cái Kiếp Tai tam sát; Chỉ Bối Hàm Trì Nguyệt Sát Vong. Dịch Nghĩa: Tướng Tinh khởi ở cung vượng tam hợp; Rồi đến Phan An, Tuế Dịch, Tức Thần. Hoa Cái, Kiếp Sát, Tai Sát, Thiên Sát; Chỉ Bối, Hàm Trì, Nguyệt Sát, Vong Thần.",
+          "nguonGiaoTrinh": "trang web — \"ncc.com.tw — 安星訣: 安流年將前諸星 (按流年地支起將星)\" (https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"星林學苑 108s.tw — 紫微斗數手工排盤，第十五步驟：安將前十二星\" (https://www.108s.tw/article/info/101), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hokming.com — 紫微斗數總訣註解 (chỉ danh sách thứ tự 將前諸星)\" (https://www.hokming.com/zi-wei-1.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hocvienlyso.org — Chương 4 (42) An Tướng Tiền Chư Tinh (quyết + dịch nghĩa)\" (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getYearly12 (L253–274) — jq12shen (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": "Đợt 2 (27/12/2026): có nguồn văn bản. KHÔNG có khẩu quyết 將前 trong cổ thư Wikisource (全書 và 全集). Khẩu quyết ncc.com.tw + 108s.tw + diễn nghĩa Chương 4 (42) khớp iztro 144/144 ô, thứ tự 12 sao 12/12. Bảng §57 của Toàn Tập là danh sách thần sát khác hệ tên/vị trí (Thiên Sát↔Tai Sát, Địa Sát↔Thiên Sát, Nguyệt Sát↔Hàm Trì, Vong Thần↔Nguyệt Sát, Phan An↔Tướng Tinh) — không dùng để an vòng này. Tên trùng với sao bản mệnh (Hoa Cái, Hàm Trì, Kiếp Sát) nên engine gọi kèm tên vòng."
+        },
+        {
+          "ten": "Hoa Cái (vòng Tướng Tinh)",
+          "tenHan": "华盖",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Tướng Tinh",
+          "thuTu": 4,
+          "khoQuyet": "ncc.com.tw 安星訣: 安流年將前諸星 (按流年地支起將星) 寅午戍年將星午, 申子辰年子將星, 巳酉丑將酉上駐, 亥卯未將卯上停 攀鞍歲驛並息神, 華蓋劫煞災煞輕, 天煞指背咸池續, 月煞亡神次第行 ‖ 108s.tw: ★「生年」安將前十二星，先依據生年地支起將星，對照表如下： 生年地支為寅、午、戌，將星定位在午位。 生年地支為申、子、辰，將星定位在子位。 生年地支為巳、酉、丑，將星定位在酉位。 生年地支為亥、卯、未，將星定位在卯位。 不分男女陰陽，一律順行，將星>攀鞍>歲驛>息神>華蓋>劫煞>災煞>天煞>指背>咸池>月煞>亡神。 ‖ hocvienlyso Chương 4 (42): (42) An Tướng Tiền Chư Tinh Khẩu quyết an Tướng Tiền Chư Tinh theo chi của năm lưu niên. Nguyên Văn: Tướng Tinh tam hợp khởi vượng địa; Phan An Tuế Dịch Tức Thần phương. Hoa Cái Kiếp Tai tam sát; Chỉ Bối Hàm Trì Nguyệt Sát Vong. Dịch Nghĩa: Tướng Tinh khởi ở cung vượng tam hợp; Rồi đến Phan An, Tuế Dịch, Tức Thần. Hoa Cái, Kiếp Sát, Tai Sát, Thiên Sát; Chỉ Bối, Hàm Trì, Nguyệt Sát, Vong Thần.",
+          "nguonGiaoTrinh": "trang web — \"ncc.com.tw — 安星訣: 安流年將前諸星 (按流年地支起將星)\" (https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"星林學苑 108s.tw — 紫微斗數手工排盤，第十五步驟：安將前十二星\" (https://www.108s.tw/article/info/101), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hokming.com — 紫微斗數總訣註解 (chỉ danh sách thứ tự 將前諸星)\" (https://www.hokming.com/zi-wei-1.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hocvienlyso.org — Chương 4 (42) An Tướng Tiền Chư Tinh (quyết + dịch nghĩa)\" (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getYearly12 (L253–274) — jq12shen (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": "Đợt 2 (27/12/2026): có nguồn văn bản. KHÔNG có khẩu quyết 將前 trong cổ thư Wikisource (全書 và 全集). Khẩu quyết ncc.com.tw + 108s.tw + diễn nghĩa Chương 4 (42) khớp iztro 144/144 ô, thứ tự 12 sao 12/12. Bảng §57 của Toàn Tập là danh sách thần sát khác hệ tên/vị trí (Thiên Sát↔Tai Sát, Địa Sát↔Thiên Sát, Nguyệt Sát↔Hàm Trì, Vong Thần↔Nguyệt Sát, Phan An↔Tướng Tinh) — không dùng để an vòng này. Tên trùng với sao bản mệnh (Hoa Cái, Hàm Trì, Kiếp Sát) nên engine gọi kèm tên vòng.",
+          "tenIztroVi": "Hoa Cái"
+        },
+        {
+          "ten": "Kiếp Sát (vòng Tướng Tinh)",
+          "tenHan": "劫煞",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Tướng Tinh",
+          "thuTu": 5,
+          "khoQuyet": "ncc.com.tw 安星訣: 安流年將前諸星 (按流年地支起將星) 寅午戍年將星午, 申子辰年子將星, 巳酉丑將酉上駐, 亥卯未將卯上停 攀鞍歲驛並息神, 華蓋劫煞災煞輕, 天煞指背咸池續, 月煞亡神次第行 ‖ 108s.tw: ★「生年」安將前十二星，先依據生年地支起將星，對照表如下： 生年地支為寅、午、戌，將星定位在午位。 生年地支為申、子、辰，將星定位在子位。 生年地支為巳、酉、丑，將星定位在酉位。 生年地支為亥、卯、未，將星定位在卯位。 不分男女陰陽，一律順行，將星>攀鞍>歲驛>息神>華蓋>劫煞>災煞>天煞>指背>咸池>月煞>亡神。 ‖ hocvienlyso Chương 4 (42): (42) An Tướng Tiền Chư Tinh Khẩu quyết an Tướng Tiền Chư Tinh theo chi của năm lưu niên. Nguyên Văn: Tướng Tinh tam hợp khởi vượng địa; Phan An Tuế Dịch Tức Thần phương. Hoa Cái Kiếp Tai tam sát; Chỉ Bối Hàm Trì Nguyệt Sát Vong. Dịch Nghĩa: Tướng Tinh khởi ở cung vượng tam hợp; Rồi đến Phan An, Tuế Dịch, Tức Thần. Hoa Cái, Kiếp Sát, Tai Sát, Thiên Sát; Chỉ Bối, Hàm Trì, Nguyệt Sát, Vong Thần.",
+          "nguonGiaoTrinh": "trang web — \"ncc.com.tw — 安星訣: 安流年將前諸星 (按流年地支起將星)\" (https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"星林學苑 108s.tw — 紫微斗數手工排盤，第十五步驟：安將前十二星\" (https://www.108s.tw/article/info/101), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hokming.com — 紫微斗數總訣註解 (chỉ danh sách thứ tự 將前諸星)\" (https://www.hokming.com/zi-wei-1.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hocvienlyso.org — Chương 4 (42) An Tướng Tiền Chư Tinh (quyết + dịch nghĩa)\" (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getYearly12 (L253–274) — jq12shen (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": "Đợt 2 (27/12/2026): có nguồn văn bản. KHÔNG có khẩu quyết 將前 trong cổ thư Wikisource (全書 và 全集). Khẩu quyết ncc.com.tw + 108s.tw + diễn nghĩa Chương 4 (42) khớp iztro 144/144 ô, thứ tự 12 sao 12/12. Bảng §57 của Toàn Tập là danh sách thần sát khác hệ tên/vị trí (Thiên Sát↔Tai Sát, Địa Sát↔Thiên Sát, Nguyệt Sát↔Hàm Trì, Vong Thần↔Nguyệt Sát, Phan An↔Tướng Tinh) — không dùng để an vòng này. Tên trùng với sao bản mệnh (Hoa Cái, Hàm Trì, Kiếp Sát) nên engine gọi kèm tên vòng.",
+          "tenIztroVi": "Kiếp Sát"
+        },
+        {
+          "ten": "Tai Sát",
+          "tenHan": "灾煞",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Tướng Tinh",
+          "thuTu": 6,
+          "khoQuyet": "ncc.com.tw 安星訣: 安流年將前諸星 (按流年地支起將星) 寅午戍年將星午, 申子辰年子將星, 巳酉丑將酉上駐, 亥卯未將卯上停 攀鞍歲驛並息神, 華蓋劫煞災煞輕, 天煞指背咸池續, 月煞亡神次第行 ‖ 108s.tw: ★「生年」安將前十二星，先依據生年地支起將星，對照表如下： 生年地支為寅、午、戌，將星定位在午位。 生年地支為申、子、辰，將星定位在子位。 生年地支為巳、酉、丑，將星定位在酉位。 生年地支為亥、卯、未，將星定位在卯位。 不分男女陰陽，一律順行，將星>攀鞍>歲驛>息神>華蓋>劫煞>災煞>天煞>指背>咸池>月煞>亡神。 ‖ hocvienlyso Chương 4 (42): (42) An Tướng Tiền Chư Tinh Khẩu quyết an Tướng Tiền Chư Tinh theo chi của năm lưu niên. Nguyên Văn: Tướng Tinh tam hợp khởi vượng địa; Phan An Tuế Dịch Tức Thần phương. Hoa Cái Kiếp Tai tam sát; Chỉ Bối Hàm Trì Nguyệt Sát Vong. Dịch Nghĩa: Tướng Tinh khởi ở cung vượng tam hợp; Rồi đến Phan An, Tuế Dịch, Tức Thần. Hoa Cái, Kiếp Sát, Tai Sát, Thiên Sát; Chỉ Bối, Hàm Trì, Nguyệt Sát, Vong Thần.",
+          "nguonGiaoTrinh": "trang web — \"ncc.com.tw — 安星訣: 安流年將前諸星 (按流年地支起將星)\" (https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"星林學苑 108s.tw — 紫微斗數手工排盤，第十五步驟：安將前十二星\" (https://www.108s.tw/article/info/101), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hokming.com — 紫微斗數總訣註解 (chỉ danh sách thứ tự 將前諸星)\" (https://www.hokming.com/zi-wei-1.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hocvienlyso.org — Chương 4 (42) An Tướng Tiền Chư Tinh (quyết + dịch nghĩa)\" (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getYearly12 (L253–274) — jq12shen (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": "Đợt 2 (27/12/2026): có nguồn văn bản. KHÔNG có khẩu quyết 將前 trong cổ thư Wikisource (全書 và 全集). Khẩu quyết ncc.com.tw + 108s.tw + diễn nghĩa Chương 4 (42) khớp iztro 144/144 ô, thứ tự 12 sao 12/12. Bảng §57 của Toàn Tập là danh sách thần sát khác hệ tên/vị trí (Thiên Sát↔Tai Sát, Địa Sát↔Thiên Sát, Nguyệt Sát↔Hàm Trì, Vong Thần↔Nguyệt Sát, Phan An↔Tướng Tinh) — không dùng để an vòng này. Tên trùng với sao bản mệnh (Hoa Cái, Hàm Trì, Kiếp Sát) nên engine gọi kèm tên vòng."
+        },
+        {
+          "ten": "Thiên Sát",
+          "tenHan": "天煞",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Tướng Tinh",
+          "thuTu": 7,
+          "khoQuyet": "ncc.com.tw 安星訣: 安流年將前諸星 (按流年地支起將星) 寅午戍年將星午, 申子辰年子將星, 巳酉丑將酉上駐, 亥卯未將卯上停 攀鞍歲驛並息神, 華蓋劫煞災煞輕, 天煞指背咸池續, 月煞亡神次第行 ‖ 108s.tw: ★「生年」安將前十二星，先依據生年地支起將星，對照表如下： 生年地支為寅、午、戌，將星定位在午位。 生年地支為申、子、辰，將星定位在子位。 生年地支為巳、酉、丑，將星定位在酉位。 生年地支為亥、卯、未，將星定位在卯位。 不分男女陰陽，一律順行，將星>攀鞍>歲驛>息神>華蓋>劫煞>災煞>天煞>指背>咸池>月煞>亡神。 ‖ hocvienlyso Chương 4 (42): (42) An Tướng Tiền Chư Tinh Khẩu quyết an Tướng Tiền Chư Tinh theo chi của năm lưu niên. Nguyên Văn: Tướng Tinh tam hợp khởi vượng địa; Phan An Tuế Dịch Tức Thần phương. Hoa Cái Kiếp Tai tam sát; Chỉ Bối Hàm Trì Nguyệt Sát Vong. Dịch Nghĩa: Tướng Tinh khởi ở cung vượng tam hợp; Rồi đến Phan An, Tuế Dịch, Tức Thần. Hoa Cái, Kiếp Sát, Tai Sát, Thiên Sát; Chỉ Bối, Hàm Trì, Nguyệt Sát, Vong Thần.",
+          "nguonGiaoTrinh": "trang web — \"ncc.com.tw — 安星訣: 安流年將前諸星 (按流年地支起將星)\" (https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"星林學苑 108s.tw — 紫微斗數手工排盤，第十五步驟：安將前十二星\" (https://www.108s.tw/article/info/101), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hokming.com — 紫微斗數總訣註解 (chỉ danh sách thứ tự 將前諸星)\" (https://www.hokming.com/zi-wei-1.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hocvienlyso.org — Chương 4 (42) An Tướng Tiền Chư Tinh (quyết + dịch nghĩa)\" (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getYearly12 (L253–274) — jq12shen (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": "Đợt 2 (27/12/2026): có nguồn văn bản. KHÔNG có khẩu quyết 將前 trong cổ thư Wikisource (全書 và 全集). Khẩu quyết ncc.com.tw + 108s.tw + diễn nghĩa Chương 4 (42) khớp iztro 144/144 ô, thứ tự 12 sao 12/12. Bảng §57 của Toàn Tập là danh sách thần sát khác hệ tên/vị trí (Thiên Sát↔Tai Sát, Địa Sát↔Thiên Sát, Nguyệt Sát↔Hàm Trì, Vong Thần↔Nguyệt Sát, Phan An↔Tướng Tinh) — không dùng để an vòng này. Tên trùng với sao bản mệnh (Hoa Cái, Hàm Trì, Kiếp Sát) nên engine gọi kèm tên vòng."
+        },
+        {
+          "ten": "Chỉ Bối",
+          "tenHan": "指背",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Tướng Tinh",
+          "thuTu": 8,
+          "khoQuyet": "ncc.com.tw 安星訣: 安流年將前諸星 (按流年地支起將星) 寅午戍年將星午, 申子辰年子將星, 巳酉丑將酉上駐, 亥卯未將卯上停 攀鞍歲驛並息神, 華蓋劫煞災煞輕, 天煞指背咸池續, 月煞亡神次第行 ‖ 108s.tw: ★「生年」安將前十二星，先依據生年地支起將星，對照表如下： 生年地支為寅、午、戌，將星定位在午位。 生年地支為申、子、辰，將星定位在子位。 生年地支為巳、酉、丑，將星定位在酉位。 生年地支為亥、卯、未，將星定位在卯位。 不分男女陰陽，一律順行，將星>攀鞍>歲驛>息神>華蓋>劫煞>災煞>天煞>指背>咸池>月煞>亡神。 ‖ hocvienlyso Chương 4 (42): (42) An Tướng Tiền Chư Tinh Khẩu quyết an Tướng Tiền Chư Tinh theo chi của năm lưu niên. Nguyên Văn: Tướng Tinh tam hợp khởi vượng địa; Phan An Tuế Dịch Tức Thần phương. Hoa Cái Kiếp Tai tam sát; Chỉ Bối Hàm Trì Nguyệt Sát Vong. Dịch Nghĩa: Tướng Tinh khởi ở cung vượng tam hợp; Rồi đến Phan An, Tuế Dịch, Tức Thần. Hoa Cái, Kiếp Sát, Tai Sát, Thiên Sát; Chỉ Bối, Hàm Trì, Nguyệt Sát, Vong Thần.",
+          "nguonGiaoTrinh": "trang web — \"ncc.com.tw — 安星訣: 安流年將前諸星 (按流年地支起將星)\" (https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"星林學苑 108s.tw — 紫微斗數手工排盤，第十五步驟：安將前十二星\" (https://www.108s.tw/article/info/101), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hokming.com — 紫微斗數總訣註解 (chỉ danh sách thứ tự 將前諸星)\" (https://www.hokming.com/zi-wei-1.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hocvienlyso.org — Chương 4 (42) An Tướng Tiền Chư Tinh (quyết + dịch nghĩa)\" (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getYearly12 (L253–274) — jq12shen (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": "Đợt 2 (27/12/2026): có nguồn văn bản. KHÔNG có khẩu quyết 將前 trong cổ thư Wikisource (全書 và 全集). Khẩu quyết ncc.com.tw + 108s.tw + diễn nghĩa Chương 4 (42) khớp iztro 144/144 ô, thứ tự 12 sao 12/12. Bảng §57 của Toàn Tập là danh sách thần sát khác hệ tên/vị trí (Thiên Sát↔Tai Sát, Địa Sát↔Thiên Sát, Nguyệt Sát↔Hàm Trì, Vong Thần↔Nguyệt Sát, Phan An↔Tướng Tinh) — không dùng để an vòng này. Tên trùng với sao bản mệnh (Hoa Cái, Hàm Trì, Kiếp Sát) nên engine gọi kèm tên vòng."
+        },
+        {
+          "ten": "Hàm Trì (vòng Tướng Tinh)",
+          "tenHan": "咸池",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Tướng Tinh",
+          "thuTu": 9,
+          "khoQuyet": "ncc.com.tw 安星訣: 安流年將前諸星 (按流年地支起將星) 寅午戍年將星午, 申子辰年子將星, 巳酉丑將酉上駐, 亥卯未將卯上停 攀鞍歲驛並息神, 華蓋劫煞災煞輕, 天煞指背咸池續, 月煞亡神次第行 ‖ 108s.tw: ★「生年」安將前十二星，先依據生年地支起將星，對照表如下： 生年地支為寅、午、戌，將星定位在午位。 生年地支為申、子、辰，將星定位在子位。 生年地支為巳、酉、丑，將星定位在酉位。 生年地支為亥、卯、未，將星定位在卯位。 不分男女陰陽，一律順行，將星>攀鞍>歲驛>息神>華蓋>劫煞>災煞>天煞>指背>咸池>月煞>亡神。 ‖ hocvienlyso Chương 4 (42): (42) An Tướng Tiền Chư Tinh Khẩu quyết an Tướng Tiền Chư Tinh theo chi của năm lưu niên. Nguyên Văn: Tướng Tinh tam hợp khởi vượng địa; Phan An Tuế Dịch Tức Thần phương. Hoa Cái Kiếp Tai tam sát; Chỉ Bối Hàm Trì Nguyệt Sát Vong. Dịch Nghĩa: Tướng Tinh khởi ở cung vượng tam hợp; Rồi đến Phan An, Tuế Dịch, Tức Thần. Hoa Cái, Kiếp Sát, Tai Sát, Thiên Sát; Chỉ Bối, Hàm Trì, Nguyệt Sát, Vong Thần.",
+          "nguonGiaoTrinh": "trang web — \"ncc.com.tw — 安星訣: 安流年將前諸星 (按流年地支起將星)\" (https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"星林學苑 108s.tw — 紫微斗數手工排盤，第十五步驟：安將前十二星\" (https://www.108s.tw/article/info/101), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hokming.com — 紫微斗數總訣註解 (chỉ danh sách thứ tự 將前諸星)\" (https://www.hokming.com/zi-wei-1.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hocvienlyso.org — Chương 4 (42) An Tướng Tiền Chư Tinh (quyết + dịch nghĩa)\" (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getYearly12 (L253–274) — jq12shen (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": "Đợt 2 (27/12/2026): có nguồn văn bản. KHÔNG có khẩu quyết 將前 trong cổ thư Wikisource (全書 và 全集). Khẩu quyết ncc.com.tw + 108s.tw + diễn nghĩa Chương 4 (42) khớp iztro 144/144 ô, thứ tự 12 sao 12/12. Bảng §57 của Toàn Tập là danh sách thần sát khác hệ tên/vị trí (Thiên Sát↔Tai Sát, Địa Sát↔Thiên Sát, Nguyệt Sát↔Hàm Trì, Vong Thần↔Nguyệt Sát, Phan An↔Tướng Tinh) — không dùng để an vòng này. Tên trùng với sao bản mệnh (Hoa Cái, Hàm Trì, Kiếp Sát) nên engine gọi kèm tên vòng.",
+          "tenIztroVi": "Hàm Trì"
+        },
+        {
+          "ten": "Nguyệt Sát",
+          "tenHan": "月煞",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Tướng Tinh",
+          "thuTu": 10,
+          "khoQuyet": "ncc.com.tw 安星訣: 安流年將前諸星 (按流年地支起將星) 寅午戍年將星午, 申子辰年子將星, 巳酉丑將酉上駐, 亥卯未將卯上停 攀鞍歲驛並息神, 華蓋劫煞災煞輕, 天煞指背咸池續, 月煞亡神次第行 ‖ 108s.tw: ★「生年」安將前十二星，先依據生年地支起將星，對照表如下： 生年地支為寅、午、戌，將星定位在午位。 生年地支為申、子、辰，將星定位在子位。 生年地支為巳、酉、丑，將星定位在酉位。 生年地支為亥、卯、未，將星定位在卯位。 不分男女陰陽，一律順行，將星>攀鞍>歲驛>息神>華蓋>劫煞>災煞>天煞>指背>咸池>月煞>亡神。 ‖ hocvienlyso Chương 4 (42): (42) An Tướng Tiền Chư Tinh Khẩu quyết an Tướng Tiền Chư Tinh theo chi của năm lưu niên. Nguyên Văn: Tướng Tinh tam hợp khởi vượng địa; Phan An Tuế Dịch Tức Thần phương. Hoa Cái Kiếp Tai tam sát; Chỉ Bối Hàm Trì Nguyệt Sát Vong. Dịch Nghĩa: Tướng Tinh khởi ở cung vượng tam hợp; Rồi đến Phan An, Tuế Dịch, Tức Thần. Hoa Cái, Kiếp Sát, Tai Sát, Thiên Sát; Chỉ Bối, Hàm Trì, Nguyệt Sát, Vong Thần.",
+          "nguonGiaoTrinh": "trang web — \"ncc.com.tw — 安星訣: 安流年將前諸星 (按流年地支起將星)\" (https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"星林學苑 108s.tw — 紫微斗數手工排盤，第十五步驟：安將前十二星\" (https://www.108s.tw/article/info/101), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hokming.com — 紫微斗數總訣註解 (chỉ danh sách thứ tự 將前諸星)\" (https://www.hokming.com/zi-wei-1.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hocvienlyso.org — Chương 4 (42) An Tướng Tiền Chư Tinh (quyết + dịch nghĩa)\" (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getYearly12 (L253–274) — jq12shen (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": "Đợt 2 (27/12/2026): có nguồn văn bản. KHÔNG có khẩu quyết 將前 trong cổ thư Wikisource (全書 và 全集). Khẩu quyết ncc.com.tw + 108s.tw + diễn nghĩa Chương 4 (42) khớp iztro 144/144 ô, thứ tự 12 sao 12/12. Bảng §57 của Toàn Tập là danh sách thần sát khác hệ tên/vị trí (Thiên Sát↔Tai Sát, Địa Sát↔Thiên Sát, Nguyệt Sát↔Hàm Trì, Vong Thần↔Nguyệt Sát, Phan An↔Tướng Tinh) — không dùng để an vòng này. Tên trùng với sao bản mệnh (Hoa Cái, Hàm Trì, Kiếp Sát) nên engine gọi kèm tên vòng."
+        },
+        {
+          "ten": "Vong Thần",
+          "tenHan": "亡神",
+          "nhom": "vòng-12-cung",
+          "anTheo": "vòng",
+          "vong": "Tướng Tinh",
+          "thuTu": 11,
+          "khoQuyet": "ncc.com.tw 安星訣: 安流年將前諸星 (按流年地支起將星) 寅午戍年將星午, 申子辰年子將星, 巳酉丑將酉上駐, 亥卯未將卯上停 攀鞍歲驛並息神, 華蓋劫煞災煞輕, 天煞指背咸池續, 月煞亡神次第行 ‖ 108s.tw: ★「生年」安將前十二星，先依據生年地支起將星，對照表如下： 生年地支為寅、午、戌，將星定位在午位。 生年地支為申、子、辰，將星定位在子位。 生年地支為巳、酉、丑，將星定位在酉位。 生年地支為亥、卯、未，將星定位在卯位。 不分男女陰陽，一律順行，將星>攀鞍>歲驛>息神>華蓋>劫煞>災煞>天煞>指背>咸池>月煞>亡神。 ‖ hocvienlyso Chương 4 (42): (42) An Tướng Tiền Chư Tinh Khẩu quyết an Tướng Tiền Chư Tinh theo chi của năm lưu niên. Nguyên Văn: Tướng Tinh tam hợp khởi vượng địa; Phan An Tuế Dịch Tức Thần phương. Hoa Cái Kiếp Tai tam sát; Chỉ Bối Hàm Trì Nguyệt Sát Vong. Dịch Nghĩa: Tướng Tinh khởi ở cung vượng tam hợp; Rồi đến Phan An, Tuế Dịch, Tức Thần. Hoa Cái, Kiếp Sát, Tai Sát, Thiên Sát; Chỉ Bối, Hàm Trì, Nguyệt Sát, Vong Thần.",
+          "nguonGiaoTrinh": "trang web — \"ncc.com.tw — 安星訣: 安流年將前諸星 (按流年地支起將星)\" (https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"星林學苑 108s.tw — 紫微斗數手工排盤，第十五步驟：安將前十二星\" (https://www.108s.tw/article/info/101), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hokming.com — 紫微斗數總訣註解 (chỉ danh sách thứ tự 將前諸星)\" (https://www.hokming.com/zi-wei-1.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\ntrang web — \"hocvienlyso.org — Chương 4 (42) An Tướng Tiền Chư Tinh (quyết + dịch nghĩa)\" (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+          "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/decorativeStar.ts · getYearly12 (L253–274) — jq12shen (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/decorativeStar.ts)",
+          "ghiChu": "Đợt 2 (27/12/2026): có nguồn văn bản. KHÔNG có khẩu quyết 將前 trong cổ thư Wikisource (全書 và 全集). Khẩu quyết ncc.com.tw + 108s.tw + diễn nghĩa Chương 4 (42) khớp iztro 144/144 ô, thứ tự 12 sao 12/12. Bảng §57 của Toàn Tập là danh sách thần sát khác hệ tên/vị trí (Thiên Sát↔Tai Sát, Địa Sát↔Thiên Sát, Nguyệt Sát↔Hàm Trì, Vong Thần↔Nguyệt Sát, Phan An↔Tướng Tinh) — không dùng để an vòng này. Tên trùng với sao bản mệnh (Hoa Cái, Hàm Trì, Kiếp Sát) nên engine gọi kèm tên vòng."
+        }
+      ]
+    }
+  ]
+}

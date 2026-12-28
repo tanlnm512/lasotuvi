@@ -1,0 +1,422 @@
+[
+ {
+  "so": 24,
+  "label": "初九",
+  "han": "不遠復，无祇悔，元吉。",
+  "viet": "Lạc không xa đã quay về — không hối, rất tốt.",
+  "tieuTuong": "不遠之復，以修身也。"
+ },
+ {
+  "so": 24,
+  "label": "六二",
+  "han": "休復，吉。",
+  "viet": "Quay về một cách yên lành — tốt.",
+  "tieuTuong": "休復之吉，以下仁也。"
+ },
+ {
+  "so": 24,
+  "label": "六三",
+  "han": "頻復，厲无咎。",
+  "viet": "Quay về nhiều lần chậm chạp — nguy mà không lỗi.",
+  "tieuTuong": "頻復之厲，義无咎也。"
+ },
+ {
+  "so": 24,
+  "label": "六四",
+  "han": "中行獨復。",
+  "viet": "Đi giữa đường, một mình quay về đúng chỗ.",
+  "tieuTuong": "中行獨復，以從道也。"
+ },
+ {
+  "so": 24,
+  "label": "六五",
+  "han": "敦復，无悔。",
+  "viet": "Quay về một cách dày công — không hối.",
+  "tieuTuong": "敦復无悔，中以自考也。"
+ },
+ {
+  "so": 24,
+  "label": "上六",
+  "han": "迷復，凶，有災眚。用行師，終有大敗，以其國君，凶；至于十年，不克征。",
+  "viet": "Lạc mãi không về — xấu, có tai họa; dùng binh thì đại bại, quốc quân cũng xấu; mười năm không đánh nổi.",
+  "tieuTuong": "迷復之凶，反君道也。"
+ },
+ {
+  "so": 25,
+  "label": "初九",
+  "han": "无妄，往吉。",
+  "viet": "Không vọng — đi thì tốt.",
+  "tieuTuong": "无妄之往，得志也。"
+ },
+ {
+  "so": 25,
+  "label": "六二",
+  "han": "不耕穫，不菑畬，則利有攸往。",
+  "viet": "Chưa cày đã đòi gặt, chưa đốt ruộng đã đòi trồng — đừng có việc đi.",
+  "tieuTuong": "不耕穫，未富也。"
+ },
+ {
+  "so": 25,
+  "label": "六三",
+  "han": "无妄之災，或繫之牛，行人之得，邑人之災。",
+  "viet": "Họa không vọng: người trông bò để mất bò cho kẻ đi đường, dân trong ấp chịu tội.",
+  "tieuTuong": "行人得牛，邑人災也。"
+ },
+ {
+  "so": 25,
+  "label": "九四",
+  "han": "可貞，无咎。",
+  "viet": "Giữ chính bền — không lỗi.",
+  "tieuTuong": "可貞无咎，固有之也。"
+ },
+ {
+  "so": 25,
+  "label": "九五",
+  "han": "无妄之疾，勿藥有喜。",
+  "viet": "Bệnh không vọng — đừng uống thuốc, tự có điều tốt.",
+  "tieuTuong": "无妄之藥，不可試也。"
+ },
+ {
+  "so": 25,
+  "label": "上九",
+  "han": "无妄，行有眚，无攸利。",
+  "viet": "Không vọng mà vẫn hành động mù quáng — có tai, chẳng lợi gì.",
+  "tieuTuong": "无妄之行，窮之災也。"
+ },
+ {
+  "so": 26,
+  "label": "初九",
+  "han": "有厲利已。",
+  "viet": "Có nguy — lợi dừng lại.",
+  "tieuTuong": "有厲利已，不犯災也。"
+ },
+ {
+  "so": 26,
+  "label": "九二",
+  "han": "輿說輹。",
+  "viet": "Xe tuột nan (dừng để chở đức).",
+  "tieuTuong": "輿說輹，中无尤也。"
+ },
+ {
+  "so": 26,
+  "label": "九三",
+  "han": "良馬逐，利艱貞，吉。日閑輿衛，利有攸往。",
+  "viet": "Ngựa tốt đua nhau — lợi chính bền trong khó thì tốt; ngày luyện xe và vệ binh, lợi việc đi xa.",
+  "tieuTuong": "利有攸往，上合志也。"
+ },
+ {
+  "so": 26,
+  "label": "六四",
+  "han": "童牛之告，元吉。",
+  "viet": "G嵌 cày vào sừng bò non — rất tốt (ngăn từ sớm).",
+  "tieuTuong": "六四元吉，有喜也。"
+ },
+ {
+  "so": 26,
+  "label": "六五",
+  "han": "豶豕之牙，吉。",
+  "viet": "Răng heo thiến — tốt (trừ nguy từ gốc).",
+  "tieuTuong": "六五之吉，有慶也。"
+ },
+ {
+  "so": 26,
+  "label": "上九",
+  "han": "何天之衢，亨。",
+  "viet": "Mang lối trời — hanh thông.",
+  "tieuTuong": "何天之衢，道大行也。"
+ },
+ {
+  "so": 27,
+  "label": "初九",
+  "han": "舍爾靈龜，觀我朵頤，凶。",
+  "viet": "Bỏ rùa thiêng của mình, trân trồ nhìn miệng nhai của ta — xấu.",
+  "tieuTuong": "觀我朵頤，亦不足貴也。"
+ },
+ {
+  "so": 27,
+  "label": "六二",
+  "han": "顛頤，拂經，于丘頤，征凶。",
+  "viet": "Nuôi ngược, trái thường — nhờ chỗ cao mà nuôi, tiến thì xấu.",
+  "tieuTuong": "六二征凶，行失類也。"
+ },
+ {
+  "so": 27,
+  "label": "六三",
+  "han": "拂頤，貞凶，十年勿用，无攸利。",
+  "viet": "Nuôi trái đạo — chính bền thì xấu; mười năm không dùng, chẳng lợi gì.",
+  "tieuTuong": "十年勿用，道大悖也。"
+ },
+ {
+  "so": 27,
+  "label": "六四",
+  "han": "顛頤吉，虎視眈眈，其欲逐逐，无咎。",
+  "viet": "Nuôi ngược mà tốt — nhìn như hổ, đòi như đuổi; không lỗi.",
+  "tieuTuong": "顛頤之吉，上施光也。"
+ },
+ {
+  "so": 27,
+  "label": "六五",
+  "han": "拂經，居貞吉，不可涉大川。",
+  "viet": "Nuôi trái thường — ở yên chính bền tốt, không thể bơi sông lớn.",
+  "tieuTuong": "居貞之吉，順以從上也。"
+ },
+ {
+  "so": 27,
+  "label": "上九",
+  "han": "由頤，厲吉，利涉大川。",
+  "viet": "Nguồn nuôi từ mình — nguy mà tốt, lợi bơi sông lớn.",
+  "tieuTuong": "由頤厲吉，大有慶也。"
+ },
+ {
+  "so": 28,
+  "label": "初六",
+  "han": "藉用白茅，无咎。",
+  "viet": "Lót cỏ trắng mà dâng — không lỗi (cẩn trọng cực độ).",
+  "tieuTuong": "藉用白茅，柔在下也。"
+ },
+ {
+  "so": 28,
+  "label": "九二",
+  "han": "枯楊生稊，老夫得其女妻，无不利。",
+  "viet": "Cây khô mọc chồi — già lấy vợ trẻ, chẳng bất lợi.",
+  "tieuTuong": "老夫女妻，過以相與也。"
+ },
+ {
+  "so": 28,
+  "label": "九三",
+  "han": "棟橈，凶。",
+  "viet": "Xà nhà cong — xấu.",
+  "tieuTuong": "棟橈之凶，不可以有輔也。"
+ },
+ {
+  "so": 28,
+  "label": "九四",
+  "han": "棟隆，吉。有它吝。",
+  "viet": "Xà nhà vểnh lên — tốt; có chuyện khác thì hối.",
+  "tieuTuong": "棟隆之吉，不橈乎下也。"
+ },
+ {
+  "so": 28,
+  "label": "九五",
+  "han": "枯楊生華，老婦得其士夫，无咎无譽。",
+  "viet": "Cây khô nở hoa — già lấy chồng trẻ: không lỗi, cũng không khen.",
+  "tieuTuong": "枯楊生華，何可久也。老婦士夫，亦可醜也。"
+ },
+ {
+  "so": 28,
+  "label": "上六",
+  "han": "過涉滅頂，凶，无咎。",
+  "viet": "Lội quá sông bị dìm đầu — xấu, mà không lỗi (lỡ vì việc nghĩa).",
+  "tieuTuong": "過涉之凶，不可咎也。"
+ },
+ {
+  "so": 29,
+  "label": "初六",
+  "han": "習坎，入于坎窞，凶。",
+  "viet": "Lặp hố hiểm lại rơi vào hố sâu — xấu.",
+  "tieuTuong": "習坎入坎，失道凶也。"
+ },
+ {
+  "so": 29,
+  "label": "九二",
+  "han": "坎有險，求小得。",
+  "viet": "Vũng có hiểm — chỉ xin được ít.",
+  "tieuTuong": "求小得，未出中也。"
+ },
+ {
+  "so": 29,
+  "label": "六三",
+  "han": "來之坎坎，險且枕，入于坎窞，勿用。",
+  "viet": "Đến toàn hố hiểm, nguy đè nguy, rơi vào hố — chớ dùng.",
+  "tieuTuong": "來之坎坎，終无功也。"
+ },
+ {
+  "so": 29,
+  "label": "六四",
+  "han": "尊酒簋，貳用缶。内約自牖，終无咎。",
+  "viet": "Rượu bia hai bát đất, nộp qua cửa sổ — cuối không lỗi.",
+  "tieuTuong": "樽酒簋貳，剛柔济也。"
+ },
+ {
+  "so": 29,
+  "label": "九五",
+  "han": "坎不盈，禔既平，无咎。",
+  "viet": "Hố chưa đầy, san bằng vừa — không lỗi.",
+  "tieuTuong": "坎不盈，中未大也。"
+ },
+ {
+  "so": 29,
+  "label": "上六",
+  "han": "係用徽纆，寘于叢棘，三歲不得，凶。",
+  "viet": "Buộc dây to, nhốt vào gai — ba năm không thoát, xấu.",
+  "tieuTuong": "上六失道，凶三歲也。"
+ },
+ {
+  "so": 30,
+  "label": "初九",
+  "han": "履錯然，敬之无咎。",
+  "viet": "Bước chân rối — kính cẩn thì không lỗi.",
+  "tieuTuong": "履錯之敬，以辟咎也。"
+ },
+ {
+  "so": 30,
+  "label": "六二",
+  "han": "黃離，元吉。",
+  "viet": "Ly màu vàng (trung chính) — rất tốt.",
+  "tieuTuong": "黃離元吉，得中道也。"
+ },
+ {
+  "so": 30,
+  "label": "九三",
+  "han": "日昃之離，不鼓缶而歌，則大耋之差，凶。",
+  "viet": "Ly lúc mặt trời xế — không đánh chum hát thì già yếu tủi thẹn, xấu.",
+  "tieuTuong": "日昃之離，何可久也。"
+ },
+ {
+  "so": 30,
+  "label": "九四",
+  "han": "突如其來如，焚如，死如，棄如。",
+  "viet": "Bất thình lình tới — cháy, chết, bị bỏ.",
+  "tieuTuong": "突如其來如，无所容也。"
+ },
+ {
+  "so": 30,
+  "label": "六五",
+  "han": "出涕沱若，戚嗟若，吉。",
+  "viet": "Nước mắt như mưa, than tiếc — vẫn tốt (biết lo).",
+  "tieuTuong": "六五之吉，離王公也。"
+ },
+ {
+  "so": 30,
+  "label": "上九",
+  "han": "王用出征，有嘉折首，獲匪其醜，无咎。",
+  "viet": "Vua dùng đi chinh: chém đầu có công, bắt không phải loại nhỏ — không lỗi.",
+  "tieuTuong": "王用出征，以正邦也。"
+ },
+ {
+  "so": 31,
+  "label": "初六",
+  "han": "咸其拇。",
+  "viet": "Cảm ở ngón chân (mới manh).",
+  "tieuTuong": "咸其拇，志在外也。"
+ },
+ {
+  "so": 31,
+  "label": "六二",
+  "han": "咸其腓，凶，居吉。",
+  "viet": "Cảm ở bắp chân — xấu nếu vội đi, ở yên thì tốt.",
+  "tieuTuong": "雖凶，居吉，順不害也。"
+ },
+ {
+  "so": 31,
+  "label": "九三",
+  "han": "咸其股，執其隨，往吝。",
+  "viet": "Cảm ở đùi, đi theo người — đi là hối.",
+  "tieuTuong": "咸其股，亦不處也。志在隨人，所執下也。"
+ },
+ {
+  "so": 31,
+  "label": "九四",
+  "han": "貞吉悔亡，憧憧往來，朋從爾思。",
+  "viet": "Chính bền tốt, hối tan; lòng xao xuyến tới lui — bạn theo ý bạn.",
+  "tieuTuong": "貞吉悔亡，未感害也。憧憧往來，未光大也。"
+ },
+ {
+  "so": 31,
+  "label": "九五",
+  "han": "咸其脢，无悔。",
+  "viet": "Cảm ở lưng (giữ chỗ kín) — không hối.",
+  "tieuTuong": "咸其脢，志末也。"
+ },
+ {
+  "so": 31,
+  "label": "上六",
+  "han": "咸其輔，頰，舌。",
+  "viet": "Cảm ở má, quai, lưỡi — chỉ nói suông.",
+  "tieuTuong": "咸其輔，頰，舌，滕口說也。"
+ },
+ {
+  "so": 32,
+  "label": "初六",
+  "han": "浚恆，貞凶，无攸利。",
+  "viet": "Đào sâu đòi bền ngay — chính bền thì xấu, chẳng lợi.",
+  "tieuTuong": "浚恆之凶，始求深也。"
+ },
+ {
+  "so": 32,
+  "label": "九二",
+  "han": "悔亡。",
+  "viet": "Hối tan.",
+  "tieuTuong": "九二悔亡，能久中也。"
+ },
+ {
+  "so": 32,
+  "label": "九三",
+  "han": "不恆其德，或承之羞，貞吝。",
+  "viet": "Không bền đức — có khi chịu nhục; chính bền thì hối.",
+  "tieuTuong": "不恆其德，无所容也。"
+ },
+ {
+  "so": 32,
+  "label": "九四",
+  "han": "田无禽。",
+  "viet": "Săn không bắt được chim muông (đi sai chỗ).",
+  "tieuTuong": "久非其位，安得禽也。"
+ },
+ {
+  "so": 32,
+  "label": "六五",
+  "han": "恆其德，貞，婦人吉，夫子凶。",
+  "viet": "Giữ bền đức, chính bền: con gái tốt, đàn ông thì xấu (cứng một chiều).",
+  "tieuTuong": "婦人貞吉，從一而終也。夫子制義，從婦凶也。"
+ },
+ {
+  "so": 32,
+  "label": "上六",
+  "han": "震恆，凶。",
+  "viet": "Rung mà đòi bền trên cao — xấu.",
+  "tieuTuong": "振恆在上，大无功也。"
+ },
+ {
+  "so": 33,
+  "label": "初六",
+  "han": "遯尾，厲，勿用有攸往。",
+  "viet": "Lùi bên đuôi — nguy, chớ có việc đi.",
+  "tieuTuong": "遯尾之厲，不往何災也。"
+ },
+ {
+  "so": 33,
+  "label": "六二",
+  "han": "執之用黃牛之革，莫之勝說。",
+  "viet": "Ghim bằng da bò vàng — không gì gỡ nổi.",
+  "tieuTuong": "執用黃牛，固志也。"
+ },
+ {
+  "so": 33,
+  "label": "九三",
+  "han": "係遯，有疾厲，畜臣妾吉。",
+  "viet": "Lùi mà còn vướng — có bệnh nguy; nuôi tôi tớ thì tốt.",
+  "tieuTuong": "係遯之厲，有疾憊也。畜臣妾吉，不可大事也。"
+ },
+ {
+  "so": 33,
+  "label": "九四",
+  "han": "好遯君子吉，小人否。",
+  "viet": "Lùi một cách đẹp — quân tử tốt, tiểu nhân thì không.",
+  "tieuTuong": "君子好遯，小人否也。"
+ },
+ {
+  "so": 33,
+  "label": "九五",
+  "han": "嘉遯，貞吉。",
+  "viet": "Lùi đẹp đẽ — chính bền tốt.",
+  "tieuTuong": "嘉遯貞吉，以正志也。"
+ },
+ {
+  "so": 33,
+  "label": "上九",
+  "han": "肥遯，无不利。",
+  "viet": "Lùi nhẹ nhàng đầy đủ — chẳng bất lợi gì.",
+  "tieuTuong": "肥遯，无不利；无所疑也。"
+ }
+]

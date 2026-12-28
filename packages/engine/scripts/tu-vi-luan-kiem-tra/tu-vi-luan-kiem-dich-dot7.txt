@@ -1,0 +1,35 @@
+LỖI (0):
+
+
+CHƯA CÓ DỊCH (0): []
+
+CẢNH BÁO (29):
+tk_cot_73: tỉ lệ dài bất thường 8.44 (16 → 135)
+ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_20: số dòng 1 < kỳ vọng tối thiểu 2 (vế 7 chữ )
+ty_天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷_01: số dòng 3 < kỳ vọng tối thiểu 4 (vế 7 chữ + 1 dòng chú)
+ty_天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷_04: tỉ lệ dài bất thường 8.20 (10 → 82)
+ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_05: dùng lành/xấu/tốt thay cho cát/hung
+ty_天机庙子午旺辰酉陷丑未_04: số dòng 3 < kỳ vọng tối thiểu 4 (vế 7 chữ + 1 dòng chú)
+ty_天机庙子午旺辰酉陷丑未_06: số dòng 3 < kỳ vọng tối thiểu 4 (vế 7 chữ + 1 dòng chú)
+ty_太阳太阴拱照_01: tỉ lệ dài bất thường 8.80 (10 → 88)
+ty_太阳太阴拱照_04: dùng lành/xấu/tốt thay cho cát/hung
+ty_太阳太阴拱照_09: tỉ lệ dài bất thường 8.57 (7 → 60)
+ty_太阳太阴拱照_11: tỉ lệ dài bất thường 10.00 (7 → 70)
+ty_文昌文曲_08: dùng lành/xấu/tốt thay cho cát/hung
+ty_文昌文曲_11: tỉ lệ dài bất thường 8.82 (11 → 97)
+ty_贪狠庙辰戌丑未旺子午陷巳亥_01: số dòng 3 < kỳ vọng tối thiểu 4 (vế 7 chữ + 1 dòng chú)
+ty_左右文昌位至台辅_02: số dòng 2 < kỳ vọng tối thiểu 3 (vế 7 chữ + 1 dòng chú)
+ty_左右文昌位至台辅_03: số dòng 2 < kỳ vọng tối thiểu 3 (vế 7 chữ + 1 dòng chú)
+ty_左右文昌位至台辅_05: tỉ lệ dài bất thường 8.11 (19 → 154)
+ty_禄存十二宫中皆入庙_03: số dòng 1 < kỳ vọng tối thiểu 2 (vế 7 chữ )
+ty_禄存十二宫中皆入庙_05: số dòng 1 < kỳ vọng tối thiểu 2 (vế 7 chữ )
+ty_禄存十二宫中皆入庙_06: số dòng 1 < kỳ vọng tối thiểu 2 (vế 7 chữ )
+ty_天马_03: số dòng 1 < kỳ vọng tối thiểu 2 (vế 7 chữ )
+ty_科权禄_07: dùng lành/xấu/tốt thay cho cát/hung
+ty_劫空_05: tỉ lệ dài bất thường 18.50 (2 → 37)
+ty_命宫_03: file đợt dịch đã sửa trich (file nghiên cứu giữ nguyên nguyên văn) — 'Điều kiêng kỵ của người sinh' (本生人所忌) hiểu là Hóa Kỵ theo can năm sinh.
+cg_01_t: có 吉 nhưng dịch thiếu "cát"
+cg_01_t: dùng lành/xấu/tốt thay cho cát/hung
+ln_08_1: số dòng dịch 11 ≠ số vế nguyên văn 10
+td_01: số dòng dịch 2 ≠ số vế nguyên văn 1
+td_06: có 吉 nhưng dịch thiếu "cát"

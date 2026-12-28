@@ -1,0 +1,28 @@
+{
+  "name": "tu-binh",
+  "version": "0.1.0",
+  "description": "App Tử Bình Tứ Trụ (BaZi) — monorepo: packages/engine + apps/be | web | mobile",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "npm test --workspaces --if-present",
+    "verify": "npm run verify --workspace @tu-binh/engine",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "cli": "tsx packages/engine/src/cli/index.ts",
+    "be": "npm run dev --workspace @tu-binh/be",
+    "web": "npm run dev --workspace @tu-binh/web"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}

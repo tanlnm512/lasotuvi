@@ -1,0 +1,358 @@
+GIÁO TRÌNH TỬ VI ĐẨU SỐ — BẢN LƯU NGUYÊN VĂN CÁC TRANG ĐÃ TẢI (nguồn dữ liệu cho packages/engine/data/tu-vi/)
+=============================================================================================================================
+
+Giáo trình: bộ bài "Tự học Tử Vi Đẩu Số" của Minh Tuệ (Học viện Lý Số — hocvienlyso.org), đăng lại tại tuvisaigon.vn;
+           kèm các trang cùng tác giả trên tuvisaigon.vn (bản dịch cổ thư "Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số
+           Toàn Tập" có chú giải QNB, vòng Thái Tuế, vòng Trường Sinh, Mệnh chủ, tìm cục...).
+           Bài 10 tự ghi "Bảng an tứ hóa tử vi NAM PHÁI" — giáo trình thuộc phái Nam.
+
+Thời điểm truy cập: 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC). (Brief ghi ngày 26/12/2026;
+           thực tế tải vừa qua nửa đêm theo giờ Việt Nam nên ghi cả hai mốc.)
+Cách tải        : curl -L (User-Agent trình duyệt), không sửa nội dung.
+
+Mỗi trang được lưu 2 lần:
+  <tên>.html  — nguyên văn HTML (chưa đụng tới, kể cả script/theme của trang; chỉ là DỮ LIỆU, không chạy)
+  <tên>.txt   — phần thân bài trích ra từ HTML (tiêu đề, meta tác giả/ngày đăng, canonical ở 4 dòng đầu;
+                ảnh trong bài thay bằng dòng [HÌNH ẢNH: url])
+_fetch-log.txt — url, mã HTTP, số byte, sha256 của file HTML, Last-Modified, thời điểm tải.
+
+THỨ TỰC THƯ MỤC
+  tuvisaigon.vn/    30 trang bản sao tại tuvisaigon.vn
+  hocvienlyso.org/   4 trang GỐC tại hocvienlyso.org (đối chiếu bản sao; ảnh bảng cũng đã chết ở gốc)
+
+DANH MỤC TRANG
+- [tuvisaigon.vn] Tự học Tử vi bài 1: Âm dương ngũ hành
+    https://tuvisaigon.vn/tu-hoc-tu-vi-bai-1-am-duong-ngu-hanh.html
+    đăng 2017-10-20 · HTTP 200 · 94419 byte · sha256 5e1ff7c4ccf91be3… · ảnh bảng 2017: 4 · tải 2026-12-27 00:11 +0700
+- [tuvisaigon.vn] Bài 1: An Mệnh – Thân trong Tử vi đẩu số
+    https://tuvisaigon.vn/bai-1-an-menh-than-trong-tu-vi-dau-so.html
+    đăng 2022-07-11 · HTTP 200 · 87637 byte · sha256 b878821b6f91dfac… · ảnh bảng 2017: 0 · tải 2026-12-27 00:11 +0700
+- [tuvisaigon.vn] Tự học Tử vi đẩu số bài 2 Lập lá số Tử vi
+    https://tuvisaigon.vn/tu-hoc-tu-vi-dau-so-bai-2-lap-la-so-tu-vi.html
+    đăng 2017-10-22 · HTTP 200 · 95515 byte · sha256 b8b20f765ce9c96a… · ảnh bảng 2017: 2 · tải 2026-12-27 00:11 +0700
+- [tuvisaigon.vn] Tự học tử vi đẩu số bài 3: Tìm bản mệnh
+    https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-3-tim-ban-menh.html
+    đăng 2017-10-21 · HTTP 200 · 91409 byte · sha256 b7ef21c17b4a9ccf… · ảnh bảng 2017: 5 · tải 2026-12-27 00:11 +0700
+- [tuvisaigon.vn] Tự học tử vi bài 4: Định giờ sinh
+    https://tuvisaigon.vn/tu-hoc-tu-vi-bai-4-dinh-gio-sinh.html
+    đăng 2017-10-23 · HTTP 200 · 97010 byte · sha256 79bcef3c579f778e… · ảnh bảng 2017: 8 · tải 2026-12-27 00:11 +0700
+- [tuvisaigon.vn] Tự học Tử vi đẩu số bài 5: Lập lá số Tử vi
+    https://tuvisaigon.vn/tu-hoc-tu-vi-dau-so-lap-la-so-tu-vi.html
+    đăng 2017-10-23 · HTTP 200 · 95388 byte · sha256 a5960750dbe874c8… · ảnh bảng 2017: 3 · tải 2026-12-27 00:11 +0700
+- [tuvisaigon.vn] Tự học tử vi đẩu số bài 6: Lập cục
+    https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-6-lap-cuc.html
+    đăng 2017-10-25 · HTTP 200 · 96633 byte · sha256 9b3072ecf387d8f1… · ảnh bảng 2017: 1 · tải 2026-12-27 00:11 +0700
+- [tuvisaigon.vn] Tự học tử vi đẩu số bài 7: AN SAO TỬ VI
+    https://tuvisaigon.vn/tu-hoc-tu-vi-dau-so-sao-tu-vi.html
+    đăng 2017-10-27 · HTTP 200 · 93033 byte · sha256 7d163ad949ee23c2… · ảnh bảng 2017: 1 · tải 2026-12-27 00:11 +0700
+- [tuvisaigon.vn] Tự học tử vi đẩu số bài 8 an chòm sao Thiên Phủ
+    https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-8-chom-sao-thien-phu.html
+    đăng 2017-10-28 · HTTP 200 · 93094 byte · sha256 b947c61078a52612… · ảnh bảng 2017: 2 · tải 2026-12-27 00:11 +0700
+- [tuvisaigon.vn] Bài 9: Cách an vòng Lộc Tồn – Kình Dương – Đà La- Thiên khôi – Thiên Việt
+    https://tuvisaigon.vn/cach-an-vong-loc-ton-kinh-duong-da-la-thien-khoi-thien-viet.html
+    đăng 2017-10-31 · HTTP 200 · 95414 byte · sha256 a8ae836b73ccf3f7… · ảnh bảng 2017: 3 · tải 2026-12-27 00:11 +0700
+- [tuvisaigon.vn] Tự học tử vi đẩu số bài 10: An các sao hàng can
+    https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-10-cac-sao-hang-can.html
+    đăng 2017-10-31 · HTTP 200 · 95305 byte · sha256 4385c3bdf52d1331… · ảnh bảng 2017: 6 · tải 2026-12-27 00:11 +0700
+- [tuvisaigon.vn] Tự học tử vi đẩu số bài 13: an các sao theo tháng sinh
+    https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-13-cac-sao-theo-thang-sinh.html
+    đăng 2017-11-20 · HTTP 200 · 90513 byte · sha256 ad17b1f2928c1fd3… · ảnh bảng 2017: 0 · tải 2026-12-27 00:11 +0700
+- [tuvisaigon.vn] Tự học tử vi đẩu số bài 13: AN CÁC SAO THEO THÁNG SINH
+    https://tuvisaigon.vn/tu-hoc-tu-vi-dau-cac-sao-theo-thang-sinh.html
+    đăng 2017-10-03 · HTTP 200 · 89700 byte · sha256 00f7dbe455aff163… · ảnh bảng 2017: 0 · tải 2026-12-27 00:11 +0700
+- [tuvisaigon.vn] Tự học tử vi bài 14: AN CÁC SAO THEO GIỜ SINH
+    https://tuvisaigon.vn/tu-hoc-tu-vi-bai-14-cac-sao-theo-gio-sinh.html
+    đăng 2017-11-22 · HTTP 200 · 92608 byte · sha256 a9ac84c017bc3d50… · ảnh bảng 2017: 1 · tải 2026-12-27 00:11 +0700
+- [tuvisaigon.vn] tự học tử vi bài 15: an các bộ sao khác
+    https://tuvisaigon.vn/tu-hoc-tu-vi-bai-15-cac-bo-sao-khac.html
+    đăng 2017-11-22 · HTTP 200 · 96929 byte · sha256 675ea99e7de07402… · ảnh bảng 2017: 5 · tải 2026-12-27 00:12 +0700
+- [tuvisaigon.vn] Vòng Thái Tuế – ý nghĩa thập nhị vận niên Thái tuế
+    https://tuvisaigon.vn/vong-thai-tue-y-nghia-thap-nhi-van-nien-thai-tue.html
+    đăng 2017-11-11 · HTTP 200 · 94124 byte · sha256 d74b015e362fa380… · ảnh bảng 2017: 0 · tải 2026-12-27 00:12 +0700
+- [tuvisaigon.vn] Vòng trường sinh (file pdf)
+    https://tuvisaigon.vn/vong-truong-sinh-file-pdf.html
+    đăng 2020-02-22 · HTTP 200 · 88596 byte · sha256 9276d7b9d8cfcf20… · ảnh bảng 2017: 0 · tải 2026-12-27 00:12 +0700
+- [tuvisaigon.vn] Vòng Trường sinh – trong tử vi đẩu số
+    https://tuvisaigon.vn/vong-truong-sinh-trong-tu-vi-dau-so.html
+    đăng 2020-06-17 · HTTP 200 · 191210 byte · sha256 bdb6f75c0aed722b… · ảnh bảng 2017: 0 · tải 2026-12-27 00:12 +0700
+- [tuvisaigon.vn] Sao Tướng Quân – Vòng Bác sĩ
+    https://tuvisaigon.vn/sao-tuong-quan-vong-bac-si.html
+    đăng 2019-07-20 · HTTP 200 · 90428 byte · sha256 abe7507de1b9ab94… · ảnh bảng 2017: 0 · tải 2026-12-27 00:12 +0700
+- [tuvisaigon.vn] Tứ hóa Khoa quyền lộc kỵ
+    https://tuvisaigon.vn/tu-hoa-khoa-quyen-loc-ky.html
+    đăng 2018-11-17 · HTTP 200 · 91526 byte · sha256 5b773d18054313f9… · ảnh bảng 2017: 0 · tải 2026-12-27 00:12 +0700
+- [tuvisaigon.vn] Tự học Tử vi : Tứ hóa Khoa Quyền Lộc Kỵ
+    https://tuvisaigon.vn/tu-hoc-tu-vi-tu-hoa-khoa-quyen-loc-ky.html
+    đăng 2017-12-03 · HTTP 200 · 93872 byte · sha256 680a2c2b684fc275… · ảnh bảng 2017: 0 · tải 2026-12-27 00:12 +0700
+- [tuvisaigon.vn] Cách an Mệnh chủ trong tử vi đẩu số
+    https://tuvisaigon.vn/cach-menh-chu-trong-tu-vi-dau.html
+    đăng 2018-02-02 · HTTP 200 · 92390 byte · sha256 a5867927ba3105e7… · ảnh bảng 2017: 1 · tải 2026-12-27 00:12 +0700
+- [tuvisaigon.vn] Cách tìm cục trong Tử vi đẩu số
+    https://tuvisaigon.vn/cach-tim-cuc-trong-tu-vi-dau-so.html
+    đăng 2022-07-11 · HTTP 200 · 89231 byte · sha256 5e2567150753f41a… · ảnh bảng 2017: 0 · tải 2026-12-27 00:12 +0700
+- [tuvisaigon.vn] Luận đoán đại hạn nhập 12 cung trong Tử Vi
+    https://tuvisaigon.vn/luan-doan-han-van-nhap-12-cung-trong-tu-vi.html
+    đăng 2023-08-23 · HTTP 200 · 98439 byte · sha256 4f28981714a5f865… · ảnh bảng 2017: 0 · tải 2026-12-27 00:28 +0700
+- [tuvisaigon.vn] HỢP TỊNH THẬP BÁT PHI TINH SÁCH THIÊN TỬ VI ĐẨU SỐ TOÀN TẬP (PHẦN 2)
+    https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-2.html
+    đăng 2017-10-02 · HTTP 200 · 285960 byte · sha256 23591863871e6bb0… · ảnh bảng 2017: 0 · tải 2026-12-27 00:29 +0700
+- [tuvisaigon.vn] Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 8)
+    https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-tu-vi-dau-so-toan-tap-phan4.html
+    đăng 2017-10-09 · HTTP 200 · 149747 byte · sha256 3a96e7feb1d32bbf… · ảnh bảng 2017: 0 · tải 2026-12-27 00:29 +0700
+- [tuvisaigon.vn] Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1)
+    https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html
+    đăng 2017-10-02 · HTTP 200 · 221231 byte · sha256 3167e98e16705650… · ảnh bảng 2017: 0 · tải 2026-12-27 00:29 +0700
+- [tuvisaigon.vn] Ý nghĩa 12 cung nhân bàn mà người học tử vi cần phải biết
+    https://tuvisaigon.vn/y-nghia-12-cung-nhan-ban-ma-nguoi-hoc-tu-vi-can-phai-biet.html
+    đăng 2018-10-19 · HTTP 200 · 96522 byte · sha256 80be2f5e1f5362de… · ảnh bảng 2017: 0 · tải 2026-12-27 00:29 +0700
+- [tuvisaigon.vn] Học Tử Vi Đẩu Số và những điều cần phải biết
+    https://tuvisaigon.vn/hoc-tu-vi-dau-so-va-nhung-dieu-can-phai-biet.html
+    đăng 2024-07-21 · HTTP 200 · 96733 byte · sha256 e219e68ce65b60b6… · ảnh bảng 2017: 0 · tải 2026-12-27 00:29 +0700
+- [tuvisaigon.vn] Hợp tịnh Thập Bát Phi Tinh  (phần 3)
+    https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-3.html
+    đăng 2017-10-03 · HTTP 200 · 111802 byte · sha256 781f899d3d66e6e9… · ảnh bảng 2017: 0 · tải 2026-12-27 00:33 +0700
+- [hocvienlyso.org] Tự học tử vi bài 14: AN CÁC SAO THEO GIỜ SINH
+    http://hocvienlyso.org/tu-hoc-tu-vi-bai-14-cac-sao-theo-gio-sinh.html
+    đăng 2017-11-22 · HTTP 200 · 170051 byte · sha256 b2e8518a0b35b940… · ảnh bảng 2017: 1 · tải 2026-12-27 00:41 +0700
+- [hocvienlyso.org] Bài 9: Cách an vòng Lộc Tồn – Kình Dương – Đà La- Thiên khôi – Thiên Việt
+    http://hocvienlyso.org/cach-an-vong-loc-ton-kinh-duong-da-la-thien-khoi-thien-viet.html
+    đăng 2017-10-31 · HTTP 200 · 178102 byte · sha256 47df97e147ac280a… · ảnh bảng 2017: 3 · tải 2026-12-27 00:41 +0700
+- [hocvienlyso.org] Tự học tử vi đẩu số bài 10: An các sao hàng can
+    http://hocvienlyso.org/tu-hoc-tu-vi-dau-bai-10-cac-sao-hang-can.html
+    đăng 2017-11-01 · HTTP 200 · 175710 byte · sha256 aea69b32584f43c6… · ảnh bảng 2017: 6 · tải 2026-12-27 00:41 +0700
+- [hocvienlyso.org] tự học tử vi bài 15: an các bộ sao khác
+    http://hocvienlyso.org/tu-hoc-tu-vi-bai-15-cac-bo-sao-khac.html
+    đăng 2017-11-23 · HTTP 200 · 183159 byte · sha256 d85b2aa979bab4d0… · ảnh bảng 2017: 5 · tải 2026-12-27 00:41 +0700
+
+ẢNH BẢNG ĐÃ CHẾT (không truy cập được)
+  Các bảng an sao trong giáo trình nằm ở dạng ảnh tại http(s)://hocvienlyso.org/wp-content/uploads/2017/10|11/*.png
+  Kiểm tra 27/12/2026: gốc hocvienlyso.org trả HTTP 404 cho toàn bộ ảnh uploads/2017 (trong khi ảnh 2016/2020/2021
+  vẫn 200); bản sao tuvisaigon.vn không lưu ảnh; Wayback Machine không có snapshot (API archive.org/wayback/available
+  trả archived_snapshots rỗng; web.archive.org kết nối timeout). Danh sách ảnh (xem [HÌNH ẢNH: ...] trong các .txt):
+    Bài 9 : an-vong-loc-ton.png (bảng Lộc Tồn), cach-an-sao-thien-khoi-thien-viet-e1509334608679.png,
+            Bang-an-sao-thien-khoi-thien-viet.png (bảng Khôi–Việt "đúng")
+    Bài 10: bang-an-tu-hoa.png, bang-an-tu-hoa-khac.png (bảng Tứ Hóa + biến thể), Sao-thien-quan-thien-phuc.png,
+            an-sao-luu-ha.png, cach-an-sao-thien-tru.png, an-luu-nien-van-tinh.png
+    Bài 14: hoa-tinh-linh-tinh.png (vị trí khởi Hỏa–Linh)
+    Bài 15: tuan-khong.png, tuan-khong-1.png, tuan-khong-2.png, an-triet-lo.png, an-triet-lo-1.png
+    Bài 6/7/8/2/3/5, Mệnh chủ: bảng tra cục, an Tử Vi, chòm Thiên Phủ, 60 hoa giáp... (đã có công thức chữ thay thế)
+  Hệ quả: với các bảng chỉ có trong ảnh, engine lấy BẢNG từ iztro (nguồn máy đọc được) và chỉ ghi khẩu quyết
+  phần chữ của giáo trình; chi tiết trong trường ghiChu của từng sao (packages/engine/data/tu-vi/*.json).
+
+NHỮNG ĐIỀM ĐÃ TÌM NHƯNG KHÔNG CÓ TRONG GIÁO TRÌNH
+  - Quy ước THÁNG NHUẬN: không trang nào trong 34 trang nêu cách tính tháng cho người sinh tháng nhuận
+    (grep "nhuận" chỉ gặp "thuận/nhuận thân" trong thơ). Tìm thêm trên tuvisaigon.vn (WP search) không có bài riêng.
+  - Bài 11, 12, 16 của bộ bài: không tìm thấy trên tuvisaigon.vn (search + tag + page/N).
+  - AN ĐẠI HẠN: không có trong các bài 9–15; quy tắc lấy ở bản dịch cổ thư Toàn Tập (phần 1) mục 49 "Định Đại Hạn".
+
+NỘI DUNG SỬ DỤNG CHO ENGINE (sao nào lấy khẩu quyết ở trang nào)
+  Bài 5 / Bài 1 / Toàn Tập §13–14 : an Mệnh, Thân, thứ tự 12 cung
+  Bài 6 / Cách tìm cục / Toàn Tập §16 : ngũ hành cục (kèm bảng tra cục dạng chữ trong "Cách tìm cục")
+  Bài 7, Bài 8 / Toàn Tập §18–19 : Tử Vi + 14 chính tinh
+  Bài 9 / Toàn Tập §24, §23, §48  : Lộc Tồn, Kình, Đà, Khôi–Việt, vòng Bác Sĩ (dương nam âm nữ thuận)
+  Bài 10 / Toàn Tập §21, §35–36   : Tứ Hóa, Quốc Ấn, Đường Phù, Thiên Quan, Thiên Phúc, Thiên Trù
+  Bài 13 / Toàn Tập §28, §32     : Tả Phụ, Hữu Bật, Thiên Hình, Thiên Diêu, Thiên Y, Giải Thần, Thiên Giải, Địa Giải, Long Trì, Phượng Các
+  Bài 14 / Toàn Tập §20, §33–34  : Địa Kiếp, Địa Không, Hỏa–Linh, Văn Xương, Văn Khúc, Thai Phụ, Phong Cáo, Tam Thai, Bát Tọa, Ân Quang, Thiên Quý
+  Bài 15 / Toàn Tập §38–41,43–47 : vòng Trường Sinh, Thiên La, Địa Võng, Thiên Thương, Thiên Sứ, Bác Sĩ, Đẩu Quân, Thiên Không, Tuần, Triệt, Khốc/Hư, Cô Thần/Quả Túc, Hoa Cái, Phá Toái, vòng Thái Tuế
+  Vòng Thái Tuế (bài thơ) / Toàn Tập §47 : 12 sao vòng Thái Tuế
+  Toàn Tập §2, §22, §25–27, §29–30, §40–49, §52 : âm dương năm sinh, Thiên Thương/Sứ, Hỏa–Linh (biến thể cổ thư), Thiên Mã, Hồng Loan/Thiên Hỷ, Mệnh/Thân chủ, Khốc/Hư, Cô Thần/Quả Túc, Kiếp Sát, Hoa Cái, Đại Hao (cổ thư), Phá Toái, Thái Tuế, Bác Sĩ, Đại Hạn, Tiểu Hạn, Đẩu Quân lưu niên
+
+
+=============================================================================================================================
+ĐỢT 2 — BỔ SUNG 27/12/2026 10:39–11:00 GMT+7 (brief tu-vi-nguon-2.md; kết quả phân tích: docs/tham-khao/tu-vi-nguon-dot2.json)
+=============================================================================================================================
+Mục tiêu: tìm nguồn văn bản cho Mệnh chủ/Thân chủ, độ sáng, tiểu hạn, lưu diệu, Lưu Hà, Lưu niên Văn Tinh và 20 mục khoQuyet: null.
+Cách tải như đợt 1 (curl -L, UA trình duyệt, nghỉ 2,5 giây giữa hai lần tải); .txt của đợt 2 do extract.py tạo (cùng định dạng 6 dòng meta;
+bảng trong trang được giữ thành [TABLE] / | ô | ô | / [/TABLE] thay vì mỗi ô một dòng). Script lưu ở raw/_cong-cu-dot2/.
+
+A. CỔ THƯ (raw/tu-vi-co-thu/) — zh.wikisource.org, API action=query&prop=revisions (revid ghi trong _fetch-log.txt)
+- 紫微斗數全書 卷一: zi-wei-dou-shu-quan-shu-juan-1.wiki.txt (67701 byte) + zi-wei-dou-shu-quan-shu-juan-1.api.json (69033 byte)
+- 紫微斗數全書 卷二: zi-wei-dou-shu-quan-shu-juan-2.wiki.txt (106736 byte) + zi-wei-dou-shu-quan-shu-juan-2.api.json (108736 byte)
+- 紫微斗數全書 卷三: zi-wei-dou-shu-quan-shu-juan-3.wiki.txt (36720 byte) + zi-wei-dou-shu-quan-shu-juan-3.api.json (37743 byte)
+- 紫微斗數全書/全覽 (trang chuyển tiếp): zi-wei-dou-shu-quan-shu-quan-lan.wiki.txt (41 byte) + zi-wei-dou-shu-quan-shu-quan-lan.api.json (427 byte)
+- 紫微斗數 (bản 道藏 全集, 3 quyển): zi-wei-dou-shu.wiki.txt (100203 byte) + zi-wei-dou-shu.api.json (103640 byte)
+  Nội dung dùng được: 卷二 "安身命例" = toàn bộ khẩu quyết an sao (安命主/安身主, 安小限诀, 安童限诀, 安天德月德解神诀, 安流禄流羊流陀诀) + BẢNG 庙/旺/得地/利益/平和/不得地/落陷 12 chi.
+  KHÔNG có trong Wikisource: 將前十二星, 天巫, 天月, 陰煞, 蜚廉(theo chi năm), 流霞, 流年文星.
+
+B. GIÁO TRÌNH / TRANG WEB TẢI THÊM (mỗi trang: .html nguyên văn + .txt; chi tiết url/http/bytes/sha256 ở _fetch-log.txt của thư mục site)
+- [tuvisaigon.vn (Minh Tuệ) — 14 trang]
+    Kinh nghiệm luận đoán tiểu hạn - Tử Vi Sài Gòn
+      https://tuvisaigon.vn/kinh-nghiem-luan-doan-tieu-han.html
+      đăng 2017-11-15 · tác giả Minh Tuệ · HTTP 200 · 103689 byte · sha256 55653e96c7ddb517… · tải 2026-12-27 10:54 +0700
+    Tự học tử vi bài 17: KHÁI NIỆM CƠ BẢN VỀ TINH DIỆU
+      https://tuvisaigon.vn/tu-hoc-tu-vi-bai-17-khai-niem-co-ban-ve-tinh-dieu.html
+      đăng 2017-11-25 · tác giả Minh Tuệ · HTTP 200 · 96213 byte · sha256 e2b813e64f23723a… · tải 2026-12-27 10:54 +0700
+    Sao Âm sát trong Tử vi - Tử Vi Sài Gòn
+      https://tuvisaigon.vn/sao-am-sat-trong-tu-vi.html
+      đăng 2020-06-16 · tác giả Minh Tuệ · HTTP 200 · 92676 byte · sha256 ed1a9471d00e82c6… · tải 2026-12-27 10:54 +0700
+    Sao Phi Liêm - trích Tử vi diễn nghĩa - trích "Tử vi diễn nghĩa"
+      https://tuvisaigon.vn/sao-phi-liem-trich-tu-vi-dien-nghia.html
+      đăng 2020-06-17 · tác giả Minh Tuệ · HTTP 200 · 89795 byte · sha256 73cefdaf7beab2c1… · tải 2026-12-27 10:54 +0700
+    Sao quan phù - tử vi đẩu số diễn nghĩa - Tử Vi Sài Gòn
+      https://tuvisaigon.vn/sao-quan-phu-tu-vi-dau-so-dien-nghia.html
+      đăng 2020-06-23 · tác giả Minh Tuệ · HTTP 200 · 88620 byte · sha256 c812a1dfbc177440… · tải 2026-12-27 10:54 +0700
+    Sao Thiên tài - Sao Thiên Thọ - Tử Vi Sài Gòn
+      https://tuvisaigon.vn/sao-thien-tai-sao-thien-tho.html
+      đăng 2018-11-28 · tác giả Minh Tuệ · HTTP 200 · 91897 byte · sha256 20b025275dd91bef… · tải 2026-12-27 10:54 +0700
+    Sao Thiên Mã - Tử vi đẩu số diễn nghĩa | Tử vi Sài
+      https://tuvisaigon.vn/sao-thien-ma-tu-vi-dien-nghia.html
+      đăng 2020-06-17 · tác giả Minh Tuệ · HTTP 200 · 90289 byte · sha256 a671f84221f424bc… · tải 2026-12-27 10:54 +0700
+    Tự học tử vi bài 18: Sao Tử vi - Tử Vi Sài Gòn
+      https://tuvisaigon.vn/tu-hoc-tu-vi-o-hcm-bai-18-sao-tu-vi.html
+      đăng 2017-11-29 · tác giả Minh Tuệ · HTTP 200 · 101418 byte · sha256 b38561b065218460… · tải 2026-12-27 10:54 +0700
+    Những thuật ngữ trong Tử vi - Tử vi đẩu số ứng dụng
+      https://tuvisaigon.vn/nhung-thuat-ngu-trong-tu-vi.html
+      đăng 2020-06-16 · tác giả Minh Tuệ · HTTP 200 · 94534 byte · sha256 7b4b2135f9b04c53… · tải 2026-12-27 10:54 +0700
+    Thuật số sao - bàn về tinh hoa trong Tử Vi đẩu số - Tử Vi Sài Gòn
+      https://tuvisaigon.vn/thuat-sao-trong-tu-vi-dau-so.html
+      đăng 2017-09-22 · tác giả Minh Tuệ · HTTP 200 · 102307 byte · sha256 a3b79c4fe6218141… · tải 2026-12-27 10:54 +0700
+    Học tử vi: Phú Tử Vi Thông Thơ - Phong thủy Nguyên Cát
+      https://tuvisaigon.vn/hoc-tu-vi-phu-tu-vi-thong-tho.html
+      đăng 2020-06-17 · tác giả Minh Tuệ · HTTP 200 · 110723 byte · sha256 5d7b3bb1ca3991ac… · tải 2026-12-27 10:54 +0700
+    Vận hạn sao Thiên Cơ trong Tử Vi Đẩu Số - Tử Vi Sài Gòn
+      https://tuvisaigon.vn/van-han-sao-thien-co-trong-tu-vi-dau-so.html
+      đăng 2023-08-24 · tác giả Minh Tuệ · HTTP 200 · 90503 byte · sha256 6c381cce7962bdc9… · tải 2026-12-27 10:54 +0700
+    Sao Thiên Diêu trong tử vi đẩu số - Tử Vi Sài Gòn
+      https://tuvisaigon.vn/sao-thien-dieu-trong-tu-vi-dau-so.html
+      đăng 2018-11-29 · tác giả Minh Tuệ · HTTP 200 · 87527 byte · sha256 ffd66c23776ab209… · tải 2026-12-27 10:54 +0700
+    Sao Thiên Hình trong Tử vi đẩu số - Tử Vi Sài Gòn
+      https://tuvisaigon.vn/sao-thien-hinh-trong-tu-vi-dau-so.html
+      đăng 2019-03-15 · tác giả Minh Tuệ · HTTP 200 · 89360 byte · sha256 5e111409f10bb212… · tải 2026-12-27 10:55 +0700
+- [hocvienlyso.org (gốc; nhiều tác giả: Dương Lương, Nguyễn Trọng Tuệ, Agape, sưu tầm huyenhocvadoisong.com…) — 28 trang]
+    BÀN VỀ MỆNH CHỦ - THÂN CHỦ TRONG TỬ VI ĐẨU SỐ - Học viện lý số
+      https://hocvienlyso.org/ban-ve-menh-chu-than-chu-trong-tu-vi-dau-so.html
+      đăng 2022-08-19 · tác giả (meta trống) · HTTP 200 · 173004 byte · sha256 7a66e6f937193eb8… · tải 2026-12-27 10:57 +0700
+    Ghi chú về phép định Tiểu hạn trong Tử Vi Đẩu Số - Học viện lý số
+      https://hocvienlyso.org/ghi-chu-ve-phep-dinh-tieu-han-trong-tu-vi-dau-so.html
+      đăng 2022-08-19 · tác giả (meta trống) · HTTP 200 · 184374 byte · sha256 a631cc8d9a591e60… · tải 2026-12-27 10:57 +0700
+    Chương 38: Luận Về Sao Lưu Hà – Thiên Trù - Học viện lý số
+      https://hocvienlyso.org/chuong-38-luan-ve-sao-luu-ha-thien-tru.html
+      đăng 2022-08-19 · tác giả (meta trống) · HTTP 200 · 165860 byte · sha256 2f67129978bdc3c5… · tải 2026-12-27 10:57 +0700
+    Luận về Lưu Hà - Thiên Trù - Học viện lý số
+      https://hocvienlyso.org/luan-ve-luu-ha-thien-tru.html
+      đăng 2022-08-16 · tác giả (meta trống) · HTTP 200 · 165895 byte · sha256 06a8cf69b65cf32a… · tải 2026-12-27 10:57 +0700
+    Luận về Lưu Hà-Thiên Trù-Quốc Ấn - Học viện lý số
+      https://hocvienlyso.org/luan-ve-luu-ha-thien-tru-quoc-an.html
+      đăng 2022-08-20 · tác giả (meta trống) · HTTP 200 · 171267 byte · sha256 f50d4a6194d66d77… · tải 2026-12-27 10:57 +0700
+    Chương 39: Nhận Định Ảnh Hưởng Của Những Sao Lưu Động - Học viện lý số
+      https://hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.html
+      đăng 2022-08-16 · tác giả (meta trống) · HTTP 200 · 178229 byte · sha256 1b7d59ad54f89e5e… · tải 2026-12-27 10:57 +0700
+    Chương 8: Lưu Niên Tiểu Hạn - Học viện lý số
+      https://hocvienlyso.org/chuong-8-luu-nien-tieu-han.html
+      đăng 2022-08-19 · tác giả (meta trống) · HTTP 200 · 165235 byte · sha256 4077b6e6473ca252… · tải 2026-12-27 10:57 +0700
+    Chương 6: Đại Hạn - Học viện lý số
+      https://hocvienlyso.org/chuong-6-dai-han.html
+      đăng 2022-08-19 · tác giả (meta trống) · HTTP 200 · 163402 byte · sha256 0af310c4dbdb4de9… · tải 2026-12-27 10:57 +0700
+    Chương 7: Lưu Đại Hạn - Học viện lý số
+      https://hocvienlyso.org/chuong-7-luu-dai-han.html
+      đăng 2022-08-19 · tác giả (meta trống) · HTTP 200 · 165895 byte · sha256 0767718bd82df257… · tải 2026-12-27 10:57 +0700
+    Chương 31: Làm Sao Để Suy Đoán Vận Lưu Niên - Học viện lý số
+      https://hocvienlyso.org/chuong-31-lam-sao-de-suy-doan-van-luu-nien.html
+      đăng 2022-08-19 · tác giả (meta trống) · HTTP 200 · 257396 byte · sha256 7accd039a9f93ceb… · tải 2026-12-27 10:57 +0700
+    Chương 3: An Sao Lá Số Tử Vi ( Phần 1 ) - Học viện lý số
+      https://hocvienlyso.org/chuong-3-an-sao-la-so-tu-vi-phan-1.html
+      đăng 2022-08-16 · tác giả (meta trống) · HTTP 200 · 213811 byte · sha256 42da964d61b3af50… · tải 2026-12-27 10:57 +0700
+    Chương 4: An Sao Lá Số Tử Vi ( Phần 2 ) - Học viện lý số
+      https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html
+      đăng 2022-08-15 · tác giả (meta trống) · HTTP 200 · 241554 byte · sha256 884a5385c7039c42… · tải 2026-12-27 10:57 +0700
+    Lưu tinh - Học viện lý số
+      https://hocvienlyso.org/luu-tinh.html
+      đăng 2022-08-15 · tác giả (meta trống) · HTTP 200 · 192032 byte · sha256 d41b61da83f96bc8… · tải 2026-12-27 10:59 +0700
+    Lưu niên - Học viện lý số
+      https://hocvienlyso.org/luu-nien.html
+      đăng 2022-08-15 · tác giả (meta trống) · HTTP 200 · 180328 byte · sha256 2551e2490d350d6b… · tải 2026-12-27 10:59 +0700
+    Can cung lưu niên - Học viện lý số
+      https://hocvienlyso.org/can-cung-luu-nien.html
+      đăng 2022-08-21 · tác giả (meta trống) · HTTP 200 · 171002 byte · sha256 6ba956aaae35d77a… · tải 2026-12-27 10:59 +0700
+    Can cung đại hạn - Học viện lý số
+      https://hocvienlyso.org/can-cung-dai-han.html
+      đăng 2022-08-18 · tác giả (meta trống) · HTTP 200 · 173839 byte · sha256 f064870ab890e591… · tải 2026-12-27 10:59 +0700
+    Cách xem đại hạn, tiểu hạn, nguyệt hạn, mệnh hạn toàn tập trong tử vi 
+      https://hocvienlyso.org/cach-xem-dai-han-tieu-han-nguyet-han-menh-han-toan-tap-trong-tu-vi.html
+      đăng 2022-08-21 · tác giả (meta trống) · HTTP 200 · 213819 byte · sha256 f8a28cc1cac9e5de… · tải 2026-12-27 10:59 +0700
+    An sao bằng Tay - Học viện lý số
+      https://hocvienlyso.org/an-sao-bang-tay.html
+      đăng 2022-08-20 · tác giả (meta trống) · HTTP 200 · 163271 byte · sha256 14c2cfa7a7e825e9… · tải 2026-12-27 10:59 +0700
+    Cách An Sao - Lập Thành Lá Số Tử Vi Trên Giấy - Học viện lý số
+      https://hocvienlyso.org/cach-an-sao-lap-thanh-la-so-tu-vi-tren-giay.html
+      đăng 2022-08-18 · tác giả (meta trống) · HTTP 200 · 251656 byte · sha256 db5ca24ddcecf59e… · tải 2026-12-27 10:59 +0700
+    Luận tiểu hạn - Học viện lý số
+      https://hocvienlyso.org/luan-tieu-han.html
+      đăng 2022-08-17 · tác giả (meta trống) · HTTP 200 · 192913 byte · sha256 733d4b41f63a94ea… · tải 2026-12-27 10:59 +0700
+    Lưu thái tuế và lưu niên tiểu vận (1 cặp âm dương?) - Học viện lý số
+      https://hocvienlyso.org/luu-thai-tue-va-luu-nien-tieu-van-1-cap-am-duong.html
+      đăng 2022-08-16 · tác giả (meta trống) · HTTP 200 · 169518 byte · sha256 d22becbc92d6ba6b… · tải 2026-12-27 10:59 +0700
+    Chư tinh trị lưu niên vận khí suy đoán - Học viện lý số
+      https://hocvienlyso.org/chu-tinh-tri-luu-nien-van-khi-suy-doan.html
+      đăng 2022-08-19 · tác giả (meta trống) · HTTP 200 · 366124 byte · sha256 c151c47925ca6c6f… · tải 2026-12-27 10:59 +0700
+    Chương 9: Lưu Nguyệt Hạn - Học viện lý số
+      https://hocvienlyso.org/chuong-9-luu-nguyet-han.html
+      đăng 2022-08-18 · tác giả (meta trống) · HTTP 200 · 164263 byte · sha256 bfdf209725801605… · tải 2026-12-27 10:59 +0700
+    Chương 16: Vận Thế Lưu Chuyển - Học viện lý số
+      https://hocvienlyso.org/chuong-16-van-the-luu-chuyen.html
+      đăng 2022-08-18 · tác giả (meta trống) · HTTP 200 · 197115 byte · sha256 422c3b2bcab6ec27… · tải 2026-12-27 10:59 +0700
+    Agape- Thêm phần coi tiểu hạn - Học viện lý số
+      https://hocvienlyso.org/agape-them-phan-coi-tieu-han.html
+      đăng 2022-08-17 · tác giả (meta trống) · HTTP 200 · 177720 byte · sha256 a203725eb96759ee… · tải 2026-12-27 10:59 +0700
+    Cách xem ĐẠI HẠN, TIỂU HẠN trong Tử Vi - Học viện lý số
+      https://hocvienlyso.org/cach-xem-dai-han-tieu-han-trong-tu-vi.html
+      đăng 2022-08-21 · tác giả (meta trống) · HTTP 200 · 203709 byte · sha256 7266e07906080188… · tải 2026-12-27 10:59 +0700
+    CÁCH LUẬN ĐOÁN ĐẠI HẠN VÀ TIỂU HẠN ??? - Học viện lý số
+      https://hocvienlyso.org/cach-luan-doan-dai-han-va-tieu-han.html
+      đăng 2022-08-21 · tác giả (meta trống) · HTTP 200 · 184244 byte · sha256 677789a6e6382ccd… · tải 2026-12-27 11:00 +0700
+    Giải đoán về đại tiểu hạn - Học viện lý số
+      https://hocvienlyso.org/giai-doan-ve-dai-tieu-han.html
+      đăng 2022-08-18 · tác giả (meta trống) · HTTP 200 · 216056 byte · sha256 deadce5bcec09700… · tải 2026-12-27 11:00 +0700
+- [ncc.com.tw — 紫微教學「安星訣」]
+    紫微教學"安星訣"
+      https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm
+      đăng ? · tác giả (meta trống) · HTTP 200 · 26934 byte · sha256 ef36556697230632… · tải 2026-12-27 10:46 +0700
+- [fushantang.com (福山堂) — 2 trang]
+    福山堂
+      http://www.fushantang.com/1012/1012c/j3084.html
+      đăng ? · tác giả (meta trống) · HTTP 200 · 26058 byte · sha256 c6529296423b9249… · tải 2026-12-27 10:46 +0700
+    福山堂
+      http://www.fushantang.com/1012/c/1012d/j4017.html
+      đăng ? · tác giả (meta trống) · HTTP 200 · 37135 byte · sha256 4d73b71f1c00cafe… · tải 2026-12-27 10:50 +0700
+- [hokming.com — 紫微斗數總訣註解]
+    紫微斗數總訣註解
+      https://www.hokming.com/zi-wei-1.htm
+      đăng ? · tác giả (meta trống) · HTTP 200 · 8582 byte · sha256 ba810669f145e82a… · tải 2026-12-27 10:47 +0700
+- [108s.tw (星林學苑) — 2 trang]
+    紫微斗數手工排盤，第十五步驟：安將前十二星 | 星林學苑 - 紫微斗數 玄空風水
+      https://www.108s.tw/article/info/101
+      đăng ? · tác giả 星林學苑 - 紫微斗數 玄空風水 · HTTP 200 · 40930 byte · sha256 3aa34ff14b00e035… · tải 2026-12-27 10:47 +0700
+    紫微斗數手工排盤，第十四步驟：安歲前十二星 | 星林學苑 - 紫微斗數 玄空風水
+      https://www.108s.tw/article/info/100
+      đăng ? · tác giả 星林學苑 - 紫微斗數 玄空風水 · HTTP 200 · 40509 byte · sha256 f97c3bd256ace817… · tải 2026-12-27 10:47 +0700
+- [ziweicn.com — 紫微斗数安星诀]
+    紫微斗数安星诀_紫微斗数-紫微斗数研究-紫微斗数学堂
+      https://www.ziweicn.com/ziweirumen/ziweijichu/3142.html
+      đăng ? · tác giả (meta trống) · HTTP 200 · 46663 byte · sha256 ff5188282d0196fb… · tải 2026-12-27 10:50 +0700
+- [lethuc.com — Sao Lưu Hà]
+    Sao Lưu Hà ~ Lê Thực
+      https://www.lethuc.com/2022/08/sao-luu-ha.html
+      đăng ? · tác giả (meta trống) · HTTP 200 · 154626 byte · sha256 5050fe30ed768848… · tải 2026-12-27 10:50 +0700
+
+C. SITE ĐÃ DỪNG (không có nội dung, chỉ còn dòng ghi trong _fetch-log.txt của thư mục tương ứng)
+  ctext.org/wiki.pl?res=979714 → HTTP 403 (dừng site).
+  tuvi.cohoc.net (14-chinh-tinh, menh-chu-than-chu, dai-tieu-han, y-nghia-cac-bo-sao-luu…) → HTTP 200 nhưng redirect 404.html?ref=ip-spam (chống bot), dừng site.
+  zh.wikisource.org API: 1 lần gọi đầu bằng python urllib bị HTTP 429; chạy lại bằng curl (UA trình duyệt) thì 200 — ghi ở tu-vi-co-thu/_fetch-log.txt.
+  Ảnh bảng hocvienlyso.org/wp-content/uploads/2017/10/*.png vẫn chết (Bài 10: an-sao-luu-ha.png, an-luu-nien-van-tinh.png).
+
+D. KẾT QUẢ CHÍNH (chi tiết + số ô khớp trong tu-vi-nguon-dot2.json)
+  - Độ sáng: bảng cổ thư Toàn Thư (卷二) khớp iztro 232/232 ô (20 sao); cổ thư có thêm Lộc Tồn (8 chi).
+  - Mệnh chủ: cổ thư Toàn Thư + hocvienlyso "BÀN VỀ MỆNH CHỦ" + fushantang lấy theo chi CUNG MỆNH (= iztro mặc định); Toàn Tập QNB §29, Minh Tuệ, Chương 4, ncc lấy theo chi NĂM SINH (= iztro zhongzhou). Bảng ánh xạ 12 chi giống nhau ở mọi nguồn.
+  - Tiểu hạn: 4 nguồn khớp iztro 12/12 (cung khởi theo nhóm chi năm; nam thuận nữ nghịch; 1 tuổi tại cung khởi).
+  - Lưu diệu: bảng Lưu Lộc/Lưu Mã (Chương 39), Lưu Xương/Lưu Khúc (Chương 4), Loan/Hỷ/Niên Giải (Toàn Tập §56) khớp iztro; không có bảng riêng Lưu Khôi/Việt.
+  - Lưu Hà = 流霞 (không phải 流河), an theo can năm sinh, KHÔNG có trong iztro; 2 biến thể (Đinh→Thân/Canh→Thìn theo Toàn Tập §58 + "Mệnh Lý Sách Ẩn"; Đinh→Thìn/Canh→Thân theo "Tân Biên" + Bài 10).
+  - Lưu niên Văn Tinh: KHÔNG tìm thấy bảng (ảnh Bài 10 chết); ứng viên gần nhất là Lưu Văn Xương (§53) nhưng chưa xác định.
+  - Phi Liêm: ncc/fushantang/Chương 4 khớp iztro 12/12. Thiên Đức, Niên Giải: khớp mọi nguồn 12/12. Nguyệt Đức: Toàn Tập/Chương 4/hocvienlyso khớp iztro 12/12 nhưng cổ thư Toàn Thư ghi "月德星从子上起子" → 0/12 ô khớp (khởi Tý thay vì Tỵ, lệch 5 vị trí).
+  - Thiên Vu/Thiên Nguyệt/Âm Sát: khớp iztro 12/12 theo quyết ncc/fushantang + bản dịch Chương 4.
+  - Vòng Tướng Tinh: quyết ncc + 108s.tw khớp iztro 144/144 ô; Toàn Tập §54 (Kiếp/Tai/Thiên Sát) 36/36; §57 lệch tên/vị trí ở một số dòng (Thiên Sát=chỗ Tai Sát, Nguyệt Sát=chỗ Hàm Trì, Vong Thần=chỗ Nguyệt Sát, Phan An=chỗ Tướng Tinh).
+  - Bài 11, 12, 16 của bộ "Tự học Tử Vi": vẫn không tìm thấy (WP search cả hai site).
+
+THỨ TỰC THƯ MỤC SAU ĐỢT 2
+  tuvisaigon.vn/      +14 trang (44 tổng)      hocvienlyso.org/  +28 trang (32 tổng)
+  ncc.com.tw/ fushantang.com/ hokming.com/ 108s.tw/ ziweicn.com/ lethuc.com/   (trang web có bảng/khẩu quyết)
+  ctext.org/ tuvi.cohoc.net/   (chỉ _fetch-log.txt ghi nhận bị chặn)      raw/tu-vi-co-thu/   (cổ thư Wikisource)      raw/_cong-cu-dot2/   (script phân tích)

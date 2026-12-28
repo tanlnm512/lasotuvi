@@ -1,0 +1,59 @@
+{
+  "source": "《渊海子平》(Uyên Hải Tử Bình) — định nghĩa Thập Thần (十神) suy ra tất định từ quan hệ Ngũ Hành (tỷ trụ, sinh ta, ta sinh, khắc ta, ta khắc) kết hợp đồng/dị âm dương so với Nhật Can. Rule suy diễn có tính tất định (không phải suy đoán); đã đối chiếu trùng khớp LunarUtil.SHI_SHEN của lunar-typescript 1.8.8 trên toàn bộ tổ hợp.",
+  "note": "X là thiên can/đương vị được xét, Y là Nhật Can. 'cùngÂmDương' = cùng tính âm dương.",
+  "quyTac": [
+    {
+      "quanHe": "Y và X cùng ngũ hành, cùng âm dương",
+      "thapThan": "Tỷ Kiên"
+    },
+    {
+      "quanHe": "Y và X cùng ngũ hành, khác âm dương",
+      "thapThan": "Kiếp Tài"
+    },
+    {
+      "quanHe": "Y sinh X, cùng âm dương",
+      "thapThan": "Thực Thần"
+    },
+    {
+      "quanHe": "Y sinh X, khác âm dương",
+      "thapThan": "Thương Quan"
+    },
+    {
+      "quanHe": "X sinh Y, cùng âm dương",
+      "thapThan": "Thiên Ấn"
+    },
+    {
+      "quanHe": "X sinh Y, khác âm dương",
+      "thapThan": "Chính Ấn"
+    },
+    {
+      "quanHe": "Y khắc X, cùng âm dương",
+      "thapThan": "Thiên Tài"
+    },
+    {
+      "quanHe": "Y khắc X, khác âm dương",
+      "thapThan": "Chính Tài"
+    },
+    {
+      "quanHe": "X khắc Y, cùng âm dương",
+      "thapThan": "Thất Sát"
+    },
+    {
+      "quanHe": "X khắc Y, khác âm dương",
+      "thapThan": "Chính Quan"
+    }
+  ],
+  "hanViet": {
+    "比肩": "Tỷ Kiên",
+    "劫财": "Kiếp Tài",
+    "食神": "Thực Thần",
+    "伤官": "Thương Quan",
+    "正财": "Chính Tài",
+    "偏财": "Thiên Tài",
+    "正官": "Chính Quan",
+    "七杀": "Thất Sát",
+    "偏官": "Thất Sát",
+    "正印": "Chính Ấn",
+    "偏印": "Thiên Ấn"
+  }
+}

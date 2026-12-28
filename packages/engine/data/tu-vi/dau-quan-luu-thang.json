@@ -1,0 +1,163 @@
+{
+  "source": "Đấu quân (斗君) và lưu tháng (流月) của năm lưu niên. Mặc định theo cổ thư 《紫微斗數全書》卷二 安斗君诀 (zh.wikisource https://zh.wikisource.org/wiki/紫微斗數全書/卷二, revid 1963110; bản lưu docs/tham-khao/raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-2.wiki.txt, dòng 145–149) — trùng giáo trình Minh Tuệ Bài 15 và口诀 bản dịch Toàn Tập §52; đối chiếu iztro 2.7.1 @1a7f2a9e37b0eef91d4928e37aa3c768102a6f39 (src/astro/FunctionalAstrolabe.ts L138–148). Biến thể: Chương 9 \"Lưu Nguyệt Hạn\" (hocvienlyso.org, dẫn theo huyenhocvadoisong.com) nêu 3 cách khởi tháng Giêng từ cung TIỂU HẠN của năm (bản lưu docs/tham-khao/raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-9-luu-nguyet-han.txt, dòng 144–150). File này sinh bởi packages/engine/scripts/bo-sung-tu-vi-dot3.py — mọi khẩu quyết cắt bằng chương trình từ file raw, không gõ tay. Đợt 3 (bổ sung): nguồn tháng nhuận (2 cách) và lưu nhật / lưu thời — nạp từ docs/tham-khao/tu-vi-nguon-dot3.json. Đợt 4 (27/12/2026)b: nguồn chữ thứ 2–4 cho lưu tháng (tháng Giêng ở cung Đấu quân) — nạp từ docs/tham-khao/tu-binh-nguon-dot4b.json (mục C3).",
+  "kieuLuuThang": {
+    "dau-quan": "Mặc định — cổ thư + Bài 15 + iztro: tháng Giêng tại cung Đấu quân của năm xem (từ cung có chi năm xem kể tháng Giêng, nghịch đến tháng sinh, tại đó kể giờ Tý thuận đến giờ sinh); các tháng sau đi thuận, mỗi cung một tháng.",
+    "tieu-han-nguoc": "Chương 9 cách 1 (\"thường người ta hay dùng cách thứ nhất\" theo tác giả): từ cung tiểu hạn của năm xem kể tháng Giêng, NGHỊCH đến tháng sinh, tại đó kể giờ Tý THUẬN đến giờ sinh; sau đi thuận.",
+    "tieu-han-thuan": "Chương 9 cách 2: từ cung tiểu hạn của năm xem kể tháng Giêng, THUẬN đến tháng sinh, tại đó kể giờ Tý THUẬN đến giờ sinh; sau đi thuận.",
+    "tieu-han": "Chương 9 cách 3: từ cung tiểu hạn của năm xem kể tháng Giêng, rồi đi thuận, mỗi cung một tháng.",
+    "macDinh": "dau-quan"
+  },
+  "dauQuan": {
+    "khoQuyet": "安斗君诀 即月将星是也 ‖ 于流年太岁宫起正月逆至本生月，又从本生月起子顺数至本生时安斗君。 ‖ 大岁宫中便起正，逆寻生月即留停，又从生月宫轮子，顺至生时镇斗星。",
+    "khoQuyetDong": {
+      "tieuDe": 145,
+      "dang": 147,
+      "tho": 149
+    },
+    "khoQuyetGiaoTrinh": "An sao Đẩu Quân:\nBắt đầu từ cung đã an Thái Tuế, kể là tháng Giêng, đếm theo chiều nghịch đến tháng sinh, ngừng lại, rồi bắt đầu từ cung đó, kể là giờ Tý, đếm theo chiều thuận đến giờ sinh ngừng lại, an Đẩu Quân.",
+    "cachTinh": "Đấu quân của năm xem: từ cung có chi NĂM XEM kể là tháng Giêng, đếm NGHỊCH (mỗi cung một tháng) đến tháng sinh; tại cung đó kể là giờ Tý, đếm THUẬN đến giờ sinh.",
+    "congThuc": "chỉ số cung (Tý = 0) của Đấu quân = [chỉ số chi năm xem − (tháng sinh hiệu dụng − 1) + chỉ số giờ sinh (giờ Tý = 0)] mod 12. Tháng sinh hiệu dụng theo quy ước tháng nhuận đang chọn của lá số.",
+    "luuThang": "Tháng k (1..12) của năm xem nằm tại cung Đấu quân + (k − 1) cung tính theo chiều thuận; mỗi cung một tháng.",
+    "nguon": [
+      "cổ thư — 《紫微斗數全書》卷二 (https://zh.wikisource.org/wiki/紫微斗數全書/卷二, revid 1963110), truy cập 2026-12-27; bản lưu: docs/tham-khao/raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-2.wiki.txt — dòng 145, 147, 149",
+      "Giáo trình Minh Tuệ — \"Bài 15: an các bộ sao khác\" (https://tuvisaigon.vn/tu-hoc-tu-vi-bai-15-cac-bo-sao-khac.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "giáo trình Việt — cổ thư Toàn Tập (bản dịch QNB) §52 \"An lưu niên Đẩu Quân pháp\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html), truy cập 27/12/2026 00:11–00:41 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "iztro 2.7.1 @1a7f2a9e37b0eef91d4928e37aa3c768102a6f39 · src/astro/FunctionalAstrolabe.ts L138–148 (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/astro/FunctionalAstrolabe.ts) — KHÔNG phải nguồn quy tắc, chỉ để đối chiếu"
+    ],
+    "ghiChuCoThu": "斗君，正月初一日管事，遇吉断吉，遇凶断凶，如太岁二限美， ‖ 若斗君正月初一日值在某宫过度，逢凶杀也主其年有得失灾病官非，依月限断之。 (dòng 1317–1318)",
+    "iztro": {
+      "moTa": "iztro tính lưu tháng cùng phép: 流年地支逆数到生月所在宫位，再从该宫位顺数到生时，为正月所在宫位，之后每月一宫 (chú thích trong mã nguồn; nguyên văn ở trichCode).",
+      "trichCode": "  // 获取流月索引, 流年地支逆数到生月所在宫位，再从该宫位顺数到生时，为正月所在宫位，之后每月一宫\n  // 计算流月时需要考虑生月闰月情况，如果是后15天则计算时需要加1月\n  const leapAddition = _birthday.isLeap && _birthday.lunarDay > 15 ? 1 : 0;\n  // 流月当月的闰月情况也需要考虑\n  const dateLeapAddition = _date.isLeap && _date.lunarDay > 15 ? 1 : 0;\n  monthlyIndex = fixIndex(\n    yearlyIndex -\n      (_birthday.lunarMonth + leapAddition) +\n      EARTHLY_BRANCHES.indexOf(kot<EarthlyBranchKey>($.rawDates.chineseDate.hourly[1])) +\n      (_date.lunarMonth + dateLeapAddition),\n  );",
+      "nguon": "iztro 2.7.1 @1a7f2a9e37b0eef91d4928e37aa3c768102a6f39 · src/astro/FunctionalAstrolabe.ts L138–148 (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/astro/FunctionalAstrolabe.ts)"
+    },
+    "lechVoiIztro": "Cùng một phép. iztro cộng thêm 1 tháng cho người sinh tháng nhuận sau ngày 15 và cho NGÀY XEM rơi vào tháng nhuận sau ngày 15 (không xét tùy chọn tháng nhuận); engine dùng tháng sinh hiệu dụng theo quy ước tháng nhuận của lá số và trả 12 tháng theo SỐ THÁNG. Test đối chiếu trên lá không sinh tháng nhuận và ngày xem ngày 10 tháng thường."
+  },
+  "luuThang": {
+    "soThang": 12,
+    "chieu": "thuận",
+    "ghiChu": "Cổ thư chỉ nói Đấu quân \"正月初一日管事…依月限断之\" — tháng Giêng tại cung Đấu quân, các tháng sau mỗi cung một tháng theo chiều thuận (cách hiểu chung của Bài 15, iztro và Chương 9). Tháng nhuận của năm xem: engine trả 12 tháng theo số tháng (tháng nhuận n xem như tháng n) trừ khi chọn chế độ \"nửa tháng\". Lưu nhật / lưu thời: Chương 9 và cổ thư ở đây không nêu phép tính → không làm. [đợt 4b] 4 nguồn chữ (hocvienlyso.org \"Lưu Nguyệt, lưu Nhật, lưu thời\" — dịch 《紫微斗数精成》; bản gốc tiếng Trung trên 99986luck.com và 国学典籍网 ab.newdu.com; chinazwds.com) đều nói 「Đấu quân tức là tháng giêng lưu Nguyệt」 / 「斗君即是流月的正月…以斗君宫起正月，其余各流月顺盘而布，一月一宫」 — tháng Giêng ở cung ĐẤU QUÂN của năm xem, các tháng sau đi thuận, mỗi cung một tháng (= cách engine dùng mặc định). KHÔNG tìm thấy nguồn chữ nào nói tháng Giêng ở cung Dần cố định.",
+    "nguonThem": [
+      "giáo trình Việt — hocvienlyso.org \"Lưu niên\" (https://hocvienlyso.org/luu-nien.html), tải 2026-12-27 10:59 +0700; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/hocvienlyso.org/luu-nien.txt — dòng 25: 「Đẩu quân phải dùng để suy đoán Lưu Nguyệt, bởi vì một năm kế hoạch ở tháng giêng, cho nên Đẩu quân cũng dùng để xem một năm cát hung (bản thân không chủ trương dụng Đẩu quân để xem lưu niên cát hung, phải dùng cũng chỉ nên dùng để tham khảo), cung đó cát thì cát, gặp hung thì hung; cung đó hung mà Đại tiểu hạn, Thái Tuế cát, cũng chủ năm đó có mất; cung đó hung mà Đại tiểu hạn, Thái Tuế lại hung, thì năm đó bệnh tại kiện cáo, xấu thì chết yểu.」",
+      "giáo trình Việt — hocvienlyso.org \"Chương 9: Lưu Nguyệt Hạn\" (https://hocvienlyso.org/chuong-9-luu-nguyet-han.html; dẫn theo trang huyenhocvadoisong.com), tải 2026-12-27 10:59 +0700; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-9-luu-nguyet-han.txt — dòng 142: 「Sau khi tính lưu niên tiểu hạn, người ta còn có thể tính lưu nguyệt hạn, tức là hạn từng tháng một. Muốn tính lưu nguyệt hạn, phải khởi hạn, có ba cách:」",
+      "Học viện lý số hocvienlyso.org — Lưu Nguyệt, lưu Nhật, lưu thời (dịch \"Tử vi đẩu số tinh hoa tập thành – Đại Đức Sơn Nhân\", 2022-08-19) (https://hocvienlyso.org/luu-nguyet-luu-nhat-luu-thoi.html; bản lưu: docs/tham-khao/raw/tu-vi-dot3/hocvienlyso.org/luu-nguyet-luu-nhat-luu-thoi.txt, dòng 19-23; sha256 c443c0ea5943; truy cập 27/12/2026). Trích: 「1, Định Đấu quân cùng Lưu Nguyệt\nĐấu quân tức là tháng giêng lưu Nguyệt. Vì lấy tháng sinh và giờ sinh làm chuẩn đẩy ra, cho nên Đấu quân khác biệt, hàng năm cũng khác biệt.\nQuy tắc an Đấu quân: Lấy cung lưu niên Thái Tuế (tức lưu niên địa chi, Đấu quân năm sinh lấy địa chi năm sinh) an tháng giêng, nghịch đếm tới tháng sinh, lại lấy cung thuận chiều đếm đến giờ sinh thì dừng lại, Đấu quan an ở đây.\nĐấu quân năm sinh định ra, về sau từng năm Đấu quân thuận bàn mà đẩy, một năm một cung.\nQuy tắc an lưu Nguyệt: Lấy cung Đấu quân an tháng giêng, còn lại các lưu Nguyệt thuận bàn mà đẩy, một tháng một cung.」 [đợt 4b]",
+      "99986luck.com — 紫微斗数岁限的分析推断：流月、流日、流时的看法 (bản gốc tiếng Trung của bài trên) (http://www.99986luck.com/Newsshow.asp?id=483; bản lưu: docs/tham-khao/raw/nguon-dot4b/99986luck.com/news-483.txt, dòng 92-96; sha256 a555128ac4e5; truy cập 27/12/2026). Trích: 「1、定斗君及流月\n斗君即是流月的正月。因是以各人的生月和生时为准来推出的，所以各人的斗君不同，且每年不同。\n▲起斗君的规则：以流年的太岁（即流年地支，生年斗君以生年地支）所在宫起正月，逆数到出生月宫上，再以该宫起子时，顺数到出生时辰止，即在此宫安斗君。\n生年斗君定出后，以后逐年斗君可顺盘而推，一年一宫。\n▲起流月的规则：以斗君宫起正月，其余各流月顺盘而布，一月一宫。」 [đợt 4b]",
+      "紫微斗数心理网 chinazwds.com — 紫微斗数入门_预测的基本概念流程 (https://www.chinazwds.com/Home/ArticleDetails/820d3cf630984f1ebe2a3d8be8c6ec93; bản lưu: docs/tham-khao/raw/nguon-dot4b/chinazwds.com/ziwei-ru-men.txt, dòng 25; sha256 e83bc158c629; truy cập 27/12/2026). Trích: 「确定流年斗君的规则是：以流年宫作为起点，按逆时针顺序逐个宫位数月份，数至生月，然后以该宫位作为子时起，按每个宫位顺时针数时辰，至生时所在的宫位即为该流年的斗君，亦即该流年的正月。再顺时针依次得出二月、三月、四月……十二月。」 [đợt 4b]",
+      "国学典籍网 ab.newdu.com — 《紫微斗数精成》第02章 紫微斗数排盘方法步骤 (http://ab.newdu.com/book/s199617.html; bản lưu: docs/tham-khao/raw/nguon-dot4b/ab.newdu.com/book-s199617.txt, dòng 186-190; sha256 659d58204e9d; truy cập 27/12/2026). Trích: 「1、定斗君及流月\n斗君即是流月的正月。因是以各人的生月和生时为准来推出的，所以各人的斗君不同，且每年不同。\n起斗君的规则：以流年的太岁（即流年地支）所在宫起正月，逆数到出生月宫上，再以该宫起子时，顺数到出生时辰止，即在此宫安斗君。\n生年斗君定出后，以后逐年斗君可顺盘而推，一年一宫。\n起流月的规则：以斗君宫起正月，其余各流月顺盘而布，一月一宫。」 [đợt 4b]"
+    ],
+    "bienThe": [
+      {
+        "kieu": "tieu-han-nguoc",
+        "ten": "Chương 9 — cách 1",
+        "khoQuyet": "– Bắt đầu từ cung đã ghi được lưu niên tiểu hạn kể là tháng Giêng, đếm theo chiều nghịch đến tháng sinh, ngừng lại ở cung nào, kể cung đó là giờ Tý, rồi đếm theo chiều thuận đến giờ sinh, ngừng lại ở cung nào, kể cung đó là tháng Giêng, đoạn lần lượt lại theo chiều thuận, đếm tháng hai, tháng ba, tháng tư,… mỗi cung là một tháng.",
+        "nguon": "giáo trình Việt — hocvienlyso.org \"Chương 9: Lưu Nguyệt Hạn\" (https://hocvienlyso.org/chuong-9-luu-nguyet-han.html; dẫn theo trang huyenhocvadoisong.com), tải 2026-12-27 10:59 +0700; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-9-luu-nguyet-han.txt — dòng 144",
+        "congThuc": "tháng Giêng tại [chỉ số chi tiểu hạn của năm xem − (tháng sinh − 1) + giờ sinh] mod 12; cần tiểu hạn (năm xem ≥ năm sinh)"
+      },
+      {
+        "kieu": "tieu-han-thuan",
+        "ten": "Chương 9 — cách 2",
+        "khoQuyet": "– Bắt đầu từ cung đã ghi lưu niên tiểu hạn kể là tháng Giêng, đếm theo chiều thuận đến tháng sinh, ngừng lại ở cung nào, kể cung đó là giờ Tý, rồi đếm theo chiều thuận đến giờ sinh, ngừng lại ở cung nào, kể cung đó là tháng Giêng, đoạn lần lượt lại như trên, đếm tháng hai, tháng ba, tháng tư,… mỗi cung là một tháng.",
+        "nguon": "giáo trình Việt — hocvienlyso.org \"Chương 9: Lưu Nguyệt Hạn\" (https://hocvienlyso.org/chuong-9-luu-nguyet-han.html; dẫn theo trang huyenhocvadoisong.com), tải 2026-12-27 10:59 +0700; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-9-luu-nguyet-han.txt — dòng 146",
+        "congThuc": "tháng Giêng tại [chỉ số chi tiểu hạn của năm xem + (tháng sinh − 1) + giờ sinh] mod 12; cần tiểu hạn"
+      },
+      {
+        "kieu": "tieu-han",
+        "ten": "Chương 9 — cách 3",
+        "khoQuyet": "– Bắt đầu từ cung đã ghi lưu niên tiểu hạn kể là tháng Giêng, rồi chuyển theo chiều thuận, đếm tháng hai, tháng ba, tháng tư,… mỗi cung là một tháng.",
+        "nguon": "giáo trình Việt — hocvienlyso.org \"Chương 9: Lưu Nguyệt Hạn\" (https://hocvienlyso.org/chuong-9-luu-nguyet-han.html; dẫn theo trang huyenhocvadoisong.com), tải 2026-12-27 10:59 +0700; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-9-luu-nguyet-han.txt — dòng 148",
+        "congThuc": "tháng Giêng tại chính cung tiểu hạn của năm xem; cần tiểu hạn"
+      }
+    ],
+    "loiCuaTacGia": "「Trên đây là khởi lưu nguyệt hạn. Nhưng thường người ta hay dùng cách thứ nhất. Biên giả mong các vị nghiên cứu Tử Vi đẩu số thử nghiệm cả ba cách để xem cách nào chính xác hơn.」 (giáo trình Việt — hocvienlyso.org \"Chương 9: Lưu Nguyệt Hạn\" (https://hocvienlyso.org/chuong-9-luu-nguyet-han.html; dẫn theo trang huyenhocvadoisong.com), tải 2026-12-27 10:59 +0700; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-9-luu-nguyet-han.txt — dòng 150, 152)"
+  },
+  "thangNhuan": {
+    "cacCach": [
+      {
+        "ten": "Chia đôi tháng nhuận (上半月归上月，下半月归下月)",
+        "moTa": "《紫微斗数精成》: khi tính 斗君流月 gặp tháng nhuận thì chia đôi — mùng 1 (giờ Tý) → 15 (giờ Hợi) tính là tháng trước; 16 → 30 tính là tháng sau.",
+        "nguon": "国学典籍网 (ab.newdu.com) — 《紫微斗数精成》第02章 排盘方法步骤 (bản đủ): ⑥ xử lý tháng nhuận (mệnh bàn: nhuận tính như tháng sau; 斗君流月: chia nhuận đôi — 1→15 về tháng trước, 16→30 về tháng sau) + 定斗君及流月 / 定流日 / 定流时 (đoạn 1/2) (http://ab.newdu.com/book/s199617.html; bản lưu: docs/tham-khao/raw/tu-vi-dot3/ab.newdu.com/ziwei-pai-pan-fang-fa-s199617.txt, dòng 39–42; sha256 2d7346718557…)",
+        "trich": "６、闰月的处理： 分两种情况： ①在排命盘时，凡遇闰月出生的，作下一个月来推排，例如闰一月出生作二月来推排命盘，闰一月后的二月仍算二月；闰五月出生作六月来算，六月仍算六月，其余类推。 ②在推算斗君流月时，逢闰月则将闰月一分为二，上半月自初一子时起至十五日亥时止，归上月来推查吉凶；自十六日子时起，至三十日亥时止，则归下个月来推查吉凶。 闰月出生者，准确度会差，有些流派在推命盘时也用此法则来推排，本人亦主张在用上法不符合实际时可用此法试试。 ‖ (bản khác) ６、闰月的处理： 分两种情况： ①在排命盘时，凡遇闰月出生的，作下一个月来推排，例如闰一月出生作二月来推排命盘，闰一月后的二月仍算二月；闰五月出生作六月来算，六月仍算六月，其余类推。 ②在推算斗君流月时，逢闰月则将闰月一分为二，上半月自初一子时起至十五日亥时止，归上月来推查吉凶；自十六日子时起，至三十日亥时止，则归下个月来推查吉凶。 闰月出生者，准确度会差，有些流派在推命盘时也用此法则来推排，本人亦主张在用上法不符合实际时可用此法试试。",
+        "cheDoEngine": "nửa tháng (thangNhuan.cheDo \"nửa tháng\": sinh sau ngày 15 → tháng sinh +1)"
+      },
+      {
+        "ten": "Coi tháng nhuận là MỘT tháng",
+        "moTa": "lichngaytot.com: \"tháng nhuận … vẫn coi là 1 tháng, không phân biệt tháng trước hay tháng sau\".",
+        "nguon": "lichngaytot.com — \"Hướng dẫn các bước lập lá số tử vi\" (24/10/2022): cách tính Nguyệt hạn (cách 1 của Chương 9) + THÍ DỤ có đủ dữ kiện; tháng nhuận \"vẫn coi là 1 tháng\" (đoạn 2/2) (https://lichngaytot.com/tu-vi/cac-buoc-lap-la-so-tu-vi-304-217457.html; bản lưu: docs/tham-khao/raw/tu-vi-dot3/lichngaytot.com/cac-buoc-lap-la-so-tu-vi.txt, dòng 87–89; sha256 150e22934e0b…)",
+        "trich": "Lưu ý: Trong lá số thì quan trọng nhất là tháng và giờ âm lịch: Nếu tháng nhuận (tức 1 năm có 2 tháng âm lịch giống nhau) thì vẫn coi là 1 tháng, không phân biệt tháng trước hay tháng sau.",
+        "cheDoEngine": "theo số tháng (mặc định)"
+      },
+      {
+        "ten": "Tháng nhuận tính làm tháng sau (riêng cho MỆNH BÀN)",
+        "moTa": "《紫微斗数精成》: khi TẠO MỆNH BÀN, người sinh tháng nhuận được tính làm tháng sau («闰一月出生作二月来推排命盘»).",
+        "nguon": "《紫微斗数精成》第02章 排盘方法步骤 ⑥ xử lý tháng nhuận (国学典籍网) — câu cho MỆNH BÀN (http://ab.newdu.com/book/s199617.html; bản lưu: docs/tham-khao/raw/tu-vi-dot3/ab.newdu.com/ziwei-pai-pan-fang-fa-s199617.txt, dòng 40; sha256 2d7346718557…; truy cập 27/12/2026). Trích: 「在排命盘时，凡遇闰月出生的，作下一个月来推排，例如闰一月出生作二月来推排命盘，闰一月后的二月仍算二月；闰五月出生作六月来算，六月仍算六月，其余类推。」",
+        "trich": "在排命盘时，凡遇闰月出生的，作下一个月来推排，例如闰一月出生作二月来推排命盘，闰一月后的二月仍算二月；闰五月出生作六月来算，六月仍算六月，其余类推。",
+        "cheDoEngine": "thang-sau"
+      }
+    ],
+    "ghiChu": "Ba cách khác nhau — engine mặc định \"theo số tháng\" (khớp iztro fixLeap=false; nguồn: lichngaytot.com), tùy chọn \"nửa tháng\" (khớp iztro fixLeap=true; nguồn: 《紫微斗数精成》 cho 斗君流月) và tùy chọn \"thang-sau\" (《紫微斗数精成》 cho mệnh bàn; iztro không có); xem thang-nhuan.json."
+  },
+  "luuNhatLuuThoi": {
+    "luuNhat": {
+      "ten": "Lưu nhật (流日)",
+      "cachTinh": "Lấy cung của LƯU THÁNG cần xem kể là mùng 1, rồi thuận chiều, mỗi cung một ngày (mùng 2 cung kế, …); qua 12 ngày lặp lại.",
+      "nguon": "Học viện Lý số — \"Chương 10: Lưu Nhật Hạn\" (dẫn theo huyenhocvadoisong.com): từ cung lưu nguyệt kể là mồng một, thuận, mỗi cung một ngày (https://hocvienlyso.org/chuong-10-luu-nhat-han.html; bản lưu: docs/tham-khao/raw/tu-vi-dot3/hocvienlyso.org/chuong-10-luu-nhat-han.txt, dòng 142; sha256 78fe38abd213…) ‖ 国学典籍网 (ab.newdu.com) — 《紫微斗数精成》第02章 排盘方法步骤 (bản đủ): ⑥ xử lý tháng nhuận (mệnh bàn: nhuận tính như tháng sau; 斗君流月: chia nhuận đôi — 1→15 về tháng trước, 16→30 về tháng sau) + 定斗君及流月 / 定流日 / 定流时 (đoạn 2/2) (http://ab.newdu.com/book/s199617.html; bản lưu: docs/tham-khao/raw/tu-vi-dot3/ab.newdu.com/ziwei-pai-pan-fang-fa-s199617.txt, dòng 185–192; sha256 2d7346718557…)",
+      "trich": "Sau khi đã biết lưu nguyệt hạn của tháng định xem ở cung nào. Bắt đầu kể ngay cung đó là mồng một, rồi lần lượt theo chiều thuận, đến mồng hai, mồng ba, mồng bốn,… mỗi cung là một ngày. ‖ 下面介绍推算流月流日流时的方法，可作为分析流月流日流时用，不必排入命盘图中，但可注明生年斗君在某宫，以便推算逐年斗君： 1、定斗君及流月 斗君即是流月的正月。因是以各人的生月和生时为准来推出的，所以各人的斗君不同，且每年不同。 起斗君的规则：以流年的太岁（即流年地支）所在宫起正月，逆数到出生月宫上，再以该宫起子时，顺数到出生时辰止，即在此宫安斗君。 生年斗君定出后，以后逐年斗君可顺盘而推，一年一宫。 起流月的规则：以斗君宫起正月，其余各流月顺盘而布，一月一宫。 2、定流日：以流月所在的宫起初一，顺行十二宫，一日一宫，到月底最后一天止。 3、定流时：在流日所在的宫上起子时，顺布十二宫，每一个时辰占一宫。"
+    },
+    "luuThoi": {
+      "ten": "Lưu thời (流时)",
+      "cachTinh": "Lấy cung của LƯU NGÀY kể là giờ Tý, thuận chiều mỗi cung một giờ (giờ Sửu cung kế, …).",
+      "nguon": "国学典籍网 (ab.newdu.com) — 《紫微斗数精成》第02章 排盘方法步骤 (bản đủ): ⑥ xử lý tháng nhuận (mệnh bàn: nhuận tính như tháng sau; 斗君流月: chia nhuận đôi — 1→15 về tháng trước, 16→30 về tháng sau) + 定斗君及流月 / 定流日 / 定流时 (đoạn 2/2) (http://ab.newdu.com/book/s199617.html; bản lưu: docs/tham-khao/raw/tu-vi-dot3/ab.newdu.com/ziwei-pai-pan-fang-fa-s199617.txt, dòng 185–192; sha256 2d7346718557…) ‖ lichngaytot.com — \"Thời hạn\" (định nghĩa theo ngày: mùng 1 của tháng ở cung tháng đó, thuận đến ngày cần xem) (https://lichngaytot.com/tu-vi/cac-buoc-lap-la-so-tu-vi-304-217457.html; bản lưu: docs/tham-khao/raw/tu-vi-dot3/lichngaytot.com/cac-buoc-lap-la-so-tu-vi.txt, dòng 702–704; sha256 150e22934e0b…)",
+      "trich": "下面介绍推算流月流日流时的方法，可作为分析流月流日流时用，不必排入命盘图中，但可注明生年斗君在某宫，以便推算逐年斗君： 1、定斗君及流月 斗君即是流月的正月。因是以各人的生月和生时为准来推出的，所以各人的斗君不同，且每年不同。 起斗君的规则：以流年的太岁（即流年地支）所在宫起正月，逆数到出生月宫上，再以该宫起子时，顺数到出生时辰止，即在此宫安斗君。 生年斗君定出后，以后逐年斗君可顺盘而推，一年一宫。 起流月的规则：以斗君宫起正月，其余各流月顺盘而布，一月一宫。 2、定流日：以流月所在的宫起初一，顺行十二宫，一日一宫，到月底最后一天止。 3、定流时：在流日所在的宫上起子时，顺布十二宫，每一个时辰占一宫。 ‖ 4. Cách tính Thời hạn Thời hạn là 1 ngày, Ngày mùng 1 của tháng nào thì tính là cung tháng đó, theo chiều thuận để đếm đến ngày cần xem."
+    },
+    "thiDuKiemDuoc": {
+      "tong": "2/2 thí dụ khớp công thức Đẩu quân (thuận sau đó)",
+      "chiTiet": [
+        {
+          "thiDu": "lichngaytot: sinh tháng 5, giờ Dần, cung tiểu hạn năm xem = Tý → tháng Giêng ở Tuất; Hợi = 2, Mão = 6, Mùi = 10, Dậu = 12",
+          "quyTac": "Tuất",
+          "nguon": "Tuất",
+          "khop": true,
+          "cacThang": {
+            "1": "Tuất",
+            "2": "Hợi",
+            "3": "Tý",
+            "4": "Sửu",
+            "5": "Dần",
+            "6": "Mão",
+            "7": "Thìn",
+            "8": "Tỵ",
+            "9": "Ngọ",
+            "10": "Mùi",
+            "11": "Thân",
+            "12": "Dậu"
+          }
+        },
+        {
+          "thiDu": "hocvienlyso \"Can cung lưu nguyệt, lưu nhật\" (phi tinh mạn đàm 10): lưu niên mệnh ở Dậu, tháng sinh 9, giờ Hợi → Đẩu quân ở Tí (tháng 1), Sửu (tháng 2), Dần (tháng 3), Mão (tháng 4)",
+          "quyTac": "Tý",
+          "nguon": "Tý",
+          "khop": true,
+          "cacThang": {
+            "1": "Tý",
+            "2": "Sửu",
+            "3": "Dần",
+            "4": "Mão",
+            "5": "Thìn",
+            "6": "Tỵ",
+            "7": "Ngọ",
+            "8": "Mùi",
+            "9": "Thân",
+            "10": "Dậu",
+            "11": "Tuất",
+            "12": "Hợi"
+          }
+        }
+      ],
+      "ghiChu": "lichngaytot viết \"bắt đầu đếm giờ Tý tại cung Thân theo chiều nghịch đến Sửu tại cung Dậu, Dần tại cung Tuất\" nhưng phép đếm thực tế là THUẬN (Thân→Dậu→Tuất): chữ \"nghịch\" trong câu này là lỗi của nguồn, kết quả (Tuất) khớp công thức."
+    },
+    "nguonDauQuanThem": [
+      "Học viện Lý số — \"Lưu Nguyệt, lưu Nhật, lưu thời\" (Thôi diễn, theo 《紫微斗数精成》-like của Đại Đức Sơn Nhân): quy tắc an Đấu quân, lưu Nguyệt, lưu Nhật, lưu Thời (https://hocvienlyso.org/luu-nguyet-luu-nhat-luu-thoi.html; bản lưu: docs/tham-khao/raw/tu-vi-dot3/hocvienlyso.org/luu-nguyet-luu-nhat-luu-thoi.txt, dòng 21–25; sha256 c443c0ea5943…)",
+      "Học viện Lý số — \"Can cung lưu nguyệt, lưu nhật\" ([Phi tinh mạn đàm 10] 飞星漫谈十): cách Đẩu quân bằng ví dụ (lưu niên mệnh Dậu, tháng 9, giờ Hợi → Tí = tháng 1) + can cung lưu nguyệt/ngày bằng ngũ hổ độn (ghi chú) (https://hocvienlyso.org/can-cung-luu-nguyet-luu-nhat.html; bản lưu: docs/tham-khao/raw/tu-vi-dot3/hocvienlyso.org/can-cung-luu-nguyet-luu-nhat.txt, dòng 59; sha256 812afa6e9be2…)"
+    ],
+    "ghiChu": "Engine đã có 3 cách của Chương 9 trong dau-quan-luu-thang.json (kieuLuuThang). Đợt này bổ sung: nguồn chữ cho tháng nhuận (精成: chia đôi; lichngaytot: coi là 1 tháng — hai cách khác nhau, ghi cả hai), nguồn cho lưu nhật/lưu thời (ghi chú), và thí dụ kiểm được cho cách 1 Chương 9. Phép khởi tháng Giêng từ cung DẦN: KHÔNG tìm thấy nguồn chữ (chỉ 2 bài Facebook không tải được) — không nạp. [đợt 4b] Tìm lại: vẫn KHÔNG có nguồn chữ cho phép khởi tháng Giêng ở cung Dần — xem luuThang.ghiChu."
+  }
+}

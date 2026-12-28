@@ -1,0 +1,70 @@
+{
+  "source": "Tham số báo cáo luận năm — từ tài liệu 'Thuật toán Tử Bình & Kinh Dịch — tham chiếu tái sử dụng' user cung cấp kèm dự án (25/12/2026, kèm prototype tu-binh-dinh-mui-2027.html). Cơ sở: tiết khí thiên văn Meeus ch.25 (khớp thuật toán Hồ Ngọc Đức, TZ=7); Mai Hoa Dịch số Thiệu Ung — biến thể 'mệnh–vận' (tháng/giờ/ngày lấy từ lá số, chi số năm xem) là QUY ƯỚC RIÊNG của tài liệu, không phải nguyên văn cổ pháp. Toàn bộ phần chấm điểm là HEURISTIC được tài liệu tự dán nhãn (§12) — không thay bài luận tay.",
+  "methodFlag": "METHOD-HEURISTIC",
+  "diem": {
+    "goc": 6,
+    "dungThan": 1.5,
+    "dungKhacNo": 0.5,
+    "hop": 2,
+    "banHop": 1,
+    "trung": 0,
+    "hai": -1,
+    "xung": -2,
+    "hinh": -2,
+    "tuHinh": -1,
+    "trungTru": -0.5,
+    "canKhacCanVan": -1,
+    "capTuyetDoi": 3
+  },
+  "nguong": [
+    { "min": 9, "sao": 5, "ten": "Vượng nhất" },
+    { "min": 7, "sao": 4, "ten": "Vượng" },
+    { "min": 5, "sao": 3, "ten": "Trung" },
+    { "min": 3, "sao": 2, "ten": "Thủ" },
+    { "min": -99, "sao": 1, "ten": "Thủ nhất" }
+  ],
+  "quanHeChiDiem": {
+    "hop": "hop",
+    "tamhop": "hop",
+    "banhop": "banHop",
+    "xung": "xung",
+    "hinh": "hinh",
+    "tuHinh": "tuHinh",
+    "hai": "hai",
+    "trung": "trungTru"
+  },
+  "lucNguHanh": {
+    "note": "Nhãn quan hệ hành năm so với hành dụng thần.",
+    "labels": {
+      "dung": "Dụng · trợ lực",
+      "sinhDung": "Hỷ · trợ gián tiếp",
+      "dungSinh": "Tiết · chia sức",
+      "khacDung": "Kỵ · phản dụng",
+      "biKhac": "Bị chế · rèn trong khuôn",
+      "trungTinh": "Trung tính"
+    }
+  },
+  "phongDien": {
+    "note": "Mỗi phương diện sinh gạch đầu dòng tự động từ dữ kiện (Cơ hội từ tháng vượng + trợ dụng; Rủi ro từ tháng xung/hại + khắc; Hành động từ dụng thần).",
+    "suNghiep": {
+      "coHoi": "Tháng vượng ({thangVuong}) là cửa sổ showcase/ký kết; dụng thần {dung} được trợ — hiện diện và sản phẩm lên trước.",
+      "ruiRo": "Tháng xung/hại ({thangXau}) dễ va chạm tổ chức/cấp trên — không quyết định lớn lúc nóng.",
+      "hanhDong": "Mọi phản kháng chuyển thành đề xuất có số liệu; dùng cửa tháng tốt để đàm phán."
+    },
+    "taiChinh": {
+      "coHoi": "Tháng tài tinh vượng ({thangVuong}) — thu nhập và hợp đồng mở cửa.",
+      "ruiRo": "Tháng khắc dụng thần ({thangXau}) — chi vượt kế hoạch, đầu tư bốc đồng.",
+      "hanhDong": "Quỹ dự phòng trước vùng xấu; giao dịch lớn ký trong tháng vượng."
+    },
+    "tinhCamGiaDao": {
+      "coHoi": "Tháng hợp với nhật chi — gia đạo ấm, đối tác gần gũi.",
+      "ruiRo": "Tháng xung/hại nhật chi ({thangXau}) — dễ cãi vã việc nhỏ; hạ nhiệt sớm.",
+      "hanhDong": "Lịch gia đình đứng trước xã giao; quyết định lớn bàn cùng người thân."
+    },
+    "sucKhoe": {
+      "coHoi": "Tháng vượng giữ nhịp vận động ngoài trời theo hành dụng {dung}.",
+      "ruiRo": "Tháng xung chi ({thangXau}) — cẩn trọng di chuyển, dạ dày, ngủ đủ.",
+      "hanhDong": "Health-check định kỳ; không tăng cường độ tập trong tháng thủ."
+    }
+  }
+}

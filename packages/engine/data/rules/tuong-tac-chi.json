@@ -1,0 +1,237 @@
+{
+  "source": "Bảng tương tác địa chi — 《渊海子平》 & 《三命通会》: lục xung (六冲), lục hợp (六合), tam hợp hội cục (三合), lục hại (六害), lục hình (三刑 + tự hình). Bảng cặp là chuẩn chung kinh điển. Phần 'hoa' (hóa ngũ hành khi hợp) có biến thể giữa các sách — engine lấy quy ước phổ biến và ghi chú ở từng mục.",
+  "note": "Tất cả các cặp là dữ kiện kinh điển tất định; việc ghép cặp trong lá số (đạt điều kiện nào mới tính hợp/xung) là phương pháp luận, engine áp dụng mức đơn giản: mọi cặp xuất hiện giữa 4 chi đều được nêu, mức độ mạnh/yếu KHÔNG phán.",
+  "lucXung": {
+    "note": "Sáu cặp xung — chuẩn kinh điển, không có biến thể.",
+    "cacCap": [
+      [
+        "Tý",
+        "Ngọ"
+      ],
+      [
+        "Sửu",
+        "Mùi"
+      ],
+      [
+        "Dần",
+        "Thân"
+      ],
+      [
+        "Mão",
+        "Dậu"
+      ],
+      [
+        "Thìn",
+        "Tuất"
+      ],
+      [
+        "Tỵ",
+        "Hợi"
+      ]
+    ],
+    "yNghia": "Xung là va chạm trực tiếp giữa hai chi, động biến rõ rệt hơn hợp."
+  },
+  "lucHop": {
+    "note": "Sáu cặp hợp — chuẩn kinh điển. Cột 'hoa' là ngũ hành hóa theo quy ước phổ biến (một số sách ghi khác, đặc biệt cặp Ngọ-Mùi).",
+    "cacCap": [
+      {
+        "cap": [
+          "Tý",
+          "Sửu"
+        ],
+        "hoa": "Thổ"
+      },
+      {
+        "cap": [
+          "Dần",
+          "Hợi"
+        ],
+        "hoa": "Mộc"
+      },
+      {
+        "cap": [
+          "Mão",
+          "Tuất"
+        ],
+        "hoa": "Hỏa"
+      },
+      {
+        "cap": [
+          "Thìn",
+          "Dậu"
+        ],
+        "hoa": "Kim"
+      },
+      {
+        "cap": [
+          "Tỵ",
+          "Thân"
+        ],
+        "hoa": "Thủy"
+      },
+      {
+        "cap": [
+          "Ngọ",
+          "Mùi"
+        ],
+        "hoa": "Thổ"
+      }
+    ],
+    "yNghia": "Hợp là gắn kết, quy tụ giữa hai chi."
+  },
+  "tamHop": {
+    "note": "Bộ tam hợp hội cục — chuẩn kinh điển: đủ 3 chi mới thành hội; 2 chi chỉ là 'bán hợp' (nửa hội) — engine chỉ nêu khi đủ hoặc đủ 2 chi và ghi rõ là bán hợp.",
+    "cacBo": [
+      {
+        "bo": [
+          "Thân",
+          "Tý",
+          "Thìn"
+        ],
+        "hoa": "Thủy",
+        "ten": "Thân Tý Thìn hội Thủy"
+      },
+      {
+        "bo": [
+          "Hợi",
+          "Mão",
+          "Mùi"
+        ],
+        "hoa": "Mộc",
+        "ten": "Hợi Mão Mùi hội Mộc"
+      },
+      {
+        "bo": [
+          "Dần",
+          "Ngọ",
+          "Tuất"
+        ],
+        "hoa": "Hỏa",
+        "ten": "Dần Ngọ Tuất hội Hỏa"
+      },
+      {
+        "bo": [
+          "Tỵ",
+          "Dậu",
+          "Sửu"
+        ],
+        "hoa": "Kim",
+        "ten": "Tỵ Dậu Sửu hội Kim"
+      }
+    ]
+  },
+  "lucHai": {
+    "note": "Sáu cặp hại — chuẩn kinh điển.",
+    "cacCap": [
+      [
+        "Tý",
+        "Mùi"
+      ],
+      [
+        "Sửu",
+        "Ngọ"
+      ],
+      [
+        "Dần",
+        "Tỵ"
+      ],
+      [
+        "Mão",
+        "Thìn"
+      ],
+      [
+        "Thân",
+        "Hợi"
+      ],
+      [
+        "Dậu",
+        "Tuất"
+      ]
+    ],
+    "yNghia": "Hại là trở ngại âm thầm giữa hai chi."
+  },
+  "lucHinh": {
+    "note": "Bộ hình — chuẩn kinh điển: 3 bộ ba hình qua lại + cặp vô lễ + 4 chi tự hình.",
+    "boBaHinh": [
+      {
+        "bo": [
+          "Dần",
+          "Tỵ",
+          "Thân"
+        ],
+        "ten": "Hình vô ân"
+      },
+      {
+        "bo": [
+          "Sửu",
+          "Tuất",
+          "Mùi"
+        ],
+        "ten": "Hình tứ tình"
+      },
+      {
+        "bo": [
+          "Thìn",
+          "Ngọ",
+          "Dậu",
+          "Hợi"
+        ],
+        "ten": "Tự hình (từng chi tự hình với chính nó)"
+      }
+    ],
+    "capVoLe": [
+      [
+        "Tý",
+        "Mão"
+      ]
+    ],
+    "tuHinh": [
+      "Thìn",
+      "Ngọ",
+      "Dậu",
+      "Hợi"
+    ],
+    "yNghia": "Hình là ma lách, tổn hại khéo léo giữa các chi."
+  },
+  "tamHoi": {
+    "source": "Tam hội phương vị (三合會方) — chuẩn kinh điển chung: ba chi liền nhau hội thành phương vị.",
+    "cacHoi": [
+      {
+        "bo": [
+          "Dần",
+          "Mão",
+          "Thìn"
+        ],
+        "ten": "Tam hội phương Đông",
+        "hoa": "Mộc"
+      },
+      {
+        "bo": [
+          "Tỵ",
+          "Ngọ",
+          "Mùi"
+        ],
+        "ten": "Tam hội phương Nam",
+        "hoa": "Hỏa"
+      },
+      {
+        "bo": [
+          "Thân",
+          "Dậu",
+          "Tuất"
+        ],
+        "ten": "Tam hội phương Tây",
+        "hoa": "Kim"
+      },
+      {
+        "bo": [
+          "Hợi",
+          "Tý",
+          "Sửu"
+        ],
+        "ten": "Tam hội phương Bắc",
+        "hoa": "Thủy"
+      }
+    ]
+  }
+}

@@ -1,0 +1,377 @@
+[
+ {
+  "id": "l_an_khong",
+  "ten": "天空地劫诀 论本生时",
+  "tenViet": "Bài quyết Địa Không, Địa Kiếp — luận theo giờ sinh"
+ },
+ {
+  "id": "h_01_紫微_1",
+  "ten": "問紫微所主若何？",
+  "tenViet": "Hỏi Tử Vi chủ điều gì?"
+ },
+ {
+  "id": "h_01_紫微_2",
+  "ten": "問紫微所主若何？",
+  "tenViet": "Hỏi Tử Vi chủ điều gì?"
+ },
+ {
+  "id": "h_01_紫微_3",
+  "ten": "問紫微所主若何？",
+  "tenViet": "Hỏi Tử Vi chủ điều gì?"
+ },
+ {
+  "id": "h_02_天机_1",
+  "ten": "問天機所主如何？",
+  "tenViet": "Hỏi Thiên Cơ chủ điều gì?"
+ },
+ {
+  "id": "h_02_天机_2",
+  "ten": "問天機所主如何？",
+  "tenViet": "Hỏi Thiên Cơ chủ điều gì?"
+ },
+ {
+  "id": "h_02_天机_3",
+  "ten": "問天機所主如何？",
+  "tenViet": "Hỏi Thiên Cơ chủ điều gì?"
+ },
+ {
+  "id": "h_03_太阳_1",
+  "ten": "問太陽所主若何？",
+  "tenViet": "Hỏi Thái Dương chủ điều gì?"
+ },
+ {
+  "id": "h_03_太阳_2",
+  "ten": "問太陽所主若何？",
+  "tenViet": "Hỏi Thái Dương chủ điều gì?"
+ },
+ {
+  "id": "h_03_太阳_3",
+  "ten": "問太陽所主若何？",
+  "tenViet": "Hỏi Thái Dương chủ điều gì?"
+ },
+ {
+  "id": "h_04_武曲",
+  "ten": "問武曲星所主為何？",
+  "tenViet": "Hỏi Vũ Khúc chủ điều gì?"
+ },
+ {
+  "id": "h_05_天同",
+  "ten": "問天同星所主若何？",
+  "tenViet": "Hỏi Thiên Đồng chủ điều gì?"
+ },
+ {
+  "id": "h_06_廉贞",
+  "ten": "問廉貞所主若何？",
+  "tenViet": "Hỏi Liêm Trinh chủ điều gì?"
+ },
+ {
+  "id": "h_07_天府",
+  "ten": "問天府所主若何？",
+  "tenViet": "Hỏi Thiên Phủ chủ điều gì?"
+ },
+ {
+  "id": "h_08_太阴",
+  "ten": "問太陰星所主若何？",
+  "tenViet": "Hỏi Thái Âm chủ điều gì?"
+ },
+ {
+  "id": "h_09_贪狼",
+  "ten": "問貪狼所主若何？",
+  "tenViet": "Hỏi Tham Lang chủ điều gì?"
+ },
+ {
+  "id": "h_10_巨门",
+  "ten": "問巨門所主若何？",
+  "tenViet": "Hỏi Cự Môn chủ điều gì?"
+ },
+ {
+  "id": "h_11_天相_1",
+  "ten": "問天相星所主若何？",
+  "tenViet": "Hỏi Thiên Tướng chủ điều gì?"
+ },
+ {
+  "id": "h_11_天相_2",
+  "ten": "問天相星所主若何？",
+  "tenViet": "Hỏi Thiên Tướng chủ điều gì?"
+ },
+ {
+  "id": "h_12_天梁_1",
+  "ten": "問天梁星所主若何？",
+  "tenViet": "Hỏi Thiên Lương chủ điều gì?"
+ },
+ {
+  "id": "h_12_天梁_2",
+  "ten": "問天梁星所主若何？",
+  "tenViet": "Hỏi Thiên Lương chủ điều gì?"
+ },
+ {
+  "id": "h_13_七杀_1",
+  "ten": "問七殺星所主若何？",
+  "tenViet": "Hỏi Thất Sát chủ điều gì?"
+ },
+ {
+  "id": "h_13_七杀_2",
+  "ten": "問七殺星所主若何？",
+  "tenViet": "Hỏi Thất Sát chủ điều gì?"
+ },
+ {
+  "id": "h_14_破军",
+  "ten": "問破軍所主若何？",
+  "tenViet": "Hỏi Phá Quân chủ điều gì?"
+ },
+ {
+  "id": "h_15_文昌_1",
+  "ten": "問文昌星所主若何？",
+  "tenViet": "Hỏi Văn Xương chủ điều gì?"
+ },
+ {
+  "id": "h_15_文昌_2",
+  "ten": "問文昌星所主若何？",
+  "tenViet": "Hỏi Văn Xương chủ điều gì?"
+ },
+ {
+  "id": "h_16_文曲",
+  "ten": "问文曲星所主若何？",
+  "tenViet": "Hỏi Văn Khúc chủ điều gì?"
+ },
+ {
+  "id": "h_17_文昌_文曲_1",
+  "ten": "问流年昌曲若何？",
+  "tenViet": "Hỏi Văn Xương Văn Khúc lưu niên thế nào?"
+ },
+ {
+  "id": "h_17_文昌_文曲_2",
+  "ten": "问流年昌曲若何？",
+  "tenViet": "Hỏi Văn Xương Văn Khúc lưu niên thế nào?"
+ },
+ {
+  "id": "h_18_左辅",
+  "ten": "问左辅所主若何？",
+  "tenViet": "Hỏi Tả Phụ chủ điều gì?"
+ },
+ {
+  "id": "h_19_右弼_1",
+  "ten": "问右弼所主若何？",
+  "tenViet": "Hỏi Hữu Bật chủ điều gì?"
+ },
+ {
+  "id": "h_19_右弼_2",
+  "ten": "问右弼所主若何？",
+  "tenViet": "Hỏi Hữu Bật chủ điều gì?"
+ },
+ {
+  "id": "h_20_魁钺_1",
+  "ten": "问天魁天钺星所主若何？",
+  "tenViet": "Hỏi Thiên Khôi, Thiên Việt chủ điều gì?"
+ },
+ {
+  "id": "h_20_魁钺_2",
+  "ten": "问天魁天钺星所主若何？",
+  "tenViet": "Hỏi Thiên Khôi, Thiên Việt chủ điều gì?"
+ },
+ {
+  "id": "h_21_禄存_1",
+  "ten": "问禄存星所主若何？",
+  "tenViet": "Hỏi Lộc Tồn chủ điều gì?"
+ },
+ {
+  "id": "h_21_禄存_2",
+  "ten": "问禄存星所主若何？",
+  "tenViet": "Hỏi Lộc Tồn chủ điều gì?"
+ },
+ {
+  "id": "h_21_禄存_3",
+  "ten": "问禄存星所主若何？",
+  "tenViet": "Hỏi Lộc Tồn chủ điều gì?"
+ },
+ {
+  "id": "h_22_天马",
+  "ten": "问天马星所主若何？",
+  "tenViet": "Hỏi Thiên Mã chủ điều gì?"
+ },
+ {
+  "id": "h_23_化禄",
+  "ten": "问化禄星所主若何？",
+  "tenViet": "Hỏi Hóa Lộc chủ điều gì?"
+ },
+ {
+  "id": "h_24_化权",
+  "ten": "问化权星所主若何？",
+  "tenViet": "Hỏi Hóa Quyền chủ điều gì?"
+ },
+ {
+  "id": "h_25_化科",
+  "ten": "问化科星所主若何？",
+  "tenViet": "Hỏi Hóa Khoa chủ điều gì?"
+ },
+ {
+  "id": "h_26_化忌",
+  "ten": "问化忌星所主若何？",
+  "tenViet": "Hỏi Hóa Kỵ chủ điều gì?"
+ },
+ {
+  "id": "h_27_擎羊",
+  "ten": "问擎羊星所主若何？",
+  "tenViet": "Hỏi Kình Dương chủ điều gì?"
+ },
+ {
+  "id": "h_28_陀罗",
+  "ten": "问陀罗星所主若何？",
+  "tenViet": "Hỏi Đà La chủ điều gì?"
+ },
+ {
+  "id": "h_29_擎羊_陀罗_1",
+  "ten": "羊陀二星总论",
+  "tenViet": "Tổng luận hai sao Kình Dương, Đà La"
+ },
+ {
+  "id": "h_29_擎羊_陀罗_2",
+  "ten": "羊陀二星总论",
+  "tenViet": "Tổng luận hai sao Kình Dương, Đà La"
+ },
+ {
+  "id": "h_30_火星_1",
+  "ten": "问火星所主若何？",
+  "tenViet": "Hỏi Hỏa Tinh chủ điều gì?"
+ },
+ {
+  "id": "h_30_火星_2",
+  "ten": "问火星所主若何？",
+  "tenViet": "Hỏi Hỏa Tinh chủ điều gì?"
+ },
+ {
+  "id": "h_31_铃星_1",
+  "ten": "问铃星所主若何？",
+  "tenViet": "Hỏi Linh Tinh chủ điều gì?"
+ },
+ {
+  "id": "h_31_铃星_2",
+  "ten": "问铃星所主若何？",
+  "tenViet": "Hỏi Linh Tinh chủ điều gì?"
+ },
+ {
+  "id": "h_32_擎羊_陀罗",
+  "ten": "羊陀火铃四星总论",
+  "tenViet": "Tổng luận bốn sao Kình Dương, Đà La, Hỏa Tinh, Linh Tinh"
+ },
+ {
+  "id": "h_33_地劫",
+  "ten": "问天空地劫所主若何？",
+  "tenViet": "Hỏi Địa Không, Địa Kiếp chủ điều gì?"
+ },
+ {
+  "id": "h_34_天伤_天使",
+  "ten": "问天伤天使所主若何？",
+  "tenViet": "Hỏi Thiên Thương, Thiên Sứ chủ điều gì?"
+ },
+ {
+  "id": "h_35_天刑_1",
+  "ten": "问天刑星所主若何？",
+  "tenViet": "Hỏi Thiên Hình chủ điều gì?"
+ },
+ {
+  "id": "h_35_天刑_2",
+  "ten": "问天刑星所主若何？",
+  "tenViet": "Hỏi Thiên Hình chủ điều gì?"
+ },
+ {
+  "id": "h_36_天姚_1",
+  "ten": "问天姚星所主若何？",
+  "tenViet": "Hỏi Thiên Diêu chủ điều gì?"
+ },
+ {
+  "id": "h_36_天姚_2",
+  "ten": "问天姚星所主若何？",
+  "tenViet": "Hỏi Thiên Diêu chủ điều gì?"
+ },
+ {
+  "id": "h_37_天哭_天虚",
+  "ten": "问天哭天虚二星所主若何？",
+  "tenViet": "Hỏi Thiên Khốc, Thiên Hư chủ điều gì?"
+ },
+ {
+  "id": "l_dai_han",
+  "ten": "论大限十年祸福何如",
+  "tenViet": "Luận đại hạn mười năm họa phúc thế nào"
+ },
+ {
+  "id": "l_nhi_han",
+  "ten": "论二限太岁吉凶",
+  "tenViet": "Luận hai hạn (đại hạn, tiểu hạn), Thái Tuế cát hung"
+ },
+ {
+  "id": "l_nam_bac_dau",
+  "ten": "论行限分南北斗",
+  "tenViet": "Luận hành hạn chia Nam Đẩu, Bắc Đẩu"
+ },
+ {
+  "id": "l_luu_nien",
+  "ten": "论流年太岁吉凶星杀",
+  "tenViet": "Luận lưu niên Thái Tuế cát hung tinh sát"
+ },
+ {
+  "id": "l_duong_da_diep_binh",
+  "ten": "论羊陀迭并",
+  "tenViet": "Luận Dương Đà điệp bính"
+ },
+ {
+  "id": "l_that_sat_trung_phung",
+  "ten": "论七杀重逢",
+  "tenViet": "Luận Thất Sát trùng phùng"
+ },
+ {
+  "id": "l_ky_cat_1",
+  "ten": "论大小限星辰过十二宫遇十二支所忌诀",
+  "tenViet": "Luận sao của đại hạn, tiểu hạn đi qua mười hai cung gặp mười hai địa chi: điều kỵ (bài quyết)"
+ },
+ {
+  "id": "l_ky_cat_2",
+  "ten": "论大小限星辰过十二宫遇十二支所忌诀",
+  "tenViet": "Luận sao của đại hạn, tiểu hạn đi qua mười hai cung gặp mười hai địa chi: điều kỵ (bài quyết)"
+ },
+ {
+  "id": "l_ky_cat_3",
+  "ten": "论大小限星辰过十二宫遇十二支所忌诀",
+  "tenViet": "Luận sao của đại hạn, tiểu hạn đi qua mười hai cung gặp mười hai địa chi: điều kỵ (bài quyết)"
+ },
+ {
+  "id": "l_ky_cat_4",
+  "ten": "论大小限星辰过十二宫遇十二支所忌诀",
+  "tenViet": "Luận sao của đại hạn, tiểu hạn đi qua mười hai cung gặp mười hai địa chi: điều kỵ (bài quyết)"
+ },
+ {
+  "id": "l_ky_cat_5",
+  "ten": "论大小限星辰过十二宫遇十二支所忌诀",
+  "tenViet": "Luận sao của đại hạn, tiểu hạn đi qua mười hai cung gặp mười hai địa chi: điều kỵ (bài quyết)"
+ },
+ {
+  "id": "l_ky_cat_6",
+  "ten": "论大小限星辰过十二宫遇十二支所忌诀",
+  "tenViet": "Luận sao của đại hạn, tiểu hạn đi qua mười hai cung gặp mười hai địa chi: điều kỵ (bài quyết)"
+ },
+ {
+  "id": "l_ky_cat_7",
+  "ten": "论大小限星辰过十二宫遇十二支所忌诀",
+  "tenViet": "Luận sao của đại hạn, tiểu hạn đi qua mười hai cung gặp mười hai địa chi: điều kỵ (bài quyết)"
+ },
+ {
+  "id": "l_ky_cat_8",
+  "ten": "论大小限星辰过十二宫遇十二支所忌诀",
+  "tenViet": "Luận sao của đại hạn, tiểu hạn đi qua mười hai cung gặp mười hai địa chi: điều kỵ (bài quyết)"
+ },
+ {
+  "id": "l_ky_cat_ke_2",
+  "ten": "论大小限星辰过十二宫遇十二支所忌诀",
+  "tenViet": "Luận sao của đại hạn, tiểu hạn đi qua mười hai cung gặp mười hai địa chi: điều kỵ (bài quyết)"
+ },
+ {
+  "id": "m_van_岁君",
+  "ten": "",
+  "tenViet": "Thái Tuế lưu niên kỵ xung hai hạn: cát giảm họa, sát phá tài nhân vong"
+ },
+ {
+  "id": "m_van_斗君",
+  "ten": "",
+  "tenViet": "Đẩu Quân giữ mùng một tháng Giêng, đoán cát hung theo hạn tháng"
+ }
+]

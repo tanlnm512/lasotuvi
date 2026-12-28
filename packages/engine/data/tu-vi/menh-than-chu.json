@@ -1,0 +1,69 @@
+{
+  "source": "Mệnh chủ (命主) / Thân chủ (身主) — cổ thư 《紫微斗數全書》卷二 安命主 / 安身主 (https://zh.wikisource.org/wiki/紫微斗數全書/卷二, revid 1963110); Toàn Tập (bản dịch QNB) §29–§30 (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html); hocvienlyso.org Chương 4 (38)(39) (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html), \"BÀN VỀ MỆNH CHỦ – THÂN CHỦ\" (https://hocvienlyso.org/ban-ve-menh-chu-than-chu-trong-tu-vi-dau-so.html); 福山堂 (http://www.fushantang.com/1012/c/1012d/j4017.html); ncc.com.tw 安星訣 (https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm). Đối chiếu iztro 2.7.1 @1a7f2a9e37b0eef91d4928e37aa3c768102a6f39 (src/data/earthlyBranches.ts soul/body) — bảng sinh bởi packages/engine/scripts/bo-sung-tu-vi-dot2.py từ docs/tham-khao/tu-vi-nguon-dot2.json",
+  "khoQuyet": "《紫微斗數全書》卷二: 安命主 贪狼子宫，巨门丑亥宫，禄存寅戌宫，文曲卯酉宫，廉真申辰宫，武曲巳未宫，破军午宫。 假如午宫安命寻破军星在何宫即命主也，子宫安命寻贪狼星在何宫即命主也，左辅随丑至午，右弼随亥至午。 ‖ 《紫微斗數全書》卷二: 安身主 子午人火玲星，丑未人天相星，寅申人天梁星，卯酉人天同星，辰戌人文昌星，巳亥人天机星。 ‖ Toàn Tập (QNB): 29. Định Mệnh chủ quyết Tý thuộc Tham Lang Sửu Hợi Môn, Dần Tuất sinh nhân thuộc Lộc Tồn, Mão Dậu thuộc Văn, Tị Mùi Vũ, Thìn Thân Liêm túc, Ngọ Phá Quân. Phàm mệnh đều lấy Chi năm sinh làm chủ, giả như người sinh năm Tý thì Tham Lang là sao Mệnh chủ, như người sinh năm Sửu năm Hợi thì lấy Cự Môn làm sao Mệnh chủ. Ngoài ra cứ phỏng theo đó. ‖ Toàn Tập (QNB): 30. Định Thân chủ quyết Tức là “Thân chủ chiếu tinh quân” vậy. Tý Ngọ sinh nhân Linh Hỏa túc, Sửu Mùi Thiên Tướng, Dần Thân Lương, Mão Dậu Thiên Đồng thân chủ thị, Tị Hợi Thiên Cơ, Thìn Tuất Xương. Cũng lấy Chi năm sinh làm chủ, giả như người sinh năm Tý năm Ngọ thì lấy Hỏa Linh làm Thân Chủ, như người sinh năm Sửu năm Mùi thì lấy Thiên Tướng làm Thân Chủ, như sinh năm Dần Thân thì lấy Thiên Lương, sinh năm Mão Dậu thì lấy Thiên Đồng, sinh năm Tị Hợi thì lấy Thiên Cơ, sinh năm Thìn Tuất thì lấy Văn Xương. ‖ ncc.com.tw: 安命主：年支 訣曰：「子屬貪狼丑亥門 寅戌生人屬祿存 卯酉屬文巳未武 辰申廉宿午破軍」 ‖ ncc.com.tw: 安身主：年支 訣曰：「子午安身鈴火宿 丑未天相寅申梁 卯酉天同身主是 巳亥天機辰戌昌」",
+  "nguon": [
+    "cổ thư — \"紫微斗數全書 卷二 · 安命主 / 安身主 (Wikisource, revid 1963110) (đoạn 1/2)\" (https://zh.wikisource.org/wiki/紫微斗數全書/卷二), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-co-thu/",
+    "cổ thư — \"紫微斗數全書 卷二 · 安命主 / 安身主 (Wikisource, revid 1963110) (đoạn 2/2)\" (https://zh.wikisource.org/wiki/紫微斗數全書/卷二), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-co-thu/",
+    "giáo trình — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch QNB, §29–§30 (đoạn 1/2)\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+    "giáo trình — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch QNB, §29–§30 (đoạn 2/2)\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+    "trang web — \"hocvienlyso.org — Chương 4: An Sao Lá Số Tử Vi (Phần 2), mục (38)(39) + bảng (dẫn theo huyenhocvadoisong.com) (đoạn 1/2)\" (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+    "trang web — \"hocvienlyso.org — Chương 4: An Sao Lá Số Tử Vi (Phần 2), mục (38)(39) + bảng (dẫn theo huyenhocvadoisong.com) (đoạn 2/2)\" (https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+    "trang web — \"hocvienlyso.org — BÀN VỀ MỆNH CHỦ – THÂN CHỦ TRONG TỬ VI ĐẨU SỐ (Nguyễn Trọng Tuệ, 2022-08-19)\" (https://hocvienlyso.org/ban-ve-menh-chu-than-chu-trong-tu-vi-dau-so.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+    "giáo trình — \"Minh Tuệ — Cách an Mệnh chủ trong tử vi đẩu số (bảng chỉ còn trong ảnh đã chết; giữ 2 ví dụ chữ)\" (https://tuvisaigon.vn/cach-menh-chu-trong-tu-vi-dau.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+    "trang web — \"福山堂 — 紫微斗数基本功 (命主 theo cung Mệnh / 身主 theo chi năm) (đoạn 1/2)\" (http://www.fushantang.com/1012/c/1012d/j4017.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+    "trang web — \"福山堂 — 紫微斗数基本功 (命主 theo cung Mệnh / 身主 theo chi năm) (đoạn 2/2)\" (http://www.fushantang.com/1012/c/1012d/j4017.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+    "trang web — \"ncc.com.tw — 紫微教學「安星訣」: 安命主：年支 / 安身主：年支 (đoạn 1/2)\" (https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+    "trang web — \"ncc.com.tw — 紫微教學「安星訣」: 安命主：年支 / 安身主：年支 (đoạn 2/2)\" (https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/"
+  ],
+  "menhChu": {
+    "Tý": "Tham Lang",
+    "Sửu": "Cự Môn",
+    "Dần": "Lộc Tồn",
+    "Mão": "Văn Khúc",
+    "Thìn": "Liêm Trinh",
+    "Tỵ": "Vũ Khúc",
+    "Ngọ": "Phá Quân",
+    "Mùi": "Vũ Khúc",
+    "Thân": "Liêm Trinh",
+    "Dậu": "Văn Khúc",
+    "Tuất": "Lộc Tồn",
+    "Hợi": "Cự Môn"
+  },
+  "thanChu": {
+    "Tý": "Hỏa Linh",
+    "Sửu": "Thiên Tướng",
+    "Dần": "Thiên Lương",
+    "Mão": "Thiên Đồng",
+    "Thìn": "Văn Xương",
+    "Tỵ": "Thiên Cơ",
+    "Ngọ": "Hỏa Linh",
+    "Mùi": "Thiên Tướng",
+    "Thân": "Thiên Lương",
+    "Dậu": "Thiên Đồng",
+    "Tuất": "Văn Xương",
+    "Hợi": "Thiên Cơ"
+  },
+  "cachLay": {
+    "menhChuMacDinh": "chi năm sinh",
+    "menhChuTheo": {
+      "chi năm sinh": "Toàn Tập (QNB) §29 「Phàm mệnh đều lấy Chi năm sinh làm chủ」, hocvienlyso Chương 4 (38), ncc.com.tw 安命訣 (年支), Minh Tuệ; iztro khi algorithm='zhongzhou'",
+      "chi cung Mệnh": "cổ thư 《紫微斗數全書》卷二 安命主 「假如午宫安命寻破军星在何宫即命主也」, hocvienlyso BÀN VỀ MỆNH CHỦ, 福山堂; iztro mặc định"
+    },
+    "thanChu": "chi năm sinh — mọi nguồn (cổ thư 《紫微斗數全書》卷二 安身主 「子午人火玲星…」; Toàn Tập §30 「Cũng lấy Chi năm sinh làm chủ」)"
+  },
+  "thanChuIztro": {
+    "Tý": "Hỏa Tinh",
+    "Sửu": "Thiên Tướng",
+    "Dần": "Thiên Lương",
+    "Mão": "Thiên Đồng",
+    "Thìn": "Văn Xương",
+    "Tỵ": "Thiên Cơ",
+    "Ngọ": "Hỏa Tinh",
+    "Mùi": "Thiên Tướng",
+    "Thân": "Thiên Lương",
+    "Dậu": "Thiên Đồng",
+    "Tuất": "Văn Xương",
+    "Hợi": "Thiên Cơ"
+  },
+  "ghiChu": "Bảng 12 chi → sao của Mệnh chủ và Thân chủ giống nhau ở mọi nguồn (12/12); chỉ khác CHI DÙNG ĐỂ TRA của Mệnh chủ (cung Mệnh theo cổ thư Toàn Thư ↔ chi năm sinh theo Toàn Tập QNB, Minh Tuệ, Chương 4, ncc). Engine mặc định lấy Mệnh chủ theo CHI NĂM SINH (truyền thống Việt = Toàn Tập QNB), đổi được bằng tùy chọn menhChuTheo. Thân chủ tuổi Tý/Ngọ: cổ thư và Toàn Tập ghi 「火玲星」/「Linh Hỏa」 (= Hỏa Tinh + Linh Tinh) → engine ghi \"Hỏa Linh\"; hocvienlyso BÀN VỀ: Tý→Hỏa Tinh, Ngọ→Linh Tinh; Chương 4: Tý→Linh Tinh, Ngọ→Hỏa Tinh; 福山堂 và iztro: cả hai → Hỏa Tinh (xem thanChuIztro)."
+}

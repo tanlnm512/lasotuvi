@@ -1,0 +1,2 @@
+url	file	http	bytes	sha256	last-modified	ngay_tai
+https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm	gv-15-an-tinh-quyet.html	200	26934	ef36556697230632a0a0a81efd6121de30ebd76c2303af325e0578a9665b19d3	Mon, 07 Nov 2022 07:55:21 GMT	2026-12-27 10:46 +0700

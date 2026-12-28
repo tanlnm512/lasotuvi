@@ -1,0 +1,18 @@
+{
+  "source": "Bảng tương tác thiên can — 《渊海子平》: ngũ hợp thiên can (天干五合) và hóa ngũ hành (chuẩn chung ít biến thể). Thiên can khắc derive TẤT ĐỊNH từ bảng tương khắc ngũ hành (data/rules/can-chi.json) + cùng tính âm dương (cặp cùng khắc trực tiếp) — không cần bảng riêng, ghi quy tắc để truy vết.",
+  "nguHop": {
+    "note": "Năm cặp ngũ hợp thiên can và hành hóa — chuẩn kinh điển.",
+    "cacCap": [
+      { "cap": ["Giáp", "Kỷ"], "hoa": "Thổ" },
+      { "cap": ["Ất", "Canh"], "hoa": "Kim" },
+      { "cap": ["Bính", "Tân"], "hoa": "Thủy" },
+      { "cap": ["Đinh", "Nhâm"], "hoa": "Mộc" },
+      { "cap": ["Mậu", "Quý"], "hoa": "Hỏa" }
+    ],
+    "yNghia": "Ngũ hợp là gắn kết giữa hai thiên can."
+  },
+  "quyTacThienKhac": {
+    "source": "Quy tắc suy diễn tất định: can X khắc can Y khi hành(X) khắc hành(Y) (bảng nguHanhTuongKhac trong can-chi.json) và X, Y cùng tính âm dương — cặp khắc trực tiếp của kinh điển (Giáp khắc Mậu, Bính khắc Canh, Nhâm khắc Bính...). Cặp khác âm dương khắc nhau yếu hơn, engine vẫn nêu nhưng ghi 'khắc dị âm dương'.",
+    "yNghia": "Khắc là áp chế trực tiếp giữa hai thiên can."
+  }
+}

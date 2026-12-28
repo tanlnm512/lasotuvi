@@ -1,0 +1,30 @@
+{
+  "source": "Giờ địa chi (23:00-01:00 Tý, 01:00-03:00 Sửu, ... mỗi chi 2 giờ) — chuẩn chung kinh điển Tử Bình. Can của giờ tính bằng Quy tắc Ngũ Thử Độn (五鼠遁): 'Giáp Kỷ hoàn gia Giáp, Ất Canh Bính tác sơ, Bính Tân tùng Mậu khởi, Đinh Nhâm Canh Tử cư, Mậu Quý hà phương phát, Nhâm Tý chân chiểu đồ' — nghĩa là ngày mở đầu bằng can Giáp hoặc Kỷ thì giờ Tý bắt đầu bằng can Giáp, v.v. Đối chiếu trùng khớp LunarUtil.getTimeZhiIndex / logic thời trụ của lunar-typescript 1.8.8.",
+  "note": "Sinh 23:00-23:59 (Tý muộn): engine theo chuẩn kinh điển — ngày đổi tại giờ Tý, trụ nhật/thời tính theo NGÀY KẾ TIẾP (EightChar sect=1 của lunar-typescript).",
+  "gioTheoChi": [
+    { "chi": "Tý", "tu": 23, "den": 1 },
+    { "chi": "Sửu", "tu": 1, "den": 3 },
+    { "chi": "Dần", "tu": 3, "den": 5 },
+    { "chi": "Mão", "tu": 5, "den": 7 },
+    { "chi": "Thìn", "tu": 7, "den": 9 },
+    { "chi": "Tỵ", "tu": 9, "den": 11 },
+    { "chi": "Ngọ", "tu": 11, "den": 13 },
+    { "chi": "Mùi", "tu": 13, "den": 15 },
+    { "chi": "Thân", "tu": 15, "den": 17 },
+    { "chi": "Dậu", "tu": 17, "den": 19 },
+    { "chi": "Tuất", "tu": 19, "den": 21 },
+    { "chi": "Hợi", "tu": 21, "den": 23 }
+  ],
+  "nguThuDon": {
+    "Giáp": "Giáp",
+    "Kỷ": "Giáp",
+    "Ất": "Bính",
+    "Canh": "Bính",
+    "Bính": "Mậu",
+    "Tân": "Mậu",
+    "Đinh": "Canh",
+    "Nhâm": "Canh",
+    "Mậu": "Nhâm",
+    "Quý": "Nhâm"
+  }
+}

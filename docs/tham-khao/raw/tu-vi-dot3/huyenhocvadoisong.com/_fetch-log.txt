@@ -1,0 +1,7 @@
+url	file	http	bytes	sha256	content-type	last-modified	ngay_tai
+https://www.huyenhocvadoisong.com/wp-content/uploads/2019/11/8-1-1024x429.png	hh-8-1-1024x429	0					2026-12-27 19:48 +0700	ERROR
+https://www.huyenhocvadoisong.com/wp-content/uploads/2019/11/9-1-1024x425.png	hh-9-1-1024x425	0					2026-12-27 19:48 +0700	ERROR
+https://www.huyenhocvadoisong.com/wp-content/uploads/2019/11/8-1.png	hh-8-1	0					2026-12-27 19:48 +0700	ERROR
+https://www.huyenhocvadoisong.com/wp-content/uploads/2019/11/9-1.png	hh-9-1	0					2026-12-27 19:48 +0700	ERROR
+https://cdn.shortpixel.ai/client/q_glossy,ret_img,w_1024/https://www.huyenhocvadoisong.com/wp-content/uploads/2019/11/8-1-1024x429.png	hh-8-1-1024x429-shortpixel	302			text/html		2026-12-27 19:48 +0700	ERROR
+https://cdn.shortpixel.ai/client/q_glossy,ret_img,w_1024/https://www.huyenhocvadoisong.com/wp-content/uploads/2019/11/9-1-1024x425.png	hh-9-1-1024x425-shortpixel	302			text/html		2026-12-27 19:48 +0700	ERROR

@@ -1,0 +1,69 @@
+{
+  "source": "《渊海子平》(Uyên Hải Tử Bình) — chương luận Thiên Can Địa Chi; bảng can chi và ngũ hành là chuẩn chung của toàn bộ kinh điển Tử Bình. Đối chiếu trùng khớp LunarUtil.GAN / LunarUtil.ZHI của lunar-typescript 1.8.8.",
+  "thienCan": [
+    { "ten": "Giáp", "han": "甲", "nguHanh": "Mộc", "amDuong": "dương" },
+    { "ten": "Ất", "han": "乙", "nguHanh": "Mộc", "amDuong": "âm" },
+    { "ten": "Bính", "han": "丙", "nguHanh": "Hỏa", "amDuong": "dương" },
+    { "ten": "Đinh", "han": "丁", "nguHanh": "Hỏa", "amDuong": "âm" },
+    { "ten": "Mậu", "han": "戊", "nguHanh": "Thổ", "amDuong": "dương" },
+    { "ten": "Kỷ", "han": "己", "nguHanh": "Thổ", "amDuong": "âm" },
+    { "ten": "Canh", "han": "庚", "nguHanh": "Kim", "amDuong": "dương" },
+    { "ten": "Tân", "han": "辛", "nguHanh": "Kim", "amDuong": "âm" },
+    { "ten": "Nhâm", "han": "壬", "nguHanh": "Thủy", "amDuong": "dương" },
+    { "ten": "Quý", "han": "癸", "nguHanh": "Thủy", "amDuong": "âm" }
+  ],
+  "diaChi": [
+    { "ten": "Tý", "han": "子", "nguHanh": "Thủy", "amDuong": "dương" },
+    { "ten": "Sửu", "han": "丑", "nguHanh": "Thổ", "amDuong": "âm" },
+    { "ten": "Dần", "han": "寅", "nguHanh": "Mộc", "amDuong": "dương" },
+    { "ten": "Mão", "han": "卯", "nguHanh": "Mộc", "amDuong": "âm" },
+    { "ten": "Thìn", "han": "辰", "nguHanh": "Thổ", "amDuong": "dương" },
+    { "ten": "Tỵ", "han": "巳", "nguHanh": "Hỏa", "amDuong": "âm" },
+    { "ten": "Ngọ", "han": "午", "nguHanh": "Hỏa", "amDuong": "dương" },
+    { "ten": "Mùi", "han": "未", "nguHanh": "Thổ", "amDuong": "âm" },
+    { "ten": "Thân", "han": "申", "nguHanh": "Kim", "amDuong": "dương" },
+    { "ten": "Dậu", "han": "酉", "nguHanh": "Kim", "amDuong": "âm" },
+    { "ten": "Tuất", "han": "戌", "nguHanh": "Thổ", "amDuong": "dương" },
+    { "ten": "Hợi", "han": "亥", "nguHanh": "Thủy", "amDuong": "dương" }
+  ],
+  "nguHanhTuongSinh": {
+    "Mộc": "Hỏa",
+    "Hỏa": "Thổ",
+    "Thổ": "Kim",
+    "Kim": "Thủy",
+    "Thủy": "Mộc"
+  },
+  "nguHanhTuongKhac": {
+    "Mộc": "Thổ",
+    "Thổ": "Thủy",
+    "Thủy": "Hỏa",
+    "Hỏa": "Kim",
+    "Kim": "Mộc"
+  },
+  "hanVietCan": {
+    "甲": "Giáp",
+    "乙": "Ất",
+    "丙": "Bính",
+    "丁": "Đinh",
+    "戊": "Mậu",
+    "己": "Kỷ",
+    "庚": "Canh",
+    "辛": "Tân",
+    "壬": "Nhâm",
+    "癸": "Quý"
+  },
+  "hanVietChi": {
+    "子": "Tý",
+    "丑": "Sửu",
+    "寅": "Dần",
+    "卯": "Mão",
+    "辰": "Thìn",
+    "巳": "Tỵ",
+    "午": "Ngọ",
+    "未": "Mùi",
+    "申": "Thân",
+    "酉": "Dậu",
+    "戌": "Tuất",
+    "亥": "Hợi"
+  }
+}

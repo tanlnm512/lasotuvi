@@ -1,0 +1,290 @@
+[
+ {
+  "so": 33,
+  "tenHan": "遯",
+  "queTuHan": "遯：亨。小利貞。",
+  "queTu": "Độn: hanh. Lợi nhỏ cho chính bền.",
+  "daiTuongHan": "天下有山，遯；君子以遠小人，不惡而嚴。",
+  "daiTuong": "Trời dưới có núi là Độn — quân tử xa tiểu nhân, không ghét mà vẫn nghiêm.",
+  "ghiChu": []
+ },
+ {
+  "so": 34,
+  "tenHan": "大壯",
+  "queTuHan": "大壯：利貞。",
+  "queTu": "Đại Tráng: lợi giữ chính bền.",
+  "daiTuongHan": "雷在天上，大壯；君子以非禮弗履。",
+  "daiTuong": "Sấm trên trời là Đại Tráng — quân tử không phi lễ thì không bước.",
+  "ghiChu": []
+ },
+ {
+  "so": 35,
+  "tenHan": "晉",
+  "queTuHan": "晉：康侯用錫馬蕃庶，晝日三接。",
+  "queTu": "Tấn: Khang hầu được ban ngựa giống nhiều, trong ngày được vua tiếp ba lần.",
+  "daiTuongHan": "明出地上，晉；君子以自昭明德。",
+  "daiTuong": "Ánh sáng xuất trên đất là Tấn — quân tử tự làm sáng đức trong.",
+  "ghiChu": []
+ },
+ {
+  "so": 36,
+  "tenHan": "明夷",
+  "queTuHan": "明夷：利艱貞。",
+  "queTu": "Minh Di: lợi giữ chính bền trong gian khó.",
+  "daiTuongHan": "明入地中，明夷；君子以蒞眾，用晦而明。",
+  "daiTuong": "Sáng lặn vào đất là Minh Di — quân tử trị chúng, dùng kín mà vẫn sáng.",
+  "ghiChu": []
+ },
+ {
+  "so": 37,
+  "tenHan": "家人",
+  "queTuHan": "家人：利女貞。",
+  "queTu": "Gia Nhân: lợi chính bền của người nữ.",
+  "daiTuongHan": "風自火出，家人；君子以言有物，而行有恆。",
+  "daiTuong": "Gió xuất từ lửa là Gia Nhân — quân tử nói có thực, làm có đều.",
+  "ghiChu": []
+ },
+ {
+  "so": 38,
+  "tenHan": "睽",
+  "queTuHan": "睽：小事吉。",
+  "queTu": "Khuê: việc nhỏ thì tốt.",
+  "daiTuongHan": "上火下澤，睽；君子以同而異。",
+  "daiTuong": "Lửa trên đầm là Khuê — quân tử đồng mà vẫn khác.",
+  "ghiChu": []
+ },
+ {
+  "so": 39,
+  "tenHan": "蹇",
+  "queTuHan": "蹇：利西南，不利東北；利見大人，貞吉。",
+  "queTu": "Kiển: lợi phương Tây Nam, bất lợi Đông Bắc; lợi gặp người lớn — chính bền tốt.",
+  "daiTuongHan": "山上有水，蹇；君子以反身修德。",
+  "daiTuong": "Trên núi có nước là Kiển — quân tử quay về thân, tu sửa đức.",
+  "ghiChu": []
+ },
+ {
+  "so": 40,
+  "tenHan": "解",
+  "queTuHan": "解：利西南，无所往，其來復吉。有攸往，夙吉。",
+  "queTu": "Giải: lợi Tây Nam. Không có việc đi thì trở về là tốt; có việc đi thì sớm làm là tốt.",
+  "daiTuongHan": "雷雨作，解；君子以赦過宥罪。",
+  "daiTuong": "Sấm mưa nổi là Giải — quân tử tha lỗi, khoan tội.",
+  "ghiChu": []
+ },
+ {
+  "so": 41,
+  "tenHan": "損",
+  "queTuHan": "損：有孚，元吉。无咎，可貞，利有攸往。曷之用？二簋可用享。",
+  "queTu": "Tổn: có tín — rất tốt, không lỗi, giữ được, lợi việc đi. Dùng gì để cúng? Hai đĩa thô cũng đủ dâng.",
+  "daiTuongHan": "山下有澤，損；君子以懲忿窒欲。",
+  "daiTuong": "Dưới núi có đầm là Tổn — quân tử nén giận, khóa ham muốn.",
+  "ghiChu": []
+ },
+ {
+  "so": 42,
+  "tenHan": "益",
+  "queTuHan": "益：利有攸往。利涉大川。",
+  "queTu": "Ích: lợi việc đi xa, lợi bơi sông lớn.",
+  "daiTuongHan": "風雷，益；君子以見善則遷，有過則改。",
+  "daiTuong": "Gió với sấm là Ích — quân tử thấy thiện thì học theo, có lỗi thì sửa.",
+  "ghiChu": []
+ },
+ {
+  "so": 43,
+  "tenHan": "夬",
+  "queTuHan": "夬：揚于王庭，孚號，有厲，告自邑，不利即戎，利有攸往。",
+  "queTu": "Quải: tuyên bố nơi triều đình, kêu to có tín — có nguy. Báo trong đất mình, bất lợi dùng binh ngay; lợi việc đi xa.",
+  "daiTuongHan": "澤上于天，夬；君子以施祿及下，居德則忌。",
+  "daiTuong": "Đầm trên trời là Quải — quân tử ban lộc xuống dưới; ở đức mà kiêng nể thì tốt.",
+  "ghiChu": []
+ },
+ {
+  "so": 44,
+  "tenHan": "姤",
+  "queTuHan": "姤：女壯，勿用取女。",
+  "queTu": "Cấu: gái mạnh — chớ lấy làm vợ.",
+  "daiTuongHan": "天下有風，姤；后以施命誥四方。",
+  "daiTuong": "Trời dưới có gió là Cấu — bậc hậu ban mệnh lệnh cáo bốn phương.",
+  "ghiChu": []
+ },
+ {
+  "so": 45,
+  "tenHan": "萃",
+  "queTuHan": "萃：王假有廟，利見大人，亨。利貞。用大牲吉，利有攸往。",
+  "queTu": "Tụy: vua vào đền, lợi gặp người lớn — hanh. Lợi chính bền. Dùng vật tế lớn thì tốt, lợi việc đi xa.",
+  "daiTuongHan": "澤上于地，萃；君子以除戎器，戒不虞。",
+  "daiTuong": "Trên đất có đầm là Tụy — quân tử tuôn binh khí, đề phòng việc không ngờ.",
+  "ghiChu": []
+ },
+ {
+  "so": 46,
+  "tenHan": "升",
+  "queTuHan": "升：元亨，用見大人，勿恤，南征吉。",
+  "queTu": "Thăng: khởi đầu lớn hanh; dùng gặp người lớn, đừng lo — tiến về Nam thì tốt.",
+  "daiTuongHan": "地中生木，升；君子以順德，積小以高大。",
+  "daiTuong": "Trong đất mọc cây là Thăng — quân tử tu đức thuận, tích nhỏ nên cao lớn.",
+  "ghiChu": []
+ },
+ {
+  "so": 47,
+  "tenHan": "困",
+  "queTuHan": "困：亨，貞大人吉，无咎，有言不信。",
+  "queTu": "Khốn: hanh; chính bền — người lớn tốt, không lỗi; nhưng lời nói không được tin.",
+  "daiTuongHan": "澤无水，困；君子以致命遂志。",
+  "daiTuong": "Đầm không nước là Khốn — quân tử dốc sức theo chí lớn.",
+  "ghiChu": []
+ },
+ {
+  "so": 48,
+  "tenHan": "井",
+  "queTuHan": "井：改邑不改井，无喪无得，往來井井。汔至亦未繘井。羸其瓶，凶。",
+  "queTu": "Tỉnh: đổi ấp không đổi giếng, không mất không thêm, ra vào giếng vẫn giếng. Sợ gần mà chưa nhấc nước, làm đổ bình — xấu.",
+  "daiTuongHan": "木上有水，井；君子以勞民勸相。",
+  "daiTuong": "Trên cây có nước là Tỉnh — quân tử vất vả vì dân, khuyên giúp nhau.",
+  "ghiChu": []
+ },
+ {
+  "so": 49,
+  "tenHan": "革",
+  "queTuHan": "革：已日乃孚，元亨。利貞。悔亡。",
+  "queTu": "Cách: qua ngày Tỵ mới có tín — khởi đầu lớn hanh, lợi chính bền, ân hận tan.",
+  "daiTuongHan": "澤中有火，革；君子以治歷明時。",
+  "daiTuong": "Trong đầm có lửa là Cách — quân tử chỉnh lịch, sáng rõ thời thế.",
+  "ghiChu": []
+ },
+ {
+  "so": 50,
+  "tenHan": "鼎",
+  "queTuHan": "鼎：元吉，亨。",
+  "queTu": "Đỉnh: rất tốt, hanh thông.",
+  "daiTuongHan": "木上有火，鼎；君子以正位凝命。",
+  "daiTuong": "Trên cây có lửa là Đỉnh — quân tử chỉnh vị trí, giữ vững mệnh.",
+  "ghiChu": []
+ },
+ {
+  "so": 51,
+  "tenHan": "震",
+  "queTuHan": "震：亨。震來虩虩，笑言啞啞。震驚百里，不喪匕鬯。",
+  "queTu": "Chấn: hanh. Sấm tới sợ hãi, rồi cười nói vui vẻ. Sấm động trăm dặm — không đánh rơi muỗng rượu tế.",
+  "daiTuongHan": "洊雷，震；君子以恐懼修省。",
+  "daiTuong": "Sấm nối sấm là Chấn — quân tử trong sợ hãi mà tu tỉnh.",
+  "ghiChu": []
+ },
+ {
+  "so": 52,
+  "tenHan": "艮",
+  "queTuHan": "艮：艮其背，不獲其身，行其庭，不見其人，无咎。",
+  "queTu": "Cấn: ghim ở lưng, không thấy thân; đi trong sân, không gặp người — không lỗi.",
+  "daiTuongHan": "兼山，艮；君子以思不出其位。",
+  "daiTuong": "Núi chồng núi là Cấn — quân tử nghĩ không vượt khỏi vị trí mình.",
+  "ghiChu": []
+ },
+ {
+  "so": 53,
+  "tenHan": "漸",
+  "queTuHan": "漸：女歸吉，利貞。",
+  "queTu": "Tiệm: con gái về nhà chồng thì tốt, lợi chính bền.",
+  "daiTuongHan": "山上有木，漸；君子以居賢德，善俗。",
+  "daiTuong": "Trên núi có cây là Tiệm — quân tử ở đức hiền, cải thiện phong tục dần.",
+  "ghiChu": []
+ },
+ {
+  "so": 54,
+  "tenHan": "歸妹",
+  "queTuHan": "歸妹：征凶，无攸利。",
+  "queTu": "Quy Muội: đi vội thì xấu — không có lợi gì.",
+  "daiTuongHan": "澤上有雷，歸妹；君子以永終知敝。",
+  "daiTuong": "Trên đầm có sấm là Quy Muội — quân tử nghĩ cuối đường để biết chỗ hư.",
+  "ghiChu": []
+ },
+ {
+  "so": 55,
+  "tenHan": "豐",
+  "queTuHan": "豐：亨。王假之，勿憂，宜日中。",
+  "queTu": "Phong: hanh. Vua đạt tới — đừng lo, hợp lúc mặt trời giữa trời.",
+  "daiTuongHan": "雷電皆至，豐；君子以折獄致刑。",
+  "daiTuong": "Sấm với điện cùng tới là Phong — quân tử xét xử rõ, hình phạt tới nơi.",
+  "ghiChu": []
+ },
+ {
+  "so": 56,
+  "tenHan": "旅",
+  "queTuHan": "旅：小亨，旅貞吉。",
+  "queTu": "Lữ: nhỏ hanh; lữ hành chính bền thì tốt.",
+  "daiTuongHan": "山上有火，旅；君子以明慎用刑，而不留獄。",
+  "daiTuong": "Trên núi có lửa là Lữ — quân tử dùng hình sáng suốt cẩn thận, không để án treo.",
+  "ghiChu": []
+ },
+ {
+  "so": 57,
+  "tenHan": "巽",
+  "queTuHan": "巽：小亨。利有攸往。利見大人。",
+  "queTu": "Tốn: nhỏ hanh. Lợi việc đi xa, lợi gặp người lớn.",
+  "daiTuongHan": "隨風，巽；君子以申命行事。",
+  "daiTuong": "Gió theo gió là Tốn — quân tử lặp lại mệnh lệnh, hành sự.",
+  "ghiChu": []
+ },
+ {
+  "so": 58,
+  "tenHan": "兌",
+  "queTuHan": "兌：亨。利貞。",
+  "queTu": "Đoài: hanh thông, lợi chính bền.",
+  "daiTuongHan": "麗澤，兌；君子以朋友講習。",
+  "daiTuong": "Hai đầm liền là Đoài — quân tử cùng bạn bè bàn bạc, rèn luyện.",
+  "ghiChu": []
+ },
+ {
+  "so": 59,
+  "tenHan": "渙",
+  "queTuHan": "渙：亨，王假有廟，利涉大川，利貞。",
+  "queTu": "Hoán: hanh. Vua vào đền, lợi bơi sông lớn, lợi chính bền.",
+  "daiTuongHan": "風行水上，渙；先王以享于帝立廟。",
+  "daiTuong": "Gió chạy trên nước là Hoán — tiên vương dâng lễ Trời, lập miếu.",
+  "ghiChu": []
+ },
+ {
+  "so": 60,
+  "tenHan": "節",
+  "queTuHan": "節：亨。苦節不可貞。",
+  "queTu": "Tiết: hanh thông. Khổ tiết quá thì không giữ bền được.",
+  "daiTuongHan": "澤上有水，節；君子以制數度，議德行。",
+  "daiTuong": "Trên đầm có nước là Tiết — quân tử đặt mức độ, bàn đức hạnh.",
+  "ghiChu": []
+ },
+ {
+  "so": 61,
+  "tenHan": "中孚",
+  "queTuHan": "中孚：豚魚吉，利涉大川，利貞。",
+  "queTu": "Trung Phu: tín đến cá cũng cảm — tốt; lợi bơi sông lớn, lợi chính bền.",
+  "daiTuongHan": "澤上有風，中孚；君子以議獄緩死。",
+  "daiTuong": "Trên đầm có gió là Trung Phu — quân tử bàn án khoan mạng người.",
+  "ghiChu": []
+ },
+ {
+  "so": 62,
+  "tenHan": "小過",
+  "queTuHan": "小過：亨。利貞。可小事，不可大事。飛鳥遺之音，不宜上宜下，大吉。",
+  "queTu": "Tiểu Quá: hanh, lợi chính bền. Làm việc nhỏ được, việc lớn không. Tiếng chim để lại — hợp xuống, không hợp lên: rất tốt.",
+  "daiTuongHan": "山上有雷，小過；君子以行過乎恭，喪過乎哀，用過乎儉。",
+  "daiTuong": "Trên núi có sấm là Tiểu Quá — quân tử lễ hơn cần, ai hơn cần, dùng tiết kiệm hơn mức.",
+  "ghiChu": []
+ },
+ {
+  "so": 63,
+  "tenHan": "既濟",
+  "queTuHan": "既濟：亨小。利貞。初吉終亂。",
+  "queTu": "Ký Tế: hanh ở cái nhỏ, lợi chính bền. Đầu tốt — cuối loạn.",
+  "daiTuongHan": "水在火上，既濟；君子以思患而豫防之。",
+  "daiTuong": "Nước trên lửa là Ký Tế — quân tử nghĩ họa để phòng từ trước.",
+  "ghiChu": []
+ },
+ {
+  "so": 64,
+  "tenHan": "未濟",
+  "queTuHan": "未濟：亨。小狐汔濟，濡其尾，无攸利。",
+  "queTu": "Vị Tế: hanh. Cáo nhỏ gần qua sông mà ướt đuôi — chẳng có lợi gì.",
+  "daiTuongHan": "火在水上，未濟；君子以慎辨物居方。",
+  "daiTuong": "Lửa trên nước là Vị Tế — quân tử cẩn thận phân vật đúng chỗ của nó.",
+  "ghiChu": []
+ }
+]

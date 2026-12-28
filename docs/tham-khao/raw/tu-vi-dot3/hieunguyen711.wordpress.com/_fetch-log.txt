@@ -1,0 +1,4 @@
+url	file	http	bytes	sha256	last-modified	ngay_tai
+https://hieunguyen711.wordpress.com/2020/05/07/tieu-han-va-luu-nien-dai-han-trong-tu-vi-ly-so	tieu-han-va-luu-nien-dai-han.html	403				2026-12-27 19:53 +0700	ERROR DỪNG 403/429
+https://public-api.wordpress.com/wp/v2/sites/hieunguyen711.wordpress.com/posts?slug=cach-an-cac-sao-luu-trong-tu-vi-ly-so	public-api.wordpress.com (thử lấy bài qua API)	403			text/html (trang Checking your browser - thu thach JS)		2026-12-27 20:18 +0700	ERROR DUNG 403/429
+# GHI CHU 2026-12-27 20:18 +0700: site hieunguyen711.wordpress.com tra 403 cho curl (2 lan, ca khi them Referer/Accept); public-api.wordpress.com cung 403 (JS challenge). DUNG site. Bai "Cach an cac sao luu trong Tu Vi Ly So!" (2021-01-11) chi DOC duoc qua cong cu web_reader (khong co file raw -> KHONG dung lam trich).

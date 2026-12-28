@@ -1,0 +1,1450 @@
+{
+  "nguonDanhSach": "Nghiên cứu nguồn đợt 5 (28/12/2026) — BỘ QUY TẮC luận đại vận + lưu niên (hợp đồng giữa engine và data/rules/van-nam-luan.json): mỗi quy tắc có id (= kiểu engine phát ra), khoá (trường hợp), tham số {…} engine điền, đoạn cổ thư minh chứng (id trong tu-binh-van-nam-co-thu-dot5.json) và `vanBan` = câu luật tiếng Việt (DỊCH THAM KHẢO + áp vào trường hợp). `yNghia`/`dan` chỉ là hướng dẫn cho người lập bảng, không vào data.",
+  "quyTac": [
+    {
+      "id": "van.cauTruc",
+      "nhom": "van",
+      "ten": "Cách xét trụ vận: ở can xét kèm chi, đại vận nặng địa chi",
+      "loai": "data",
+      "coThu": [
+        "a01",
+        "d01"
+      ],
+      "chuDe": "Trụ vận {canChiVan} — cách xét",
+      "params": [
+        "canVan",
+        "chiVan",
+        "canChiVan",
+        "thapThanCan",
+        "hanhCan",
+        "hanhChi",
+        "nhatCan",
+        "hanhNhatCan",
+        "tangCan",
+        "thapThanTangCan"
+      ],
+      "khoa": {
+        "macDinh": {
+          "tone": "trung",
+          "yNghia": "Luôn phát ra cho mỗi đại vận.",
+          "dan": "Nêu can vận {canVan} (hành {hanhCan}) mang {thapThanCan} so với nhật can {nhatCan}; chi vận {chiVan} (hành {hanhChi}) chứa tàng can {tangCan} mang {thapThanTangCan}. Kết bằng phép của cổ thư: ở can thì xét kèm thần của địa chi, ở chi thì bỏ thiên can, đại vận nặng địa chi (a01); đại vận xem chi, tuế quân xem can (d01).",
+          "vanBan": "Xét trụ vận {canChiVan}: can vận {canVan} (hành {hanhCan}) đối với nhật can {nhatCan} mang {thapThanCan}, còn chi vận {chiVan} (hành {hanhChi}) chứa tàng can {tangCan} mang {thapThanTangCan}. 《三命通會》 chép phàm hành vận: vận ở thiên can thì kiêm dùng cả thần của địa chi, vận ở địa chi thì bỏ hẳn thần của thiên can, vì đại vận coi trọng địa chi; 《淵海子平》 cũng nói phép Tử Bình là đại vận xem chi, tuế quân xem can."
+        }
+      }
+    },
+    {
+      "id": "van.thapThan",
+      "nhom": "van",
+      "ten": "Vận theo thập thần — phép ví dụ của 《淵海子平》, có dị bản 《神峰通考》",
+      "loai": "data",
+      "coThu": [
+        "d02",
+        "e01"
+      ],
+      "chuDe": "{viTri} {hanh} — vận {nhomThapThan}",
+      "params": [
+        "canVan",
+        "chiVan",
+        "canChiVan",
+        "viTri",
+        "can",
+        "chi",
+        "hanh",
+        "nhomThapThan",
+        "nhatCan",
+        "hanhNhatCan"
+      ],
+      "khoa": {
+        "tyKiep": {
+          "tone": "hung",
+          "yNghia": "Hành vận cùng ngũ hành với nhật can (Tỷ Kiên / Kiếp Tài).",
+          "dan": "Dịch ý d02 cho trường hợp này: gọi là Kiếp tài bại tài, chủ khắc cha mẹ, khắc vợ, phá tài, tranh đấu.",
+          "vanBan": "{viTri} mang nhóm {nhomThapThan} (hành {hanh}) so với nhật can {nhatCan}: theo 《淵海子平》, ví như Giáp Ất gặp vận Dần Mão gọi là Kiếp Tài, bại tài, chủ khắc cha mẹ cùng khắc vợ, chuyện phá tài tranh đấu. Đây là phép ví dụ cố định của cổ thư, phải theo hỷ kỵ của cách cục mà suy, không thể bám một cách."
+        },
+        "xuat": {
+          "tone": "hung",
+          "yNghia": "Nhật can sinh ra hành vận (Thực Thần / Thương Quan).",
+          "dan": "Dịch ý d02: gọi là Thương quan, chủ khắc con cái, kiện tụng, tù ngục. KẾT bằng dị bản: 《神峰通考》 (e01) chép cùng vận ấy là chủ cát khánh, tăng sản — hai sách khác nhau, nêu cả hai.",
+          "vanBan": "{viTri} mang nhóm {nhomThapThan} (hành {hanh}) so với nhật can {nhatCan}: theo 《淵海子平》, vận này gọi là Thương Quan, chủ khắc con cái, kiện tụng, tù ngục; nhưng 《神峰通考》 chép dị bản cùng vận ấy lại chủ cát khánh, tăng thêm sản nghiệp — hai sách không đồng ý, nêu cả hai. Đây là phép ví dụ cố định của cổ thư, phải theo hỷ kỵ của cách cục mà suy, không thể bám một cách."
+        },
+        "quanSat": {
+          "tone": "trung",
+          "yNghia": "Hành vận khắc nhật can (Chính Quan / Thất Sát).",
+          "dan": "Dịch ý d02: xứ quan sát, chủ được danh; phát quá mức thì họa bệnh hiểm nghèo.",
+          "vanBan": "{viTri} mang nhóm {nhomThapThan} (hành {hanh}) so với nhật can {nhatCan}: theo 《淵海子平》, xứ quan sát này chủ được danh, nhưng phát vượt quá mức thì tai bệnh, ác tật. Đây là phép ví dụ cố định của cổ thư, phải theo hỷ kỵ của cách cục mà suy, không thể bám một cách."
+        },
+        "an": {
+          "tone": "cat",
+          "yNghia": "Hành vận sinh nhật can (Chính Ấn / Thiên Ấn).",
+          "dan": "Dịch ý d02: vận sinh khí ấn thụ, chủ cát khánh, tăng sản.",
+          "vanBan": "{viTri} mang nhóm {nhomThapThan} (hành {hanh}) so với nhật can {nhatCan}: theo 《淵海子平》, hành vận sinh khí ấn thụ chủ cát khánh, tăng thêm sản nghiệp. Đây là phép ví dụ cố định của cổ thư, phải theo hỷ kỵ của cách cục mà suy, không thể bám một cách."
+        },
+        "tai": {
+          "tone": "cat",
+          "yNghia": "Nhật can khắc hành vận (Chính Tài / Thiên Tài).",
+          "dan": "Dịch ý d02: vận tài, chủ danh lợi đều thông.",
+          "vanBan": "{viTri} mang nhóm {nhomThapThan} (hành {hanh}) so với nhật can {nhatCan}: theo 《淵海子平》, vận Tài chủ danh lợi đều thông. Đây là phép ví dụ cố định của cổ thư, phải theo hỷ kỵ của cách cục mà suy, không thể bám một cách."
+        }
+      },
+      "ghiChuKhoa": "MỌI câu của quy tắc này phải kết bằng lưu ý của chính cổ thư (cuối d02): đây là phép ví dụ cố định, phải suy theo hỷ kỵ của cách cục, không được cứng nhắc."
+    },
+    {
+      "id": "van.cuongNhuc",
+      "nhom": "van",
+      "ten": "Thân cường/nhược với vận — 干旺宜行衰运，干弱宜旺运",
+      "loai": "heuristic",
+      "coThu": [
+        "d03",
+        "c19",
+        "c20"
+      ],
+      "chuDe": "Thân {verdict} × {viTri} {hanh}",
+      "params": [
+        "canVan",
+        "chiVan",
+        "canChiVan",
+        "verdict",
+        "viTri",
+        "can",
+        "chi",
+        "hanh",
+        "quanHe",
+        "hanhNhatCan",
+        "nhatCan"
+      ],
+      "khoa": {
+        "cuong_hop": {
+          "tone": "cat",
+          "yNghia": "Thân CƯỜNG (theo engine) và vận {quanHe} với nhật can (khắc / tiết xuất).",
+          "dan": "Hợp phép can vượng nên đi vận suy (d03). Nhắc rõ: kết luận cường/nhược là phần heuristic của engine.",
+          "vanBan": "{viTri} mang hành {hanh} có quan hệ {quanHe} với nhật can {nhatCan}, trong khi engine heuristic xét thân {verdict}: thân cường mà vận đi hướng khắc tiết là hợp phép 《淵海子平》 chép can vượng nên hành vận suy, khi dư thừa thì bù cho chỗ thiếu. Lưu ý: nhãn cường nhược là phần heuristic của engine, câu cổ thư dùng để diễn giải."
+        },
+        "cuong_lech": {
+          "tone": "hung",
+          "yNghia": "Thân CƯỜNG mà vận sinh/trợ thêm nhật can.",
+          "dan": "Trái phép; dẫn c20: hành đã thịnh lại đi vận thịnh gọi là quá. Nhắc heuristic.",
+          "vanBan": "{viTri} mang hành {hanh} có quan hệ {quanHe} với nhật can {nhatCan}, trong khi engine heuristic xét thân {verdict}: thân cường lại được vận thêm sức là trái phép, 《五行精紀》 chép ngũ hành thịnh mà lại đi vận thịnh thì gọi là thái quá. Lưu ý: nhãn cường nhược là phần heuristic của engine."
+        },
+        "nhuoc_hop": {
+          "tone": "cat",
+          "yNghia": "Thân NHƯỢC (theo engine) và vận sinh/trợ nhật can.",
+          "dan": "Hợp phép can nhược nên đi vận vượng (d03); dẫn c19: mệnh có ngũ hành suy thì vận nên thịnh. Nhắc heuristic.",
+          "vanBan": "{viTri} mang hành {hanh} có quan hệ {quanHe} với nhật can {nhatCan}, trong khi engine heuristic xét thân {verdict}: thân nhược cần mượn khí vượng, hợp phép 《淵海子平》 chép can nhược nên hành vận vượng, và 《五行精紀》 chép trong mệnh ngũ hành suy thì vận nên thịnh. Lưu ý: nhãn cường nhược là phần heuristic của engine."
+        },
+        "nhuoc_lech": {
+          "tone": "hung",
+          "yNghia": "Thân NHƯỢC mà vận khắc/tiết xuất với nhật can.",
+          "dan": "Trái phép; dẫn c20: suy lại đi vận suy gọi là bất cập. Nhắc heuristic.",
+          "vanBan": "{viTri} mang hành {hanh} có quan hệ {quanHe} với nhật can {nhatCan}, trong khi engine heuristic xét thân {verdict}: thân nhược mà vận lại đi hướng khắc tiết là trái phép, 《五行精紀》 chép suy mà lại đi vận suy thì gọi là bất cập, ngũ hành bất cập thì trệ tắc, chìm đắm trì trệ. Lưu ý: nhãn cường nhược là phần heuristic của engine."
+        }
+      }
+    },
+    {
+      "id": "van.thieuThai",
+      "nhom": "van",
+      "ten": "Vận đến hành mà tứ trụ đang thiếu / đang quá đầy",
+      "loai": "heuristic",
+      "coThu": [
+        "c30",
+        "c31",
+        "c31b"
+      ],
+      "chuDe": "Vận {hanh} ({viTri}) — hành {thieuThai} trong tứ trụ",
+      "params": [
+        "canVan",
+        "chiVan",
+        "canChiVan",
+        "viTri",
+        "can",
+        "chi",
+        "hanh",
+        "thieuThai"
+      ],
+      "khoa": {
+        "thieu": {
+          "tone": "cat",
+          "yNghia": "Hành của vị trí vận là hành ÍT NHẤT trong tứ trụ gốc (theo cách đếm của engine).",
+          "dan": "Dẫn c30 (gốc thiếu hành nào, vận tới hành ấy ắt được bồi đắp) và c31 (hành vận phải mượn hành mà gốc thiếu thì mới thịnh). Nhắc: cách đếm ít/nhiều là quy ước heuristic.",
+          "vanBan": "{viTri} mang hành {hanh} — theo cách đếm heuristic của engine, đây là hành {thieuThai} trong tứ trụ gốc: 《五行精紀》 chép tứ trụ gốc vốn thiếu hành nào thì vận gặp hành ấy ắt vượng, gốc thiếu hành thì đi vận phải nhờ hành ấy mới thịnh, vậy vận này được bồi đắp cho chỗ thiếu của gốc."
+        },
+        "thai": {
+          "tone": "hung",
+          "yNghia": "Hành của vị trí vận là hành DÀY NHẤT trong tứ trụ gốc.",
+          "dan": "Dẫn c30 (hành vốn thịnh mà vận lại vào chỗ thịnh thì trì trệ) và c31b (gốc đã quá, vận cùng hành tất trì). Nhắc heuristic.",
+          "vanBan": "{viTri} mang hành {hanh} — theo cách đếm heuristic của engine, đây là hành {thieuThai} trong tứ trụ gốc: 《五行精紀》 chép gốc vốn thịnh mà vận lại nhập vào chỗ thịnh thì hành ấy nhất định trì trệ, như Thủy ắt tràn lan, Mộc ắt tắc nghẽn, Kim ắt gãy, Hỏa ắt khô, Thổ ắt trì trệ."
+        }
+      }
+    },
+    {
+      "id": "van.truongSinh",
+      "nhom": "van",
+      "ten": "Nhật can tại chi vận — 12 cung trường sinh",
+      "loai": "data",
+      "coThu": [
+        "a04",
+        "c18",
+        "d04"
+      ],
+      "chuDe": "Nhật can {nhatCan} tại chi vận {chiVan}: {truongSinh}",
+      "params": [
+        "canVan",
+        "chiVan",
+        "canChiVan",
+        "nhatCan",
+        "truongSinh"
+      ],
+      "khoa": {
+        "truongSinh": {
+          "tone": "cat",
+          "yNghia": "Giai đoạn Trường Sinh.",
+          "dan": "Dịch a04 (chủ việc sáng tạo, dựng mới) và c18 (một vận hanh thông).",
+          "vanBan": "Nhật can {nhatCan} tại chi vận {chiVan} bước vào giai đoạn {truongSinh}: 《三命通會》 chép phàm hành vận đến Trường Sinh chủ có việc kiến tạo, làm điều mới; theo ý 《五行精紀》, một vận như vậy là vận hanh thông."
+        },
+        "lamQuanDeVuong": {
+          "tone": "cat",
+          "yNghia": "Giai đoạn Lâm Quan hoặc Đế Vượng.",
+          "dan": "Dịch a04 (chủ hưng thịnh vui vẻ, phát phúc tiến tài, sinh con, việc vui về ruột thịt) và c18.",
+          "vanBan": "Nhật can {nhatCan} tại chi vận {chiVan} bước vào giai đoạn {truongSinh}: 《三命通會》 chép đến Lâm Quan, Đế Vượng chủ hưng thịnh vui mừng, phát phúc tiến tài, có điềm vui sinh con, sum họp ruột thịt; 《五行精紀》 cũng nói đại vận đến đất ấy chủ người thịnh vượng vui vẻ, phát quyền tiến của, trong một vận hanh thông."
+        },
+        "suyBenh": {
+          "tone": "hung",
+          "yNghia": "Giai đoạn Suy hoặc Bệnh.",
+          "dan": "Dịch a04 (nhiều việc thoái bại, phá tài, tật bệnh) và c18.",
+          "vanBan": "Nhật can {nhatCan} tại chi vận {chiVan} bước vào giai đoạn {truongSinh}: 《三命通會》 chép đến đất suy bệnh thì nhiều việc thoái bại, phá tài, bệnh tật; 《五行精紀》 cũng nói trong một vận nhiều thụt lùi, phá tài, việc bệnh tật suy hỏa."
+        },
+        "tuTuyet": {
+          "tone": "hung",
+          "yNghia": "Giai đoạn Tử hoặc Tuyệt.",
+          "dan": "Dịch a04 (chủ tang thương cốt nhục, bản thân suy họa u ám, trăm sự tắc nghẽn) và c18.",
+          "vanBan": "Nhật can {nhatCan} tại chi vận {chiVan} bước vào giai đoạn {truongSinh}: 《三命通會》 chép đến đất tử tuyệt chủ ruột thịt chết chóc, bản thân suy yếu gặp họa, u uất, trăm sự trắc trở tắc nghẽn; 《五行精紀》 cũng nói trong một vận ruột thịt chết tang, thân mình suy hỏa, trì độn u uất, trăm việc trở ngại."
+        },
+        "bai": {
+          "tone": "hung",
+          "yNghia": "Giai đoạn Mộc Dục (bại).",
+          "dan": "Dịch a04 (chủ lạc phách lười biếng, mê muội vì rượu sắc) và c18.",
+          "vanBan": "Nhật can {nhatCan} tại chi vận {chiVan} bước vào giai đoạn {truongSinh} (Mộc Dục): 《三命通會》 chép đến vận bại chủ khốn đốn tuột dốc, lười biếng, say đắm rượu sắc, u mê; 《五行精紀》 cũng nói đại vận đến nơi bại của ngũ hành chủ người sa sút, lười biếng, mê loạn rượu sắc."
+        },
+        "thaiMocDuongQuanDai": {
+          "tone": "trung",
+          "yNghia": "Giai đoạn Thai, Mộ (kho), Dưỡng hoặc Quan Đới.",
+          "dan": "Dịch a04 (trăm sự được mức trung bình, an khang bình dị) và c18. Ghi rõ quy ước: cổ thư gộp thai, kho, thành hình, quan đới; engine xếp Dưỡng vào nhóm này theo cách đọc thành hình = Dưỡng.",
+          "vanBan": "Nhật can {nhatCan} tại chi vận {chiVan} bước vào giai đoạn {truongSinh}: 《三命通會》 chép đến chỗ Thai, kho (Mộ), thành hình, Quan Đới thì trăm sự vừa phải, an khang bình dị; 《五行精紀》 cũng nói trong một vận trăm việc đều vừa phải, an khang bình dị. Quy ước của engine: cổ thư gộp Thai, kho (Mộ), thành hình, Quan Đới chung một nhóm, còn giai đoạn Dưỡng được xếp vào nhóm này theo cách đọc thành hình là Dưỡng."
+        }
+      },
+      "ghiChuKhoa": "Có thể nhắc thêm d04 (phép thứ hai: chết/tuyệt/suy/bại là hung; Đế vượng, Lâm quan, Lộc, Mã, quý nhân, sinh, dưỡng, quan đới, kho là cát)."
+    },
+    {
+      "id": "van.tuoi",
+      "nhom": "van",
+      "ten": "Lứa tuổi với giai đoạn vận — 《五行精紀》",
+      "loai": "data",
+      "coThu": [
+        "c21",
+        "c22"
+      ],
+      "chuDe": "Lứa tuổi {tuoi} × vận {canChiVan} (nhóm {giaiDoanChi})",
+      "params": [
+        "canVan",
+        "chiVan",
+        "canChiVan",
+        "tuoi",
+        "nhomTuoi",
+        "giaiHop",
+        "giaiDoanChi"
+      ],
+      "khoa": {
+        "hop": {
+          "tone": "trung",
+          "yNghia": "Vận rơi vào một trong ba lứa tuổi nêu ở c21 (10–20, 30–40, 50–60) và nhóm giai đoạn của vận khớp với lứa tuổi đó.",
+          "dan": "Nêu lứa tuổi {nhomTuoi} chỉ hợp hành {giaiHop} (dịch c21), vận {canChiVan} thuộc nhóm {giaiDoanChi} nên là HỢP.",
+          "vanBan": "Lứa tuổi {tuoi} thuộc nhóm {nhomTuoi}: theo 《五行精紀》, sinh vượng tuy cát mà chưa chắc cát, suy diệt tuy hung mà chưa chắc hung, lứa này chỉ nên đi nhóm giai đoạn {giaiHop}. Nay vận {canChiVan} thuộc nhóm {giaiDoanChi} nên là vận hợp lứa tuổi."
+        },
+        "lech": {
+          "tone": "hung",
+          "yNghia": "Vận rơi vào một trong ba lứa tuổi ấy nhưng nhóm giai đoạn của vận KHÔNG khớp.",
+          "dan": "Nêu lứa tuổi {nhomTuoi} chỉ hợp hành {giaiHop} (c21) mà vận {canChiVan} thuộc nhóm {giaiDoanChi} nên là TRÁI; dịch ví dụ c21 (già mà được mạch người trẻ, trẻ mà được mạch người già) và c22 gọi đây là vận ngược (運背).",
+          "vanBan": "Lứa tuổi {tuoi} thuộc nhóm {nhomTuoi}, vốn chỉ nên đi nhóm giai đoạn {giaiHop} theo 《五行精紀》, nay vận {canChiVan} lại thuộc nhóm {giaiDoanChi} nên là vận trái lứa: sách ấy ví như già mà được mạch người trẻ, trẻ mà được mạch người già, không phải điều nên; và gọi đáng đi sinh vượng mà không sinh vượng, đáng đi suy tuyệt mà không suy tuyệt là vận ngược (運背), hạng ấy ba hạn cực khổ, lận đật nhất."
+        }
+      }
+    },
+    {
+      "id": "van.cacThan",
+      "nhom": "van",
+      "ten": "Vận với Tài–Quan–Sát–Ấn–Thực trong tứ trụ gốc",
+      "loai": "data",
+      "coThu": [
+        "a02",
+        "a03"
+      ],
+      "chuDe": "{viTri} {hanh} × {tenThan} ({truCuaThan})",
+      "params": [
+        "canVan",
+        "chiVan",
+        "canChiVan",
+        "viTri",
+        "can",
+        "chi",
+        "hanh",
+        "tenThan",
+        "truCuaThan",
+        "nhatCan",
+        "hanhNhatCan"
+      ],
+      "khoa": {
+        "quan_sinh": {
+          "tone": "cat",
+          "yNghia": "Hành của vị trí vận SINH ra ngũ hành của sao Quan (Chính Quan) có trong tứ trụ gốc.",
+          "dan": "Dịch a02: Quan tinh muốn vận sinh ra nó (官欲运生).",
+          "vanBan": "{viTri} mang hành {hanh} sinh ra cho {tenThan} vốn có trong tứ trụ gốc tại {truCuaThan}: 《三命通會》 chép Quan muốn vận sinh nó, không muốn vận làm tổn nó — vậy vận này đúng ý Quan tinh."
+        },
+        "quan_thuong": {
+          "tone": "hung",
+          "yNghia": "Hành của vị trí vận KHẮC ngũ hành của Chính Quan trong tứ trụ gốc.",
+          "dan": "Dịch a02: Quan tinh không muốn vận làm tổn thương nó (不欲运伤).",
+          "vanBan": "{viTri} mang hành {hanh} khắc tổn {tenThan} vốn có trong tứ trụ gốc tại {truCuaThan}: 《三命通會》 chép Quan muốn vận sinh nó, không muốn vận làm tổn nó — vậy vận này làm tổn thương Quan tinh."
+        },
+        "sat_che": {
+          "tone": "cat",
+          "yNghia": "Hành của vị trí vận KHẮC ngũ hành của Thất Sát trong tứ trụ gốc.",
+          "dan": "Dịch a02: Sát tinh muốn vận chế ngự nó (煞欲运制).",
+          "vanBan": "{viTri} mang hành {hanh} chế ngự {tenThan} vốn có trong tứ trụ gốc tại {truCuaThan}: 《三命通會》 chép Sát muốn vận chế ngự nó, không muốn vận trợ giúp nó — vậy vận này chế phục được Sát tinh."
+        },
+        "sat_tro": {
+          "tone": "hung",
+          "yNghia": "Hành của vị trí vận SINH ra ngũ hành của Thất Sát trong tứ trụ gốc.",
+          "dan": "Dịch a02: Sát tinh không muốn vận trợ giúp nó (不欲运助).",
+          "vanBan": "{viTri} mang hành {hanh} sinh trợ {tenThan} vốn có trong tứ trụ gốc tại {truCuaThan}: 《三命通會》 chép Sát muốn vận chế ngự nó, không muốn vận trợ giúp nó — vậy vận này lại trợ mạnh Sát tinh."
+        },
+        "tai_phu": {
+          "tone": "cat",
+          "yNghia": "Hành của vị trí vận SINH ra ngũ hành của sao Tài (Chính Tài / Thiên Tài) trong tứ trụ gốc.",
+          "dan": "Dịch a02: Tài tinh muốn vận phù trợ (财欲运扶).",
+          "vanBan": "{viTri} mang hành {hanh} sinh phù {tenThan} vốn có trong tứ trụ gốc tại {truCuaThan}: 《三命通會》 chép Tài muốn vận phù trợ, không muốn vận cướp đoạt — vậy vận này phù trợ Tài tinh."
+        },
+        "tai_kiep": {
+          "tone": "hung",
+          "yNghia": "Hành của vị trí vận KHẮC ngũ hành của sao Tài trong tứ trụ gốc.",
+          "dan": "Dịch a02: Tài tinh không muốn vận kiếp đoạt (不欲运劫).",
+          "vanBan": "{viTri} mang hành {hanh} khắc {tenThan} vốn có trong tứ trụ gốc tại {truCuaThan}: 《三命通會》 chép Tài muốn vận phù trợ, không muốn vận cướp đoạt — vậy vận này như cướp đoạt Tài tinh."
+        },
+        "an_vuong": {
+          "tone": "cat",
+          "yNghia": "Hành của vị trí vận SINH ra ngũ hành của sao Ấn (Chính Ấn / Thiên Ấn) trong tứ trụ gốc.",
+          "dan": "Dịch a02: Ấn tinh muốn vận làm nó vượng (印欲运旺).",
+          "vanBan": "{viTri} mang hành {hanh} sinh nuôi {tenThan} vốn có trong tứ trụ gốc tại {truCuaThan}: 《三命通會》 chép Ấn muốn vận làm nó vượng, không muốn vận làm nó suy — vậy vận này làm vượng Ấn tinh."
+        },
+        "an_suy": {
+          "tone": "hung",
+          "yNghia": "Hành của vị trí vận KHẮC ngũ hành của sao Ấn trong tứ trụ gốc.",
+          "dan": "Dịch a02: Ấn tinh không muốn vận làm nó suy (不欲运衰).",
+          "vanBan": "{viTri} mang hành {hanh} khắc {tenThan} vốn có trong tứ trụ gốc tại {truCuaThan}: 《三命通會》 chép Ấn muốn vận làm nó vượng, không muốn vận làm nó suy — vậy vận này làm suy Ấn tinh."
+        },
+        "thuc_sinh": {
+          "tone": "cat",
+          "yNghia": "Hành của vị trí vận SINH ra ngũ hành của Thực Thần trong tứ trụ gốc.",
+          "dan": "Dịch a02: Thực thần muốn vận sinh nó (食欲运生).",
+          "vanBan": "{viTri} mang hành {hanh} sinh giúp {tenThan} vốn có trong tứ trụ gốc tại {truCuaThan}: 《三命通會》 chép Thực thần muốn vận sinh nó, không muốn vận mang Kiêu mà tuyệt — vậy vận này sinh cho Thực thần."
+        },
+        "thuc_tieu": {
+          "tone": "hung",
+          "yNghia": "Hành của vị trí vận KHẮC ngũ hành của Thực Thần trong tứ trụ gốc.",
+          "dan": "Dịch a02: Thực thần không muốn vận làm nó bị tiêu/tuyệt (不欲运枭绝).",
+          "vanBan": "{viTri} mang hành {hanh} khắc {tenThan} vốn có trong tứ trụ gốc tại {truCuaThan}: 《三命通會》 chép Thực thần muốn vận sinh nó, không muốn vận mang Kiêu (Thiên Ấn) mà tuyệt — vậy vận này như khiến Thực thần bị tiêu tuyệt."
+        },
+        "coQuan_lenQuan": {
+          "tone": "cat",
+          "yNghia": "Tứ trụ gốc có Chính Quan và vị trí vận (theo thập thần của can hoặc tàng can) cũng là Chính Quan.",
+          "dan": "Dịch a03: gốc có Quan, đi vận Quan thì phát quan (原有官，行官运发官).",
+          "vanBan": "Gốc tứ trụ vốn có {tenThan} tại {truCuaThan}, nay {viTri} mang hành {hanh} lại đứng trên {tenThan}: 《三命通會》 chép mệnh gốc vốn có Quan thì đi vận Quan phát Quan — vận này là vận phát Quan."
+        },
+        "coTai_lenTai": {
+          "tone": "cat",
+          "yNghia": "Tứ trụ gốc có sao Tài và vị trí vận (theo thập thần) cũng là Tài.",
+          "dan": "Dịch a03: gốc có Tài, đi vận Tài thì phát tài (原有财，行财运发财).",
+          "vanBan": "Gốc tứ trụ vốn có {tenThan} tại {truCuaThan}, nay {viTri} mang hành {hanh} lại đứng trên {tenThan}: 《三命通會》 chép mệnh gốc vốn có Tài thì đi vận Tài phát Tài — vận này là vận phát Tài."
+        }
+      },
+      "ghiChuKhoa": "Câu phải nêu rõ vị trí (Can vận / Chi vận), ngũ hành, tên sao và trụ chứa sao ({truCuaThan}), rồi mới dẫn câu cổ thư.",
+      "chuDeGhiChu": "[sửa phiên chính 28/12/2026 sau khi chạy thử CLI] chuDe cũ: 'Vận {viTri} {hanh} × {tenThan} ({truCuaThan})' → bỏ chữ \"Vận\" ở đầu vì {viTri} đã là \"Can vận\"/\"Chi vận\"\n"
+    },
+    {
+      "id": "van.chiGoc",
+      "nhom": "van",
+      "ten": "Chi vận với tứ trụ gốc — hợp / xung / hình / hại / phục ngâm / phản ngâm",
+      "loai": "data",
+      "coThu": [
+        "a05",
+        "c23",
+        "c27",
+        "b05",
+        "c28",
+        "c25",
+        "e03",
+        "e04",
+        "e05",
+        "e06",
+        "e07",
+        "c11"
+      ],
+      "chuDe": "Chi vận {chiVan} — {nhan} {tenTru}",
+      "params": [
+        "canVan",
+        "chiVan",
+        "canChiVan",
+        "chiTru",
+        "tenTru",
+        "cungTru",
+        "nhan"
+      ],
+      "khoa": {
+        "lucHop": {
+          "tone": "cat",
+          "yNghia": "Chi vận tạo cặp lục hợp với chi của một trụ gốc.",
+          "dan": "Dẫn a05 / c23 (hành vận tới chỗ lục hợp thì chủ việc tốt lành) và c27 (vận tới Lộc hợp, mệnh hợp, lục hợp cũng là vận hanh thông).",
+          "vanBan": "Chi vận {chiVan} tạo cặp {nhan} với chi {chiTru} của {tenTru} ({cungTru}): 《三命通會》 chép phàm hành vận đến trên lục hợp đều chủ điều tốt lành; 《五行精紀》 cũng nói vận đi đến Lộc hợp Mệnh, lục hợp là vận hanh thông, và tam hợp lục hợp mà gặp thì cát nặng, hung nhẹ."
+        },
+        "tamHop": {
+          "tone": "cat",
+          "yNghia": "Chi vận cùng hai chi trong tứ trụ gốc đủ bộ tam hợp.",
+          "dan": "Dẫn b05 (gặp tam hợp, lục hợp thì cát nặng hung nhẹ).",
+          "vanBan": "Chi vận {chiVan} {nhan} với chi {chiTru} của {tenTru} ({cungTru}) — cùng hai chi trong tứ trụ gốc đủ một bộ tam hợp: 《三命通會》 bản Tứ Khố chép tam hợp, lục hợp mà gặp thì cát nặng, hung nhẹ."
+        },
+        "banHop": {
+          "tone": "trung",
+          "yNghia": "Chi vận chỉ ghép bán hợp với một chi gốc.",
+          "dan": "Chỉ nêu dữ kiện: cổ thư ở đây nói về tam hợp đủ, không có câu riêng cho bán hợp.",
+          "vanBan": "Chi vận {chiVan} tạo cặp {nhan} với chi {chiTru} của {tenTru} ({cungTru}): cổ thư đã dẫn ở đây chỉ chép về tam hợp đủ và lục hợp, không có câu riêng cho bán hợp, nên đoạn này chỉ ghi nhận dữ kiện cặp bán hợp."
+        },
+        "hinh": {
+          "tone": "hung",
+          "yNghia": "Chi vận tạo cặp hình với chi của một trụ gốc.",
+          "dan": "Dẫn c28 (vận tới tam hình, lục hại… đều là vận hung).",
+          "vanBan": "Chi vận {chiVan} tạo cặp {nhan} với chi {chiTru} của {tenTru} ({cungTru}): 《五行精紀》 chép đại vận đi đến tam hình, lục hại, chỗ hung sát dồn dập đều là vận hung — cặp hình giữa chi vận và chi trụ gốc rơi đúng vào ý ấy."
+        },
+        "lucHai": {
+          "tone": "hung",
+          "yNghia": "Chi vận tạo cặp lục hại với chi của một trụ gốc.",
+          "dan": "Dẫn c28 (tam hình, lục hại đều là vận hung).",
+          "vanBan": "Chi vận {chiVan} tạo cặp {nhan} với chi {chiTru} của {tenTru} ({cungTru}): 《五行精紀》 chép đại vận đi đến lục hại, tam hình, chỗ hung sát dồn dập đều là vận hung — cặp hại giữa chi vận và chi trụ gốc rơi đúng vào ý ấy."
+        },
+        "phucNgam": {
+          "tone": "hung",
+          "yNghia": "Chi vận TRÙNG chi của một trụ gốc (phục ngâm; kể cả trường hợp tự hình).",
+          "dan": "Dẫn e03 (định nghĩa phục ngâm: đối chữ), c28, e05 (phản ngâm phục ngâm, khóc lóc ròng rã), e07 (sát phục ngâm, vận hạn gặp thì luận như nhau), c25.",
+          "vanBan": "Chi vận {chiVan} trùng chi {chiTru} của {tenTru} ({cungTru}), tạo cặp {nhan}: 《神峰通考》 giải phục ngâm là đối chiếu từng chữ (cùng chữ) mà suy, và cổ ca chép “phản ngâm phục ngâm, khóc lóc ròng rã; không hại mình thì cũng tổn hại người khác”, vận hạn gặp sát phục ngâm thì luận như nhau; 《五行精紀》 cũng chép vận đến trên phục ngâm mà gặp Tang – Điếu, Bạch Y, Phi Liêm, Cô – Quả, tuế hình khắc thân thì nhất định chủ tai ương, bất lợi cho họ hàng, chủ có tang phục."
+        },
+        "phanNgam": {
+          "tone": "hung",
+          "yNghia": "Chi vận XUNG chi của một trụ gốc (phản ngâm — mọi cặp lục xung giữa chi vận và chi trụ gốc).",
+          "dan": "Dẫn e04 (định nghĩa phản ngâm: đối cung xung), c28, e05, e07 (phản ngâm hại vợ con, cơ nghiệp khó thành), c11.",
+          "vanBan": "Chi vận {chiVan} xung chi {chiTru} của {tenTru} ({cungTru}), tạo cặp {nhan}: 《神峰通考》 giải phản ngâm là đối chiếu cung xung mà suy, và cổ ca chép “phản ngâm phục ngâm, khóc lóc ròng rã; không hại mình thì cũng tổn hại người khác”, lại nói phản ngâm không chỉ hại vợ con, cơ nghiệp khó thành, lập thân muộn; 《五行精紀》 cũng chép xung tức là phản ngâm, đại vận đi đến phản ngâm là vận hung."
+        }
+      },
+      "ghiChuKhoa": "Câu phải nêu chi vận, chi trụ, tên trụ ({tenTru}) và vai trò cung ({cungTru})."
+    },
+    {
+      "id": "van.thanSatGap",
+      "nhom": "van",
+      "ten": "Chi vận / can vận đi tới vị trí thần sát đã an trong lá số gốc",
+      "loai": "data",
+      "coThu": [
+        "a05",
+        "c13",
+        "c15",
+        "c26",
+        "c28",
+        "d04",
+        "c24",
+        "c16"
+      ],
+      "chuDe": "Thần sát mà {viTri} đi tới",
+      "params": [
+        "canVan",
+        "chiVan",
+        "canChiVan",
+        "viTri",
+        "dsCat",
+        "dsHung",
+        "gocCo"
+      ],
+      "khoa": {
+        "cat": {
+          "tone": "cat",
+          "yNghia": "Có cát sát trong lá số gốc đứng đúng tại chi (hoặc can) của vận.",
+          "dan": "Liệt kê {dsCat}. Dẫn c13 (tới đâu gặp Lộc, Mã, quý nhân thì cát), c15 (vận ở Lộc, Trường sinh, kho, Dịch mã… là năm/vận nhận phúc), a05, c26.",
+          "vanBan": "{viTri} đi tới đúng chỗ cát sát {dsCat} an sẵn trong lá số: 《五行精紀》 chép chỗ tới gặp Lộc Mã quý nhân thì cát, đại vận ở trên Lộc, Trường Sinh, kho, Dịch mã, Mã hợp, Lộc hợp, Mệnh hợp là năm người được phúc; mười vị như Trường Sinh, Lâm Quan, Đế Vượng, kho, Dịch mã, quý thần đều là vận đại hanh thông. 《三命通會》 cũng chép hành vận đến quý nhân, trên lục hợp và mang khí sinh vượng đều chủ điều tốt lành."
+        },
+        "hung": {
+          "tone": "hung",
+          "yNghia": "Có hung sát trong lá số gốc đứng đúng tại chi (hoặc can) của vận.",
+          "dan": "Liệt kê {dsHung}. Dẫn c13 (gặp hình sát thì hung), c16 (phục ngâm, phản ngâm, không vong, hung sát), d04, c28. Kết bằng chú của c13: tứ trụ gốc có sẵn sát này thì nặng, không có thì nhẹ — ở đây gốc {gocCo} mang sẵn.",
+          "vanBan": "{viTri} đi tới đúng chỗ hung sát {dsHung} an sẵn trong lá số: 《五行精紀》 chép gặp hình sát thì hung, đại vận đi đến phục ngâm, phản ngâm, Không Vong, tam hình, lục hại, chỗ hung sát dồn dập đều là vận hung; 《淵海子平》 cũng chép phục ngâm phản ngâm cùng Tử, Tuyệt, Suy, Bại thì hung. Kết theo chú của 《五行精紀》: cái gặp đó nếu năm sinh có sẵn thì cát hung đều nặng, không có thì nhẹ — ở đây gốc tứ trụ {gocCo} mang sẵn các sát này."
+        },
+        "khongVong": {
+          "tone": "hung",
+          "yNghia": "Chi vận rơi vào Không Vong của trụ ngày (đã nằm trong dsHung, câu này nói riêng).",
+          "dan": "Dẫn c24 (vận đang trong không vong, lúc sắp ra chưa ra, kỵ gặp năm hình xung hại), d04 (cái không thì hung), c16.",
+          "vanBan": "{viTri} đi tới đúng chỗ Không Vong {dsHung} của lá số: 《五行精紀》 chép vận đi trong Không Vong, lúc muốn ra mà chưa ra, kỵ gặp Thái Tuế hình xung kèm hại thì chín chết một sống, gặp ác sát cũng vậy; muốn biết năm gặp tai phải là đại vận ở trên phục ngâm, phản ngâm, Không Vong, hung sát. 《淵海子平》 cũng chép như gặp không vong thì hung."
+        }
+      }
+    },
+    {
+      "id": "van.nguHanh",
+      "nhom": "van",
+      "ten": "Ngũ hành vận với nhật chủ — 行年二運生我命者吉深…",
+      "loai": "data",
+      "coThu": [
+        "c05"
+      ],
+      "chuDe": "{viTri} {hanh} — {quanHe} nhật can {nhatCan} ({hanhNhatCan})",
+      "params": [
+        "canVan",
+        "chiVan",
+        "canChiVan",
+        "viTri",
+        "can",
+        "chi",
+        "hanh",
+        "quanHe",
+        "nhatCan",
+        "hanhNhatCan"
+      ],
+      "khoa": {
+        "sinhNhat": {
+          "tone": "cat",
+          "yNghia": "Hành của vị trí vận SINH nhật can.",
+          "dan": "Dịch c05: hành vận sinh ra mệnh ta thì cát sâu.",
+          "vanBan": "Theo cách xét ngũ hành vận với nhật chủ: {viTri} mang hành {hanh}, {quanHe} nhật can {nhatCan} (hành {hanhNhatCan}). 《五行精紀》 chép năm và vận đến nơi tương sinh, tỷ hợp thì cát, mà năm và vận sinh mệnh ta thì cát sâu."
+        },
+        "cungNhat": {
+          "tone": "cat",
+          "yNghia": "Hành của vị trí vận CÙNG ngũ hành với nhật can (tỷ hợp).",
+          "dan": "Dịch c05: tới chỗ tương sinh, tỷ hợp thì cát.",
+          "vanBan": "Theo cách xét ngũ hành vận với nhật chủ: {viTri} mang hành {hanh} {quanHe} nhật can {nhatCan} (hành {hanhNhatCan}) — cùng hành chính là tỷ hợp. 《五行精紀》 chép năm và vận đến nơi tương sinh, tỷ hợp thì cát.",
+          "vanBanGhiChu": "[sửa phiên chính 28/12/2026 sau khi chạy thử CLI] bỏ \"với\" vì nhãn cùng hành nay là \"cùng hành với\"\n"
+        },
+        "nhatSinh": {
+          "tone": "trung",
+          "yNghia": "Nhật can SINH hành của vị trí vận.",
+          "dan": "Dịch c05: mệnh ta sinh ra hành vận thì cát nông.",
+          "vanBan": "Theo cách xét ngũ hành vận với nhật chủ: {viTri} mang hành {hanh} {quanHe} nhật can {nhatCan} (hành {hanhNhatCan}). 《五行精紀》 chép mệnh ta sinh ngũ hành của năm và vận thì cát cạn."
+        },
+        "khacNhat": {
+          "tone": "hung",
+          "yNghia": "Hành của vị trí vận KHẮC nhật can.",
+          "dan": "Dịch c05: hành vận khắc ta thì hung nhiều.",
+          "vanBan": "Theo cách xét ngũ hành vận với nhật chủ: {viTri} mang hành {hanh}, {quanHe} nhật can {nhatCan} (hành {hanhNhatCan}). 《五行精紀》 chép năm và vận đến nơi tương khắc, không tỷ hợp thì hung, mà ngũ hành của năm và vận khắc mệnh ta thì hung nhiều."
+        },
+        "biNhatKhac": {
+          "tone": "trung",
+          "yNghia": "Nhật can KHẮC hành của vị trí vận.",
+          "dan": "Dịch c05: mệnh ta khắc hành vận thì hung ít.",
+          "vanBan": "Theo cách xét ngũ hành vận với nhật chủ: {viTri} mang hành {hanh} {quanHe} nhật can {nhatCan} (hành {hanhNhatCan}). 《五行精紀》 chép mệnh ta khắc ngũ hành của năm và vận thì hung ít."
+        }
+      },
+      "chuDeGhiChu": "[sửa phiên chính 28/12/2026 sau khi chạy thử CLI] chuDe cũ: '{viTri} {hanh} — {quanHe} với nhật can {nhatCan} ({hanhNhatCan})' → bỏ \"với\" vì nhãn quan hệ \"được sinh ra bởi\" / \"bị khắc bởi\" không hợp ngữ pháp với \"với\"; nhãn cùng hành đổi thành \"cùng hành với\" ở engine\n"
+    },
+    {
+      "id": "van.dungThan",
+      "nhom": "van",
+      "ten": "Vận với dụng thần — METHOD-HEURISTIC",
+      "loai": "heuristic",
+      "coThu": [
+        "a02"
+      ],
+      "chuDe": "{viTri} {hanh} với dụng thần {dungThan}",
+      "params": [
+        "canVan",
+        "chiVan",
+        "canChiVan",
+        "viTri",
+        "can",
+        "chi",
+        "hanh",
+        "dungThan"
+      ],
+      "khoa": {
+        "tro": {
+          "tone": "cat",
+          "yNghia": "Hành của vị trí vận cùng hành hoặc sinh ra hành dụng thần.",
+          "dan": "Định hướng trợ dụng (có thể nhắc a02: dụng thần muốn vận sinh). Nêu rõ đây là diễn giải heuristic.",
+          "vanBan": "{viTri} mang hành {hanh} cùng hành hoặc sinh ra hành dụng thần {dungThan} của lá số: vận này trợ cho dụng thần. Việc xét quan hệ vận với dụng thần là diễn giải heuristic của engine, có thể đối chiếu 《三命通會》 chép người có dụng thần thì muốn vận sinh nó cho thân."
+        },
+        "khacDung": {
+          "tone": "hung",
+          "yNghia": "Hành của vị trí vận khắc hành dụng thần.",
+          "dan": "Định hướng phản dụng, mọi việc cần cẩn trọng hơn. Nêu rõ heuristic.",
+          "vanBan": "{viTri} mang hành {hanh} khắc vào hành dụng thần {dungThan} của lá số: định hướng phản dụng, mọi việc trong vận này cần cẩn trọng hơn. Việc xét quan hệ vận với dụng thần là diễn giải heuristic của engine."
+        },
+        "biDungKhac": {
+          "tone": "trung",
+          "yNghia": "Hành của vị trí vận bị hành dụng thần khắc.",
+          "dan": "Dụng thần đang kiềm chế vận — không phá dụng nhưng cũng không trợ. Nêu rõ heuristic.",
+          "vanBan": "{viTri} mang hành {hanh} bị hành dụng thần {dungThan} khắc: dụng thần đang kiềm chế vận, không phá dụng thần nhưng cũng không trợ dụng. Việc xét quan hệ vận với dụng thần là diễn giải heuristic của engine."
+        },
+        "trungTinh": {
+          "tone": "trung",
+          "yNghia": "Không thuộc các trường hợp trên.",
+          "dan": "Vận trung tính với dụng thần. Nêu rõ heuristic.",
+          "vanBan": "{viTri} mang hành {hanh} trung tính với dụng thần {dungThan} của lá số, không sinh trợ cũng không khắc phá. Việc xét quan hệ vận với dụng thần là diễn giải heuristic của engine."
+        }
+      }
+    },
+    {
+      "id": "nam.cauTruc",
+      "nhom": "nam",
+      "ten": "Cách xét trụ năm: tuế quân xem can",
+      "loai": "data",
+      "coThu": [
+        "d01",
+        "a01"
+      ],
+      "chuDe": "Năm {nam} ({tuoi} tuổi) {canChiNam} — cách xét",
+      "params": [
+        "nam",
+        "tuoi",
+        "canNam",
+        "chiNam",
+        "canChiNam",
+        "thapThanNam",
+        "hanhNam",
+        "hanhChiNam",
+        "nhatCan",
+        "hanhNhatCan",
+        "tangCan",
+        "thapThanTangCan"
+      ],
+      "khoa": {
+        "macDinh": {
+          "tone": "trung",
+          "yNghia": "Luôn phát ra cho mỗi năm.",
+          "dan": "Nêu can năm {canNam} (hành {hanhNam}) mang {thapThanNam} so với nhật can {nhatCan}; chi năm {chiNam} (hành {hanhChiNam}) chứa tàng can {tangCan} mang {thapThanTangCan}. Kết bằng phép cổ thư: tuế quân xem can, đại vận xem chi (d01); ở can xét kèm chi (a01).",
+          "vanBan": "Năm {nam} ({tuoi} tuổi) là lưu niên {canChiNam}: theo phép Tử Bình trong 《淵海子平》 — đại vận xem chi, tuế quân xem can — xét can năm {canNam} hành {hanhNam} so với nhật can {nhatCan} (hành {hanhNhatCan}), cho ra {thapThanNam}; theo 《三命通會》, vận ở can thì kiêm dùng cả thần của địa chi, nên xét kèm chi năm {chiNam} hành {hanhChiNam} chứa tàng can {tangCan} mang {thapThanTangCan}."
+        }
+      }
+    },
+    {
+      "id": "nam.tuVan",
+      "nhom": "nam",
+      "ten": "Năm với đại vận — vua tôi hòa / hình chiến (các sách không đồng ý thì nêu cả)",
+      "loai": "data",
+      "coThu": [
+        "a06",
+        "a14",
+        "b01",
+        "b02",
+        "b04",
+        "b06",
+        "c04",
+        "d05",
+        "d06",
+        "d07",
+        "e01",
+        "d14",
+        "a13",
+        "b03",
+        "c29",
+        "c17",
+        "d11"
+      ],
+      "chuDe": "Năm {canChiNam} × vận {canChiVan} — {nhan}",
+      "params": [
+        "nam",
+        "tuoi",
+        "canNam",
+        "chiNam",
+        "canChiNam",
+        "canVan",
+        "chiVan",
+        "canChiVan",
+        "nhan"
+      ],
+      "khoa": {
+        "canVanKhacNam": {
+          "tone": "hung",
+          "yNghia": "Can vận KHẮC can năm (vận khắc năm).",
+          "dan": "Dẫn a14 (càng kỵ vận khắc năm, chủ phá hao, chuyện tang), d05, d06 (vận khắc năm thì hung), e01 (vận xung năm thì rất bất lợi). BẮT BUỘC nêu ý ngược ở b01: chú của bản 四庫本 nói vận khắc Thái Tuế thì họa nhẹ nhưng các sách 淵源, 淵海 đều coi vận khắc năm là nặng — trình bày trung thực, không tự chọn.",
+          "vanBan": "năm {canChiNam} đối với vận {canChiVan}: 《三命通會》 chép đại vận không nên với Thái Tuế tương khắc tương xung, điều kiêng nhất là vận khắc năm, cùng nghĩa với nhật phạm tuế quân, chủ phá tán hao tài và việc tang; 《淵海子平》 coi vận khắc năm thì hung, dẫu nhật can không khắc năm vẫn lo vận khắc tuế quân, chủ phá hao và việc tang; 《神峰通考》 bảo vận xung năm thì rất bất lợi. Ý khác: chú bản 四庫全書本 của 《三命通會》 giải vận khắc Thái Tuế thì họa nhẹ, nhưng chú ấy cũng xét các sách 《淵源》, 《淵海》 đều lấy vận khắc năm là nặng, tức nghĩa của nhật phạm tuế quân; có quý nhân, Lộc, Mã giải thì hơi cát, bát tự có cứu thì không lo.",
+          "vanBanGhiChu": "[sửa phiên chính 28/12/2026 sau khi chạy thử CLI] bỏ đầu câu \"{nhan} — \" vì chuDe \"Năm … × vận … — {nhan}\" đã ghi nhãn\n"
+        },
+        "canNamKhacVan": {
+          "tone": "trung",
+          "yNghia": "Can năm KHẮC can vận (năm khắc vận).",
+          "dan": "Dẫn d06 (năm xung khắc vận thì cát), e01 (năm xung vận thì lại cát). Nêu ý ngược: b06 (năm khắc vận thì hung, người ly tán của cải) và b01 (năm khắc vận thì họa nhẹ hơn vận khắc năm).",
+          "vanBan": "năm {canChiNam} đối với vận {canChiVan}: 《淵海子平》 chép năm xung khắc vận thì cát, còn vận khắc năm thì hung, 《神峰通考》 cũng bảo năm xung vận thì lại cát. Ý ngược lại: 《三命通會》 bản 四庫 chép tuế khắc vận thì hung, người ly tán, tài sản tan tành; chú sách giải rằng năm khắc vận thì họa nhẹ hơn vận khắc năm.",
+          "vanBanGhiChu": "[sửa phiên chính 28/12/2026 sau khi chạy thử CLI] bỏ đầu câu \"{nhan} — \" vì chuDe \"Năm … × vận … — {nhan}\" đã ghi nhãn\n"
+        },
+        "chiXung": {
+          "tone": "hung",
+          "yNghia": "Chi năm XUNG chi vận.",
+          "dan": "Dẫn b01 + b02 (năm xung vận thì họa nặng — ví dụ tác giả năm ấy bị bãi quan, mất mẹ), b04 (tuế quân xung/áp vận chủ hung tai), c04 (Thái Tuế hình vận chủ phá tài), c29. Nêu ý ngược: d06 và e01 chép năm xung vận là cát.",
+          "vanBan": "năm {canChiNam} đối với vận {canChiVan}: chú 《三命通會》 四庫本 coi năm xung vận là họa nặng, dẫn chính mệnh tác giả hành vận Đinh Tị gặp lưu niên Quý Hợi thì năm ấy bị bãi quan và mất mẹ; 《三命通會》 chép tuế quân xung ép vận chủ hung tai, đại vận bị tổn thì rất ít cát; 《五行精紀》 chép Thái Tuế hình vận chủ phá tài, ép vận thì việc cầm quyền không yên, và nếu Thái Tuế cùng đến chỗ hung thì là năm phát tai họa. Ý ngược: 《淵海子平》 và 《神峰通考》 chép năm xung vận thì lại cát.",
+          "vanBanGhiChu": "[sửa phiên chính 28/12/2026 sau khi chạy thử CLI] bỏ đầu câu \"{nhan} — \" vì chuDe \"Năm … × vận … — {nhan}\" đã ghi nhãn\n"
+        },
+        "chiTrung": {
+          "tone": "trung",
+          "yNghia": "Chi năm TRÙNG chi vận (Thái Tuế áp vận).",
+          "dan": "Dẫn c04 (Thái Tuế áp vận, chủ quyền đích không yên), b04, c29 (Thái Tuế áp vận là năm họa phát). Có thể dẫn thêm c17 (三命提要): vận ở vị trí tốt mà năm cũng đến đó thì năm ấy có hai lớp vui; cùng đến vị trí xấu thì có họa bất trắc.",
+          "vanBan": "chi năm {chiNam} trùng chi vận {chiVan}: 《五行精紀》 chép Thái Tuế ép đại vận thì chủ việc cầm quyền không yên; 《三命通會》 chép tuế quân xung ép chủ hung tai, và nếu Thái Tuế cùng đến chỗ hung thì là năm phát tai họa. Ý khác trong 《五行精紀》: người xưa cho Thái Tuế ép vận là tai là chưa đúng — vận ở vị cát mà năm cùng đến thì năm ấy có hai lớp vui, chỉ sợ vận và năm cùng đến vị hung thì có họa không lường được, hoặc là điềm chết.",
+          "vanBanGhiChu": "[sửa phiên chính 28/12/2026 sau khi chạy thử CLI] bỏ đầu câu \"{nhan} — \" vì chuDe \"Năm … × vận … — {nhan}\" đã ghi nhãn\n"
+        },
+        "canHop": {
+          "tone": "hung",
+          "yNghia": "Can vận NGŨ HỢP với can năm.",
+          "dan": "Dẫn d14 (vận hợp can năm cũng gọi là Hối: chủ hơi u, một năm trắc trở, muốn nhanh không đạt) và a13.",
+          "vanBan": "can vận ngũ hợp với can năm {canNam}: 《淵海子平》 gọi là Hối, chủ hơi u, một năm trớ trêu trắc trở, muốn nhanh mà không đạt; 《三命通會》 giải Hối khí là tượng không rõ, đạo u ám, vì hợp thì tối, và phải phân hợp nặng hợp nhẹ: hợp theo lệ Giáp hợp Kỷ thì họa nặng, theo lệ Kỷ hợp Giáp thì họa nhẹ.",
+          "vanBanGhiChu": "[sửa phiên chính 28/12/2026 sau khi chạy thử CLI] bỏ đầu câu \"{nhan} — \" vì chuDe \"Năm … × vận … — {nhan}\" đã ghi nhãn\n"
+        },
+        "chiHop": {
+          "tone": "cat",
+          "yNghia": "Chi năm LỤC HỢP với chi vận.",
+          "dan": "Dẫn d07 (vận năm tương sinh thì cát; Lộc, Mã, quý nhân và hợp giao nhau cũng cát), a06 (vua tôi hòa thuận thì năm ấy cát), b05.",
+          "vanBan": "chi năm {chiNam} lục hợp chi vận {chiVan}: 《三命通會》 ví Thái Tuế như vua, đại vận như tôi, vua tôi hòa vui thì năm ấy cát; 《淵海子平》 chép vận và năm hòa hợp là cát, Lộc Mã, quý nhân hợp giao nhau cũng cát; chú 《三命通會》 四庫本 cũng chép tam hợp, lục hợp gặp thì cát nặng, hung nhẹ.",
+          "vanBanGhiChu": "[sửa phiên chính 28/12/2026 sau khi chạy thử CLI] bỏ đầu câu \"{nhan} — \" vì chuDe \"Năm … × vận … — {nhan}\" đã ghi nhãn\n"
+        },
+        "sinh": {
+          "tone": "cat",
+          "yNghia": "Ngũ hành của năm và của vận tương sinh nhau.",
+          "dan": "Dẫn d07 và e01 (vận năm tương sinh thì cát), a06, b03 (năm nên sinh vận, vận nên sinh thân, ba vị tương sinh thì một năm toại ý).",
+          "vanBan": "ngũ hành của năm {canChiNam} và vận {canChiVan} tương sinh: 《淵海子平》 và 《神峰通考》 đều chép vận năm tương sinh thì cát; 《三命通會》 bản 四庫 giải thêm: tuế nên sinh vận, vận thích sinh thân, ba vị tương sinh thì cả năm như ý toại nguyện; cũng là nghĩa vua tôi hòa vui nên năm ấy cát.",
+          "vanBanGhiChu": "[sửa phiên chính 28/12/2026 sau khi chạy thử CLI] bỏ đầu câu \"{nhan} — \" vì chuDe \"Năm … × vận … — {nhan}\" đã ghi nhãn\n"
+        },
+        "khac": {
+          "tone": "hung",
+          "yNghia": "Ngũ hành của năm và của vận tương khắc nhau.",
+          "dan": "Dẫn a14 (đại vận không nên khắc, xung với Thái Tuế), d05.",
+          "vanBan": "ngũ hành của năm {canChiNam} và vận {canChiVan} tương khắc: 《三命通會》 chép đại vận không nên với Thái Tuế tương khắc tương xung; 《淵海子平》 cũng chép vận khắc, xung với Thái Tuế thì hung, càng thêm hình, xung, khắc thì càng kỵ; nếu vận khắc năm thì nặng nhất, chủ phá tán hao tài và việc tang.",
+          "vanBanGhiChu": "[sửa phiên chính 28/12/2026 sau khi chạy thử CLI] bỏ đầu câu \"{nhan} — \" vì chuDe \"Năm … × vận … — {nhan}\" đã ghi nhãn\n"
+        },
+        "hinh": {
+          "tone": "hung",
+          "yNghia": "Chi năm tạo cặp HÌNH với chi vận.",
+          "dan": "Dẫn a06 (gặp hình chiến thì năm ấy hung), d05 (hình, xung, khắc cũng kỵ), c04.",
+          "vanBan": "chi năm {chiNam} tạo cặp hình với chi vận {chiVan}: 《三命通會》 ví Thái Tuế như vua, đại vận như tôi, gặp hình chiến thì năm ấy hung; 《五行精紀》 chép Thái Tuế hình đại vận chủ phá tài; 《淵海子平》 cũng chép vận càng thêm hình, xung, khắc với Thái Tuế thì càng kỵ.",
+          "vanBanGhiChu": "[sửa phiên chính 28/12/2026 sau khi chạy thử CLI] bỏ đầu câu \"{nhan} — \" vì chuDe \"Năm … × vận … — {nhan}\" đã ghi nhãn\n"
+        },
+        "hai": {
+          "tone": "hung",
+          "yNghia": "Chi năm tạo cặp LỤC HẠI với chi vận.",
+          "dan": "Dẫn a06 và d05 — năm vận không hòa, gọi là hình chiến.",
+          "vanBan": "chi năm {chiNam} tạo cặp lục hại với chi vận {chiVan}: năm và vận không hòa nhau, theo 《三命通會》, vua tôi gặp hình chiến thì năm ấy hung; 《淵海子平》 cũng chép đại vận không nên với Thái Tuế tương khắc, tương xung, càng thêm hình, xung, khắc thì càng kỵ.",
+          "vanBanGhiChu": "Phiên chính (GLM-5.4) đã sửa so với bản nháp của flash sau khi đối chiếu nguyên văn.[sửa phiên chính 28/12/2026 sau khi chạy thử CLI] bỏ đầu câu \"{nhan} — \" vì chuDe \"Năm … × vận … — {nhan}\" đã ghi nhãn\n"
+        }
+      }
+    },
+    {
+      "id": "nam.binhLam",
+      "nhom": "nam",
+      "ten": "Tuế vận bịnh lâm — năm trùng trùng với vận",
+      "loai": "data",
+      "coThu": [
+        "a09",
+        "e08"
+      ],
+      "chuDe": "Tuế vận bịnh lâm — năm {canChi} trùng trùng với vận",
+      "params": [
+        "nam",
+        "tuoi",
+        "canChi",
+        "thapThan",
+        "duongNhan"
+      ],
+      "khoa": {
+        "hungNhan": {
+          "tone": "hung",
+          "yNghia": "Tuế vận bịnh lâm mà can (hoặc tàng can) của vận-năm là Kiếp Tài / Thất Sát, hoặc chi là Dương nhận của nhật can.",
+          "dan": "Dịch a09 (tuế vận bịnh lâm: chỉ Dương nhận và Thất Sát là hung) và e08 (bài ca: Kiếp tài, Dương nhận… vận năm cùng đến thì tai ương lập tức tới). Nêu {thapThan} và {duongNhan}.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), lưu niên {canChi} trùng trùng với vận, gọi là tuế vận bịnh lâm: 《三命通會》 chép riêng Dương nhận, Thất Sát là hung, còn Tài, Quan, ấn thụ thì cũng cát; 《神峰通考》 繼善篇 cũng chép Kiếp tài, Dương nhận kỵ nhất, vận và năm cùng đến thì tai ương lập tức tới. Ở đây vận-năm mang {thapThan}{duongNhan}, rơi vào lối Dương nhận – Kiếp Tài – Thất Sát ấy nên luận hung."
+        },
+        "catNhan": {
+          "tone": "cat",
+          "yNghia": "Tuế vận bịnh lâm mà can (hoặc tàng can) của vận-năm là Tài / Quan / Ấn.",
+          "dan": "Dịch a09: còn Tài, Quan, ấn thụ thì cũng cát.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), lưu niên {canChi} trùng trùng với vận, gọi là tuế vận bịnh lâm: 《三命通會》 chép riêng Dương nhận, Thất Sát là hung, còn Tài, Quan, ấn thụ thì cũng cát. Ở đây vận-năm mang {thapThan}{duongNhan} thuộc lối Tài, Quan, ấn thụ, nên theo phép ấy luận là cát."
+        },
+        "khac": {
+          "tone": "trung",
+          "yNghia": "Tuế vận bịnh lâm mà can của vận-năm là Tỷ Kiên / Thực Thần / Thương Quan.",
+          "dan": "Chỉ nêu dữ kiện tuế vận bịnh lâm; cổ thư không nói riêng cho trường hợp này.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), lưu niên {canChi} trùng trùng với vận, gọi là tuế vận bịnh lâm; vận-năm mang {thapThan}{duongNhan}. 《三命通會》 chép tuế vận bịnh lâm riêng Dương nhận, Thất Sát là hung, còn Tài, Quan, ấn thụ thì cũng cát, còn trường hợp thập thần ở đây cổ thư không nói riêng, nên chỉ nêu dữ kiện năm trùng vận."
+        }
+      }
+    },
+    {
+      "id": "nam.thanSatGap",
+      "nhom": "nam",
+      "ten": "Chi năm / can năm đi tới vị trí thần sát đã an trong lá số gốc",
+      "loai": "data",
+      "coThu": [
+        "c08",
+        "c13",
+        "c15",
+        "c03",
+        "d10",
+        "c10"
+      ],
+      "chuDe": "Thần sát mà năm {canChiNam} đi tới",
+      "params": [
+        "nam",
+        "tuoi",
+        "canChiNam",
+        "viTri",
+        "dsCat",
+        "dsHung",
+        "gocCo"
+      ],
+      "khoa": {
+        "cat": {
+          "tone": "cat",
+          "yNghia": "Có cát sát trong lá số gốc đứng đúng tại chi (hoặc can) của năm.",
+          "dan": "Liệt kê {dsCat}. Dẫn c08 (Thái Tuế tới chỗ quý nhân, Lộc Mã và mọi phúc thần của bản mệnh thì năm ấy có việc thăng quan, được tài, thành danh, cưới hỏi sinh con), c13, c15.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), lưu niên {canChiNam} đi tới {viTri} gặp {dsCat}: 《五行精紀》 chép cung Thái Tuế tới nếu là đất quý nhân, Lộc Mã và mọi phúc thần của bản mệnh thì năm ấy có phúc thăng quan được của, thành danh tiến thân, kết hôn sinh con, lợi gặp người lớn; chỗ tới gặp Lộc Mã quý nhân thì cát, và muốn biết năm được phúc phải là vận ở trên Lộc, Trường Sinh, kho, Dịch mã, Mã hợp, Lộc hợp, Mệnh hợp; cái gặp ấy năm sinh có sẵn thì cát nặng, không có thì nhẹ — gốc ở đây {gocCo} mang sẵn."
+        },
+        "hung": {
+          "tone": "hung",
+          "yNghia": "Có hung sát trong lá số gốc đứng đúng tại chi (hoặc can) của năm.",
+          "dan": "Liệt kê {dsHung}. Dẫn c08 (tới chỗ hình khắc, tử tuyệt, mọi hung sát thì chủ bệnh tật, quan tai, phá tài… tang), c03 (tới Cô thần có tang phục, tới Quả phụ có họa máu), d10, c13. Kết bằng chú c13: gốc có sẵn sát này thì nặng, không có thì nhẹ — ở đây gốc {gocCo} mang sẵn.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), lưu niên {canChiNam} đi tới {viTri} gặp {dsHung}: 《五行精紀》 chép cung Thái Tuế tới nếu là đất hình khắc, tử tuyệt, mọi hung sát thì chủ bệnh tật, quan tai, phá tài, tử tang, hễ động đến là có việc không vui, người trên quở trách; tới Cô thần thì có tang phục, tới Quả Tú thì có tai họa huyết quang; 《淵海子平》 cũng chép phạm tuế quân mà các sát cùng lâm thì họa hại trăm bề, thần sát thêm vào thì suy nặng nhẹ. Chú 《五行精紀》: sát ấy năm sinh có sẵn thì hung nặng, không có thì nhẹ — gốc ở đây {gocCo} mang sẵn."
+        },
+        "khongVong": {
+          "tone": "hung",
+          "yNghia": "Chi năm rơi vào Không Vong của trụ ngày (đã nằm trong dsHung, câu này nói riêng).",
+          "dan": "Dẫn c10 (Thái Tuế tới chỗ không vong thì hao tài, mất của), d10.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), lưu niên {canChiNam} đi tới {viTri} là chỗ Không Vong: 《五行精紀》 chép năm Thái Tuế đến Không Vong thì mất mát, phá tài; 《淵海子平》 cũng liệt Không Vong trong bầy sát cùng lâm với phạm tuế quân mà họa hại trăm bề."
+        }
+      }
+    },
+    {
+      "id": "nam.chanThaiTue",
+      "nhom": "nam",
+      "ten": "Chân Thái Tuế — năm trùng trụ năm",
+      "loai": "data",
+      "coThu": [
+        "a08"
+      ],
+      "chuDe": "Chân Thái Tuế — năm {canChi} trùng trụ năm",
+      "params": [
+        "nam",
+        "tuoi",
+        "canChi",
+        "nhan"
+      ],
+      "khoa": {
+        "hoa": {
+          "tone": "cat",
+          "yNghia": "Năm trùng trụ năm, và năm đang có quan hệ hòa với vận hoặc trụ ngày (hợp hoặc tương sinh).",
+          "dan": "Dịch a08: gọi là chân Thái Tuế, còn gọi Chuyển Chỉ sát; cần vận và nhật chủ hòa thuận với Thái Tuế thì năm ấy cát. Nêu quan hệ hòa tìm được: {nhan}.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), lưu niên {canChi} trùng trùng với trụ năm, gọi là chân Thái Tuế, còn gọi Chuyển Chỉ sát: 《三命通會》 chép cần đại vận và nhật chủ hòa thuận với Thái Tuế thì năm ấy cát. Ở đây {nhan} — đúng lối hòa thuận ấy nên luận cát."
+        },
+        "xung": {
+          "tone": "hung",
+          "yNghia": "Năm trùng trụ năm, và năm đang xung / hình / hại / khắc với vận hoặc trụ ngày.",
+          "dan": "Dịch a08: gặp hình xung phá hại, cùng Thái Tuế chiến khắc thì hung. Nêu quan hệ: {nhan}.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), lưu niên {canChi} trùng trùng với trụ năm, gọi là chân Thái Tuế, còn gọi Chuyển Chỉ sát: 《三命通會》 chép nếu gặp hình, xung, phá, hại, tương chiến khắc với Thái Tuế thì hung, tai họa không tránh khỏi. Ở đây {nhan} — rơi vào lối chiến khắc ấy nên luận hung."
+        },
+        "trung": {
+          "tone": "trung",
+          "yNghia": "Năm trùng trụ năm, không hòa không chiến với vận và trụ ngày.",
+          "dan": "Nêu dữ kiện chân Thái Tuế và phép của a08 (cần hòa thuận mới cát); ở đây không có quan hệ nào để luận thêm.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), lưu niên {canChi} trùng trùng với trụ năm, gọi là chân Thái Tuế, còn gọi Chuyển Chỉ sát: 《三命通會》 chép cần đại vận và nhật chủ hòa thuận với Thái Tuế thì năm ấy cát, còn gặp hình xung phá hại, chiến khắc thì hung. Ở đây {nhan} với vận và trụ ngày, không có quan hệ nào để luận thêm."
+        }
+      }
+    },
+    {
+      "id": "nam.nhatNamTuongBinh",
+      "nhom": "nam",
+      "ten": "Nhật năm tương bình — năm trùng trụ ngày",
+      "loai": "data",
+      "coThu": [
+        "a10"
+      ],
+      "chuDe": "Nhật năm tương bình — năm {canChi} trùng trụ ngày",
+      "params": [
+        "nam",
+        "tuoi",
+        "canChi"
+      ],
+      "khoa": {
+        "macDinh": {
+          "tone": "hung",
+          "yNghia": "Cả can và chi của năm trùng trụ ngày.",
+          "dan": "Dịch a10: người quân tử gặp thì gọi là vua tôi gặp gỡ, có việc được yết kiến; người thường gặp thì rất không tốt, giờ sinh tương hòa thì họa nhẹ hơn; kèm câu kinh: Thái Tuế đứng ngay đầu, các thần không dám chống, nếu không có chuyện quan sự phiền nhiễu thì ắt gặp trùng tang.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), lưu niên {canChi} trùng trùng cả can chi với trụ ngày, gọi là nhật năm tương bình: 《三命通會》 chép quân tử gặp thì như vua tôi gặp gỡ, năm ấy lợi cho tâu bày đối đáp, có niềm vui diện kiến quân vương; kẻ thường dân nhỏ mọn gặp thì rất bất thiện, sinh giờ hòa thuận thì họa hơi nhẹ. Kinh cũng nói: “Thái Tuế đứng ngay đầu, chư thần không dám đối chọi; nếu không có việc quan phiền nhiễu, tất chủ thấy trùng tang.”"
+        }
+      }
+    },
+    {
+      "id": "nam.chanh",
+      "nhom": "nam",
+      "ten": "Chanh Thái Tuế — trụ ngày / đại vận / trụ năm xung khắc nhau (征太歲)",
+      "loai": "data",
+      "coThu": [
+        "a08",
+        "d13"
+      ],
+      "chuDe": "Chanh Thái Tuế — {doiTuong} xung khắc năm",
+      "params": [
+        "nam",
+        "tuoi",
+        "canChi",
+        "doiTuong"
+      ],
+      "khoa": {
+        "nhat": {
+          "tone": "hung",
+          "yNghia": "Can ngày khắc can năm VÀ chi ngày xung chi năm.",
+          "dan": "Dịch a08 (can chi ngày xung khắc Thái Tuế gọi là chanh) và d13 (chanh là chiến đấu, như tôi xúc phạm vua, dưới phạm trên); năm ấy hung, họa khó tránh — nhưng cũng phải xem trong bát tự có cứu giúp hay không.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), lưu niên {canChi}: {doiTuong} xung khắc Thái Tuế — 《三命通會》 chép nhật can chi xung khắc Thái Tuế gọi là chanh, năm ấy hung, tai họa không tránh khỏi; 《淵海子平》 giải chanh là chiến đấu, như tôi xúc phạm vua, ý dưới phạm trên, chỉ cần xem bát tự có cứu giúp hay không.",
+          "vanBanGhiChu": "Phiên chính (GLM-5.4) đã sửa so với bản nháp của flash sau khi đối chiếu nguyên văn."
+        },
+        "van": {
+          "tone": "hung",
+          "yNghia": "Can vận khắc can năm VÀ chi vận xung chi năm.",
+          "dan": "Dịch a08 (can chi vận làm tổn thương, xung Thái Tuế cũng gọi là chanh) và d13.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), lưu niên {canChi}: {doiTuong} làm tổn thương, xung khắc Thái Tuế — 《三命通會》 chép vận can chi làm tổn xung Thái Tuế cũng gọi là chanh, năm ấy hung, tai họa không tránh khỏi; 《淵海子平》 giải chanh là chiến đấu, như tôi xúc phạm vua, ý dưới phạm trên, chỉ cần xem bát tự có cứu giúp hay không.",
+          "vanBanGhiChu": "Phiên chính (GLM-5.4) đã sửa so với bản nháp của flash sau khi đối chiếu nguyên văn."
+        },
+        "nam": {
+          "tone": "hung",
+          "yNghia": "Can năm khắc can ngày VÀ chi năm xung chi ngày.",
+          "dan": "Dịch a08 (can chi Thái Tuế xung can chi ngày cũng gọi là chanh) và d13.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), lưu niên {canChi} xung khắc {doiTuong}: 《三命通會》 chép Thái Tuế can chi xung nhật can chi cũng gọi là chanh, năm ấy hung, tai họa không tránh khỏi; 《淵海子平》 giải chanh là chiến đấu, như tôi xúc phạm vua, ý dưới phạm trên, chỉ cần xem bát tự có cứu giúp hay không."
+        }
+      }
+    },
+    {
+      "id": "nam.nhatPhamTueQuan",
+      "nhom": "nam",
+      "ten": "Nhật phạm tuế quân — can ngày khắc can năm",
+      "loai": "data",
+      "coThu": [
+        "a06",
+        "a07",
+        "a11",
+        "d08",
+        "d09",
+        "d10",
+        "e02"
+      ],
+      "chuDe": "Nhật phạm tuế quân — can ngày {canNhat} khắc can năm {canNam}",
+      "params": [
+        "nam",
+        "tuoi",
+        "canNam",
+        "canNhat",
+        "nhatCan",
+        "thapThanNam",
+        "amDuongNhat",
+        "cachCuu"
+      ],
+      "khoa": {
+        "duongCan": {
+          "tone": "hung",
+          "yNghia": "Nhật phạm tuế quân, nhật can thuộc 5 dương can, và KHÔNG thấy chỗ cứu.",
+          "dan": "Dịch a06 (nhật phạm tuế quân, tai ương ắt nặng), a07 (ví dụ tôi phạm vua, con phạm cha, dưới lấn trên), a11 (năm dương can thì nặng), d10 (năm ấy chủ hung tang, khắc vợ lẽ, phá tài, thị phi, hối tiếc phạm thượng). Can năm là {thapThanNam} của nhật can.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), can năm {canNam} là {thapThanNam} của nhật can {nhatCan} — nhật can khắc tuế quân, gọi là nhật phạm tuế quân: 《三命通會》 chép kẻ dưới lấn trên là nghịch, ví như tôi phạm vua, con phạm cha, cái hung quyết không tránh khỏi, và nói chung ở ngũ dương can thì nặng; 《淵海子平》 chép năm ấy chủ hung tang, khắc vợ thiếp, phá tài thị phi cùng hối tiếc vì phạm thượng. Nhật can là {amDuongNhat} mà không thấy chỗ cứu, nên luận hung nặng."
+        },
+        "amCan": {
+          "tone": "hung",
+          "yNghia": "Nhật phạm tuế quân, nhật can thuộc 5 âm can, và KHÔNG thấy chỗ cứu.",
+          "dan": "Như khoá duongCan nhưng nêu a11: ở 5 âm can thì nhẹ hơn.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), can năm {canNam} là {thapThanNam} của nhật can {nhatCan} — nhật can khắc tuế quân, gọi là nhật phạm tuế quân: 《三命通會》 chép kẻ dưới lấn trên là nghịch, cái hung khó tránh, song nói chung ở ngũ âm can thì nhẹ hơn; 《淵海子平》 chép năm ấy chủ hung tang, khắc vợ thiếp, phá tài thị phi cùng hối tiếc vì phạm thượng. Nhật can là {amDuongNhat} mà không thấy chỗ cứu, luận hung nhưng nhẹ hơn dương can."
+        },
+        "coCuu": {
+          "tone": "trung",
+          "yNghia": "Nhật phạm tuế quân NHƯNG có chỗ cứu (tứ trụ gốc hoặc vận có can khắc chế nhật can, hoặc có can ngũ hợp với can năm).",
+          "dan": "Dịch a07 (ngũ hành có cứu, tứ trụ có tình thì không thể khắc là có cứu; có can hợp với can năm là có tình), d08 / d09 (ngũ hành có cứu thì năm ấy ngược lại được tài). Nêu chỗ cứu: {cachCuu}.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), can năm {canNam} là {thapThanNam} của nhật can {nhatCan}, nhật phạm tuế quân nhưng có chỗ cứu: {cachCuu}. 《三命通會》 chép nếu ngũ hành có cứu, tứ trụ có tình — như trong bát tự có can chế ngự được nhật can, khiến không còn khắc được can năm — là có cứu; có can hợp với can năm là có tình — kinh nói: Nhâm đem em gái là Quý gả cho Mậu, hung trở thành điềm lành; 《淵海子平》 cũng chép ngũ hành có cứu thì năm ấy ngược lại ắt được tài.",
+          "vanBanGhiChu": "Phiên chính (GLM-5.4) đã sửa so với bản nháp của flash sau khi đối chiếu nguyên văn."
+        }
+      }
+    },
+    {
+      "id": "nam.tueLaDungThan",
+      "nhom": "nam",
+      "ten": "Năm phạm mà can năm là dụng thần — METHOD-HEURISTIC",
+      "loai": "heuristic",
+      "coThu": [
+        "a11"
+      ],
+      "chuDe": "Can năm {canNam} ({hanhNam}) là hành dụng thần {dungThan}",
+      "params": [
+        "nam",
+        "tuoi",
+        "canNam",
+        "hanhNam",
+        "dungThan"
+      ],
+      "khoa": {
+        "macDinh": {
+          "tone": "cat",
+          "yNghia": "Nhật phạm tuế quân nhưng ngũ hành của can năm trùng hành dụng thần theo engine.",
+          "dan": "Dịch a11: nếu Thái Tuế chính là dụng thần thì không có lỗi, ngược lại còn có được. Nêu rõ dụng thần là phần heuristic của engine.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), can năm {canNam} hành {hanhNam} trùng hành dụng thần {dungThan}: 《三命通會》 chép nếu Thái Tuế là dụng thần thì nhật phạm tuế quân không có lỗi, mà ngược lại còn có thu hoạch. Việc xác định hành này là dụng thần là phần heuristic của engine suy từ lá số, không phải câu chép sẵn trong cổ thư."
+        }
+      }
+    },
+    {
+      "id": "nam.tueThuongNhat",
+      "nhom": "nam",
+      "ten": "Tuế thương nhật can — can năm khắc can ngày",
+      "loai": "data",
+      "coThu": [
+        "a06",
+        "a07"
+      ],
+      "chuDe": "Tuế thương nhật can — can năm {canNam} khắc can ngày {canNhat}",
+      "params": [
+        "nam",
+        "tuoi",
+        "canNam",
+        "canNhat",
+        "nhatCan",
+        "thapThanNam"
+      ],
+      "khoa": {
+        "macDinh": {
+          "tone": "hung",
+          "yNghia": "Can năm KHẮC nhật can (can năm là Thất Quan so với nhật can).",
+          "dan": "Dịch a06 (tuế thương nhật can, có họa tất nhẹ), a07 (ví dụ vua trị tôi, cha trị con; trên trị dưới là thuận, tuy có tai nhưng không phải đại hại).",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), can năm {canNam} khắc can ngày {canNhat}, tức can năm là {thapThanNam} của nhật can — gọi là tuế thương nhật can: 《三命通會》 ví như vua trị tôi, cha trị con, kẻ trên trị kẻ dưới là thuận, tình ấy chưa tuyệt tận, tuy có tai họa nhưng không phải hại lớn, kinh cũng nói năm làm tổn nhật can thì có họa tất nhẹ."
+        }
+      }
+    },
+    {
+      "id": "nam.huyKhi",
+      "nhom": "nam",
+      "ten": "Hơi u (晦气) — can ngày / can giờ hợp với can năm",
+      "loai": "data",
+      "coThu": [
+        "a13",
+        "d14"
+      ],
+      "chuDe": "Hơi u (晦气) — can {tenTru} hợp can năm",
+      "params": [
+        "nam",
+        "tuoi",
+        "canNam",
+        "chiNam",
+        "canTru",
+        "tenTru"
+      ],
+      "khoa": {
+        "nhat": {
+          "tone": "hung",
+          "yNghia": "Can NGÀY ngũ hợp với can năm.",
+          "dan": "Dẫn a13 (can ngày, can giờ không nên hợp với thiên can của Thái Tuế, hợp thì gọi là hơi u; phân biệt ngày hợp năm thì nặng, năm hợp ngày thì nhẹ) và d14 (gặp thì chủ hơi u, một năm trớ trựa, muốn nhanh không đạt).",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), can năm {canNam} ngũ hợp với can ngày {canTru} — gọi là Hối khí (hơi u): 《三命通會》 chép hối khí là tượng không rõ, đạo u ám, vì hợp thì tối, nhật can và giờ can đều không nên hợp với thiên can của Thái Tuế, mà hợp ấy còn phải phân nặng nhẹ — ngày hợp năm như lệ Giáp hợp Kỷ thì họa nặng, năm hợp ngày như lệ Kỷ hợp Giáp thì họa nhẹ; 《淵海子平》 cũng chép can chi ngày hợp can chi Thái Tuế là hối, gặp chủ hơi u, một năm trớ trựa, muốn nhanh mà không đạt."
+        },
+        "gio": {
+          "tone": "hung",
+          "yNghia": "Can GIỜ ngũ hợp với can năm.",
+          "dan": "Như khoá nhat, nói riêng cho can giờ {canTru}.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), can năm {canNam} ngũ hợp với can giờ {canTru} — cũng rơi vào phép Hối khí (hơi u): 《三命通會》 chép hối khí là tượng không rõ, đạo u ám, vì hợp thì tối, và giờ can cùng nhật can đều không nên hợp với thiên can của Thái Tuế; 《淵海子平》 chép gặp điều này chủ hơi u, một năm trớ trựa, muốn nhanh mà không đạt."
+        }
+      }
+    },
+    {
+      "id": "nam.phanNgamGoc",
+      "nhom": "nam",
+      "ten": "Phản ngâm với trụ gốc — chi năm xung chi trụ",
+      "loai": "data",
+      "coThu": [
+        "e04",
+        "e05",
+        "e06",
+        "e07",
+        "c11",
+        "a12",
+        "c12",
+        "a11",
+        "d12",
+        "c06"
+      ],
+      "chuDe": "Phản ngâm — chi năm {chiNam} xung chi {tenTru} ({chiTru})",
+      "params": [
+        "nam",
+        "tuoi",
+        "canChiNam",
+        "chiNam",
+        "chiTru",
+        "tenTru",
+        "cungTru"
+      ],
+      "khoa": {
+        "nien": {
+          "tone": "hung",
+          "yNghia": "Chi năm xung chi TRỤ NĂM (phản ngâm theo phép 《神峰通考》).",
+          "dan": "Dẫn e04 (định nghĩa phản ngâm), e06 (sinh năm Tý gặp năm Ngọ tức là phản ngâm), e05, c11 (chiếu = phản ngâm, tương khắc thì hung), c12 (Thái Tuế hình xung áp hại trụ năm chủ họa cha mẹ, thân mình). Có thể dẫn thêm c06 (返吟 là đối xung: năm ấy thấy tai bệnh nhưng không đến mức yểu) và d12 (Thái Tuế gặp chỗ chiến đấu thì ắt hình đến bản mệnh).",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), chi năm {chiNam} xung chi {chiTru} của {tenTru} ({cungTru}), tạo cặp phản ngâm: 《神峰通考》 giải phản ngâm là đối chiếu cung xung mà suy, như người sinh năm Tý gặp năm tuế quân Ngọ; sách ấy chép cổ ca “phản ngâm phục ngâm, khóc lóc ròng rã; không hại mình thì cũng tổn hại người khác”; 《五行精紀》 chép xung tức là phản ngâm, tương sinh thì cát, tương khắc thì hung, và Thái Tuế hình, xung, áp, hại trụ năm thì chủ họa cha mẹ cùng thân mình; sách ấy cũng nói phản ngâm là đối xung, năm ấy tuy thấy tai bệnh nhưng chưa đến mức yểu thọ; 《淵海子平》 bảo Thái Tuế là chủ của trăm sát, vào mệnh chưa hẳn là tai, nếu gặp chỗ chiến đấu thì ắt hình đến bản mệnh."
+        },
+        "nguyet": {
+          "tone": "hung",
+          "yNghia": "Chi năm xung chi TRỤ THÁNG (tuế xung tháng).",
+          "dan": "Dẫn a12 (điều đáng sợ nhất là hành vận với Thái Tuế xung khắc, năm vận xung tháng ắt có họa), e04, c12 (áp hại trụ tháng chủ họa anh em, bạn hữu).",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), chi năm {chiNam} xung chi {chiTru} của {tenTru} ({cungTru}) — tuế xung tháng, tạo cặp phản ngâm: 《三命通會》 chép hành vận lấy sinh nguyệt làm vận nguyên, điều sợ nhất là vận hành xung khắc với Thái Tuế, năm vận xung tháng thì tất có họa; 《神峰通考》 giải phản ngâm là đối chiếu cung xung mà suy; 《五行精紀》 chép Thái Tuế hình, xung, áp, hại trụ tháng thì chủ tai họa anh em, bạn bè đồng liêu."
+        },
+        "nhat": {
+          "tone": "hung",
+          "yNghia": "Chi năm xung chi TRỤ NGÀY.",
+          "dan": "Dẫn a12 (năm vận đối xung với ngày gọi là phản ngâm), e05 (không hại mình cũng tổn người khác), e07 (phản ngâm hại vợ con, cơ nghiệp khó thành), c12 (áp hại ngày chủ họa vợ lẽ và thân mình).",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), chi năm {chiNam} xung chi {chiTru} của {tenTru} ({cungTru}) — năm vận đối lại với ngày, gọi là phản ngâm: 《三命通會》 chép nếu năm vận đối với ngày thì gọi là phản ngâm, cùng phục ngâm đều bất lợi cho lục thân, có họa bất ngờ hao tài, không phải điềm lành; 《神峰通考》 chép cổ ca “phản ngâm phục ngâm, khóc lóc ròng rã; không hại mình thì cũng tổn hại người khác”, lại nói phản ngâm không chỉ hại vợ con, cơ nghiệp khó thành, lập thân muộn; 《五行精紀》 chép Thái Tuế hình, xung, áp, hại trụ ngày thì chủ tai họa vợ thiếp và thân mình."
+        },
+        "thoi": {
+          "tone": "hung",
+          "yNghia": "Chi năm xung chi TRỤ GIỜ.",
+          "dan": "Dẫn a11 (Thái Tuế khắc giờ sinh hoặc giờ khắc Thái Tuế cũng chủ có họa, đoán theo vị trí con), e04, c12 (áp hại giờ chủ họa con cháu).",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), chi năm {chiNam} xung chi {chiTru} của {tenTru} ({cungTru}), tạo cặp phản ngâm: 《三命通會》 chép nếu Thái Tuế khắc giờ sinh, hoặc giờ khắc Thái Tuế, cũng chủ có tai, song đoán theo vị trí cung con; 《神峰通考》 giải phản ngâm là đối chiếu cung xung mà suy; 《五行精紀》 chép Thái Tuế hình, xung, áp, hại trụ giờ thì chủ tai họa con cháu."
+        }
+      }
+    },
+    {
+      "id": "nam.phucNgamGoc",
+      "nhom": "nam",
+      "ten": "Phục ngâm với trụ gốc — chi năm trùng chi trụ",
+      "loai": "data",
+      "coThu": [
+        "e03",
+        "e05",
+        "e06",
+        "e07",
+        "c11",
+        "a12",
+        "c09",
+        "d12"
+      ],
+      "chuDe": "Phục ngâm — chi năm {chiNam} trùng chi {tenTru} ({chiTru})",
+      "params": [
+        "nam",
+        "tuoi",
+        "canChiNam",
+        "chiNam",
+        "chiTru",
+        "tenTru",
+        "cungTru"
+      ],
+      "khoa": {
+        "nien": {
+          "tone": "hung",
+          "yNghia": "Chi năm TRÙNG chi TRỪ NĂM, can năm khác can trụ năm (trùng cả can chi thì là chân Thái Tuế, đã có quy tắc riêng).",
+          "dan": "Dẫn e03 (định nghĩa phục ngâm: đối chữ), e06 (sinh năm Tý gặp năm Tý tức là phục ngâm), e05, c11 (yểm = phục ngâm), c09 (Thái Tuế áp bản mệnh chủ động làm gì cũng ngưng trệ, không vui).",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), chi năm {chiNam} trùng chi {chiTru} của {tenTru} ({cungTru}) — Thái Tuế áp trụ bản mệnh, tạo cặp phục ngâm: 《神峰通考》 giải phục ngâm là đối chiếu từng chữ (cùng chữ) mà suy, như người sinh năm Tý gặp năm tuế quân Tý; 《五行精紀》 chép yểm (che) tức là phục ngâm, tương sinh thì cát, tương khắc thì hung, và phép ấy nói năm Thái Tuế ép bản mệnh thì chủ hễ động là trì trệ, không vui; cổ ca 《神峰通考》 cảnh báo “phản ngâm phục ngâm, khóc lóc ròng rã; không hại mình thì cũng tổn hại người khác”."
+        },
+        "nhat": {
+          "tone": "hung",
+          "yNghia": "Chi năm TRÙNG chi TRỤ NGÀY, can năm khác can ngày (trùng cả can chi thì là nhật năm tương bình).",
+          "dan": "Dẫn a12 (năm vận áp lên ngày gọi là phục ngâm), e05, e07 (sát phục ngâm, vận hạn gặp thì luận như nhau).",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), chi năm {chiNam} trùng chi {chiTru} của {tenTru} ({cungTru}) — năm vận áp lên ngày, gọi là phục ngâm: 《三命通會》 chép năm vận áp trên ngày thì gọi là phục ngâm, cùng phản ngâm đều bất lợi cho lục thân, có họa bất ngờ hao tài, không phải điềm lành; 《神峰通考》 chép cổ ca “sát phục ngâm nghe mà rờn rợn, vận hạn gặp thì luận như nhau”, và “phản ngâm phục ngâm, khóc lóc ròng rã; không hại mình thì cũng tổn hại người khác”."
+        },
+        "nguyet": {
+          "tone": "hung",
+          "yNghia": "Chi năm TRÙNG chi TRỤ THÁNG.",
+          "dan": "Dẫn a12 (phục ngâm, phản ngâm đều bất lợi cho lục thân, họa trái ý, phá tài, không là điềm tốt), e03, e05.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), chi năm {chiNam} trùng chi {chiTru} của {tenTru} ({cungTru}), tạo cặp phục ngâm: 《三命通會》 chép phục ngâm, phản ngâm đều bất lợi cho lục thân, có họa trái ý, phá tài, không phải điềm lành; 《神峰通考》 giải phục ngâm là đối chiếu từng chữ (cùng chữ) mà suy, và cổ ca chép “phản ngâm phục ngâm, khóc lóc ròng rã; không hại mình thì cũng tổn hại người khác”."
+        },
+        "thoi": {
+          "tone": "hung",
+          "yNghia": "Chi năm TRÙNG chi TRỤ GIỜ.",
+          "dan": "Dẫn a12, e03, e05.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), chi năm {chiNam} trùng chi {chiTru} của {tenTru} ({cungTru}), tạo cặp phục ngâm: 《神峰通考》 giải phục ngâm là đối chiếu từng chữ (cùng chữ) mà suy, cổ ca chép “phản ngâm phục ngâm, khóc lóc ròng rã; không hại mình thì cũng tổn hại người khác”; 《三命通會》 cũng chép phục ngâm, phản ngâm đều bất lợi cho lục thân, có họa bất ngờ hao tài, không phải điềm lành."
+        }
+      }
+    },
+    {
+      "id": "nam.xungGocDaCo",
+      "nhom": "nam",
+      "ten": "Cặp xung của năm vốn đã có trong tứ trụ gốc — thiên xung địa kích mà trụ gốc vốn có",
+      "loai": "data",
+      "coThu": [
+        "a11"
+      ],
+      "chuDe": "Cặp xung {capXung} vốn đã có trong tứ trụ gốc",
+      "params": [
+        "nam",
+        "tuoi",
+        "chiNam",
+        "chiTru",
+        "tenTru",
+        "capXung"
+      ],
+      "khoa": {
+        "macDinh": {
+          "tone": "trung",
+          "yNghia": "Chi năm xung chi của một trụ gốc, và lá số gốc đã sẵn có cả hai chi của cặp xung ấy.",
+          "dan": "Dịch a11: thiên xung địa kích mà trong trụ vốn đã có, lưu niên gặp lại thì cũng không phải đại họa. Nêu cặp {capXung} và trụ {tenTru}.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), chi năm {chiNam} xung chi {chiTru} của {tenTru} — cặp xung {capXung} mà tứ trụ gốc vốn đã có sẵn cả hai chi: 《三命通會》 chép thiên xung địa kích nếu trụ gốc vốn có, lưu niên gặp lại cũng không có lỗi lớn, tức không phải đại họa."
+        }
+      }
+    },
+    {
+      "id": "nam.hopNgayGio",
+      "nhom": "nam",
+      "ten": "Năm hợp với trụ ngày / trụ giờ",
+      "loai": "data",
+      "coThu": [
+        "c01",
+        "d07"
+      ],
+      "chuDe": "Năm {canChiNam} {loaiHop} với chi {tenTru} ({chiTru})",
+      "params": [
+        "nam",
+        "tuoi",
+        "canChiNam",
+        "chiNam",
+        "chiTru",
+        "tenTru",
+        "loaiHop"
+      ],
+      "khoa": {
+        "nhat": {
+          "tone": "cat",
+          "yNghia": "Chi năm lục hợp với chi ngày, hoặc chi năm cùng chi ngày đủ bộ tam hợp.",
+          "dan": "Dẫn c01 (hành vận, Thái Tuế hợp với ngày, giờ sinh thì ắt phát) và d07.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), chi năm {chiNam} {loaiHop} với chi {chiTru} của {tenTru}: 《五行精紀》 chép hễ vận và Thái Tuế hợp trên dưới với trụ ngày, giờ sinh của bản mệnh thì nhất định phát đạt; 《淵海子平》 cũng chép vận và năm tương sinh thì cát, Lộc Mã, quý nhân hợp giao với nhau cũng cát — năm hợp với trụ ngày rơi vào lối hợp giao ấy, luận cát."
+        },
+        "gio": {
+          "tone": "cat",
+          "yNghia": "Chi năm lục hợp với chi giờ, hoặc chi năm cùng chi giờ đủ bộ tam hợp.",
+          "dan": "Như khoá nhat, nói riêng cho trụ giờ.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), chi năm {chiNam} {loaiHop} với chi {chiTru} của {tenTru}: 《五行精紀》 chép hễ vận và Thái Tuế hợp trên dưới với trụ ngày, giờ sinh của bản mệnh thì nhất định phát đạt — ở đây là trụ giờ được năm hợp; 《淵海子平》 cũng chép vận và năm tương sinh thì cát, Lộc Mã, quý nhân hợp giao với nhau cũng cát."
+        }
+      }
+    },
+    {
+      "id": "nam.theoTru",
+      "nhom": "nam",
+      "ten": "Năm hình / hại với trụ nào — họa ứng theo cung ấy (廣信集)",
+      "loai": "data",
+      "coThu": [
+        "c12",
+        "a06"
+      ],
+      "chuDe": "Chi năm {chiNam} {quanHe} chi {tenTru} ({chiTru})",
+      "params": [
+        "nam",
+        "tuoi",
+        "chiNam",
+        "chiTru",
+        "tenTru",
+        "cungTru",
+        "quanHe"
+      ],
+      "khoa": {
+        "hinh": {
+          "tone": "hung",
+          "yNghia": "Chi năm tạo cặp HÌNH với chi của một trụ gốc.",
+          "dan": "Dẫn c12 (Thái Tuế hình, xung, áp, hại trụ năm chủ họa cha mẹ và thân mình; trụ tháng: anh em, bạn hữu; trụ ngày: vợ lẽ và thân mình; trụ giờ: con cháu) — chọn đúng cung của {tenTru} ({cungTru}); thêm a06 (gặp hình chiến thì năm ấy hung).",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), chi năm {chiNam} {quanHe} chi {chiTru} của {tenTru} ({cungTru}): 《五行精紀》 chép Thái Tuế hình, xung, ép, hại trụ năm thì chủ tai họa cha mẹ và thân mình; hại trụ tháng thì chủ tai họa anh em, bạn bè đồng liêu; hại trụ ngày thì chủ tai họa vợ thiếp và thân mình; hại trụ giờ thì chủ tai họa con cháu — họa ứng theo đúng cung của trụ bị {quanHe}; 《三命通會》 cũng ví Thái Tuế như vua, đại vận như tôi, vua tôi hòa vui thì năm ấy cát, nếu gặp hình chiến thì năm ấy hung."
+        },
+        "hai": {
+          "tone": "hung",
+          "yNghia": "Chi năm tạo cặp LỤC HẠI với chi của một trụ gốc.",
+          "dan": "Như khoá hinh, cho quan hệ hại.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), chi năm {chiNam} {quanHe} chi {chiTru} của {tenTru} ({cungTru}): 《五行精紀》 chép Thái Tuế hình, xung, ép, hại trụ năm thì chủ tai họa cha mẹ và thân mình; hại trụ tháng thì chủ tai họa anh em, bạn bè đồng liêu; hại trụ ngày thì chủ tai họa vợ thiếp và thân mình; hại trụ giờ thì chủ tai họa con cháu — họa ứng theo đúng cung của trụ bị {quanHe}; 《三命通會》 cũng ví Thái Tuế như vua, đại vận như tôi, vua tôi hòa vui thì năm ấy cát, gặp hình chiến thì năm ấy hung — cặp {quanHe} giữa năm và trụ gốc thuộc lối chẳng hòa ấy."
+        }
+      }
+    },
+    {
+      "id": "nam.nguHanh",
+      "nhom": "nam",
+      "ten": "Ngũ hành năm với nhật chủ — 行年二運生我命者吉深…",
+      "loai": "data",
+      "coThu": [
+        "c05"
+      ],
+      "chuDe": "{viTri} {hanh} — {quanHe} nhật can {nhatCan} ({hanhNhatCan})",
+      "params": [
+        "nam",
+        "tuoi",
+        "canNam",
+        "chiNam",
+        "canChiNam",
+        "hanhNam",
+        "hanhChiNam",
+        "viTri",
+        "can",
+        "chi",
+        "hanh",
+        "quanHe",
+        "nhatCan",
+        "hanhNhatCan"
+      ],
+      "khoa": {
+        "sinhNhat": {
+          "tone": "cat",
+          "yNghia": "Hành của vị trí năm SINH nhật can.",
+          "dan": "Dịch c05: hành năm vận sinh ra mệnh ta thì cát sâu.",
+          "vanBan": "Xét ngũ hành của năm với nhật chủ: {viTri} mang hành {hanh}, {quanHe} nhật can {nhatCan} (hành {hanhNhatCan}). 《五行精紀》 chép hành năm vận sinh ra mệnh ta thì cát sâu — năm này đúng lối ấy, luận cát sâu."
+        },
+        "cungNhat": {
+          "tone": "cat",
+          "yNghia": "Hành của vị trí năm CÙNG ngũ hành với nhật can (tỷ hợp).",
+          "dan": "Dịch c05: tới chỗ tương sinh, tỷ hợp thì cát.",
+          "vanBan": "Xét ngũ hành của năm với nhật chủ: {viTri} mang hành {hanh} {quanHe} nhật can {nhatCan} (hành {hanhNhatCan}) — cùng hành chính là tỷ hợp. 《五行精紀》 chép năm và vận đến nơi tương sinh, tỷ hợp thì cát.",
+          "vanBanGhiChu": "[sửa phiên chính 28/12/2026 sau khi chạy thử CLI] bỏ \"với\" vì nhãn cùng hành nay là \"cùng hành với\"\n"
+        },
+        "nhatSinh": {
+          "tone": "trung",
+          "yNghia": "Nhật can SINH hành của vị trí năm.",
+          "dan": "Dịch c05: mệnh ta sinh ra hành năm vận thì cát nông.",
+          "vanBan": "Xét ngũ hành của năm với nhật chủ: {viTri} mang hành {hanh} {quanHe} nhật can {nhatCan} (hành {hanhNhatCan}). 《五行精紀》 chép mệnh ta sinh ra hành năm vận thì cát nông — vẫn là cát nhưng cạn, không sâu, nên năm này chỉ được phúc mỏng."
+        },
+        "khacNhat": {
+          "tone": "hung",
+          "yNghia": "Hành của vị trí năm KHẮC nhật can.",
+          "dan": "Dịch c05: hành năm vận khắc ta thì hung nhiều.",
+          "vanBan": "Xét ngũ hành của năm với nhật chủ: {viTri} mang hành {hanh}, {quanHe} nhật can {nhatCan} (hành {hanhNhatCan}). 《五行精紀》 chép năm và vận đến nơi tương khắc, không tỷ hợp thì hung, mà hành năm vận khắc mệnh ta thì hung nhiều."
+        },
+        "biNhatKhac": {
+          "tone": "trung",
+          "yNghia": "Nhật can KHẮC hành của vị trí năm.",
+          "dan": "Dịch c05: mệnh ta khắc hành năm vận thì hung ít.",
+          "vanBan": "Xét ngũ hành của năm với nhật chủ: {viTri} mang hành {hanh} {quanHe} nhật can {nhatCan} (hành {hanhNhatCan}). 《五行精紀》 chép mệnh ta khắc hành năm vận thì hung ít — năm này vì thế chỉ còn tính hung nhẹ, luận trung tính chứ không dữ dội."
+        }
+      },
+      "chuDeGhiChu": "[sửa phiên chính 28/12/2026 sau khi chạy thử CLI] chuDe cũ: '{viTri} {hanh} — {quanHe} với nhật can {nhatCan} ({hanhNhatCan})' → bỏ \"với\" vì nhãn quan hệ \"được sinh ra bởi\" / \"bị khắc bởi\" không hợp ngữ pháp với \"với\"; nhãn cùng hành đổi thành \"cùng hành với\" ở engine\n"
+    },
+    {
+      "id": "nam.truongSinh",
+      "nhom": "nam",
+      "ten": "Nhật can tại chi năm — các cung cổ thư nói riêng cho năm",
+      "loai": "data",
+      "coThu": [
+        "c28",
+        "c07"
+      ],
+      "chuDe": "Nhật can {nhatCan} tại chi năm {chiNam}: {truongSinh}",
+      "params": [
+        "nam",
+        "tuoi",
+        "chiNam",
+        "nhatCan",
+        "truongSinh"
+      ],
+      "khoa": {
+        "tuTuyetBai": {
+          "tone": "hung",
+          "yNghia": "Nhật can ở giai đoạn Tử, Tuyệt, Bệnh hoặc Mộc Dục (bại) tại chi năm.",
+          "dan": "Dẫn c28: vận tới chỗ tử, tuyệt, bệnh, bại là vận đại hung;括 chú trong ngoặc nói rõ Thái Tuế (hành niên) đi tới thì chủ một năm hung.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), nhật can {nhatCan} tại chi năm {chiNam} bước vào giai đoạn {truongSinh}: 《五行精紀》 chép vận đi đến trên Tử, Tuyệt, Bệnh, Bại của can Lộc là vận đại hung, chú sách nói rõ Thái Tuế (hành niên) đi tới thì chủ một năm hung — lưu niên rơi đúng đất ấy, luận một năm hung."
+        },
+        "benh": {
+          "tone": "hung",
+          "yNghia": "Nhật can ở giai đoạn Bệnh tại chi năm (nói riêng, kèm khoá tuTuyetBai).",
+          "dan": "Dẫn c07: hành niên, hai vận gặp chỗ bệnh thì vẫn phải bệnh.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), nhật can {nhatCan} tại chi năm {chiNam} bước vào giai đoạn {truongSinh}: 《五行精紀》 chép hành niên cùng hai vận gặp chỗ bệnh thì vẫn phải có bệnh tật — lưu niên này là năm gặp đất bệnh, chủ có bệnh tật."
+        },
+        "truongSinh": {
+          "tone": "cat",
+          "yNghia": "Nhật can ở giai đoạn Trường Sinh tại chi năm.",
+          "dan": "Dẫn c07: gặp chỗ sinh thì vẫn có việc sinh (sinh nở, sinh phát).",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), nhật can {nhatCan} tại chi năm {chiNam} bước vào giai đoạn {truongSinh}: 《五行精紀》 chép hành niên gặp chỗ sinh (Trường Sinh) thì vẫn có việc sinh nở — ý ấy với lưu niên là năm có điều sinh nở, sinh phát."
+        }
+      },
+      "ghiChuKhoa": "Các giai đoạn khác của năm chỉ hiển thị dưới dạng nhãn dữ kiện, không có câu luận."
+    },
+    {
+      "id": "nam.thienLaDiaVong",
+      "nhom": "nam",
+      "ten": "Năm vào Thiên La / Địa Võng",
+      "loai": "data",
+      "coThu": [
+        "c32"
+      ],
+      "chuDe": "Vận nhập {tenVong} — chi năm {chiNam}",
+      "params": [
+        "nam",
+        "tuoi",
+        "chiNam",
+        "gioiTinh",
+        "tenVong"
+      ],
+      "khoa": {
+        "thienLa": {
+          "tone": "hung",
+          "yNghia": "Nam mạng, chi năm là Tuất hoặc Hợi (Thiên La).",
+          "dan": "Dịch c32:戌亥 là Thiên La, nam hành niên tới Thiên La thì có Quan Phù, kiện tụng, hình ngục quấn quán.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), chi năm {chiNam} đưa {gioiTinh} mạng vào đất {tenVong}: 《五行精紀》 chép thường lấy Tuất, Hợi làm Thiên La, nếu nam hành niên đến Thiên La thì có Quan Phù, kiện tụng, hình ngục quấn quán — lưu niên này đúng đất ấy, luận hung."
+        },
+        "diaVong": {
+          "tone": "hung",
+          "yNghia": "Nữ mạng, chi năm là Thìn hoặc Tỵ (Địa Võng).",
+          "dan": "Dịch c32:辰巳 là Địa Võng, nữ hành niên tới Địa Võng thì có thị phi, bệnh nặng, bệnh tật miên man.",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), chi năm {chiNam} đưa {gioiTinh} mạng vào đất {tenVong}: 《五行精紀》 chép thường lấy Thìn, Tỵ làm Địa Võng, nếu nữ hành niên đến Địa Võng thì có thị phi, bệnh nặng, bệnh tật miên man — lưu niên này đúng đất ấy, luận hung."
+        }
+      }
+    },
+    {
+      "id": "nam.thapThan",
+      "nhom": "nam",
+      "ten": "Can năm là thập thần gì — áp nghĩa thập thần, METHOD-HEURISTIC",
+      "loai": "heuristic",
+      "coThu": [
+        "d01"
+      ],
+      "chuDe": "Can năm {canNam} — {thapThanNam}",
+      "params": [
+        "nam",
+        "tuoi",
+        "canNam",
+        "thapThanNam",
+        "yNghia"
+      ],
+      "khoa": {
+        "macDinh": {
+          "tone": "trung",
+          "yNghia": "Luôn phát ra cho mỗi năm.",
+          "dan": "Nêu can năm mang {thapThanNam} so với nhật can, rồi đưa ý nghĩa thập thần: {yNghia}. Nêu rõ: áp nghĩa thập thần cho lưu niên là diễn giải heuristic, cổ thư chỉ nói tuế quân xem can (d01).",
+          "vanBan": "Năm {nam} ({tuoi} tuổi), can năm {canNam} là {thapThanNam} của nhật can: theo phép Tử Bình trong 《淵海子平》 — đại vận xem chi, tuế quân xem can — ý nghĩa của lưu niên xét trước hết ở can năm, mang {thapThanNam} với nghĩa: {yNghia}. Lưu ý: áp nghĩa thập thần cho lưu niên là diễn giải heuristic của engine; cổ thư chỉ chép tuế quân xem can, không có câu riêng cho từng thập thần của năm."
+        }
+      }
+    },
+    {
+      "id": "nam.dungThan",
+      "nhom": "nam",
+      "ten": "Năm với dụng thần — METHOD-HEURISTIC",
+      "loai": "heuristic",
+      "coThu": [
+        "a02"
+      ],
+      "chuDe": "{viTri} {hanh} với dụng thần {dungThan}",
+      "params": [
+        "nam",
+        "tuoi",
+        "canNam",
+        "chiNam",
+        "viTri",
+        "can",
+        "chi",
+        "hanh",
+        "dungThan"
+      ],
+      "khoa": {
+        "tro": {
+          "tone": "cat",
+          "yNghia": "Hành của vị trí năm cùng hành hoặc sinh ra hành dụng thần.",
+          "dan": "Định hướng trợ dụng. Nêu rõ heuristic.",
+          "vanBan": "{viTri} mang hành {hanh} cùng hành hoặc sinh ra hành dụng thần {dungThan} của lá số: năm này trợ cho dụng thần, định hướng trợ dụng. Việc xét quan hệ giữa năm và dụng thần là diễn giải heuristic của engine, có thể đối chiếu ý 《三命通會》 chép người có dụng thần thì muốn vận sinh nó cho thân."
+        },
+        "khacDung": {
+          "tone": "hung",
+          "yNghia": "Hành của vị trí năm khắc hành dụng thần.",
+          "dan": "Định hướng phản dụng, mọi việc cần cẩn trọng hơn. Nêu rõ heuristic.",
+          "vanBan": "{viTri} mang hành {hanh} khắc vào hành dụng thần {dungThan} của lá số: định hướng phản dụng, mọi việc trong năm này cần cẩn trọng hơn. Việc xét quan hệ giữa năm và dụng thần là diễn giải heuristic của engine, đối chiếu ý 《三命通會》 chép các thần như Quan, Tài, Ấn, Thực đều muốn vận sinh phù, không muốn vận làm tổn tuyệt."
+        },
+        "biDungKhac": {
+          "tone": "trung",
+          "yNghia": "Hành của vị trí năm bị hành dụng thần khắc.",
+          "dan": "Dụng thần đang kiềm chế năm — không phá dụng nhưng cũng không trợ. Nêu rõ heuristic.",
+          "vanBan": "{viTri} mang hành {hanh} bị hành dụng thần {dungThan} khắc: dụng thần đang kiềm chế năm, không phá dụng nhưng cũng không trợ dụng. Việc xét quan hệ giữa năm và dụng thần là diễn giải heuristic của engine, nêu theo tinh thần dụng thần của 《三命通會》."
+        },
+        "trungTinh": {
+          "tone": "trung",
+          "yNghia": "Không thuộc các trường hợp trên.",
+          "dan": "Năm trung tính với dụng thần. Nêu rõ heuristic.",
+          "vanBan": "{viTri} mang hành {hanh} trung tính với dụng thần {dungThan} của lá số, không sinh trợ cũng không khắc phá: năm này là năm trung tính với dụng thần. Việc xét quan hệ giữa năm và dụng thần là diễn giải heuristic của engine."
+        }
+      }
+    }
+  ]
+}

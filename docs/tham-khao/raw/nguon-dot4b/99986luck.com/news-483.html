@@ -1,0 +1,582 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312" />
+<meta http-equiv="X-UA-Compatible" content="IE=7" />
+<title>深圳市悟行阁咨询有限公司</title>
+<meta content="深圳市悟行阁咨询有限公司" name="keywords" />
+<meta content="深圳市悟行阁咨询有限公司从事企业形象策划、培训教育等咨询。秉承中华易经文化，解客户燃眉之急，助客户一臂之力为服务宗旨。易演乾坤经纶，随化天地大道。" name="description" />
+<link href="base/templates/css/common.css" rel="stylesheet" type="text/css" />
+<script type="text/javascript" src="base/js/base.js"></script>
+<script type="text/javascript" src="base/js/common.js"></script>
+<script type="text/javascript" src="base/js/form.js"></script>
+<script type="text/javascript" src="base/js/blockui.js"></script>
+<!-reload-!>
+<!--浮动在线 -->
+<style type="text/css">
+.qqbox a:link {
+	color: #000;
+	text-decoration: none;
+}
+.qqbox a:visited {
+	color: #000;
+	text-decoration: none;
+}
+.qqbox a:hover {
+	color: #f80000;
+	text-decoration: underline;
+}
+.qqbox a:active {
+	color: #f80000;
+	text-decoration: underline;
+}
+
+.qqbox{
+	width:135px;
+	height:auto;
+	overflow:hidden;
+	position:absolute;
+	right:0;
+	top:150px;
+	color:#000000;
+	font-size:12px;
+	letter-spacing:0px;
+}
+.qqlv{
+	width:35px;
+	height:158px;
+	overflow:hidden;
+	position:relative;
+	float:right;
+	z-index:50px;
+}
+.qqkf{
+	width:125px;
+	height:auto;
+	overflow:hidden;
+	z-index:99px;
+}
+.qqkfbt{
+	width:125px;
+	height:27px;
+	overflow:hidden;
+	line-height:31px;
+	color:#fff;
+	position:relative;
+	text-align:center;
+	background-image: url(/qqonline/qqT.gif);
+}
+.qqkfhm{
+	width:125px;
+	height:25px;
+	overflow:hidden;
+	line-height:25px;
+	padding-right:0px;
+	position:relative;
+	text-align: left;
+	text-indent: 20px;
+	background-image: url(/qqonline/qqbg.gif);
+	background-repeat: repeat-y;
+}
+.bgdh{
+	width:125px;
+	padding-left:0px;
+}
+</style>
+
+<div class="qqbox" id="divQQbox">
+  <div class="qqlv" id="meumid" onMouseOver="show()">
+  <img src="/qqonline/qqB.gif"></div>
+  <div class="qqkf" style="display:none;"  onMouseOut="hideMsgBox(event)" id="contentid">
+    <div class="qqkfbt" onMouseOut="showandhide('qq-','qqkfbt','qqkfbt','K',5,1);" id="qq-1" onfocus="this.blur();" style="padding-top:2px;"><B>缙长乐老师</B></div>
+    <div id="K1" style="background-image:url(/qqonline/qqbg.gif); background-repeat:repeat-y; padding:5px 0px; padding-left:10px;">
+
+	<div style="padding-left:5px; padding-bottom:5px;">在线咨询</div>
+	<div style="padding-left:5px; padding-bottom:5px;"><a style="font-size:12px;" href="http://wpa.qq.com/msgrd?V=3&uin=195790888&Site=悟行阁&Menu=yes" target="_blank"><img border="0" hspace="2" alt="195790888" align="absmiddle" src="http://wpa.qq.com/pa?p=1:195790888:4" />195790888</a></div>
+	<div style="padding-left:5px; padding-bottom:5px;">电话咨询</div>
+	<div style="padding-left:5px; padding-bottom:5px;">&nbsp;18824281290</div>
+	<div style="padding-left:5px; padding-bottom:5px;"></div>
+    </div> 
+	<div style="background-image:url(/qqonline/qqE.gif); background-repeat:no-repeat; height:5px; width:125px"></div>
+  </div>
+</div>
+<script language="javascript">
+function showandhide(h_id,hon_class,hout_class,c_id,totalnumber,activeno) {
+    var h_id,hon_id,hout_id,c_id,totalnumber,activeno;
+    var i=1
+        document.getElementById(c_id+i).style.display='none';
+        document.getElementById(h_id+i).className=hout_class;
+    
+    document.getElementById(c_id+activeno).style.display='block';
+    document.getElementById(h_id+activeno).className=hon_class;
+}
+var tips; 
+var theTop = 135;
+var old = theTop;
+function initFloatTips() 
+{ 
+	tips = document.getElementById('divQQbox');
+	moveTips();
+}
+function moveTips()
+{
+	 	  var tt=50; 
+
+		  if (window.innerHeight) 
+		  {
+		pos = window.pageYOffset  
+		  }else if (document.documentElement && document.documentElement.scrollTop) {
+		pos = document.documentElement.scrollTop  
+		  }else if (document.body) {
+		    pos = document.body.scrollTop;  
+		  }
+		  //http:
+		  pos=pos-tips.offsetTop+theTop; 
+		  pos=tips.offsetTop+pos/10; 
+		  if (pos < theTop){
+			 pos = theTop;
+		  }
+		  if (pos != old) { 
+			 tips.style.top = pos+"px";
+			 tt=10;//alert(tips.style.top);  
+		  }
+		  old = pos;
+		  setTimeout(moveTips,tt);
+}
+initFloatTips();
+	if(typeof(HTMLElement)!="undefined")//给firefox定义contains()方法，ie下不起作用
+		{  
+		  HTMLElement.prototype.contains=function (obj)  
+		  {  
+			  while(obj!=null&&typeof(obj.tagName)!="undefind"){//
+	   　　 　if(obj==this) return true;  
+	   　　　	　obj=obj.parentNode;
+	   　　	  }  
+			  return false;  
+		  }
+	}
+function show()
+{
+	document.getElementById("meumid").style.display="none"
+	document.getElementById("contentid").style.display="block"
+}
+	function hideMsgBox(theEvent){
+	  if (theEvent){
+		var browser=navigator.userAgent;
+		if (browser.indexOf("Firefox")>0){//Firefox
+		    if (document.getElementById("contentid").contains(theEvent.relatedTarget)) {
+				return
+			}
+		}
+		if (browser.indexOf("MSIE")>0 || browser.indexOf("Presto")>=0){
+	        if (document.getElementById('contentid').contains(event.toElement)) {
+			    return;//结束函式
+		    }
+		}
+	  }
+	  document.getElementById("meumid").style.display = "block";
+	  document.getElementById("contentid").style.display = "none";
+ 	}
+</script>
+<!--浮动在线 -->
+
+
+</head>
+<body style='background:#eeeeee url(effect/source/bg/1263365834.gif) repeat-x scroll center top'>
+<script>
+var PDV_PAGEID='1'; 
+var PDV_RP=''; 
+var PDV_COLTYPE='index'; 
+var PDV_PAGENAME='index'; 
+</script>
+
+<div id='contain' style='width:950px;background:url(effect/source/bg/1262661247.gif) repeat-y left top;margin:0px auto;padding:0px'>
+
+<div id='top' style='width:950px;height:262px;background:url(effect/source/bg/1262918621.gif)'>
+
+
+<!-- 图片/FLASH -->
+
+<div id='pdv_12254' class='pdv_class'  title='图片' style='width:950px;height:174px;top:86px;left:0px; z-index:2'>
+<div id='spdv_12254' class='pdv_top' style='overflow:hidden;width:100%;height:100%'>
+<div class="pdv_border" style="margin:0;padding:0;height:100%;border:0px  solid;background:;">
+	<div style="height:25px;margin:1px;display:none;background:;">
+		<div style="float:left;margin-left:12px;line-height:25px;font-weight:bold;color:">
+		图片
+		</div>
+		<div style="float:right;margin-right:10px;display:none">
+		<a href="-1" style="line-height:25px;color:">更多</a>
+		</div>
+	</div>
+<div style="padding:0px">
+
+
+<img src="diy/pics/20100114/1263448870.jpg" border="0" width="100%" />
+
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- 一级导航菜单 -->
+
+<div id='pdv_10994' class='pdv_class'   style='width:950px;height:52px;top:34px;left:0px; z-index:3'>
+<div id='spdv_10994' class='pdv_top' style='overflow:hidden;width:100%;height:100%'>
+<div class="pdv_border" style="margin:0;padding:0;height:100%;border:0px #dddddd solid;background:#fff;">
+	<div style="height:25px;margin:1px;display:none;background:#cccccc;">
+		<div style="float:left;margin-left:12px;line-height:25px;font-weight:bold;color:#fff">
+		导航菜单
+		</div>
+		<div style="float:right;margin-right:10px;display:none">
+		<a href="-1" style="line-height:25px;color:#fff">更多</a>
+		</div>
+	</div>
+<div style="padding:0px">
+
+<link href="menu/templates/images/mainmenu_dolphin/A.css" rel="stylesheet" type="text/css" />
+<div id="menumain">
+<div class="mainmenuiner">
+
+<a href="index.asp" target="_self" class="menumain">网站首页</a>
+
+<a href="otype.asp?owen1=紫微斗数" target="_self" class="menumain">紫微斗数</a>
+
+<a href="otype.asp?owen1=奇门遁甲" target="_self" class="menumain">奇门遁甲</a>
+
+<a href="otype.asp?owen1=玄空风水" target="_self" class="menumain">玄空风水</a>
+
+<a href="otype.asp?owen1=面相 " target="_self" class="menumain">面相</a>
+
+<a href="otype.asp?owen1=心理咨询" target="_self" class="menumain">心理咨询</a>
+
+<a href="otype.asp?owen1=环境风水策划" target="_self" class="menumain">环境风水策划</a>
+
+<a href="otype.asp?owen1=企业决策运筹" target="_self" class="menumain">企业决策运筹</a>
+
+<a href="otype.asp?owen1=教育培训" target="_self" class="menumain">教育培训</a>
+
+<a href="qinsuan.asp" target="_self" class="menumain">老师亲测</a>
+
+<a href="http://www.china95.net/paipan/ziwei/" target="_blank" class="menumain">周易在线排盘</a>
+
+<a href="otype.asp?owen1=服务总览" target="_self" class="menumain">服务总览</a>
+
+<a href="otype.asp?owen1=专题" target="_self" class="menumain">易经专题</a>
+
+<a href="Contact.asp" target="_self" class="menumain">联系我们</a>
+
+<a href="/" target="_self" class="menumain"></a>
+
+</div>
+</div>
+
+
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- 网站标志 -->
+
+<div id='pdv_10806' class='pdv_class'  title='' style='width:297px;height:60px;top:145px;left:94px; z-index:6'>
+<div id='spdv_10806' class='pdv_top' style='overflow:hidden;width:100%;height:100%'>
+<div class="pdv_border" style="margin:0;padding:0;height:100%;border:0px  solid;background:;">
+	<div style="height:25px;margin:1px;display:none;background:;">
+		<div style="float:left;margin-left:12px;line-height:25px;font-weight:bold;color:">
+		
+		</div>
+		<div style="float:right;margin-right:10px;display:none">
+		<a href="-1" style="line-height:25px;color:">更多</a>
+		</div>
+	</div>
+<!--<div style="padding:0px">
+
+
+<a href="#"><img src="advs/pics/20100108/1262918757.gif"border="0" /></a>
+
+
+</div> -->
+</div>
+
+</div>
+</div>
+
+<!-- 自定义透明FLASH -->
+
+<div id='pdv_13042' class='pdv_class'  title='' style='width:950px;height:174px;top:86px;left:0px; z-index:15'>
+<div id='spdv_13042' class='pdv_top' style='overflow:hidden;width:100%;height:100%'>
+<div class="pdv_border" style="margin:0;padding:0;height:100%;border:0px  solid;background:;">
+<div style="padding:0px"></div>
+</div>
+</div>
+</div>
+</div>
+
+<div id='content' style='width:950px;height:480px;background:#ffffff;margin:0px auto'>
+
+
+<!-- 多行文字 -->
+
+<div id='pdv_10614' class='pdv_class'  title='联系我们' style='width:190px;height:196px;top:284px;left:14px; z-index:6'>
+<div id='spdv_10614' class='pdv_content' style='overflow:visible;width:100%;'>
+<div class="pdv_border" style="border:0px;height:100%;padding:0;margin:0;background:url(base/border/783/images/bg.gif) repeat-y;">
+<div style="height:100%;background:url(base/border/783/images/bg.gif) right repeat-y;">
+<div style="height:32px;border:0px;padding:0;margin:0;background:url(base/border/783/images/title.gif) 0px 0px no-repeat;">
+	<div style="float:left;width:120px;text-align:center;color:#fff;font:12px/20px Verdana, Arial, Helvetica, sans-serif;padding:5px 0px 0px 17px;">
+	联系我们
+	</div>
+	<div style="float:right;width:30px;height:32px;background:url(base/border/783/images/title.gif) -870px 0px no-repeat;">
+	</div>
+</div>
+<div style="margin:0px 0px 1px 0px;padding:5px;">
+
+<div style="padding:5px 0px 2px 4px;color:#484848;font:12px/20px Verdana, Arial, Helvetica, sans-serif;">
+		  <P>易演乾坤经纶，随化天地大道。</P>
+<P>悟行阁工作室地址：<STRONG>深圳地铁9号线银湖站</STRONG>，深圳市罗湖区北环大道1030号华润999花园40栋901</P>
+<P>联系人：余界锐老师<BR>手 机：18824281290<BR>网 址：www.99986luck.com<BR>邮 箱：<A href="mailto:195790888@qq.com">195790888@qq.com</A><BR>缙长乐QQ：195790888</P>
+<P>微信：18824281290</P>
+<P>&nbsp;<IMG style="HEIGHT: 156px; WIDTH: 106px" border=0 src="/editor/UploadFile/202461175959771.jpg" width=210 height=306>&nbsp; </P>
+<P><STRONG><FONT color=#1d1dc0>扫我一扫，好运即到<FONT face=Verdana>！</FONT></FONT></STRONG></P>
+<P><STRONG><FONT color=#1d1dc0>阅读浏览，受益匪浅！</FONT></STRONG></P>
+<P><STRONG><FONT color=#1d1dc0>常来网站，富贵无限！</FONT></STRONG></P>
+<P>&nbsp;<IMG border=0 src="/editor/UploadFile/201911305622147.gif"></P>
+<P><IMG style="HEIGHT: 170px; WIDTH: 167px" border=0 src="http://www.99986luck.com/editor/UploadFile/201826124541830.jpg" width=852 height=853></P>
+<P><FONT color=#f70938>扫描二维码，关注：余界锐公众号，就有好运气！</FONT></P>
+<P><FONT color=#ee0030>老看寿数，中解烦忧，少指前程，君子慎始，差若毫厘，谬以千里！</FONT></P>
+</div>
+
+</div>
+</div>
+</div>
+<div style="margin-top:-9px;height:9px;line-height:9px;background:url(base/border/783/images/title.gif) 0px -91px no-repeat">&nbsp;</div>
+<div style="float:right;margin-top:-9px;width:10px;height:9px;line-height:9px;background:url(base/border/783/images/title.gif) -890px -91px no-repeat">&nbsp;</div>
+
+</div>
+</div>
+
+<!-- 网页标题(菜单) -->
+<div id='pdv_10613' class='pdv_class'  style='width:190px;height:261px;top:13px;left:14px; z-index:7'>
+  <div id='spdv_10613' class='pdv_content' style='overflow:visible;width:100%;'>
+    <div class="pdv_border" style="border:0px;height:100%;padding:0;margin:0;background:url(base/border/783/images/bg.gif) repeat-y;">
+      <div style="height:100%;background:url(base/border/783/images/bg.gif) right repeat-y;">
+        <div style="height:32px;border:0px;padding:0;margin:0;background:url(base/border/783/images/title.gif) 0px 0px no-repeat;">
+          <div style="float:left;width:120px;text-align:center;color:#fff;font:12px/20px Verdana, Arial, Helvetica, sans-serif;padding:5px 0px 0px 17px;"> 紫微斗数 </div>
+          <div style="float:right;width:30px;height:32px;background:url(base/border/783/images/title.gif) -870px 0px no-repeat;"> </div>
+        </div>
+        <div style="margin:0px 0px 1px 0px;padding:0px;">
+          <link href="page/templates/css/pagetitlemenu_dolphin.css" rel="stylesheet" type="text/css" />
+          <div class="titlemenu_dolphin" >
+            
+            <a href="otype.asp?owen1=紫微斗数&amp;owen2=紫微斗数秘籍" target="_self" class="titlemenu_dolphin" style="letter-spacing:1px;">紫微斗数秘籍</a>
+            
+            <a href="otype.asp?owen1=紫微斗数&amp;owen2=紫微斗数命宫、兄弟宫" target="_self" class="titlemenu_dolphin" style="letter-spacing:1px;">紫微斗数命宫、兄弟宫</a>
+            
+            <a href="otype.asp?owen1=紫微斗数&amp;owen2=斗数夫妻、子女、财帛宫" target="_self" class="titlemenu_dolphin" style="letter-spacing:1px;">斗数夫妻、子女、财帛宫</a>
+            
+            <a href="otype.asp?owen1=紫微斗数&amp;owen2=斗数疾厄、迁移、仆役宫" target="_self" class="titlemenu_dolphin" style="letter-spacing:1px;">斗数疾厄、迁移、仆役宫</a>
+            
+            <a href="otype.asp?owen1=紫微斗数&amp;owen2=官禄、田宅、福德、父母宫" target="_self" class="titlemenu_dolphin" style="letter-spacing:1px;">官禄、田宅、福德、父母宫</a>
+            
+            <a href="otype.asp?owen1=紫微斗数&amp;owen2=紫微144格局" target="_self" class="titlemenu_dolphin" style="letter-spacing:1px;">紫微144格局</a>
+            
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:-9px;height:9px;line-height:9px;background:url(base/border/783/images/title.gif) 0px -91px no-repeat">&nbsp;</div>
+    <div style="float:right;margin-top:-9px;width:10px;height:9px;line-height:9px;background:url(base/border/783/images/title.gif) -890px -91px no-repeat">&nbsp;</div>
+  </div>
+</div>
+<!-- 网页内容详情 -->
+<div id='pdv_12531' class='pdv_class'  title='文章正文' style='width:696px;height:416px;top:65px;left:231px; z-index:10'>
+  <div id='spdv_12531' class='pdv_content' style='overflow:visible;width:100%;'>
+    <div class="pdv_border" style="margin:0;padding:0;height:100%;border:0px  solid;background:;">
+      <div style="height:25px;margin:1px;display:none;background:;">
+        <div style="float:left;margin-left:12px;line-height:25px;font-weight:bold;color:"> 文章正文 </div>
+        <div style="float:right;margin-right:10px;display:none"> <a href="news/html/-1" style="line-height:25px;color:">更多</a> </div>
+      </div>
+      <div style="padding:0px">
+        <link href="news/templates/css/newscontent.css" rel="stylesheet" type="text/css" />
+        <script type="text/javascript" src="news/js/newscontent.js"></script>
+        <div id="newscontent">
+          <div class="newstitle">紫微斗数岁限的分析推断：流月、流日、流时的看法</div>
+          <div class="info">
+            <!--作者：管理员 &nbsp;&nbsp; 发布于：2010-01-18 08:57:53 -->
+            &nbsp;&nbsp; 文字：【<a  href="javascript:fontZoom(16)">大</a>】【<a  href="javascript:fontZoom(14)">中</a>】【<a   href="javascript:fontZoom(12)">小</a>】</div>
+          <div id="memo" class="memo" style="display:none"><span style="color:#ff6600">摘要：</span></div>
+          <div id="con" class="con">
+		  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<A href="http://www.99986luck.com/zixun.asp"><FONT size=4> 缙长乐</FONT></A><BR>&nbsp;&nbsp;&nbsp;&nbsp;推演流月、流日、流时，是更详细的分析方法，可以分析出人生各个时间的细节，比如何月日时水管漏水、理发、电话不通、遇桃花、电器出故障等等，有时间可以玩玩。我们主要是从吉凶两方面来讨论的，一般分析到流年没有什么大问题就不必分析流月流日流时了，如果流年为大凶之年，则要继续分析流月流日流时，来确切知道凶祸发生的详细时间，以便采取措施进行趋避。<BR>&nbsp;&nbsp;&nbsp;&nbsp;流月流日流时盘，不必排入命盘图中，但可注明生年斗君在某宫，以便心算逐年斗君和流月。<BR>&nbsp;&nbsp;&nbsp;&nbsp;流月、流日、流时的分析方法与大限小限的分析方法一样，可参照之。<BR>&nbsp;&nbsp;&nbsp;&nbsp;看四化，本生的四化，不管大限、小限、流年、流月、流日逢到皆有影响；大限的四化对于流年之影响较大，對流月、流日、流时则较小；流年天干四化主要是对流年、流月、流日有影响；流月四化主要是对月及日有影响；流日四化，只对流日及流时有影响。<BR>　　凡流禄飞入原局、大限、流年、流月、流日、流时诸命宫的，其福加倍；凡流忌飞入前述诸命宫的，其凶亦加倍；流忌迭见，即原命宫化忌，大小限及流年、流月、流日、流时的化忌星有重迭于某一宫的情况者，大凶，重迭得越多则越凶。<BR>　　<FONT color=#ee0000>流年、流月、流日、流时的四化星均以天文历书中的年月日时天干为准。<BR></FONT>　　◎<STRONG>下面介绍推算流月流日流时及流星的方法：</STRONG><BR>　　流月流日流时盘，不必排入命盘图中，但可注明生年斗君在某宫，以便心算逐年斗君和流月。<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1、<STRONG><A href="http://www.99986luck.com/qinsuan.asp">定斗君及流月</A></STRONG><BR>　　斗君即是流月的正月。因是以各人的生月和生时为准来推出的，所以各人的斗君不同，且每年不同。<BR>　　▲<STRONG><A href="http://www.99986luck.com/qinsuan.asp">起斗君的规则</A></STRONG>：以流年的太岁（即流年地支，生年斗君以生年地支）所在宫起正月，逆数到出生月宫上，再以该宫起子时，顺数到出生时辰止，即在此宫安斗君。<BR>　　生年斗君定出后，以后逐年斗君可顺盘而推，一年一宫。<BR>　　▲<STRONG>起流月的规则</STRONG>：以斗君宫起正月，其余各流月顺盘而布，一月一宫。<BR>　　2、<STRONG><A href="http://www.99986luck.com/qinsuan.asp">定流日</A></STRONG>：以流月所在的宫起初一，顺行十二宫，一日一宫，到月底最后一天止。<BR>　　3、<STRONG>定流时</STRONG>：在流日所在的宫上起子时，顺布十二宫，每一个时辰占一宫。<BR>　　4、<STRONG>流星的推算方法如下</STRONG><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 根椐大限、流年、流月、流日、流时来推查流星。其中流魁、流钺、流禄、流羊、流陀、及流化星，均可依大限、流年、流月、流日、流时的天干为准来推查，查法和原命盘推查方法一样。流鸾、流喜则以流支为准来推查。流年将前十二星及流年岁前十二星的查法可参看《紫微斗数排盘方法步骤总表》之表29、表30，将生年支换成流年支即可。流昌流曲的推查方法与原命盘推查方法不同，原命盘的文昌文曲是以生年地支为准来推查的，流昌流曲则以流年天干为准来推查，推查方法见下表。<BR>
+<TABLE cellSpacing=0 cellPadding=0 align=center border=1>
+<TBODY>
+<TR>
+<TD style="HEIGHT: 32px; WIDTH: 84px">流年天干</TD>
+<TD style="HEIGHT: 32px; WIDTH: 28px">甲</TD>
+<TD style="HEIGHT: 32px; WIDTH: 28px">乙</TD>
+<TD style="HEIGHT: 32px; WIDTH: 28px">丙</TD>
+<TD style="HEIGHT: 32px; WIDTH: 28px">丁</TD>
+<TD style="HEIGHT: 32px; WIDTH: 28px">戊</TD>
+<TD style="HEIGHT: 32px; WIDTH: 28px">己</TD>
+<TD style="HEIGHT: 32px; WIDTH: 28px">庚</TD>
+<TD style="HEIGHT: 32px; WIDTH: 28px">辛</TD>
+<TD style="HEIGHT: 32px; WIDTH: 28px">壬</TD>
+<TD style="HEIGHT: 32px; WIDTH: 28px">癸</TD></TR>
+<TR>
+<TD style="HEIGHT: 28px; WIDTH: 84px">流年文昌</TD>
+<TD style="HEIGHT: 28px; WIDTH: 28px">巳</TD>
+<TD style="HEIGHT: 28px; WIDTH: 28px">午</TD>
+<TD style="HEIGHT: 28px; WIDTH: 28px">申</TD>
+<TD style="HEIGHT: 28px; WIDTH: 28px">酉</TD>
+<TD style="HEIGHT: 28px; WIDTH: 28px">申</TD>
+<TD style="HEIGHT: 28px; WIDTH: 28px">酉</TD>
+<TD style="HEIGHT: 28px; WIDTH: 28px">亥</TD>
+<TD style="HEIGHT: 28px; WIDTH: 28px">子</TD>
+<TD style="HEIGHT: 28px; WIDTH: 28px">寅</TD>
+<TD style="HEIGHT: 28px; WIDTH: 28px">卯</TD></TR>
+<TR>
+<TD style="HEIGHT: 28px; WIDTH: 84px">流年文曲</TD>
+<TD style="HEIGHT: 28px; WIDTH: 28px">酉</TD>
+<TD style="HEIGHT: 28px; WIDTH: 28px">申</TD>
+<TD style="HEIGHT: 28px; WIDTH: 28px">午</TD>
+<TD style="HEIGHT: 28px; WIDTH: 28px">巳</TD>
+<TD style="HEIGHT: 28px; WIDTH: 28px">午</TD>
+<TD style="HEIGHT: 28px; WIDTH: 28px">巳</TD>
+<TD style="HEIGHT: 28px; WIDTH: 28px">卯</TD>
+<TD style="HEIGHT: 28px; WIDTH: 28px">寅</TD>
+<TD style="HEIGHT: 28px; WIDTH: 28px">子</TD>
+<TD style="HEIGHT: 28px; WIDTH: 28px">亥</TD></TR></TBODY></TABLE>
+<DIV style="CLEAR: both"></DIV>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 流年三煞，即劫煞、灾煞、岁煞，其危害性较大。三煞的查法以流年支为条件查下表。<BR>
+<TABLE cellSpacing=0 cellPadding=0 align=center border=1>
+<TBODY>
+<TR>
+<TD style="HEIGHT: 30px; WIDTH: 86px">流年支</TD>
+<TD style="HEIGHT: 30px; WIDTH: 70px">寅午戍</TD>
+<TD style="HEIGHT: 30px; WIDTH: 70px">申子辰</TD>
+<TD style="HEIGHT: 30px; WIDTH: 70px">巳酉丑</TD>
+<TD style="HEIGHT: 30px; WIDTH: 70px">亥卯未</TD></TR>
+<TR>
+<TD style="HEIGHT: 30px; WIDTH: 86px">劫 煞</TD>
+<TD style="HEIGHT: 30px; WIDTH: 70px">亥</TD>
+<TD style="HEIGHT: 30px; WIDTH: 70px">巳</TD>
+<TD style="HEIGHT: 30px; WIDTH: 70px">寅</TD>
+<TD style="HEIGHT: 30px; WIDTH: 70px">申</TD></TR>
+<TR>
+<TD style="HEIGHT: 30px; WIDTH: 86px">灾 煞</TD>
+<TD style="HEIGHT: 30px; WIDTH: 70px">子</TD>
+<TD style="HEIGHT: 30px; WIDTH: 70px">午</TD>
+<TD style="HEIGHT: 30px; WIDTH: 70px">卯</TD>
+<TD style="HEIGHT: 30px; WIDTH: 70px">酉</TD></TR>
+<TR>
+<TD style="HEIGHT: 30px; WIDTH: 86px">岁 煞</TD>
+<TD style="HEIGHT: 30px; WIDTH: 70px">丑</TD>
+<TD style="HEIGHT: 30px; WIDTH: 70px">未</TD>
+<TD style="HEIGHT: 30px; WIDTH: 70px">辰</TD>
+<TD style="HEIGHT: 30px; WIDTH: 70px">戍</TD></TR></TBODY></TABLE>
+<DIV style="CLEAR: both">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<IMG border=0 src="/editor/UploadFile/2018128233012865.jpg"></DIV>
+<DIV style="CLEAR: both">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <IMG border=0 src="/editor/UploadFile/2021725181132453.jpg"></DIV>
+<DIV style="CLEAR: both">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</DIV>
+<DIV style="CLEAR: both">&nbsp;&nbsp; 上一篇：<A href="http://www.99986luck.com/Newsshow.asp?ID=482" target=_blank>紫微斗数之后天运势－－岁限的分析推断：看流年</A></DIV>
+<DIV style="CLEAR: both">&nbsp;&nbsp; 下一篇：紫微斗数<A href="http://www.99986luck.com/Newsshow.asp?ID=484" target=_blank>岁限的分析推断，岁限的经验论断：斗分</A></DIV>
+		  </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- 当前位置提示条 -->
+
+<div id='pdv_11004' class='pdv_class'  title='当前位置' style='width:703px;height:28px;top:13px;left:229px; z-index:10'>
+<div id='spdv_11004' class='pdv_content' style='overflow:hidden;width:100%;height:100%'>
+<div class="pdv_border" style="border:0px;background:url(base/border/788/images/title.gif) no-repeat;padding:6px;margin:0px;height:28px">
+ 
+<link href="page/templates/css/nav.css" rel="stylesheet" type="text/css" />
+<div id="nav">
+您现在的位置：<a href="/">悟行阁</a> 
+ 
+&gt; <a href="otype.asp?owen1=紫微斗数">紫微斗数</a> &gt; <a href="otype.asp?owen1=紫微斗数&owen2=紫微斗数秘籍">紫微斗数秘籍</a> </div>
+
+</div>
+
+</div>
+</div>
+</div>
+
+<div id='bottom' style='width:950px;height:231px;background:#ffffff'>
+
+
+<!-- 图片/FLASH -->
+
+<div id='pdv_10801' class='pdv_class'  title='图片' style='width:950px;height:119px;top:10px;left:0px; z-index:4'>
+<div id='spdv_10801' class='pdv_bottom' style='overflow:hidden;width:100%;height:100%'>
+<div class="pdv_border" style="margin:0;padding:0;height:100%;border:0px  solid;background:;">
+	
+<div style="padding:0px"><img src="diy/pics/20100114/1263450840.gif" border="0" width="100%" /></div>
+</div>
+
+</div>
+</div>
+
+<!-- 底部菜单（一级） -->
+
+<div id='pdv_10813' class='pdv_class'   style='width:357px;height:20px;top:47px;left:296px; z-index:5'>
+<div id='spdv_10813' class='pdv_bottom' style='overflow:hidden;width:100%;height:100%'>
+<div class="pdv_border" style="margin:0;padding:0;height:100%;border:0px  solid;background:;">
+	<div style="height:25px;margin:1px;display:none;background:;">
+		<div style="float:left;margin-left:12px;line-height:25px;font-weight:bold;color:">
+		脚注栏目
+		</div>
+		<div style="float:right;margin-right:10px;display:none">
+		<a href="-1" style="line-height:25px;color:">更多</a>
+		</div>
+	</div>
+<div style="padding:0px">
+
+<link href="menu/templates/images/bottommenu_1/A.css" rel="stylesheet" type="text/css" />
+<div id="bottommenu" style="MARGIN: 0px; COLOR: #fff; LINE-HEIGHT: 24px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-ALIGN: center; font-size:12px">版权所有 Copyright(C)2009-2016 深圳市悟行阁咨询有限公司 </div>
+
+
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- 底部信息编辑区 -->
+
+<div id='pdv_10807' class='pdv_class'  title='脚注信息' style='width:950px;height:34px;top:75px;left:0px; z-index:8'>
+<div id='spdv_10807' class='pdv_bottom' style='overflow:hidden;width:100%;height:100%'>
+<div class="pdv_border" style="margin:0;padding:0;height:100%;border:0px  solid;background:;">
+	<div style="height:25px;margin:1px;display:none;background:;">
+		<div style="float:left;margin-left:12px;line-height:25px;font-weight:bold;color:">
+		脚注信息
+		</div>
+		<div style="float:right;margin-right:10px;display:none">
+		<a href="-1" style="line-height:25px;color:">更多</a>
+		</div>
+	</div>
+<div style="padding:0px">
+<div style="width:100%;text-align:center;font:12px/20px Arial, Helvetica, sans-serif">
+<div style="MARGIN: 0px; COLOR: #fff; LINE-HEIGHT: 24px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-ALIGN: center">电子邮箱：xun@99986luck.com <a href="https://beian.miit.gov.cn/" target="_blank">粤ICP备15100301号</a></div>
+</div>
+
+</div>
+</div>
+
+</div>
+</div>
+
+</div>
+</div>
+
+
+<div id='bodyex'></div>
+<div id='topex' style='display:none;width:100%;height:262px;background:url(effect/source/bg/1262918621.gif)'></div>
+<div id='contentex' style='display:none;width:100%;height:726px;background:#ffffff'></div>
+<div id='bottomex' style='display:none;width:100%;height:131px;background:#ffffff'></div>
+<div id='advsex'></div>
+
+</body>
+</html>

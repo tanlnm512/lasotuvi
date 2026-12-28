@@ -1,0 +1,1307 @@
+<!doctype html>
+<html lang="vi" data-zcode-design>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Đinh Mùi 2027 — Lá số &amp; vận trình · Tử Bình · Kinh Dịch</title>
+<meta name="description" content="Khải luận năm Đinh Mùi 2027 theo Tử Bình và Kinh Dịch: tứ trụ, đại vận, tương tác lưu niên, bốn phương diện, ma trận 12 tháng và quẻ Hỏa Thiên Đại Hữu." />
+<style>
+/* ============================================================
+   GIẤY DÓ & ẤN SON — hệ thị giác riêng cho khải luận Tử Bình
+   Nghị lực màu bám ngũ hành của bản mệnh:
+   Hỏa–Thổ (dụng) = son, vàng đất ; Thủy–lạnh (kỵ) = mực lạnh.
+   ============================================================ */
+:root {
+  /* -- nền giấy -- */
+  --paper: #f4f1e6;
+  --paper-deep: #ece7d6;
+  --ivory: #faf8f0;
+
+  /* -- mực -- */
+  --ink: #211d16;
+  --ink-2: #454034;
+  --olive: #6b6353;
+  --stone: #6e6757;
+
+  /* -- đường kẻ -- */
+  --line: #d8d1bc;
+  --line-soft: #e4decb;
+
+  /* -- ấn son (Hỏa · dụng thần) -- */
+  --seal: #9e3326;
+  --seal-bright: #b23a2c;
+  --seal-tint: #f0dcd0;
+
+  /* -- vàng đất (Thổ · hỷ thần) -- */
+  --gold: #6f5712;
+  --gold-tint: #efe3c4;
+
+  /* -- mực lạnh (Thủy · kỵ thần) -- */
+  --cold: #3d5670;
+  --cold-tint: #dfe3e2;
+
+  /* -- chữ -- */
+  --serif: Georgia, 'Times New Roman', 'Songti SC', 'STSong', 'SimSun', serif;
+  --han: 'Songti SC', 'STSong', 'STZhongsong', 'SimSun', 'Noto Serif CJK SC', Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+
+  /* -- hiệu ứng -- */
+  --whisper: 0 4px 24px rgba(32, 26, 14, 0.06);
+  --ring: 0 0 0 1px var(--line);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: var(--paper); color: var(--ink); }
+body {
+  font-family: var(--serif);
+  font-size: 14.5px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+[lang="zh"] { font-family: var(--han); }
+strong { font-weight: 600; color: var(--ink); }
+p { max-width: 66ch; }
+
+a { color: var(--ink-2); text-decoration: none; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--seal); outline-offset: 2px; }
+
+.shell { max-width: 1128px; margin: 0 auto; padding: 56px 64px 96px; }
+
+/* ---------- hàng lông mày (meta + mục lục) ---------- */
+.eyebrow {
+  display: flex; justify-content: space-between; align-items: center; gap: 24px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 16px;
+  font-family: var(--sans); font-size: 12px; font-weight: 600;
+  letter-spacing: 0.08em; text-transform: uppercase; color: var(--stone);
+}
+.eyebrow .brand { color: var(--ink-2); display: inline-flex; gap: 10px; align-items: baseline; }
+.eyebrow .brand b { color: var(--seal); font-weight: 600; }
+.eyebrow nav { display: inline-flex; gap: 18px; flex-wrap: wrap; justify-content: flex-end; }
+.eyebrow nav a { color: var(--stone); letter-spacing: 0.08em; }
+.eyebrow nav a:hover { color: var(--seal); }
+
+/* ---------- hero ---------- */
+.hero {
+  display: grid; grid-template-columns: 1.5fr 0.5fr; gap: 56px;
+  align-items: end; padding: 84px 0 72px;
+}
+.hero .kicker {
+  font-family: var(--sans); font-size: 12px; font-weight: 600;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--seal);
+  margin-bottom: 22px;
+}
+.hero h1 {
+  font-size: clamp(46px, 6.4vw, 84px);
+  font-weight: 600; line-height: 1.04; letter-spacing: -0.02em;
+  margin-bottom: 24px;
+}
+.hero h1 .seal-ink { color: var(--seal); }
+.hero .tagline {
+  font-size: 20px; line-height: 1.5; color: var(--ink-2);
+  max-width: 40ch; margin-bottom: 30px;
+}
+.hero .verdict { display: flex; flex-wrap: wrap; gap: 10px; }
+.v-chip {
+  font-family: var(--sans); font-size: 12px; font-weight: 600;
+  letter-spacing: 0.02em;
+  padding: 7px 12px; border-radius: 4px;
+  background: var(--ivory); box-shadow: var(--ring);
+  color: var(--ink-2); font-variant-numeric: tabular-nums;
+}
+.v-chip b { color: var(--seal); font-weight: 600; }
+.v-chip.cold b { color: var(--cold); }
+
+/* ấn triện */
+.seal-block { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.seal-stamp { transform: rotate(-3deg); filter: drop-shadow(0 3px 10px rgba(158, 51, 38, 0.28)); }
+.seal-caption {
+  font-family: var(--sans); font-size: 12px; font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase; color: var(--stone);
+}
+
+/* ---------- khung mục ---------- */
+.sec { border-top: 1px solid var(--line); padding: 64px 0 8px; }
+.sec-head { display: grid; grid-template-columns: 1fr 2.6fr; gap: 56px; margin-bottom: 48px; }
+.sec-head .num {
+  font-family: var(--sans); font-size: 13px; font-weight: 600;
+  letter-spacing: 0.1em; color: var(--seal); font-variant-numeric: tabular-nums;
+  margin-bottom: 12px;
+}
+.sec-head h2 { font-size: 28px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.2; }
+.sec-head .lede { margin-top: 12px; font-size: 14px; color: var(--olive); line-height: 1.55; max-width: 34ch; }
+.sec-body p { color: var(--ink-2); }
+.sec-body p + p { margin-top: 12px; }
+
+/* ---------- tứ trụ ---------- */
+.pillars { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border: 1px solid var(--line); background: var(--ivory); box-shadow: var(--whisper); }
+.pillar { position: relative; padding: 26px 20px 22px; border-right: 1px solid var(--line-soft); display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; }
+.pillar:last-child { border-right: 0; }
+.pillar .p-tag {
+  font-family: var(--sans); font-size: 12px; font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase; color: var(--stone);
+}
+.pillar .p-han { font-size: 58px; line-height: 1.12; color: var(--ink); font-weight: 600; }
+.pillar .p-han.chi { color: var(--ink-2); }
+.pillar .p-ten { font-size: 15px; font-weight: 600; margin-top: 8px; font-variant-numeric: tabular-nums; }
+.pillar .p-sub { font-size: 12.5px; color: var(--olive); line-height: 1.5; }
+.pillar .p-nap {
+  margin-top: 10px; font-family: var(--sans); font-size: 12px; font-weight: 600;
+  letter-spacing: 0.08em; text-transform: uppercase; color: var(--stone);
+}
+.pillar.is-day { background: var(--paper); box-shadow: inset 0 0 0 1px var(--seal); }
+.pillar.is-day .p-dayflag {
+  position: absolute; top: 12px; right: 12px;
+  font-family: var(--sans); font-size: 12px; font-weight: 600;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--ivory);
+  background: var(--seal-bright); padding: 3px 8px; border-radius: 2px;
+}
+.cach-cuc { margin-top: 22px; border-left: 2px solid var(--seal); padding: 6px 0 6px 22px; font-size: 15px; line-height: 1.65; color: var(--ink-2); }
+.cach-cuc strong { color: var(--ink); }
+.shen-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.shen {
+  font-family: var(--sans); font-size: 12px; font-weight: 600;
+  padding: 7px 12px; border-radius: 3px; letter-spacing: 0.02em;
+  background: var(--gold-tint); color: var(--gold);
+}
+.shen.cold { background: var(--cold-tint); color: var(--cold); }
+.shen.seal { background: var(--seal-tint); color: var(--seal); }
+.shen.plain { background: var(--ivory); box-shadow: var(--ring); color: var(--ink-2); }
+
+/* ---------- đại vận ---------- */
+.davan { display: grid; grid-template-columns: repeat(5, 1fr); border: 1px solid var(--line); background: var(--ivory); box-shadow: var(--whisper); }
+.dv { padding: 20px 16px 18px; border-right: 1px solid var(--line-soft); display: flex; flex-direction: column; gap: 3px; }
+.dv:last-child { border-right: 0; }
+.dv .dv-han { font-size: 30px; font-weight: 600; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.dv .dv-age { font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: 0.06em; color: var(--stone); font-variant-numeric: tabular-nums; margin-top: 6px; }
+.dv .dv-note { font-size: 13.5px; color: var(--olive); line-height: 1.5; }
+.dv.is-now { background: var(--paper); box-shadow: inset 0 0 0 1px var(--seal); }
+.dv.is-now .dv-han { color: var(--seal); }
+.dv .dv-flag {
+  font-family: var(--sans); font-size: 12px; font-weight: 600;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--ivory);
+  background: var(--seal-bright); padding: 3px 8px; border-radius: 2px;
+  align-self: flex-start; margin-bottom: 6px;
+}
+.davan-note { margin-top: 18px; font-size: 14px; color: var(--ink-2); max-width: 68ch; }
+
+/* ---------- chip tương tác ---------- */
+.chip {
+  display: inline-block; font-family: var(--sans); font-size: 12px; font-weight: 600;
+  letter-spacing: 0.03em; padding: 3px 9px; border-radius: 3px; white-space: nowrap;
+}
+.chip.warm { background: var(--gold-tint); color: var(--gold); }
+.chip.seal { background: var(--seal-tint); color: var(--seal); }
+.chip.cold { background: var(--cold-tint); color: var(--cold); }
+.chip.hot { background: var(--seal-bright); color: var(--ivory); }
+.chip [lang="zh"] { font-weight: 600; }
+
+/* ---------- bảng ---------- */
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+thead th {
+  font-family: var(--sans); font-size: 12px; font-weight: 600;
+  letter-spacing: 0.1em; text-transform: uppercase; color: var(--stone);
+  text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line);
+}
+tbody td { padding: 13px 14px; border-bottom: 1px solid var(--line-soft); font-size: 14px; color: var(--ink-2); vertical-align: top; line-height: 1.5; }
+tbody tr:hover td { background: var(--ivory); }
+.tscroll { overflow-x: auto; border: 1px solid var(--line); background: transparent; }
+.mtx td:first-child { font-weight: 600; color: var(--ink); white-space: nowrap; }
+.mtx td:last-child { min-width: 250px; }
+.mtx .zh { font-size: 15px; color: var(--ink); }
+
+/* ---------- lá phúc lực (ngũ hành 2027) ---------- */
+.forces { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 26px; }
+.force { background: var(--ivory); border: 1px solid var(--line); padding: 20px 18px 18px; box-shadow: var(--whisper); }
+.force .f-top { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+.force .f-han { font-size: 34px; font-weight: 600; line-height: 1; }
+.force .f-dir { font-family: var(--sans); font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; }
+.force.fire .f-han, .force.fire .f-dir { color: var(--seal); }
+.force.earth .f-han, .force.earth .f-dir { color: var(--gold); }
+.force.water .f-han, .force.water .f-dir { color: var(--cold); }
+.force.metal .f-han, .force.metal .f-dir { color: var(--ink-2); }
+.force p { font-size: 14px; color: var(--olive); line-height: 1.55; }
+.force p strong { color: var(--ink-2); }
+
+/* ---------- bốn phương diện ---------- */
+.domains { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.dom { background: var(--ivory); border: 1px solid var(--line); box-shadow: var(--whisper); padding: 26px 26px 22px; }
+.dom-head { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+.dom-head svg { width: 24px; height: 24px; color: var(--seal); flex: none; }
+.dom-head h3 { font-size: 19px; font-weight: 600; letter-spacing: -0.01em; }
+.grp { margin-top: 14px; }
+.g-label {
+  font-family: var(--sans); font-size: 12px; font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 6px;
+}
+.g-label.warm { color: var(--gold); }
+.g-label.cold { color: var(--cold); }
+.g-label.ink { color: var(--seal); }
+.grp ul { list-style: none; }
+.grp li { position: relative; padding-left: 15px; font-size: 14px; color: var(--ink-2); line-height: 1.55; }
+.grp li + li { margin-top: 5px; }
+.grp li::before { content: '\2013'; position: absolute; left: 0; color: var(--stone); }
+
+/* ---------- ma trận 12 tháng ---------- */
+.mstrip { display: grid; grid-template-columns: repeat(12, 1fr); gap: 6px; margin-bottom: 26px; }
+.ms {
+  border-radius: 3px; padding: 10px 6px 9px; text-align: center;
+  display: flex; flex-direction: column; gap: 3px; align-items: center;
+}
+.ms .n { font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: 0.1em; color: var(--stone); font-variant-numeric: tabular-nums; }
+.ms .z { font-size: 19px; font-weight: 600; line-height: 1.1; }
+.ms.t-best { background: var(--seal-bright); }
+.ms.t-best .n { color: rgba(250, 248, 240, 0.75); }
+.ms.t-best .z { color: var(--ivory); }
+.ms.t-good { background: var(--seal-tint); }
+.ms.t-good .z { color: var(--seal); }
+.ms.t-mid { background: var(--ivory); box-shadow: var(--ring); }
+.ms.t-mid .z { color: var(--ink-2); }
+.ms.t-hot { background: var(--ivory); box-shadow: inset 0 0 0 2px var(--seal-bright); }
+.ms.t-hot .z { color: var(--seal); }
+.ms.t-def { background: var(--cold-tint); }
+.ms.t-def .z { color: var(--cold); }
+.ms.t-worst { background: var(--cold); }
+.ms.t-worst .n { color: rgba(250, 248, 240, 0.7); }
+.ms.t-worst .z { color: var(--ivory); }
+.legend { display: flex; flex-wrap: wrap; gap: 16px; font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: 0.04em; color: var(--stone); margin-bottom: 18px; }
+.legend .dot { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: baseline; }
+
+.months .m-zh { font-size: 17px; font-weight: 600; color: var(--ink); white-space: nowrap; }
+.months .m-win { white-space: nowrap; }
+.months .m-int { min-width: 220px; }
+.stars { color: var(--gold); font-size: 13px; letter-spacing: 2px; white-space: nowrap; }
+.m-word { display: block; font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--stone); margin-top: 3px; }
+.months tr.t-hot td { background: var(--ivory); }
+.months tr.t-best td { background: rgba(240, 220, 208, 0.45); }
+.months tr.t-worst td, .months tr.t-def td { background: rgba(223, 227, 226, 0.4); }
+
+.callouts { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 26px; }
+.callout { padding: 22px 24px 20px; background: var(--ivory); box-shadow: var(--ring); }
+.callout.best { background: var(--seal-tint); }
+.callout.worst { background: var(--cold-tint); }
+.callout h3 {
+  font-family: var(--sans); font-size: 12px; font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 12px;
+}
+.callout.best h3 { color: var(--seal); }
+.callout.worst h3 { color: var(--cold); }
+.callout ol { margin-left: 18px; }
+.callout li { font-size: 14px; color: var(--ink-2); line-height: 1.6; }
+.callout li + li { margin-top: 6px; }
+.callout li b { color: var(--ink); }
+.hot-note {
+  margin-top: 20px; border: 1px dashed var(--seal-bright); background: var(--ivory);
+  padding: 16px 20px; font-size: 14px; color: var(--ink-2);
+}
+.hot-note b { color: var(--seal); }
+
+/* ---------- quẻ ---------- */
+.que-grid { display: grid; grid-template-columns: 0.9fr 1.6fr; gap: 48px; align-items: start; }
+.hex-wrap { display: flex; flex-direction: column; gap: 12px; }
+.hex-card { background: var(--ivory); border: 1px solid var(--line); box-shadow: var(--whisper); padding: 26px 30px 20px; }
+.hex { display: flex; flex-direction: column; gap: 9px; margin-bottom: 18px; }
+.hl { display: flex; gap: 16px; height: 15px; }
+.hl i { flex: 1; background: var(--ink); }
+.hl.moving i { background: var(--seal-bright); }
+.hl.moving { position: relative; }
+.hl.moving::after {
+  content: 'ĐỘNG';
+  position: absolute; right: -6px; top: 50%; transform: translate(100%, -50%);
+  font-family: var(--sans); font-size: 9.5px; font-weight: 600;
+  letter-spacing: 0.12em; color: var(--seal); white-space: nowrap;
+}
+.hex-card .hex-name { font-size: 16px; font-weight: 600; }
+.hex-card .hex-name span { color: var(--ink-2); }
+.hex-card .hex-sub { font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--stone); margin-top: 4px; }
+.hex-card.ghost .hex-name { color: var(--olive); }
+.hex-arrow { display: flex; flex-direction: row; align-items: center; justify-content: center; gap: 10px; }
+.hex-arrow .arr { font-size: 24px; color: var(--seal); line-height: 1; }
+.hex-arrow small { font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--stone); line-height: 1.4; }
+.que-copy .q-block + .q-block { margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--line-soft); }
+.q-label {
+  font-family: var(--sans); font-size: 12px; font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase; color: var(--seal); margin-bottom: 8px;
+}
+.que-copy p { font-size: 14px; color: var(--ink-2); line-height: 1.6; }
+.que-copy .hz { font-size: 15px; color: var(--ink); }
+.strategy {
+  margin-top: 30px; background: var(--ink); color: var(--paper);
+  padding: 30px 32px 28px;
+}
+.strategy .s-label {
+  font-family: var(--sans); font-size: 12px; font-weight: 600;
+  letter-spacing: 0.14em; text-transform: uppercase; color: rgba(244, 241, 230, 0.75); margin-bottom: 10px;
+}
+.strategy .s-line { color: var(--paper); font-size: 22px; font-weight: 600; line-height: 1.35; letter-spacing: -0.01em; }
+.strategy .s-line em { font-style: normal; color: #f2cdc5; }
+.strategy .s-sub { margin-top: 12px; font-size: 14px; color: rgba(244, 241, 230, 0.85); line-height: 1.6; }
+
+/* ---------- sáu luật ---------- */
+.laws { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 28px; counter-reset: luat; }
+.law { display: grid; grid-template-columns: 44px 1fr; gap: 14px; align-items: start; background: var(--ivory); border: 1px solid var(--line); padding: 18px 20px 16px; box-shadow: var(--whisper); }
+.law::before {
+  counter-increment: luat; content: counter(luat, decimal-leading-zero);
+  font-family: var(--sans); font-size: 20px; font-weight: 600; color: var(--seal);
+  font-variant-numeric: tabular-nums; line-height: 1.2;
+}
+.law b { display: block; font-size: 14px; color: var(--ink); margin-bottom: 3px; }
+.law p { font-size: 14px; color: var(--olive); line-height: 1.55; }
+
+/* ---------- chân trang ---------- */
+.footer { border-top: 1px solid var(--line); margin-top: 72px; padding-top: 52px; display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; }
+.footer .kicker { font-size: 44px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.05; margin-bottom: 14px; }
+.footer .kicker span { color: var(--seal); }
+.footer .colophon { font-size: 14px; color: var(--olive); line-height: 1.6; max-width: 44ch; }
+.footer .meta-row { display: flex; flex-direction: column; gap: 10px; }
+.meta-row .mr { display: flex; gap: 12px; font-size: 13px; color: var(--ink-2); line-height: 1.5; }
+.meta-row .mr .k { font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--stone); flex: none; width: 96px; padding-top: 2px; }
+.legal {
+  margin-top: 44px; border-top: 1px solid var(--line-soft); padding-top: 18px;
+  font-family: var(--sans); font-size: 14px; font-weight: 500; letter-spacing: 0.04em;
+  color: var(--stone); line-height: 1.6;
+}
+
+/* ---------- dụng cụ lập số ---------- */
+.tool { background: var(--ivory); border: 1px solid var(--line); box-shadow: var(--whisper); padding: 28px 28px 24px; }
+.form-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
+.f-field { display: flex; flex-direction: column; gap: 6px; }
+.f-field label { font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--stone); }
+.f-field input, .f-field select { font-family: var(--serif); font-size: 15px; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 3px; padding: 9px 12px; font-variant-numeric: tabular-nums; }
+.f-inline { font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--stone); margin-right: 10px; }
+.f-actions { display: flex; align-items: center; gap: 18px; margin-top: 18px; flex-wrap: wrap; }
+.btn { font-family: var(--sans); font-size: 14px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ivory); background: var(--seal-bright); border: 0; border-radius: 3px; padding: 12px 22px; cursor: pointer; }
+.btn:hover { background: var(--seal); }
+.tool-note { font-size: 14px; color: var(--olive); max-width: 74ch; line-height: 1.55; flex: 1; min-width: 240px; }
+.result-badge { display: inline-block; margin-bottom: 18px; font-family: var(--sans); font-size: 13px; font-weight: 600; letter-spacing: 0.06em; color: var(--ivory); background: var(--seal-bright); border-radius: 2px; padding: 6px 12px; }
+.result-status { margin: 16px 0 8px; font-size: 14px; color: var(--olive); }
+.hbars { margin-top: 16px; display: grid; gap: 7px; max-width: 560px; }
+.hbar { display: grid; grid-template-columns: 58px 1fr 52px; align-items: center; gap: 12px; font-size: 14px; color: var(--ink-2); }
+.hbar .track { height: 12px; background: var(--paper-deep); border-radius: 2px; overflow: hidden; }
+.hbar .fill { height: 100%; background: var(--seal-bright); }
+.hbar .pct { font-variant-numeric: tabular-nums; color: var(--olive); text-align: right; }
+.que-mini { display: grid; grid-template-columns: auto 1fr; gap: 32px; align-items: start; margin-top: 26px; }
+
+/* ---------- responsive ---------- */
+@media (max-width: 1024px) {
+  .shell { padding: 40px 40px 80px; }
+  .hero { grid-template-columns: 1fr; gap: 36px; padding: 64px 0 56px; }
+  .seal-block { flex-direction: row; }
+  .sec-head { grid-template-columns: 1fr; gap: 14px; margin-bottom: 36px; }
+  .sec-head .lede { max-width: 60ch; }
+  .forces { grid-template-columns: repeat(2, 1fr); }
+  .davan { grid-template-columns: repeat(5, 1fr); }
+  .dv { padding: 16px 12px 14px; }
+  .dv .dv-han { font-size: 24px; }
+  .que-grid { grid-template-columns: 1fr; gap: 32px; }
+  .form-grid { grid-template-columns: repeat(3, 1fr); }
+  .que-mini { grid-template-columns: 1fr; }
+  .footer { grid-template-columns: 1fr; gap: 32px; }
+}
+@media (max-width: 720px) {
+  .shell { padding: 28px 20px 64px; }
+  .eyebrow { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .eyebrow nav { justify-content: flex-start; }
+  .hero h1 { font-size: 44px; }
+  .hero .tagline { font-size: 17px; }
+  .pillars { grid-template-columns: repeat(2, 1fr); }
+  .pillar { border-bottom: 1px solid var(--line-soft); }
+  .pillar:nth-child(2n) { border-right: 0; }
+  .pillar:nth-child(-n+2) { border-bottom: 1px solid var(--line-soft); }
+  .davan { grid-template-columns: 1fr 1fr; }
+  .dv { border-bottom: 1px solid var(--line-soft); }
+  .domains { grid-template-columns: 1fr; }
+  .mstrip { grid-template-columns: repeat(6, 1fr); }
+  .callouts { grid-template-columns: 1fr; }
+  .laws { grid-template-columns: 1fr; }
+  .form-grid { grid-template-columns: repeat(2, 1fr); }
+  .hex-wrap { flex-direction: column; align-items: stretch; }
+  .hex-arrow { flex-direction: row; width: auto; justify-content: center; }
+  .footer .kicker { font-size: 34px; }
+}
+</style>
+</head>
+<body>
+<main class="shell">
+
+  <!-- ============ HÀNG LÔNG MÀY ============ -->
+  <div class="eyebrow" data-od-id="eyebrow">
+    <span class="brand"><b>Tử Bình · Kinh Dịch</b><span>Khải luận lưu niên</span></span>
+    <nav aria-label="Mục lục">
+      <a href="#congcu">Công cụ</a>
+      <a href="#laso">Lá số</a>
+      <a href="#davan">Đại vận</a>
+      <a href="#luunien">Lưu niên</a>
+      <a href="#phuongdien">Bốn phương diện</a>
+      <a href="#thang">12 tháng</a>
+      <a href="#que">Quẻ năm</a>
+      <a href="#luat">Luật chơi</a>
+    </nav>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="top" data-od-id="hero">
+    <div class="hero-copy">
+      <p class="kicker">Nam mạng Canh Ngọ 1990 · Khởi từ tiết Lập Xuân 04/02/2027</p>
+      <h1>Đinh Mùi <span class="seal-ink">2027</span></h1>
+      <p class="tagline">Năm của danh năng lực — tiền có đến, giữ được mới là của. Lá số, mười hai tháng và một quẻ cho người đi làm giữa mùa sóng gió.</p>
+      <div class="verdict">
+        <span class="v-chip">Tổng khí vận <b>6,5–7 / 10</b></span>
+        <span class="v-chip">Dụng Hỏa: <b>trợ lực mạnh</b></span>
+        <span class="v-chip">Thổ: <b>có nhưng phải giữ</b></span>
+        <span class="v-chip cold">Điểm cháy duy nhất: <b>quan hệ cấp trên</b></span>
+      </div>
+    </div>
+    <div class="seal-block">
+      <svg class="seal-stamp" width="150" height="150" viewBox="0 0 150 150" role="img" aria-label="Ấn triện Đinh Mùi">
+        <rect x="4" y="4" width="142" height="142" rx="14" fill="#b23a2c"/>
+        <rect x="16" y="16" width="118" height="118" rx="8" fill="none" stroke="#f4f1e6" stroke-opacity="0.55" stroke-width="2"/>
+        <text x="75" y="66" text-anchor="middle" font-family="Songti SC, STSong, SimSun, serif" font-size="44" font-weight="600" fill="#f4f1e6">丁</text>
+        <text x="75" y="122" text-anchor="middle" font-family="Songti SC, STSong, SimSun, serif" font-size="44" font-weight="600" fill="#f4f1e6">未</text>
+      </svg>
+      <span class="seal-caption">Ấn triện · Đinh Mùi · Thiên Hà Thủy</span>
+    </div>
+  </header>
+
+  <!-- ============ 00 · DỤNG CỤ LẬP SỐ ============ -->
+  <section class="sec" id="congcu" data-od-id="congcu">
+    <div class="sec-head">
+      <p class="num">00 · DỤNG CỤ LẬP SỐ</p>
+      <div>
+        <h2>Nhập giờ sinh — máy tự lập Tứ Trụ</h2>
+        <p class="lede">Tính tiết khí chuẩn giờ Việt Nam (UTC+7) ngay trên trang: can chi năm–tháng–ngày–giờ, thập thần, đại vận, xung hợp với năm Đinh Mùi 2027 và quẻ Mai Hoa. Bài luận tay bên dưới vẫn soạn riêng cho mệnh chủ Canh Ngọ.</p>
+      </div>
+    </div>
+    <div class="sec-body">
+      <div class="tool">
+        <div class="form-grid">
+          <div class="f-field"><label for="f-gt">Giới tính</label><select id="f-gt"><option value="nam" selected>Nam</option><option value="nu">Nữ</option></select></div>
+          <div class="f-field"><label for="f-d">Ngày</label><input id="f-d" type="number" min="1" max="31" value="5"></div>
+          <div class="f-field"><label for="f-m">Tháng</label><input id="f-m" type="number" min="1" max="12" value="12"></div>
+          <div class="f-field"><label for="f-y">Năm (dương lịch)</label><input id="f-y" type="number" min="1900" max="2100" value="1990"></div>
+          <div class="f-field"><label for="f-h">Giờ</label><input id="f-h" type="number" min="0" max="23" value="10"></div>
+          <div class="f-field"><label for="f-min">Phút</label><input id="f-min" type="number" min="0" max="59" value="0"></div>
+        </div>
+        <div class="f-actions">
+          <button class="btn" id="f-go" type="button">Lập lá số</button>
+          <p class="tool-note">Sinh sau 23:00 tính theo ngày hôm sau (tử thời). Tiết khí tính bằng công thức thiên văn, sai số cỡ phút — ngày sát ranh giới tiết nên đối chiếu lịch. Phần chấm tháng và dụng thần là suy luận tự động theo quy tắc xung–hợp, dùng để tham khảo nhanh, không thay bài luận tay.</p>
+        </div>
+        <div id="ketqua" role="region" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 01 · LÁ SỐ ============ -->
+  <section class="sec" id="laso" data-od-id="laso">
+    <div class="sec-head">
+      <p class="num">01 · TỨ TRỤ GỐC</p>
+      <div>
+        <h2>Cây Giáp giữa đầu đông</h2>
+        <p class="lede">Tứ trụ khép chặt ngày sinh: Giáp Thìn rơi duy nhất trong tháng Đinh Hợi năm Canh Ngọ — 05/12/1990, giờ Tỵ (9–11h, giờ Việt Nam).</p>
+      </div>
+    </div>
+    <div class="sec-body">
+      <div class="pillars">
+        <div class="pillar">
+          <span class="p-tag">Năm · gốc rễ</span>
+          <span class="p-han" lang="zh">庚</span>
+          <span class="p-han chi" lang="zh">午</span>
+          <span class="p-ten">Canh Ngọ</span>
+          <span class="p-sub">Thất Sát · tàng Đinh, Kỷ</span>
+          <span class="p-nap">Lộ Bàng Thổ</span>
+        </div>
+        <div class="pillar">
+          <span class="p-tag">Tháng · nghề nghiệp</span>
+          <span class="p-han" lang="zh">丁</span>
+          <span class="p-han chi" lang="zh">亥</span>
+          <span class="p-ten">Đinh Hợi</span>
+          <span class="p-sub">Thương Quan · tàng Nhâm, Giáp</span>
+          <span class="p-nap">Ốc Thượng Thổ</span>
+        </div>
+        <div class="pillar is-day">
+          <span class="p-dayflag">Nhật chủ</span>
+          <span class="p-tag" aria-hidden="true">&nbsp;</span>
+          <span class="p-han" lang="zh">甲</span>
+          <span class="p-han chi" lang="zh">辰</span>
+          <span class="p-ten">Giáp Thìn</span>
+          <span class="p-sub">Tàng Mậu, Ất, Quý</span>
+          <span class="p-nap">Phú Đăng Hỏa</span>
+        </div>
+        <div class="pillar">
+          <span class="p-tag">Giờ · đầu ra</span>
+          <span class="p-han" lang="zh">己</span>
+          <span class="p-han chi" lang="zh">巳</span>
+          <span class="p-ten">Kỷ Tỵ</span>
+          <span class="p-sub">Chính Tài · tàng Bính, Canh, Mậu</span>
+          <span class="p-nap">Đại Lâm Mộc</span>
+        </div>
+      </div>
+      <p class="cach-cuc"><strong>Cách cục:</strong> Giáp Mộc sinh tiết Hợi — đông giá, thủy đương lệnh, Trường Sinh tại Hợi nên thân trung–khá; nhưng là <strong>hàn mộc</strong>: cây giữa đầu đông không nở hoa nếu thiếu mặt trời. Phiên Ấn lấy <strong>Thương Quan sinh Tài</strong> làm dụng, <strong>Thương Quan chế Sát</strong> làm vệ — học sâu, biến thành sản phẩm, quy thành tiền; áp lực ngành có kỷ luật cao chính là môi trường hiệu nghiệm.</p>
+      <div class="shen-row">
+        <span class="shen seal">Dụng thần — Hỏa: điều hậu, khai hoa, chế Sát</span>
+        <span class="shen">Hỷ thần — Thổ: Tài, đê thủy</span>
+        <span class="shen cold">Kỵ thần — Thủy dâng quá</span>
+        <span class="shen plain">Kim sống phải qua lửa rèn</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 02 · ĐẠI VẬN ============ -->
+  <section class="sec" id="davan" data-od-id="davan">
+    <div class="sec-head">
+      <p class="num">02 · ĐẠI VẬN</p>
+      <div>
+        <h2>Thập kỷ Tân Mão — ghế quan đặt giữa rừng</h2>
+        <p class="lede">Dương nam sinh Canh: thuận hành từ tháng Đinh Hợi. Khởi vận ≈ 0,75 tuổi (9/1991) — năm 2027 bạn 36–37 tuổi, hạ bán vận Tân Mão.</p>
+      </div>
+    </div>
+    <div class="sec-body">
+      <div class="davan">
+        <div class="dv">
+          <span class="dv-han" lang="zh">戊子</span>
+          <span class="dv-age">1–11 tuổi · 1991–2001</span>
+          <span class="dv-note">Chính Ấn — nền tảng học vấn</span>
+        </div>
+        <div class="dv">
+          <span class="dv-han" lang="zh">己丑</span>
+          <span class="dv-age">11–21 tuổi · 2001–2011</span>
+          <span class="dv-note">Tài – Ấn — phổ thông, đại học</span>
+        </div>
+        <div class="dv">
+          <span class="dv-han" lang="zh">庚寅</span>
+          <span class="dv-age">21–31 tuổi · 2011–2021</span>
+          <span class="dv-note">Thất Sát + Lộc (Dần là Lộc Giáp) — vào nghề, cọ xát, dựng nền</span>
+        </div>
+        <div class="dv is-now">
+          <span class="dv-flag">Vận hiện tại</span>
+          <span class="dv-han" lang="zh">辛卯</span>
+          <span class="dv-age">31–41 tuổi · ≈9/2021–9/2031</span>
+          <span class="dv-note">Chính Quan ngồi trên Dương Nhận — danh vị vs bản lĩnh</span>
+        </div>
+        <div class="dv">
+          <span class="dv-han" lang="zh">壬辰</span>
+          <span class="dv-age">41–51 tuổi · 2031–2041</span>
+          <span class="dv-note">Phiên Ấn + Thìn — tái đầu tư tri thức; Nhâm hợp Đinh</span>
+        </div>
+      </div>
+      <p class="davan-note"><strong>Chẩn đoán thập kỷ:</strong> Tân Chính Quan ngồi trên Mão Kiếp Tài, sinh đúng mùa Mộc — kim mỏng đẽo gỗ to. Ghế <span class="hz">“quan”</span> — tổ chức, chức danh — kém rễ trong khi bản thân (Mão = Đế Vượng của Giáp) ngày càng mạnh. Đó chính là cấu trúc của thập kỷ có layoff quanh bạn: <strong>ổn định phải đến từ năng lực cá nhân, không từ danh xưng công ty</strong>; càng về cuối vận 2027–2031, áp lực này càng rõ.</p>
+    </div>
+  </section>
+
+  <!-- ============ 03 · LƯU NIÊN ============ -->
+  <section class="sec" id="luunien" data-od-id="luunien">
+    <div class="sec-head">
+      <p class="num">03 · LƯU NIÊN ĐINH MÙI GIAO MỆNH</p>
+      <div>
+        <h2>Một khắc — nhiều hợp</h2>
+        <p class="lede">Cả lá chỉ cháy đúng một điểm: Đinh Thương Quan lưu niên đốt Tân Chính Quan vận — cấp trên và tổ chức. Mọi tầng còn lại là hợp và sinh.</p>
+      </div>
+    </div>
+    <div class="sec-body">
+      <div class="tscroll">
+        <table class="mtx">
+          <thead>
+            <tr><th>Trụ so với năm 丁未</th><th>Thiên can ↔ Đinh</th><th>Địa chi ↔ Mùi</th><th>Đọc</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Năm gốc · Canh Ngọ</td>
+              <td>Đinh khắc Canh <span class="chip warm">Thương chế Sát</span></td>
+              <td><span class="zh" lang="zh">午未</span> <span class="chip seal">Lục hợp</span></td>
+              <td>Thời thế kéo vào cuộc; áp lực có rèn, không có đập</td>
+            </tr>
+            <tr>
+              <td>Tháng gốc · Đinh Hợi</td>
+              <td>Đinh – Đinh <span class="chip warm">Song Thương Quan</span></td>
+              <td><span class="zh" lang="zh">亥卯未</span> <span class="chip seal">Tam hợp Mộc cục</span></td>
+              <td>Thân cường vọt, tài năng vọt — cạnh tranh cũng vọt</td>
+            </tr>
+            <tr>
+              <td>Ngày gốc · Giáp Thìn</td>
+              <td>Giáp sinh Đinh <span class="chip warm">Thân khai hoả</span></td>
+              <td>Mùi – Thìn <span class="chip warm">Vô xung hình hại</span></td>
+              <td>Cung bản thân &amp; vợ đứng yên — nền nhà vững</td>
+            </tr>
+            <tr>
+              <td>Giờ gốc · Kỷ Tỵ</td>
+              <td>Đinh sinh Kỷ <span class="chip seal">Thương sinh Tài</span></td>
+              <td>Mùi – Tỵ <span class="chip warm">Vô phá</span></td>
+              <td>Kênh “đầu ra → tiền” mở toang: kênh tốt nhất năm</td>
+            </tr>
+            <tr>
+              <td>Đại vận · Tân Mão</td>
+              <td>Đinh khắc Tân <span class="chip hot">Thương kiến Quan</span></td>
+              <td>Mão – Mùi <span class="chip seal">Bán hợp Mộc</span></td>
+              <td>Điểm cháy duy nhất: cấp trên / cơ cấu tổ chức</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="forces">
+        <div class="force fire">
+          <div class="f-top"><span class="f-han" lang="zh">火</span><span class="f-dir">Dụng · trợ lực mạnh</span></div>
+          <p>Đinh đáo, <strong>Mộc cục sinh Hoả</strong>, Ngọ–Mùi củng cố — năm của năng lực và danh tiếng, đừng ngồi im.</p>
+        </div>
+        <div class="force earth">
+          <div class="f-top"><span class="f-han" lang="zh">土</span><span class="f-dir">Hỷ · có nhưng phải giữ</span></div>
+          <p>Mùi Chính Tài đáo vị — tiền có đến; nhưng <strong>Mộc khắc Thổ phân áp</strong>: vừa vào tay đã có lực “kiếp tài” rút tỉa.</p>
+        </div>
+        <div class="force water">
+          <div class="f-top"><span class="f-han" lang="zh">水</span><span class="f-dir">Kỵ · bị chuyển hoá</span></div>
+          <p>Hợi bị hút vào <strong>亥卯未 hóa Mộc</strong> — thủy quá bị hấp thu thành bản lĩnh: học biến thành hành động.</p>
+        </div>
+        <div class="force metal">
+          <div class="f-top"><span class="f-han" lang="zh">金</span><span class="f-dir">Quan · rèn trong lửa</span></div>
+          <p>Canh, Tân đều bị Đinh chế — <strong>kim mỏng gặp lò lửa</strong>: áp lực tổ chức là cái rèn, chịu đúng cách thì thành khí.</p>
+        </div>
+      </div>
+      <p class="davan-note"><strong>Hai lưu ý cấu trúc:</strong> ① Mộc cục là <strong>hợp cục mượn khí</strong> — dâng cao khi Hợi–Mão–Mùi đứng cạnh, tan khi năm qua: không xoay cơ cấu đời (mua nhà đòn bẩy cao, gửi gắm hợp tác vĩnh viễn) dựa trên khí thế tạm của một năm. ② Năm <strong>không phạm Thái Tuế</strong> — không xung hình hại với chi gốc, ngược lại hợp Thái Tuế 午未: cơ hội đến qua người và kết nối, phải chủ động ra ngoài bắt.</p>
+    </div>
+  </section>
+
+  <!-- ============ 04 · BỐN PHƯƠNG DIỆN ============ -->
+  <section class="sec" id="phuongdien" data-od-id="phuongdien">
+    <div class="sec-head">
+      <p class="num">04 · BỐN PHƯƠNG DIỆN CỐT LÕI</p>
+      <div>
+        <h2>Cơ hội, rủi ro và lệnh hành động</h2>
+        <p class="lede">Mỗi phương diện đọc thẳng từ cấu trúc năm: Thương sinh Tài nuôi năng lực, Kiếp Tài rút tiền, Quan yếu rễ đòi phương án B.</p>
+      </div>
+    </div>
+    <div class="sec-body">
+      <div class="domains">
+        <div class="dom">
+          <div class="dom-head">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4v-4h4v-4h4V8h4"/><path d="M16 4h4v4"/></svg>
+            <h3>Sự nghiệp</h3>
+          </div>
+          <div class="grp"><p class="g-label warm">Cơ hội</p>
+            <ul>
+              <li>Thương Quan được nuôi mạnh — năm để <strong>được thấy</strong>: showcase, nội dung kỹ thuật, demo; khớp lộ trình chuyển AI/ML.</li>
+              <li>Cửa sổ phỏng vấn tháng 5–6; cửa chốt vị thế tháng 9.</li>
+            </ul>
+          </div>
+          <div class="grp"><p class="g-label cold">Rủi ro</p>
+            <ul>
+              <li>Đinh khắc Tân — sóng cơ cấu, đánh giá gắt, va chạm cấp trên; đỉnh nóng tháng 7.</li>
+              <li>Cửa layoff rộng nhất quý 7–10.</li>
+            </ul>
+          </div>
+          <div class="grp"><p class="g-label ink">Hành động</p>
+            <ul>
+              <li>Mọi phản kháng chuyển thành <strong>bàn ăn tiền có số liệu</strong>: đề xuất giá trị → đàm phán, không phải lời chỉ trích.</li>
+              <li>Không nghỉ việc dựa núi trong cơn nóng 7–8; kịch bản layoff có sẵn quỹ và CV từ trước.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="dom">
+          <div class="dom-head">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="2.6"/><path d="M5 6v5c0 1.4 3.1 2.6 7 2.6s7-1.2 7-2.6V6"/><path d="M5 11v5c0 1.4 3.1 2.6 7 2.6s7-1.2 7-2.6v-5"/></svg>
+            <h3>Tài chính</h3>
+          </div>
+          <div class="grp"><p class="g-label warm">Cơ hội</p>
+            <ul>
+              <li>Chính Tài đáo — dòng lương ổn, cửa tăng thu nhập tháng 8–9.</li>
+              <li>Thu nhập phụ từ kỹ năng (dạy, viết, freelance) khởi động từ tháng 6 — Thương sinh Tài.</li>
+            </ul>
+          </div>
+          <div class="grp"><p class="g-label cold">Rủi ro</p>
+            <ul>
+              <li>Kiếp Tài rút tỉa: xã giao, cho vay bạn bè, nâng cấp bốc đồng.</li>
+              <li>Thất Tài cám dỗ tháng 8 và 10 — cái bẫy tiền nhanh kinh điển của năm Mộc khắc Thổ.</li>
+            </ul>
+          </div>
+          <div class="grp"><p class="g-label ink">Hành động</p>
+            <ul>
+              <li>Quỹ dự phòng <strong>6–9 tháng sinh hoạt</strong>; cấm đòn bẩy, cấm chạy sóng nóng.</li>
+              <li>Giao dịch lớn (nhà, xe) ký trong cửa tháng 6 hoặc 9; tránh 10 và 12–1/2028.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="dom">
+          <div class="dom-head">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/><path d="M10 20v-5h4v5"/></svg>
+            <h3>Tình cảm – Gia đạo</h3>
+          </div>
+          <div class="grp"><p class="g-label warm">Cơ hội</p>
+            <ul>
+              <li>Mùi hợp Ngọ, ngày chi không bị xung hình — nền nhà êm, được nhà chiều chịu.</li>
+              <li>Vợ = sao Tài đáo: <strong>đối tác chiến lược của năm</strong> — quyết định tiền bạc nói với vợ trước khi ký, nhất là tháng 7 và 9.</li>
+            </ul>
+          </div>
+          <div class="grp"><p class="g-label cold">Rủi ro</p>
+            <ul>
+              <li>Kiếp Tài (bạn bè, cộng đồng) hút thời gian và tiền của “chính tài”.</li>
+              <li>Vùng nóng gia đạo: tháng 3, tháng 10, tháng 1/2028.</li>
+            </ul>
+          </div>
+          <div class="grp"><p class="g-label ink">Hành động</p>
+            <ul>
+              <li>Quỹ và lịch gia đình đứng trước quỹ xã giao.</li>
+              <li>Quy tắc bất di bất dịch: không trút cơn giận công việc (Thương kiến Quan) về nhà.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="dom">
+          <div class="dom-head">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l2-5 3 10 2.5-7 1.5 4h5"/></svg>
+            <h3>Sức khỏe</h3>
+          </div>
+          <div class="grp"><p class="g-label warm">Điểm nóng</p>
+            <ul>
+              <li>Tháng 6–7 (hỏa đỉnh): mất ngủ, viêm, mỏi mắt — nghỉ mắt mỗi 45 phút làm việc màn hình.</li>
+              <li>Tháng 10 (Thìn–Tuất xung): dạ dày, da, cột sống; cẩn trọng khi di chuyển.</li>
+            </ul>
+          </div>
+          <div class="grp"><p class="g-label cold">Điểm lạnh</p>
+            <ul>
+              <li>Tháng 12–1: hàn độc quay lại — hô hấp, thận, ngủ lạnh; giữ ấm, ngủ đủ.</li>
+            </ul>
+          </div>
+          <div class="grp"><p class="g-label ink">Chế độ quanh năm</p>
+            <ul>
+              <li>Mộc cục vượng tải gan: hạn rượu, ngủ trước 23h, giải tỏa bằng vận động ngoài trời.</li>
+              <li>Health-check định kỳ quý 3.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 05 · MA TRẬN 12 THÁNG ============ -->
+  <section class="sec" id="thang" data-od-id="thang">
+    <div class="sec-head">
+      <p class="num">05 · MA TRẬN LƯU NGUYỆT</p>
+      <div>
+        <h2>Mười hai cửa sổ của năm Đinh Mùi</h2>
+        <p class="lede">Tính theo tiết khí, mở cửa từ Lập Xuân 04/02/2027. Sơn đỏ là tháng bung sức, mực lạnh là tháng phòng thủ.</p>
+      </div>
+    </div>
+    <div class="sec-body">
+      <div class="mstrip" aria-hidden="true">
+        <div class="ms t-mid"><span class="n">02</span><span class="z" lang="zh">寅</span></div>
+        <div class="ms t-def"><span class="n">03</span><span class="z" lang="zh">卯</span></div>
+        <div class="ms t-mid"><span class="n">04</span><span class="z" lang="zh">辰</span></div>
+        <div class="ms t-good"><span class="n">05</span><span class="z" lang="zh">巳</span></div>
+        <div class="ms t-best"><span class="n">06</span><span class="z" lang="zh">午</span></div>
+        <div class="ms t-hot"><span class="n">07</span><span class="z" lang="zh">未</span></div>
+        <div class="ms t-mid"><span class="n">08</span><span class="z" lang="zh">申</span></div>
+        <div class="ms t-best"><span class="n">09</span><span class="z" lang="zh">酉</span></div>
+        <div class="ms t-worst"><span class="n">10</span><span class="z" lang="zh">戌</span></div>
+        <div class="ms t-mid"><span class="n">11</span><span class="z" lang="zh">亥</span></div>
+        <div class="ms t-def"><span class="n">12</span><span class="z" lang="zh">子</span></div>
+        <div class="ms t-def"><span class="n">01</span><span class="z" lang="zh">丑</span></div>
+      </div>
+      <div class="legend">
+        <span><span class="dot" style="background: var(--seal-bright);"></span>Vượng nhất</span>
+        <span><span class="dot" style="background: var(--seal-tint);"></span>Vượng</span>
+        <span><span class="dot" style="background: var(--ivory); box-shadow: var(--ring);"></span>Trung bình</span>
+        <span><span class="dot" style="background: var(--ivory); box-shadow: inset 0 0 0 2px var(--seal-bright);"></span>Nóng — tỉnh táo</span>
+        <span><span class="dot" style="background: var(--cold-tint);"></span>Thủ</span>
+        <span><span class="dot" style="background: var(--cold);"></span>Thủ nhất</span>
+      </div>
+      <div class="tscroll">
+        <table class="months">
+          <thead>
+            <tr><th>Tháng</th><th>Cửa sổ (≈)</th><th>Tương tác then chốt</th><th>Khí vận</th><th>Lệnh hành động</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="m-zh" lang="zh">壬寅</span><br>Nhâm Dần</td><td class="m-win">04/02 – 05/03</td>
+              <td class="m-int">Dần–Hợi hợp; Dần–Mão–Thìn hội Mộc; Dần–Tỵ hình/hại</td>
+              <td><span class="stars">★★★</span><span class="m-word">Trung</span></td>
+              <td>Chốt kế hoạch, khởi động lộ trình học; giấy tờ không hứa vội</td>
+            </tr>
+            <tr class="t-def">
+              <td><span class="m-zh" lang="zh">癸卯</span><br>Quý Mão</td><td class="m-win">06/03 – 04/04</td>
+              <td class="m-int">Mão–Thìn hại (cung vợ); Kiếp đúp; Ấn đè Thương</td>
+              <td><span class="stars">★★</span><span class="m-word">Thủ</span></td>
+              <td>Giữ tiền, hạ nhiệt gia đạo; học lặng, đừng tranh cãi</td>
+            </tr>
+            <tr>
+              <td><span class="m-zh" lang="zh">甲辰</span><br>Giáp Thìn</td><td class="m-win">05/04 – 05/05</td>
+              <td class="m-int">Tỷ Kiên; Thìn–Thìn tự hình — dễ tự làm khó mình</td>
+              <td><span class="stars">★★★</span><span class="m-word">Trung</span></td>
+              <td>Làm theo đội, rà chi tiết; lưu ý dạ dày</td>
+            </tr>
+            <tr class="t-best">
+              <td><span class="m-zh" lang="zh">乙巳</span><br>Ất Tỵ</td><td class="m-win">06/05 – 05/06</td>
+              <td class="m-int">Tỵ–Hợi xung (động); Thực Thần khơi</td>
+              <td><span class="stars">★★★★</span><span class="m-word">Vượng</span></td>
+              <td>Ra ngoài: phỏng vấn, roadshow, mở dự án; rà kỹ giấy tờ</td>
+            </tr>
+            <tr class="t-best">
+              <td><span class="m-zh" lang="zh">丙午</span><br>Bính Ngọ</td><td class="m-win">06/06 – 06/07</td>
+              <td class="m-int">Ngọ–Mùi hợp kép; đường hoả Tỵ–Ngọ–Mùi; tự hình Ngọ nhẹ</td>
+              <td><span class="stars">★★★★★</span><span class="m-word">Vượng nhất</span></td>
+              <td>Bung sức #1 — showcase, thu nhập, gia đạo ấm; đừng quá tải</td>
+            </tr>
+            <tr class="t-hot">
+              <td><span class="m-zh" lang="zh">丁未</span><br>Đinh Mùi</td><td class="m-win">07/07 – 06/08</td>
+              <td class="m-int">Tam Đinh rèn Tân; phục tang năm — trùng trụ lưu niên</td>
+              <td><span class="stars">★★★</span><span class="m-word">Nóng nhất</span></td>
+              <td>Đàm phán được nhưng bình tĩnh tuyệt đối; không quyết định khi nóng</td>
+            </tr>
+            <tr>
+              <td><span class="m-zh" lang="zh">戊申</span><br>Mậu Thân</td><td class="m-win">08/08 – 07/09</td>
+              <td class="m-int">Tỵ–Thân hợp (hợp tác); Thân–Hợi hại; Thất Tài dụ</td>
+              <td><span class="stars">★★★</span><span class="m-word">Trung</span></td>
+              <td>Hợp tác mới thẩm định kỹ; cấm đầu tư đòn bẩy</td>
+            </tr>
+            <tr class="t-best">
+              <td><span class="m-zh" lang="zh">己酉</span><br>Kỷ Dậu</td><td class="m-win">08/09 – 08/10</td>
+              <td class="m-int">Mão–Dậu xung mở cục Kiếp; Tài–Quan đáo; Tỵ–Dậu bán hợp Kim</td>
+              <td><span class="stars">★★★★★</span><span class="m-word">Vượng nhất</span></td>
+              <td>Ký kết #1 — đàm lương, thăng chức, hoàn tất hợp đồng</td>
+            </tr>
+            <tr class="t-worst">
+              <td><span class="m-zh" lang="zh">庚戌</span><br>Canh Tuất</td><td class="m-win">09/10 – 07/11</td>
+              <td class="m-int">Thìn–Tuất xung (cung bản thân/vợ); Mùi–Tuất phá; Sát mạnh</td>
+              <td><span class="stars">★</span><span class="m-word">Thủ nhất</span></td>
+              <td>Phòng thủ tuyệt đối: gia đạo, sức khoẻ; không ký dưới áp lực</td>
+            </tr>
+            <tr>
+              <td><span class="m-zh" lang="zh">辛亥</span><br>Tân Hợi</td><td class="m-win">08/11 – 06/12</td>
+              <td class="m-int">Quan trùng diện; Hợi–Hợi tự hình; Mộc cục hồi</td>
+              <td><span class="stars">★★★</span><span class="m-word">Trung</span></td>
+              <td>Hoàn tất năm, đánh giá; hồ sơ đọc lại hai lần</td>
+            </tr>
+            <tr class="t-def">
+              <td><span class="m-zh" lang="zh">壬子</span><br>Nhâm Tý</td><td class="m-win">07/12 – 05/01</td>
+              <td class="m-int">Tý–Ngọ xung — Dụng Hỏa bị dập; Tý–Mùi hại</td>
+              <td><span class="stars">★★</span><span class="m-word">Thủ</span></td>
+              <td>Năng lượng tụt: học &amp; nghỉ, không launch/ký; giữ ấm</td>
+            </tr>
+            <tr class="t-def">
+              <td><span class="m-zh" lang="zh">癸丑</span><br>Quý Sửu</td><td class="m-win">06/01 – 03/02/28</td>
+              <td class="m-int">Sửu–Mùi xung chi năm; Sửu–Ngọ hại; Sửu–Thìn phá/hình</td>
+              <td><span class="stars">★★</span><span class="m-word">Thủ</span></td>
+              <td>Chốt sổ, thu hồi công nợ; tránh tranh chấp và cam kết mới</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callouts">
+        <div class="callout best">
+          <h3>Ba tháng vượng nhất — bung sức, ký kết</h3>
+          <ol>
+            <li><b>Bính Ngọ</b> (06/06–06/07): showcase, ra mắt sản phẩm, quây quần gia đình.</li>
+            <li><b>Kỷ Dậu</b> (08/09–08/10): đàm phán tiền bạc và danh vị — cửa ký kết tốt nhất năm.</li>
+            <li><b>Ất Tỵ</b> (06/05–05/06): cửa hành động ra ngoài — phỏng vấn, roadshow, mở dự án.</li>
+          </ol>
+        </div>
+        <div class="callout worst">
+          <h3>Ba tháng xấu nhất — phòng thủ</h3>
+          <ol>
+            <li><b>Canh Tuất</b> (09/10–07/11): xung ngay cung bản thân/vợ — gia đạo, sức khoẻ, không ký dưới áp lực.</li>
+            <li><b>Nhâm Tý</b> (07/12–05/01): Dụng thần bị dập — trì hoãn, sai sót giấy tờ, bệnh hàn; dùng để học và nghỉ.</li>
+            <li><b>Quý Sửu</b> (06/01–03/02/2028): xung chi năm — chốt sổ, tranh chấp nhỏ; giữ miệng, giữ ví.</li>
+          </ol>
+        </div>
+      </div>
+      <p class="hot-note"><b>Vùng vàng cần tỉnh táo — Đinh Mùi (07/07–06/08):</b> không xấu nhưng nóng nhất năm; cơ hội và va chạm cùng lúc. Quy tắc: mọi quyết định quan trọng chờ qua một đêm.</p>
+    </div>
+  </section>
+
+  <!-- ============ 06 · QUẺ NĂM ============ -->
+  <section class="sec" id="que" data-od-id="que">
+    <div class="sec-head">
+      <p class="num">06 · QUẺ CHỦ ĐẠO CỦA NĂM</p>
+      <div>
+        <h2>Hỏa Thiên Đại Hữu — một Âm cai năm Dương</h2>
+        <p class="lede">Số hóa Mai Hoa từ chính lá số: năm Mùi 8 + tháng Hợi 10 + ngày Giáp Thìn 41 → thượng quái Ly; cộng giờ Tỵ 6 → hạ quái Càn; 65 mod 6 = ngũ hào động. Cùng số, cùng quẻ — không ngẫu nhiên.</p>
+      </div>
+    </div>
+    <div class="sec-body">
+      <div class="que-grid">
+        <div class="hex-wrap">
+          <div class="hex-card">
+            <div class="hex">
+              <span class="hl yang"><i></i></span>
+              <span class="hl moving yin"><i></i><i></i></span>
+              <span class="hl yang"><i></i></span>
+              <span class="hl yang"><i></i></span>
+              <span class="hl yang"><i></i></span>
+              <span class="hl yang"><i></i></span>
+            </div>
+            <p class="hex-name">Đại Hữu <span lang="zh">火天大有</span></p>
+            <p class="hex-sub">Thượng Ly Hoả · Hạ Càn Kim · Quẻ 14</p>
+          </div>
+          <div class="hex-arrow">
+            <span class="arr">&#8594;</span>
+            <small>Ngũ hào động · hào Âm hoá Dương</small>
+          </div>
+          <div class="hex-card ghost">
+            <div class="hex">
+              <span class="hl yang"><i></i></span>
+              <span class="hl yang"><i></i></span>
+              <span class="hl yang"><i></i></span>
+              <span class="hl yang"><i></i></span>
+              <span class="hl yang"><i></i></span>
+              <span class="hl yang"><i></i></span>
+            </div>
+            <p class="hex-name">Thuần Càn <span lang="zh">乾为天</span></p>
+            <p class="hex-sub">Quẻ biến · tự chủ trọn vẹn</p>
+          </div>
+        </div>
+        <div class="que-copy">
+          <div class="q-block">
+            <p class="q-label">Quẻ ý — <span lang="zh">元亨</span></p>
+            <p><span lang="zh" class="hz">火在天上</span>: mặt trời treo cao, ai cũng thấy — <strong>năm được thấy và có của</strong>. Cấu trúc <strong>“nhất âm thống ngũ dương”</strong>: một hào Âm duy nhất ngồi ngay ngũ vị giữa năm hào Dương — bạn giữa môi trường nhiều kẻ mạnh, không thắng bằng vây đấm mà bằng vị trí và độ tin. Đạo quân tử: <span lang="zh" class="hz">遏恶扬善</span> — dập cái xấu, tôn vinh cái tốt, ở mình và ở đội.</p>
+          </div>
+          <div class="q-block">
+            <p class="q-label">Ngũ hào động — <span lang="zh">厥孚交如，威如，吉</span></p>
+            <p>Chân tín giao thiệp xuống, giữ nghiêm oai vệ — tốt lành. Bản dịch hành động: <strong>TÍN</strong> — cam kết đúng hạn, kết quả thật, không phô trương; <strong>UY</strong> — giữ chuẩn mực, biết nói “không”. Hào ứng nhị <span lang="zh" class="hz">大车以载</span>: xe lớn chở nặng không đổ — nền tảng kỹ năng là chiếc xe, chở nặng mới chỉ đổ nếu xe thiếu. Hù quái <span lang="zh" class="hz">天泽履</span>: đạp đuôi hổ mà không bị cắn — giữa năm bước cẩn trọng mà không sợ sệt.</p>
+          </div>
+          <div class="q-block">
+            <p class="q-label">Biến Thuần Càn — cơ hội và dây nợ</p>
+            <p>Giữ trọn Tín + Uy thì cuối năm và năm sau chuyển sang Càn thuần — tự chủ trọn vẹn, vị trí thuộc về mình. Nhưng quẻ đựng sẵn lời cảnh cáo thượng hào <span lang="zh" class="hz">亢龙有悔</span>: rồng bay quá đỉnh thì hối hận — lệnh cấm “nổi điên nghỉ việc tháng 7, all-in đầu tư tháng 8”. Thể–Dụng: Ly Hoả khắc Càn Kim — nửa đầu năm bị rèn trong lửa; kim rèn trong lửa là đau, nhưng biến quẻ đồng khí Kim: <strong>kết cục có đồng minh, có chỗ đứng</strong>.</p>
+          </div>
+        </div>
+      </div>
+      <div class="strategy">
+        <p class="s-label">Chiến lược cốt lõi — tiến hay thủ?</p>
+        <p class="s-line">Công ở <em>danh năng lực</em> — Thủ ở <em>tiền &amp; quan hệ cấp trên</em>.</p>
+        <p class="s-sub">Nửa đầu năm tiến công bằng sản phẩm và hiện diện (tháng 2–6) → giữa năm giữ bình tĩnh qua điểm nóng (tháng 7–8) → nửa sau kết cấu danh vị tháng 9, đồng thời khoá an toàn tài chính từ tháng 10. Đại Hữu không phải quẻ ăn sẵn — là quẻ giữ được của lớn nhờ tín và uy.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 07 · SÁU LUẬT ============ -->
+  <section class="sec" id="luat" data-od-id="luat">
+    <div class="sec-head">
+      <p class="num">07 · BẢN ĐÚC KẾT</p>
+      <div>
+        <h2>Sáu luật chơi của năm</h2>
+        <p class="lede">Dán lên tường. Mỗi luật là một chỗ dịch của lá số chuyển thành kỷ luật.</p>
+      </div>
+    </div>
+    <div class="sec-body">
+      <div class="laws">
+        <div class="law"><div><b>Học xong phải show</b><p>Thương Quan được nuôi: ít nhất một sản phẩm công khai mỗi tháng, bắt đầu từ tháng 2.</p></div></div>
+        <div class="law"><div><b>Quy tắc 24 giờ với tin nhắn nóng</b><p>Mọi phản hồi về cấp trên chờ một đêm — tháng 7 áp dụng tuyệt đối.</p></div></div>
+        <div class="law"><div><b>Quỹ dự phòng 6–9 tháng</b><p>Chuẩn bị trước quý cao điểm tổ chức 7–10; đóng van cho vay bạn bè và chi xã giao.</p></div></div>
+        <div class="law"><div><b>Không đòn bẩy, không sóng nóng</b><p>Tháng 8–10 Thất Tài cám dỗ; tiền lớn chỉ ký trong cửa tháng 6 hoặc 9.</p></div></div>
+        <div class="law"><div><b>Gia đạo đứng trước xã giao</b><p>Quỹ và lịch nhà trước quỹ anh em; tháng 10 để dành cho nhà; quyết định lớn kể vợ trước khi ký.</p></div></div>
+        <div class="law"><div><b>Cửa sổ vàng: tháng 5–6 và tháng 9</b><p>Vùng đỏ: tháng 10 và 12–1/2028. Chốt an toàn trong 2027 — vận 2028 Mậu Thân thiên về rủi ro giấy tờ và đầu tư hơn.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CHÂN TRANG ============ -->
+  <footer class="footer" data-od-id="footer">
+    <div>
+      <p class="kicker">Công năng lực.<br><span>Thủ tiền bạc.</span></p>
+      <p class="colophon">Khải luận theo khung Tử Bình truyền thống và Kinh Dịch — dùng tốt nhất như công cụ suy phản và quản trị rủi ro theo mùa khí. Quyết định nghề nghiệp, tài chính vẫn dựa trên dữ liệu và số liệu của chính bạn.</p>
+    </div>
+    <div class="meta-row">
+      <div class="mr"><span class="k">Mệnh chủ</span><span>Nam mạng Canh Ngọ — sinh 05/12/1990, giờ Tỵ (9–11h), Việt Nam</span></div>
+      <div class="mr"><span class="k">Phạm vi</span><span>Từ tiết Lập Xuân 04/02/2027 đến trước Lập Xuân 2028</span></div>
+      <div class="mr"><span class="k">Khải luận</span><span>Lập ngày 25/12/2026 · Tứ trụ, đại vận thuận hành khởi 0,75 tuổi</span></div>
+      <div class="mr"><span class="k">Quẻ năm</span><span>火天大有 · ngũ hào động · biến 乾为天</span></div>
+    </div>
+  </footer>
+  <div class="legal">
+    Đinh Mùi 2027 · Công ở danh năng lực — thủ ở tiền &amp; quan hệ cấp trên · Soạn cho người đi làm giữa mùa sóng gió
+  </div>
+</main>
+
+<script>
+(function () {
+  "use strict";
+  var CAN = ["Giáp","Ất","Bính","Đinh","Mậu","Kỷ","Canh","Tân","Nhâm","Quý"];
+  var CHI = ["Tý","Sửu","Dần","Mão","Thìn","Tỵ","Ngọ","Mùi","Thân","Dậu","Tuất","Hợi"];
+  var HC = ["甲","乙","丙","丁","戊","己","庚","辛","壬","癸"];
+  var HZ = ["子","丑","寅","卯","辰","巳","午","未","申","酉","戌","亥"];
+  var EH = [0,0,1,1,2,2,3,3,4,4];
+  var EZ = [4,2,0,0,2,1,1,2,3,3,2,4];
+  var TEN_E = ["Mộc","Hỏa","Thổ","Kim","Thủy"];
+  var EL = TEN_E;
+  var TANG = [["Quý"],["Kỷ","Quý","Tân"],["Giáp","Bính","Mậu"],["Ất"],["Mậu","Ất","Quý"],["Bính","Canh","Mậu"],["Đinh","Kỷ"],["Kỷ","Đinh","Ất"],["Canh","Nhâm","Mậu"],["Tân"],["Mậu","Tân","Đinh"],["Nhâm","Giáp"]];
+  var NAPAM = ["Hải Trung Kim","Lô Trung Hỏa","Đại Lâm Mộc","Lộ Bàng Thổ","Kiếm Phong Kim","Sơn Đầu Hỏa","Giản Hạ Thủy","Thành Đầu Thổ","Bạch Lạp Kim","Dương Liễu Mộc","Tuyền Trung Thủy","Ốc Thượng Thổ","Phích Lịch Hỏa","Tùng Bách Mộc","Trường Lưu Thủy","Sa Trung Kim","Sơn Hạ Hỏa","Bình Địa Mộc","Bích Thượng Thổ","Kim Bạch Kim","Phú Đăng Hỏa","Thiên Hà Thủy","Đại Dịch Thổ","Thoa Xuyến Kim","Tang Đố Mộc","Đại Khê Thủy","Sa Trung Thổ","Thiên Hỏa","Thạch Lựu Mộc","Đại Hải Thủy"];
+  var TZ = 7;
+
+  function jdFromDate(dd, mm, yy) {
+    var a = Math.floor((14 - mm) / 12), y = yy + 4800 - a, m = mm + 12 * a - 3;
+    return dd + Math.floor((153 * m + 2) / 5) + 365 * y + Math.floor(y / 4) - Math.floor(y / 100) + Math.floor(y / 400) - 32045;
+  }
+  function sunLon(jd) {
+    var T = (jd - 2451545.0) / 36525, T2 = T * T, T3 = T2 * T, dr = Math.PI / 180;
+    var L0 = 280.46645 + 36000.76983 * T + 0.0003032 * T2;
+    var M = 357.52910 + 35999.05030 * T - 0.0001559 * T2 - 0.00000048 * T3;
+    var C = (1.91460 - 0.004817 * T - 0.000014 * T2) * Math.sin(dr * M)
+      + (0.019993 - 0.000101 * T) * Math.sin(dr * 2 * M)
+      + 0.000290 * Math.sin(dr * 3 * M);
+    return ((L0 + C) % 360 + 360) % 360;
+  }
+  var TIET = [
+    [315, "Lập Xuân", 2], [345, "Kinh Trập", 3], [15, "Thanh Minh", 4], [45, "Lập Hạ", 5],
+    [75, "Mang Chủng", 6], [105, "Tiểu Thử", 7], [135, "Lập Thu", 8], [165, "Bạch Lộ", 9],
+    [195, "Hàn Lộ", 10], [225, "Lập Đông", 11], [255, "Đại Tuyết", 0], [285, "Tiểu Hàn", 1]
+  ];
+  function wrap180(x) { var t = ((x % 360) + 360) % 360; if (t > 180) t -= 360; return t; }
+  function termJDUT(year, lon) {
+    var days = (((lon - 280.2) % 360) + 360) % 360 / 0.98565;
+    var guess = jdFromDate(1, 1, year) + days;
+    var d0 = Math.floor(guess) - 6, prev = wrap180(sunLon(d0) - lon);
+    for (var d = d0 + 1; d <= d0 + 16; d++) {
+      var diff = wrap180(sunLon(d) - lon);
+      if (prev < 0 && diff >= 0) return d - 1 + (0 - prev) / (diff - prev);
+      prev = diff;
+    }
+    return null;
+  }
+  function termsOf(year) {
+    return TIET.map(function (t) { return { jd: termJDUT(year, t[0]) + TZ / 24, ten: t[1], chi: t[2] }; });
+  }
+  function idx60(stem, branch) {
+    for (var i = stem; i < 60; i += 10) if (i % 12 === branch) return i;
+    return 0;
+  }
+  function thanShen(ds, x) {
+    var de = Math.floor(ds / 2), xe = Math.floor(x / 2), dp = ds % 2, xp = x % 2;
+    if (de === xe) return dp === xp ? "Tỷ Kiên" : "Kiếp Tài";
+    if ((de + 1) % 5 === xe) return dp === xp ? "Thực Thần" : "Thương Quan";
+    if ((de + 2) % 5 === xe) return dp === xp ? "Thất Tài" : "Chính Tài";
+    if ((de + 3) % 5 === xe) return dp === xp ? "Thất Sát" : "Chính Quan";
+    return dp === xp ? "Phiên Ấn" : "Chính Ấn";
+  }
+  var COP_CAN = [[0,5],[1,6],[2,7],[3,8],[4,9]];
+  var XUNG_CAN = [[0,4],[1,5],[2,8],[3,9]];
+  var HOP_CHI = [[0,1],[2,11],[3,10],[4,9],[5,8],[6,7]];
+  var XUNG_CHI = [[0,6],[1,7],[2,8],[3,9],[4,10],[5,11]];
+  var HAI_CHI = [[0,7],[1,6],[2,5],[3,4],[8,11],[9,10]];
+  var HINH_PAIRS = [[1,7],[7,10],[10,1],[2,5],[5,8],[0,3]];
+  var TU_HINH = [4,6,9,11];
+  var BAN_HOP = [[11,3,"Mộc"],[3,7,"Mộc"],[11,7,"Mộc"],[2,6,"Hỏa"],[6,10,"Hỏa"],[2,10,"Hỏa"],[8,0,"Thủy"],[0,4,"Thủy"],[8,4,"Thủy"],[5,9,"Kim"],[9,1,"Kim"],[5,1,"Kim"]];
+  function pairHit(pairs, a, b) {
+    return pairs.some(function (p) { return (p[0] === a && p[1] === b) || (p[0] === b && p[1] === a); });
+  }
+  function chiRel(a, b) {
+    if (a === b) return TU_HINH.indexOf(a) >= 0 ? { t: "Tự hình", s: -1 } : { t: "Trùng chi (phục)", s: -0.5 };
+    if (pairHit(HOP_CHI, a, b)) return { t: "Lục hợp", s: 2 };
+    if (pairHit(XUNG_CHI, a, b)) return { t: "Xung", s: -2 };
+    if (pairHit(HINH_PAIRS, a, b)) return { t: "Hình", s: -2 };
+    if (pairHit(HAI_CHI, a, b)) return { t: "Hại", s: -1 };
+    for (var i = 0; i < BAN_HOP.length; i++) {
+      var p = BAN_HOP[i];
+      if ((p[0] === a && p[1] === b) || (p[0] === b && p[1] === a)) return { t: "Bán hợp " + p[2], s: 1 };
+    }
+    return { t: "Vô xung hình hại", s: 0 };
+  }
+  function canRel(a, b) {
+    if (a === b) return { t: "Trùng can", s: -0.5 };
+    if (pairHit(COP_CAN, a, b)) return { t: "Thiên can hợp", s: 1.5 };
+    if (pairHit(XUNG_CAN, a, b)) return { t: "Thiên can xung", s: -1 };
+    var ea = EH[a], eb = EH[b];
+    if (ea === eb) return { t: "Tỷ trợ", s: 0 };
+    if ((ea + 1) % 5 === eb) return { t: CAN[a] + " sinh " + EL[eb], s: 0 };
+    if ((eb + 1) % 5 === ea) return { t: EL[eb] + " sinh " + EL[ea], s: 0 };
+    if ((ea + 2) % 5 === eb) return { t: CAN[a] + " khắc " + EL[eb], s: eb === 3 ? -1 : 0 };
+    return { t: EL[eb] + " khắc " + EL[ea], s: ea === 3 ? -1 : 0 };
+  }
+  function chipClass(s) { return s > 0 ? "seal" : (s < 0 ? "cold" : "warm"); }
+  function chip(t, s) { return '<span class="chip ' + chipClass(s) + '">' + t + "</span>"; }
+
+  var TRI = { 1: ["Càn","Kim"], 2: ["Đoài","Kim"], 3: ["Ly","Hỏa"], 4: ["Chấn","Mộc"], 5: ["Tốn","Mộc"], 6: ["Khảm","Thủy"], 7: ["Cấn","Thổ"], 8: ["Khôn","Thổ"] };
+  var TRIT = { 1: [1,1,1], 2: [1,1,0], 3: [1,0,1], 4: [1,0,0], 5: [0,1,1], 6: [0,1,0], 7: [0,0,1], 8: [0,0,0] };
+  var HEXNAME = ["Càn vi Thiên 乾为天","Khôn vi Địa 坤为地","Thủy Lôi Truân 水雷屯","Sơn Thủy Mông 山水蒙","Thủy Thiên Cần 水天需","Thiên Thủy Tụng 天水讼","Địa Thủy Sư 地水师","Thủy Địa Tỷ 水地比","Phong Thiên Tiểu Súc 风天小畜","Thiên Trạch Lý 天泽履","Địa Thiên Thái 地天泰","Thiên Địa Bĩ 天地否","Thiên Hỏa Đồng Nhân 天火同人","Hỏa Thiên Đại Hữu 火天大有","Địa Sơn Khiêm 地山谦","Lôi Địa Dự 雷地豫","Trạch Lôi Tùy 泽雷随","Sơn Phong Cổ 山风蛊","Địa Trạch Lâm 地泽临","Phong Địa Quan 风地观","Hỏa Lôi Phệ Hạp 火雷噬嗑","Sơn Hỏa Bí 山火贲","Sơn Địa Bác 山地剥","Địa Lôi Phục 地雷复","Thiên Lôi Vô Vọng 天雷无妄","Sơn Thiên Đại Súc 山天大畜","Sơn Lôi Di 山雷颐","Trạch Phong Đại Quá 泽风大过","Khảm vi Thủy 坎为水","Ly vi Hỏa 离为火","Trạch Sơn Hàm 泽山咸","Lôi Phong Hằng 雷风恒","Thiên Sơn Độn 天山遁","Lôi Thiên Đại Tráng 雷天大壮","Hỏa Địa Tấn 火地晋","Địa Hỏa Minh Di 地火明夷","Phong Hỏa Gia Nhân 风火家人","Hỏa Trạch Khuê 火泽睽","Thủy Sơn Kiển 水山蹇","Lôi Thủy Giải 雷水解","Sơn Trạch Tổn 山泽损","Phong Lôi Ích 风雷益","Trạch Thiên Quải 泽天夬","Thiên Phong Cấu 天风姤","Trạch Địa Tụ 泽地萃","Địa Phong Thăng 地风升","Trạch Thủy Khốn 泽水困","Thủy Phong Tỉnh 水风井","Trạch Hỏa Cách 泽火革","Hỏa Phong Đỉnh 火风鼎","Chấn vi Lôi 震为雷","Cấn vi Sơn 艮为山","Phong Sơn Tiệm 风山渐","Lôi Trạch Quy Muội 雷泽归妹","Lôi Hỏa Phong 雷火丰","Hỏa Sơn Lữ 火山旅","Tốn vi Phong 巽为风","Đoài vi Trạch 兑为泽","Phong Thủy Hoán 风水涣","Thủy Trạch Tiết 水泽节","Phong Trạch Trung Phu 风泽中孚","Lôi Sơn Tiểu Quá 雷山小过","Thủy Hỏa Ký Tế 水火既济","Hỏa Thủy Vị Tế 火水未济"];
+  var HEXKEY = ["11","88","64","76","61","16","86","68","51","12","81","18","13","31","87","48","24","75","82","58","34","73","78","84","14","71","74","25","66","33","27","45","17","41","38","83","53","32","67","46","72","54","21","15","28","85","26","65","23","35","44","77","57","42","43","37","55","22","56","62","52","47","63","36"];
+
+  var MUI_SO = 8; // số chi năm Đinh Mùi 2027 theo Mai Hoa
+  var THANG2027 = [[8,2],[9,3],[0,4],[1,5],[2,6],[3,7],[4,8],[5,9],[6,10],[7,11],[8,0],[9,1]];
+  var WINDOWS = ["04/02–05/03","06/03–04/04","05/04–05/05","06/05–05/06","06/06–06/07","07/07–06/08","08/08–07/09","08/09–08/10","09/10–07/11","08/11–06/12","07/12–05/01","06/01–03/02/28"];
+
+  function compute(d, m, y, hh, mi, gt) {
+    var birthLocal = jdFromDate(d, m, y) + (hh + mi / 60) / 24;
+    var daysShift = hh >= 23 ? 1 : 0;
+    var dayJd = jdFromDate(d, m, y) + daysShift;
+    var dayIdx = ((dayJd + 49) % 60 + 60) % 60;
+    var dCan = dayIdx % 10, dChi = dayIdx % 12;
+    var allTerms = termsOf(y - 1).concat(termsOf(y), termsOf(y + 1));
+    var lapXuan = termsOf(y).filter(function (t) { return t.ten === "Lập Xuân"; })[0];
+    var yNum = birthLocal >= lapXuan.jd ? y : y - 1;
+    var yIdx = ((yNum - 1984) % 60 + 60) % 60;
+    var cur = null;
+    allTerms.forEach(function (t) { if (t.jd !== null && t.jd <= birthLocal && (!cur || t.jd > cur.jd)) cur = t; });
+    var mBranch = cur.chi;
+    var mStem = ((yIdx % 5) * 2 + 2 + ((mBranch - 2 + 12) % 12)) % 10;
+    var hb = Math.floor((hh + 1) / 2) % 12;
+    var hStem = ((dCan % 5) * 2 + hb) % 10;
+    var yangYear = yIdx % 2 === 0;
+    var forward = (gt === "nam") === yangYear;
+    var next = null;
+    allTerms.forEach(function (t) {
+      if (t.jd === null) return;
+      if (forward && t.jd > birthLocal && (!next || t.jd < next.jd)) next = t;
+      if (!forward && t.jd < birthLocal && (!next || t.jd > next.jd)) next = t;
+    });
+    var khoi = Math.abs(next.jd - birthLocal) / 3;
+    var vans = [];
+    for (var i = 1; i <= 8; i++) {
+      var st = ((mStem + (forward ? i : -i)) % 10 + 10) % 10;
+      var br = ((mBranch + (forward ? i : -i)) % 12 + 12) % 12;
+      vans.push({ stem: st, branch: br, from: khoi + (i - 1) * 10, to: khoi + i * 10 });
+    }
+    var ageNow = (Date.now() - new Date(y, m - 1, d, hh, mi).getTime()) / 31557600000;
+    var curVan = null;
+    vans.forEach(function (v, j) { if (ageNow >= v.from && ageNow < v.to) curVan = j; });
+    return { dayIdx: dayIdx, dCan: dCan, dChi: dChi, yNum: yNum, yIdx: yIdx, cur: cur, mStem: mStem, mBranch: mBranch, hb: hb, hStem: hStem, forward: forward, khoi: khoi, vans: vans, curVan: curVan, ageNow: ageNow, birthLocal: birthLocal };
+  }
+
+  function pillarHTML(dCan, stem, branch, isDay, tagText) {
+    var idx = idx60(stem, branch);
+    var tang = TANG[branch].join(", ");
+    return '<div class="pillar' + (isDay ? " is-day" : "") + '">'
+      + (isDay ? '<span class="p-dayflag">Nhật chủ</span><span class="p-tag" aria-hidden="true">&nbsp;</span>' : '<span class="p-tag">' + tagText + "</span>")
+      + '<span class="p-han" lang="zh">' + HC[stem] + "</span>"
+      + '<span class="p-han chi" lang="zh">' + HZ[branch] + "</span>"
+      + '<span class="p-ten">' + CAN[stem] + " " + CHI[branch] + "</span>"
+      + '<span class="p-sub">' + (isDay ? "Tàng " + tang : thanShen(dCan, stem) + " · tàng " + tang) + "</span>"
+      + '<span class="p-nap">' + NAPAM[Math.floor(idx / 2)] + "</span></div>";
+  }
+
+  function render(state, dungE) {
+    var dCan = state.dCan, dChi = state.dChi, mStem = state.mStem, mBranch = state.mBranch, hStem = state.hStem, hb = state.hb, yIdx = state.yIdx;
+    var yCan = yIdx % 10, yChi = yIdx % 12;
+    var owner = state.dayIdx === 40 && yIdx === 6 && state.mBranch === 11 && dCan === 0 && hb === 5;
+    var w = [0,0,0,0,0];
+    [[yCan,1],[mStem,1.5],[dCan,0.7],[hStem,1]].forEach(function (p) { w[EH[p[0]]] += p[1]; });
+    [[yChi,1.4],[mBranch,1.9],[dChi,1.2],[hb,1]].forEach(function (p) {
+      w[EZ[p[0]]] += p[1];
+      TANG[p[0]].forEach(function (c) { w[EH[CAN.indexOf(c)]] += 0.5; });
+    });
+    var tot = w.reduce(function (a, b) { return a + b; }, 0);
+    var season = mBranch >= 2 && mBranch <= 4 ? "xuân" : mBranch >= 5 && mBranch <= 7 ? "hạ" : mBranch >= 8 && mBranch <= 10 ? "thu" : "đông";
+    var goiY = season === "đông" ? ["Hỏa","Thổ"] : season === "hạ" ? ["Thủy","Kim"] : season === "xuân" ? ["Hỏa","Kim"] : ["Hỏa","Thổ"];
+    var maxW = Math.max.apply(null, w);
+    var bars = w.map(function (v, i) {
+      return '<div class="hbar"><span>' + TEN_E[i] + "</span><span class=\"track\"><span class=\"fill\" style=\"width:" + Math.round(v / maxW * 100) + '%"></span></span><span class="pct">' + Math.round(v / tot * 100) + "%</span></div>";
+    }).join("");
+    var hinh = '<div class="result-status">Sinh <strong>' + state.cur.ten + "</strong> tháng " + CHI[state.mBranch] + " (" + season + ") — gợi ý điều hậu: <strong>" + goiY.join(", ") + "</strong>. Phân bố ngũ hành (trọng số tàng can):</div>"
+      + '<div class="hbars">' + bars + "</div>"
+      + '<div class="result-status"><label class="f-inline" for="f-dung">Dụng thần</label><select id="f-dung">' + TEN_E.map(function (e, i) { return '<option value="' + i + '"' + (i === dungE ? " selected" : "") + ">" + e + "</option>"; }).join("") + "</select> <span>— chọn để chấm lại 12 tháng theo dụng thần.</span></div>";
+
+    var rows = [
+      ["Năm gốc · " + CAN[yCan] + " " + CHI[yChi], yCan, yChi],
+      ["Tháng gốc · " + CAN[mStem] + " " + CHI[mBranch], mStem, mBranch],
+      ["Ngày gốc · " + CAN[dCan] + " " + CHI[dChi], dCan, dChi, true],
+      ["Giờ gốc · " + CAN[hStem] + " " + CHI[hb], hStem, hb]
+    ];
+    var vet = state.curVan !== null ? state.vans[state.curVan] : null;
+    if (vet) rows.push(["Đại vận · " + CAN[vet.stem] + " " + CHI[vet.branch], vet.stem, vet.branch]);
+    var mtx = rows.map(function (r) {
+      var cr = canRel(3, r[1]), br = chiRel(r[2], 7);
+      return "<tr><td>" + r[0] + (r[3] ? ' <span class="chip seal">Nhật chủ</span>' : "") + "</td><td>Đinh ↔ " + CAN[r[1]] + " " + chip(cr.t, cr.s) + "</td><td>Mùi ↔ " + CHI[r[2]] + " " + chip(br.t, br.s) + "</td><td>" + (cr.s + br.s >= 2 ? "Thuận rõ với năm" : cr.s + br.s <= -2 ? "Va chạm với năm — cần phòng" : "Trung tính, để ý nhỏ") + "</td></tr>";
+    }).join("");
+    var allBr = [yChi, mBranch, dChi, hb].concat(vet ? [vet.branch] : []);
+    var fullSet = allBr.concat([7]); // cộng chi năm Mùi khi xét cục
+    var trine = fullSet.filter(function (b) { return b === 11 || b === 3 || b === 7; }).length >= 3 ? '<p class="davan-note"><strong>Tam hợp Mộc cục 亥卯未 hoàn chỉnh</strong> — năm và lá số bắt tay thành rừng: thân cường vọt, tài năng vọt, cạnh tranh cũng vọt.</p>' : "";
+    var hopTuans = allBr.indexOf(6) >= 0 ? '<p class="davan-note">Có Ngọ trong gốc: <strong>午未 Lục hợp — hợp Thái Tuế</strong>, thời thế kéo vào cuộc, cơ hội đến qua người.</p>' : "";
+
+    var months = THANG2027.map(function (mp, i) {
+      var s = 6;
+      var ce = EH[mp[0]], ze = EZ[mp[1]];
+      s += ce === dungE ? 1.5 : ((ce + 2) % 5 === dungE ? -1.5 : ((dungE + 2) % 5 === ce ? 0.5 : 0));
+      s += ze === dungE ? 1.5 : ((ze + 2) % 5 === dungE ? -1.5 : ((dungE + 2) % 5 === ze ? 0.5 : 0));
+      var relSum = 0, relTxt = [];
+      allBr.forEach(function (b) {
+        var r = chiRel(b, mp[1]);
+        relSum += r.s;
+        if (r.s !== 0 && relTxt.indexOf(r.t) === -1) relTxt.push(CHI[b] + "–" + CHI[mp[1]] + " " + r.t);
+      });
+      if (vet) {
+        var vr = canRel(mp[0], vet.stem);
+        relSum += vr.s;
+        if (vr.s !== 0) relTxt.push(CAN[mp[0]] + " ↔ " + CAN[vet.stem] + " " + vr.t);
+      }
+      s += Math.max(-3, Math.min(3, relSum));
+      s = Math.max(0, Math.min(10, s));
+      var stars = Math.max(1, Math.ceil(s / 2));
+      var word = s >= 9 ? "Vượng nhất" : s >= 7 ? "Vượng" : s >= 5 ? "Trung" : s >= 3 ? "Thủ" : "Thủ nhất";
+      var rowCls = word === "Vượng nhất" ? ' class="t-best"' : word === "Vượng" ? ' class="t-best"' : word === "Thủ nhất" ? ' class="t-worst"' : word === "Thủ" ? ' class="t-def"' : "";
+      return "<tr" + rowCls + "><td><span class=\"m-zh\" lang=\"zh\">" + HC[mp[0]] + HZ[mp[1]] + "</span><br>" + CAN[mp[0]] + " " + CHI[mp[1]] + "</td><td class=\"m-win\">" + WINDOWS[i] + "</td><td class=\"m-int\">" + (relTxt.length ? relTxt.join("; ") : "Không xung hợp mạnh với chi gốc") + "</td><td><span class=\"stars\">" + "★".repeat(stars) + '</span><span class="m-word">' + word + "</span></td></tr>";
+    }).join("");
+
+    var mNum = ((state.mBranch - 2 + 12) % 12) + 1;
+    var dayNum = state.dayIdx + 1;
+    var hourNum = state.hb + 1;
+    var upper = ((MUI_SO + mNum + dayNum) % 8) || 8;
+    var lower = ((MUI_SO + mNum + dayNum + hourNum) % 8) || 8;
+    var mv = (((MUI_SO + mNum + dayNum + hourNum) % 6) || 6);
+    var lines = TRIT[lower].concat(TRIT[upper]);
+    var bits = lines.slice(); bits[mv - 1] = bits[mv - 1] ? 0 : 1;
+    var bitsToNum = function (b) { return 8 - (b[0] * 4 + b[1] * 2 + b[2]); };
+    var keyU = upper + "" + lower;
+    var keyB = bitsToNum([bits[3], bits[4], bits[5]]) + "" + bitsToNum([bits[0], bits[1], bits[2]]);
+    var nameIdx = HEXKEY.indexOf(keyU), binIdx = HEXKEY.indexOf(keyB);
+    var bodyLines = "";
+    for (var li = 5; li >= 0; li--) {
+      var isMv = (li + 1) === mv;
+      bodyLines += '<span class="hl ' + (lines[li] ? "yang" : "yin") + (isMv ? " moving" : "") + '">' + (lines[li] ? "<i></i>" : "<i></i><i></i>") + "</span>";
+    }
+    var triU = TRI[upper], triL = TRI[lower];
+    var mvUpper = mv >= 4;
+    var eThe = (mvUpper ? triL[1] : triU[1]), eDung = (mvUpper ? triU[1] : triL[1]);
+    var iThe = TEN_E.indexOf(eThe), iDung = TEN_E.indexOf(eDung);
+    var qtxt = iThe === iDung ? "Đồng khí — được trợ lực." : iThe === (iDung + 1) % 5 ? "Dụng sinh Thể — thuận lợi được nuôi." : iDung === (iThe + 1) % 5 ? "Thể sinh Dụng — mình hao vì việc ngoài." : iThe === (iDung + 2) % 5 ? "Dụng khắc Thể — áp lực rèn, phải gắng." : "Thể khắc Dụng — mình nắm thế chủ động.";
+    var que = '<div class="que-mini"><div class="hex-card"><div class="hex">' + bodyLines + "</div>"
+      + '<p class="hex-name">' + HEXNAME[nameIdx].split(" ").slice(0, -1).join(" ") + " <span lang=\"zh\">" + HEXNAME[nameIdx].split(" ").pop() + "</span></p>"
+      + '<p class="hex-sub">Thượng ' + triU[0] + " · Hạ " + triL[0] + " · Hào " + mv + " động</p></div>"
+      + '<div><p class="q-label">Đọc quẻ tự động</p><p>Quẻ chủ năm cho lá số này (Mai Hoa số hóa: năm Mùi ' + MUI_SO + " + tháng " + mNum + " + ngày " + dayNum + " → thượng; cộng giờ " + hourNum + " → hạ; tổng mod 6 → hào " + mv + " động, biến ra <strong>" + HEXNAME[binIdx].split(" ").slice(0, -1).join(" ") + "</strong>). " + qtxt + ' Nguyên văn hào từ mời xem Kinh Dịch.</p></div></div>';
+
+    var khoinote = state.curVan !== null
+      ? "Khởi vận ≈ " + state.khoi.toFixed(2) + " tuổi (" + (state.forward ? "thuận hành" : "nghịch hành") + " từ tháng " + CHI[state.mBranch] + ", dương " + (state.yIdx % 2 === 0 ? "nam/nữ dương" : "") + "); tuổi hiện ≈ " + Math.floor(state.ageNow) + " → đang vận <strong>" + CAN[state.vans[state.curVan].stem] + " " + CHI[state.vans[state.curVan].branch] + "</strong> (" + state.vans[state.curVan].from.toFixed(1) + "–" + state.vans[state.curVan].to.toFixed(1) + " tuổi)."
+      : "Chưa tới tuổi khởi vận.";
+
+    var html = (owner ? '<span class="result-badge">Trùng lá số gốc của báo cáo — đối chiếu bài luận tay bên dưới</span>' : '<span class="result-badge">Lá số ' + CAN[yCan] + " " + CHI[yChi] + " · " + CAN[mStem] + " " + CHI[mBranch] + " · " + CAN[dCan] + " " + CHI[dChi] + " · " + CAN[hStem] + " " + CHI[hb] + "</span>")
+      + '<p class="result-status">Tiết gần nhất trước giờ sinh: <strong>' + state.cur.ten + "</strong> · Năm tử bình: <strong>" + state.yNum + " (" + CAN[yCan] + " " + CHI[yChi] + ")</strong></p>"
+      + '<div class="pillars">'
+      + pillarHTML(dCan, yCan, yChi, false, "Năm · gốc rễ")
+      + pillarHTML(dCan, mStem, mBranch, false, "Tháng · nghề nghiệp")
+      + pillarHTML(dCan, dCan, dChi, true)
+      + pillarHTML(dCan, hStem, hb, false, "Giờ · đầu ra")
+      + "</div>"
+      + hinh
+      + '<h3 class="q-label" style="margin-top:26px">Đại vận</h3>'
+      + '<div class="davan">' + state.vans.map(function (v, j) {
+          return '<div class="dv' + (j === state.curVan ? " is-now" : "") + '">'
+            + (j === state.curVan ? '<span class="dv-flag">Vận hiện tại</span>' : "")
+            + '<span class="dv-han" lang="zh">' + HC[v.stem] + HZ[v.branch] + "</span>"
+            + '<span class="dv-age">' + v.from.toFixed(1) + "–" + v.to.toFixed(1) + " tuổi</span></div>";
+        }).join("") + "</div>"
+      + '<p class="davan-note">' + khoinote + "</p>"
+      + '<h3 class="q-label" style="margin-top:26px">Tương tác với năm Đinh Mùi 2027</h3>'
+      + '<div class="tscroll"><table class="mtx"><thead><tr><th>Trụ so với năm 丁未</th><th>Thiên can ↔ Đinh</th><th>Địa chi ↔ Mùi</th><th>Đọc nhanh</th></tr></thead><tbody>' + mtx + "</tbody></table></div>"
+      + trine + hopTuans
+      + '<h3 class="q-label" style="margin-top:26px">Lưu nguyệt 2027 theo dụng thần ' + TEN_E[dungE] + "</h3>"
+      + '<div class="tscroll"><table class="months"><thead><tr><th>Tháng</th><th>Cửa sổ (≈)</th><th>Xung hợp với chi gốc</th><th>Khí vận</th></tr></thead><tbody>' + months + "</tbody></table></div>"
+      + '<p class="davan-note">Điểm tháng = dụng thần gặp can/chi tháng (±) cộng xung–hợp–hình–hại với chi gốc; mốc ★ là ước lượng tự động, đọc theo nghĩa xung hợp chứ không thay bài luận tay.</p>'
+      + que;
+    document.getElementById("ketqua").innerHTML = html;
+    document.getElementById("f-dung").addEventListener("change", function () {
+      render(state, parseInt(this.value, 10));
+    });
+  }
+
+  document.getElementById("f-go").addEventListener("click", function () {
+    var clamp = function (v, a, b) { v = parseInt(v, 10) || 0; return Math.max(a, Math.min(b, v)); };
+    var d = clamp(document.getElementById("f-d").value, 1, 31);
+    var m = clamp(document.getElementById("f-m").value, 1, 12);
+    var y = clamp(document.getElementById("f-y").value, 1900, 2100);
+    var hh = clamp(document.getElementById("f-h").value, 0, 23);
+    var mi = clamp(document.getElementById("f-min").value, 0, 59);
+    var gt = document.getElementById("f-gt").value;
+    var dayTest = new Date(y, m - 1, d);
+    if (dayTest.getDate() !== d || dayTest.getMonth() !== m - 1) {
+      document.getElementById("ketqua").innerHTML = '<p class="result-status">Ngày không tồn tại — kiểm tra lại.</p>';
+      return;
+    }
+    render(compute(d, m, y, hh, mi, gt), 1);
+  });
+})();
+</script>
+</body>
+</html>

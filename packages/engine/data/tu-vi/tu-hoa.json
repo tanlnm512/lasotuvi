@@ -1,0 +1,100 @@
+{
+  "source": "Tứ Hóa (Hóa Lộc, Hóa Quyền, Hóa Khoa, Hóa Kỵ) theo can năm sinh. Giáo trình Minh Tuệ Bài 10: An các sao hàng can (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-10-cac-sao-hang-can.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/Cổ thư Toàn Tập phần 1 §21 (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html). Bảng máy đọc: iztro 2.7.1, commit 1a7f2a9e37b0eef91d4928e37aa3c768102a6f39 — https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/data/heavenlyStems.ts (MIT).",
+  "note": "ma: can năm → tên sao bị hóa. Vị trí của nhãn hóa = cung chứa sao đó.",
+  "sao": [
+    {
+      "ten": "Hóa Lộc",
+      "tenHan": "化禄",
+      "nhom": "lộc-quyền-khoa-kỵ",
+      "anTheo": "can năm",
+      "khoQuyet": "Theo hàng Can của năm sinh, an Tứ Hóa theo thứ tự: Lộc, Quyền, Khoa, Kỵ, vào những cung đã an sao kê trong bảng dưới đây:\nTứ hóa tuổi Giáp: Liêm – Phá – Vũ Dương\nTứ hóa tuổi Ất: Cơ – Lương – Vi – Âm\nTứ hóa tuổi Bính: Đồng – Cơ – Xương – Liêm\nTứ hóa tuổi Đinh: Âm – Đồng – Cơ – Cự\nTứ hóa tuổi Mậu: Tham – Nguyệt – Bật – Cơ\nTứ hóa tuổi Kỹ: Vũ – Tham – Lương – Khúc\nTứ hóa tuổi Canh: Nhật – Vũ – Âm – Đồng\nTứ hóa tuổi Tân: Cự – Dương – Khúc – Xương\nTứ hóa tuổi Nhâm : Lương – vi – Phủ – Vũ\nTứ hóa tuổi Quý: Phá – Môn – Âm – Tham\n*Lưu ý: Hiện có một số trường phái an Tứ Hóa cho các tuổi Canh-Tân-Nhâm hơi khác so với bảng trên, xin liệt kê ra đây để các bạn tiện tham khảo: (bảng dạng ảnh bang-an-tu-hoa-khac.png — ảnh đã chết)\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §21): 21. Định Lộc Quyền Khoa Kị tứ hóa quyết — Giáp liêm phá vũ dương, Ất cơ lương vi nguyệt, Bính đồng cơ xương liêm, Đinh nguyệt đồng cơ cự, Mậu tham nguyệt bật cơ, Kỷ vũ tham lương khúc, Canh nhật vũ âm đồng, Tân cự dương khúc xương, Nhâm lương tử tả vũ, Quý phá cự âm lang.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 10: An các sao hàng can\" (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-10-cac-sao-hang-can.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §21), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/data/heavenlyStems.ts · mutagen, thứ tự Lộc–Quyền–Khoa–Kỵ + src/utils/targetMutagens.ts (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/data/heavenlyStems.ts)",
+      "ghiChu": "Tứ Hóa không phải sao riêng: gắn nhãn hóa vào sao được chỉ định trong ma (sao đó phải có mặt trong 14 chính tinh + phụ tinh). Bảng theo giáo trình Bài 10 (\"Bảng an tứ hóa tử vi nam phái\"). Riêng Hóa Khoa tuổi Nhâm: giáo trình ghi Phủ (Thiên Phủ); iztro và cổ thư §21 ghi Tả Phụ — engine theo giáo trình, test đối chiếu cấu hình iztro theo bảng này.",
+      "ma": {
+        "Giáp": "Liêm Trinh",
+        "Ất": "Thiên Cơ",
+        "Bính": "Thiên Đồng",
+        "Đinh": "Thái Âm",
+        "Mậu": "Tham Lang",
+        "Kỷ": "Vũ Khúc",
+        "Canh": "Thái Dương",
+        "Tân": "Cự Môn",
+        "Nhâm": "Thiên Lương",
+        "Quý": "Phá Quân"
+      }
+    },
+    {
+      "ten": "Hóa Quyền",
+      "tenHan": "化权",
+      "nhom": "lộc-quyền-khoa-kỵ",
+      "anTheo": "can năm",
+      "khoQuyet": "Theo hàng Can của năm sinh, an Tứ Hóa theo thứ tự: Lộc, Quyền, Khoa, Kỵ, vào những cung đã an sao kê trong bảng dưới đây:\nTứ hóa tuổi Giáp: Liêm – Phá – Vũ Dương\nTứ hóa tuổi Ất: Cơ – Lương – Vi – Âm\nTứ hóa tuổi Bính: Đồng – Cơ – Xương – Liêm\nTứ hóa tuổi Đinh: Âm – Đồng – Cơ – Cự\nTứ hóa tuổi Mậu: Tham – Nguyệt – Bật – Cơ\nTứ hóa tuổi Kỹ: Vũ – Tham – Lương – Khúc\nTứ hóa tuổi Canh: Nhật – Vũ – Âm – Đồng\nTứ hóa tuổi Tân: Cự – Dương – Khúc – Xương\nTứ hóa tuổi Nhâm : Lương – vi – Phủ – Vũ\nTứ hóa tuổi Quý: Phá – Môn – Âm – Tham\n*Lưu ý: Hiện có một số trường phái an Tứ Hóa cho các tuổi Canh-Tân-Nhâm hơi khác so với bảng trên, xin liệt kê ra đây để các bạn tiện tham khảo: (bảng dạng ảnh bang-an-tu-hoa-khac.png — ảnh đã chết)\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §21): 21. Định Lộc Quyền Khoa Kị tứ hóa quyết — Giáp liêm phá vũ dương, Ất cơ lương vi nguyệt, Bính đồng cơ xương liêm, Đinh nguyệt đồng cơ cự, Mậu tham nguyệt bật cơ, Kỷ vũ tham lương khúc, Canh nhật vũ âm đồng, Tân cự dương khúc xương, Nhâm lương tử tả vũ, Quý phá cự âm lang.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 10: An các sao hàng can\" (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-10-cac-sao-hang-can.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §21), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/data/heavenlyStems.ts · mutagen, thứ tự Lộc–Quyền–Khoa–Kỵ + src/utils/targetMutagens.ts (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/data/heavenlyStems.ts)",
+      "ghiChu": "Tứ Hóa không phải sao riêng: gắn nhãn hóa vào sao được chỉ định trong ma (sao đó phải có mặt trong 14 chính tinh + phụ tinh). Bảng theo giáo trình Bài 10 (\"Bảng an tứ hóa tử vi nam phái\"). Riêng Hóa Khoa tuổi Nhâm: giáo trình ghi Phủ (Thiên Phủ); iztro và cổ thư §21 ghi Tả Phụ — engine theo giáo trình, test đối chiếu cấu hình iztro theo bảng này.",
+      "ma": {
+        "Giáp": "Phá Quân",
+        "Ất": "Thiên Lương",
+        "Bính": "Thiên Cơ",
+        "Đinh": "Thiên Đồng",
+        "Mậu": "Thái Âm",
+        "Kỷ": "Tham Lang",
+        "Canh": "Vũ Khúc",
+        "Tân": "Thái Dương",
+        "Nhâm": "Tử Vi",
+        "Quý": "Cự Môn"
+      }
+    },
+    {
+      "ten": "Hóa Khoa",
+      "tenHan": "化科",
+      "nhom": "lộc-quyền-khoa-kỵ",
+      "anTheo": "can năm",
+      "khoQuyet": "Theo hàng Can của năm sinh, an Tứ Hóa theo thứ tự: Lộc, Quyền, Khoa, Kỵ, vào những cung đã an sao kê trong bảng dưới đây:\nTứ hóa tuổi Giáp: Liêm – Phá – Vũ Dương\nTứ hóa tuổi Ất: Cơ – Lương – Vi – Âm\nTứ hóa tuổi Bính: Đồng – Cơ – Xương – Liêm\nTứ hóa tuổi Đinh: Âm – Đồng – Cơ – Cự\nTứ hóa tuổi Mậu: Tham – Nguyệt – Bật – Cơ\nTứ hóa tuổi Kỹ: Vũ – Tham – Lương – Khúc\nTứ hóa tuổi Canh: Nhật – Vũ – Âm – Đồng\nTứ hóa tuổi Tân: Cự – Dương – Khúc – Xương\nTứ hóa tuổi Nhâm : Lương – vi – Phủ – Vũ\nTứ hóa tuổi Quý: Phá – Môn – Âm – Tham\n*Lưu ý: Hiện có một số trường phái an Tứ Hóa cho các tuổi Canh-Tân-Nhâm hơi khác so với bảng trên, xin liệt kê ra đây để các bạn tiện tham khảo: (bảng dạng ảnh bang-an-tu-hoa-khac.png — ảnh đã chết)\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §21): 21. Định Lộc Quyền Khoa Kị tứ hóa quyết — Giáp liêm phá vũ dương, Ất cơ lương vi nguyệt, Bính đồng cơ xương liêm, Đinh nguyệt đồng cơ cự, Mậu tham nguyệt bật cơ, Kỷ vũ tham lương khúc, Canh nhật vũ âm đồng, Tân cự dương khúc xương, Nhâm lương tử tả vũ, Quý phá cự âm lang.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 10: An các sao hàng can\" (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-10-cac-sao-hang-can.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §21), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/data/heavenlyStems.ts · mutagen, thứ tự Lộc–Quyền–Khoa–Kỵ + src/utils/targetMutagens.ts (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/data/heavenlyStems.ts)",
+      "ghiChu": "Tứ Hóa không phải sao riêng: gắn nhãn hóa vào sao được chỉ định trong ma (sao đó phải có mặt trong 14 chính tinh + phụ tinh). Bảng theo giáo trình Bài 10 (\"Bảng an tứ hóa tử vi nam phái\"). Riêng Hóa Khoa tuổi Nhâm: giáo trình ghi Phủ (Thiên Phủ); iztro và cổ thư §21 ghi Tả Phụ — engine theo giáo trình, test đối chiếu cấu hình iztro theo bảng này.",
+      "ma": {
+        "Giáp": "Vũ Khúc",
+        "Ất": "Tử Vi",
+        "Bính": "Văn Xương",
+        "Đinh": "Thiên Cơ",
+        "Mậu": "Hữu Bật",
+        "Kỷ": "Thiên Lương",
+        "Canh": "Thái Âm",
+        "Tân": "Văn Khúc",
+        "Nhâm": "Thiên Phủ",
+        "Quý": "Thái Âm"
+      },
+      "bienThe": {
+        "nguon": "iztro https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/data/heavenlyStems.ts và cổ thư §21 (\"Nhâm lương tử tả vũ\") + Bài 10 ghi chú có trường phái khác cho Canh–Tân–Nhâm",
+        "maKhac": {
+          "Nhâm": "Tả Phụ"
+        }
+      }
+    },
+    {
+      "ten": "Hóa Kỵ",
+      "tenHan": "化忌",
+      "nhom": "lộc-quyền-khoa-kỵ",
+      "anTheo": "can năm",
+      "khoQuyet": "Theo hàng Can của năm sinh, an Tứ Hóa theo thứ tự: Lộc, Quyền, Khoa, Kỵ, vào những cung đã an sao kê trong bảng dưới đây:\nTứ hóa tuổi Giáp: Liêm – Phá – Vũ Dương\nTứ hóa tuổi Ất: Cơ – Lương – Vi – Âm\nTứ hóa tuổi Bính: Đồng – Cơ – Xương – Liêm\nTứ hóa tuổi Đinh: Âm – Đồng – Cơ – Cự\nTứ hóa tuổi Mậu: Tham – Nguyệt – Bật – Cơ\nTứ hóa tuổi Kỹ: Vũ – Tham – Lương – Khúc\nTứ hóa tuổi Canh: Nhật – Vũ – Âm – Đồng\nTứ hóa tuổi Tân: Cự – Dương – Khúc – Xương\nTứ hóa tuổi Nhâm : Lương – vi – Phủ – Vũ\nTứ hóa tuổi Quý: Phá – Môn – Âm – Tham\n*Lưu ý: Hiện có một số trường phái an Tứ Hóa cho các tuổi Canh-Tân-Nhâm hơi khác so với bảng trên, xin liệt kê ra đây để các bạn tiện tham khảo: (bảng dạng ảnh bang-an-tu-hoa-khac.png — ảnh đã chết)\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §21): 21. Định Lộc Quyền Khoa Kị tứ hóa quyết — Giáp liêm phá vũ dương, Ất cơ lương vi nguyệt, Bính đồng cơ xương liêm, Đinh nguyệt đồng cơ cự, Mậu tham nguyệt bật cơ, Kỷ vũ tham lương khúc, Canh nhật vũ âm đồng, Tân cự dương khúc xương, Nhâm lương tử tả vũ, Quý phá cự âm lang.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 10: An các sao hàng can\" (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-10-cac-sao-hang-can.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §21), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/data/heavenlyStems.ts · mutagen, thứ tự Lộc–Quyền–Khoa–Kỵ + src/utils/targetMutagens.ts (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/data/heavenlyStems.ts)",
+      "ghiChu": "Tứ Hóa không phải sao riêng: gắn nhãn hóa vào sao được chỉ định trong ma (sao đó phải có mặt trong 14 chính tinh + phụ tinh). Bảng theo giáo trình Bài 10 (\"Bảng an tứ hóa tử vi nam phái\"). Riêng Hóa Khoa tuổi Nhâm: giáo trình ghi Phủ (Thiên Phủ); iztro và cổ thư §21 ghi Tả Phụ — engine theo giáo trình, test đối chiếu cấu hình iztro theo bảng này.",
+      "ma": {
+        "Giáp": "Thái Dương",
+        "Ất": "Thái Âm",
+        "Bính": "Liêm Trinh",
+        "Đinh": "Cự Môn",
+        "Mậu": "Thiên Cơ",
+        "Kỷ": "Văn Khúc",
+        "Canh": "Thiên Đồng",
+        "Tân": "Văn Xương",
+        "Nhâm": "Vũ Khúc",
+        "Quý": "Tham Lang"
+      }
+    }
+  ]
+}

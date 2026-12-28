@@ -1,0 +1,1033 @@
+[
+ {
+  "id": "tk_cot_68",
+  "nhom": "G.thamKhao",
+  "tenMuc": "斗数骨髓赋",
+  "bai": "cot",
+  "trich": "机梁酉上化吉者，纵遇财官也不荣。",
+  "dich": "Thiên Cơ, Thiên Lương hóa cát ở cung Dậu,\ndù gặp tài quan cũng chẳng vinh hiển."
+ },
+ {
+  "id": "tk_cot_69",
+  "nhom": "G.thamKhao",
+  "tenMuc": "斗数骨髓赋",
+  "bai": "cot",
+  "trich": "日月最嫌反背乃为失辉，命身定要精求恐差分数。",
+  "dich": "Thái Dương, Thái Âm nhắt ghét phản bối, ấy là mất ánh sáng,\nThân cung và Mệnh nhất định phải xét kỹ, e rằng sai lệch phần số."
+ },
+ {
+  "id": "tk_cot_70",
+  "nhom": "G.thamKhao",
+  "tenMuc": "斗数骨髓赋",
+  "bai": "cot",
+  "trich": "阴骘延年增百福，至于陷地不遭伤。",
+  "dich": "Âm đức kéo dài tuổi thọ, tăng thêm trăm phúc,\nđến nỗi ở đất hãm cũng không gặp tổn thương."
+ },
+ {
+  "id": "tk_cot_71",
+  "nhom": "G.thamKhao",
+  "tenMuc": "斗数骨髓赋",
+  "bai": "cot",
+  "trich": "命实运坚稿田得雨，命衰限弱嫩草遭霜。",
+  "dich": "Mệnh thực, vận bền như cánh đồng khô được mưa,\nMệnh suy, hạn yếu như cỏ non gặp sương."
+ },
+ {
+  "id": "tk_cot_72",
+  "nhom": "G.thamKhao",
+  "tenMuc": "斗数骨髓赋",
+  "bai": "cot",
+  "trich": "论命必推星善恶，巨破擎羊性必刚。",
+  "dich": "Luận Mệnh tất phải suy xét sao thiện ác,\nCự Môn, Thất Sát, Kình Dương thì tính tất cứng cỏi."
+ },
+ {
+  "id": "tk_cot_73",
+  "nhom": "G.thamKhao",
+  "tenMuc": "斗数骨髓赋",
+  "bai": "cot",
+  "trich": "府相同梁性必好，火劫空贪性不常。",
+  "dich": "Thiên Phủ, Thiên Tướng, Thiên Đồng, Thiên Lương thì tính tất hiền lành,\nHỏa Tinh, Địa Kiếp, Địa Không, Tham Lang thì tính chẳng thường."
+ },
+ {
+  "id": "tk_cot_74",
+  "nhom": "G.thamKhao",
+  "tenMuc": "斗数骨髓赋",
+  "bai": "cot",
+  "trich": "昌曲禄机清秀巧，阴阳左右最慈祥。",
+  "dich": "Văn Xương, Văn Khúc, Lộc Tồn, Thiên Cơ thì thanh tú khéo léo,\nThái Dương, Thái Âm, Tả Phụ, Hữu Bật nhắt là từ hòa."
+ },
+ {
+  "id": "tk_cot_75",
+  "nhom": "G.thamKhao",
+  "tenMuc": "斗数骨髓赋",
+  "bai": "cot",
+  "trich": "武破贞贪冲合曲全固贵，羊陀七杀相杂互见则伤。",
+  "dich": "Vũ Khúc, Phá Quân, Liêm Trinh, Tham Lang, xung hợp đầy đủ thì vốn quý,\nKình Dương, Đà La, Thất Sát trộn lẫn gặp nhau thì tổn hại.",
+  "ghiChu": "冲合曲全 — chữ 曲 nghi là lỗi in của 俱 (đầy đủ); dịch theo đại ý xung hợp đầy đủ thì quý."
+ },
+ {
+  "id": "tk_cot_76",
+  "nhom": "G.thamKhao",
+  "tenMuc": "斗数骨髓赋",
+  "bai": "cot",
+  "trich": "贪狼廉贞破军恶，七杀擎羊陀罗凶。",
+  "dich": "Tham Lang, Liêm Trinh, Phá Quân thì ác,\nThất Sát, Kình Dương, Đà La thì hung."
+ },
+ {
+  "id": "tk_cot_77",
+  "nhom": "G.thamKhao",
+  "tenMuc": "斗数骨髓赋",
+  "bai": "cot",
+  "trich": "火星铃星专作祸，劫空伤使祸重重。",
+  "dich": "Hỏa Tinh, Linh Tinh chuyên gây ra họa,\nĐịa Kiếp, Địa Không, Thiên Thương, Thiên Sứ thì họa chồng chất."
+ },
+ {
+  "id": "tk_cot_78",
+  "nhom": "G.thamKhao",
+  "tenMuc": "斗数骨髓赋",
+  "bai": "cot",
+  "trich": "巨门忌星皆不吉，运身命限忌相逢。",
+  "dich": "Cự Môn, sao Kỵ đều bất cát,\nvận, Thân cung, Mệnh cung, hạn đều kỵ gặp sao ấy."
+ },
+ {
+  "id": "tk_cot_79",
+  "nhom": "G.thamKhao",
+  "tenMuc": "斗数骨髓赋",
+  "bai": "cot",
+  "trich": "更兼太岁官符至，官非口舌决不空。",
+  "dich": "Thêm nữa Thái Tuế, Quan Phù lâm đến,\nquan phi, khẩu thiệt quyết không thể thiếu."
+ },
+ {
+  "id": "tk_cot_80",
+  "nhom": "G.thamKhao",
+  "tenMuc": "斗数骨髓赋",
+  "bai": "cot",
+  "trich": "吊客丧门又相遇，管教灾病两相攻。",
+  "dich": "Điếu Khách, Tang Môn lại gặp nhau,\nquả khiến tai ương và bệnh tật hai mặt cùng công."
+ },
+ {
+  "id": "tk_cot_81",
+  "nhom": "G.thamKhao",
+  "tenMuc": "斗数骨髓赋",
+  "bai": "cot",
+  "trich": "七杀守身终是夭，贪狼入命必为娼。",
+  "dich": "Thất Sát cầm ca Thân cung rốt cuộc là yểu mệnh,\nTham Lang nhập Mệnh tất làm kỹ nữ."
+ },
+ {
+  "id": "tk_cot_82",
+  "nhom": "G.thamKhao",
+  "tenMuc": "斗数骨髓赋",
+  "bai": "cot",
+  "trich": "心好命微亦主寿，心毒命固亦夭亡。",
+  "dich": "Lòng tốt mà Mệnh nhỏ vẫn chủ trường thọ,\nlòng độc mà Mệnh vững chắc vẫn yểu vong."
+ },
+ {
+  "id": "tk_cot_83",
+  "nhom": "G.thamKhao",
+  "tenMuc": "斗数骨髓赋",
+  "bai": "cot",
+  "trich": "今人命有千金贵，运去之时岂久长。",
+  "dich": "Người nay Mệnh có sự quý ngàn vàng,\nvận qua đi thì sao chịu được lâu dài."
+ },
+ {
+  "id": "tk_cot_84",
+  "nhom": "G.thamKhao",
+  "tenMuc": "斗数骨髓赋",
+  "bai": "cot",
+  "trich": "数内包藏多少理，学者须当仔细详。",
+  "dich": "Trong khoa số ẩn chứa biết bao nhiêu lý,\nngười học phải nên khảo xét kỹ càng."
+ },
+ {
+  "id": "tk_nu_01",
+  "nhom": "G.thamKhao",
+  "tenMuc": "女命骨髓赋",
+  "bai": "nu",
+  "trich": "府相之星女命躔，必当子贵与夫贤。",
+  "dich": "Sao Thiên Phủ, Thiên Tướng cư ngụ nơi Mệnh người nữ,\ntất nên con quý và chồng hiền."
+ },
+ {
+  "id": "tk_nu_02",
+  "nhom": "G.thamKhao",
+  "tenMuc": "女命骨髓赋",
+  "bai": "nu",
+  "trich": "廉贞清白能相守，更有天同理亦然。",
+  "dich": "Liêm Trinh trong trắng có thể giữ gìn trọn vẹn,\ncó thêm Thiên Đồng thì lý cũng như thế."
+ },
+ {
+  "id": "tk_nu_03",
+  "nhom": "G.thamKhao",
+  "tenMuc": "女命骨髓赋",
+  "bai": "nu",
+  "trich": "端正紫微太阳星，早遇贤夫性可凭。",
+  "dich": "Tử Vi, Thái Dương đoan chính,\nsớm gặp chồng hiền, tính nết đáng tin cậy."
+ },
+ {
+  "id": "tk_nu_04",
+  "nhom": "G.thamKhao",
+  "tenMuc": "女命骨髓赋",
+  "bai": "nu",
+  "trich": "太阳寅到午，遇吉终是福。",
+  "dich": "Thái Dương từ Dần đến Ngọ,\ngặp cát rốt là phúc."
+ },
+ {
+  "id": "tk_nu_05",
+  "nhom": "G.thamKhao",
+  "tenMuc": "女命骨髓赋",
+  "bai": "nu",
+  "trich": "左辅天魁为福寿，右弼天相福來临。",
+  "dich": "Tả Phụ, Thiên Khôi chủ phúc thọ,\nHữu Bật, Thiên Tướng phúc đức đến lâm."
+ },
+ {
+  "id": "tk_nu_06",
+  "nhom": "G.thamKhao",
+  "tenMuc": "女命骨髓赋",
+  "bai": "nu",
+  "trich": "禄存厚重多衣食，府相朝垣命必荣。",
+  "dich": "Lộc Tồn dày dặn, nhiều y thực,\nThiên Phủ, Thiên Tướng triều viên, Mệnh tất vinh."
+ },
+ {
+  "id": "tk_nu_07",
+  "nhom": "G.thamKhao",
+  "tenMuc": "女命骨髓赋",
+  "bai": "nu",
+  "trich": "紫府巳亥相互辅，左右扶持福必生。",
+  "dich": "Tử Vi, Thiên Phủ ở Tỵ, Hợi giúp đỡ lẫn nhau,\nTả Phụ, Hữu Bật phù trợ thì phúc tất sinh."
+ },
+ {
+  "id": "tk_nu_08",
+  "nhom": "G.thamKhao",
+  "tenMuc": "女命骨髓赋",
+  "bai": "nu",
+  "trich": "巨门天机为破荡。天梁月曜女命贫。",
+  "dich": "Cự Môn, Thiên Cơ là sao phá tán phóng đãng.\nThiên Lương cùng Thái Âm thì nữ mệnh nghèo."
+ },
+ {
+  "id": "tk_nu_09",
+  "nhom": "G.thamKhao",
+  "tenMuc": "女命骨髓赋",
+  "bai": "nu",
+  "trich": "擎羊火星为下贱。文昌文曲福不全。",
+  "dich": "Kình Dương, Hỏa Tinh là sao hèn hạ.\nVăn Xương, Văn Khúc thì phúc không toàn."
+ },
+ {
+  "id": "tk_nu_10",
+  "nhom": "G.thamKhao",
+  "tenMuc": "女命骨髓赋",
+  "bai": "nu",
+  "trich": "武曲之宿为寡宿。破军一曜性难明。",
+  "dich": "Sao Vũ Khúc là sao quả tú.\nPhá Quân một diệu, tính tình khó sáng rõ."
+ },
+ {
+  "id": "tk_nu_11",
+  "nhom": "G.thamKhao",
+  "tenMuc": "女命骨髓赋",
+  "bai": "nu",
+  "trich": "贪狼内狠多淫佚。七杀沉吟福不荣。",
+  "dich": "Tham Lang lòng dạ độc ác, nhiều dâm đãng.\nThất Sát trầm ngâm ít lời, phúc chẳng vinh."
+ },
+ {
+  "id": "tk_nu_12",
+  "nhom": "G.thamKhao",
+  "tenMuc": "女命骨髓赋",
+  "bai": "nu",
+  "trich": "十干化禄最荣昌，女命逢之大吉昌。",
+  "dich": "Mười can hóa Lộc nhắt là vinh xương,\nnữ mệnh gặp thì đại cát đại xương."
+ },
+ {
+  "id": "tk_nu_13",
+  "nhom": "G.thamKhao",
+  "tenMuc": "女命骨髓赋",
+  "bai": "nu",
+  "trich": "更得禄存相凑合，旺夫益子受恩光。",
+  "dich": "Thêm được Lộc Tồn hội hợp cùng đến,\nvượng phu ích tử, hưởng ân quang vinh."
+ },
+ {
+  "id": "tk_nu_14",
+  "nhom": "G.thamKhao",
+  "tenMuc": "女命骨髓赋",
+  "bai": "nu",
+  "trich": "火铃羊陀及巨门，天空地劫又相临。",
+  "dich": "Hỏa Tinh, Linh Tinh, Kình Dương, Đà La cùng Cự Môn,\nĐịa Không, Địa Kiếp lại lâm đến."
+ },
+ {
+  "id": "tk_nu_15",
+  "nhom": "G.thamKhao",
+  "tenMuc": "女命骨髓赋",
+  "bai": "nu",
+  "trich": "贪狼七杀廉贞宿，武曲加临克害侵。",
+  "dich": "Sao Tham Lang, Thất Sát, Liêm Trinh,\nVũ Khúc gia lâm thì khắc hại xâm phạm."
+ },
+ {
+  "id": "tk_nu_16",
+  "nhom": "G.thamKhao",
+  "tenMuc": "女命骨髓赋",
+  "bai": "nu",
+  "trich": "三方四正嫌逢杀，更在夫宫祸患深。",
+  "dich": "Tam phương, tứ chính kỵ gặp sát tinh,\nlại ở Phu Thê cung thì họa hại càng sâu."
+ },
+ {
+  "id": "tk_nu_17",
+  "nhom": "G.thamKhao",
+  "tenMuc": "女命骨髓赋",
+  "bai": "nu",
+  "trich": "若是本宫无正曜，必主生离克害真。",
+  "dich": "Nếu như bổn cung không có chính diệu,\ntất chủ sinh ly, khắc hại thật."
+ },
+ {
+  "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_01",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "紫微庙丑未午旺寅申卯酉巳亥平子无陷",
+  "trich": "紫微居午无刑忌甲丁己命至公卿  加刑忌平常刑乃擎羊也。",
+  "dich": "Tử Vi ở Ngọ không có Hình, Kỵ,\nngười sinh năm Giáp, Đinh, Kỷ đến chức công khanh.\n[chú sách: thêm Hình, Kỵ thì bình thường; chữ Hình ấy là Kình Dương].",
+  "ghiChu": "Chú sách bảo chữ 刑 (Hình) trong câu là Kình Dương; ngoài các chỗ khác, 刑忌 thường hiểu là Thiên Hình và Hóa Kỵ theo brief."
+ },
+ {
+  "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_02",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "紫微庙丑未午旺寅申卯酉巳亥平子无陷",
+  "trich": "紫微居子午科权禄照最为奇  科权禄三方照是也为仰面朝斗格。",
+  "dich": "Tử Vi ở Tý, Ngọ,\nKhoa, Quyền, Lộc chiếu là kỳ diệu nhắt.\n[chú sách: ấy là Khoa, Quyền, Lộc chiếu ở tam phương; là cách Ngưỡng Diện Triêu Đấu]."
+ },
+ {
+  "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_03",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "紫微庙丑未午旺寅申卯酉巳亥平子无陷",
+  "trich": "紫微男亥女寅宫壬甲生人富贵同  同男女同也。",
+  "dich": "Tử Vi nam ở Hợi, nữ ở Dần,\nngười sinh năm Nhâm, Giáp phú quý như nhau.\n[chú sách: chữ 同 nghĩa là nam và nữ đều như nhau]."
+ },
+ {
+  "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_04",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "紫微庙丑未午旺寅申卯酉巳亥平子无陷",
+  "trich": "紫微卯酉劫空四杀多为脱俗之僧  四杀羊陀火铃也。",
+  "dich": "Tử Vi ở Mão, Dậu với Địa Kiếp, Địa Không, tứ sát,\nphần nhiều là nhà sư thoát tục.\n[chú sách: tứ sát là Kình Dương, Đà La, Hỏa Tinh, Linh Tinh]."
+ },
+ {
+  "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_05",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "紫微庙丑未午旺寅申卯酉巳亥平子无陷",
+  "trich": "紫微天府全依辅弼之功  紫府得辅弼同垣，及三方拱照嘉会，终身富贵。",
+  "dich": "Tử Vi, Thiên Phủ,\ntoàn nhờ công của Tả Phụ, Hữu Bật.\n[chú sách: Tử Vi, Thiên Phủ được Tả Phụ, Hữu Bật cùng cung, cùng tam phương củng chiếu hội tụ tốt, thì trọn đời phú quý]."
+ },
+ {
+  "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_06",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "紫微庙丑未午旺寅申卯酉巳亥平子无陷",
+  "trich": "紫微天府同宫无杀凑甲人享幅终身  紫府同在寅申宫守命，六甲人富贵。",
+  "dich": "Tử Vi, Thiên Phủ cùng cung,\nkhông có sát tinh thêm vào,\nngười tuổi Giáp hưởng phúc trọn đời.\n[chú sách: Tử Vi, Thiên Phủ cùng ở cung Dần, Thân cầm ca Mệnh, người tuổi Giáp thì phú quý].",
+  "ghiChu": "享幅 nghi là 享福 (hưởng phúc) — lỗi in sách."
+ },
+ {
+  "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_07",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "紫微庙丑未午旺寅申卯酉巳亥平子无陷",
+  "trich": "紫府朝垣活禄逢终身福厚至三公  命坐寅申再加吉星妙。",
+  "dich": "Tử Vi, Thiên Phủ triều viên, gặp Lộc,\ntrọn đời phúc dày, đến chức Tam Công.\n[chú sách: Mệnh tọa Dần, Thân, thêm cát tinh thì tuyệt vời].",
+  "ghiChu": "活禄 nghĩa chưa rõ, có thể hiểu là Hóa Lộc hoặc Lộc Tồn; dịch tạm là gặp Lộc."
+ },
+ {
+  "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_08",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "紫微庙丑未午旺寅申卯酉巳亥平子无陷",
+  "trich": "紫府日月居旺地必定出佳公卿器  紫午府丑无杀加，又化禄是也。",
+  "dich": "Tử Vi, Thiên Phủ, Thái Dương, Thái Âm ở đất vượng,\ntất định xuất hiện bậc công khanh có tài khí.\n[chú sách: Tử Vi ở Ngọ, Thiên Phủ ở Sửu, không thêm sát tinh, lại hóa Lộc là như vậy]."
+ },
+ {
+  "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_09",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "紫微庙丑未午旺寅申卯酉巳亥平子无陷",
+  "trich": "紫府武曲临财宅更兼权禄富奢翁  得左右禄存亦同。",
+  "dich": "Tử Vi, Thiên Phủ, Vũ Khúc lâm Tài Bạch, Điền Trạch,\nlại thêm Quyền, Lộc thì giàu như bậc phú ông xa xỉ.\n[chú sách: được Tả Phụ, Hữu Bật, Lộc Tồn cũng như vậy]."
+ },
+ {
+  "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_10",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "紫微庙丑未午旺寅申卯酉巳亥平子无陷",
+  "trich": "紫微辅弼同宫一呼百诺居上品  或作三方为次吉，在财帛宫则为财赋之官。",
+  "dich": "Tử Vi với Tả Phụ, Hữu Bật cùng cung,\nmột hô vang, trăm tiếng vâng theo, đứng hàng thượng phẩm.\n[chú sách: hoặc ở tam phương thì là cát thứ; ở Tài Bạch cung thì là quan quản lý tài chính thuế khóa]."
+ },
+ {
+  "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_11",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "紫微庙丑未午旺寅申卯酉巳亥平子无陷",
+  "trich": "紫府擎羊在巨商  得武曲居迁移者吉。",
+  "dich": "Tử Vi, Thiên Phủ cùng Kình Dương là thương nhân lớn,\n[chú sách: có Vũ Khúc ở Thiên Di thì cát]."
+ },
+ {
+  "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_12",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "紫微庙丑未午旺寅申卯酉巳亥平子无陷",
+  "trich": "紫禄同宫日月照贵不可言  紫微禄存同宫，日月三合拱照。",
+  "dich": "Tử Vi, Lộc Tồn cùng cung,\nThái Dương, Thái Âm chiếu, quý khó tả.\n[chú sách: Tử Vi và Lộc Tồn cùng cung, Thái Dương, Thái Âm tam hợp củng chiếu]."
+ },
+ {
+  "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_13",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "紫微庙丑未午旺寅申卯酉巳亥平子无陷",
+  "trich": "紫微七杀化权反作桢梓",
+  "dich": "Tử Vi, Thất Sát hóa Quyền,\nngược lại làm nên bậc cột trụ.",
+  "ghiChu": "桢梓 — gỗ quý, ví vật liệu cột trụ (bậc tài năng); có bản in là 祯祥."
+ },
+ {
+  "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_14",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "紫微庙丑未午旺寅申卯酉巳亥平子无陷",
+  "trich": "紫微破军无左右无吉曜凶恶胥吏之徒",
+  "dich": "Tử Vi, Phá Quân không có Tả Phụ, Hữu Bật,\nkhông có cát diệu,\nlà bọn lại dịch hung ác."
+ },
+ {
+  "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_15",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "紫微庙丑未午旺寅申卯酉巳亥平子无陷",
+  "trich": "紫微权禄遇羊陀虽获吉而无道  为人心术不正。",
+  "dich": "Tử Vi với Quyền, Lộc gặp Kình Dương, Đà La,\ndù được cát mà không có đạo.\n[chú sách: người đó tâm thuật không ngay]."
+ },
+ {
+  "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_16",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "紫微庙丑未午旺寅申卯酉巳亥平子无陷",
+  "trich": "紫破命临于辰戍丑未再加吉曜富贵堪期",
+  "dich": "Tử Vi, Phá Quân Mệnh lâm ở Thìn, Tuất, Sửu, Mùi,\nthêm cát diệu,\nphú quý có thể kỳ vọng.",
+  "ghiChu": "辰戍 — chữ 戍 là lỗi in của 戌 (Tuất)."
+ },
+ {
+  "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_17",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "紫微庙丑未午旺寅申卯酉巳亥平子无陷",
+  "trich": "紫破贪狼为至淫男女邪淫",
+  "dich": "Tử Vi, Phá Quân với Tham Lang là cực độ dâm đãng,\nnam nữ tà dâm."
+ },
+ {
+  "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_18",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "紫微庙丑未午旺寅申卯酉巳亥平子无陷",
+  "trich": "紫府同临巳亥一朝富贵双全",
+  "dich": "Tử Vi, Thiên Phủ cùng lâm Tỵ, Hợi,\nmột sớm phú quý song toàn."
+ },
+ {
+  "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_19",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "紫微庙丑未午旺寅申卯酉巳亥平子无陷",
+  "trich": "紫府夹命为贵格",
+  "dich": "Tử Vi, Thiên Phủ giáp Mệnh là cách quý."
+ },
+ {
+  "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_20",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "紫微庙丑未午旺寅申卯酉巳亥平子无陷",
+  "trich": "紫微昌曲富贵可期",
+  "dich": "Tử Vi với Văn Xương, Văn Khúc, phú quý có thể kỳ."
+ },
+ {
+  "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_21",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "紫微庙丑未午旺寅申卯酉巳亥平子无陷",
+  "trich": "紫微太阴杀曜逢一生曹吏逞英雄",
+  "dich": "Tử Vi, Thái Âm gặp sát diệu,\nmột đời làm lại dịch mà khoe anh hùng."
+ },
+ {
+  "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_22",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "紫微庙丑未午旺寅申卯酉巳亥平子无陷",
+  "trich": "紫微武曲破军会羊陀欺公祸乱  只宜经商。",
+  "dich": "Tử Vi, Vũ Khúc, Phá Quân,\nhội Kình Dương, Đà La,\nkhi dối công đường, gây họa loạn.\n[chú sách: chỉ nên kinh doanh buôn bán]."
+ },
+ {
+  "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_23",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "紫微庙丑未午旺寅申卯酉巳亥平子无陷",
+  "trich": "紫破辰戍君臣不义  安乐山，赵高命是也。",
+  "dich": "Tử Vi, Phá Quân ở Thìn, Tuất,\nquân thần không nghĩa.\n[chú sách: mệnh của An Lộc Sơn (sách in là An Lạc Sơn), Triệu Cao là như vậy].",
+  "ghiChu": "安乐山 nghi là 安禄山 (An Lộc Sơn) — lỗi in sách."
+ },
+ {
+  "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_24",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "紫微庙丑未午旺寅申卯酉巳亥平子无陷",
+  "trich": "女命紫微太阳星早遇贤夫信可凭  女命紫微在寅午申宫吉，贵美旺夫益子。陷地平常，惟子酉及巳亥加四杀，美玉瑕玷日后不美。",
+  "dich": "Nữ mệnh có Tử Vi, Thái Dương,\nsớm gặp chồng hiền, thật đáng tin cậy.\n[chú sách: nữ mệnh Tử Vi ở cung Dần, Ngọ, Thân thì cát, quý đẹp, vượng phu ích tử; ở đất hãm thì bình thường; riêng ở Tý, Dậu và Tỵ, Hợi thêm tứ sát thì như ngọc đẹp có vết, về sau không đẹp]."
+ },
+ {
+  "id": "ty_天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷_01",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷",
+  "trich": "天府戌宫无杀凑甲己人腰金又且富  加四杀有疵。",
+  "dich": "Thiên Phủ ở cung Tuất không có sát tinh thêm vào,\ngiáp, kỷ người đeo ấn vàng nơi lưng lại còn giàu.\n[chú sách: thêm tứ sát thì có khuyết điểm]."
+ },
+ {
+  "id": "ty_天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷_02",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷",
+  "trich": "天府居午戌天相来朝甲人一品之贵",
+  "dich": "Thiên Phủ ở Ngọ, Tuất,\nThiên Tướng đến triều phụ,\ngiáp, kỷ người quý bậc nhất phẩm."
+ },
+ {
+  "id": "ty_天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷_03",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷",
+  "trich": "府相朝垣千锺食禄  命寅申，府相在财帛宫，禄官朝者，上格别宫次之。",
+  "dich": "Thiên Phủ, Thiên Tướng triều viên,\nlương bổng nghìn chung.\n[chú sách: Mệnh ở Dần, Thân, Thiên Phủ, Thiên Tướng ở Tài Bạch cung, có Lộc, Quan triều về thì là thượng cách, cung khác thì xếp sau].",
+  "ghiChu": "Chú sách rất ngắn gọn (禄官朝者), dịch theo đại ý."
+ },
+ {
+  "id": "ty_天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷_04",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷",
+  "trich": "天府昌曲左右高第恩荣",
+  "dich": "Thiên Phủ với Văn Xương, Văn Khúc, Tả Phụ, Hữu Bật,\nthi đỗ cao hạng, được ân vinh."
+ },
+ {
+  "id": "ty_天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷_05",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷",
+  "trich": "天府天相天梁同君臣庆会",
+  "dich": "Thiên Phủ, Thiên Tướng, Thiên Lương cùng nhau,\nlà quân thần khánh hội."
+ },
+ {
+  "id": "ty_天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷_06",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷",
+  "trich": "天府禄存昌曲巨万之资",
+  "dich": "Thiên Phủ với Lộc Tồn, Văn Xương, Văn Khúc,\ntài sản lên đến vạn ức."
+ },
+ {
+  "id": "ty_天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷_07",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷",
+  "trich": "天府武曲居财宅更兼权禄富奢翁  有左右禄存亦美。",
+  "dich": "Thiên Phủ, Vũ Khúc ở Tài Bạch, Điền Trạch,\nlại thêm Quyền, Lộc thì giàu như phú ông xa xỉ.\n[chú sách: có Tả Phụ, Hữu Bật, Lộc Tồn cũng tốt đẹp]."
+ },
+ {
+  "id": "ty_天相庙子午丑寅申地辰戌巳亥未陷卯酉_01",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天相庙子午丑寅申地辰戌巳亥未陷卯酉",
+  "trich": "天相廉贞擎羊来多招刑杖难逃  终身不美招横祸，只宜僧道。",
+  "dich": "Thiên Tướng, Liêm Trinh, Kình Dương đến,\nphần nhiều chuốc hình trượng, khó tránh.\n[chú sách: trọn đời không đẹp, chuốc họa bất ngờ, chỉ nên xuất gia làm tăng đạo]."
+ },
+ {
+  "id": "ty_天相庙子午丑寅申地辰戌巳亥未陷卯酉_02",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天相庙子午丑寅申地辰戌巳亥未陷卯酉",
+  "trich": "天相之星女命缠必当子贵及夫贤  女命己生子宫，甲生午宫，庚生辰宫，俱是贵格。",
+  "dich": "Sao Thiên Tướng ngự nơi Mệnh người nữ,\ntất nên con quý và chồng hiền.\n[chú sách: nữ mệnh người tuổi Kỷ ở cung Tý, tuổi Giáp ở cung Ngọ, tuổi Canh ở cung Thìn, đều là cách quý]."
+ },
+ {
+  "id": "ty_天相庙子午丑寅申地辰戌巳亥未陷卯酉_03",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天相庙子午丑寅申地辰戌巳亥未陷卯酉",
+  "trich": "右弼天相福来临  女命天相、右弼，诸宫吉。子宫癸生人，寅宫癸己生人，申宫甲庚癸生人，俱是贵格，丑末亥宫不贵，子午卯酉皆少福。",
+  "dich": "Hữu Bật, Thiên Tướng phúc đức đến lâm.\n[chú sách: nữ mệnh có Thiên Tướng, Hữu Bật thì các cung đều cát; cung Tý người tuổi Quý, cung Dần người tuổi Quý, Kỷ, cung Thân người tuổi Giáp, Canh, Quý đều là cách quý; cung Sửu, Mùi, Hợi không quý; Tý, Ngọ, Mão, Dậu đều ít phúc].",
+  "ghiChu": "丑末 trong chú nghi là 丑未 (Sửu, Mùi) — lỗi in sách."
+ },
+ {
+  "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_01",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥",
+  "trich": "天梁月曜女淫贫  梁巳亥阴寅申主淫佚，不陷衣禄遂如陷下贱。",
+  "dich": "Thiên Lương với Thái Âm thì nữ mệnh dâm và nghèo.\n[chú sách: Thiên Lương ở Tỵ, Hợi, Thái Âm ở Dần, Thân chủ dâm đãng; không hãm thì đủ y lộc, nếu hãm thì hèn hạ]."
+ },
+ {
+  "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_02",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥",
+  "trich": "天梁居午位官资清显朝堂  丁己癸人合格。",
+  "dich": "Thiên Lương ở vị trí Ngọ,\nquan chức trong sáng hiển đạt nơi triều đình.\n[chú sách: người tuổi Đinh, Kỷ, Quý hợp cách]."
+ },
+ {
+  "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_03",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥",
+  "trich": "梁同己亥男多浪荡女多淫  加刑忌杀凑多下贱。",
+  "dich": "Thiên Lương, Thiên Đồng ở Tỵ, Hợi,\nnam phần nhiều phóng đãng,\nnữ phần nhiều dâm.\n[chú sách: thêm Thiên Hình, Hóa Kỵ, sát tinh vào thì phần nhiều hèn hạ]."
+ },
+ {
+  "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_04",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥",
+  "trich": "天梁文昌居庙旺位至台纲",
+  "dich": "Thiên Lương, Văn Xương ở miếu vượng,\nquan đến bậc đài cương (hàng ngự sử)."
+ },
+ {
+  "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_05",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥",
+  "trich": "天梁守照吉相逢平生福寿  在午位极佳。",
+  "dich": "Thiên Lương cầm ca, củng chiếu, gặp cát tinh,\ntrọn đời có phúc thọ.\n[chú sách: ở vị trí Ngọ thì cực tốt]."
+ },
+ {
+  "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_06",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥",
+  "trich": "梁同机月寅申位一生利业聪明  声多不论。",
+  "dich": "Thiên Lương, Thiên Đồng, Thiên Cơ, Thái Âm ở vị trí Dần, Thân,\nmột đời mưu sinh thuận lợi, thông minh.\n[chú sách: tiếng tăm nhiều thì không bàn].",
+  "ghiChu": "声多不论 nghĩa chưa rõ, có thể là lỗi in (chẳng hạn 杀多不论 — nhiều sát tinh thì không luận); dịch tạm theo nguyên văn."
+ },
+ {
+  "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_07",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥",
+  "trich": "天梁太阳昌禄会胪传第一名",
+  "dich": "Thiên Lương, Thái Dương, Văn Xương, Lộc Tồn hội họp,\nđược xướng danh đỗ đầu khoa bảng."
+ },
+ {
+  "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_08",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥",
+  "trich": "梁武阴铃拟作栋梁之客",
+  "dich": "Thiên Lương, Vũ Khúc, Thái Âm, Linh Tinh,\ncó thể là bậc kẻ cột trụ."
+ },
+ {
+  "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_09",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥",
+  "trich": "梁宿太阴却作飘蓬之客  梁居酉，月居已是也。",
+  "dich": "Thiên Lương với Thái Âm,\nlại là kẻ bồng bềnh phiêu bạt.\n[chú sách: Thiên Lương ở Dậu, Nguyệt (Thái Âm) ở Tỵ là như vậy].",
+  "ghiChu": "月居已 nghi là 月居巳 (Tỵ) — lỗi in sách."
+ },
+ {
+  "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_10",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥",
+  "trich": "天梁天马为人飘荡风流",
+  "dich": "Thiên Lương, Thiên Mã,\nlà người phiêu đãng phong lưu."
+ },
+ {
+  "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_11",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥",
+  "trich": "天梁加吉坐迁移臣商高贾  加刑忌平常。",
+  "dich": "Thiên Lương thêm cát tọa Thiên Di,\nlà thương nhân lớn, buôn bán khá giả.\n[chú sách: thêm Thiên Hình, Hóa Kỵ thì bình thường].",
+  "ghiChu": "臣商高贾 — chữ 臣 nghi là lỗi in của 巨 (巨商高贾: thương nhân lớn)."
+ },
+ {
+  "id": "ty_天同庙巳亥旺子申陷午_01",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天同庙巳亥旺子申陷午",
+  "trich": "天同会吉寿元长",
+  "dich": "Thiên Đồng hội cát,\ntuổi thọ dài."
+ },
+ {
+  "id": "ty_天同庙巳亥旺子申陷午_02",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天同庙巳亥旺子申陷午",
+  "trich": "天同贪羊陀居午位丙戌镇御边疆  为马头带箭富且贵。",
+  "dich": "Thiên Đồng, Tham Lang, Kình Dương, Đà La,\nở vị trí Ngọ, người tuổi Bính, Mậu trấn giữ biên cương.\n[chú sách: là cách Mã Đầu Đái Tiễn (đầu ngựa cầm tên), giàu mà quý].",
+  "ghiChu": "丙戌 nghi là 丙戊 (Bính, Mậu) — lỗi in sách."
+ },
+ {
+  "id": "ty_天同庙巳亥旺子申陷午_03",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天同庙巳亥旺子申陷午",
+  "trich": "同月陷宫加杀重技艺羸黄",
+  "dich": "Thiên Đồng, Thái Âm cung hãm, thêm sát nặng,\nchỉ nhờ nghề tay mà thân gầy gò, vàng vọt."
+ },
+ {
+  "id": "ty_天同庙巳亥旺子申陷午_04",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天同庙巳亥旺子申陷午",
+  "trich": "天同戌宫为反背丁人命遇反为佳",
+  "dich": "Thiên Đồng ở cung Tuất là phản bối,\nngười tuổi Đinh gặp lại là tốt đẹp."
+ },
+ {
+  "id": "ty_天同庙巳亥旺子申陷午_05",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天同庙巳亥旺子申陷午",
+  "trich": "女命天同必是贤  子生人命坐寅，辛人命卯，丁人命戌入格。丙辛人命中吉，己亥逢此化吉虽美必淫。",
+  "dich": "Nữ mệnh có Thiên Đồng tất là hiền.\n[chú sách: người tuổi Tý Mệnh tọa Dần, tuổi Tân Mệnh ở Mão, tuổi Đinh Mệnh ở Tuất thì nhập cách; người tuổi Bính, Tân thì Mệnh trung cát; người tuổi Kỷ (năm Hợi) gặp đây hóa cát thì tuy đẹp ắt dâm].",
+  "ghiChu": "己亥逢此 chưa rõ: có thể là người tuổi Kỷ sinh giờ Hợi hoặc năm Kỷ Hợi; dịch theo nguyên văn."
+ },
+ {
+  "id": "ty_天机庙子午旺辰酉陷丑未_01",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天机庙子午旺辰酉陷丑未",
+  "trich": "机梁会合善谈兵，居戌亦为美论  孟子迁移戌宫，有机梁。",
+  "dich": "Thiên Cơ, Thiên Lương hội họp, giỏi bàn việc binh,\nở Tuất cũng luận là đẹp.\n[chú sách: Mạnh Tử Thiên Di ở cung Tuất, có Thiên Cơ, Thiên Lương]."
+ },
+ {
+  "id": "ty_天机庙子午旺辰酉陷丑未_02",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天机庙子午旺辰酉陷丑未",
+  "trich": "机梁守命，加吉曜，富贵慈祥  加刑忌，僧道。",
+  "dich": "Thiên Cơ, Thiên Lương cầm ca Mệnh,\nthêm cát diệu,\nphú quý, từ hòa.\n[chú sách: thêm Thiên Hình, Hóa Kỵ thì xuất gia làm tăng đạo]."
+ },
+ {
+  "id": "ty_天机庙子午旺辰酉陷丑未_03",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天机庙子午旺辰酉陷丑未",
+  "trich": "机梁同照命身，又逢劫空，偏宜僧道  机同单守命身，又逢空亡。",
+  "dich": "Thiên Cơ, Thiên Lương cùng chiếu Mệnh và Thân cung,\nlại gặp Địa Kiếp, Địa Không,\nđặc biệt hợp với tăng đạo.\n[chú sách: Thiên Cơ, Thiên Đồng đơn độc cầm ca Mệnh, Thân, lại gặp Không Vong]."
+ },
+ {
+  "id": "ty_天机庙子午旺辰酉陷丑未_04",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天机庙子午旺辰酉陷丑未",
+  "trich": "机梁七杀破军冲，羽客僧流命所逢  若兼帝座，加太阳，吉。",
+  "dich": "Thiên Cơ, Thiên Lương với Thất Sát, Phá Quân xung,\nđạo sĩ, nhà sư là mệnh gặp phải.\n[chú sách: nếu thêm Đế Tọa (Tử Vi), thêm Thái Dương thì cát]."
+ },
+ {
+  "id": "ty_天机庙子午旺辰酉陷丑未_05",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天机庙子午旺辰酉陷丑未",
+  "trich": "机月同梁作吏人  命在寅申方论，加吉不论，无吉无杀亦是平常人，凶杀空劫化忌为下格。",
+  "dich": "Thiên Cơ, Thái Âm, Thiên Đồng, Thiên Lương làm người lại dịch.\n[chú sách: Mệnh ở Dần, Thân mới luận; thêm cát thì khỏi bàn; không cát không sát cũng là người bình thường; hung sát, Không Kiếp, Hóa Kỵ thì là hạ cách].",
+  "ghiChu": "加吉不论 câu chú rất ngắn, hiểu là thêm cát tinh thì khỏi bàn (đều tốt)."
+ },
+ {
+  "id": "ty_天机庙子午旺辰酉陷丑未_06",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天机庙子午旺辰酉陷丑未",
+  "trich": "机梁贪月同机会，暮夜经商无眠睡  遇凶星奔波。",
+  "dich": "Thiên Cơ, Thiên Lương, Tham Lang, Thái Âm cùng hội,\nđêm khuya buôn bán, không ngủ được.\n[chú sách: gặp hung tinh thì bôn ba]."
+ },
+ {
+  "id": "ty_天机庙子午旺辰酉陷丑未_07",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天机庙子午旺辰酉陷丑未",
+  "trich": "天机加恶杀同宫，狗偷鼠窃",
+  "dich": "Thiên Cơ thêm ác sát cùng cung,\ntrộm cắp như chó như chuột."
+ },
+ {
+  "id": "ty_天机庙子午旺辰酉陷丑未_08",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天机庙子午旺辰酉陷丑未",
+  "trich": "天机巳宫酉逢，好饮离宗奸狡重",
+  "dich": "Thiên Cơ ở cung Tỵ gặp Dậu,\nhiện rượu, xa rời tông tộc, gian xảo nhiều."
+ },
+ {
+  "id": "ty_天机庙子午旺辰酉陷丑未_09",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "天机庙子午旺辰酉陷丑未",
+  "trich": "巨陷天机为破格  女命在寅申卯酉，虽富贵，仍不免淫欲下贱，寅申守照，福不全美。",
+  "dich": "Cự Môn hãm với Thiên Cơ là phá cách.\n[chú sách: nữ mệnh ở Dần, Thân, Mão, Dậu, tuy phú quý vẫn không tránh dâm dục, hèn hạ; Dần, Thân cầm ca, củng chiếu thì phúc không trọn đẹp]."
+ },
+ {
+  "id": "ty_太阳庙卯旺寅辰巳午陷子_01",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "太阳庙卯旺寅辰巳午陷子",
+  "trich": "日照雷门子辰卯地昼生富贵声扬",
+  "dich": "Thái Dương chiếu Lôi Môn,\nở đất Tý, Thìn, Mão, sinh ban ngày,\nphú quý, tiếng tăm vang."
+ },
+ {
+  "id": "ty_太阳庙卯旺寅辰巳午陷子_02",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "太阳庙卯旺寅辰巳午陷子",
+  "trich": "太阳文昌在官禄皇殿朝班  文昌同亦然。",
+  "dich": "Thái Dương, Văn Xương ở Quan Lộc,\nxếp hàng chầu trước điện vua.\n[chú sách: có Văn Xương đồng cung cũng như vậy].",
+  "ghiChu": "Chú 文昌同亦然 có khi nghi là 文曲同亦然 (Văn Khúc cùng cung cũng vậy); dịch theo nguyên văn."
+ },
+ {
+  "id": "ty_太阳庙卯旺寅辰巳午陷子_03",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "太阳庙卯旺寅辰巳午陷子",
+  "trich": "日落未申在命位为人先勤后懒",
+  "dich": "Thái Dương lặn ở Mùi, Thân, ở vị trí Mệnh,\nlà người trước chăm chỉ, sau lười biếng."
+ },
+ {
+  "id": "ty_太阳庙卯旺寅辰巳午陷子_04",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "太阳庙卯旺寅辰巳午陷子",
+  "trich": "太阳居午庚辛丁己人富贵双全",
+  "dich": "Thái Dương ở Ngọ,\ngiáp người tuổi Canh, Tân, Đinh, Kỷ,\nphú quý song toàn."
+ },
+ {
+  "id": "ty_太阳庙卯旺寅辰巳午陷子_05",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "太阳庙卯旺寅辰巳午陷子",
+  "trich": "太阳化忌是非日有目还伤",
+  "dich": "Thái Dương hóa Kỵ,\ngày nào cũng thị phi, mắt còn bị tổn thương."
+ },
+ {
+  "id": "ty_太阳庙卯旺寅辰巳午陷子_06",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "太阳庙卯旺寅辰巳午陷子",
+  "trich": "女命端正太阳星早配贤夫信可凭  太阳守命，陷平常。居卯辰巳午无杀，旺夫益子。",
+  "dich": "Nữ mệnh Thái Dương sao đoan chính,\nsớm kết duyên chồng hiền, thật đáng tin.\n[chú sách: Thái Dương cầm ca Mệnh, hãm thì bình thường; ở Mão, Thìn, Tỵ, Ngọ không sát tinh thì vượng phu ích tử]."
+ },
+ {
+  "id": "ty_太阴庙亥子丑旺寅酉戌陷卯辰巳_01",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "太阴庙亥子丑旺寅酉戌陷卯辰巳",
+  "trich": "太阴居子丙丁富贵忠良  夜生人合局。",
+  "dich": "Thái Âm ở Tý,\ngiáp người tuổi Bính, Đinh, phú quý trung lương.\n[chú sách: người sinh ban đêm thì hợp cục]."
+ },
+ {
+  "id": "ty_太阴庙亥子丑旺寅酉戌陷卯辰巳_02",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "太阴庙亥子丑旺寅酉戌陷卯辰巳",
+  "trich": "太阴武曲禄存同左右相逢富贵翁",
+  "dich": "Thái Âm, Vũ Khúc, Lộc Tồn cùng nhau,\nTả Phụ, Hữu Bật gặp thì giàu như phú ông."
+ },
+ {
+  "id": "ty_太阴庙亥子丑旺寅酉戌陷卯辰巳_03",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "太阴庙亥子丑旺寅酉戌陷卯辰巳",
+  "trich": "太阴同文曲于妻宫蟾宫折桂  文昌同亦然，在身命巧艺之人。",
+  "dich": "Thái Âm cùng Văn Khúc,\nở Phu Thê cung,\ngãy cành quế nơi cung trăng (đỗ đạt).\n[chú sách: có Văn Xương cùng cũng như vậy; ở Mệnh và Thân cung thì là người khéo nghề]."
+ },
+ {
+  "id": "ty_太阴庙亥子丑旺寅酉戌陷卯辰巳_04",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "太阴庙亥子丑旺寅酉戌陷卯辰巳",
+  "trich": "太阴羊陀必主人离财散",
+  "dich": "Thái Âm với Kình Dương, Đà La,\ntất chủ người ly tán, của cải tan."
+ },
+ {
+  "id": "ty_太阴庙亥子丑旺寅酉戌陷卯辰巳_05",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "太阴庙亥子丑旺寅酉戌陷卯辰巳",
+  "trich": "月朗天门于亥地登云职掌大权  子生人夜时生合局。不贵则大富。",
+  "dich": "Thái Âm sáng rực nơi Thiên Môn,\ntại đất Hợi,\ntrèo mây, nắm giữ quyền lớn.\n[chú sách: người tuổi Tý sinh giờ đêm thì hợp cục; không quý thì đại phú]."
+ },
+ {
+  "id": "ty_太阴庙亥子丑旺寅酉戌陷卯辰巳_06",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "太阴庙亥子丑旺寅酉戌陷卯辰巳",
+  "trich": "月曜天梁女淫贫  太阴寅申巳，多主淫贫，或偏房侍婢。若贪狼、文昌、文曲，同于夫宫必招配贤明之夫。",
+  "dich": "Thái Âm với Thiên Lương thì nữ mệnh dâm nghèo.\n[chú sách: Thái Âm ở Dần, Thân, Tỵ phần nhiều chủ dâm nghèo, hoặc làm vợ lẽ, tì nữ; nếu Tham Lang, Văn Xương, Văn Khúc cùng ở Phu Thê cung thì tất gả được chồng hiền minh]."
+ },
+ {
+  "id": "ty_太阳太阴拱照_01",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "太阳太阴拱照",
+  "trich": "日巳月酉丑宫命步蟾宫",
+  "dich": "Thái Dương ở Tỵ, Thái Âm ở Dậu,\nMệnh ở cung Sửu,\nbước vào cung trăng (đỗ đạt khoa bảng)."
+ },
+ {
+  "id": "ty_太阳太阴拱照_02",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "太阳太阴拱照",
+  "trich": "日卯月亥安命未宫多折桂",
+  "dich": "Thái Dương ở Mão, Thái Âm ở Hợi,\nMệnh ở cung Mùi,\nnhiều lần gãy cành quế (đỗ đạt)."
+ },
+ {
+  "id": "ty_太阳太阴拱照_03",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "太阳太阴拱照",
+  "trich": "日月同未命安丑侯伯之材",
+  "dich": "Thái Dương, Thái Âm cùng Mùi,\nMệnh ở Sửu,\nlà tài năng bậc hầu, bá."
+ },
+ {
+  "id": "ty_太阳太阴拱照_04",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "太阳太阴拱照",
+  "trich": "日月命身居丑末三方无吉反为凶  子午辰戌，身命更佳。",
+  "dich": "Thái Dương, Thái Âm, Mệnh và Thân cung ở Sửu, Mùi,\ntam phương không cát thì phản thành hung.\n[chú sách: ở Tý, Ngọ, Thìn, Tuất thì Mệnh và Thân cung càng tốt].",
+  "ghiChu": "丑末 nghi là 丑未 (Sửu, Mùi) — lỗi in sách."
+ },
+ {
+  "id": "ty_太阳太阴拱照_05",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "太阳太阴拱照",
+  "trich": "日月守命不如照合并明  守命吉多主吉，凶多主凶。若吉少，亦不为美之论。",
+  "dich": "Thái Dương, Thái Âm cầm ca Mệnh,\nkhông bằng chiếu hợp,\ncùng sáng rực.\n[chú sách: cầm Mệnh mà cát nhiều thì chủ cát, hung nhiều thì chủ hung; nếu cát ít cũng chưa phải là luận hay]."
+ },
+ {
+  "id": "ty_太阳太阴拱照_06",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "太阳太阴拱照",
+  "trich": "日辰月戌并争耀权禄非浅",
+  "dich": "Thái Dương ở Thìn, Thái Âm ở Tuất,\ncùng nhau tranh sáng, Quyền, Lộc không nhỏ."
+ },
+ {
+  "id": "ty_太阳太阴拱照_07",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "太阳太阴拱照",
+  "trich": "日月夹命夹财加吉曜不权则富  加羊陀冲守，宜僧。",
+  "dich": "Thái Dương, Thái Âm giáp Mệnh, giáp Tài,\nthêm cát diệu,\nkhông Quyền thì Phú.\n[chú sách: thêm Kình Dương, Đà La xung, cầm ca thì nên xuất gia]."
+ },
+ {
+  "id": "ty_太阳太阴拱照_08",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "太阳太阴拱照",
+  "trich": "日月最嫌反背  如日月同宫，看人之生时。日喜太阳，夜宜太阴。若反背日戌月辰，子月午。若出外离宗成家也吉。勿概以反背论。",
+  "dich": "Thái Dương, Thái Âm nhắt ghét phản bối.\n[chú sách: nếu Thái Dương, Thái Âm cùng cung thì xem giờ sinh của người; ban ngày hợp Thái Dương, ban đêm hợp Thái Âm. Nếu phản bối: Thái Dương ở Tuất, Thái Âm ở Thìn, Thái Dương ở Tý, Thái Âm ở Ngọ; nếu ra ngoài, rời tông tộc tự lập thành gia thì cũng cát; chớ khái quát mà luận là phản bối].",
+  "ghiChu": "子月午 nghi là 日子月午 (Thái Dương ở Tý, Thái Âm ở Ngọ) — thiếu chữ, lỗi in sách."
+ },
+ {
+  "id": "ty_太阳太阴拱照_09",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "太阳太阴拱照",
+  "trich": "阴阳左右合为佳",
+  "dich": "Thái Âm, Thái Dương cùng Tả Phụ, Hữu Bật hội hợp là tốt đẹp."
+ },
+ {
+  "id": "ty_太阳太阴拱照_10",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "太阳太阴拱照",
+  "trich": "日月陷宫逢恶杀劳碌奔波",
+  "dich": "Thái Dương, Thái Âm cung hãm gặp ác sát,\nlo toan, bôn ba."
+ },
+ {
+  "id": "ty_太阳太阴拱照_11",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "太阳太阴拱照",
+  "trich": "日月羊陀多克亲",
+  "dich": "Thái Dương, Thái Âm với Kình Dương, Đà La,\nphần nhiều khắc người thân."
+ },
+ {
+  "id": "ty_太阳太阴拱照_12",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "太阳太阴拱照",
+  "trich": "日月更须贪杀会男多奸盗女多淫",
+  "dich": "Thái Dương, Thái Âm nếu lại gặp Tham Lang, sát tinh hội,\nnam nhiều gian trộm,\nnữ nhiều dâm."
+ },
+ {
+  "id": "ty_太阳太阴拱照_13",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "太阳太阴拱照",
+  "trich": "日月疾厄命宫空腰陀目瞽  如日月在疾厄宫，逢空亡必主腰陀，目瞽，命宫亦然。",
+  "dich": "Thái Dương, Thái Âm ở Tật Ách, Mệnh cung gặp Không,\nlưng còng, mắt mù.\n[chú sách: nếu Thái Dương, Thái Âm ở Tật Ách cung, gặp Không Vong tất chủ lưng còng, mắt mù; Mệnh cung cũng vậy].",
+  "ghiChu": "腰陀 nghi là 腰驼 (lưng gù) — lỗi in sách."
+ },
+ {
+  "id": "ty_文昌庙巳酉丑地申子辰陷寅午戌_01",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "文昌庙巳酉丑地申子辰陷寅午戌",
+  "trich": "文昌武曲为人多学多能  四墓，卯酉巳亥身命。论三方科权禄。",
+  "dich": "Văn Xương, Vũ Khúc,\nlà người nhiều học, nhiều tài.\n[chú sách: ở tứ mộ, và ở Mão, Dậu, Tỵ, Hợi tại Mệnh và Thân cung; luận theo tam phương có Khoa, Quyền, Lộc]."
+ },
+ {
+  "id": "ty_文昌庙巳酉丑地申子辰陷寅午戌_02",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "文昌庙巳酉丑地申子辰陷寅午戌",
+  "trich": "文科拱照贾谊年少登科  论三方。",
+  "dich": "Văn Xương cùng Hóa Khoa củng chiếu,\nGiả Nghị trẻ tuổi đỗ đạt.\n[chú sách: luận theo tam phương].",
+  "ghiChu": "文科 hiểu là Văn Xương hội Hóa Khoa."
+ },
+ {
+  "id": "ty_文昌庙巳酉丑地申子辰陷寅午戌_03",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "文昌庙巳酉丑地申子辰陷寅午戌",
+  "trich": "左辅文昌位至三台",
+  "dich": "Tả Phụ với Văn Xương,\nquan đến chức tam đài."
+ },
+ {
+  "id": "ty_文昌庙巳酉丑地申子辰陷寅午戌_04",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "文昌庙巳酉丑地申子辰陷寅午戌",
+  "trich": "文昌武曲于身命文正兼备  孙膑之命是也。",
+  "dich": "Văn Xương, Vũ Khúc ở Mệnh và Thân cung,\nvăn và chính đều đủ (văn vũ song toàn).\n[chú sách: mệnh của Tôn Tẫn là như vậy].",
+  "ghiChu": "文正兼备 nghi là 文武兼备 (văn vũ đầy đủ) — lỗi in sách."
+ },
+ {
+  "id": "ty_文曲庙巳酉丑地申子辰陷寅午戌_01",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "文曲庙巳酉丑地申子辰陷寅午戌",
+  "trich": "二曲庙垣逢左右将相之财  文曲宜子午酉，武曲宜四墓。",
+  "dich": "Hai sao Khúc ở miếu gặp Tả Phụ, Hữu Bật,\ncó tài năng bậc tướng tể.\n[chú sách: Văn Khúc hợp Tý, Ngọ, Dậu; Vũ Khúc hợp tứ mộ].",
+  "ghiChu": "将相之财 nghi là 将相之才 (tài năng bậc tướng tể) — lỗi in sách."
+ },
+ {
+  "id": "ty_文曲庙巳酉丑地申子辰陷寅午戌_02",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "文曲庙巳酉丑地申子辰陷寅午戌",
+  "trich": "二曲旺宫威名赫奕  文曲子宫第一，卯西宫次之。武曲辰宫第一，丑末宫次之。",
+  "dich": "Hai sao Khúc ở cung vượng,\nuy danh lừng lẫy.\n[chú sách: Văn Khúc cung Tý đứng nhất, cung Mão, Dậu đứng nhì; Vũ Khúc cung Thìn đứng nhất, cung Sửu, Mùi đứng nhì].",
+  "ghiChu": "卯西 là 卯酉, 丑末 là 丑未 — lỗi in sách."
+ },
+ {
+  "id": "ty_文曲庙巳酉丑地申子辰陷寅午戌_03",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "文曲庙巳酉丑地申子辰陷寅午戌",
+  "trich": "二曲贪狼午丑限防溺水之忧",
+  "dich": "Hai sao Khúc cùng Tham Lang, Ngọ, Sửu,\ntrong hạn đề phòng nỗi lo đuối nước."
+ },
+ {
+  "id": "ty_文昌文曲_01",
+  "nhom": "G.toHop",
+  "tenMuc": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+  "tenKhoi": "文昌文曲",
+  "trich": "昌曲夹命最为奇  假若命在丑宫，文昌在寅，文曲在子是也。不贵即富，吉多方论此为贵",
+  "dich": "Văn Xương, Văn Khúc giáp Mệnh là kỳ diệu nhắt.\n[chú sách: giả sử Mệnh ở cung Sửu, Văn Xương ở Dần, Văn Khúc ở Tý là như vậy; không quý thì giàu, cát nhiều mới luận đây là quý]."
+ }
+]

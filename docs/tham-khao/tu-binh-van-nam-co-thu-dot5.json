@@ -1,0 +1,775 @@
+{
+  "nguonDanhSach": "Nghiên cứu nguồn đợt 5 (28/12/2026) — LUẬN ĐẠI VẬN + LƯU NIÊN: nguyên văn cổ thư dùng cho data/rules/van-nam-luan.json. Mọi `trich` do packages/engine/scripts/bo-sung-van-nam-luan.py --khung CẮT BẰNG CHƯƠNG TRÌNH từ bản thảo (mỏneo đầu/cuối + số dòng, kiểm chuỗi con duy nhất sau khi bỏ khoảng trắng); `dich` là bản dịch tiếng Việt THAM KHẢO: flash (GLM-5.3-Flash) nháp, phiên chính GLM-5.4 đọc đối chiếu từng câu với nguyên văn (28/12/2026) — chỗ sửa ghi ở `dichGhiChu`.",
+  "mucTieu": "Chương luận vận/năm của 《三命通會》 (卷二 論大運·論太歲·總論歲運; 四庫本 卷十一 消息賦 + chú), 《五行精紀》 (論大運·論歲運·論太歲·論晦數), 《淵海子平》 (論太歲吉凶·論征太歲·論大運), 《神峰通考》 (論大運·論太歲·伏吟返吟·繼善篇).",
+  "doanCoThu": [
+    {
+      "id": "a01",
+      "tenNguon": "《三命通會》卷二 · 論大運",
+      "raw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt",
+      "dong": 543,
+      "sha256": "e58c3f48d5f983548a35783c8f4961768a5c71edfa6d88f8fb37bc07acd53e0d",
+      "nguon": "《三命通會》卷二: https://zh.wikisource.org/wiki/三命通會/卷二, revid 2292392 (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt; dòng 543; sha256 e58c3f48d5f9; truy cập 27/12/2026). Trích: 「凡行运，在干兼用地支之神，在支则弃天干之物。盖大运重地支，故有行东方、南方、西方、北方之辨损。」",
+      "trich": "凡行运，在干兼用地支之神，在支则弃天干之物。盖大运重地支，故有行东方、南方、西方、北方之辨损。",
+      "dich": "Phàm hành vận: vận ở thiên can thì kiêm dùng cả thần của địa chi; vận ở địa chi thì bỏ hẳn vật (thần) của thiên can. Bởi đại vận coi trọng địa chi, nên mới có sự phân biệt tổn suy giữa việc hành vận phương Đông, phương Nam, phương Tây, phương Bắc."
+    },
+    {
+      "id": "a02",
+      "tenNguon": "《三命通會》卷二 · 論大運",
+      "raw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt",
+      "dong": 544,
+      "sha256": "e58c3f48d5f983548a35783c8f4961768a5c71edfa6d88f8fb37bc07acd53e0d",
+      "nguon": "《三命通會》卷二: https://zh.wikisource.org/wiki/三命通會/卷二, revid 2292392 (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt; dòng 544; sha256 e58c3f48d5f9; truy cập 27/12/2026). Trích: 「用神者欲运制之益，用神者欲运生之身。弱欲运引进旺乡；官欲运生，不欲运伤；煞欲运制，不欲运助。财欲运扶，不欲运劫；印欲运旺，不欲运衰；食欲运生，不欲运枭绝。」",
+      "trich": "用神者欲运制之益，用神者欲运生之身。弱欲运引进旺乡；官欲运生，不欲运伤；煞欲运制，不欲运助。财欲运扶，不欲运劫；印欲运旺，不欲运衰；食欲运生，不欲运枭绝。",
+      "dich": "Người có dụng thần thì muốn vận chế ngự nó mà được lợi [chú: nguyên văn chép “用神者” hai lần, câu đầu theo lệ thường đáng lẽ là “忌神者” (kỵ thần)]; người có dụng thần thì muốn vận sinh nó cho thân. Thân yếu thì muốn vận dẫn đưa vào đất vượng; Quan muốn vận sinh nó, không muốn vận làm tổn nó; Sát muốn vận chế ngự nó, không muốn vận trợ giúp nó; Tài muốn vận phù trợ, không muốn vận cướp đoạt; Ấn muốn vận làm nó vượng, không muốn vận làm nó suy; Thực (thần) muốn vận sinh nó, không muốn vận mang Kiêu (Thiên Ấn) mà tuyệt."
+    },
+    {
+      "id": "a03",
+      "tenNguon": "《三命通會》卷二 · 論大運",
+      "raw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt",
+      "dong": 550,
+      "sha256": "e58c3f48d5f983548a35783c8f4961768a5c71edfa6d88f8fb37bc07acd53e0d",
+      "nguon": "《三命通會》卷二: https://zh.wikisource.org/wiki/三命通會/卷二, revid 2292392 (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt; dòng 550; sha256 e58c3f48d5f9; truy cập 27/12/2026). Trích: 「原有官，行官运发官；原有财，行财运发财；原有灾，行灾运发灾。」",
+      "trich": "原有官，行官运发官；原有财，行财运发财；原有灾，行灾运发灾。",
+      "dich": "Mệnh gốc vốn có Quan thì đi vận Quan phát Quan; vốn có Tài thì đi vận Tài phát Tài; vốn có tai thì đi vận tai phát tai."
+    },
+    {
+      "id": "a04",
+      "tenNguon": "《三命通會》卷二 · 論大運",
+      "raw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt",
+      "dong": 553,
+      "sha256": "e58c3f48d5f983548a35783c8f4961768a5c71edfa6d88f8fb37bc07acd53e0d",
+      "nguon": "《三命通會》卷二: https://zh.wikisource.org/wiki/三命通會/卷二, revid 2292392 (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt; dòng 553; sha256 e58c3f48d5f9; truy cập 27/12/2026). Trích: 「凡行运，长生主有创建作新之事；到临官、帝旺，主兴盛快乐，发福进财，生子骨肉之庆；到衰病之乡，多退败、破财、疾病等事；到死绝乡，主骨肉死丧，自身衰祸钝闷，百事蹇塞；到败运，主落魄懒惰，酒色昏迷；到胎库成形、冠带之乡，百事得中，安康平易。」",
+      "trich": "凡行运，长生主有创建作新之事；到临官、帝旺，主兴盛快乐，发福进财，生子骨肉之庆；到衰病之乡，多退败、破财、疾病等事；到死绝乡，主骨肉死丧，自身衰祸钝闷，百事蹇塞；到败运，主落魄懒惰，酒色昏迷；到胎库成形、冠带之乡，百事得中，安康平易。",
+      "dich": "Phàm hành vận: đến Trường Sinh chủ có việc kiến tạo, làm điều mới; đến Lâm Quan, Đế Vượng chủ hưng thịnh vui mừng, phát phúc tiến tài, có điềm vui sinh con, sum họp ruột thịt; đến đất suy bệnh thì nhiều việc thoái bại, phá tài, bệnh tật; đến đất tử tuyệt chủ ruột thịt chết chóc, bản thân suy yếu, gặp họa, đần độn u uất, trăm sự trắc trở tắc nghẽn; đến vận bại chủ khốn đốn tuột dốc, lười biếng, say đắm rượu sắc, u mê; đến chỗ Thai, kho (Mộ), thành hình (Dưỡng), Quan Đới thì trăm sự vừa phải, an khang bình dị."
+    },
+    {
+      "id": "a05",
+      "tenNguon": "《三命通會》卷二 · 論大運",
+      "raw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt",
+      "dong": 557,
+      "sha256": "e58c3f48d5f983548a35783c8f4961768a5c71edfa6d88f8fb37bc07acd53e0d",
+      "nguon": "《三命通會》卷二: https://zh.wikisource.org/wiki/三命通會/卷二, revid 2292392 (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt; dòng 557; sha256 e58c3f48d5f9; truy cập 27/12/2026). Trích: 「凡行运至夹贵、华盖、贵人，六合上，及乘生旺气者，皆主善庆，仍须察当生根基，十分则应五分，生时则应十分，福与灾同」",
+      "trich": "凡行运至夹贵、华盖、贵人，六合上，及乘生旺气者，皆主善庆，仍须察当生根基，十分则应五分，生时则应十分，福与灾同",
+      "dich": "Phàm hành vận đến giáp quý (kẹp quý), Hoa Cái, quý nhân, ở trên lục hợp, và mượn khí sinh vượng, đều chủ điều tốt lành; vẫn phải xét căn cơ lúc sinh: có đủ mười phần thì ứng năm phần, tốt ở giờ sinh thì ứng mười phần; phúc và tai cũng như nhau (đều theo lệ ấy)."
+    },
+    {
+      "id": "a06",
+      "tenNguon": "《三命通會》卷二 · 論太歲",
+      "raw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt",
+      "dong": 586,
+      "sha256": "e58c3f48d5f983548a35783c8f4961768a5c71edfa6d88f8fb37bc07acd53e0d",
+      "nguon": "《三命通會》卷二: https://zh.wikisource.org/wiki/三命通會/卷二, revid 2292392 (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt; dòng 586; sha256 e58c3f48d5f9; truy cập 27/12/2026). Trích: 「盖太岁如君也，大运如臣也。如君臣和悦，其年则吉；若值刑战，其年则凶。经运：岁伤日干，有祸必轻；日犯岁君，灾殃必重。」",
+      "trich": "盖太岁如君也，大运如臣也。如君臣和悦，其年则吉；若值刑战，其年则凶。经运：岁伤日干，有祸必轻；日犯岁君，灾殃必重。",
+      "dich": "Bởi Thái Tuế như vua, đại vận như tôi. Nếu vua tôi hòa vui thì năm ấy cát; nếu gặp hình chiến thì năm ấy hung. Kinh nói [chú: nguyên văn chép “经运”, tức “经云” (kinh nói)]: năm làm tổn nhật can thì có họa tất nhẹ; nhật phạm tuế quân thì tai họa tất nặng."
+    },
+    {
+      "id": "a07",
+      "tenNguon": "《三命通會》卷二 · 論太歲",
+      "raw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt",
+      "dong": 588,
+      "sha256": "e58c3f48d5f983548a35783c8f4961768a5c71edfa6d88f8fb37bc07acd53e0d",
+      "nguon": "《三命通會》卷二: https://zh.wikisource.org/wiki/三命通會/卷二, revid 2292392 (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt; dòng 588; sha256 e58c3f48d5f9; truy cập 27/12/2026). Trích: 「此又分言：岁君伤日者，如庚年克甲日为偏官，譬君治臣，父治子，虽有灾晦，不为大害，何则？上治其下，顺也，其情尚未尽绝；日犯岁君，如甲日克戊年为偏财，譬臣其君，子其父，深为不利，何则？下凌上，逆也，其凶决不能免。若五行有救，四柱有情，如甲日克戊年，四柱原有庚申金，或大运中，亦有将甲木制伏纯粹。不能克戊土为有救；如大运并四柱有一癸字与戊相合为有情。经云：壬以癸妹配戊，凶为吉兆。」",
+      "trich": "此又分言：岁君伤日者，如庚年克甲日为偏官，譬君治臣，父治子，虽有灾晦，不为大害，何则？上治其下，顺也，其情尚未尽绝；日犯岁君，如甲日克戊年为偏财，譬臣其君，子其父，深为不利，何则？下凌上，逆也，其凶决不能免。若五行有救，四柱有情，如甲日克戊年，四柱原有庚申金，或大运中，亦有将甲木制伏纯粹。不能克戊土为有救；如大运并四柱有一癸字与戊相合为有情。经云：壬以癸妹配戊，凶为吉兆。",
+      "dich": "Đây lại nói riêng như sau: tuế quân làm tổn nhật (can), ví như năm Canh khắc ngày Giáp làm Thất Quan (偏官, tức Thất Sát), ví như vua trị tôi, cha trị con, tuy có tai họa, u tối nhưng không phải hại lớn, vì sao? Kẻ trên trị kẻ dưới là thuận, tình ấy chưa bị tuyệt tận; nhật phạm tuế quân, ví như ngày Giáp khắc năm Mậu làm Thiên Tài, ví như coi vua như tôi, coi cha như con, rất là bất lợi, vì sao? Kẻ dưới ép kẻ trên là nghịch, cái hung ấy quyết không tránh khỏi. Nếu Ngũ hành có cứu, tứ trụ có tình: như ngày Giáp khắc năm Mậu, tứ trụ vốn có kim Canh Thân (庚申金), hoặc trong đại vận cũng có thể chế phục mộc Giáp một cách thuần túy, không khắc được thổ Mậu, là có cứu; như đại vận cùng tứ trụ có một chữ Quý (癸) hợp với Mậu, là có tình. Kinh nói: Nhâm đem em gái là Quý gả cho Mậu, hung trở thành điềm lành.",
+      "dichGhiChu": "Phiên chính (GLM-5.4) đã đối chiếu với nguyên văn và sửa so với bản nháp của flash: làm Thiên Sát"
+    },
+    {
+      "id": "a08",
+      "tenNguon": "《三命通會》卷二 · 論太歲",
+      "raw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt",
+      "dong": 597,
+      "sha256": "e58c3f48d5f983548a35783c8f4961768a5c71edfa6d88f8fb37bc07acd53e0d",
+      "nguon": "《三命通會》卷二: https://zh.wikisource.org/wiki/三命通會/卷二, revid 2292392 (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt; dòng 597; sha256 e58c3f48d5f9; truy cập 27/12/2026). Trích: 「又有真太岁、征太岁之说。经云：生时相逢真太岁。假如甲子生人又见甲子年，谓之真太岁，又名转趾煞，要大运日主与太岁相和相顺，其年则吉；若值刑冲破害，与太岁互相战克则凶。如癸已日逢丁亥流年；日干支冲克太岁曰征，运干支伤冲太岁亦曰征，太岁干支冲日干支亦曰征，其年则凶，灾祸未免。」",
+      "trich": "又有真太岁、征太岁之说。经云：生时相逢真太岁。假如甲子生人又见甲子年，谓之真太岁，又名转趾煞，要大运日主与太岁相和相顺，其年则吉；若值刑冲破害，与太岁互相战克则凶。如癸已日逢丁亥流年；日干支冲克太岁曰征，运干支伤冲太岁亦曰征，太岁干支冲日干支亦曰征，其年则凶，灾祸未免。",
+      "dich": "Lại có thuyết chân Thái Tuế, chanh Thái Tuế. Kinh nói: lúc sinh gặp đúng nhau là chân Thái Tuế. Ví như người sinh năm Giáp Tử lại gặp năm Giáp Tử, gọi là chân Thái Tuế, lại gọi là Chuyển Chỉ sát; cần đại vận và nhật chủ hòa thuận với Thái Tuế, thuận theo nhau thì năm ấy cát; nếu gặp hình, xung, phá, hại, tương chiến khắc với Thái Tuế thì hung. Ví như ngày Quý Tị [chú: nguyên văn chép “癸已”, tức 癸巳] gặp lưu niên Đinh Hợi; nhật can chi xung khắc Thái Tuế gọi là chanh, vận can chi làm tổn xung Thái Tuế cũng gọi là chanh, Thái Tuế can chi xung nhật can chi cũng gọi là chanh, năm ấy thì hung, tai họa không tránh khỏi.",
+      "dichGhiChu": "Phiên chính (GLM-5.4) đã đối chiếu với nguyên văn và sửa so với bản nháp của flash: đánh đấm khắc nhau với Thái Tuế"
+    },
+    {
+      "id": "a09",
+      "tenNguon": "《三命通會》卷二 · 論太歲",
+      "raw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt",
+      "dong": 602,
+      "sha256": "e58c3f48d5f983548a35783c8f4961768a5c71edfa6d88f8fb37bc07acd53e0d",
+      "nguon": "《三命通會》卷二: https://zh.wikisource.org/wiki/三命通會/卷二, revid 2292392 (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt; dòng 602; sha256 e58c3f48d5f9; truy cập 27/12/2026). Trích: 「又如甲子流年又是甲子运，谓之岁运并临，独羊刃、七煞为凶，财、官、印绶亦吉。」",
+      "trich": "又如甲子流年又是甲子运，谓之岁运并临，独羊刃、七煞为凶，财、官、印绶亦吉。",
+      "dich": "Lại như lưu niên Giáp Tử mà vận lại đúng Giáp Tử, gọi là tuế vận bịnh lâm; riêng Dương nhận, Thất Sát là hung, còn Tài, Quan, ấn thụ thì cũng cát."
+    },
+    {
+      "id": "a10",
+      "tenNguon": "《三命通會》卷二 · 論太歲",
+      "raw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt",
+      "dong": 603,
+      "sha256": "e58c3f48d5f983548a35783c8f4961768a5c71edfa6d88f8fb37bc07acd53e0d",
+      "nguon": "《三命通會》卷二: https://zh.wikisource.org/wiki/三命通會/卷二, revid 2292392 (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt; dòng 603; sha256 e58c3f48d5f9; truy cập 27/12/2026). Trích: 「又如甲子日见甲子太岁，谓之日年相并，如君子得之，谓之君臣处会，其年利奏对，有面君之喜，若当省士人得之，有登荐仕进之象，又要与岁君帝座和协，方为奇特；若是常俗小人遇之，最为不善，若生时相和，为灾稍轻。故经云：太岁当头立，诸神不敢当，若无官事扰，定主见重丧。」",
+      "trich": "又如甲子日见甲子太岁，谓之日年相并，如君子得之，谓之君臣处会，其年利奏对，有面君之喜，若当省士人得之，有登荐仕进之象，又要与岁君帝座和协，方为奇特；若是常俗小人遇之，最为不善，若生时相和，为灾稍轻。故经云：太岁当头立，诸神不敢当，若无官事扰，定主见重丧。",
+      "dich": "Lại như ngày Giáp Tử gặp Thái Tuế Giáp Tử, gọi là nhật năm tương bình; như quân tử gặp được thì gọi là vua tôi gặp gỡ, năm ấy thuận lợi cho tâu bày đối đáp, có niềm vui diện kiến quân vương; nếu sĩ nhân đang ở tỉnh (trong triều) mà gặp thì có tượng được tiến cử, bước vào quan trường; lại phải hòa hợp với đế tọa của tuế quân mới là điều quý hiếm; còn nếu kẻ thường dân nhỏ mọn gặp thì rất là bất thiện, nếu sinh giờ hòa thuận thì tai họa hơi nhẹ. Vậy nên kinh nói: “Thái Tuế đứng ngay đầu, chư thần không dám đối chọi; nếu không có việc quan phiền nhiễu, tất chủ thấy trùng tang.”"
+    },
+    {
+      "id": "a11",
+      "tenNguon": "《三命通會》卷二 · 論太歲",
+      "raw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt",
+      "dong": 620,
+      "sha256": "e58c3f48d5f983548a35783c8f4961768a5c71edfa6d88f8fb37bc07acd53e0d",
+      "nguon": "《三命通會》卷二: https://zh.wikisource.org/wiki/三命通會/卷二, revid 2292392 (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt; dòng 620; sha256 e58c3f48d5f9; truy cập 27/12/2026). Trích: 「大抵日犯岁君，在五阳干则重，在五阴干则轻，若日干是天月德。太岁是用神则无咎，而反有获；天冲地击，柱中原有，流年再遇，亦无大咎；若太岁克当生时，或时克太岁，亦主有灾，却以子位断之。」",
+      "trich": "大抵日犯岁君，在五阳干则重，在五阴干则轻，若日干是天月德。太岁是用神则无咎，而反有获；天冲地击，柱中原有，流年再遇，亦无大咎；若太岁克当生时，或时克太岁，亦主有灾，却以子位断之。",
+      "dich": "Nói chung nhật phạm tuế quân: ở ngũ dương can thì nặng, ở ngũ âm can thì nhẹ; nếu nhật can là Thiên Đức, Nguyệt Đức [thì đượcgiảm nhẹ]; nếu Thái Tuế là dụng thần thì không có lỗi, mà ngược lại còn có thu hoạch; thiên xung địa kích, nếu trụ vốn có, lưu niên gặp lại cũng không có lỗi lớn; nếu Thái Tuế khắc giờ sinh, hoặc giờ khắc Thái Tuế, cũng chủ có tai, song đoán theo vị trí con (cung con).",
+      "dichGhiChu": "Phiên chính (GLM-5.4) đã đối chiếu với nguyên văn và sửa so với bản nháp của flash: nếu nhật can là Thiên Đức, Nguyệt Đức mà Thái Tuế là dụng thần thì không có lỗi, mà ngược lại còn có thu hoạch"
+    },
+    {
+      "id": "a12",
+      "tenNguon": "《三命通會》卷二 · 總論歲運",
+      "raw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt",
+      "dong": 630,
+      "sha256": "e58c3f48d5f983548a35783c8f4961768a5c71edfa6d88f8fb37bc07acd53e0d",
+      "nguon": "《三命通會》卷二: https://zh.wikisource.org/wiki/三命通會/卷二, revid 2292392 (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt; dòng 630; sha256 e58c3f48d5f9; truy cập 27/12/2026). Trích: 「运与流年二者相为表里，乃人命祸福死生所系，岁用天元，运用地支，凡行好运而日干伤流年天元，为福轻；若行不好运及脱财官运而日干伤岁干，为祸重，若是已发之命，祸患立至，凡行不好运，未可便言衰绝，大要知已发未发，其气数已过未过言之。行运以生月为运元，最怕行运与太岁冲克，若岁运冲月必祸；若岁运与日相对，谓之返吟，岁运压日，谓之伏吟，二者不利六亲，非横破财，不为吉兆。」",
+      "trich": "运与流年二者相为表里，乃人命祸福死生所系，岁用天元，运用地支，凡行好运而日干伤流年天元，为福轻；若行不好运及脱财官运而日干伤岁干，为祸重，若是已发之命，祸患立至，凡行不好运，未可便言衰绝，大要知已发未发，其气数已过未过言之。行运以生月为运元，最怕行运与太岁冲克，若岁运冲月必祸；若岁运与日相对，谓之返吟，岁运压日，谓之伏吟，二者不利六亲，非横破财，不为吉兆。",
+      "dich": "Vận và lưu niên, hai thứ là biểu lý của nhau, là cái mà họa phúc, sống chết của mệnh người gắn liền: năm (tuế) dùng thiên nguyên, vận dùng địa chi. Phàm hành vận tốt mà nhật can làm tổn thiên nguyên của lưu niên thì phúc nhẹ; nếu hành vận không tốt, hoặc vận thoát tài quan, mà nhật can làm tổn tuế can thì họa nặng; nếu là mệnh đã phát thì tai họa lập tức đến. Phàm hành vận không tốt, chưa thể vội nói là suy tuyệt; điều chủ yếu là biết mệnh đã phát hay chưa phát, khí số đã qua hay chưa qua mà bàn. Hành vận lấy sinh nguyệt làm vận nguyên; điều sợ nhất là vận hành xung khắc với Thái Tuế: nếu năm, vận xung tháng thì tất có họa; nếu năm, vận đối lại với ngày thì gọi là phản ngâm; năm, vận áp trên ngày thì gọi là phục ngâm; hai thứ này bất lợi cho lục thân, có họa bất ngờ hao tài, không phải điềm lành."
+    },
+    {
+      "id": "a13",
+      "tenNguon": "《三命通會》卷二 · 總論歲運",
+      "raw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt",
+      "dong": 641,
+      "sha256": "e58c3f48d5f983548a35783c8f4961768a5c71edfa6d88f8fb37bc07acd53e0d",
+      "nguon": "《三命通會》卷二: https://zh.wikisource.org/wiki/三命通會/卷二, revid 2292392 (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt; dòng 641; sha256 e58c3f48d5f9; truy cập 27/12/2026). Trích: 「晦气者，乃不明之象，昏昧之道也，即甲已乙庚之例，以合则晦也，日干与时干不宜与太岁元天元合，合则名为晦气。又要分日干合太岁，如甲日已年之例，太岁合日干，如已日甲年之例。甲合已灾重，已合甲灾轻」",
+      "trich": "晦气者，乃不明之象，昏昧之道也，即甲已乙庚之例，以合则晦也，日干与时干不宜与太岁元天元合，合则名为晦气。又要分日干合太岁，如甲日已年之例，太岁合日干，如已日甲年之例。甲合已灾重，已合甲灾轻",
+      "dich": "Hối khí (晦气) là tượng không rõ, đạo u ám, tức là cái như lệ Giáp–Kỷ, Ất–Canh, vì hợp thì hối (tối); nhật can và giờ can không nên hợp với thiên nguyên của Thái Tuế [chú: nguyên văn chép “太岁元天元”], nếu hợp thì gọi là Hối khí. Lại phải phân: nhật can hợp Thái Tuế, như lệ ngày Giáp, năm Kỷ; Thái Tuế hợp nhật can, như lệ ngày Kỷ, năm Giáp. Giáp hợp Kỷ thì họa nặng, Kỷ hợp Giáp thì họa nhẹ."
+    },
+    {
+      "id": "a14",
+      "tenNguon": "《三命通會》卷二 · 總論歲運",
+      "raw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt",
+      "dong": 646,
+      "sha256": "e58c3f48d5f983548a35783c8f4961768a5c71edfa6d88f8fb37bc07acd53e0d",
+      "nguon": "《三命通會》卷二: https://zh.wikisource.org/wiki/三命通會/卷二, revid 2292392 (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-2.wiki.txt; dòng 646; sha256 e58c3f48d5f9; truy cập 27/12/2026). Trích: 「大运不宜与太岁相克相冲，尤忌运克岁，与日犯同，主破耗丧事，有贵人禄马解之稍吉，八字有救无虞。」",
+      "trich": "大运不宜与太岁相克相冲，尤忌运克岁，与日犯同，主破耗丧事，有贵人禄马解之稍吉，八字有救无虞。",
+      "dich": "Đại vận không nên với Thái Tuế tương khắc tương xung; điều kiêng nhất là vận khắc năm, cùng nghĩa với nhật phạm (tuế quân), chủ phá tán hao tài, việc tang; có quý nhân, Lộc, Mã giải thì hơi cát; bát tự có cứu thì không lo gì."
+    },
+    {
+      "id": "b01",
+      "tenNguon": "《三命通會》(四庫全書本) 卷十一 · 卷十一 · chú của sách",
+      "raw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-11.wiki.txt",
+      "dong": 532,
+      "sha256": "d1bd610ac7878b19cc5270ccd17ffb213cd3e219611317d0d1621bbb0a09698d",
+      "nguon": "《三命通會》(四庫全書本) 卷十一: https://zh.wikisource.org/wiki/三命通會_(四庫全書本)/卷11, revid 761705 (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-11.wiki.txt; dòng 532; sha256 d1bd610ac787; truy cập 27/12/2026). Trích: 「此下専論歲運歲者天之所葢運者地之所載歲運不可兩相衝激重則崩輕則晦命中最要相和則天地亨泰福祿自臻太歲衝運其禍重運尅太歳則禍輕考淵源淵海諸説俱以運尅歲為重歲尅運為輕即日犯歲君之義也」",
+      "trich": "此下専論歲運歲者天之所葢運者地之所載歲運不可兩相衝激重則崩輕則晦命中最要相和則天地亨泰福祿自臻太歲衝運其禍重運尅太歳則禍輕考淵源淵海諸説俱以運尅歲為重歲尅運為輕即日犯歲君之義也",
+      "dich": "Từ đây riêng bàn về vận và năm (tuế vận). Năm là cái trời lấp trên, vận là cái đất chở dưới; vận và năm không thể hai bên cùng xung kích nhau: nặng thì sụp đổ, nhẹ thì tối (hối). Trong mệnh, cái cần nhất là hòa nhau, thì trời đất hanh thông thái bình, phúc lộc tự đến. Thái Tuế xung vận thì họa nặng; vận khắc Thái Tuế thì họa nhẹ. Xét các thuyết trong 《淵源》, 《淵海》, đều lấy vận khắc năm là nặng, năm khắc vận là nhẹ, tức là nghĩa của nhật phạm tuế quân.",
+      "dichGhiChu": "Phiên chính (GLM-5.4) đã đối chiếu với nguyên văn và sửa so với bản nháp của flash: 《淵源》(Nguyên Uyển), 《淵海》(Uyển Hải)"
+    },
+    {
+      "id": "b02",
+      "tenNguon": "《三命通會》(四庫全書本) 卷十一 · 卷十一 · chú của sách",
+      "raw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-11.wiki.txt",
+      "dong": 532,
+      "sha256": "d1bd610ac7878b19cc5270ccd17ffb213cd3e219611317d0d1621bbb0a09698d",
+      "nguon": "《三命通會》(四庫全書本) 卷十一: https://zh.wikisource.org/wiki/三命通會_(四庫全書本)/卷11, revid 761705 (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-11.wiki.txt; dòng 532; sha256 d1bd610ac787; truy cập 27/12/2026). Trích: 「驗余命行丁巳運遇癸亥流年癸傷丁亥衝巳是歲衝運也其年罷官喪母」",
+      "trich": "驗余命行丁巳運遇癸亥流年癸傷丁亥衝巳是歲衝運也其年罷官喪母",
+      "dich": "Xét theo mệnh của ta: hành vận Đinh Tị, gặp lưu niên Quý Hợi — Quý làm tổn Đinh, Hợi xung Tị — đó là năm xung vận; năm ấy bị miễn quan (mất chức) và có tang mẹ."
+    },
+    {
+      "id": "b03",
+      "tenNguon": "《三命通會》(四庫全書本) 卷十一 · 卷十一 · 消息賦",
+      "raw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-11.wiki.txt",
+      "dong": 179,
+      "sha256": "d1bd610ac7878b19cc5270ccd17ffb213cd3e219611317d0d1621bbb0a09698d",
+      "nguon": "《三命通會》(四庫全書本) 卷十一: https://zh.wikisource.org/wiki/三命通會_(四庫全書本)/卷11, revid 761705 (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-11.wiki.txt; dòng 179; sha256 d1bd610ac787; truy cập 27/12/2026). Trích: 「歲宜生運運喜生身三位相生一年稱遂」",
+      "trich": "歲宜生運運喜生身三位相生一年稱遂",
+      "dich": "Tuế nên sinh vận, vận thích sinh thân; ba vị tương sinh thì cả năm như ý toại nguyện."
+    },
+    {
+      "id": "b04",
+      "tenNguon": "《三命通會》(四庫全書本) 卷十一 · 卷十一 · 消息賦",
+      "raw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-11.wiki.txt",
+      "dong": 179,
+      "sha256": "d1bd610ac7878b19cc5270ccd17ffb213cd3e219611317d0d1621bbb0a09698d",
+      "nguon": "《三命通會》(四庫全書本) 卷十一: https://zh.wikisource.org/wiki/三命通會_(四庫全書本)/卷11, revid 761705 (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-11.wiki.txt; dòng 179; sha256 d1bd610ac787; truy cập 27/12/2026). Trích: 「歲君衝壓主凶災大運受傷殊少吉」",
+      "trich": "歲君衝壓主凶災大運受傷殊少吉",
+      "dich": "Tuế quân xung, áp chủ hung tai; đại vận bị tổn thì rất ít cát.",
+      "dichGhiChu": "Phiên chính (GLM-5.4) đã đối chiếu với nguyên văn và sửa so với bản nháp của flash: Tuế quân xung ép chủ hung tai"
+    },
+    {
+      "id": "b05",
+      "tenNguon": "《三命通會》(四庫全書本) 卷十一 · 卷十一 · 消息賦",
+      "raw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-11.wiki.txt",
+      "dong": 179,
+      "sha256": "d1bd610ac7878b19cc5270ccd17ffb213cd3e219611317d0d1621bbb0a09698d",
+      "nguon": "《三命通會》(四庫全書本) 卷十一: https://zh.wikisource.org/wiki/三命通會_(四庫全書本)/卷11, revid 761705 (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-11.wiki.txt; dòng 179; sha256 d1bd610ac787; truy cập 27/12/2026). Trích: 「三合六合逢之吉重凶輕」",
+      "trich": "三合六合逢之吉重凶輕",
+      "dich": "Tam hợp, lục hợp mà gặp thì cát nặng, hung nhẹ."
+    },
+    {
+      "id": "b06",
+      "tenNguon": "《三命通會》(四庫全書本) 卷十一 · 卷十一 · 消息賦",
+      "raw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-11.wiki.txt",
+      "dong": 179,
+      "sha256": "d1bd610ac7878b19cc5270ccd17ffb213cd3e219611317d0d1621bbb0a09698d",
+      "nguon": "《三命通會》(四庫全書本) 卷十一: https://zh.wikisource.org/wiki/三命通會_(四庫全書本)/卷11, revid 761705 (bản thảo: raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-11.wiki.txt; dòng 179; sha256 d1bd610ac787; truy cập 27/12/2026). Trích: 「歲尅運凶而人離財㪚」",
+      "trich": "歲尅運凶而人離財㪚",
+      "dich": "Tuế khắc vận thì hung, người ly tán, tài sản tan tành."
+    },
+    {
+      "id": "c01",
+      "tenNguon": "《五行精紀》 · 論歲運",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8487,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8487; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「凡行運太歲與當生日、時上下合者，定發。」",
+      "trich": "凡行運太歲與當生日、時上下合者，定發。",
+      "dich": "Hễ vận và Thái Tuế hợp trên dưới với trụ ngày, giờ sinh của bản mệnh thì nhất định phát đạt."
+    },
+    {
+      "id": "c02",
+      "tenNguon": "《五行精紀》 · 論歲運",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8491,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8491; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「凡命四柱中有與我為福者，年運宜向之吉，背之兇。四柱中有與我為禍者，年運宜背之吉，向之兇。」",
+      "trich": "凡命四柱中有與我為福者，年運宜向之吉，背之兇。四柱中有與我為禍者，年運宜背之吉，向之兇。",
+      "dich": "Hễ trong tứ trụ của mệnh có vị tạo phúc cho ta thì năm và vận nên hướng tới nó là cát, quay lưng lại nó là hung; trong tứ trụ có vị tạo họa cho ta thì năm và vận nên quay lưng lại nó là cát, hướng tới nó là hung."
+    },
+    {
+      "id": "c03",
+      "tenNguon": "《五行精紀》 · 論歲運",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8507,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8507; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「凡太歲二運如到孤辰，必有孝服，到寡宿必有血光之災也」",
+      "trich": "凡太歲二運如到孤辰，必有孝服，到寡宿必有血光之災也",
+      "dich": "Hễ Thái Tuế và hai vận đến chỗ Cô thần thì tất có tang phục, đến Quả Tú (quả phụ) thì tất có tai họa huyết quang.",
+      "dichGhiChu": "Phiên chính (GLM-5.4) đã đối chiếu với nguyên văn và sửa so với bản nháp của flash: đến Quả phụ thì"
+    },
+    {
+      "id": "c04",
+      "tenNguon": "《五行精紀》 · 論歲運",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8509,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8509; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「凡太歲刑大運，主破財。太歲壓大運，主權握不寧也」",
+      "trich": "凡太歲刑大運，主破財。太歲壓大運，主權握不寧也",
+      "dich": "Hễ Thái Tuế hình đại vận thì chủ phá tài; Thái Tuế ép đại vận thì chủ việc cầm quyền không yên ổn."
+    },
+    {
+      "id": "c05",
+      "tenNguon": "《五行精紀》 · 論歲運",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8529,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8529; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「凡行年二運至相生比合之鄉，則吉，至相剋不比合之鄉，則兇。行年二運生我命者吉深。我命生行年五行者吉淺。行年二運之五行克我者兇多，我命克行年二運之五行者兇少。又須當每以至福者，運之三合處為有吉之月。至禍者，運之四衝處為有兇月。」",
+      "trich": "凡行年二運至相生比合之鄉，則吉，至相剋不比合之鄉，則兇。行年二運生我命者吉深。我命生行年五行者吉淺。行年二運之五行克我者兇多，我命克行年二運之五行者兇少。又須當每以至福者，運之三合處為有吉之月。至禍者，運之四衝處為有兇月。",
+      "trungLap": "Bản thảo chép lặp nguyên văn đoạn này 2 lần; dẫn theo bản ở dòng 8529.",
+      "dich": "Hễ năm và vận đến nơi tương sinh, tỷ hợp thì cát, đến nơi tương khắc, không tỷ hợp thì hung. Năm và vận sinh mệnh ta thì cát sâu; mệnh ta sinh ngũ hành của năm và vận thì cát cạn. Ngũ hành của năm và vận khắc mệnh ta thì hung nhiều; mệnh ta khắc ngũ hành của năm và vận thì hung ít. Lại phải xét: chỗ đến phúc là chỗ tam hợp của vận thì là tháng có cát; chỗ đến họa là chỗ tứ xung của vận thì là tháng có hung."
+    },
+    {
+      "id": "c06",
+      "tenNguon": "《五行精紀》 · 論歲運",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8541,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8541; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「返吟詠謂對沖,雖於是年見災病,而不致夭壽,刑害謂不併也.」",
+      "trich": "返吟詠謂對沖,雖於是年見災病,而不致夭壽,刑害謂不併也.",
+      "trungLap": "Bản thảo chép lặp nguyên văn đoạn này 2 lần; dẫn theo bản ở dòng 8541.",
+      "dich": "Phản ngâm nghĩa là đối xung; tuy trong năm ấy thấy tai họa bệnh tật nhưng không đến nỗi yểu thọ; hình hại nghĩa là không có sự chồng trùng (併).",
+      "dichGhiChu": "Phiên chính (GLM-5.4) đã đối chiếu với nguyên văn và sửa so với bản nháp của flash: hình hại nghĩa là không tịch (không chồng trùng vào nhau)"
+    },
+    {
+      "id": "c07",
+      "tenNguon": "《五行精紀》 · 論歲運",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8545,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8545; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「行年大小二運值病處,仍須疾病,值生處,仍須生產」",
+      "trich": "行年大小二運值病處,仍須疾病,值生處,仍須生產",
+      "trungLap": "Bản thảo chép lặp nguyên văn đoạn này 2 lần; dẫn theo bản ở dòng 8545.",
+      "dich": "Năm và vận gặp chỗ bệnh thì tất có bệnh tật, gặp chỗ sinh (Trường Sinh) thì tất có việc sinh nở."
+    },
+    {
+      "id": "c08",
+      "tenNguon": "《五行精紀》 · 論太歲",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8549,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8549; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「太歲者，木星之精也，每歲一位，其神為諸殺之君，故諸殺視之以定其位，所至之宮，欲常與本命支幹納音相合，無沖害、刑克，仍加本命貴人、祿馬，一切福神之地，則其年有遷官得財、成名進身．婚姻生子、利見大人之福。如在本命支幹納音，三才刑克、死絕，一切兇殺之地，則主疾病、官災、破財，不​​祥、死喪，動有不快，上人怪責之事」",
+      "trich": "太歲者，木星之精也，每歲一位，其神為諸殺之君，故諸殺視之以定其位，所至之宮，欲常與本命支幹納音相合，無沖害、刑克，仍加本命貴人、祿馬，一切福神之地，則其年有遷官得財、成名進身．婚姻生子、利見大人之福。如在本命支幹納音，三才刑克、死絕，一切兇殺之地，則主疾病、官災、破財，不​​祥、死喪，動有不快，上人怪責之事",
+      "dich": "Thái Tuế là tinh của sao Mộc, mỗi năm ngự một vị; thần ấy là vua của các sát, nên các sát nhìn theo nó mà định vị trí của mình. Cung mà nó tới, mong rằng thường hợp với chi, can, nạp âm của bản mệnh, không có xung hại, hình khắc, lại thêm quý nhân, Lộc Mã của bản mệnh, là đất của mọi phúc thần, thì năm ấy có phúc thăng quan được của, thành danh tiến thân, kết hôn sinh con, lợi gặp người lớn. Nếu như ở nơi chi, can, nạp âm của bản mệnh bị tam tài hình khắc, tử tuyệt, là đất của mọi hung sát, thì chủ bệnh tật, quan tai, phá tài, bất tường (không lành), tử tang, hễ động đến là có việc không vui, người trên quở trách.",
+      "dichGhiChu": "Phiên chính (GLM-5.4) đã đối chiếu với nguyên văn và sửa so với bản nháp của flash: bất tượng (không lành)"
+    },
+    {
+      "id": "c09",
+      "tenNguon": "《五行精紀》 · 論太歲",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8551,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8551; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「凡太歲壓本命年，主動為稽滯不快」",
+      "trich": "凡太歲壓本命年，主動為稽滯不快",
+      "dich": "Hễ năm Thái Tuế ép bản mệnh thì chủ hễ động là trì trệ, không vui."
+    },
+    {
+      "id": "c10",
+      "tenNguon": "《五行精紀》 · 論太歲",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8553,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8553; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「凡太歲至空亡年，失脫破財。凡太歲至劫殺年．主咽喉目赤之災。凡太歲見鹹池年，淫亂公事。凡太歲到破命年，多驚恐暴橫之事」",
+      "trich": "凡太歲至空亡年，失脫破財。凡太歲至劫殺年．主咽喉目赤之災。凡太歲見鹹池年，淫亂公事。凡太歲到破命年，多驚恐暴橫之事",
+      "dich": "Hễ năm Thái Tuế đến Không Vong thì mất mát, phá tài. Năm Thái Tuế đến Kiếp Sát thì chủ tai họa cổ họng, mắt đỏ. Năm Thái Tuế gặp Hàm Trì thì chủ dâm loạn, hư việc công. Năm Thái Tuế đến Phá Mệnh thì nhiều chuyện kinh sợ, bạo ngang."
+    },
+    {
+      "id": "c11",
+      "tenNguon": "《五行精紀》 · 論太歲",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8563,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8563; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「掩者，伏吟也。衝者，返吟也。相生則吉，相剋則兇」",
+      "trich": "掩者，伏吟也。衝者，返吟也。相生則吉，相剋則兇",
+      "dich": "Yểm (掩, che) tức là phục ngâm; xung tức là phản ngâm; tương sinh thì cát, tương khắc thì hung.",
+      "dichGhiChu": "Phiên chính (GLM-5.4) đã đối chiếu với nguyên văn và sửa so với bản nháp của flash: Che (yết) tức là phục ngâm"
+    },
+    {
+      "id": "c12",
+      "tenNguon": "《五行精紀》 · 論晦數",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8577,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8577; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「凡太歲刑沖壓害生年，主父母亡身之災，刑沖壓害生月，主兄弟僚友之災，刑沖壓害生日，主妻妾己身之災。刑沖壓害生時，主子孫之災」",
+      "trich": "凡太歲刑沖壓害生年，主父母亡身之災，刑沖壓害生月，主兄弟僚友之災，刑沖壓害生日，主妻妾己身之災。刑沖壓害生時，主子孫之災",
+      "dich": "Hễ Thái Tuế hình, xung, ép, hại trụ năm sinh thì chủ tai họa cha mẹ mất, thân mình gặp nạn (亡身); hình, xung, ép, hại trụ tháng sinh thì chủ tai họa anh em, bạn bè đồng liêu; hình, xung, ép, hại trụ ngày sinh thì chủ tai họa vợ thiếp và thân mình; hình, xung, ép, hại trụ giờ sinh thì chủ tai họa con cháu.",
+      "dichGhiChu": "Phiên chính (GLM-5.4) đã đối chiếu với nguyên văn và sửa so với bản nháp của flash: chủ tai họa cha mẹ thương thân (chết)"
+    },
+    {
+      "id": "c13",
+      "tenNguon": "《五行精紀》 · 論晦數",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8583,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8583; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「凡大運如大將軍，小運如小將軍，太歲如人君，三者相得而和，然後濟事，所至逢祿馬貴人，則吉。逢刑殺則兇。所逢者當生年有，則吉凶重。當生年無，則吉兇輕」",
+      "trich": "凡大運如大將軍，小運如小將軍，太歲如人君，三者相得而和，然後濟事，所至逢祿馬貴人，則吉。逢刑殺則兇。所逢者當生年有，則吉凶重。當生年無，則吉兇輕",
+      "dich": "Hễ đại vận như đại tướng quân, tiểu vận như tiểu tướng quân, Thái Tuế như bậc quân vương; ba vị ấy hòa hợp với nhau mới thành việc được. Chỗ tới gặp Lộc Mã quý nhân thì cát, gặp hình sát thì hung. Cái gặp đó nếu năm sinh có sẵn thì cát hung đều nặng, năm sinh không có thì cát hung đều nhẹ."
+    },
+    {
+      "id": "c14",
+      "tenNguon": "《五行精紀》 · 論晦數",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8585,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8585; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「陳訪曰：大小運並太歲都在吉處，謂之福會；俱在兇處，謂之兇會」",
+      "trich": "陳訪曰：大小運並太歲都在吉處，謂之福會；俱在兇處，謂之兇會",
+      "dich": "Trần Phỏng nói: đại vận, tiểu vận cùng Thái Tuế đều ở chỗ cát thì gọi là phúc hội; đều ở chỗ hung thì gọi là hung hội."
+    },
+    {
+      "id": "c15",
+      "tenNguon": "《五行精紀》 · 論晦數",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8585,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8585; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「欲知人受福之年，須是大運在祿、長生、建庫、驛馬、馬合、祿合、命合上」",
+      "trich": "欲知人受福之年，須是大運在祿、長生、建庫、驛馬、馬合、祿合、命合上",
+      "dich": "Muốn biết năm người được phúc, phải là đại vận ở trên Lộc, Trường Sinh, kho (建庫), Dịch mã, Mã hợp, Lộc hợp, Mệnh hợp.",
+      "dichGhiChu": "Phiên chính (GLM-5.4) đã đối chiếu với nguyên văn và sửa so với bản nháp của flash: Trường Sinh, kiến khố, Dịch mã"
+    },
+    {
+      "id": "c16",
+      "tenNguon": "《五行精紀》 · 論晦數",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8585,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8585; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「欲知人受災之年，須是大運在祿與身死、敗、絕位上，並伏吟、返吟、空亡、兇殺上，太歲亦到七位上，更帶克身之鬼，其年決有大災」",
+      "trich": "欲知人受災之年，須是大運在祿與身死、敗、絕位上，並伏吟、返吟、空亡、兇殺上，太歲亦到七位上，更帶克身之鬼，其年決有大災",
+      "dich": "Muốn biết năm người gặp tai, phải là đại vận ở vị trí Tử, Bại, Tuyệt của Lộc và Thân, và trên phục ngâm, phản ngâm, Không Vong, hung sát; Thái Tuế cũng tới một trong bảy vị ấy, lại thêm quỷ khắc thân (ngũ hành khắc mình), thì năm ấy nhất định có tai họa lớn."
+    },
+    {
+      "id": "c17",
+      "tenNguon": "《五行精紀》 · 論晦數",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8587,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8587; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「古人以太歲及小運壓大運為災，非也。若大運在吉位，或太歲或小運並於大運上，當年主有兩重喜，最忌者，或大運，或小運與大運同到兇位上，則當年主有不測之禍，或死兆也」",
+      "trich": "古人以太歲及小運壓大運為災，非也。若大運在吉位，或太歲或小運並於大運上，當年主有兩重喜，最忌者，或大運，或小運與大運同到兇位上，則當年主有不測之禍，或死兆也",
+      "dich": "Người xưa cho rằng Thái Tuế và tiểu vận ép đại vận là tai, như vậy là không đúng. Nếu đại vận ở vị cát, mà Thái Tuế hay tiểu vận cùng đến (trùng) trên đại vận thì năm ấy chủ có hai lớp vui; điều tối kỵ là đại vận hay tiểu vận cùng đại vận đồng đến vị hung, thì năm ấy chủ có họa không lường được, hoặc là điềm chết.",
+      "dichGhiChu": "Phiên chính (GLM-5.4) đã đối chiếu với nguyên văn và sửa so với bản nháp của flash: mà Thái Tuế hay tiểu vận tịch trên đại vận"
+    },
+    {
+      "id": "c18",
+      "tenNguon": "《五行精紀》 · 論大運",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8287,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8287; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「凡大運到臨官地旺之地，主人盛旺快樂，發權進財，生子骨肉之慶，一運中亨通也。凡大運到衰病之鄉，一運中多退、破財、疾敗事。凡大運到死絕鄉，一運中，骨肉死喪，自身衰禍、鈍悶、百事蹇塞也。凡大運到五行敗鄉，主人落魄懶惰，酒色荒迷。大運到胎庫成形冠帶之鄉，一運中百事得中，安康平易也」",
+      "trich": "凡大運到臨官地旺之地，主人盛旺快樂，發權進財，生子骨肉之慶，一運中亨通也。凡大運到衰病之鄉，一運中多退、破財、疾敗事。凡大運到死絕鄉，一運中，骨肉死喪，自身衰禍、鈍悶、百事蹇塞也。凡大運到五行敗鄉，主人落魄懶惰，酒色荒迷。大運到胎庫成形冠帶之鄉，一運中百事得中，安康平易也",
+      "dich": "Hễ đại vận đến đất Lâm Quan, Đế Vượng thì chủ người thịnh vượng, vui vẻ, phát quyền tiến của, có mừng sinh con ruột thịt, trong một vận hanh thông. Hễ đại vận đến nơi suy bệnh thì trong một vận nhiều thụt lùi, phá tài, việc bệnh tật suy hỏa. Hễ đại vận đến nơi Tử Tuyệt thì trong một vận ruột thịt chết tang, thân mình suy hỏa, trì độn u uất, trăm việc trở ngại tắc nghẽn. Hễ đại vận đến nơi Mộc Dục (bại) của ngũ hành thì chủ người sa sút, lười biếng, mê loạn rượu sắc. Đại vận đến nơi Thai, kho (Mộ), thành hình (Dưỡng), Quan Đới thì trong một vận trăm việc đều vừa phải, an khang bình dị."
+    },
+    {
+      "id": "c19",
+      "tenNguon": "《五行精紀》 · 論大運",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8289,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8289; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「凡命中五行衰者，運宜盛」",
+      "trich": "凡命中五行衰者，運宜盛",
+      "dich": "Hễ trong mệnh ngũ hành suy thì vận nên thịnh."
+    },
+    {
+      "id": "c20",
+      "tenNguon": "《五行精紀》 · 論大運",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8291,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8291; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「五行盛者，運宜衰，衰者復行衰運，是謂不及。五行不及，則遁塞沉滯。五行盛而復行盛運，是謂太過」",
+      "trich": "五行盛者，運宜衰，衰者復行衰運，是謂不及。五行不及，則遁塞沉滯。五行盛而復行盛運，是謂太過",
+      "dich": "Ngũ hành thịnh thì vận nên suy; suy mà lại đi vận suy thì gọi là bất cập; ngũ hành bất cập thì trệ tắc, chìm đắm trì trệ. Ngũ hành thịnh mà lại đi vận thịnh thì gọi là thái quá."
+    },
+    {
+      "id": "c21",
+      "tenNguon": "《五行精紀》 · 論大運",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8257,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8257; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「生旺雖吉，而未必吉，衰滅雖兇，而未必兇，達此者始可論運。蓋人自生至老，必從微以至少壯，十歲二十歲方當少年之時，惟可行胞胎、養、生、沐浴、冠帶處，三十四十歲當陽強齒壯之時，乃可行旺處，五十六十歲當天癸枯竭，只可行衰限，反此者如老得少年脈，少年得老年脈，非所宜也」",
+      "trich": "生旺雖吉，而未必吉，衰滅雖兇，而未必兇，達此者始可論運。蓋人自生至老，必從微以至少壯，十歲二十歲方當少年之時，惟可行胞胎、養、生、沐浴、冠帶處，三十四十歲當陽強齒壯之時，乃可行旺處，五十六十歲當天癸枯竭，只可行衰限，反此者如老得少年脈，少年得老年脈，非所宜也",
+      "dich": "Sinh vượng tuy cát mà chưa chắc đã cát, suy diệt tuy hung mà chưa chắc đã hung; thông đạt được điều ấy mới có thể bàn về vận. Bởi người từ sinh đến già tất trải từ lúc non yếu đến lúc ít-trẻ khỏe mạnh; mười tuổi, hai mươi tuổi đang lúc thiếu niên thì chỉ có thể đi chỗ Thai, Dưỡng, Trường Sinh, Mộc Dục, Quan Đới; ba mươi, bốn mươi tuổi đang lúc dương mạnh, răng khỏe thì mới có thể đi chỗ vượng; năm mươi, sáu mươi tuổi đang lúc thiên quý cạn kiệt thì chỉ có thể đi vận suy; ngược lại thì như già mà được mạch người trẻ, trẻ mà được mạch người già, không phải là điều nên vậy.",
+      "dichGhiChu": "Phiên chính (GLM-5.4) đã đối chiếu với nguyên văn và sửa so với bản nháp của flash: thiên quỳ cạn kiệt"
+    },
+    {
+      "id": "c22",
+      "tenNguon": "《五行精紀》 · 論大運",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8261,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8261; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「凡人初中之限，合行生旺，而不生旺，晚老之年，合行衰絕，而不衰絕，乃為運背，此等人三限最為驅馳連蹇也」",
+      "trich": "凡人初中之限，合行生旺，而不生旺，晚老之年，合行衰絕，而不衰絕，乃為運背，此等人三限最為驅馳連蹇也",
+      "dich": "Hễ người ở sơ hạn, trung hạn đáng đi sinh vượng mà không sinh vượng, năm về già đáng đi suy tuyệt mà không suy tuyệt, thì là vận ngược; hạng người ấy ba hạn cực khổ, lận đật nhất."
+    },
+    {
+      "id": "c23",
+      "tenNguon": "《五行精紀》 · 論大運",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8299,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8299; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「凡行運至夾貴、華蓋、貴人、六合上，及乘生旺氣者，皆主喜慶，仍須察當生根基，十分則應五分，生時五分則應十分，福與災同」",
+      "trich": "凡行運至夾貴、華蓋、貴人、六合上，及乘生旺氣者，皆主喜慶，仍須察當生根基，十分則應五分，生時五分則應十分，福與災同",
+      "dich": "Hễ vận đi đến trên kẹp quý, Hoa Cái, quý nhân, Lục Hợp, và mang khí sinh vượng, đều chủ vui mừng; vẫn phải xét gốc rễ lúc sinh: gốc mười phần thì ứng năm phần, giờ sinh năm phần thì ứng mười phần; phúc và họa cũng như vậy."
+    },
+    {
+      "id": "c24",
+      "tenNguon": "《五行精紀》 · 論大運",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8317,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8317; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「又雲：行運在空亡中，欲出未出之時，忌見太歲（刑衝併害），九死一生，見惡殺亦然」",
+      "trich": "又雲：行運在空亡中，欲出未出之時，忌見太歲（刑衝併害），九死一生，見惡殺亦然",
+      "dich": "Lại nói: vận đi trong Không Vong, lúc muốn ra mà chưa ra, kỵ gặp Thái Tuế (hình, xung kèm hại), thì chín chết một sống; gặp ác sát cũng vậy.",
+      "dichGhiChu": "Phiên chính (GLM-5.4) đã đối chiếu với nguyên văn và sửa so với bản nháp của flash: Thái Tuế (hình, xung, tịch, hại)"
+    },
+    {
+      "id": "c25",
+      "tenNguon": "《五行精紀》 · 論大運",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8371,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8371; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「運到伏吟上，逢喪吊、白衣、飛廉、孤寡、歲刑克身者，定主災厄。凡得此限，不利親戚，主有喪服」",
+      "trich": "運到伏吟上，逢喪吊、白衣、飛廉、孤寡、歲刑克身者，定主災厄。凡得此限，不利親戚，主有喪服",
+      "dich": "Vận đến trên phục ngâm, gặp Tang – Điếu, Bạch Y, Phi Liêm, Cô – Quả, và Tuế hình khắc thân thì nhất định chủ tai ương. Hễ được hạn này thì bất lợi cho họ hàng, chủ có tang phục."
+    },
+    {
+      "id": "c26",
+      "tenNguon": "《五行精紀》 · 論大運",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8373,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8373; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「凡大運到歲乾祿馬同位，生馬同位，祿長生處，長生臨官旺庫，驛馬貴神，貴窠，以上十位，皆為大亨之運。運上更帶正官、正印，尤吉。若在空亡運上，則減其福力」",
+      "trich": "凡大運到歲乾祿馬同位，生馬同位，祿長生處，長生臨官旺庫，驛馬貴神，貴窠，以上十位，皆為大亨之運。運上更帶正官、正印，尤吉。若在空亡運上，則減其福力",
+      "dich": "Hễ đại vận đến can năm có Lộc và Mã cùng vị, Mã của sự sinh cùng vị, chỗ Trường sinh của Lộc, Trường Sinh, Lâm Quan, Đế Vượng, kho, Dịch mã, quý thần, ổ quý — mười vị kể trên đều là vận đại hanh thông. Trên vận lại thêm mang Chính Quan, Chính Ấn thì càng cát; nếu ở trên vận Không Vong thì giảm bớt sức phúc."
+    },
+    {
+      "id": "c27",
+      "tenNguon": "《五行精紀》 · 論大運",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8373,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8373; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「運行到祿合命、六合，更帶六神幹，亦為亨運」",
+      "trich": "運行到祿合命、六合，更帶六神幹，亦為亨運",
+      "dich": "Vận đi đến Lộc hợp Mệnh, Lục Hợp, lại thêm mang lục thần trên can, cũng là vận hanh thông."
+    },
+    {
+      "id": "c28",
+      "tenNguon": "《五行精紀》 · 論大運",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8379,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8379; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「凡大運行到祿幹死絕病敗上，為大兇之運，行到伏吟、反吟、空亡、三刑、六害、兇殺驟處，及祿逢鬼，皆為兇運。（太歲行運，行到主一年兇）」",
+      "trich": "凡大運行到祿幹死絕病敗上，為大兇之運，行到伏吟、反吟、空亡、三刑、六害、兇殺驟處，及祿逢鬼，皆為兇運。（太歲行運，行到主一年兇）",
+      "dich": "Hễ đại vận đi đến trên Tử, Tuyệt, Bệnh, Bại của can của Lộc (thiên can gốc) thì là vận đại hung; đi đến phục ngâm, phản ngâm, Không Vong, Tam Hình, Lục Hại, chỗ hung sát dồn dập, và Lộc gặp quỷ (bị khắc), đều là vận hung. (Thái Tuế/hành niên đi tới thì chủ một năm hung)."
+    },
+    {
+      "id": "c29",
+      "tenNguon": "《五行精紀》 · 論大運",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8379,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8379; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「古人雲：伏吟反吟，悲哭淋淋。若大運小運相衝，或太歲壓運，或太歲小運亦到兇處，此為災發之年也」",
+      "trich": "古人雲：伏吟反吟，悲哭淋淋。若大運小運相衝，或太歲壓運，或太歲小運亦到兇處，此為災發之年也",
+      "dich": "Người xưa nói: phục ngâm phản ngâm, khóc than rơi rơi. Nếu đại vận và tiểu vận xung nhau, hoặc Thái Tuế ép vận, hoặc Thái Tuế và tiểu vận cũng đến chỗ hung, thì đó là năm phát tai họa."
+    },
+    {
+      "id": "c30",
+      "tenNguon": "《五行精紀》 · 論大運",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8385,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8385; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「古書雲：凡大運若四柱元少金者，運值金必旺，元少水者，運值水必旺，元盛而運入盛者，水必泛，木必塞，金必折，火必燥，土必滯」",
+      "trich": "古書雲：凡大運若四柱元少金者，運值金必旺，元少水者，運值水必旺，元盛而運入盛者，水必泛，木必塞，金必折，火必燥，土必滯",
+      "dich": "Sách xưa nói: hễ đại vận — tứ trụ gốc vốn thiếu Kim thì vận gặp Kim ắt vượng, vốn thiếu Thủy thì vận gặp Thủy ắt vượng; gốc vốn thịnh mà vận lại nhập vào chỗ thịnh thì Thủy ắt tràn lan, Mộc ắt tắc nghẽn, Kim ắt gãy, Hỏa ắt khô, Thổ ắt trì trệ."
+    },
+    {
+      "id": "c31",
+      "tenNguon": "《五行精紀》 · 論大運",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8383,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8383; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「凡根基元少金者，行運須借金土而旺，元少水者，行運藉水金則旺，根基金太過者，金土運必滯，木太盛者，水木運必滯」",
+      "trich": "凡根基元少金者，行運須借金土而旺，元少水者，行運藉水金則旺，根基金太過者，金土運必滯，木太盛者，水木運必滯",
+      "dich": "Hễ gốc rễ vốn thiếu Kim thì đi vận phải nhờ Kim Thổ mới vượng; vốn thiếu Thủy thì đi vận nhờ Thủy Kim thì vượng; gốc rễ Kim thái quá thì vận Kim Thổ nhất định trì trệ; Mộc thái quá thì vận Thủy Mộc nhất định trì trệ."
+    },
+    {
+      "id": "c31b",
+      "tenNguon": "《五行精紀》 · 論大運",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8383,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8383; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「根基金太過者，金土運必滯」",
+      "trich": "根基金太過者，金土運必滯",
+      "dich": "Gốc rễ Kim thái quá thì vận Kim Thổ nhất định trì trệ."
+    },
+    {
+      "id": "c32",
+      "tenNguon": "《五行精紀》 · 論大運",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": 8387,
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "nguon": "《五行精紀》: https://zh.wikisource.org/wiki/五行精紀, revid 10494296 (bản thảo: raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt; dòng 8387; sha256 cfcbcf2f74f6; truy cập 27/12/2026). Trích: 「運入天羅地網者，常以戌亥為天羅，辰巳為地網，若男行年至天羅，則有官符、訴訟、刑獄牽纏，女行年至地網，則有口舌、沈疴、螢仍疾病」",
+      "trich": "運入天羅地網者，常以戌亥為天羅，辰巳為地網，若男行年至天羅，則有官符、訴訟、刑獄牽纏，女行年至地網，則有口舌、沈疴、螢仍疾病",
+      "dich": "Vận nhập Thiên La Địa Võng thì thường lấy Tuất, Hợi làm Thiên La, Thìn, Tỵ làm Địa Võng; nếu nam hành niên đến Thiên La thì có Quan Phù, kiện tụng, hình ngục quấn quán; nữ hành niên đến Địa Võng thì có thị phi, bệnh nặng, bệnh tật miên man."
+    },
+    {
+      "id": "d01",
+      "tenNguon": "《淵海子平》 · 論大運",
+      "raw": "raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt",
+      "dong": 152,
+      "sha256": "a4447be5d95eb073857cb8cba8f0e58a500de1c283016c76cfdedb0d1b2bb133",
+      "nguon": "《淵海子平》: https://zh.wikisource.org/wiki/淵海子平, revid 2593607 (bản thảo: raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt; dòng 152; sha256 a4447be5d95e; truy cập 27/12/2026). Trích: 「子平之法，大运看支，岁君看干」",
+      "trich": "子平之法，大运看支，岁君看干",
+      "dich": "Phép của Tử Bình: đại vận xem ở địa chi, tuế quân xem ở thiên can; giao vận cũng như ghép cành (tiếp mộc)."
+    },
+    {
+      "id": "d02",
+      "tenNguon": "《淵海子平》 · 論大運",
+      "raw": "raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt",
+      "dong": 162,
+      "sha256": "a4447be5d95eb073857cb8cba8f0e58a500de1c283016c76cfdedb0d1b2bb133",
+      "nguon": "《淵海子平》: https://zh.wikisource.org/wiki/淵海子平, revid 2593607 (bản thảo: raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt; dòng 162; sha256 a4447be5d95e; truy cập 27/12/2026). Trích: 「且如甲乙得寅卯运，名曰劫财败财，主剋父母及剋妻、破财争斗之事；行丙丁巳午运，名伤官，主剋子女、讼事、囚繫；庚辛申酉七杀官乡，主得名，发越太过，则灾病恶疾；行壬癸亥子生气印綬运，主吉庆增产；辰戌丑未戊己财运，主名利皆通。此乃死法譬喻，须随格局喜忌推之，不可执一；妙在识其通变，拙说如神」",
+      "trich": "且如甲乙得寅卯运，名曰劫财败财，主剋父母及剋妻、破财争斗之事；行丙丁巳午运，名伤官，主剋子女、讼事、囚繫；庚辛申酉七杀官乡，主得名，发越太过，则灾病恶疾；行壬癸亥子生气印綬运，主吉庆增产；辰戌丑未戊己财运，主名利皆通。此乃死法譬喻，须随格局喜忌推之，不可执一；妙在识其通变，拙说如神",
+      "dich": "Ví như Giáp Ất gặp vận Dần Mão, gọi là Kiếp Tài, bại tài, chủ khắc cha mẹ cùng khắc vợ, chuyện phá tài tranh đấu; hành vận Bính Đinh Tỵ Ngọ, gọi là Thương Quan, chủ khắc con cái, kiện tụng, tù ngục; Canh Tân, Thân Dậu là xứ Thất Sát, Quan, chủ được danh, phát vượt quá mức thì tai bệnh, ác tật; hành vận sinh khí ấn thụ Nhâm Quý Hợi Tý, chủ cát tường, tăng thêm sản nghiệp; vận Tài Thìn Tuất Sửu Mùi, Mậu Kỷ, chủ danh lợi đều thông. Đây là phép ví dụ cố định, phải theo hỷ kỵ của cách cục mà suy, không thể cứ bám một cách; cái hay ở chỗ nhận biết thông biến, lời nói vụng mà linh ứng như thần."
+    },
+    {
+      "id": "d03",
+      "tenNguon": "《淵海子平》 · 論大運",
+      "raw": "raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt",
+      "dong": 164,
+      "sha256": "a4447be5d95eb073857cb8cba8f0e58a500de1c283016c76cfdedb0d1b2bb133",
+      "nguon": "《淵海子平》: https://zh.wikisource.org/wiki/淵海子平, revid 2593607 (bản thảo: raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt; dòng 164; sha256 a4447be5d95e; truy cập 27/12/2026). Trích: 「干旺宜行衰运，干弱宜旺运；正乃干弱求气旺之藉，有餘则不足之营，须要通变」",
+      "trich": "干旺宜行衰运，干弱宜旺运；正乃干弱求气旺之藉，有餘则不足之营，须要通变",
+      "dich": "Can vượng nên hành vận suy, can nhược nên hành vận vượng; chính là can nhược cần mượn khí vượng, khi dư thừa thì bù cho chỗ thiếu, cần phải thông biến."
+    },
+    {
+      "id": "d04",
+      "tenNguon": "《淵海子平》 · 論大運",
+      "raw": "raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt",
+      "dong": 166,
+      "sha256": "a4447be5d95eb073857cb8cba8f0e58a500de1c283016c76cfdedb0d1b2bb133",
+      "nguon": "《淵海子平》: https://zh.wikisource.org/wiki/淵海子平, revid 2593607 (bản thảo: raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt; dòng 166; sha256 a4447be5d95e; truy cập 27/12/2026). Trích: 「又一法：阳刃桃花、伏吟返吟、休、囚、死、绝、衰、败者凶。遇帝旺、临官、禄马、贵人、生、养、冠带、库者吉；如空者凶。空者返吉，吉者返凶」",
+      "trich": "又一法：阳刃桃花、伏吟返吟、休、囚、死、绝、衰、败者凶。遇帝旺、临官、禄马、贵人、生、养、冠带、库者吉；如空者凶。空者返吉，吉者返凶",
+      "dich": "Lại một phép nữa: Dương nhận, Đào hoa, phục ngâm, phản ngâm, Hưu, Tù, Tử, Tuyệt, Suy, Bại thì hung; gặp Đế Vượng, Lâm Quan, Lộc Mã, quý nhân, Trường Sinh, Dưỡng, Quan Đới, kho thì cát; như gặp không vong thì hung. Thứ vốn không (không vong) thì ngược lại thành cát, thứ vốn cát thì ngược lại thành hung."
+    },
+    {
+      "id": "d05",
+      "tenNguon": "《淵海子平》 · 論大運",
+      "raw": "raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt",
+      "dong": 168,
+      "sha256": "a4447be5d95eb073857cb8cba8f0e58a500de1c283016c76cfdedb0d1b2bb133",
+      "nguon": "《淵海子平》: https://zh.wikisource.org/wiki/淵海子平, revid 2593607 (bản thảo: raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt; dòng 168; sha256 a4447be5d95e; truy cập 27/12/2026). Trích: 「大运不宜与太岁相剋、相冲者凶；更刑、冲、相剋者亦忌。」",
+      "trich": "大运不宜与太岁相剋、相冲者凶；更刑、冲、相剋者亦忌。",
+      "dich": "Đại vận không nên tương khắc, tương xung với Thái Tuế, như vậy thì hung; càng thêm hình, xung, tương khắc thì cũng kỵ."
+    },
+    {
+      "id": "d06",
+      "tenNguon": "《淵海子平》 · 論大運",
+      "raw": "raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt",
+      "dong": 170,
+      "sha256": "a4447be5d95eb073857cb8cba8f0e58a500de1c283016c76cfdedb0d1b2bb133",
+      "nguon": "《淵海子平》: https://zh.wikisource.org/wiki/淵海子平, revid 2593607 (bản thảo: raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt; dòng 170; sha256 a4447be5d95e; truy cập 27/12/2026). Trích: 「岁冲剋运者吉；运剋岁者凶」",
+      "trich": "岁冲剋运者吉；运剋岁者凶",
+      "dich": "Năm xung khắc vận thì cát; vận khắc năm thì hung."
+    },
+    {
+      "id": "d07",
+      "tenNguon": "《淵海子平》 · 論大運",
+      "raw": "raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt",
+      "dong": 172,
+      "sha256": "a4447be5d95eb073857cb8cba8f0e58a500de1c283016c76cfdedb0d1b2bb133",
+      "nguon": "《淵海子平》: https://zh.wikisource.org/wiki/淵海子平, revid 2593607 (bản thảo: raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt; dòng 172; sha256 a4447be5d95e; truy cập 27/12/2026). Trích: 「岁运相生者吉，禄马、贵人、合交互者亦吉。」",
+      "trich": "岁运相生者吉，禄马、贵人、合交互者亦吉。",
+      "dich": "Vận và năm tương sinh thì cát; Lộc Mã, quý nhân hợp giao với nhau cũng cát."
+    },
+    {
+      "id": "d08",
+      "tenNguon": "《淵海子平》 · 論太歲吉凶",
+      "raw": "raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt",
+      "dong": 126,
+      "sha256": "a4447be5d95eb073857cb8cba8f0e58a500de1c283016c76cfdedb0d1b2bb133",
+      "nguon": "《淵海子平》: https://zh.wikisource.org/wiki/淵海子平, revid 2593607 (bản thảo: raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt; dòng 126; sha256 a4447be5d95e; truy cập 27/12/2026). Trích: 「太岁乃年中天子，故不可犯，犯之则凶。经云：『日犯岁君，灾殃必重；五行有救，其年反必招财。』」",
+      "trich": "太岁乃年中天子，故不可犯，犯之则凶。经云：『日犯岁君，灾殃必重；五行有救，其年反必招财。』",
+      "dich": "Thái Tuế là vua trong năm, nên không thể phạm; phạm thì hung. Kinh nói: 『Nhật can phạm tuế quân, tai ương ắt nặng; ngũ hành có cứu, năm đó ngược lại ắt được tài.』"
+    },
+    {
+      "id": "d09",
+      "tenNguon": "《淵海子平》 · 論太歲吉凶",
+      "raw": "raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt",
+      "dong": 130,
+      "sha256": "a4447be5d95eb073857cb8cba8f0e58a500de1c283016c76cfdedb0d1b2bb133",
+      "nguon": "《淵海子平》: https://zh.wikisource.org/wiki/淵海子平, revid 2593607 (bản thảo: raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt; dòng 130; sha256 a4447be5d95e; truy cập 27/12/2026). Trích: 「大抵太岁不可伤之，相生者吉；乃五行有救，其年反必为财。」",
+      "trich": "大抵太岁不可伤之，相生者吉；乃五行有救，其年反必为财。",
+      "dich": "Nói chung Thái Tuế không thể làm tổn hại, tương sinh thì cát; ấy là ngũ hành có cứu, năm đó ngược lại ắt thành tài."
+    },
+    {
+      "id": "d10",
+      "tenNguon": "《淵海子平》 · 論太歲吉凶",
+      "raw": "raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt",
+      "dong": 132,
+      "sha256": "a4447be5d95eb073857cb8cba8f0e58a500de1c283016c76cfdedb0d1b2bb133",
+      "nguon": "《淵海子平》: https://zh.wikisource.org/wiki/淵海子平, revid 2593607 (bản thảo: raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt; dòng 132; sha256 a4447be5d95e; truy cập 27/12/2026). Trích: 「犯岁君者，其年必主凶丧、剋妻妾及破财是非、犯上之悔；加以勾绞、空亡、咸池、宅墓、病符、死符、白虎、阳刃诸杀併临，祸患百出。神煞加临，轻重推之」",
+      "trich": "犯岁君者，其年必主凶丧、剋妻妾及破财是非、犯上之悔；加以勾绞、空亡、咸池、宅墓、病符、死符、白虎、阳刃诸杀併临，祸患百出。神煞加临，轻重推之",
+      "dich": "Phạm tuế quân thì năm đó ắt chủ hung tang, khắc vợ thiếp, phá tài thị phi cùng hối tiếc vì phạm thượng; cộng thêm các sát Câu Giáo, Không Vong, Hàm Trì, Trạch Mộ, Bệnh Phù, Tử Phù, Bạch Hổ, Dương nhận cùng lâm thì họa hại trăm bề. Thần sát thêm vào thì suy nặng nhẹ.",
+      "dichGhiChu": "Phiên chính (GLM-5.4) đã đối chiếu với nguyên văn và sửa so với bản nháp của flash: các sát Câu Giảo,"
+    },
+    {
+      "id": "d11",
+      "tenNguon": "《淵海子平》 · 論太歲吉凶",
+      "raw": "raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt",
+      "dong": 134,
+      "sha256": "a4447be5d95eb073857cb8cba8f0e58a500de1c283016c76cfdedb0d1b2bb133",
+      "nguon": "《淵海子平》: https://zh.wikisource.org/wiki/淵海子平, revid 2593607 (bản thảo: raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt; dòng 134; sha256 a4447be5d95e; truy cập 27/12/2026). Trích: 「日干虽不剋岁，犹恐运剋岁君，若加岁运冲刑、阳刃冲合，主破耗丧事；倘有贵人、禄马，解之稍吉，八字有救无虞」",
+      "trich": "日干虽不剋岁，犹恐运剋岁君，若加岁运冲刑、阳刃冲合，主破耗丧事；倘有贵人、禄马，解之稍吉，八字有救无虞",
+      "dich": "Nhật can tuy không khắc năm, vẫn lo vận khắc tuế quân; nếu thêm vận và năm xung hình, Dương nhận xung, hợp, chủ phá hao và việc tang; may có quý nhân, Lộc Mã giải thì khá cát, bát tự có cứu thì không lo."
+    },
+    {
+      "id": "d12",
+      "tenNguon": "《淵海子平》 · 論太歲吉凶",
+      "raw": "raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt",
+      "dong": 136,
+      "sha256": "a4447be5d95eb073857cb8cba8f0e58a500de1c283016c76cfdedb0d1b2bb133",
+      "nguon": "《淵海子平》: https://zh.wikisource.org/wiki/淵海子平, revid 2593607 (bản thảo: raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt; dòng 136; sha256 a4447be5d95e; truy cập 27/12/2026). Trích: 「故云：『太岁乃众杀之主，入命未必为灾；若遇战斗之乡，必主刑于本命。』」",
+      "trich": "故云：『太岁乃众杀之主，入命未必为灾；若遇战斗之乡，必主刑于本命。』",
+      "dich": "Vậy nên nói: 『Thái Tuế là chủ của trăm sát, vào mệnh chưa hẳn là tai; nếu gặp chỗ chiến đấu thì ắt chủ hình đến bản mệnh.』"
+    },
+    {
+      "id": "d13",
+      "tenNguon": "《淵海子平》 · 論征太歲",
+      "raw": "raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt",
+      "dong": 140,
+      "sha256": "a4447be5d95eb073857cb8cba8f0e58a500de1c283016c76cfdedb0d1b2bb133",
+      "nguon": "《淵海子平》: https://zh.wikisource.org/wiki/淵海子平, revid 2593607 (bản thảo: raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt; dòng 140; sha256 a4447be5d95e; truy cập 27/12/2026). Trích: 「征者，战也；如臣触其君，乃下犯上之意。日干支冲剋太岁曰征，运支干伤冲太岁亦曰征，太岁干支冲日干支者亦曰征；但看八字有无救助。仔细推详，百发百中」",
+      "trich": "征者，战也；如臣触其君，乃下犯上之意。日干支冲剋太岁曰征，运支干伤冲太岁亦曰征，太岁干支冲日干支者亦曰征；但看八字有无救助。仔细推详，百发百中",
+      "dich": "Chanh là chiến đấu; như tôi xúc phạm vua, ý là dưới phạm trên. Can chi ngày xung khắc Thái Tuế gọi là Chanh (征), địa chi, thiên can của vận làm tổn thương, xung Thái Tuế cũng gọi là Chanh, can chi Thái Tuế xung can chi ngày cũng gọi là Chanh; chỉ cần xem bát tự có cứu giúp hay không. Suy xét kỹ càng, trăm phát trăm trúng."
+    },
+    {
+      "id": "d14",
+      "tenNguon": "《淵海子平》 · 論征太歲",
+      "raw": "raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt",
+      "dong": 144,
+      "sha256": "a4447be5d95eb073857cb8cba8f0e58a500de1c283016c76cfdedb0d1b2bb133",
+      "nguon": "《淵海子平》: https://zh.wikisource.org/wiki/淵海子平, revid 2593607 (bản thảo: raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt; dòng 144; sha256 a4447be5d95e; truy cập 27/12/2026). Trích: 「日干支合太岁干支曰晦，岁运合岁干亦然；遇此者主晦气，一年反覆、欲速不达」",
+      "trich": "日干支合太岁干支曰晦，岁运合岁干亦然；遇此者主晦气，一年反覆、欲速不达",
+      "dich": "Can chi ngày hợp can chi Thái Tuế gọi là hối (晦气 — hơi u), vận hợp can năm cũng vậy; gặp điều này chủ về hơi u, một năm trớ trựa, muốn nhanh mà không đạt.",
+      "dichGhiChu": "Phiên chính (GLM-5.4) đã đối chiếu với nguyên văn và sửa so với bản nháp của flash: gọi là Hối (晦气); chủ về hối khí,"
+    },
+    {
+      "id": "e01",
+      "tenNguon": "《神峰通考》 · 論大運",
+      "raw": "raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt",
+      "dong": 1965,
+      "sha256": "c24b81c59991bcb7a9d3c7e1b4fdd14eeb483b84347777bd2e5ac39d50f0539c",
+      "nguon": "《神峰通考》: https://zh.wikisource.org/wiki/神峰通考, revid 1378606 (bản thảo: raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt; dòng 1965; sha256 c24b81c59991; truy cập 27/12/2026). Trích: 「或甲乙得寅卯运，名曰动劫财败财，主克父乃克妻破财争斗之事。行丙丁巳午运，主吉庆增产。辰戌丑未戊己财运，主名皆通。此乃死法譬喻，须随格局喜忌推之，其验如神，不宜与太岁相克，若岁冲运又吉，运冲岁则甚不利，岁运相生者吉」",
+      "trich": "或甲乙得寅卯运，名曰动劫财败财，主克父乃克妻破财争斗之事。行丙丁巳午运，主吉庆增产。辰戌丑未戊己财运，主名皆通。此乃死法譬喻，须随格局喜忌推之，其验如神，不宜与太岁相克，若岁冲运又吉，运冲岁则甚不利，岁运相生者吉",
+      "dich": "Hoặc Giáp Ất gặp vận Dần Mão, gọi là Kiếp tài bại tài [chú: bản in chép 動], chủ khắc cha cùng khắc vợ, phá tài tranh đấu; hành vận Bính Đinh Tỵ Ngọ, chủ cát tường, tăng thêm sản nghiệp; vận Tài Thìn Tuất Sửu Mùi, Mậu Kỷ, chủ danh đều thông. Đây là phép ví dụ cố định, phải theo hỷ kỵ của cách cục mà suy, linh nghiệm như thần; không nên tương khắc với Thái Tuế — nếu năm xung vận thì lại cát, vận xung năm thì rất bất lợi; vận và năm tương sinh thì cát."
+    },
+    {
+      "id": "e02",
+      "tenNguon": "《神峰通考》 · 論太歲",
+      "raw": "raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt",
+      "dong": 1969,
+      "sha256": "c24b81c59991bcb7a9d3c7e1b4fdd14eeb483b84347777bd2e5ac39d50f0539c",
+      "nguon": "《神峰通考》: https://zh.wikisource.org/wiki/神峰通考, revid 1378606 (bản thảo: raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt; dòng 1969; sha256 c24b81c59991; truy cập 27/12/2026). Trích: 「太岁，乃天中天子，甚不可犯之，若犯之则凶，云日犯岁君，灾殃必重，五行有救，其年反必为财，如甲日见戊土太岁是也」",
+      "trich": "太岁，乃天中天子，甚不可犯之，若犯之则凶，云日犯岁君，灾殃必重，五行有救，其年反必为财，如甲日见戊土太岁是也",
+      "dich": "Thái Tuế là vua của trời, rất không thể phạm; nếu phạm thì hung. Có câu: nhật can phạm tuế quân, tai ương ắt nặng; ngũ hành có cứu, năm đó ngược lại ắt thành tài — như ngày Giáp gặp Thái Tuế là thổ Mậu là vậy."
+    },
+    {
+      "id": "e03",
+      "tenNguon": "《神峰通考》 · 神煞 · 伏吟",
+      "raw": "raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt",
+      "dong": 2525,
+      "sha256": "c24b81c59991bcb7a9d3c7e1b4fdd14eeb483b84347777bd2e5ac39d50f0539c",
+      "nguon": "《神峰通考》: https://zh.wikisource.org/wiki/神峰通考, revid 1378606 (bản thảo: raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt; dòng 2525; sha256 c24b81c59991; truy cập 27/12/2026). Trích: 「解曰：子丑寅卯辰巳午未申酉戌亥，子丑寅卯辰巳午未申酉戌亥,对字推之,即为伏吟」",
+      "trich": "解曰：子丑寅卯辰巳午未申酉戌亥，子丑寅卯辰巳午未申酉戌亥,对字推之,即为伏吟",
+      "dich": "Giải nói: Tý Sửu Dần Mão Thìn Tỵ Ngọ Mùi Thân Dậu Tuất Hợi, Tý Sửu Dần Mão Thìn Tỵ Ngọ Mùi Thân Dậu Tuất Hợi — đối chiếu từng chữ (cùng chữ) mà suy thì là phục ngâm."
+    },
+    {
+      "id": "e04",
+      "tenNguon": "《神峰通考》 · 神煞 · 返吟",
+      "raw": "raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt",
+      "dong": 2527,
+      "sha256": "c24b81c59991bcb7a9d3c7e1b4fdd14eeb483b84347777bd2e5ac39d50f0539c",
+      "nguon": "《神峰通考》: https://zh.wikisource.org/wiki/神峰通考, revid 1378606 (bản thảo: raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt; dòng 2527; sha256 c24b81c59991; truy cập 27/12/2026). Trích: 「解曰：子丑寅卯辰巳午未申酉戌亥，午未申酉戌亥子丑寅卯辰巳,冲宫推之,即为返吟」",
+      "trich": "解曰：子丑寅卯辰巳午未申酉戌亥，午未申酉戌亥子丑寅卯辰巳,冲宫推之,即为返吟",
+      "dich": "Giải nói: Tý Sửu Dần Mão Thìn Tỵ Ngọ Mùi Thân Dậu Tuất Hợi, Ngọ Mùi Thân Dậu Tuất Hợi Tý Sửu Dần Mão Thìn Tỵ — đối chiếu cung xung mà suy thì là phản ngâm."
+    },
+    {
+      "id": "e05",
+      "tenNguon": "《神峰通考》 · 神煞 · 伏吟返吟",
+      "raw": "raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt",
+      "dong": 2529,
+      "sha256": "c24b81c59991bcb7a9d3c7e1b4fdd14eeb483b84347777bd2e5ac39d50f0539c",
+      "nguon": "《神峰通考》: https://zh.wikisource.org/wiki/神峰通考, revid 1378606 (bản thảo: raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt; dòng 2529; sha256 c24b81c59991; truy cập 27/12/2026). Trích: 「书云：“返吟伏吟，哭泣淋淋。不伤自己，也损他人。”」",
+      "trich": "书云：“返吟伏吟，哭泣淋淋。不伤自己，也损他人。”",
+      "dich": "Sách nói: “Phản ngâm phục ngâm, khóc lóc ròng rã; không hại mình thì cũng tổn hại người khác.”"
+    },
+    {
+      "id": "e06",
+      "tenNguon": "《神峰通考》 · 神煞 · 伏吟返吟",
+      "raw": "raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt",
+      "dong": 2531,
+      "sha256": "c24b81c59991bcb7a9d3c7e1b4fdd14eeb483b84347777bd2e5ac39d50f0539c",
+      "nguon": "《神峰通考》: https://zh.wikisource.org/wiki/神峰通考, revid 1378606 (bản thảo: raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt; dòng 2531; sha256 c24b81c59991; truy cập 27/12/2026). Trích: 「其法如子年生人，遇流年岁君是子，即为伏吟。如子年生人，遇流年岁君是午，即为反吟，余皆例推」",
+      "trich": "其法如子年生人，遇流年岁君是子，即为伏吟。如子年生人，遇流年岁君是午，即为反吟，余皆例推",
+      "dich": "Phép như người sinh năm Tý gặp năm có tuế quân là Tý thì là phục ngâm; như người sinh năm Tý gặp năm tuế quân là Ngọ thì là phản ngâm; còn lại suy theo lệ."
+    },
+    {
+      "id": "e07",
+      "tenNguon": "《神峰通考》 · 神煞 · 伏吟返吟",
+      "raw": "raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt",
+      "dong": 2533,
+      "sha256": "c24b81c59991bcb7a9d3c7e1b4fdd14eeb483b84347777bd2e5ac39d50f0539c",
+      "nguon": "《神峰通考》: https://zh.wikisource.org/wiki/神峰通考, revid 1378606 (bản thảo: raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt; dòng 2533; sha256 c24b81c59991; truy cập 27/12/2026). Trích: 「《古歌云》：伏吟之杀不堪闻，运限如逢一例论。又云：返吟不但害妻儿，家活难成卓立迟」",
+      "trich": "《古歌云》：伏吟之杀不堪闻，运限如逢一例论。又云：返吟不但害妻儿，家活难成卓立迟",
+      "dich": "《Cổ ca》 nói: Sát phục ngâm nghe mà rờn rợn, vận hạn gặp thì luận như nhau. Lại nói: Phản ngâm không chỉ hại vợ con, cơ nghiệp khó thành, lập thân muộn."
+    },
+    {
+      "id": "e08",
+      "tenNguon": "《神峰通考》 · 繼善篇",
+      "raw": "raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt",
+      "dong": 3717,
+      "sha256": "c24b81c59991bcb7a9d3c7e1b4fdd14eeb483b84347777bd2e5ac39d50f0539c",
+      "nguon": "《神峰通考》: https://zh.wikisource.org/wiki/神峰通考, revid 1378606 (bản thảo: raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt; dòng 3717; sha256 c24b81c59991; truy cập 27/12/2026). Trích: 「劫财羊刃，切忌时逢。岁运并临，灾殃立至。」",
+      "trich": "劫财羊刃，切忌时逢。岁运并临，灾殃立至。",
+      "dich": "Kiếp tài, Dương nhận, kỵ nhất ở trụ giờ; vận và năm cùng đến thì tai ương lập tức tới."
+    }
+  ]
+}

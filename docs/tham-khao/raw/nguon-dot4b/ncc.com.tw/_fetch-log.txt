@@ -1,0 +1,2 @@
+url	file	http	bytes	sha256	last-modified	ngay_tai
+https://www.ncc.com.tw/fate/paleo/bg/bg_37.htm	bat-zi-co-van-than-sat.html	200	31045	4509aa89a3b310f6a3de20c642231457998d572b5ddead3cb1d250f7e2675851	Fri, 14 Sep 2018 00:59:59 GMT	2026-12-27 22:24 +0700

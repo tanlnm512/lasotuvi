@@ -1,0 +1,472 @@
+{
+  "tieuDe": "Báo cáo Tử Vi Đẩu Số toàn tập — đối chiếu iztro 2.7.1",
+  "ngayLap": "2026-12-27",
+  "1_saoTheoNhom": {
+    "tongMuc": 126,
+    "daAnTrenLa": 122,
+    "nhanHoa": 4,
+    "chính tinh": {
+      "so": 14,
+      "ten": [
+        "Tử Vi",
+        "Thiên Cơ",
+        "Thái Dương",
+        "Vũ Khúc",
+        "Thiên Đồng",
+        "Liêm Trinh",
+        "Thiên Phủ",
+        "Thái Âm",
+        "Tham Lang",
+        "Cự Môn",
+        "Thiên Tướng",
+        "Thiên Lương",
+        "Thất Sát",
+        "Phá Quân"
+      ]
+    },
+    "phụ tinh": {
+      "so": 8,
+      "ten": [
+        "Tả Phụ",
+        "Hữu Bật",
+        "Văn Xương",
+        "Văn Khúc",
+        "Thiên Khôi",
+        "Thiên Việt",
+        "Lộc Tồn",
+        "Thiên Mã"
+      ]
+    },
+    "lục sát": {
+      "so": 6,
+      "ten": [
+        "Kình Dương",
+        "Đà La",
+        "Hỏa Tinh",
+        "Linh Tinh",
+        "Địa Không",
+        "Địa Kiếp"
+      ]
+    },
+    "tạp quỹ": {
+      "so": 46,
+      "ten": [
+        "Hồng Loan",
+        "Thiên Hỷ",
+        "Hàm Trì",
+        "Hoa Cái",
+        "Cô Thần",
+        "Quả Túc",
+        "Phi Liêm",
+        "Phá Toái",
+        "Thiên Khốc",
+        "Thiên Hư",
+        "Long Trì",
+        "Phượng Các",
+        "Thiên Đức",
+        "Nguyệt Đức",
+        "Niên Giải",
+        "Kiếp Sát",
+        "Thiên Không",
+        "Tuần Không",
+        "Triệt Không",
+        "Thiên Diêu",
+        "Thiên Y",
+        "Thiên Hình",
+        "Thiên Giải",
+        "Địa Giải",
+        "Giải Thần",
+        "Thiên Vu",
+        "Thiên Nguyệt",
+        "Âm Sát",
+        "Tam Thai",
+        "Bát Tọa",
+        "Ân Quang",
+        "Thiên Quý",
+        "Thai Phụ",
+        "Phong Cáo",
+        "Thiên Quan",
+        "Thiên Phúc",
+        "Thiên Trù",
+        "Quốc Ấn",
+        "Đường Phù",
+        "Thiên Tài",
+        "Thiên Thọ",
+        "Thiên Thương",
+        "Thiên Sứ",
+        "Thiên La",
+        "Địa Võng",
+        "Đẩu Quân"
+      ]
+    },
+    "vòng-12-cung": {
+      "so": 48,
+      "ten": [
+        "Trường Sinh",
+        "Mộc Dục",
+        "Quan Đới",
+        "Lâm Quan",
+        "Đế Vượng",
+        "Suy",
+        "Bệnh",
+        "Tử",
+        "Mộ",
+        "Tuyệt",
+        "Thai",
+        "Dưỡng",
+        "Bác Sĩ",
+        "Lực Sĩ",
+        "Thanh Long",
+        "Tiểu Hao",
+        "Tướng Quân",
+        "Tấu Thư",
+        "Phi Liêm (vòng Bác Sĩ)",
+        "Hỷ Thần",
+        "Bệnh Phù",
+        "Đại Hao",
+        "Phục Binh",
+        "Quan Phủ",
+        "Thái Tuế",
+        "Thiếu Dương",
+        "Tang Môn",
+        "Thiếu Âm",
+        "Quan Phù",
+        "Tử Phù",
+        "Tuế Phá",
+        "Long Đức",
+        "Bạch Hổ",
+        "Phúc Đức",
+        "Điếu Khách",
+        "Trực Phù",
+        "Tướng Tinh",
+        "Bàn An",
+        "Tuế Dịch",
+        "Tức Thần",
+        "Hoa Cái (vòng Tướng Tinh)",
+        "Kiếp Sát (vòng Tướng Tinh)",
+        "Tai Sát",
+        "Thiên Sát",
+        "Chỉ Bối",
+        "Hàm Trì (vòng Tướng Tinh)",
+        "Nguyệt Sát",
+        "Vong Thần"
+      ]
+    },
+    "lộc-quyền-khoa-kỵ": {
+      "so": 4,
+      "ten": [
+        "Hóa Lộc",
+        "Hóa Quyền",
+        "Hóa Khoa",
+        "Hóa Kỵ"
+      ]
+    },
+    "vong12Cung": {
+      "Trường Sinh": [
+        "Trường Sinh",
+        "Mộc Dục",
+        "Quan Đới",
+        "Lâm Quan",
+        "Đế Vượng",
+        "Suy",
+        "Bệnh",
+        "Tử",
+        "Mộ",
+        "Tuyệt",
+        "Thai",
+        "Dưỡng"
+      ],
+      "Bác Sĩ": [
+        "Bác Sĩ",
+        "Lực Sĩ",
+        "Thanh Long",
+        "Tiểu Hao",
+        "Tướng Quân",
+        "Tấu Thư",
+        "Phi Liêm (vòng Bác Sĩ)",
+        "Hỷ Thần",
+        "Bệnh Phù",
+        "Đại Hao",
+        "Phục Binh",
+        "Quan Phủ"
+      ],
+      "Thái Tuế": [
+        "Thái Tuế",
+        "Thiếu Dương",
+        "Tang Môn",
+        "Thiếu Âm",
+        "Quan Phù",
+        "Tử Phù",
+        "Tuế Phá",
+        "Long Đức",
+        "Bạch Hổ",
+        "Phúc Đức",
+        "Điếu Khách",
+        "Trực Phù"
+      ],
+      "Tướng Tinh": [
+        "Tướng Tinh",
+        "Bàn An",
+        "Tuế Dịch",
+        "Tức Thần",
+        "Hoa Cái (vòng Tướng Tinh)",
+        "Kiếp Sát (vòng Tướng Tinh)",
+        "Tai Sát",
+        "Thiên Sát",
+        "Chỉ Bối",
+        "Hàm Trì (vòng Tướng Tinh)",
+        "Nguyệt Sát",
+        "Vong Thần"
+      ]
+    },
+    "khoQuyetNull": {
+      "so": 19,
+      "ten": [
+        "Bàn An",
+        "Chỉ Bối",
+        "Hoa Cái (vòng Tướng Tinh)",
+        "Hàm Trì (vòng Tướng Tinh)",
+        "Kiếp Sát (vòng Tướng Tinh)",
+        "Nguyệt Sát",
+        "Nguyệt Đức",
+        "Niên Giải",
+        "Phi Liêm",
+        "Tai Sát",
+        "Thiên Nguyệt",
+        "Thiên Sát",
+        "Thiên Vu",
+        "Thiên Đức",
+        "Tuế Dịch",
+        "Tướng Tinh",
+        "Tức Thần",
+        "Vong Thần",
+        "Âm Sát"
+      ],
+      "ghiChu": "\"chỉ có iztro\": không tìm thấy khẩu quyết/bảng trong 34 trang giáo trình đã tải; an theo iztro (+ cổ thư Toàn Tập khi có)."
+    },
+    "file": [
+      "dai-han-luu-nien.json",
+      "sao-phu-tinh.json",
+      "sao-tap-quy.json",
+      "sao-theo-cuc.json",
+      "sao-vong-12-cung.json",
+      "thang-nhuan.json",
+      "tu-hoa.json",
+      "tu-vi.json"
+    ]
+  },
+  "2_iztro": {
+    "version": "2.7.1",
+    "tag": "v2.7.1",
+    "license": "MIT",
+    "commit": "1a7f2a9e37b0eef91d4928e37aa3c768102a6f39",
+    "repo": "https://github.com/SylarLong/iztro",
+    "maNguonLuu": "docs/tham-khao/raw/iztro/ (126 file, COMMIT.txt, blob sha1 đối chiếu GitHub Trees API)",
+    "viTriMaAnSao": "src/star/ (location.ts, decorativeStar.ts, ...) — brief ghi src/lib/star/, ở tag v2.7.1 thư mục là src/star/",
+    "config": {
+      "yearDivide": "normal",
+      "horoscopeDivide": "normal",
+      "dayDivide": "current",
+      "ageDivide": "normal",
+      "algorithm": "default",
+      "language": "vi-VN",
+      "mutagens": {
+        "Nhâm": [
+          "Thiên Lương",
+          "Tử Vi",
+          "Thiên Phủ",
+          "Vũ Khúc"
+        ]
+      }
+    },
+    "fixLeapTheoCheDoThangNhuan": {
+      "theo-so-thang": false,
+      "nua-thang": true
+    },
+    "gioiTinhTruyenVao": "'male' | 'female'",
+    "ghiChu": [
+      "Brief ghi horoscopeDivide: 'forward' — iztro 2.7.1 chỉ nhận 'normal' | 'exact' (ném lỗi \"invalid horoscopeDivide.\") nên test dùng 'normal'.",
+      "mutagens: Hóa Khoa tuổi Nhâm của iztro mặc định là Tả Phụ; test cấu hình thành Thiên Phủ theo giáo trình Bài 10 để hai bên so được nhãn tứ hóa.",
+      "package.json nhận range ^2.7.1 do npm tự ghi khi cài -D iztro@2.7.1; package-lock.json ghim đúng 2.7.1 (ngoài phạm vi sửa nên không đổi thành version ghim)."
+    ]
+  },
+  "3_thangNhuan": {
+    "cheDoMacDinh": "theo-so-thang",
+    "cheDo": {
+      "theo-so-thang": {
+        "ten": "Tháng nhuận tính theo số tháng",
+        "moTa": "Người sinh tháng nhuận tháng n được tính như sinh tháng n (không lùi, không tiến).",
+        "nguon": "Quy ước sẵn có của engine từ bản MVP (tháng nhuận vẫn dùng số tháng); giáo trình không nêu quy ước nào nên giữ nguyên.",
+        "iztroFixLeap": false
+      },
+      "nua-thang": {
+        "ten": "Chia nửa tháng nhuận",
+        "moTa": "Người sinh tháng nhuận tháng n: ngày 1–15 tính như tháng n, ngày 16 trở đi tính như tháng n + 1 (tháng 13 quay về tháng 1).",
+        "nguon": "iztro 2.7.1 — nguyên văn chú thích fixLunarMonthIndex: \"若调整闰月，则闰月的前15天按上月算，后面天数按下月算 / 比如 闰二月 时，fixLeap 为 true 时 闰二月十五(含)前 的月份按二月算，之后的按三月算\" (đây là chế độ mặc định của iztro).",
+        "iztroFixLeap": true
+      }
+    },
+    "quyUocThangNhuan": "Tháng nhuận tính theo số tháng (người sinh tháng nhuận tháng n được tính như tháng n). Giáo trình không nêu quy ước tháng nhuận nên engine giữ quy ước sẵn có; khớp iztro khi tắt fixLeap.",
+    "timKiem": "Đã tìm \"nhuận\" trong 34 trang giáo trình đã tải (bài 1–15, vòng Thái Tuế, vòng Trường Sinh, cổ thư Toàn Tập phần 1–3, 8...) và tìm trên tuvisaigon.vn: không có bài nào của giáo trình nêu quy ước tháng nhuận cho lá số Tử Vi.",
+    "ghiChu": [
+      "Chọn qua tuyChinh.thangNhuan: 'theo-so-thang' (mặc định) hoặc 'nua-thang'; kết quả ghi ở lsv.thangNhuan {thangAm, laThangNhuan, thangHieuDung, cheDo} và lsv.quyUocThangNhuan.",
+      "Tý muộn (23:00–23:59): engine giữ ngày hiện tại (khớp iztro dayDivide=\"current\"); giáo trình Bài 4 chỉ ghi \"Giờ Tí: 23:00-01:00\"."
+    ],
+    "tyMuon": "Sinh 23:00–23:59: tính là giờ Tý của chính ngày hôm đó (không đổi sang ngày mai). Giáo trình không nêu riêng; đây là quy ước sẵn có của engine cho Tử Vi, khớp iztro dayDivide = \"current\". (Lá số Tử Bình của engine dùng cách đổi ngày tại giờ Tý — sect = 1 — hai loại lá số dùng hai quy ước khác nhau.)"
+  },
+  "4_doiChieuIzTro": {
+    "fileTest": "packages/engine/tests/tu-vi-full.test.ts",
+    "seed": 20261226,
+    "soLa": 352,
+    "thanhPhanBoMau": {
+      "ngauNhien": "300 mốc (năm 1936–2035, tháng 1–12, ngày 1–28, giờ 0–23, phút 0/30, nam nữ ngẫu nhiên)",
+      "cotMocCanNam": "10 mốc, đủ 10 can năm (1984 Giáp … 1993 Quý)",
+      "thangNhuan": "34 mốc: 17 năm có tháng nhuận 1990–2035 × 2 nửa (ngày 8 và ngày 22 của tháng nhuận)",
+      "tyMuon": "8 mốc giờ 23:15"
+    },
+    "phu": {
+      "cuc": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "canNam": 10,
+      "gio": 12,
+      "thangAm": 12,
+      "laThangNhuan": 42,
+      "thangNhuanGap": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11
+      ],
+      "amDuong": [
+        "dương nam",
+        "âm nam",
+        "dương nữ",
+        "âm nữ"
+      ],
+      "tyMuon": 26
+    },
+    "soCungSo": 4224,
+    "soLuuNienLaNam": 1056,
+    "soLech": {
+      "menhThanCuc": {
+        "lech": 0,
+        "tren": 352
+      },
+      "tapSaoTaiTungChi": {
+        "lech": 0,
+        "tren": 4224,
+        "ghiChu": "sau khi tách 5 nhóm khác biệt trường phái đã ghi nhận (mục 5); trước khi tách: Hỏa Tinh lệch 122/352 lá, Linh Tinh 153/352, Giải Thần 352/352, Triệt 352/352 (iztro dùng 2 sao Triệt Lộ + Không Vong, vị trí chỉ trùng nhóm tuổi Mậu–Quý), Tuần Không 352/352 (iztro 1 cung luôn thuộc cặp 2 cung của engine)"
+      },
+      "tuHoa": {
+        "lech": 0,
+        "tren": 352,
+        "nhan": 1408
+      },
+      "daiHanTuoiVaCanChi": {
+        "lech": 0,
+        "tren": 4224
+      },
+      "luuNien_12Cung_ThaiTue_TuongTinh_TuoiMu_CungHan": {
+        "lech": 0,
+        "tren": 1056
+      },
+      "thangNhuanCheDoNuaThang_fixLeapTrue": {
+        "lech": 0,
+        "tren": 42
+      },
+      "thangNhuanCheDoMacDinh_fixLeapFalse": {
+        "lech": 0,
+        "tren": 42
+      }
+    },
+    "loiDataTimDuocNhoDoiChieu": [
+      "sao-tap-quy.json Phá Toái: bảng tra bị lệch 1 vị trí → sửa theo cổ thư §46 (Tý Ngọ Mão Dậu → Tỵ; Dần Thân Tỵ Hợi → Dậu; Thìn Tuất Sửu Mùi → Sửu), trùng iztro.",
+      "sao-vong-12-cung.json vòng Thái Tuế: trường tenIztroVi bị lệch 1 vị trí → sửa theo thứ tự ts12shen của iztro.",
+      "tu-hoa.json: bổ sung URL commit vào nguonIztro của 4 nhãn tứ hóa."
+    ],
+    "testKhac": {
+      "tuViFull": 32,
+      "tuViCu": 16,
+      "toanBoSuite": "17 file / 284 test pass",
+      "typecheckRoot": "0 lỗi (engine, be, web)",
+      "asAnyTrongFileViet": 0
+    }
+  },
+  "5_khacTruongPhai_ChuaPhu": [
+    "Hỏa Tinh – Linh Tinh: engine theo Bài 14 (dương nam/âm nữ đếm Hỏa thuận, Linh nghịch; âm nam/dương nữ ngược lại); iztro và cổ thư §25 luôn thuận.",
+    "Giải Thần: engine an cùng Phượng Các (Bài 13, theo chi năm); iztro an theo tháng sinh.",
+    "Triệt Không: engine tính theo THÁNG (Bài 15: Giáp–Kỷ → Tuất Hợi, Mậu–Quý → Tý Sửu; 3 nhóm Ất–Canh, Bính–Tân, Đinh–Nhâm là suy diễn theo đúng phương pháp, ghi trong ghiChu); iztro và cổ thư §39 an theo can năm bằng 2 sao Triệt Lộ + Không Vong — chỉ trùng nhóm Mậu–Quý.",
+    "Tuần Không: engine an 2 cung (Bài 15, cổ thư §38); iztro chỉ đánh 1 cung (đầu cặp).",
+    "Hóa Khoa tuổi Nhâm: engine = Thiên Phủ (Bài 10); iztro mặc định = Tả Phụ (biến thể ghi ở tu-hoa.json).",
+    "Khôi – Việt tuổi Canh–Tân: giáo trình nêu 2 trường phái nhưng bảng là ảnh đã chết; engine theo cổ thư §23 + iztro (Khôi Sửu, Việt Mùi).",
+    "19 sao chỉ có iztro (khoQuyet null, ghi \"chỉ có iztro\"): vòng Tướng Tinh (12 sao) + Phi Liêm, Thiên Đức, Nguyệt Đức, Niên Giải, Thiên Vu, Thiên Nguyệt, Âm Sát.",
+    "9 sao chỉ có trong giáo trình, iztro không có (loại khỏi phép so): Quốc Ấn, Đường Phù, Thiên Y, Thiên Giải, Địa Giải, Thiên La, Địa Võng, Đẩu Quân, Kiếp Sát bản mệnh (iztro chỉ an ở thuật toán zhongzhou).",
+    "Chưa phủ: Lưu Hà và Lưu niên Văn Tinh (bảng ảnh giáo trình đã chết, không có nguồn thay); Tiểu hạn; lưu diệu (Vận/Lưu sao); Mệnh Chủ/Thân Chủ; độ sáng sao; các sao chỉ có ở iztro zhongzhou (Tuần Trung, Triệt Không 截空); Đại Hao cổ thư §45.",
+    "Nguồn: 34 trang giáo trình lưu ở docs/tham-khao/raw/tu-vi-giao-trinh/ (tuvisaigon.vn 30, hocvienlyso.org 4), ngày truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); nhiều bảng an sao là ảnh trên hocvienlyso.org đã 404 — bảng lấy từ iztro + cổ thư Toàn Tập và ghi rõ trong nguonGiaoTrinh.",
+    "Đã sửa lỗi data cũ: Lộc Tồn tuổi Nhâm/Quý bị đảo trong phu-tinh.json cũ (Nhâm → Hợi, Quý → Tý); ví dụ Tử Vi 1 ở tu-vi.json ghi b = 3 → b = 2; phu-tinh.json gộp vào sao-phu-tinh.json."
+  ],
+  "6_exportMoiTuViTs": {
+    "giaTri": [
+      "CAC_SAO_AN_SAO",
+      "CHE_DO_THANG_NHUAN",
+      "CHE_DO_THANG_NHUAN_CT",
+      "CHE_DO_THANG_NHUAN_MAC_DINH",
+      "DANH_MUC_SAO",
+      "LOAI_HOA_THEO_TEN",
+      "THU_TU_12_CUNG",
+      "anDaiHan",
+      "anSao",
+      "buildLaSoTuVi",
+      "chiMotSao",
+      "chiTuyVi",
+      "huongDaiHan",
+      "laDuongNamAmNu",
+      "laSoTuViTomTat",
+      "luuNienTuVi",
+      "luuVongTheoNam",
+      "nguHanhCucCuaCung",
+      "thangHieuDung"
+    ],
+    "giuNguyenTuBanCu": [
+      "idxChi",
+      "CAN",
+      "CHI",
+      "canNguHanh"
+    ],
+    "kieu": [
+      "AnTheo",
+      "BoiCanhAnSao",
+      "CheDoThangNhuan",
+      "Chieu",
+      "ChieuAmDuong",
+      "CungLuuNien",
+      "CungTuVi",
+      "DaiHan",
+      "KetQuaAnSao",
+      "LaSoTuVi",
+      "LoaiHoa",
+      "LuuNienTuViKetQua",
+      "NhomSao",
+      "Sao",
+      "SaoCuaVong",
+      "SaoTatCa",
+      "SaoVongLuuNien",
+      "ThongTinCheDoThangNhuan",
+      "ThongTinThangNhuan",
+      "TuyChinhTuVi",
+      "Vong",
+      "VongCung"
+    ],
+    "goiYBarrel": "Thay dòng `export { buildLaSoTuVi, type LaSoTuVi, type CungTuVi } from '../tu-vi';` bằng `export * from '../tu-vi';` (không trùng tên với export hiện có của barrel)."
+  }
+}

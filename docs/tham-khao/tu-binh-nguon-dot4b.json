@@ -1,0 +1,2928 @@
+{
+ "nguonDanhSach": "Nghiên cứu nguồn đợt 4b — 27/12/2026 22:20–23:30 GMT+7 (9 thần sát \"chỉ nguồn Việt\", 6 tên chưa nạp, Tử Vi C3/C4). MỌI `trich` là chuỗi con NGUYÊN VĂN cắt bằng CHƯƠNG TRÌNH (raw/_cong-cu-dot4b/build_dot4b.py: cut(text, mốc_đầu, mốc_cuối) / exact(text, chuỗi); assert chuỗi con; verify_dot4b.py kiểm lại) từ file raw; đường dẫn raw tính từ docs/tham-khao/; dong 1-based; sha256 của file raw; ngayTai = giờ ghi trong _fetch-log gần file hoặc mtime (GMT+7). MỌI `bang` dựng bằng chương trình từ trich (parse_wiki_row / parse_seq10 / parse_koujue / parse_season_days / parse_cn_month_rule / parse_pairs_gz) rồi so TỪNG Ô với bảng engine packages/engine/data/rules/than-sat.json (CHỈ ĐỌC, sha256 0b244922745b7d238d1b8452d6907cfa6cf0ecf2b505faac7c7b44a0b59657eb). Phương pháp: (1) grep bằng chương trình TOÀN BỘ raw .txt đã tải (scan_raw.py: 142 file cổ thư ở than-sat-co-thu/, than-sat-co-thu-web/, than-sat-dot3/, tu-vi-co-thu/; scan_vn.py: 406 file tiếng Việt) — KHÔNG tải lại 圖書集成 vì đủ q563–q630 từ đợt 2; (2) Wikisource API list=search (ws_search.py, nghỉ 6 giây; chính sách 429: chờ 60 giây, tối đa 2 lần thử lại rồi ghi lại và chuyển) — phiên này 6/6 truy vấn HTTP 200, KHÔNG gặp 429; (3) nguồn hiện đại độc lập: curl → html → text (fetch_page.py, nghỉ 3,2 giây). Site đã dừng: baike.baidu.com (403), zhuanlan.zhihu.com (403), lyso.vn (404), m.douban.com (chống bot). KHÔNG dùng ảnh nào. KHÔNG suy diễn, KHÔNG điền từ trí nhớ; mâu thuẫn ghi hết. Từ khóa Hán trong daThu là TỪ KHÓA TÌM KIẾM, không phải trích dẫn.",
+ "mucTieu": {
+  "A": {
+   "vanXuong": {
+    "id": "vanXuong",
+    "ten": "Văn Xương",
+    "tenHan": "文昌",
+    "bangEngine": {
+     "Giáp": "Tỵ",
+     "Ất": "Ngọ",
+     "Bính": "Thân",
+     "Mậu": "Thân",
+     "Đinh": "Dậu",
+     "Kỷ": "Dậu",
+     "Canh": "Hợi",
+     "Tân": "Tý",
+     "Nhâm": "Dần",
+     "Quý": "Mão"
+    },
+    "kieuEngine": "canTraBang",
+    "truEngine": [
+     "nien",
+     "nhat"
+    ],
+    "trangThai": "có cổ thư — khớp (選擇紀要 10/10) + có cổ thư — LỆCH (果老星宗 q568/q587: Tân → 戌, engine Tý)",
+    "trich": [
+     "===歲貴<sub>陰陽</sub>ㆍ歲祿ㆍ文昌星ㆍ文曲星===\n{|class=\"wikitable\"\n|-\n|{{*|年干。橫看。}}||甲||乙||丙||丁||戊||己||庚||辛||壬||癸\n|-\n|歲陽貴||未||申||酉||亥||丑||子||丑||寅||卯||巳\n|-\n|歲陰貴||丑||子||亥||酉||未||申||未||午||巳||卯\n|-\n|歲祿||寅||卯||巳||午||巳||午||申||酉||亥||子\n|-\n|文昌星{{*|祿前四位。}}||巳||午||申||酉||申||酉||亥||子||寅||卯",
+     "### 文昌〈此星入垣主大貴〉\n\n甲乙巳午報君知，丙戊申宮丁巳雞。\n\n庚豬辛犬壬逢虎，癸人見兔入雲梯。\n\n文昌者，乃天干生地支所藏之人元也。甲生丙在巳，乙生丁在午，丙生戊，戊生庚在申，丁生己，己生辛在酉，庚生壬在亥，壬生甲在寅，癸生乙在卯，獨辛不以生，而以戌為文昌，戌在辛之方位，以其有從魁河魁夾之也",
+     "《文昌星例》詩曰：「甲乙巳午報君知，丙戊申宮丁己雞，庚豬辛戌壬逢虎，癸人見兔上雲梯。」",
+     "| 神煞 | 含義 | 甲 | 乙 | 丙 | 丁 | 戊 | 己 | 庚 | 辛 | 壬 | 癸 |\n\n| 貴人 | 相助的人 | 丑未 | 子申 | 亥酉 | 亥酉 | 丑未 | 子申 | 丑未 | 午寅 | 卯巳 | 卯巳 |\n\n| 文昌 | 聰明好學 | 巳 | 午 | 申 | 酉 | 申 | 酉 | 亥 | 子 | 寅 | 卯 |",
+     "甲乙巳午报君知，丙戊申宫丁己鸡。庚猪辛鼠壬逢虎，癸人见卯入云梯",
+     "Cách tra là lấy can ngày, can năm làm chuẩn để tra các địa chi trong Tứ trụ .\n\nCan ngày, năm giáp thấy tị ; Can ngày, năm ất thấy ngọ ; Can ngày, năm bính, mậu\nthấy thân ; Can ngày, năm đinh, tị thấy dậu ; Can ngày, năm canh thấy hợi ; Can ngày, năm tân thấy tí ; Can ngày, năm nhâm\nthấy dần ; Can ngày, năm hợi thấy mão ;"
+    ],
+    "nguon": [
+     {
+      "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+      "ten": "選擇紀要/上編 (Wikisource) — bảng 歲貴·歲祿·文昌星·文曲星 (年干。橫看)",
+      "url": "https://zh.wikisource.org/wiki/選擇紀要/上編",
+      "raw": "raw/than-sat-co-thu-web/05-tuyen-trach-ky-yeu-thuong-bien.wiki.txt",
+      "dong": "780-791",
+      "sha256": "dacc90e7cdc7f38bac3dd32093a4fd4ef1e90e94b696c4e5b05907fbf240f8b5",
+      "ngayTai": "2026-12-27 11:04:08 (ghi trong _fetch-log.txt)",
+      "trich": "===歲貴<sub>陰陽</sub>ㆍ歲祿ㆍ文昌星ㆍ文曲星===\n{|class=\"wikitable\"\n|-\n|{{*|年干。橫看。}}||甲||乙||丙||丁||戊||己||庚||辛||壬||癸\n|-\n|歲陽貴||未||申||酉||亥||丑||子||丑||寅||卯||巳\n|-\n|歲陰貴||丑||子||亥||酉||未||申||未||午||巳||卯\n|-\n|歲祿||寅||卯||巳||午||巳||午||申||酉||亥||子\n|-\n|文昌星{{*|祿前四位。}}||巳||午||申||酉||申||酉||亥||子||寅||卯",
+      "revid": 2413814,
+      "_key": "vx1"
+     },
+     {
+      "loai": "bản dựng Wikisource (action=parse → html → text, đợt 2)",
+      "ten": "欽定古今圖書集成·藝術典·第568卷 (星命部·果老星宗) — 文昌〈此星入垣主大貴〉 (口诀 + lời giải) và dòng bảng 《文昌〉",
+      "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第568卷",
+      "raw": "raw/than-sat-co-thu-web/03-do-thu-trung-nghe-thuat-dien-q568.render.txt",
+      "dong": "354-360",
+      "sha256": "7f9a7715e82f45796930ef4ba8ce449219cdea2f0cfb100841c452c8a174b43e",
+      "ngayTai": "2026-12-27 11:07:15 (ghi trong _fetch-log.txt)",
+      "trich": "### 文昌〈此星入垣主大貴〉\n\n甲乙巳午報君知，丙戊申宮丁巳雞。\n\n庚豬辛犬壬逢虎，癸人見兔入雲梯。\n\n文昌者，乃天干生地支所藏之人元也。甲生丙在巳，乙生丁在午，丙生戊，戊生庚在申，丁生己，己生辛在酉，庚生壬在亥，壬生甲在寅，癸生乙在卯，獨辛不以生，而以戌為文昌，戌在辛之方位，以其有從魁河魁夾之也",
+      "revid": 1942531,
+      "_key": "vx2",
+      "trichPhu": [
+       "《文昌》：　利小試，　巳午申酉申酉亥戌寅卯"
+      ]
+     },
+     {
+      "loai": "bản dựng Wikisource (action=parse → html → text, đợt 2)",
+      "ten": "欽定古今圖書集成·藝術典·第587卷 (星命部) — 《文昌星例》詩",
+      "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第587卷",
+      "raw": "raw/than-sat-co-thu-web/03-do-thu-trung-nghe-thuat-dien-q587.render.txt",
+      "dong": "575",
+      "sha256": "55ebfde5c4a80eeb741e15a5a50f048ce2f8f467441dfee4d6d3f861b1b965bd",
+      "ngayTai": "2026-12-27 11:09:16 (ghi trong _fetch-log.txt)",
+      "trich": "《文昌星例》詩曰：「甲乙巳午報君知，丙戊申宮丁己雞，庚豬辛戌壬逢虎，癸人見兔上雲梯。」",
+      "revid": 1942550,
+      "_key": "vx3"
+     },
+     {
+      "loai": "trang web (curl → html → text, đợt 4b)",
+      "ten": "ncc.com.tw — 八字古文「神煞表」 (web Đài Loan hiện đại)",
+      "url": "https://www.ncc.com.tw/fate/paleo/bg/bg_37.htm",
+      "raw": "raw/nguon-dot4b/ncc.com.tw/bat-zi-co-van-than-sat.txt",
+      "dong": "13-17",
+      "sha256": "90c3d96c7b88d7e44726703cbe832f9be2a9f895c9e2b721a94ea3958d9e2b9c",
+      "ngayTai": "2026-12-27 22:24 (ghi trong _fetch-log.txt)",
+      "trich": "| 神煞 | 含義 | 甲 | 乙 | 丙 | 丁 | 戊 | 己 | 庚 | 辛 | 壬 | 癸 |\n\n| 貴人 | 相助的人 | 丑未 | 子申 | 亥酉 | 亥酉 | 丑未 | 子申 | 丑未 | 午寅 | 卯巳 | 卯巳 |\n\n| 文昌 | 聰明好學 | 巳 | 午 | 申 | 酉 | 申 | 酉 | 亥 | 子 | 寅 | 卯 |",
+      "tapTinHtml": "raw/nguon-dot4b/ncc.com.tw/bat-zi-co-van-than-sat.html",
+      "sha256Html": "4509aa89a3b310f6a3de20c642231457998d572b5ddead3cb1d250f7e2675851",
+      "http": "200",
+      "_key": "vx4"
+     },
+     {
+      "loai": "trang web (curl, đợt 3; trích từ dữ liệu nhúng trong HTML)",
+      "ten": "传习子平 zhuxingsheng.com — 神煞查法总表与起法口诀 (dữ liệu nhúng trong HTML, thẻ文昌)",
+      "url": "https://www.zhuxingsheng.com/tools/mingli/shensha-chafa.html",
+      "raw": "raw/than-sat-dot3/zhuxingsheng-than-sat-tra-phap.html",
+      "dong": "996",
+      "sha256": "18e37286345c7bc4e1f856698f89eb31f3bd81f3a69cf5ef9094c2b424c5875d",
+      "ngayTai": "2026-12-27 19:59 (ghi trong _fetch-log.txt)",
+      "trich": "甲乙巳午报君知，丙戊申宫丁己鸡。庚猪辛鼠壬逢虎，癸人见卯入云梯",
+      "tapTinHtml": "raw/than-sat-dot3/zhuxingsheng-than-sat-tra-phap.html",
+      "sha256Html": "18e37286345c7bc4e1f856698f89eb31f3bd81f3a69cf5ef9094c2b424c5875d",
+      "http": "200",
+      "_key": "vx5"
+     },
+     {
+      "loai": "trang web Việt (đợt 1, đã có trên đĩa)",
+      "ten": "Đông Quang (dongquangus.com) — Sao VĂN XƯƠNG trong Tứ trụ (web Việt, 17/11/2018)",
+      "url": "https://www.dongquangus.com/2018/11/sao-van-xuong-trong-tu-tru.html",
+      "raw": "raw/than-sat-vn/dongquang-van-xuong.txt",
+      "dong": "42-46",
+      "sha256": "df41443f7e72465efb8ab8a58764b877a4dc2faea5f51827cf65f3fd6dd60ea5",
+      "ngayTai": "2026-12-27 00:12 (mtime file raw)",
+      "trich": "Cách tra là lấy can ngày, can năm làm chuẩn để tra các địa chi trong Tứ trụ .\n\nCan ngày, năm giáp thấy tị ; Can ngày, năm ất thấy ngọ ; Can ngày, năm bính, mậu\nthấy thân ; Can ngày, năm đinh, tị thấy dậu ; Can ngày, năm canh thấy hợi ; Can ngày, năm tân thấy tí ; Can ngày, năm nhâm\nthấy dần ; Can ngày, năm hợi thấy mão ;",
+      "tapTinHtml": "raw/than-sat-vn/dongquang-van-xuong.html",
+      "sha256Html": "2227eeb53e31997049401b271a49c3f17c84e1ec5cdccf5df674e16e4433249d",
+      "http": "200",
+      "_key": "vx6"
+     }
+    ],
+    "bang": {
+     "chonTrachKyYeu_vanXuongSat_namCan": {
+      "Giáp": "Tỵ",
+      "Ất": "Ngọ",
+      "Bính": "Thân",
+      "Đinh": "Dậu",
+      "Mậu": "Thân",
+      "Kỷ": "Dậu",
+      "Canh": "Hợi",
+      "Tân": "Tý",
+      "Nhâm": "Dần",
+      "Quý": "Mão"
+     },
+     "quaLaoTinhTo_q568_bang": {
+      "Giáp": "Tỵ",
+      "Ất": "Ngọ",
+      "Bính": "Thân",
+      "Đinh": "Dậu",
+      "Mậu": "Thân",
+      "Kỷ": "Dậu",
+      "Canh": "Hợi",
+      "Tân": "Tuất",
+      "Nhâm": "Dần",
+      "Quý": "Mão"
+     },
+     "quaLaoTinhTo_q587_choKoujue": {
+      "Giáp": "Tỵ",
+      "Ất": "Ngọ",
+      "Bính": "Thân",
+      "Mậu": "Thân",
+      "Đinh": "Dậu",
+      "Kỷ": "Dậu",
+      "Canh": "Hợi",
+      "Tân": "Tuất",
+      "Nhâm": "Dần",
+      "Quý": "Mão"
+     },
+     "ncc_bang": {
+      "Giáp": "Tỵ",
+      "Ất": "Ngọ",
+      "Bính": "Thân",
+      "Đinh": "Dậu",
+      "Mậu": "Thân",
+      "Kỷ": "Dậu",
+      "Canh": "Hợi",
+      "Tân": "Tý",
+      "Nhâm": "Dần",
+      "Quý": "Mão"
+     },
+     "zhuxingsheng_koujue": {
+      "Giáp": "Tỵ",
+      "Ất": "Ngọ",
+      "Bính": "Thân",
+      "Mậu": "Thân",
+      "Đinh": "Dậu",
+      "Kỷ": "Dậu",
+      "Canh": "Hợi",
+      "Tân": "Tý",
+      "Nhâm": "Dần",
+      "Quý": "Mão"
+     },
+     "dongquang_vn": {
+      "Giáp": "Tỵ",
+      "Ất": "Ngọ",
+      "Bính": "Thân",
+      "Mậu": "Thân",
+      "Đinh": "Dậu",
+      "Kỷ": "Dậu",
+      "Canh": "Hợi",
+      "Tân": "Tý",
+      "Nhâm": "Dần",
+      "Quý": "Mão"
+     },
+     "ghiChuBang": "khóa = can (năm/ngày), giá trị = chi. Bảng ncc + zhuxingsheng đọc bằng parse_wiki_row/parse_koujue; con giáp → chi theo 12 con giáp (鸡→Dậu, 鼠→Tý…)."
+    },
+    "soVoiNguonDau": {
+     "vx1": {
+      "tongO": 10,
+      "khop": 10,
+      "motPhan": [],
+      "lech": [],
+      "thieu": [],
+      "ketLuan": "khớp toàn bộ"
+     },
+     "vx2": {
+      "tongO": 10,
+      "khop": 9,
+      "motPhan": [],
+      "lech": [
+       {
+        "o": "Tân",
+        "engine": [
+         "Tý"
+        ],
+        "nguon": [
+         "Tuất"
+        ]
+       }
+      ],
+      "thieu": [],
+      "ketLuan": "khớp 9/10, lệch 1"
+     },
+     "vx3": {
+      "tongO": 10,
+      "khop": 9,
+      "motPhan": [],
+      "lech": [
+       {
+        "o": "Tân",
+        "engine": [
+         "Tý"
+        ],
+        "nguon": [
+         "Tuất"
+        ]
+       }
+      ],
+      "thieu": [],
+      "ketLuan": "khớp 9/10, lệch 1"
+     },
+     "vx4": {
+      "tongO": 10,
+      "khop": 10,
+      "motPhan": [],
+      "lech": [],
+      "thieu": [],
+      "ketLuan": "khớp toàn bộ"
+     },
+     "vx5": {
+      "tongO": 10,
+      "khop": 10,
+      "motPhan": [],
+      "lech": [],
+      "thieu": [],
+      "ketLuan": "khớp toàn bộ"
+     },
+     "vx6": {
+      "tongO": 10,
+      "khop": 10,
+      "motPhan": [],
+      "lech": [],
+      "thieu": [],
+      "ketLuan": "khớp toàn bộ"
+     }
+    },
+    "ghiChu": "Cổ thư: 選擇紀要 (bảng chữ, ghi chú \"祿前四位\", cột \"年干\") khớp 10/10; 果老星宗 (q568 口诀 \"庚豬辛犬\", q587 \"庚豬辛戌\", kèm lời giải \"獨辛不以生，而以戌為文昌\") khớp 9/10, LỆCH ô Tân: cổ thư 戌 (Tuất) vs engine Tý. Dòng口诀 q568 viết \"丙戊申宮丁巳雞\" (khác q587 \"丁己雞\"; dòng bảng q568 và lời giải đều cho 丁/己→酉) — ghi nguyên văn, không sửa. Nguồn thứ hai hiện đại: ncc.com.tw (bảng) và zhuxingsheng (口诀 \"庚猪辛鼠\") khớp 10/10; Việt: dongquangus.com khớp về giá trị nhưng nguyên văn có 2 chỗ ghi sai tên can (\"đinh, tị thấy dậu\" — engine Đinh/Kỷ→Dậu; \"hợi thấy mão\" — engine Quý→Mão): {\"Giáp\": \"\\\"giáp thấy tị\\\"\", \"Ất\": \"\\\"ất thấy ngọ\\\"\", \"Bính\": \"\\\"bính, mậu thấy thân\\\"\", \"Mậu\": \"\\\"bính, mậu thấy thân\\\"\", \"Đinh\": \"\\\"đinh, tị thấy dậu\\\"\", \"Kỷ\": \"\\\"đinh, tị thấy dậu\\\"\", \"Canh\": \"\\\"canh thấy hợi\\\"\", \"Tân\": \"\\\"tân thấy tí\\\"\", \"Nhâm\": \"\\\"nhâm thấy dần\\\"\", \"Quý\": \"\\\"hợi thấy mão\\\"\"}. Engine trước đây ghi \"CHỈ nguồn Việt (1 nguồn: kaigold.vn)\" — bản raw/than-sat-vn/dongquang-van-xuong.txt đã có từ đợt 1 nhưng chưa được liệt kê.",
+    "neo": "Engine: can năm hoặc can ngày. 選擇紀要 ghi \"年干。橫看\"; dongquang ghi \"can ngày, can năm\"; zhuxingsheng ghi nguồn \"年干 / 日干\".",
+    "suaLoiGo": [
+     "vị trí chi: \"tị\" → đọc là \"Tỵ\"",
+     "vị trí can: \"tị\" → đọc là \"Kỷ\"",
+     "vị trí chi: \"tí\" → đọc là \"Tý\"",
+     "vị trí can: \"hợi\" → đọc là \"Quý\""
+    ]
+   },
+   "thienY": {
+    "id": "thienY",
+    "ten": "Thiên Y",
+    "tenHan": "天醫",
+    "bangEngine": {
+     "Tý": "Hợi",
+     "Sửu": "Tý",
+     "Dần": "Sửu",
+     "Mão": "Dần",
+     "Thìn": "Mão",
+     "Tỵ": "Thìn",
+     "Ngọ": "Tỵ",
+     "Mùi": "Ngọ",
+     "Thân": "Mùi",
+     "Dậu": "Thân",
+     "Tuất": "Dậu",
+     "Hợi": "Tuất"
+    },
+    "kieuEngine": "chiTruTraBang",
+    "truEngine": [
+     "nguyet"
+    ],
+    "trangThai": "có cổ thư — LỆCH (協紀辨方書: 天醫 trạch nhật \"正月起戌\" = chi tháng+8; engine = chi tháng−1) + có nguồn thứ hai — khớp (china95, shenjige, dongquangus: 12/12)",
+    "trich": [
+     "總要厯曰天醫者天之巫醫其日宜請藥避病尋巫禱祀○厯例曰天醫者正月起戌順行十二辰○曹震圭曰天醫者三合後辰能使萬物死而復生損而復益如正月建寅三合為寅午戌而戌為寅之後辰是也餘倣此",
+     "正月生见丑，二月生见寅，三月生见卯，四月生见辰，五月生见巳，六月生见午，七月生见未，八月生见申，九月生见酉，十月生见戌，十一月生见亥，十二月生见子。\n\n查法: 以月支查其它地支，见者为是。",
+     "正月生见丑，二月生见寅，三月生见卯，四月生见辰，五月生见巳，六月生见午，七月生见未，八月生见申，九月生见酉，十月生见戌，十一月生见亥，十二月生见子。",
+     "天医贵人要如何查询呢？其实比较简单，就是月支逆时针的第二位地支，“正月起戌，顺行十二辰”，在八字中正月就是寅月，则寅月为戌，卯月为亥，辰月为子，巳月为丑，午月为寅，未月为卯，申月为辰，酉月为巳，戌月为午，亥月为未，子月为申，丑月为酉——这就是天医贵人的查法。",
+     "今人流传月令后一位“病符”为“天医”，可留备一说。\n\n其起法即：正月生见丑，二月生见寅，三月生见卯，四月生见辰，五月生见巳，六月生见午，七月生见未，八月生见申，九月生见酉，十月生见戌，十一月生见亥，十二月生见子。",
+     "Lấy chi tháng để tra các chi khác trong Tứ trụ .\nChi tháng tí còn gặp hơi ; chi tháng sửu còn gặp tí. Chi tháng dần còn gặp sửu ; chi tháng mão còn gặp dần. Chi tháng thìn còn gặp mão ; chi tháng tị còn gặp thìn . Chi tháng ngọ còn gặp tị ; chi tháng mùi còn gặp ngọ . Chi tháng thân còn gặp mùi ; chi tháng dậu còn gặp thân . Chi tháng tuất còn gặp dậu ; chi tháng hợi còn gặp tuất ."
+    ],
+    "nguon": [
+     {
+      "loai": "wikitext Wikisource (MediaWiki API, đợt 3)",
+      "ten": "欽定協紀辨方書 (四庫全書本)/卷04 — 天醫 (trạch nhật)",
+      "url": "https://zh.wikisource.org/wiki/欽定協紀辨方書_(四庫全書本)/卷04",
+      "raw": "raw/than-sat-dot3/06-hiep-ky-bien-phuong-thu-q04.wiki.txt",
+      "dong": "236",
+      "sha256": "8782423ab87161f9e60c8b2ee23609bbc1c05bd71f9e85804910d09d46bfb922",
+      "ngayTai": "2026-12-27 19:59 (ghi trong _fetch-log.txt)",
+      "trich": "總要厯曰天醫者天之巫醫其日宜請藥避病尋巫禱祀○厯例曰天醫者正月起戌順行十二辰○曹震圭曰天醫者三合後辰能使萬物死而復生損而復益如正月建寅三合為寅午戌而戌為寅之後辰是也餘倣此",
+      "revid": 787340,
+      "_key": "ty1"
+     },
+     {
+      "loai": "trang web (curl → html → text, đợt 4b)",
+      "ten": "元亨利贞网 w.china95.net — 四柱八字神煞之天医 (web Trung hiện đại)",
+      "url": "https://w.china95.net/329",
+      "raw": "raw/nguon-dot4b/w.china95.net/329.txt",
+      "dong": "13-15",
+      "sha256": "036ff26ed7c0379476494ffcd8e95cdc87b617e17522b048ae81c3e1ca2f8d87",
+      "ngayTai": "2026-12-27 22:25 (ghi trong _fetch-log.txt)",
+      "trich": "正月生见丑，二月生见寅，三月生见卯，四月生见辰，五月生见巳，六月生见午，七月生见未，八月生见申，九月生见酉，十月生见戌，十一月生见亥，十二月生见子。\n\n查法: 以月支查其它地支，见者为是。",
+      "tapTinHtml": "raw/nguon-dot4b/w.china95.net/329.html",
+      "sha256Html": "c879277119bb60953acb19c637a12eeb3e5fe3844bde25d46a2b19bb951de78f",
+      "http": "200",
+      "_key": "ty2"
+     },
+     {
+      "loai": "trang web (curl → html → text, đợt 4b)",
+      "ten": "神机阁 shenjige.cn — 八字神煞解析——天医贵人 (墨谷先生, 2022-11-21)",
+      "url": "https://www.shenjige.cn/details/sUrY9jtsh.html",
+      "raw": "raw/nguon-dot4b/shenjige.cn/tian-yi.txt",
+      "dong": "32",
+      "sha256": "e332bfdd799d97056af746e424172c8fb09216da77779cdc0d345fd3f43b07a9",
+      "ngayTai": "2026-12-27 22:26 (ghi trong _fetch-log.txt)",
+      "trich": "正月生见丑，二月生见寅，三月生见卯，四月生见辰，五月生见巳，六月生见午，七月生见未，八月生见申，九月生见酉，十月生见戌，十一月生见亥，十二月生见子。",
+      "tapTinHtml": "raw/nguon-dot4b/shenjige.cn/tian-yi.html",
+      "sha256Html": "08b54ba26bbde4bd8724899161d9430abd0d001cd455a6955ecbb164a96d0171",
+      "http": "200",
+      "_key": "ty3"
+     },
+     {
+      "loai": "trang web (curl → html → text, đợt 4b)",
+      "ten": "西风独醉的博客 xifengduzui.com — 八字中天医贵人的作用和查法 (2020-01-27)",
+      "url": "https://www.xifengduzui.com/article497.html",
+      "raw": "raw/nguon-dot4b/xifengduzui.com/tian-yi.txt",
+      "dong": "17",
+      "sha256": "494a8067d22b60602cdac4f5dcea39e1552b1ec61d9e8eb30bb26b06dfbd595a",
+      "ngayTai": "2026-12-27 22:25 (ghi trong _fetch-log.txt)",
+      "trich": "天医贵人要如何查询呢？其实比较简单，就是月支逆时针的第二位地支，“正月起戌，顺行十二辰”，在八字中正月就是寅月，则寅月为戌，卯月为亥，辰月为子，巳月为丑，午月为寅，未月为卯，申月为辰，酉月为巳，戌月为午，亥月为未，子月为申，丑月为酉——这就是天医贵人的查法。",
+      "tapTinHtml": "raw/nguon-dot4b/xifengduzui.com/tian-yi.html",
+      "sha256Html": "e214aad09329c89586f7adbc8bb733aaaa3b43d27f5f5c7f1902e6cb35c67b88",
+      "http": "200",
+      "_key": "ty4"
+     },
+     {
+      "loai": "trang web (curl → html → text, đợt 4b)",
+      "ten": "新浪 k.sina.cn — 命带天医者… (琴鹤堂易学, 2017-03-30): 天医/地医 + \"病符天医\"留备一说",
+      "url": "https://k.sina.cn/article_3876048085_e707ccd50010025f9.html",
+      "raw": "raw/nguon-dot4b/sina.cn/tian-yi.txt",
+      "dong": "53-55",
+      "sha256": "edd0e8100a4c85a3a9a9afeb3ed7ac16234c4dba16a26d113fffb13d3a9b0f6f",
+      "ngayTai": "2026-12-27 22:24 (ghi trong _fetch-log.txt)",
+      "trich": "今人流传月令后一位“病符”为“天医”，可留备一说。\n\n其起法即：正月生见丑，二月生见寅，三月生见卯，四月生见辰，五月生见巳，六月生见午，七月生见未，八月生见申，九月生见酉，十月生见戌，十一月生见亥，十二月生见子。",
+      "tapTinHtml": "raw/nguon-dot4b/sina.cn/tian-yi.html",
+      "sha256Html": "c7fa4e6af7e702d7e0c1273f5d5a54845675e1ed7d6ed82a4ba8633f2a7bad34",
+      "http": "200",
+      "_key": "ty5",
+      "trichPhu": [
+       "天医：正月起辰，二月在巳，三月在午，四月在未，五月在申，六月在酉，七月在戌，八月在亥，九月在子，十月在丑，冬月在寅，腊月在卯。\n\n地医：正月起戌，二月在亥，三月在子。四月在丑，五月在寅，六月在卯，七月在辰，八月在巳，九月在午，十月在未，冬月在申，腊月在酉。"
+      ]
+     },
+     {
+      "loai": "trang web Việt (đợt 1, đã có trên đĩa)",
+      "ten": "Đông Quang (dongquangus.com) — Sao THIÊN Y trong môn Tứ trụ (web Việt, 17/11/2018)",
+      "url": "https://www.dongquangus.com/2018/11/sao-thien-y-trong-mon-tu-tru-tu-binh.html",
+      "raw": "raw/than-sat-vn/dongquang-thien-y.txt",
+      "dong": "42-43",
+      "sha256": "0d68560223a462a6ba71664f7804a4331ef2a53ae035d588804c3adb749780ec",
+      "ngayTai": "2026-12-27 00:12 (mtime file raw)",
+      "trich": "Lấy chi tháng để tra các chi khác trong Tứ trụ .\nChi tháng tí còn gặp hơi ; chi tháng sửu còn gặp tí. Chi tháng dần còn gặp sửu ; chi tháng mão còn gặp dần. Chi tháng thìn còn gặp mão ; chi tháng tị còn gặp thìn . Chi tháng ngọ còn gặp tị ; chi tháng mùi còn gặp ngọ . Chi tháng thân còn gặp mùi ; chi tháng dậu còn gặp thân . Chi tháng tuất còn gặp dậu ; chi tháng hợi còn gặp tuất .",
+      "tapTinHtml": "raw/than-sat-vn/dongquang-thien-y.html",
+      "sha256Html": "40076a14ab2bfcc0fec521e4fc55b5a5f77a6f64e5bbb514fc71f18d8a75962b",
+      "http": "200",
+      "_key": "ty6"
+     }
+    ],
+    "bang": {
+     "hiepKyBienPhongThu_q04_trachNhat": {
+      "Dần": "Tuất",
+      "Mão": "Hợi",
+      "Thìn": "Tý",
+      "Tỵ": "Sửu",
+      "Ngọ": "Dần",
+      "Mùi": "Mão",
+      "Thân": "Thìn",
+      "Dậu": "Tỵ",
+      "Tuất": "Ngọ",
+      "Hợi": "Mùi",
+      "Tý": "Thân",
+      "Sửu": "Dậu"
+     },
+     "china95": {
+      "Dần": "Sửu",
+      "Mão": "Dần",
+      "Thìn": "Mão",
+      "Tỵ": "Thìn",
+      "Ngọ": "Tỵ",
+      "Mùi": "Ngọ",
+      "Thân": "Mùi",
+      "Dậu": "Thân",
+      "Tuất": "Dậu",
+      "Hợi": "Tuất",
+      "Tý": "Hợi",
+      "Sửu": "Tý"
+     },
+     "shenjige": {
+      "Dần": "Sửu",
+      "Mão": "Dần",
+      "Thìn": "Mão",
+      "Tỵ": "Thìn",
+      "Ngọ": "Tỵ",
+      "Mùi": "Ngọ",
+      "Thân": "Mùi",
+      "Dậu": "Thân",
+      "Tuất": "Dậu",
+      "Hợi": "Tuất",
+      "Tý": "Hợi",
+      "Sửu": "Tý"
+     },
+     "xifengduzui_banVanChinh": {
+      "Dần": "Tuất",
+      "Mão": "Hợi",
+      "Thìn": "Tý",
+      "Tỵ": "Sửu",
+      "Ngọ": "Dần",
+      "Mùi": "Mão",
+      "Thân": "Thìn",
+      "Dậu": "Tỵ",
+      "Tuất": "Ngọ",
+      "Hợi": "Mùi",
+      "Tý": "Thân",
+      "Sửu": "Dậu"
+     },
+     "sina_tianYi_thang1_Thin": {
+      "Dần": "Thìn",
+      "Mão": "Tỵ",
+      "Thìn": "Ngọ",
+      "Tỵ": "Mùi",
+      "Ngọ": "Thân",
+      "Mùi": "Dậu",
+      "Thân": "Tuất",
+      "Dậu": "Hợi",
+      "Tuất": "Tý",
+      "Hợi": "Sửu",
+      "Tý": "Dần",
+      "Sửu": "Mão"
+     },
+     "sina_diYi_thang1_Tuat": {
+      "Dần": "Tuất",
+      "Mão": "Hợi",
+      "Thìn": "Tý",
+      "Tỵ": "Sửu",
+      "Ngọ": "Dần",
+      "Mùi": "Mão",
+      "Thân": "Thìn",
+      "Dậu": "Tỵ",
+      "Tuất": "Ngọ",
+      "Hợi": "Mùi",
+      "Tý": "Thân",
+      "Sửu": "Dậu"
+     },
+     "sina_benhPhuThienY": {
+      "Dần": "Sửu",
+      "Mão": "Dần",
+      "Thìn": "Mão",
+      "Tỵ": "Thìn",
+      "Ngọ": "Tỵ",
+      "Mùi": "Ngọ",
+      "Thân": "Mùi",
+      "Dậu": "Thân",
+      "Tuất": "Dậu",
+      "Hợi": "Tuất",
+      "Tý": "Hợi",
+      "Sửu": "Tý"
+     },
+     "dongquang_vn": {
+      "Tý": "Hợi",
+      "Sửu": "Tý",
+      "Dần": "Sửu",
+      "Mão": "Dần",
+      "Thìn": "Mão",
+      "Tỵ": "Thìn",
+      "Ngọ": "Tỵ",
+      "Mùi": "Ngọ",
+      "Thân": "Mùi",
+      "Dậu": "Thân",
+      "Tuất": "Dậu",
+      "Hợi": "Tuất"
+     },
+     "ghiChuBang": "khóa = chi THÁNG (tháng 1 = Dần … tháng 12 = Sửu), giá trị = chi gặp 天醫. Bảng 協紀/xifengduzui dựng theo câu \"正月起戌，順行十二辰\" (tháng k → chi tháng k+8)."
+    },
+    "soVoiNguonDau": {
+     "ty1": {
+      "tongO": 12,
+      "khop": 0,
+      "motPhan": [],
+      "lech": [
+       {
+        "o": "Tý",
+        "engine": [
+         "Hợi"
+        ],
+        "nguon": [
+         "Thân"
+        ]
+       },
+       {
+        "o": "Sửu",
+        "engine": [
+         "Tý"
+        ],
+        "nguon": [
+         "Dậu"
+        ]
+       },
+       {
+        "o": "Dần",
+        "engine": [
+         "Sửu"
+        ],
+        "nguon": [
+         "Tuất"
+        ]
+       },
+       {
+        "o": "Mão",
+        "engine": [
+         "Dần"
+        ],
+        "nguon": [
+         "Hợi"
+        ]
+       },
+       {
+        "o": "Thìn",
+        "engine": [
+         "Mão"
+        ],
+        "nguon": [
+         "Tý"
+        ]
+       },
+       {
+        "o": "Tỵ",
+        "engine": [
+         "Thìn"
+        ],
+        "nguon": [
+         "Sửu"
+        ]
+       },
+       {
+        "o": "Ngọ",
+        "engine": [
+         "Tỵ"
+        ],
+        "nguon": [
+         "Dần"
+        ]
+       },
+       {
+        "o": "Mùi",
+        "engine": [
+         "Ngọ"
+        ],
+        "nguon": [
+         "Mão"
+        ]
+       },
+       {
+        "o": "Thân",
+        "engine": [
+         "Mùi"
+        ],
+        "nguon": [
+         "Thìn"
+        ]
+       },
+       {
+        "o": "Dậu",
+        "engine": [
+         "Thân"
+        ],
+        "nguon": [
+         "Tỵ"
+        ]
+       },
+       {
+        "o": "Tuất",
+        "engine": [
+         "Dậu"
+        ],
+        "nguon": [
+         "Ngọ"
+        ]
+       },
+       {
+        "o": "Hợi",
+        "engine": [
+         "Tuất"
+        ],
+        "nguon": [
+         "Mùi"
+        ]
+       }
+      ],
+      "thieu": [],
+      "ketLuan": "khớp 0/12, lệch 12"
+     },
+     "ty2": {
+      "tongO": 12,
+      "khop": 12,
+      "motPhan": [],
+      "lech": [],
+      "thieu": [],
+      "ketLuan": "khớp toàn bộ"
+     },
+     "ty3": {
+      "tongO": 12,
+      "khop": 12,
+      "motPhan": [],
+      "lech": [],
+      "thieu": [],
+      "ketLuan": "khớp toàn bộ"
+     },
+     "ty4": {
+      "tongO": 12,
+      "khop": 0,
+      "motPhan": [],
+      "lech": [
+       {
+        "o": "Tý",
+        "engine": [
+         "Hợi"
+        ],
+        "nguon": [
+         "Thân"
+        ]
+       },
+       {
+        "o": "Sửu",
+        "engine": [
+         "Tý"
+        ],
+        "nguon": [
+         "Dậu"
+        ]
+       },
+       {
+        "o": "Dần",
+        "engine": [
+         "Sửu"
+        ],
+        "nguon": [
+         "Tuất"
+        ]
+       },
+       {
+        "o": "Mão",
+        "engine": [
+         "Dần"
+        ],
+        "nguon": [
+         "Hợi"
+        ]
+       },
+       {
+        "o": "Thìn",
+        "engine": [
+         "Mão"
+        ],
+        "nguon": [
+         "Tý"
+        ]
+       },
+       {
+        "o": "Tỵ",
+        "engine": [
+         "Thìn"
+        ],
+        "nguon": [
+         "Sửu"
+        ]
+       },
+       {
+        "o": "Ngọ",
+        "engine": [
+         "Tỵ"
+        ],
+        "nguon": [
+         "Dần"
+        ]
+       },
+       {
+        "o": "Mùi",
+        "engine": [
+         "Ngọ"
+        ],
+        "nguon": [
+         "Mão"
+        ]
+       },
+       {
+        "o": "Thân",
+        "engine": [
+         "Mùi"
+        ],
+        "nguon": [
+         "Thìn"
+        ]
+       },
+       {
+        "o": "Dậu",
+        "engine": [
+         "Thân"
+        ],
+        "nguon": [
+         "Tỵ"
+        ]
+       },
+       {
+        "o": "Tuất",
+        "engine": [
+         "Dậu"
+        ],
+        "nguon": [
+         "Ngọ"
+        ]
+       },
+       {
+        "o": "Hợi",
+        "engine": [
+         "Tuất"
+        ],
+        "nguon": [
+         "Mùi"
+        ]
+       }
+      ],
+      "thieu": [],
+      "ketLuan": "khớp 0/12, lệch 12"
+     },
+     "ty5": {
+      "tongO": 12,
+      "khop": 12,
+      "motPhan": [],
+      "lech": [],
+      "thieu": [],
+      "ketLuan": "khớp toàn bộ"
+     },
+     "ty6": {
+      "tongO": 12,
+      "khop": 12,
+      "motPhan": [],
+      "lech": [],
+      "thieu": [],
+      "ketLuan": "khớp toàn bộ"
+     },
+     "sina_天医(正月起辰)": {
+      "tongO": 12,
+      "khop": 0,
+      "motPhan": [],
+      "lech": [
+       {
+        "o": "Tý",
+        "engine": [
+         "Hợi"
+        ],
+        "nguon": [
+         "Dần"
+        ]
+       },
+       {
+        "o": "Sửu",
+        "engine": [
+         "Tý"
+        ],
+        "nguon": [
+         "Mão"
+        ]
+       },
+       {
+        "o": "Dần",
+        "engine": [
+         "Sửu"
+        ],
+        "nguon": [
+         "Thìn"
+        ]
+       },
+       {
+        "o": "Mão",
+        "engine": [
+         "Dần"
+        ],
+        "nguon": [
+         "Tỵ"
+        ]
+       },
+       {
+        "o": "Thìn",
+        "engine": [
+         "Mão"
+        ],
+        "nguon": [
+         "Ngọ"
+        ]
+       },
+       {
+        "o": "Tỵ",
+        "engine": [
+         "Thìn"
+        ],
+        "nguon": [
+         "Mùi"
+        ]
+       },
+       {
+        "o": "Ngọ",
+        "engine": [
+         "Tỵ"
+        ],
+        "nguon": [
+         "Thân"
+        ]
+       },
+       {
+        "o": "Mùi",
+        "engine": [
+         "Ngọ"
+        ],
+        "nguon": [
+         "Dậu"
+        ]
+       },
+       {
+        "o": "Thân",
+        "engine": [
+         "Mùi"
+        ],
+        "nguon": [
+         "Tuất"
+        ]
+       },
+       {
+        "o": "Dậu",
+        "engine": [
+         "Thân"
+        ],
+        "nguon": [
+         "Hợi"
+        ]
+       },
+       {
+        "o": "Tuất",
+        "engine": [
+         "Dậu"
+        ],
+        "nguon": [
+         "Tý"
+        ]
+       },
+       {
+        "o": "Hợi",
+        "engine": [
+         "Tuất"
+        ],
+        "nguon": [
+         "Sửu"
+        ]
+       }
+      ],
+      "thieu": [],
+      "ketLuan": "khớp 0/12, lệch 12"
+     },
+     "sina_地医(正月起戌)": {
+      "tongO": 12,
+      "khop": 0,
+      "motPhan": [],
+      "lech": [
+       {
+        "o": "Tý",
+        "engine": [
+         "Hợi"
+        ],
+        "nguon": [
+         "Thân"
+        ]
+       },
+       {
+        "o": "Sửu",
+        "engine": [
+         "Tý"
+        ],
+        "nguon": [
+         "Dậu"
+        ]
+       },
+       {
+        "o": "Dần",
+        "engine": [
+         "Sửu"
+        ],
+        "nguon": [
+         "Tuất"
+        ]
+       },
+       {
+        "o": "Mão",
+        "engine": [
+         "Dần"
+        ],
+        "nguon": [
+         "Hợi"
+        ]
+       },
+       {
+        "o": "Thìn",
+        "engine": [
+         "Mão"
+        ],
+        "nguon": [
+         "Tý"
+        ]
+       },
+       {
+        "o": "Tỵ",
+        "engine": [
+         "Thìn"
+        ],
+        "nguon": [
+         "Sửu"
+        ]
+       },
+       {
+        "o": "Ngọ",
+        "engine": [
+         "Tỵ"
+        ],
+        "nguon": [
+         "Dần"
+        ]
+       },
+       {
+        "o": "Mùi",
+        "engine": [
+         "Ngọ"
+        ],
+        "nguon": [
+         "Mão"
+        ]
+       },
+       {
+        "o": "Thân",
+        "engine": [
+         "Mùi"
+        ],
+        "nguon": [
+         "Thìn"
+        ]
+       },
+       {
+        "o": "Dậu",
+        "engine": [
+         "Thân"
+        ],
+        "nguon": [
+         "Tỵ"
+        ]
+       },
+       {
+        "o": "Tuất",
+        "engine": [
+         "Dậu"
+        ],
+        "nguon": [
+         "Ngọ"
+        ]
+       },
+       {
+        "o": "Hợi",
+        "engine": [
+         "Tuất"
+        ],
+        "nguon": [
+         "Mùi"
+        ]
+       }
+      ],
+      "thieu": [],
+      "ketLuan": "khớp 0/12, lệch 12"
+     }
+    },
+    "ghiChu": "Cổ thư duy nhất có phép 天醫 là 協紀辨方書 (sách TRẠCH NHẬT, không phải thần sát tứ trụ): 厯例曰天醫者正月起戌順行十二辰 → lệch toàn bộ 12 ô so với engine (Dần→Tuất thay vì Dần→Sửu). Nguyên văn cách của engine: 正月生见丑，二月生见寅… Cách của engine (chi tháng − 1) có ở: china95.net, shenjige.cn (khớp 12/12), dongquangus.com (Việt, khớp 12/12; nguyên văn ghi \"hơi\" cho chi Hợi — lỗi gõ), và ở k.sina.cn dưới tên 今人流传月令后一位“病符”为“天医”，可留备一说。 (cùng trang nêu 天医：正月起辰 và 地医：正月起戌). xifengduzui nêu cả hai cách, cho là 但在传统阴阳五行中以《协纪辨方书》为准. Nguồn mâu thuẫn → ghi hết, không chọn thay. 三命通會/五行精紀 chỉ nhắc tên 天醫 trong danh sách (吉神/太歲十二殺), không có bảng.",
+    "neo": "Engine: trụ THÁNG (chi tháng − 1). Nguồn hiện đại: \"以月支查其它地支\" / \"Lấy chi tháng để tra các chi khác trong Tứ trụ\".",
+    "suaLoiGo": [
+     "vị trí chi: \"tí\" → đọc là \"Tý\"",
+     "vị trí chi: \"hơi\" → đọc là \"Hợi\"",
+     "vị trí chi: \"tí\" → đọc là \"Tý\"",
+     "vị trí chi: \"tị\" → đọc là \"Tỵ\"",
+     "vị trí chi: \"tị\" → đọc là \"Tỵ\""
+    ]
+   },
+   "quocAn": {
+    "id": "quocAn",
+    "ten": "Quốc Ấn Quý Nhân",
+    "tenHan": "國印貴人",
+    "bangEngine": {
+     "Giáp": "Tuất",
+     "Ất": "Hợi",
+     "Bính": "Sửu",
+     "Đinh": "Dần",
+     "Mậu": "Sửu",
+     "Kỷ": "Dần",
+     "Canh": "Thìn",
+     "Tân": "Tỵ",
+     "Nhâm": "Mùi",
+     "Quý": "Thân"
+    },
+    "kieuEngine": "canTraBang",
+    "truEngine": [
+     "nien",
+     "nhat"
+    ],
+    "trangThai": "có cổ thư — khớp (圖書集成 q568 果老星宗: 10/10)",
+    "trich": [
+     "### 祿勳陽刃唐符國印〈唐符又名飛刃〉\n\n祿前號刃為兵器，身命逢之性橫恃。\n\n只怕天雄諸殺臨，若逢五鬼頻遭配。\n\n祿前八位號「唐符」，第九名為「國印宮。」\n\n身命逢之膺顯爵，倘逢空陷主貧窮。\n\n《甲祿到寅　》，卯為陽刃　，酉為。〈《飛刃唐符》。〉　戌為國印，乙祿到卯。　辰為陰刃，　戌為〈飛刃唐符〉　亥為國印。〈丙戊〉祿在巳　午為「陽刃」，　子為〈飛刃唐符〉　丑為「國印。」〈丁己〉祿在午　未為「陰刃」，　丑為〈飛刃唐符〉　寅為國印，庚祿居申　；酉為陽刃，　卯為〈飛刃唐符〉　辰為國印，辛祿到酉。　戌為陰刃。　辰為〈飛刃唐符〉　巳為國印，壬祿居亥。　子為陽刃，　午為〈飛刃唐符〉　未為國印，癸祿居子。　丑為陰刃，　未為〈飛刃唐符〉　申為「國印。」",
+     "老仙曰：「論命以斗杓卦氣、唐符國印，天雄地雌為主，\n世俗術士，尚不能曉，何以知命？夫斗杓者，北斗之\n柄也。卦氣者，天祿之餘也。唐符者，值年之星也。國印\n者，朝廷之印也。",
+     "符印，官印之星也。此等星辰，为唐符国印之星。人命遇之，盖有冠冕轩舆之贵，非为人君，则为王候之贵也。唐符国印之星，惟张果老通玄先生命理，专用此二星取贵。"
+    ],
+    "nguon": [
+     {
+      "loai": "bản dựng Wikisource (action=parse → html → text, đợt 2)",
+      "ten": "欽定古今圖書集成·藝術典·第568卷 (星命部·果老星宗) — 祿勳陽刃唐符國印 (口诀 + bảng)",
+      "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第568卷",
+      "raw": "raw/than-sat-co-thu-web/03-do-thu-trung-nghe-thuat-dien-q568.render.txt",
+      "dong": "386-396",
+      "sha256": "7f9a7715e82f45796930ef4ba8ce449219cdea2f0cfb100841c452c8a174b43e",
+      "ngayTai": "2026-12-27 11:07:15 (ghi trong _fetch-log.txt)",
+      "trich": "### 祿勳陽刃唐符國印〈唐符又名飛刃〉\n\n祿前號刃為兵器，身命逢之性橫恃。\n\n只怕天雄諸殺臨，若逢五鬼頻遭配。\n\n祿前八位號「唐符」，第九名為「國印宮。」\n\n身命逢之膺顯爵，倘逢空陷主貧窮。\n\n《甲祿到寅　》，卯為陽刃　，酉為。〈《飛刃唐符》。〉　戌為國印，乙祿到卯。　辰為陰刃，　戌為〈飛刃唐符〉　亥為國印。〈丙戊〉祿在巳　午為「陽刃」，　子為〈飛刃唐符〉　丑為「國印。」〈丁己〉祿在午　未為「陰刃」，　丑為〈飛刃唐符〉　寅為國印，庚祿居申　；酉為陽刃，　卯為〈飛刃唐符〉　辰為國印，辛祿到酉。　戌為陰刃。　辰為〈飛刃唐符〉　巳為國印，壬祿居亥。　子為陽刃，　午為〈飛刃唐符〉　未為國印，癸祿居子。　丑為陰刃，　未為〈飛刃唐符〉　申為「國印。」",
+      "revid": 1942531,
+      "_key": "qa1",
+      "trichPhu": [
+       "國印：　主掌印，　戌亥丑寅丑寅辰巳未申。"
+      ]
+     },
+     {
+      "loai": "bản dựng Wikisource (action=parse → html → text, đợt 2)",
+      "ten": "欽定古今圖書集成·藝術典·第570卷 (星命部·果老星宗) — 後天口訣〈李憕問答〉 (định nghĩa 國印)",
+      "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第570卷",
+      "raw": "raw/than-sat-co-thu-web/03-do-thu-trung-nghe-thuat-dien-q570.render.txt",
+      "dong": "135-138",
+      "sha256": "43a05c2b8ebbc969f3605009fc72d7511d2f3882fcfc02123333557f378e7cb6",
+      "ngayTai": "2026-12-27 11:07:23 (ghi trong _fetch-log.txt)",
+      "trich": "老仙曰：「論命以斗杓卦氣、唐符國印，天雄地雌為主，\n世俗術士，尚不能曉，何以知命？夫斗杓者，北斗之\n柄也。卦氣者，天祿之餘也。唐符者，值年之星也。國印\n者，朝廷之印也。",
+      "revid": 1942533,
+      "_key": "qa2"
+     },
+     {
+      "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+      "ten": "神峰通考 (Wikisource) — 符印 (nói 唐符国印 là của 張果老通玄先生命理)",
+      "url": "https://zh.wikisource.org/wiki/神峰通考",
+      "raw": "raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt",
+      "dong": "5605",
+      "sha256": "c24b81c59991bcb7a9d3c7e1b4fdd14eeb483b84347777bd2e5ac39d50f0539c",
+      "ngayTai": "2026-12-27 10:48:44 (ghi trong _fetch-log.txt)",
+      "trich": "符印，官印之星也。此等星辰，为唐符国印之星。人命遇之，盖有冠冕轩舆之贵，非为人君，则为王候之贵也。唐符国印之星，惟张果老通玄先生命理，专用此二星取贵。",
+      "revid": 1378606,
+      "_key": "qa3"
+     }
+    ],
+    "bang": {
+     "quaLaoTinhTo_q568_bang": {
+      "Giáp": "Tuất",
+      "Ất": "Hợi",
+      "Bính": "Sửu",
+      "Đinh": "Dần",
+      "Mậu": "Sửu",
+      "Kỷ": "Dần",
+      "Canh": "Thìn",
+      "Tân": "Tỵ",
+      "Nhâm": "Mùi",
+      "Quý": "Thân"
+     },
+     "ghiChuBang": "khóa = can (10 cột can, hàng đầu bảng ghi: 祿勳：　「主勳祿。」　寅卯巳午巳午申酉亥子), giá trị = chi. Dựng từ dòng bảng \"國印：主掌印，戌亥丑寅丑寅辰巳未申\";口诀 trong trich: 祿前八位號「唐符」，第九名為「國印宮。」"
+    },
+    "soVoiNguonDau": {
+     "qa1": {
+      "tongO": 10,
+      "khop": 10,
+      "motPhan": [],
+      "lech": [],
+      "thieu": [],
+      "ketLuan": "khớp toàn bộ"
+     }
+    },
+    "ghiChu": "Bảng 國印 trong 圖書集成 q568 (星命部·果老星宗 — theo 神峰通考: \"符印，官印之星也。此等星辰，为唐符国印之星。人命遇之，盖有冠冕轩舆之贵，非为人君，则为王候之贵也。唐符国印之星，惟张果老通玄先生命理，专用此二星取贵。\") khớp 10/10 với engine (Giáp→Tuất … Quý→Thân). Lưu ý: đây là sao của hệ 果老 (theo nguyên văn 神峰通考 trích ở trên), cổ thư KHÔNG có口诀 nào mang tên 國印 + 貴人 — tên đó là cách gọi của nguồn Việt. Bốn nguồn Việt trước đây đồng thuận 10/10 — nay có cổ thư đối chiếu.",
+    "cachDoc": "果老星宗: 祿前八位號「唐符」，第九名為「國印宮。」 — tính từ vị trí LỘ của can (nguyên văn: 《甲祿到寅　》，卯為陽刃　，酉為。〈《飛刃唐符》。〉　戌為國印 …)."
+   },
+   "phucTinhQuyNhan": {
+    "id": "phucTinhQuyNhan",
+    "ten": "Phúc Tinh Quý Nhân",
+    "tenHan": "福星貴人",
+    "bangEngine": {
+     "Giáp": [
+      "Dần",
+      "Tý"
+     ],
+     "Ất": [
+      "Mão",
+      "Sửu"
+     ],
+     "Bính": [
+      "Dần",
+      "Tý"
+     ],
+     "Đinh": [
+      "Hợi"
+     ],
+     "Mậu": [
+      "Thân"
+     ],
+     "Kỷ": [
+      "Mùi"
+     ],
+     "Canh": [
+      "Ngọ"
+     ],
+     "Tân": [
+      "Tỵ"
+     ],
+     "Nhâm": [
+      "Thìn"
+     ],
+     "Quý": [
+      "Mão",
+      "Sửu"
+     ]
+    },
+    "kieuEngine": "canTraBang",
+    "truEngine": [
+     "nien",
+     "nhat"
+    ],
+    "trangThai": "có cổ thư — LỆCH (神峰通考 khớp 8/10, Ất/Quý chỉ nêu Sửu; 選擇紀要 lệch Giáp/Ất/Bính/Đinh/Quý; 三命通會 chỉ định nghĩa Giáp, Ất)",
+    "trich": [
+     "福星贵人  解曰：甲丙相邀入虎乡，更逢鼠穴最高强。戊申己未丁亥遇，乙癸逢牛福禄昌。庚赶马头辛带巳，壬骑龙背喜非常.",
+     "==福星贵人==\n\n乃甲人见丙寅、丙子，乙人见丁亥、丁丑，遁得本旬中真\n食神，主享受自然，遇者非贵亦富，余倒推。前人作《甲丙相\n邀入虎乡歌》，是以年论，故有丙寅、丙子，若以日遁则非。",
+     "|日祿||寅||卯||巳||午||巳||午||申||酉||亥||子\n|-\n|天官貴人||酉||申||子||亥||卯||寅||午||巳||未丑||辰戌\n|-\n|福星貴人||寅||丑亥||子戌||酉||申||未||午||巳||辰||卯",
+     "==天干食神<sub>一名福星貴人。取十干隔一位是。</sub>==\n時人欲知食神名，甲食丙兮乙食丁。\n\n丙食戊兮丁食己，己食辛上戊食庚。\n\n庚壬辛癸偏相喜，壬甲癸乙最光榮。\n\n{{*|《起例》曰：「日干生時干曰福星貴人。如甲日寅時爲丙寅，乙日丑時，亥時必爲丁丑，丁亥，皆本日日干食神子孫也。子孫爲寶爻，故曰福星貴人。然多見則洩氣。」}}"
+    ],
+    "nguon": [
+     {
+      "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+      "ten": "神峰通考 (Wikisource) — 福星贵人 解曰",
+      "url": "https://zh.wikisource.org/wiki/神峰通考",
+      "raw": "raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt",
+      "dong": "2467",
+      "sha256": "c24b81c59991bcb7a9d3c7e1b4fdd14eeb483b84347777bd2e5ac39d50f0539c",
+      "ngayTai": "2026-12-27 10:48:44 (ghi trong _fetch-log.txt)",
+      "trich": "福星贵人  解曰：甲丙相邀入虎乡，更逢鼠穴最高强。戊申己未丁亥遇，乙癸逢牛福禄昌。庚赶马头辛带巳，壬骑龙背喜非常.",
+      "revid": 1378606,
+      "_key": "fs1"
+     },
+     {
+      "loai": "wikitext Wikisource (MediaWiki API, đợt 1)",
+      "ten": "三命通會/卷六 — 福星贵人",
+      "url": "https://zh.wikisource.org/wiki/三命通會/卷六",
+      "raw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-6.wiki.txt",
+      "dong": "1337-1341",
+      "sha256": "0953159907f689e5a77df81a9a6eb2b86d1c934bcbd8bac4fe1ecfa0e1a14919",
+      "ngayTai": "2026-12-26 23:53 (mtime file raw)",
+      "trich": "==福星贵人==\n\n乃甲人见丙寅、丙子，乙人见丁亥、丁丑，遁得本旬中真\n食神，主享受自然，遇者非贵亦富，余倒推。前人作《甲丙相\n邀入虎乡歌》，是以年论，故有丙寅、丙子，若以日遁则非。",
+      "revid": 845352,
+      "_key": "fs2"
+     },
+     {
+      "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+      "ten": "選擇紀要/上編 (Wikisource) — bảng 天官貴人·福星貴人·喜神 (theo can, cột 甲…癸)",
+      "url": "https://zh.wikisource.org/wiki/選擇紀要/上編",
+      "raw": "raw/than-sat-co-thu-web/05-tuyen-trach-ky-yeu-thuong-bien.wiki.txt",
+      "dong": "1106-1110",
+      "sha256": "dacc90e7cdc7f38bac3dd32093a4fd4ef1e90e94b696c4e5b05907fbf240f8b5",
+      "ngayTai": "2026-12-27 11:04:08 (ghi trong _fetch-log.txt)",
+      "trich": "|日祿||寅||卯||巳||午||巳||午||申||酉||亥||子\n|-\n|天官貴人||酉||申||子||亥||卯||寅||午||巳||未丑||辰戌\n|-\n|福星貴人||寅||丑亥||子戌||酉||申||未||午||巳||辰||卯",
+      "revid": 2413814,
+      "_key": "fs3"
+     },
+     {
+      "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+      "ten": "選擇紀要/上編 (Wikisource) — 天干食神 \"一名福星貴人\" (định nghĩa khác: 日干生時干)",
+      "url": "https://zh.wikisource.org/wiki/選擇紀要/上編",
+      "raw": "raw/than-sat-co-thu-web/05-tuyen-trach-ky-yeu-thuong-bien.wiki.txt",
+      "dong": "304-311",
+      "sha256": "dacc90e7cdc7f38bac3dd32093a4fd4ef1e90e94b696c4e5b05907fbf240f8b5",
+      "ngayTai": "2026-12-27 11:04:08 (ghi trong _fetch-log.txt)",
+      "trich": "==天干食神<sub>一名福星貴人。取十干隔一位是。</sub>==\n時人欲知食神名，甲食丙兮乙食丁。\n\n丙食戊兮丁食己，己食辛上戊食庚。\n\n庚壬辛癸偏相喜，壬甲癸乙最光榮。\n\n{{*|《起例》曰：「日干生時干曰福星貴人。如甲日寅時爲丙寅，乙日丑時，亥時必爲丁丑，丁亥，皆本日日干食神子孫也。子孫爲寶爻，故曰福星貴人。然多見則洩氣。」}}",
+      "revid": 2413814,
+      "_key": "fs4"
+     }
+    ],
+    "bang": {
+     "thanPhongThongKhao_koujue": {
+      "Giáp": [
+       "Dần",
+       "Tý"
+      ],
+      "Bính": [
+       "Dần",
+       "Tý"
+      ],
+      "Ất": [
+       "Sửu"
+      ],
+      "Quý": [
+       "Sửu"
+      ],
+      "Mậu": [
+       "Thân"
+      ],
+      "Kỷ": [
+       "Mùi"
+      ],
+      "Đinh": [
+       "Hợi"
+      ],
+      "Canh": [
+       "Ngọ"
+      ],
+      "Tân": [
+       "Tỵ"
+      ],
+      "Nhâm": [
+       "Thìn"
+      ]
+     },
+     "tamMinhThongHoi_q6_2can": {
+      "Giáp": [
+       "Dần",
+       "Tý"
+      ],
+      "Ất": [
+       "Hợi",
+       "Sửu"
+      ]
+     },
+     "chonTrachKyYeu_bang": {
+      "Giáp": "Dần",
+      "Ất": [
+       "Sửu",
+       "Hợi"
+      ],
+      "Bính": [
+       "Tý",
+       "Tuất"
+      ],
+      "Đinh": "Dậu",
+      "Mậu": "Thân",
+      "Kỷ": "Mùi",
+      "Canh": "Ngọ",
+      "Tân": "Tỵ",
+      "Nhâm": "Thìn",
+      "Quý": "Mão"
+     },
+     "ghiChuBang": "khóa = can, giá trị = chi (hoặc list chi). thanPhongThongKhao_koujue: Ất/Quý chỉ có Sửu (口诀 \"乙癸逢牛\", không nêu Mão)."
+    },
+    "soVoiNguonDau": {
+     "fs1": {
+      "tongO": 10,
+      "khop": 8,
+      "motPhan": [
+       {
+        "o": "Ất",
+        "engine": [
+         "Mão",
+         "Sửu"
+        ],
+        "nguon": [
+         "Sửu"
+        ]
+       },
+       {
+        "o": "Quý",
+        "engine": [
+         "Mão",
+         "Sửu"
+        ],
+        "nguon": [
+         "Sửu"
+        ]
+       }
+      ],
+      "lech": [],
+      "thieu": [],
+      "ketLuan": "khớp 8/10, một phần 2"
+     },
+     "fs2": {
+      "tongO": 10,
+      "khop": 1,
+      "motPhan": [
+       {
+        "o": "Ất",
+        "engine": [
+         "Mão",
+         "Sửu"
+        ],
+        "nguon": [
+         "Hợi",
+         "Sửu"
+        ]
+       }
+      ],
+      "lech": [],
+      "thieu": [
+       "Bính",
+       "Đinh",
+       "Mậu",
+       "Kỷ",
+       "Canh",
+       "Tân",
+       "Nhâm",
+       "Quý"
+      ],
+      "ketLuan": "khớp 1/10, một phần 1, thiếu 8"
+     },
+     "fs3": {
+      "tongO": 10,
+      "khop": 5,
+      "motPhan": [
+       {
+        "o": "Giáp",
+        "engine": [
+         "Dần",
+         "Tý"
+        ],
+        "nguon": [
+         "Dần"
+        ]
+       },
+       {
+        "o": "Ất",
+        "engine": [
+         "Mão",
+         "Sửu"
+        ],
+        "nguon": [
+         "Hợi",
+         "Sửu"
+        ]
+       },
+       {
+        "o": "Bính",
+        "engine": [
+         "Dần",
+         "Tý"
+        ],
+        "nguon": [
+         "Tuất",
+         "Tý"
+        ]
+       },
+       {
+        "o": "Quý",
+        "engine": [
+         "Mão",
+         "Sửu"
+        ],
+        "nguon": [
+         "Mão"
+        ]
+       }
+      ],
+      "lech": [
+       {
+        "o": "Đinh",
+        "engine": [
+         "Hợi"
+        ],
+        "nguon": [
+         "Dậu"
+        ]
+       }
+      ],
+      "thieu": [],
+      "ketLuan": "khớp 5/10, một phần 4, lệch 1"
+     },
+     "fs4": {
+      "ketLuan": "định nghĩa khác (天干食神 = 日干生時干), không có bảng can→chi để so"
+     }
+    },
+    "ghiChu": "Ba cổ thư, ba cách: (1) 口诀 神峰通考 (nguyên văn trong trich) → Giáp/Bính Dần+Tý (虎乡 + 鼠穴), Ất/Quý Sửu, Mậu Thân, Kỷ Mùi, Đinh Hợi, Canh Ngọ, Tân Tỵ, Nhâm Thìn: khớp engine 8 can đầy đủ; Ất/Quý engine có [Mão, Sửu] còn cổ thư chỉ nêu Sửu (một phần). (2) 三命通會 卷六 (nguyên văn: 甲人见丙寅、丙子，乙人见丁亥、丁丑; \"是以年论\") → Giáp Dần/Tý khớp; Ất Hợi/Sửu (engine Mão/Sửu — lệch Hợi/Mão). (3) 選擇紀要 bảng: Giáp Dần; Ất Sửu/Hợi; Bính Tý/Tuất; Đinh Dậu; Mậu Thân; Kỷ Mùi; Canh Ngọ; Tân Tỵ; Nhâm Thìn; Quý Mão → lệch ở Đinh (Dậu vs Hợi), Bính (thêm Tuất, thiếu Dần), Giáp (thiếu Tý), Ất/Quý. 選擇紀要 còn định nghĩa \"天干食神 一名福星貴人\" (日干生時干) — không phải bảng. Nguồn mâu thuẫn → ghi hết.",
+    "cachDoc": "Engine: can năm hoặc can ngày → chi. 三命通會 卷六 ghi 是以年论 (nói về 《甲丙相…)."
+   },
+   "hocSi": {
+    "id": "hocSi",
+    "ten": "Học Sĩ (Học Đường theo can ngày)",
+    "tenHan": "學士",
+    "bangEngine": {
+     "Giáp": "Hợi",
+     "Ất": "Ngọ",
+     "Bính": "Dần",
+     "Đinh": "Dậu",
+     "Mậu": "Dần",
+     "Kỷ": "Dậu",
+     "Canh": "Tỵ",
+     "Tân": "Tý",
+     "Nhâm": "Thân",
+     "Quý": "Mão"
+    },
+    "kieuEngine": "canTraBang",
+    "truEngine": [
+     "nhat"
+    ],
+    "trangThai": "có nguồn thứ hai — khớp (zhuxingsheng 學堂 10/10); cổ thư: không tìm thấy thần sát 學士",
+    "trich": [
+     "学堂取天干五行之长生位：甲亥、乙午、丙寅、丁酉、戊寅、己酉、庚巳、辛子、壬申、癸卯",
+     "==论学堂词馆==\n\n夫学堂者，如人读书之在学堂；词馆者，如今官翰林，谓\n之词馆，取其学业精专，文章出类。长生乃学堂之正位，如金\n命见辛巳，金长生在巳；辛巳，纳音又属金是也。临官乃词馆\n正位，如金命壬申，金临官在申；壬申，纳音又属金是也。余\n以类推。",
+     "(13) Học Sĩ (學士), người gặp sao này thì có tâm nghiên cứu, lòng hiếu kỳ, muốn tìm hiểu, có năng lực học thuộc lòng, nhớ dai."
+    ],
+    "nguon": [
+     {
+      "loai": "trang web (curl, đợt 3; trích từ dữ liệu nhúng trong HTML)",
+      "ten": "传习子平 zhuxingsheng.com — 神煞查法总表与起法口诀 (thẻ 學堂, nguồn \"年干 / 日干\")",
+      "url": "https://www.zhuxingsheng.com/tools/mingli/shensha-chafa.html",
+      "raw": "raw/than-sat-dot3/zhuxingsheng-than-sat-tra-phap.html",
+      "dong": "1021",
+      "sha256": "18e37286345c7bc4e1f856698f89eb31f3bd81f3a69cf5ef9094c2b424c5875d",
+      "ngayTai": "2026-12-27 19:59 (ghi trong _fetch-log.txt)",
+      "trich": "学堂取天干五行之长生位：甲亥、乙午、丙寅、丁酉、戊寅、己酉、庚巳、辛子、壬申、癸卯",
+      "tapTinHtml": "raw/than-sat-dot3/zhuxingsheng-than-sat-tra-phap.html",
+      "sha256Html": "18e37286345c7bc4e1f856698f89eb31f3bd81f3a69cf5ef9094c2b424c5875d",
+      "http": "200",
+      "_key": "hs1"
+     },
+     {
+      "loai": "wikitext Wikisource (MediaWiki API, đợt 1)",
+      "ten": "三命通會/卷三 — 论学堂词馆 (學堂 cổ thư theo NẠP ÂM, khác bảng engine)",
+      "url": "https://zh.wikisource.org/wiki/三命通會/卷三",
+      "raw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-3.wiki.txt",
+      "dong": "528-534",
+      "sha256": "2de8fc1bf46eb4ecc5436b6cece6d4a06e56330565f3aa6e4cfaa581f5b0488e",
+      "ngayTai": "2026-12-26 23:53 (mtime file raw)",
+      "trich": "==论学堂词馆==\n\n夫学堂者，如人读书之在学堂；词馆者，如今官翰林，谓\n之词馆，取其学业精专，文章出类。长生乃学堂之正位，如金\n命见辛巳，金长生在巳；辛巳，纳音又属金是也。临官乃词馆\n正位，如金命壬申，金临官在申；壬申，纳音又属金是也。余\n以类推。",
+      "revid": 2184219,
+      "_key": "hs2"
+     },
+     {
+      "loai": "trang web Việt (đợt 2, đã có trên đĩa)",
+      "ten": "Tự điển Phật học online (phatgiao.org.vn) — mục Thần Sát, (13) Học Sĩ (學士) — chỉ nhắc tên",
+      "url": "https://phatgiao.org.vn/tu-dien-phat-hoc-online/than-sat-k5336.html",
+      "raw": "raw/than-sat-vn/phatgiao-tu-dien-than-sat.txt",
+      "dong": "370",
+      "sha256": "53a6803d24f814207b3b48c7da325146e89ad0028f219853ccce98476be895d7",
+      "ngayTai": "2026-12-27 10:45:14 (ghi trong _fetch-log-dot2.txt)",
+      "trich": "(13) Học Sĩ (學士), người gặp sao này thì có tâm nghiên cứu, lòng hiếu kỳ, muốn tìm hiểu, có năng lực học thuộc lòng, nhớ dai.",
+      "tapTinHtml": "raw/than-sat-vn/phatgiao-tu-dien-than-sat.html",
+      "sha256Html": "be06b27c7978425a29b779d5c3d5bfa386542ee72c1afd4f053a730cf25b2f07",
+      "http": "200",
+      "_key": "hs3"
+     }
+    ],
+    "bang": {
+     "zhuxingsheng_xueTang": {
+      "Giáp": "Hợi",
+      "Ất": "Ngọ",
+      "Bính": "Dần",
+      "Đinh": "Dậu",
+      "Mậu": "Dần",
+      "Kỷ": "Dậu",
+      "Canh": "Tỵ",
+      "Tân": "Tý",
+      "Nhâm": "Thân",
+      "Quý": "Mão"
+     },
+     "ghiChuBang": "khóa = can, giá trị = chi; dựng bằng parse_pairs_gz từ chuỗi \"甲亥、乙午、丙寅、丁酉、戊寅、己酉、庚巳、辛子、壬申、癸卯\"."
+    },
+    "soVoiNguonDau": {
+     "hs1": {
+      "tongO": 10,
+      "khop": 10,
+      "motPhan": [],
+      "lech": [],
+      "thieu": [],
+      "ketLuan": "khớp toàn bộ"
+     },
+     "hs2": {
+      "ketLuan": "không so được: 學堂 cổ thư theo nạp âm trụ năm (xem trich), khác khóa với engine (can ngày)"
+     },
+     "hs3": {
+      "ketLuan": "chỉ nhắc tên 學士, không có bảng"
+     }
+    },
+    "ghiChu": "Cổ thư đã tải (142 file .txt) KHÔNG có thần sát tên 學士: 68 lần 學士/学士 đều là chức danh (ví dụ trong trich: 如韩学士戊戌年丁巳月戊戌日丁巳时是也) — đếm bằng máy (scan_raw.py). 學堂 trong 三命通會 卷三 lấy theo NẠP ÂM của TRỤ NĂM (nguyên văn: 命见辛巳，金长生在巳；辛巳，纳音又属金是也) — khác bảng engine. Bảng engine (Giáp Hợi, Ất Ngọ, Bính Dần, Đinh Dậu, Mậu Dần, Kỷ Dậu, Canh Tỵ, Tân Tý, Nhâm Thân, Quý Mão) khớp 10/10 với zhuxingsheng.com dưới tên 學堂 (\"学堂取天干五行之长生位：甲亥、乙午、…\") — lưu ý engine ghi tenHan 學士 (theo ptm) còn lophoctutru/zhuxingsheng gọi 學堂. Tự điển Phật học online (Việt) có mục \"Học Sĩ (學士)\" nhưng chỉ mô tả, không có bảng. Lưu ý: bảng .txt trích từ HTML zhuxingsheng KHÔNG chứa chuỗi này (nằm trong khối dữ liệu nhúng); trích dẫn lấy từ file .html.",
+    "neo": "Engine: can NGÀY. zhuxingsheng: \"年干 / 日干\"."
+   },
+   "tuPhe": {
+    "id": "tuPhe",
+    "ten": "Tứ Phế",
+    "tenHan": "四廢",
+    "bangEngine": {
+     "Dần": [
+      "Canh Thân",
+      "Tân Dậu"
+     ],
+     "Mão": [
+      "Canh Thân",
+      "Tân Dậu"
+     ],
+     "Thìn": [
+      "Canh Thân",
+      "Tân Dậu"
+     ],
+     "Tỵ": [
+      "Nhâm Tý",
+      "Quý Hợi"
+     ],
+     "Ngọ": [
+      "Nhâm Tý",
+      "Quý Hợi"
+     ],
+     "Mùi": [
+      "Nhâm Tý",
+      "Quý Hợi"
+     ],
+     "Thân": [
+      "Giáp Dần",
+      "Ất Mão"
+     ],
+     "Dậu": [
+      "Giáp Dần",
+      "Ất Mão"
+     ],
+     "Tuất": [
+      "Giáp Dần",
+      "Ất Mão"
+     ],
+     "Tý": [
+      "Bính Ngọ",
+      "Đinh Tỵ"
+     ],
+     "Sửu": [
+      "Bính Ngọ",
+      "Đinh Tỵ"
+     ],
+     "Hợi": [
+      "Bính Ngọ",
+      "Đinh Tỵ"
+     ]
+    },
+    "kieuEngine": "thangMuaNgay",
+    "truEngine": null,
+    "trangThai": "có cổ thư — khớp (五行精紀, 協紀辨方書: 10/10) + có cổ thư — LỆCH (圖書集成 q600: đông thêm 丁未 thay 丁巳)",
+    "trich": [
+     "【四废日】\n\n春庚辛夏壬癸秋甲乙冬丙丁\n\n三曆会同有正四废日，春庚申、辛酉，夏壬子、癸亥，秋甲寅乙卯，冬丙午，丁巳，此五行无气之日，福德不游之辰，百事并凶，又有大四废日，春申酉，夏亥子，秋寅卯，冬巳午，百\n\n事凶。",
+     "廣聖歴曰四廢者四時衰謝之辰也其日忌出軍征伐造舍迎親封建拜官納財開市○歴例曰春庚申辛酉夏壬子癸亥秋甲寅乙卯冬丙午丁巳○蓬瀛經曰四廢者是五行無氣福徳不臨之辰百事忌用○曹震圭曰四廢者干支俱絶也假令庚申辛酉絶於春寅卯辰也他倣此",
+     "尤的有四廢日，春庚申，夏壬子，秋\n甲寅，冬丙午，三曆會同，又添辛酉、癸亥、乙卯、丁未，廢\n者，囚死無用之謂也。"
+    ],
+    "nguon": [
+     {
+      "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+      "ten": "五行精紀 (Wikisource) — 【四废日】",
+      "url": "https://zh.wikisource.org/wiki/五行精紀",
+      "raw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+      "dong": "6236-6242",
+      "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+      "ngayTai": "2026-12-27 10:48:52 (ghi trong _fetch-log.txt)",
+      "trich": "【四废日】\n\n春庚辛夏壬癸秋甲乙冬丙丁\n\n三曆会同有正四废日，春庚申、辛酉，夏壬子、癸亥，秋甲寅乙卯，冬丙午，丁巳，此五行无气之日，福德不游之辰，百事并凶，又有大四废日，春申酉，夏亥子，秋寅卯，冬巳午，百\n\n事凶。",
+      "revid": 10494296,
+      "_key": "tp1"
+     },
+     {
+      "loai": "wikitext Wikisource (MediaWiki API, đợt 3)",
+      "ten": "欽定協紀辨方書 (四庫全書本)/卷05 — 四廢 (trạch nhật, 歴例)",
+      "url": "https://zh.wikisource.org/wiki/欽定協紀辨方書_(四庫全書本)/卷05",
+      "raw": "raw/than-sat-dot3/06-hiep-ky-bien-phuong-thu-q05.wiki.txt",
+      "dong": "323",
+      "sha256": "db24a76178c520236d8caf127c5c82a13ebf6d2bc12c82b3ad2d4ff3a49a8cd6",
+      "ngayTai": "2026-12-27 19:59 (ghi trong _fetch-log.txt)",
+      "trich": "廣聖歴曰四廢者四時衰謝之辰也其日忌出軍征伐造舍迎親封建拜官納財開市○歴例曰春庚申辛酉夏壬子癸亥秋甲寅乙卯冬丙午丁巳○蓬瀛經曰四廢者是五行無氣福徳不臨之辰百事忌用○曹震圭曰四廢者干支俱絶也假令庚申辛酉絶於春寅卯辰也他倣此",
+      "revid": 787341,
+      "_key": "tp2"
+     },
+     {
+      "loai": "bản dựng Wikisource (action=parse → html → text, đợt 2)",
+      "ten": "欽定古今圖書集成·藝術典·第600卷 (星命部·三命通會十九) — 四廢日 (dị bản)",
+      "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第600卷",
+      "raw": "raw/than-sat-co-thu-web/03-do-thu-trung-nghe-thuat-dien-q600.render.txt",
+      "dong": "576-578",
+      "sha256": "ed2dfa1dd4b9dd3b2fd5f931141309f18ad9ab063528e87fd43ed1f5190b8780",
+      "ngayTai": "2026-12-27 11:10:31 (ghi trong _fetch-log.txt)",
+      "trich": "尤的有四廢日，春庚申，夏壬子，秋\n甲寅，冬丙午，三曆會同，又添辛酉、癸亥、乙卯、丁未，廢\n者，囚死無用之謂也。",
+      "revid": 1942563,
+      "_key": "tp3"
+     }
+    ],
+    "bang": {
+     "nguHanhTinhKy_chonTuPhue": {
+      "Dần": [
+       "Canh Thân",
+       "Tân Dậu"
+      ],
+      "Mão": [
+       "Canh Thân",
+       "Tân Dậu"
+      ],
+      "Thìn": [
+       "Canh Thân",
+       "Tân Dậu"
+      ],
+      "Tỵ": [
+       "Nhâm Tý",
+       "Quý Hợi"
+      ],
+      "Ngọ": [
+       "Nhâm Tý",
+       "Quý Hợi"
+      ],
+      "Mùi": [
+       "Nhâm Tý",
+       "Quý Hợi"
+      ],
+      "Thân": [
+       "Giáp Dần",
+       "Ất Mão"
+      ],
+      "Dậu": [
+       "Giáp Dần",
+       "Ất Mão"
+      ],
+      "Tuất": [
+       "Giáp Dần",
+       "Ất Mão"
+      ],
+      "Tý": [
+       "Bính Ngọ",
+       "Đinh Tỵ"
+      ],
+      "Sửu": [
+       "Bính Ngọ",
+       "Đinh Tỵ"
+      ],
+      "Hợi": [
+       "Bính Ngọ",
+       "Đinh Tỵ"
+      ]
+     },
+     "hiepKyBienPhuongThu_q05": {
+      "Dần": [
+       "Canh Thân",
+       "Tân Dậu"
+      ],
+      "Mão": [
+       "Canh Thân",
+       "Tân Dậu"
+      ],
+      "Thìn": [
+       "Canh Thân",
+       "Tân Dậu"
+      ],
+      "Tỵ": [
+       "Nhâm Tý",
+       "Quý Hợi"
+      ],
+      "Ngọ": [
+       "Nhâm Tý",
+       "Quý Hợi"
+      ],
+      "Mùi": [
+       "Nhâm Tý",
+       "Quý Hợi"
+      ],
+      "Thân": [
+       "Giáp Dần",
+       "Ất Mão"
+      ],
+      "Dậu": [
+       "Giáp Dần",
+       "Ất Mão"
+      ],
+      "Tuất": [
+       "Giáp Dần",
+       "Ất Mão"
+      ],
+      "Tý": [
+       "Bính Ngọ",
+       "Đinh Tỵ"
+      ],
+      "Sửu": [
+       "Bính Ngọ",
+       "Đinh Tỵ"
+      ],
+      "Hợi": [
+       "Bính Ngọ",
+       "Đinh Tỵ"
+      ]
+     },
+     "doThuQ600_diBan_1ngàyMùa": {
+      "Dần": [
+       "Canh Thân"
+      ],
+      "Mão": [
+       "Canh Thân"
+      ],
+      "Thìn": [
+       "Canh Thân"
+      ],
+      "Tỵ": [
+       "Nhâm Tý"
+      ],
+      "Ngọ": [
+       "Nhâm Tý"
+      ],
+      "Mùi": [
+       "Nhâm Tý"
+      ],
+      "Thân": [
+       "Giáp Dần"
+      ],
+      "Dậu": [
+       "Giáp Dần"
+      ],
+      "Tuất": [
+       "Giáp Dần"
+      ],
+      "Tý": [
+       "Bính Ngọ"
+      ],
+      "Sửu": [
+       "Bính Ngọ"
+      ],
+      "Hợi": [
+       "Bính Ngọ"
+      ]
+     },
+     "doThuQ600_diBan_ghépThêmTheoThứTự_suyĐọc": {
+      "Dần": [
+       "Canh Thân",
+       "Tân Dậu"
+      ],
+      "Mão": [
+       "Canh Thân",
+       "Tân Dậu"
+      ],
+      "Thìn": [
+       "Canh Thân",
+       "Tân Dậu"
+      ],
+      "Tỵ": [
+       "Nhâm Tý",
+       "Quý Hợi"
+      ],
+      "Ngọ": [
+       "Nhâm Tý",
+       "Quý Hợi"
+      ],
+      "Mùi": [
+       "Nhâm Tý",
+       "Quý Hợi"
+      ],
+      "Thân": [
+       "Giáp Dần",
+       "Ất Mão"
+      ],
+      "Dậu": [
+       "Giáp Dần",
+       "Ất Mão"
+      ],
+      "Tuất": [
+       "Giáp Dần",
+       "Ất Mão"
+      ],
+      "Tý": [
+       "Bính Ngọ",
+       "Đinh Mùi"
+      ],
+      "Sửu": [
+       "Bính Ngọ",
+       "Đinh Mùi"
+      ],
+      "Hợi": [
+       "Bính Ngọ",
+       "Đinh Mùi"
+      ]
+     },
+     "ghiChuBang": "khóa = chi THÁNG, giá trị = 2 ngày (can chí). Mùa → tháng theo: xuân = Dần/Mão/Thìn, hạ = Tỵ/Ngọ/Mùi, thu = Thân/Dậu/Tuất, đông = Tý/Sửu/Hợi (đúng khóa bảng engine)."
+    },
+    "soVoiNguonDau": {
+     "tp1": {
+      "tongO": 12,
+      "khop": 12,
+      "motPhan": [],
+      "lech": [],
+      "thieu": [],
+      "ketLuan": "khớp toàn bộ"
+     },
+     "tp2": {
+      "tongO": 12,
+      "khop": 12,
+      "motPhan": [],
+      "lech": [],
+      "thieu": [],
+      "ketLuan": "khớp toàn bộ"
+     },
+     "tp3": {
+      "tongO": 12,
+      "khop": 0,
+      "motPhan": [
+       {
+        "o": "Dần",
+        "engine": [
+         "Canh Thân",
+         "Tân Dậu"
+        ],
+        "nguon": [
+         "Canh Thân"
+        ]
+       },
+       {
+        "o": "Mão",
+        "engine": [
+         "Canh Thân",
+         "Tân Dậu"
+        ],
+        "nguon": [
+         "Canh Thân"
+        ]
+       },
+       {
+        "o": "Thìn",
+        "engine": [
+         "Canh Thân",
+         "Tân Dậu"
+        ],
+        "nguon": [
+         "Canh Thân"
+        ]
+       },
+       {
+        "o": "Tỵ",
+        "engine": [
+         "Nhâm Tý",
+         "Quý Hợi"
+        ],
+        "nguon": [
+         "Nhâm Tý"
+        ]
+       },
+       {
+        "o": "Ngọ",
+        "engine": [
+         "Nhâm Tý",
+         "Quý Hợi"
+        ],
+        "nguon": [
+         "Nhâm Tý"
+        ]
+       },
+       {
+        "o": "Mùi",
+        "engine": [
+         "Nhâm Tý",
+         "Quý Hợi"
+        ],
+        "nguon": [
+         "Nhâm Tý"
+        ]
+       },
+       {
+        "o": "Thân",
+        "engine": [
+         "Giáp Dần",
+         "Ất Mão"
+        ],
+        "nguon": [
+         "Giáp Dần"
+        ]
+       },
+       {
+        "o": "Dậu",
+        "engine": [
+         "Giáp Dần",
+         "Ất Mão"
+        ],
+        "nguon": [
+         "Giáp Dần"
+        ]
+       },
+       {
+        "o": "Tuất",
+        "engine": [
+         "Giáp Dần",
+         "Ất Mão"
+        ],
+        "nguon": [
+         "Giáp Dần"
+        ]
+       },
+       {
+        "o": "Tý",
+        "engine": [
+         "Bính Ngọ",
+         "Đinh Tỵ"
+        ],
+        "nguon": [
+         "Bính Ngọ"
+        ]
+       },
+       {
+        "o": "Sửu",
+        "engine": [
+         "Bính Ngọ",
+         "Đinh Tỵ"
+        ],
+        "nguon": [
+         "Bính Ngọ"
+        ]
+       },
+       {
+        "o": "Hợi",
+        "engine": [
+         "Bính Ngọ",
+         "Đinh Tỵ"
+        ],
+        "nguon": [
+         "Bính Ngọ"
+        ]
+       }
+      ],
+      "lech": [],
+      "thieu": [],
+      "ketLuan": "khớp 0/12, một phần 12"
+     },
+     "tp3-ghép-theo-thứ-tự(suy đọc)": {
+      "tongO": 12,
+      "khop": 9,
+      "motPhan": [
+       {
+        "o": "Tý",
+        "engine": [
+         "Bính Ngọ",
+         "Đinh Tỵ"
+        ],
+        "nguon": [
+         "Bính Ngọ",
+         "Đinh Mùi"
+        ]
+       },
+       {
+        "o": "Sửu",
+        "engine": [
+         "Bính Ngọ",
+         "Đinh Tỵ"
+        ],
+        "nguon": [
+         "Bính Ngọ",
+         "Đinh Mùi"
+        ]
+       },
+       {
+        "o": "Hợi",
+        "engine": [
+         "Bính Ngọ",
+         "Đinh Tỵ"
+        ],
+        "nguon": [
+         "Bính Ngọ",
+         "Đinh Mùi"
+        ]
+       }
+      ],
+      "lech": [],
+      "thieu": [],
+      "ketLuan": "khớp 9/12, một phần 3"
+     }
+    },
+    "ghiChu": "五行精紀 【四废日】: \"春庚申、辛酉，夏壬子、癸亥，秋甲寅乙卯，冬丙午，丁巳\" và 協紀辨方書 卷五 歴例 \"春庚申辛酉夏壬子癸亥秋甲寅乙卯冬丙午丁巳\" khớp 10/10 → giải rõ chỗ lệch của nguồn Việt (Bính Ngọ vs Bính Tý): cổ thư là Bính Ngọ (丙午) + Đinh Tỵ (丁巳). Dị bản 圖書集成 q600: \"春庚申，夏壬子，秋甲寅，冬丙午，三曆會同，又添辛酉、癸亥、乙卯、丁未\" → lệch 1 ngày (丁未 vs 丁巳). 五行精紀 còn nêu \"大四废日: 春申酉，夏亥子，秋寅卯，冬巳午\" (theo chi, khác bảng). 協紀辨方書 là sách trạch nhật (\"其日忌出軍征伐造舍迎親…\"), 五行精紀/q600 là sách mệnh.",
+    "cachDoc": "Engine: mùa (theo chi THÁNG) → cặp ngày. Cổ thư: \"春…夏…秋…冬…\" (mùa), ở mệnh thư là NGÀY tứ phế trong tứ trụ."
+   },
+   "luuHa": {
+    "id": "luuHa",
+    "ten": "Lưu Hà",
+    "tenHan": "流霞",
+    "bangEngine": {
+     "Giáp": "Dậu",
+     "Ất": "Tuất",
+     "Bính": "Mùi",
+     "Đinh": "Thân",
+     "Mậu": "Tỵ",
+     "Kỷ": "Ngọ",
+     "Canh": "Thìn",
+     "Tân": "Mão",
+     "Nhâm": "Hợi",
+     "Quý": "Dần"
+    },
+    "kieuEngine": "canTraBang",
+    "truEngine": [
+     "nhat"
+    ],
+    "trangThai": "có cổ thư — khớp (神峰通考: 10/10)",
+    "trich": [
+     "流霞杀  解曰：甲鸡乙犬丙羊加，丁是猴乡戊见蛇，己马庚龙辛逐兔，壬猪癸虎是流霞。\n\n男主他乡死，女主产后亡。",
+     "甲鸡乙犬丙羊加，丁是猴乡戊见蛇；己马庚龙辛逐兔，壬猪癸虎是流霞"
+    ],
+    "nguon": [
+     {
+      "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+      "ten": "神峰通考 (Wikisource) — 流霞杀 解曰",
+      "url": "https://zh.wikisource.org/wiki/神峰通考",
+      "raw": "raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt",
+      "dong": "2559-2561",
+      "sha256": "c24b81c59991bcb7a9d3c7e1b4fdd14eeb483b84347777bd2e5ac39d50f0539c",
+      "ngayTai": "2026-12-27 10:48:44 (ghi trong _fetch-log.txt)",
+      "trich": "流霞杀  解曰：甲鸡乙犬丙羊加，丁是猴乡戊见蛇，己马庚龙辛逐兔，壬猪癸虎是流霞。\n\n男主他乡死，女主产后亡。",
+      "revid": 1378606,
+      "_key": "lh1"
+     },
+     {
+      "loai": "trang web (curl, đợt 3; trích từ dữ liệu nhúng trong HTML)",
+      "ten": "传习子平 zhuxingsheng.com — 神煞查法总表 (thẻ 流霞, nguồn \"年干 / 日干\")",
+      "url": "https://www.zhuxingsheng.com/tools/mingli/shensha-chafa.html",
+      "raw": "raw/than-sat-dot3/zhuxingsheng-than-sat-tra-phap.html",
+      "dong": "1001",
+      "sha256": "18e37286345c7bc4e1f856698f89eb31f3bd81f3a69cf5ef9094c2b424c5875d",
+      "ngayTai": "2026-12-27 19:59 (ghi trong _fetch-log.txt)",
+      "trich": "甲鸡乙犬丙羊加，丁是猴乡戊见蛇；己马庚龙辛逐兔，壬猪癸虎是流霞",
+      "tapTinHtml": "raw/than-sat-dot3/zhuxingsheng-than-sat-tra-phap.html",
+      "sha256Html": "18e37286345c7bc4e1f856698f89eb31f3bd81f3a69cf5ef9094c2b424c5875d",
+      "http": "200",
+      "_key": "lh2"
+     }
+    ],
+    "bang": {
+     "thanPhongThongKhao_koujue": {
+      "Giáp": "Dậu",
+      "Ất": "Tuất",
+      "Bính": "Mùi",
+      "Đinh": "Thân",
+      "Mậu": "Tỵ",
+      "Kỷ": "Ngọ",
+      "Canh": "Thìn",
+      "Tân": "Mão",
+      "Nhâm": "Hợi",
+      "Quý": "Dần"
+     },
+     "zhuxingsheng_koujue": {
+      "Giáp": "Dậu",
+      "Ất": "Tuất",
+      "Bính": "Mùi",
+      "Đinh": "Thân",
+      "Mậu": "Tỵ",
+      "Kỷ": "Ngọ",
+      "Canh": "Thìn",
+      "Tân": "Mão",
+      "Nhâm": "Hợi",
+      "Quý": "Dần"
+     },
+     "ghiChuBang": "khóa = can, giá trị = chi; đọc口诀 bằng parse_koujue (鸡→Dậu, 犬→Tuất, 羊→Mùi, 猴→Thân, 蛇→Tỵ, 马→Ngọ, 龙→Thìn, 兔→Mão, 猪→Hợi, 虎→Dần)."
+    },
+    "soVoiNguonDau": {
+     "lh1": {
+      "tongO": 10,
+      "khop": 10,
+      "motPhan": [],
+      "lech": [],
+      "thieu": [],
+      "ketLuan": "khớp toàn bộ"
+     },
+     "lh2": {
+      "tongO": 10,
+      "khop": 10,
+      "motPhan": [],
+      "lech": [],
+      "thieu": [],
+      "ketLuan": "khớp toàn bộ"
+     }
+    },
+    "ghiChu": "神峰通考 \"流霞杀 解曰：甲鸡乙犬丙羊加，丁是猴乡戊见蛇，己马庚龙辛逐兔，壬猪癸虎是流霞。男主他乡死，女主产后亡。\" khớp 10/10 với engine, và giải rõ mâu thuẫn nội tại của ptm: Đinh → THÂN (猴鄉), không phải Dậu. zhuxingsheng (hiện đại) cùng口诀, khớp 10/10. Engine trước đây ghi \"cổ thư không có chữ 流霞\" — thực tế 神峰通考.wiki.txt (đã tải đợt 2) có 2 lần.",
+    "cachDoc": "Engine: can NGÀY. 神峰通考 không nói rõ trụ nào (\"解曰\" cho thần sát theo can)."
+   },
+   "thapLinhNhat": {
+    "id": "thapLinhNhat",
+    "ten": "Thập Linh Nhật",
+    "tenHan": "十靈日",
+    "bangEngine": [
+     "Giáp Thìn",
+     "Ất Hợi",
+     "Bính Thìn",
+     "Đinh Dậu",
+     "Mậu Ngọ",
+     "Canh Tuất",
+     "Canh Dần",
+     "Tân Hợi",
+     "Nhâm Dần",
+     "Quý Mùi"
+    ],
+    "kieuEngine": "truTrongDanh",
+    "truEngine": null,
+    "trangThai": "có nguồn thứ hai — khớp (3 nguồn Trung hiện đại: 10/10); cổ thư: không tìm thấy",
+    "trich": [
+     "八字中的十灵日，日柱是（甲辰、乙亥、丙辰、丁酉、戊午、庚戌、庚寅、辛亥、壬寅、癸未）这十个日柱。\n在十灵日出生的人，头脑聪慧，聪明伶俐（并非一定是读书好）。",
+     "十灵日就是八字中日柱为：甲辰、乙亥、丙辰、丁酉、戊午、庚戌、庚寅、辛亥、壬寅、癸未等十个干支其中之一者，为命带十灵。",
+     "十灵日这十个日子\n甲辰、乙亥、丙辰、丁酉、戊午、\n庚戌、庚寅、辛亥、壬寅、癸未\n在命li圈一直有个说法叫灵性开关",
+     "15、十灵日\n\n《星平会海》云：“五行绝处，即是胎元，生日逢之，名曰‘受气’，八字从不入格富贵，亦是有余。”通书刊载的十灵日只有癸未日。此日生者容易出名。",
+     "(10) Thập Linh Nhật (十靈日), là ngôi sao thuộc về tôn giáo, người gặp sao này thì có trực giác linh nhuệ, khéo quán sát lời nói, nhìn sắc mặt người, năng lực lãnh ngộ, khéo hiểu ý người, v.v."
+    ],
+    "nguon": [
+     {
+      "loai": "trang web (curl → html → text, đợt 4b)",
+      "ten": "新浪 k.sina.cn — 马师傅微博 (2026-03-10): 八字中的十灵日",
+      "url": "https://www.sina.cn/news/detail/5274965994898453.html",
+      "raw": "raw/nguon-dot4b/sina.cn/shi-ling-ri-1.txt",
+      "dong": "20-21",
+      "sha256": "f00b13dcafdcef7750ebdaf97f4b5e0250f16742210359e458a5aaa886616156",
+      "ngayTai": "2026-12-27 22:24 (ghi trong _fetch-log.txt)",
+      "trich": "八字中的十灵日，日柱是（甲辰、乙亥、丙辰、丁酉、戊午、庚戌、庚寅、辛亥、壬寅、癸未）这十个日柱。\n在十灵日出生的人，头脑聪慧，聪明伶俐（并非一定是读书好）。",
+      "tapTinHtml": "raw/nguon-dot4b/sina.cn/shi-ling-ri-1.html",
+      "sha256Html": "2e63201696f8a0bfdb1c04f36ca6e9485d24f906ed9d810782d442f24023bb36",
+      "http": "200",
+      "_key": "tl1"
+     },
+     {
+      "loai": "trang web (curl → html → text, đợt 4b)",
+      "ten": "搜狐 sohu.com — 丙丁先生: 简谈八字命理中的十灵日 (2021-05-12)",
+      "url": "https://www.sohu.com/a/465999433_406476",
+      "raw": "raw/nguon-dot4b/sohu.com/shi-ling-ri.txt",
+      "dong": "17",
+      "sha256": "6d34ea8c4ae037aef71debb46c1310fd4932e01339b531cfff775b2c918ce6ad",
+      "ngayTai": "2026-12-27 22:24 (ghi trong _fetch-log.txt)",
+      "trich": "十灵日就是八字中日柱为：甲辰、乙亥、丙辰、丁酉、戊午、庚戌、庚寅、辛亥、壬寅、癸未等十个干支其中之一者，为命带十灵。",
+      "tapTinHtml": "raw/nguon-dot4b/sohu.com/shi-ling-ri.html",
+      "sha256Html": "fc810c2e8282e8b811b748059e58b4ebab9a78f6cd15026854f846ab6b284965",
+      "http": "200",
+      "_key": "tl2"
+     },
+     {
+      "loai": "trang web (curl → html → text, đợt 4b)",
+      "ten": "新浪 k.sina.cn — 月澄星渡 (2026-11-27): 十灵日里谁最强",
+      "url": "https://www.sina.cn/news/detail/5369884750906929.html",
+      "raw": "raw/nguon-dot4b/sina.cn/shi-ling-ri-2.txt",
+      "dong": "20-23",
+      "sha256": "cf3371ecb95b7eb2075f5a8993a08be314cf5d27878ed2e8d87f726a3c2e3453",
+      "ngayTai": "2026-12-27 22:24 (ghi trong _fetch-log.txt)",
+      "trich": "十灵日这十个日子\n甲辰、乙亥、丙辰、丁酉、戊午、\n庚戌、庚寅、辛亥、壬寅、癸未\n在命li圈一直有个说法叫灵性开关",
+      "tapTinHtml": "raw/nguon-dot4b/sina.cn/shi-ling-ri-2.html",
+      "sha256Html": "171e9c42b45bcf58d002114a7768b20976ab2b1c38696e3a51e8b9b40e0a109c",
+      "http": "200",
+      "_key": "tl3"
+     },
+     {
+      "loai": "trang web (curl → html → text, đợt 4b)",
+      "ten": "搜狐 sohu.com — 八字五十三种神煞解析 (2021-06-24): mục 15 十灵日 (dị bản: chỉ 癸未)",
+      "url": "https://www.sohu.com/a/473832356_121138760",
+      "raw": "raw/nguon-dot4b/sohu.com/ba-zi-shen-sha-53.txt",
+      "dong": "181-183",
+      "sha256": "1a684a52c0c27b5041208923c5e1adeb3e68c35675533892f171fde5fb1678bd",
+      "ngayTai": "2026-12-27 22:24 (ghi trong _fetch-log.txt)",
+      "trich": "15、十灵日\n\n《星平会海》云：“五行绝处，即是胎元，生日逢之，名曰‘受气’，八字从不入格富贵，亦是有余。”通书刊载的十灵日只有癸未日。此日生者容易出名。",
+      "tapTinHtml": "raw/nguon-dot4b/sohu.com/ba-zi-shen-sha-53.html",
+      "sha256Html": "8e32bdb95c8d1e619f533fd23fd94eb7cd6b6f9a2a5757384198f557aac5ce3c",
+      "http": "200",
+      "_key": "tl4"
+     },
+     {
+      "loai": "trang web Việt (đợt 2, đã có trên đĩa)",
+      "ten": "Tự điển Phật học online (phatgiao.org.vn) — mục Thần Sát, (10) Thập Linh Nhật (十靈日) — chỉ nhắc tên",
+      "url": "https://phatgiao.org.vn/tu-dien-phat-hoc-online/than-sat-k5336.html",
+      "raw": "raw/than-sat-vn/phatgiao-tu-dien-than-sat.txt",
+      "dong": "367",
+      "sha256": "53a6803d24f814207b3b48c7da325146e89ad0028f219853ccce98476be895d7",
+      "ngayTai": "2026-12-27 10:45:14 (ghi trong _fetch-log-dot2.txt)",
+      "trich": "(10) Thập Linh Nhật (十靈日), là ngôi sao thuộc về tôn giáo, người gặp sao này thì có trực giác linh nhuệ, khéo quán sát lời nói, nhìn sắc mặt người, năng lực lãnh ngộ, khéo hiểu ý người, v.v.",
+      "tapTinHtml": "raw/than-sat-vn/phatgiao-tu-dien-than-sat.html",
+      "sha256Html": "be06b27c7978425a29b779d5c3d5bfa386542ee72c1afd4f053a730cf25b2f07",
+      "http": "200",
+      "_key": "tl5"
+     }
+    ],
+    "bang": {
+     "sina_1_ngayTru": [
+      "Giáp Thìn",
+      "Ất Hợi",
+      "Bính Thìn",
+      "Đinh Dậu",
+      "Mậu Ngọ",
+      "Canh Tuất",
+      "Canh Dần",
+      "Tân Hợi",
+      "Nhâm Dần",
+      "Quý Mùi"
+     ],
+     "sohu_ngayTru": [
+      "Giáp Thìn",
+      "Ất Hợi",
+      "Bính Thìn",
+      "Đinh Dậu",
+      "Mậu Ngọ",
+      "Canh Tuất",
+      "Canh Dần",
+      "Tân Hợi",
+      "Nhâm Dần",
+      "Quý Mùi"
+     ],
+     "sina_2_ngayTru": [
+      "Giáp Thìn",
+      "Ất Hợi",
+      "Bính Thìn",
+      "Đinh Dậu",
+      "Mậu Ngọ",
+      "Canh Tuất",
+      "Canh Dần",
+      "Tân Hợi",
+      "Nhâm Dần",
+      "Quý Mùi"
+     ],
+     "sohu_53_diBan": [
+      "Quý Mùi"
+     ],
+     "ghiChuBang": "danh sách 10 ngày (trụ NGÀY), tên engine."
+    },
+    "soVoiNguonDau": {
+     "tl1": {
+      "tongO": 10,
+      "khop": 10,
+      "motPhan": [],
+      "lech": [],
+      "thieu": [],
+      "ketLuan": "khớp toàn bộ"
+     },
+     "tl2": {
+      "tongO": 10,
+      "khop": 10,
+      "motPhan": [],
+      "lech": [],
+      "thieu": [],
+      "ketLuan": "khớp toàn bộ"
+     },
+     "tl3": {
+      "tongO": 10,
+      "khop": 10,
+      "motPhan": [],
+      "lech": [],
+      "thieu": [],
+      "ketLuan": "khớp toàn bộ"
+     },
+     "tl4": {
+      "tongO": 10,
+      "khop": 1,
+      "motPhan": [],
+      "lech": [],
+      "thieu": [
+       "Bính Thìn",
+       "Canh Dần",
+       "Canh Tuất",
+       "Giáp Thìn",
+       "Mậu Ngọ",
+       "Nhâm Dần",
+       "Tân Hợi",
+       "Đinh Dậu",
+       "Ất Hợi"
+      ],
+      "ketLuan": "khớp 1/10, nguồn thiếu ['Bính Thìn', 'Canh Dần', 'Canh Tuất', 'Giáp Thìn', 'Mậu Ngọ', 'Nhâm Dần', 'Tân Hợi', 'Đinh Dậu', 'Ất Hợi']"
+     },
+     "tl5": {
+      "ketLuan": "chỉ nhắc tên, không có danh sách ngày"
+     }
+    },
+    "daThu": [
+     "raw scan: \"十靈/十灵\" 0/142 file",
+     "Wikisource list=search: \"十靈日\" (203395 hit mờ, 15 đầu không phù hợp), \"十靈\" (206149, không phù hợp)",
+     "baike.baidu.com/item/十灵日/68352632 → HTTP 403 (dừng site)",
+     "zhuanlan.zhihu.com/p/7096562036 → không tải (site zhihu 403)"
+    ],
+    "ghiChu": "Cổ thư: 0 lần 十靈/十灵 trong 142 file .txt đã tải (scan_raw.py); Wikisource API search \"十靈日\", \"十靈\" → 203.395/206.149 kết quả mờ, 15 kết quả đầu đều không phải thần sát (論語, 海內十洲記…). Ba nguồn Trung hiện đại (sina.cn 马师傅微博 2026, sina.cn 月澄星渡 2026, sohu.com 丙丁先生 2021) liệt kê đúng 10 ngày của engine → khớp 10/10, xác nhận cả \"Canh Tuất\" và \"Canh Dần\". Dị bản: sohu \"八字五十三种神煞解析\" mục 15: \"通书刊载的十灵日只有癸未日\" (1 ngày; câu dẫn 《星平会海》 trong mục này nói về 受气, không phải十靈日). Việt: Tự điển Phật học online có mục \"Thập Linh Nhật (十靈日)\" nhưng chỉ mô tả; nguồn ptm (đã có) là nguồn bảng Việt duy nhất. baike.baidu.com (mục 十灵日) trả 403 — dừng."
+   },
+   "phiDao": {
+    "id": "phiDao",
+    "ten": "Phi Đao",
+    "tenHan": "飛刀",
+    "bangEngine": {
+     "Giáp": "Dậu",
+     "Ất": "Tuất",
+     "Bính": "Tý",
+     "Đinh": "Sửu",
+     "Mậu": "Tý",
+     "Kỷ": "Sửu",
+     "Canh": "Mão",
+     "Tân": "Thìn",
+     "Nhâm": "Ngọ",
+     "Quý": "Mùi"
+    },
+    "kieuEngine": "canTraBang",
+    "truEngine": [
+     "nhat"
+    ],
+    "trangThai": "có cổ thư — khớp về BẢNG (果老星宗 q568 飛刃/唐符: 10/10); tên 飛刀: không tìm thấy trong cổ thư",
+    "trich": [
+     "### 祿勳陽刃唐符國印〈唐符又名飛刃〉\n\n祿前號刃為兵器，身命逢之性橫恃。\n\n只怕天雄諸殺臨，若逢五鬼頻遭配。\n\n祿前八位號「唐符」，第九名為「國印宮。」\n\n身命逢之膺顯爵，倘逢空陷主貧窮。\n\n《甲祿到寅　》，卯為陽刃　，酉為。〈《飛刃唐符》。〉　戌為國印，乙祿到卯。　辰為陰刃，　戌為〈飛刃唐符〉　亥為國印。〈丙戊〉祿在巳　午為「陽刃」，　子為〈飛刃唐符〉　丑為「國印。」〈丁己〉祿在午　未為「陰刃」，　丑為〈飛刃唐符〉　寅為國印，庚祿居申　；酉為陽刃，　卯為〈飛刃唐符〉　辰為國印，辛祿到酉。　戌為陰刃。　辰為〈飛刃唐符〉　巳為國印，壬祿居亥。　子為陽刃，　午為〈飛刃唐符〉　未為國印，癸祿居子。　丑為陰刃，　未為〈飛刃唐符〉　申為「國印。」",
+     "(43) Phi Nhận (飛刃)"
+    ],
+    "nguon": [
+     {
+      "loai": "bản dựng Wikisource (action=parse → html → text, đợt 2)",
+      "ten": "欽定古今圖書集成·藝術典·第568卷 (星命部·果老星宗) — 祿勳陽刃唐符國印〈唐符又名飛刃〉: bảng 飛刃",
+      "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第568卷",
+      "raw": "raw/than-sat-co-thu-web/03-do-thu-trung-nghe-thuat-dien-q568.render.txt",
+      "dong": "386-396",
+      "sha256": "7f9a7715e82f45796930ef4ba8ce449219cdea2f0cfb100841c452c8a174b43e",
+      "ngayTai": "2026-12-27 11:07:15 (ghi trong _fetch-log.txt)",
+      "trich": "### 祿勳陽刃唐符國印〈唐符又名飛刃〉\n\n祿前號刃為兵器，身命逢之性橫恃。\n\n只怕天雄諸殺臨，若逢五鬼頻遭配。\n\n祿前八位號「唐符」，第九名為「國印宮。」\n\n身命逢之膺顯爵，倘逢空陷主貧窮。\n\n《甲祿到寅　》，卯為陽刃　，酉為。〈《飛刃唐符》。〉　戌為國印，乙祿到卯。　辰為陰刃，　戌為〈飛刃唐符〉　亥為國印。〈丙戊〉祿在巳　午為「陽刃」，　子為〈飛刃唐符〉　丑為「國印。」〈丁己〉祿在午　未為「陰刃」，　丑為〈飛刃唐符〉　寅為國印，庚祿居申　；酉為陽刃，　卯為〈飛刃唐符〉　辰為國印，辛祿到酉。　戌為陰刃。　辰為〈飛刃唐符〉　巳為國印，壬祿居亥。　子為陽刃，　午為〈飛刃唐符〉　未為國印，癸祿居子。　丑為陰刃，　未為〈飛刃唐符〉　申為「國印。」",
+      "revid": 1942531,
+      "_key": "pd1",
+      "trichPhu": [
+       "《飛刃》：　同前斷，　酉戌子丑子丑卯辰午未",
+       "《唐符》　主重權。　〈唐符即飛刃也併凶則以飛刃斷會吉則以唐符論〉"
+      ]
+     },
+     {
+      "loai": "trang web Việt (đợt 2, đã có trên đĩa)",
+      "ten": "Tự điển Phật học online (phatgiao.org.vn) — mục Thần Sát, (43) Phi Nhận (飛刃) — chỉ nhắc tên",
+      "url": "https://phatgiao.org.vn/tu-dien-phat-hoc-online/than-sat-k5336.html",
+      "raw": "raw/than-sat-vn/phatgiao-tu-dien-than-sat.txt",
+      "dong": "400",
+      "sha256": "53a6803d24f814207b3b48c7da325146e89ad0028f219853ccce98476be895d7",
+      "ngayTai": "2026-12-27 10:45:14 (ghi trong _fetch-log-dot2.txt)",
+      "trich": "(43) Phi Nhận (飛刃)",
+      "tapTinHtml": "raw/than-sat-vn/phatgiao-tu-dien-than-sat.html",
+      "sha256Html": "be06b27c7978425a29b779d5c3d5bfa386542ee72c1afd4f053a730cf25b2f07",
+      "http": "200",
+      "_key": "pd2"
+     }
+    ],
+    "bang": {
+     "quaLaoTinhTo_q568_bang_PhiNhan": {
+      "Giáp": "Dậu",
+      "Ất": "Tuất",
+      "Bính": "Tý",
+      "Đinh": "Sửu",
+      "Mậu": "Tý",
+      "Kỷ": "Sửu",
+      "Canh": "Mão",
+      "Tân": "Thìn",
+      "Nhâm": "Ngọ",
+      "Quý": "Mùi"
+     },
+     "ghiChuBang": "khóa = can, giá trị = chi; dựng từ dòng bảng \"《飛刃》：同前斷，酉戌子丑子丑卯辰午未\" (cột 甲…癸)."
+    },
+    "soVoiNguonDau": {
+     "pd1": {
+      "tongO": 10,
+      "khop": 10,
+      "motPhan": [],
+      "lech": [],
+      "thieu": [],
+      "ketLuan": "khớp toàn bộ"
+     },
+     "pd2": {
+      "ketLuan": "chỉ nhắc tên 飛刃, không có bảng"
+     }
+    },
+    "daThu": [
+     "raw scan: \"飛刀/飞刀\" 0/142 file; \"飛刃/飞刃\" 120 lần/24 file (表 ở q568)",
+     "Wikisource list=search: \"飛刀 煞\" (6866 hit mờ, không phù hợp), \"飛刀\" (70386, toàn tiểu thuyết)",
+     "zhuanlan.zhihu.com/p/1947779493998605783 → HTTP 403 (dừng site)",
+     "studocu.com (八字神煞大全讲解) → không tải (site yêu cầu đăng nhập)"
+    ],
+    "ghiChu": "Chữ 飛刀 (飛刀/飞刀): 0 lần trong 142 file .txt cổ thư; Wikisource search \"飛刀\" → 70.386 kết quả mờ toàn tiểu thuyết (薛剛反唐, 蜀山劍俠傳…), \"飛刀 煞\" → 0 kết quả phù hợp. Bảng của engine (Giáp Dậu, Ất Tuất, Bính Tý, Đinh Sửu, Mậu Tý, Kỷ Sửu, Canh Mão, Tân Thìn, Nhâm Ngọ, Quý Mùi) KHỚP 10/10 với bảng 飛刃 (nguyên văn: 《唐符》　主重權。　〈唐符即飛刃也併凶則以飛刃斷會吉則以唐符論〉) trong 圖書集成 q568 = chi XUNG với 陽刃/羊刃 (bảng cùng trang: 陽刃 \"卯辰午未午未酉戌子丑\"). Tự điển Phật học online (Việt) gọi là \"Phi Nhận (飛刃)\". Nguồn hiện đại dùng đúng tên 飛刀 với bảng này: KHÔNG tải được (zhuanlan.zhihu.com 403; kết quả tìm kiếm gợi ý zhihu \"飞刀煞\" nhưng không kiểm được). Vậy \"Phi Đao\" của ptm nhiều khả năng là 飛刃 — đây là ghi nhận đối chiếu bảng, không phải kết luận về tên.",
+    "cachDoc": "果老星宗: 飛刃 = đối cung của 刃 (\"唐符即飛刃也\"). Engine: can NGÀY."
+   }
+  },
+  "B": {
+   "phanLong": {
+    "id": "phanLong",
+    "ten": "Phiên Lồng",
+    "tenHan": null,
+    "trangThai": "không tìm thấy",
+    "trich": [],
+    "nguon": [],
+    "bang": null,
+    "soVoiNguonDau": null,
+    "daThu": [
+     "raw Việt (406 file .txt, scan_vn.py, không dấu): \"phiên lồng|phiên lông|phiên long|phan long|phiên lang\" → 5 lần, đều là \"sự phiền lòng\" (hocvienlyso, tuvisaigon) hoặc \"phản long\" (câu văn Tử Vi) — không phải thần sát",
+     "Web (WebSearch): \"phiên lồng\" thần sát; \"phiên lồng\" \"ám kính\" thần sát → không trang nào",
+     "đợt 3 đã quét cổ thư (攀龍 chỉ là tên cách 攀龍附鳳)"
+    ],
+    "ghiChu": "Không xác định được chữ Hán; không có trang Việt/Trung nào giải nghĩa tên này là thần sát tứ trụ."
+   },
+   "amKinh": {
+    "id": "amKinh",
+    "ten": "Ám Kính",
+    "tenHan": null,
+    "trangThai": "không tìm thấy",
+    "trich": [],
+    "nguon": [],
+    "bang": null,
+    "soVoiNguonDau": null,
+    "daThu": [
+     "raw Việt: \"ám kính\" → chỉ \"ám kinh đả huyệt\"/\"đàm kinh lưỡi đao\" trong văn Tử Vi (hocvienlyso) — không phải thần sát",
+     "Web: \"ám kính\" thần sát → chỉ truyện kiếm hiệp, game, phim; \"ám kính\" \"phiên lồng\" → 0"
+    ],
+    "ghiChu": "Không xác định được chữ Hán; không có trang nào giải nghĩa."
+   },
+   "trucMa": {
+    "id": "trucMa",
+    "ten": "Trục Mã",
+    "tenHan": "逐馬 (chỉ trong cụm 背祿逐馬 — xem đợt 3)",
+    "trangThai": "không tìm thấy",
+    "trich": [
+     "Cách tra cứu:\n\nĐồng hành với trực Mãn, Phúc Đức, Thiên Vu, và Thiên Cẩu (hung thần). Hiệp Kỉ Biện Phương Thư."
+    ],
+    "nguon": [
+     {
+      "loai": "trang web Việt (đã có trên đĩa, đợt 2)",
+      "ten": "Phong Thủy Tường Minh — Bát Tự Thần Sát Trạch Nhật tổng hợp (mục có \"Đồng hành với trực Mãn…\")",
+      "url": "https://www.phongthuytuongminh.com/",
+      "raw": "raw/than-sat-vn/ptm-tong-hop-than-sat-trach-nhat.txt",
+      "dong": "4433-4435",
+      "sha256": "64911c4f62c926b532846054d6bb1436c8bbc78c23b96c14c5d9477b167375f2",
+      "ngayTai": "2026-12-27 10:54:51 (ghi trong _fetch-log-dot2.txt)",
+      "trich": "Cách tra cứu:\n\nĐồng hành với trực Mãn, Phúc Đức, Thiên Vu, và Thiên Cẩu (hung thần). Hiệp Kỉ Biện Phương Thư.",
+      "_key": "tm1"
+     }
+    ],
+    "bang": null,
+    "soVoiNguonDau": null,
+    "daThu": [
+     "raw Việt: \"trục mã\" → 21 lần/6 file: ptm-tong-hop-than-sat-trach-nhat (trạch nhật: \"Cách tra cứu: Đồng hành với trực Mãn…\", bảng tháng 1/5/6/7/11 Ngọ, 2/3/4/8/9/10 Trực Mãn), ptm-phuc-duc/thien-khong/thien-phu (\"đồng hành với trục mã\"), vugioi q17 (Bối lộc trục mã = 背祿逐馬), kientructamlinh-gio-quan-sat (\"trục Mão Dậu\" = trục 地支 của Tử Vi)",
+     "cổ thư: 逐馬 chỉ có trong 背祿逐馬 (đợt 3)"
+    ],
+    "ghiChu": "Trong trang Việt, \"trục mã\" xuất hiện như một SAO TRẠCH NHẬT đồng hành với Trực Mãn/Phúc Đức/Thiên Phú (bảng theo tháng → chi ngày) và như \"trục\" (地支 trục) trong Tử Vi; không có thần sát TỨ TRỤ riêng tên Trục Mã, không có bảng theo can/chi năm/ngày."
+   },
+   "thienTho": {
+    "id": "thienTho",
+    "ten": "Thiên Thọ",
+    "tenHan": "天壽 / 天壽朝元格 (đợt 3)",
+    "trangThai": "không tìm thấy",
+    "trich": [],
+    "nguon": [],
+    "bang": null,
+    "soVoiNguonDau": null,
+    "daThu": [
+     "raw Việt: \"thiên thọ\" → 98 lần/29 file, đều là sao THIÊN THỌ của TỬ VI (thiên tài/thiên thọ; hocvienlyso, tuvisaigon, lichngaytot…) hoặc 五行精紀 q31 \"Thiên Thọ triều nguyên\" (cách, vugioi) — không có thần sát tứ trụ",
+     "Web: \"thiên thọ\" thần sát bát tự → chỉ ra sao Tử Vi Thiên Thọ/Thiên Phúc"
+    ],
+    "ghiChu": "Chỉ có 2 nghĩa: sao Tử Vi Thiên Thọ (an từ cung Thân, lichngaytot: 'Thiên thọ: kể từ cung thân (bản thân) gọi là năm tí, tính thuận đến năm sinh, an thiên thọ') và cách 天壽朝元 (cổ thư, đợt 3). Không có bảng tứ trụ."
+   },
+   "thaiTinh": {
+    "id": "thaiTinh",
+    "ten": "Thai Tinh",
+    "tenHan": "胎星 / 胎神 (đợt 3)",
+    "trangThai": "không tìm thấy",
+    "trich": [],
+    "nguon": [],
+    "bang": null,
+    "soVoiNguonDau": null,
+    "daThu": [
+     "raw Việt: \"thai tinh\" → 11 lần/5 file, tất cả là trùng chuỗi \"hình thái tình cảm\"/\"hình thái tính\" (false positive) hoặc 五行 tinh ky; 0 lần là tên thần sát",
+     "Web: không có kết quả giải nghĩa"
+    ],
+    "ghiChu": "Không có trang tiếng Việt nào dùng \"Thai Tinh\" như tên thần sát tứ trụ."
+   },
+   "thienPhu": {
+    "id": "thienPhu",
+    "ten": "Thiên Phú",
+    "tenHan": "天富 (trạch nhật; 協紀辨方書)",
+    "trangThai": "không tìm thấy",
+    "trich": [
+     "Thần Sát Thiên Phú - 天富 - Heavenly Wealth\n\n13/06/2024\n\nThần Sát Thiên Phú - 天富 - Heavenly Wealth\n\nCát Tinh\n\nNên: Thượng quan, tài chế, tu thương khố, tạo thương khố, cầu tài, khai thị, khai điếm, lập khoán, giao dịch, nạp lễ, nạp tài, xuất tài, xuất hóa tài, tài y, hợp trướng, tạo táng cát.\n\nCách tra cứu:\n\nĐồng hành với trực Mãn, Phúc Đức, Thiên Vu, và Thiên Cẩu (hung thần). Hiệp Kỉ Biện Phương Thư.\n\nLịch lệ viết: “Thường cư nguyệt kiến tiền nhị thần.”\n\nThi lệ viết: “Trục nguyệt mãn nhật danh thiên phú; chánh thìn nhị Tỵ thuận hành đồ; nhất nguyệt nhất vị vô sai thác; bách sự phùng chi thị cát đồ.”\n\n[TABLE]\n\n| Tháng | Ngày | | Tháng | Ngày |\n| 1 | Thìn | | 7 | Tuất |\n| 2 | Tỵ | | 8 | Hợi |\n| 3 | Ngọ | | 9 | Tý |\n| 4 | Mùi | | 10 | Sửu |\n| 5 | Thân | | 11 | Dần |\n| 6 | Dậu | | 12 | Mão |\n\n[/TABLE]"
+    ],
+    "nguon": [
+     {
+      "loai": "trang web Việt (đã có trên đĩa, đợt 2)",
+      "ten": "Phong Thủy Tường Minh — Thần Sát Thiên Phú - 天富 (13/06/2024): bảng TRẠCH NHẬT tháng → chi ngày",
+      "url": "https://www.phongthuytuongminh.com/vi/than-sat-thien-phu.html",
+      "raw": "raw/than-sat-vn/ptm-thien-phu.txt",
+      "dong": "18-46",
+      "sha256": "3aecf6fee80b22f7b5bd28fb8426872e1e5fc37350505d1e6450e40b82ece01d",
+      "ngayTai": "2026-12-26 23:59 (mtime file raw)",
+      "trich": "Thần Sát Thiên Phú - 天富 - Heavenly Wealth\n\n13/06/2024\n\nThần Sát Thiên Phú - 天富 - Heavenly Wealth\n\nCát Tinh\n\nNên: Thượng quan, tài chế, tu thương khố, tạo thương khố, cầu tài, khai thị, khai điếm, lập khoán, giao dịch, nạp lễ, nạp tài, xuất tài, xuất hóa tài, tài y, hợp trướng, tạo táng cát.\n\nCách tra cứu:\n\nĐồng hành với trực Mãn, Phúc Đức, Thiên Vu, và Thiên Cẩu (hung thần). Hiệp Kỉ Biện Phương Thư.\n\nLịch lệ viết: “Thường cư nguyệt kiến tiền nhị thần.”\n\nThi lệ viết: “Trục nguyệt mãn nhật danh thiên phú; chánh thìn nhị Tỵ thuận hành đồ; nhất nguyệt nhất vị vô sai thác; bách sự phùng chi thị cát đồ.”\n\n[TABLE]\n\n| Tháng | Ngày | | Tháng | Ngày |\n| 1 | Thìn | | 7 | Tuất |\n| 2 | Tỵ | | 8 | Hợi |\n| 3 | Ngọ | | 9 | Tý |\n| 4 | Mùi | | 10 | Sửu |\n| 5 | Thân | | 11 | Dần |\n| 6 | Dậu | | 12 | Mão |\n\n[/TABLE]",
+      "tapTinHtml": "raw/than-sat-vn/ptm-thien-phu.html",
+      "sha256Html": "ff4e16bd7cb92a8e75172613794cf6cd45abebc36cd6f4b41b5e680e1bd7f050",
+      "http": "200",
+      "_key": "tp1"
+     }
+    ],
+    "bang": {
+     "ghiChuBang": "chỉ có bảng TRẠCH NHẬT (tháng → chi ngày: 1 Thìn, 2 Tỵ, 3 Ngọ, 4 Mùi, 5 Thân, 6 Dậu, 7 Tuất, 8 Hợi, 9 Tý, 10 Sửu, 11 Dần, 12 Mão); KHÔNG có bảng tứ trụ"
+    },
+    "soVoiNguonDau": null,
+    "daThu": [
+     "raw Việt: \"thiên phú\" → 494 lần/56 file nhưng hầu hết là sao Tử Vi Thiên Phủ/Tử Vi Giảng Minh; ptm-thien-phu.txt và ptm-tong-hop-than-sat-trach-nhat.txt là bảng trạch nhật ( 協紀辨方書: \"滿…又為天富小吉\")",
+     "lichngaytot \"sao tốt Thiên Xả Thiên Phúc Thiên Quan\" (trạch nhật, đã có đợt 2)"
+    ],
+    "ghiChu": "Trang Việt duy nhất mang tên \"Thần Sát Thiên Phú - 天富\" (ptm) là sao TRẠCH NHẬT (tháng → chi ngày) dẫn 協紀辨方書 — không phải thần sát tứ trụ theo can/chi năm/ngày. Không có bảng tứ trụ nào."
+   }
+  },
+  "C3": {
+   "id": "C3",
+   "ten": "Lưu tháng khởi từ cung Dần (tháng Giêng ở Dần, đi thuận)",
+   "trangThai": "có nguồn chữ — LỆCH (4 nguồn đều nói lưu tháng khởi từ cung ĐẤU QUÂN/斗君, không cố định ở Dần)",
+   "trich": [
+    "1, Định Đấu quân cùng Lưu Nguyệt\nĐấu quân tức là tháng giêng lưu Nguyệt. Vì lấy tháng sinh và giờ sinh làm chuẩn đẩy ra, cho nên Đấu quân khác biệt, hàng năm cũng khác biệt.\nQuy tắc an Đấu quân: Lấy cung lưu niên Thái Tuế (tức lưu niên địa chi, Đấu quân năm sinh lấy địa chi năm sinh) an tháng giêng, nghịch đếm tới tháng sinh, lại lấy cung thuận chiều đếm đến giờ sinh thì dừng lại, Đấu quan an ở đây.\nĐấu quân năm sinh định ra, về sau từng năm Đấu quân thuận bàn mà đẩy, một năm một cung.\nQuy tắc an lưu Nguyệt: Lấy cung Đấu quân an tháng giêng, còn lại các lưu Nguyệt thuận bàn mà đẩy, một tháng một cung.",
+    "1、定斗君及流月\n斗君即是流月的正月。因是以各人的生月和生时为准来推出的，所以各人的斗君不同，且每年不同。\n▲起斗君的规则：以流年的太岁（即流年地支，生年斗君以生年地支）所在宫起正月，逆数到出生月宫上，再以该宫起子时，顺数到出生时辰止，即在此宫安斗君。\n生年斗君定出后，以后逐年斗君可顺盘而推，一年一宫。\n▲起流月的规则：以斗君宫起正月，其余各流月顺盘而布，一月一宫。",
+    "确定流年斗君的规则是：以流年宫作为起点，按逆时针顺序逐个宫位数月份，数至生月，然后以该宫位作为子时起，按每个宫位顺时针数时辰，至生时所在的宫位即为该流年的斗君，亦即该流年的正月。再顺时针依次得出二月、三月、四月……十二月。",
+    "1、定斗君及流月\n斗君即是流月的正月。因是以各人的生月和生时为准来推出的，所以各人的斗君不同，且每年不同。\n起斗君的规则：以流年的太岁（即流年地支）所在宫起正月，逆数到出生月宫上，再以该宫起子时，顺数到出生时辰止，即在此宫安斗君。\n生年斗君定出后，以后逐年斗君可顺盘而推，一年一宫。\n起流月的规则：以斗君宫起正月，其余各流月顺盘而布，一月一宫。"
+   ],
+   "nguon": [
+    {
+     "loai": "trang web Việt (đợt 3, đã có trên đĩa)",
+     "ten": "Học viện lý số hocvienlyso.org — Lưu Nguyệt, lưu Nhật, lưu thời (dịch \"Tử vi đẩu số tinh hoa tập thành – Đại Đức Sơn Nhân\", 2022-08-19)",
+     "url": "https://hocvienlyso.org/luu-nguyet-luu-nhat-luu-thoi.html",
+     "raw": "raw/tu-vi-dot3/hocvienlyso.org/luu-nguyet-luu-nhat-luu-thoi.txt",
+     "dong": "19-23",
+     "sha256": "c443c0ea5943a77899e85e27846aab75a6f323968c31f1020e2e2b72698c1343",
+     "ngayTai": "2026-12-27 20:11 (ghi trong _fetch-log.txt)",
+     "trich": "1, Định Đấu quân cùng Lưu Nguyệt\nĐấu quân tức là tháng giêng lưu Nguyệt. Vì lấy tháng sinh và giờ sinh làm chuẩn đẩy ra, cho nên Đấu quân khác biệt, hàng năm cũng khác biệt.\nQuy tắc an Đấu quân: Lấy cung lưu niên Thái Tuế (tức lưu niên địa chi, Đấu quân năm sinh lấy địa chi năm sinh) an tháng giêng, nghịch đếm tới tháng sinh, lại lấy cung thuận chiều đếm đến giờ sinh thì dừng lại, Đấu quan an ở đây.\nĐấu quân năm sinh định ra, về sau từng năm Đấu quân thuận bàn mà đẩy, một năm một cung.\nQuy tắc an lưu Nguyệt: Lấy cung Đấu quân an tháng giêng, còn lại các lưu Nguyệt thuận bàn mà đẩy, một tháng một cung.",
+     "tapTinHtml": "raw/tu-vi-dot3/hocvienlyso.org/luu-nguyet-luu-nhat-luu-thoi.html",
+     "sha256Html": "a2c4d539309e6eb2ccef8b4486e2930f597b440c1760deffbb6cce6583eacea0",
+     "http": "200",
+     "_key": "c3-1"
+    },
+    {
+     "loai": "trang web (curl → html → text, đợt 4b)",
+     "ten": "99986luck.com — 紫微斗数岁限的分析推断：流月、流日、流时的看法 (bản gốc tiếng Trung của bài trên)",
+     "url": "http://www.99986luck.com/Newsshow.asp?id=483",
+     "raw": "raw/nguon-dot4b/99986luck.com/news-483.txt",
+     "dong": "92-96",
+     "sha256": "a555128ac4e51d6cfadce038451b74ab902eaf5cb60fbabf8caa53f4b4947a9e",
+     "ngayTai": "2026-12-27 22:32 (ghi trong _fetch-log.txt)",
+     "trich": "1、定斗君及流月\n斗君即是流月的正月。因是以各人的生月和生时为准来推出的，所以各人的斗君不同，且每年不同。\n▲起斗君的规则：以流年的太岁（即流年地支，生年斗君以生年地支）所在宫起正月，逆数到出生月宫上，再以该宫起子时，顺数到出生时辰止，即在此宫安斗君。\n生年斗君定出后，以后逐年斗君可顺盘而推，一年一宫。\n▲起流月的规则：以斗君宫起正月，其余各流月顺盘而布，一月一宫。",
+     "tapTinHtml": "raw/nguon-dot4b/99986luck.com/news-483.html",
+     "sha256Html": "31e43c64f1dd1567dd7c3159cd8d60b24711d49be6dbf6bcf8747fc6c8cdf10b",
+     "http": "200",
+     "_key": "c3-2"
+    },
+    {
+     "loai": "trang web (curl → html → text, đợt 4b)",
+     "ten": "紫微斗数心理网 chinazwds.com — 紫微斗数入门_预测的基本概念流程",
+     "url": "https://www.chinazwds.com/Home/ArticleDetails/820d3cf630984f1ebe2a3d8be8c6ec93",
+     "raw": "raw/nguon-dot4b/chinazwds.com/ziwei-ru-men.txt",
+     "dong": "25",
+     "sha256": "e83bc158c62930b641ef8153de28b7ea2acef8b222f7595e715c140d1392f112",
+     "ngayTai": "2026-12-27 22:32 (ghi trong _fetch-log.txt)",
+     "trich": "确定流年斗君的规则是：以流年宫作为起点，按逆时针顺序逐个宫位数月份，数至生月，然后以该宫位作为子时起，按每个宫位顺时针数时辰，至生时所在的宫位即为该流年的斗君，亦即该流年的正月。再顺时针依次得出二月、三月、四月……十二月。",
+     "tapTinHtml": "raw/nguon-dot4b/chinazwds.com/ziwei-ru-men.html",
+     "sha256Html": "6e26a8ec149d7ef90063dcb412235a58faa39456eda9f9c2da0d2b1ad160e0aa",
+     "http": "200",
+     "_key": "c3-3"
+    },
+    {
+     "loai": "trang web (curl → html → text, đợt 4b)",
+     "ten": "国学典籍网 ab.newdu.com — 《紫微斗数精成》第02章 紫微斗数排盘方法步骤",
+     "url": "http://ab.newdu.com/book/s199617.html",
+     "raw": "raw/nguon-dot4b/ab.newdu.com/book-s199617.txt",
+     "dong": "186-190",
+     "sha256": "659d58204e9dc5a3cb9418c0dd57d11d8e118a3e6f7e73067a2718a2eec14f7e",
+     "ngayTai": "2026-12-27 22:33 (ghi trong _fetch-log.txt)",
+     "trich": "1、定斗君及流月\n斗君即是流月的正月。因是以各人的生月和生时为准来推出的，所以各人的斗君不同，且每年不同。\n起斗君的规则：以流年的太岁（即流年地支）所在宫起正月，逆数到出生月宫上，再以该宫起子时，顺数到出生时辰止，即在此宫安斗君。\n生年斗君定出后，以后逐年斗君可顺盘而推，一年一宫。\n起流月的规则：以斗君宫起正月，其余各流月顺盘而布，一月一宫。",
+     "tapTinHtml": "raw/nguon-dot4b/ab.newdu.com/book-s199617.html",
+     "sha256Html": "596403dda219ed9727545c6f202a72fe31b0a11ca7ec55ef9680fed674957905",
+     "http": "200",
+     "_key": "c3-4"
+    }
+   ],
+   "bang": null,
+   "soVoiNguonDau": {
+    "engine": "tháng Giêng → cung Dần, tháng k → cung Dần+(k−1), đi thuận",
+    "nguon": "tháng Giêng → cung ĐẤU QUÂN của lưu niên (lấy cung Thái Tuế lưu niên làm tháng giêng, NGHỊCH đếm tới tháng sinh, rồi THUẬN đếm tới giờ sinh); các tháng sau đi thuận, một tháng một cung",
+    "ketLuan": "LỆCH về điểm khởi: engine cố định Dần; nguồn chữ là cung Đấu quân (khác nhau theo người và theo năm). Chỉ giống nhau ở chỗ \"đi thuận, một tháng một cung\"."
+   },
+   "ghiChu": "Cổ thư Tử Vi đã tải (zi-wei-dou-shu*, 0 lần 流月 liên quan; \"正月起寅\" chỉ gặp trong 協紀辨方書/果老星宗 về DƯƠNG ĐẠT 月建, không phải lưu tháng Tử Vi). 4 nguồn chữ (1 Việt + 3 Trung, trong đó 99986luck là bản gốc tiếng Trung của bài hocvienlyso dịch) đều dùng phép Đấu quân: 所在宫起正月，逆数到出生月宫上，再以该宫起子时，顺数到出生时辰止，即在此宫安斗君 … 以斗君宫起正月，其余各流月顺盘而布. KHÔNG tìm được nguồn chữ nào nói \"tháng Giêng ở cung Dần\". Kết quả tìm kiếm có 2 bài Facebook (nhóm xemtuvionline, tuvilyso.vv) nêu cách lấy cung Tiểu hạn làm tháng Giêng — Facebook, không dùng. m.douban.com/note/139503664 chuyển hướng sang trang chống bot — không dùng.",
+   "daThu": [
+    "Web: Tử Vi \"lưu tháng\" \"tháng Giêng\" khởi \"cung Dần\"; 紫微斗数 流月 \"正月\" 起 \"寅宫\" → không có nguồn nào nói khởi Dần",
+    "lyso.vn/thu-ngo/cach-dat-ten-cua-luu-nguyet-han-trong-la-so-tu-vi-t4287 → HTTP 404",
+    "m.douban.com/note/139503664 → chống bot (bỏ)"
+   ]
+  },
+  "C4": {
+   "id": "C4",
+   "ten": "Lưu Khôi / Lưu Việt (流魁 / 流鉞)",
+   "trangThai": "có nguồn chữ — khớp (\"an như nguyên cục\" theo THIÊN CAN của lưu niên/lưu tháng…; không có bảng riêng)",
+   "trich": [
+    "4, phương pháp suy tính lưu tinh như sau:\nCăn cứ đại nạn, lưu niên, lưu Nguyệt, lưu Nhật, lưu Thời tra lưu tinh. Trong đó lưu khôi, lưu việt, lưu lộc, lưu dương, lưu đà, cùng lưu Tứ hóa đều theo đại nạn, lưu niên, lưu Nguyệt, lưu Nhật, lưu Thời Thiên can làm chuẩn để an giống như an nguyên Mệnh Bàn. Lưu loan, lưu hỉ thì lại lấy lưu chi làm chuẩn để an.",
+    "根椐大限、流年、流月、流日、流时来推查流星。其中流魁、流钺、流禄、流羊、流陀、及流化星，均可依大限、流年、流月、流日、流时的天干为准来推查，查法和原命盘推查方法一样。流鸾、流喜则以流支为准来推查。",
+    "(45) Lưu Diệu\n\nPhái Trung Châu dùng các sao trong đại hạn, lưu niên, lưu nguyệt, lưu nhật, lưu thời, gồm có:\n\nLưu Khôi, Lưu Việt, Lưu Lọc, Lưu Dương (Kình Dương), Lưu Đà (La), Lưu Xương, Lưu Khúc, Lưu Tứ Hóa (Lộc-Quyền-Khoa-Kị).\n\nTrong đó, các lưu diệu như “Thiên Khôi, Thiên Việt, Kình Dương, Đà La, Lộc Tồn”, và các sao Lưu Tứ Hóa đều an giống như phương pháp an sao ở nguyên cục.",
+    "Sao lưu chủ yếu là lấy thiên can địa chi của lưu niên mà tra xuất ra lưu Lưu Xương, Lưu Khúc, Lưu Khôi, Lưu Việt, Lưu Mã, Lưu Loan, Lưu Hỉ, Lưu Lộc, Lưu Kình, Lưu Đà. Yếu nghĩa của sao lưu cùng với cách xem cát hung cơ bản giống với các sao nguyên cục, chỉ là mức độ tốt xấu nhẹ hơn, chủ yếu ứng với tiểu cát hoặc tiểu hung, qua năm đó sẽ hết tác dụng.",
+    "安天魁天钺诀：甲戊庚丑未，乙己子申乡，辛逢午寅是，丙丁亥酉位，壬癸卯巳藏，此是贵人方。(每句天干为出生年天干，前一地支为天魁所在宫，后一地支为天钺所在宫)"
+   ],
+   "nguon": [
+    {
+     "loai": "trang web Việt (đợt 3, đã có trên đĩa)",
+     "ten": "Học viện lý số hocvienlyso.org — Lưu Nguyệt, lưu Nhật, lưu thời (2022-08-19)",
+     "url": "https://hocvienlyso.org/luu-nguyet-luu-nhat-luu-thoi.html",
+     "raw": "raw/tu-vi-dot3/hocvienlyso.org/luu-nguyet-luu-nhat-luu-thoi.txt",
+     "dong": "26-27",
+     "sha256": "c443c0ea5943a77899e85e27846aab75a6f323968c31f1020e2e2b72698c1343",
+     "ngayTai": "2026-12-27 20:11 (ghi trong _fetch-log.txt)",
+     "trich": "4, phương pháp suy tính lưu tinh như sau:\nCăn cứ đại nạn, lưu niên, lưu Nguyệt, lưu Nhật, lưu Thời tra lưu tinh. Trong đó lưu khôi, lưu việt, lưu lộc, lưu dương, lưu đà, cùng lưu Tứ hóa đều theo đại nạn, lưu niên, lưu Nguyệt, lưu Nhật, lưu Thời Thiên can làm chuẩn để an giống như an nguyên Mệnh Bàn. Lưu loan, lưu hỉ thì lại lấy lưu chi làm chuẩn để an.",
+     "tapTinHtml": "raw/tu-vi-dot3/hocvienlyso.org/luu-nguyet-luu-nhat-luu-thoi.html",
+     "sha256Html": "a2c4d539309e6eb2ccef8b4486e2930f597b440c1760deffbb6cce6583eacea0",
+     "http": "200",
+     "_key": "c4-1"
+    },
+    {
+     "loai": "trang web (curl → html → text, đợt 4b)",
+     "ten": "99986luck.com — 紫微斗数岁限的分析推断 (bản gốc tiếng Trung)",
+     "url": "http://www.99986luck.com/Newsshow.asp?id=483",
+     "raw": "raw/nguon-dot4b/99986luck.com/news-483.txt",
+     "dong": "100",
+     "sha256": "a555128ac4e51d6cfadce038451b74ab902eaf5cb60fbabf8caa53f4b4947a9e",
+     "ngayTai": "2026-12-27 22:32 (ghi trong _fetch-log.txt)",
+     "trich": "根椐大限、流年、流月、流日、流时来推查流星。其中流魁、流钺、流禄、流羊、流陀、及流化星，均可依大限、流年、流月、流日、流时的天干为准来推查，查法和原命盘推查方法一样。流鸾、流喜则以流支为准来推查。",
+     "tapTinHtml": "raw/nguon-dot4b/99986luck.com/news-483.html",
+     "sha256Html": "31e43c64f1dd1567dd7c3159cd8d60b24711d49be6dbf6bcf8747fc6c8cdf10b",
+     "http": "200",
+     "_key": "c4-2"
+    },
+    {
+     "loai": "trang web Việt (đợt 2, đã có trên đĩa)",
+     "ten": "Học viện lý số hocvienlyso.org — Chương 4: An Sao Lá Số Tử Vi (Phần 2), (45) Lưu Diệu (2022-08-15)",
+     "url": "https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.txt",
+     "dong": "915-921",
+     "sha256": "0ff129b7c894e123286055678da72eff7d4092c503bfa66d2a200003f8c9fd8e",
+     "ngayTai": "2026-12-27 10:57 (ghi trong _fetch-log.txt)",
+     "trich": "(45) Lưu Diệu\n\nPhái Trung Châu dùng các sao trong đại hạn, lưu niên, lưu nguyệt, lưu nhật, lưu thời, gồm có:\n\nLưu Khôi, Lưu Việt, Lưu Lọc, Lưu Dương (Kình Dương), Lưu Đà (La), Lưu Xương, Lưu Khúc, Lưu Tứ Hóa (Lộc-Quyền-Khoa-Kị).\n\nTrong đó, các lưu diệu như “Thiên Khôi, Thiên Việt, Kình Dương, Đà La, Lộc Tồn”, và các sao Lưu Tứ Hóa đều an giống như phương pháp an sao ở nguyên cục.",
+     "tapTinHtml": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html",
+     "sha256Html": "884a5385c7039c424c715ad237353a0188d77c124aae6b26a4e3f149bdf3b6b9",
+     "http": "200",
+     "_key": "c4-3",
+     "trichPhu": [
+      "(13) An Thiên Khôi, Thiên Việt\n\nKhẩu quyết an Thiên Khôi, Thiên Việt theo can của năm sinh.\n\nNguyên Văn:\n\nGiáp Mậu Canh ngưu dương; Ất Kỉ thử hầu hương.\n\nBính Đinh trư kê vị; Nhâm Quý thố xà tàng.\n\nCanh Tân phùng mã hổ; Khôi Việt quý nhân phương.\n\nDịch Nghĩa:\n\nSinh năm Giáp, Mậu: an ở cung Sửu Mùi.\n\nSinh năm Ất, Kỉ: an ở cung Tí, Thân.\n\nSinh năm Bính, Đinh: an ở cung Hợi, Dậu.\n\nSinh năm Nhâm, Quý: an ở cung Mão, Tị.\n\nSinh năm Canh, Tân: an ở cung Ngọ, Dần.\n\nĐó là phương của quý nhân Khôi Việt."
+     ]
+    },
+    {
+     "loai": "trang web Việt (đợt 2, đã có trên đĩa)",
+     "ten": "Học viện lý số hocvienlyso.org — Lưu tinh (2022-08-15)",
+     "url": "https://hocvienlyso.org/luu-tinh.html",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/luu-tinh.txt",
+     "dong": "11",
+     "sha256": "57dccfbb6a26497325c5520bd1a5cec9c7fcca85a9c17a959fc8de579bd8d41e",
+     "ngayTai": "2026-12-27 10:59 (ghi trong _fetch-log.txt)",
+     "trich": "Sao lưu chủ yếu là lấy thiên can địa chi của lưu niên mà tra xuất ra lưu Lưu Xương, Lưu Khúc, Lưu Khôi, Lưu Việt, Lưu Mã, Lưu Loan, Lưu Hỉ, Lưu Lộc, Lưu Kình, Lưu Đà. Yếu nghĩa của sao lưu cùng với cách xem cát hung cơ bản giống với các sao nguyên cục, chỉ là mức độ tốt xấu nhẹ hơn, chủ yếu ứng với tiểu cát hoặc tiểu hung, qua năm đó sẽ hết tác dụng.",
+     "tapTinHtml": "raw/tu-vi-giao-trinh/hocvienlyso.org/luu-tinh.html",
+     "sha256Html": "d41b61da83f96bc84de7af77d25228c28f64ad727cebefd4199fffd2639c221e",
+     "http": "200",
+     "_key": "c4-4"
+    },
+    {
+     "loai": "trang web (curl → html → text, đợt 4b)",
+     "ten": "国学典籍网 ab.newdu.com — 《紫微斗数精成》第02章: 安天魁天钺诀 (bảng BẢN MỆNH)",
+     "url": "http://ab.newdu.com/book/s199617.html",
+     "raw": "raw/nguon-dot4b/ab.newdu.com/book-s199617.txt",
+     "dong": "159",
+     "sha256": "659d58204e9dc5a3cb9418c0dd57d11d8e118a3e6f7e73067a2718a2eec14f7e",
+     "ngayTai": "2026-12-27 22:33 (ghi trong _fetch-log.txt)",
+     "trich": "安天魁天钺诀：甲戊庚丑未，乙己子申乡，辛逢午寅是，丙丁亥酉位，壬癸卯巳藏，此是贵人方。(每句天干为出生年天干，前一地支为天魁所在宫，后一地支为天钺所在宫)",
+     "tapTinHtml": "raw/nguon-dot4b/ab.newdu.com/book-s199617.html",
+     "sha256Html": "596403dda219ed9727545c6f202a72fe31b0a11ca7ec55ef9680fed674957905",
+     "http": "200",
+     "_key": "c4-5"
+    }
+   ],
+   "bang": {
+    "banMenh_ThienKhoi_ThienViet_ab.newdu_koujue": {
+     "Giáp": [
+      "Sửu",
+      "Mùi"
+     ],
+     "Mậu": [
+      "Sửu",
+      "Mùi"
+     ],
+     "Canh": [
+      "Sửu",
+      "Mùi"
+     ],
+     "Ất": [
+      "Tý",
+      "Thân"
+     ],
+     "Kỷ": [
+      "Tý",
+      "Thân"
+     ],
+     "Tân": [
+      "Ngọ",
+      "Dần"
+     ],
+     "Bính": [
+      "Hợi",
+      "Dậu"
+     ],
+     "Đinh": [
+      "Hợi",
+      "Dậu"
+     ],
+     "Nhâm": [
+      "Mão",
+      "Tỵ"
+     ],
+     "Quý": [
+      "Mão",
+      "Tỵ"
+     ]
+    },
+    "ghiChuBang": "khóa = can NĂM sinh, giá trị = [chi Thiên Khôi, chi Thiên Việt] (nguyên văn: \"前一地支为天魁所在宫，后一地支为天钺所在宫\"). Lưu Khôi/Lưu Việt: 0 nguồn có bảng riêng — tất cả nói lấy thiên can của lưu niên (đại hạn/lưu nguyệt/lưu nhật/lưu thời) tra Y NHƯ bảng bản mệnh."
+   },
+   "soVoiNguonDau": {
+    "tongO": 10,
+    "khop": 10,
+    "motPhan": [],
+    "lech": [],
+    "thieu": [],
+    "ketLuan": "khớp toàn bộ"
+   },
+   "ghiChu": "Cổ thư Tử Vi đã tải (zi-wei-dou-shu, quan-shu q1–3): 0 lần 流魁/流鉞/流鈺. 4 trang chữ (hocvienlyso ×3: \"lưu khôi, lưu việt… đều theo đại nạn, lưu niên, lưu Nguyệt, lưu Nhật, lưu Thời Thiên can làm chuẩn để an giống như an nguyên Mệnh Bàn\"; \"các lưu diệu như Thiên Khôi, Thiên Việt… đều an giống như phương pháp an sao ở nguyên cục\"; 99986luck bản Trung: \"流魁、流钺…均可依大限、流年、流月、流日、流时的天干为准来推查，查法和原命盘推查方法一样\") → KHÔNG có bảng riêng cho Lưu Khôi/Lưu Việt; an theo thiên can của hạn/niên như bảng bản mệnh. Bảng bản mệnh (ab.newdu.com,口诀 \"甲戊庚丑未，乙己子申乡，辛逢午寅是，丙丁亥酉位，壬癸卯巳藏\") khớp 10/10 với bảng nêu trong brief (Bính/Đinh → Hợi Dậu; bản hocvienlyso chương 4 cũng ghi \"Sinh năm Bính, Đinh: an ở cung Hợi, Dậu\" — không thấy biến thể \"Hợi Tuất\"). Lưu ý 99986luck/hocvienlyso là cùng một bài (bản dịch), tính là 1 nguồn độc lập + ab.newdu.com + hocvienlyso chương 4/luu-tinh (dẫn huyenhocvadoisong).",
+   "daThu": [
+    "raw cổ thư Tử Vi (tu-vi-co-thu): \"流魁/流鉞/流鈺\" → 0/35 file"
+   ]
+  }
+ },
+ "giaoTrinhTaiThem": [
+  {
+   "ten": "_ws-search-results-2026-12-27.txt (stdout của ws_search.py: 6 truy vấn list=search)",
+   "url": "https://zh.wikisource.org/w/api.php?action=query&list=search&srsearch=…",
+   "raw": "raw/nguon-dot4b/zh.wikisource.org/_ws-search-results-2026-12-27.txt",
+   "sha256": "16350f709590c204fe66c7a5c2c06e96a5c87140beba3d53b7fe55fc186fbd12",
+   "ngayTai": "2026-12-27 22:46 (mtime file raw)",
+   "http": "200",
+   "loai": "nhật ký tìm kiếm Wikisource API — CHỈ để ghi lại từ khóa đã tra và tiêu đề kết quả, KHÔNG dùng làm nguồn",
+   "trangThai": "đã ghi"
+  },
+  {
+   "ten": "bat-zi-co-van-than-sat.html",
+   "url": "https://www.ncc.com.tw/fate/paleo/bg/bg_37.htm",
+   "raw": "raw/nguon-dot4b/ncc.com.tw/bat-zi-co-van-than-sat.html",
+   "sha256": "4509aa89a3b310f6a3de20c642231457998d572b5ddead3cb1d250f7e2675851",
+   "ngayTai": "2026-12-27 22:24 (ghi trong _fetch-log.txt)",
+   "http": "200",
+   "loai": "trang web (curl → html → text, đợt 4b)",
+   "trangThai": "đã tải"
+  },
+  {
+   "ten": "shi-ling-ri.html",
+   "url": "https://www.sohu.com/a/465999433_406476",
+   "raw": "raw/nguon-dot4b/sohu.com/shi-ling-ri.html",
+   "sha256": "fc810c2e8282e8b811b748059e58b4ebab9a78f6cd15026854f846ab6b284965",
+   "ngayTai": "2026-12-27 22:24 (ghi trong _fetch-log.txt)",
+   "http": "200",
+   "loai": "trang web (curl → html → text, đợt 4b)",
+   "trangThai": "đã tải"
+  },
+  {
+   "ten": "ba-zi-shen-sha-53.html",
+   "url": "https://www.sohu.com/a/473832356_121138760",
+   "raw": "raw/nguon-dot4b/sohu.com/ba-zi-shen-sha-53.html",
+   "sha256": "8e32bdb95c8d1e619f533fd23fd94eb7cd6b6f9a2a5757384198f557aac5ce3c",
+   "ngayTai": "2026-12-27 22:24 (ghi trong _fetch-log.txt)",
+   "http": "200",
+   "loai": "trang web (curl → html → text, đợt 4b)",
+   "trangThai": "đã tải"
+  },
+  {
+   "ten": "shi-ling-ri-1.html",
+   "url": "https://www.sina.cn/news/detail/5274965994898453.html",
+   "raw": "raw/nguon-dot4b/sina.cn/shi-ling-ri-1.html",
+   "sha256": "2e63201696f8a0bfdb1c04f36ca6e9485d24f906ed9d810782d442f24023bb36",
+   "ngayTai": "2026-12-27 22:24 (ghi trong _fetch-log.txt)",
+   "http": "200",
+   "loai": "trang web (curl → html → text, đợt 4b)",
+   "trangThai": "đã tải"
+  },
+  {
+   "ten": "shi-ling-ri-2.html",
+   "url": "https://www.sina.cn/news/detail/5369884750906929.html",
+   "raw": "raw/nguon-dot4b/sina.cn/shi-ling-ri-2.html",
+   "sha256": "171e9c42b45bcf58d002114a7768b20976ab2b1c38696e3a51e8b9b40e0a109c",
+   "ngayTai": "2026-12-27 22:24 (ghi trong _fetch-log.txt)",
+   "http": "200",
+   "loai": "trang web (curl → html → text, đợt 4b)",
+   "trangThai": "đã tải"
+  },
+  {
+   "ten": "tian-yi.html",
+   "url": "https://k.sina.cn/article_3876048085_e707ccd50010025f9.html",
+   "raw": "raw/nguon-dot4b/sina.cn/tian-yi.html",
+   "sha256": "c7fa4e6af7e702d7e0c1273f5d5a54845675e1ed7d6ed82a4ba8633f2a7bad34",
+   "ngayTai": "2026-12-27 22:24 (ghi trong _fetch-log.txt)",
+   "http": "200",
+   "loai": "trang web (curl → html → text, đợt 4b)",
+   "trangThai": "đã tải"
+  },
+  {
+   "ten": "article-6364154915-17b554c23001001v1u.html",
+   "url": "https://k.sina.cn/article_6364154915_17b554c23001001v1u.html",
+   "raw": "raw/nguon-dot4b/k.sina.cn/article-6364154915-17b554c23001001v1u.html",
+   "sha256": "3ef7d9e582d0e732d332b41245ab4e3d4c2f18ce00f7036f222be24d785c46ae",
+   "ngayTai": "2026-12-27 22:25 (ghi trong _fetch-log.txt)",
+   "http": "200",
+   "loai": "trang web (curl → html → text, đợt 4b)",
+   "trangThai": "đã tải"
+  },
+  {
+   "ten": "tian-yi.html",
+   "url": "https://www.xifengduzui.com/article497.html",
+   "raw": "raw/nguon-dot4b/xifengduzui.com/tian-yi.html",
+   "sha256": "e214aad09329c89586f7adbc8bb733aaaa3b43d27f5f5c7f1902e6cb35c67b88",
+   "ngayTai": "2026-12-27 22:25 (ghi trong _fetch-log.txt)",
+   "http": "200",
+   "loai": "trang web (curl → html → text, đợt 4b)",
+   "trangThai": "đã tải"
+  },
+  {
+   "ten": "329.html",
+   "url": "https://w.china95.net/329",
+   "raw": "raw/nguon-dot4b/w.china95.net/329.html",
+   "sha256": "c879277119bb60953acb19c637a12eeb3e5fe3844bde25d46a2b19bb951de78f",
+   "ngayTai": "2026-12-27 22:25 (ghi trong _fetch-log.txt)",
+   "http": "200",
+   "loai": "trang web (curl → html → text, đợt 4b)",
+   "trangThai": "đã tải"
+  },
+  {
+   "ten": "tian-yi.html",
+   "url": "https://www.shenjige.cn/details/sUrY9jtsh.html",
+   "raw": "raw/nguon-dot4b/shenjige.cn/tian-yi.html",
+   "sha256": "08b54ba26bbde4bd8724899161d9430abd0d001cd455a6955ecbb164a96d0171",
+   "ngayTai": "2026-12-27 22:26 (ghi trong _fetch-log.txt)",
+   "http": "200",
+   "loai": "trang web (curl → html → text, đợt 4b)",
+   "trangThai": "đã tải"
+  },
+  {
+   "ten": "j5006.html",
+   "url": "http://www.fushantang.com/1012/c/1012e/j5006.html",
+   "raw": "raw/nguon-dot4b/fushantang.com/j5006.html",
+   "sha256": "70bf98ae1b61565b0fdfb7d1ded0bcaae82f6fa1ef9068d2922af214d214e8fb",
+   "ngayTai": "2026-12-27 22:25 (ghi trong _fetch-log.txt)",
+   "http": "200",
+   "loai": "trang web (curl → html → text, đợt 4b)",
+   "trangThai": "đã tải"
+  },
+  {
+   "ten": "ziwei-ru-men.html",
+   "url": "https://www.chinazwds.com/Home/ArticleDetails/820d3cf630984f1ebe2a3d8be8c6ec93",
+   "raw": "raw/nguon-dot4b/chinazwds.com/ziwei-ru-men.html",
+   "sha256": "6e26a8ec149d7ef90063dcb412235a58faa39456eda9f9c2da0d2b1ad160e0aa",
+   "ngayTai": "2026-12-27 22:32 (ghi trong _fetch-log.txt)",
+   "http": "200",
+   "loai": "trang web (curl → html → text, đợt 4b)",
+   "trangThai": "đã tải"
+  },
+  {
+   "ten": "news-483.html",
+   "url": "http://www.99986luck.com/Newsshow.asp?id=483",
+   "raw": "raw/nguon-dot4b/99986luck.com/news-483.html",
+   "sha256": "31e43c64f1dd1567dd7c3159cd8d60b24711d49be6dbf6bcf8747fc6c8cdf10b",
+   "ngayTai": "2026-12-27 22:32 (ghi trong _fetch-log.txt)",
+   "http": "200",
+   "loai": "trang web (curl → html → text, đợt 4b)",
+   "trangThai": "đã tải"
+  },
+  {
+   "ten": "book-s199617.html",
+   "url": "http://ab.newdu.com/book/s199617.html",
+   "raw": "raw/nguon-dot4b/ab.newdu.com/book-s199617.html",
+   "sha256": "596403dda219ed9727545c6f202a72fe31b0a11ca7ec55ef9680fed674957905",
+   "ngayTai": "2026-12-27 22:33 (ghi trong _fetch-log.txt)",
+   "http": "200",
+   "loai": "trang web (curl → html → text, đợt 4b)",
+   "trangThai": "đã tải"
+  },
+  {
+   "ten": "shi-ling-ri (baike.baidu.com)",
+   "url": "https://baike.baidu.com/item/%E5%8D%81%E7%81%B5%E6%97%A5/68352632",
+   "raw": null,
+   "sha256": null,
+   "ngayTai": "2026-12-27",
+   "http": "403",
+   "loai": "trang web (curl)",
+   "trangThai": "không tải được — HTTP 403 (DỪNG site)"
+  },
+  {
+   "ten": "ba-zi-shen-sha-da-quan (zhuanlan.zhihu.com)",
+   "url": "https://zhuanlan.zhihu.com/p/1947779493998605783",
+   "raw": null,
+   "sha256": null,
+   "ngayTai": "2026-12-27",
+   "http": "403",
+   "loai": "trang web (curl)",
+   "trangThai": "không tải được — HTTP 403 (DỪNG site)"
+  },
+  {
+   "ten": "cach-dat-ten-luu-nguyet-han (lyso.vn)",
+   "url": "https://lyso.vn/thu-ngo/cach-dat-ten-cua-luu-nguyet-han-trong-la-so-tu-vi-t4287",
+   "raw": null,
+   "sha256": null,
+   "ngayTai": "2026-12-27",
+   "http": "404",
+   "loai": "trang web (curl)",
+   "trangThai": "không tải được — HTTP 404"
+  },
+  {
+   "ten": "note-139503664 (m.douban.com)",
+   "url": "https://m.douban.com/note/139503664",
+   "raw": null,
+   "sha256": null,
+   "ngayTai": "2026-12-27",
+   "http": "200",
+   "loai": "trang web (curl)",
+   "trangThai": "bỏ — chuyển hướng sang sec.douban.com (trang chống bot), không dùng"
+  }
+ ],
+ "congCu": "docs/tham-khao/raw/_cong-cu-dot4b/ (scan_raw.py, scan_vn.py, ws_search.py, fetch_wiki.py, fetch_page.py, fetch_img.py, extract.py, build_dot4b.py, verify_dot4b.py, _ws_search-log.txt)"
+}

@@ -1,0 +1,5635 @@
+{
+ "nguonDanhSach": "Đợt 2 (truy cập 2026-12-27 10:39–11:00 GMT+7). Phương pháp: (1) cổ thư — gọi API zh.wikisource.org (action=query&prop=revisions&rvprop=ids|timestamp|user|size|comment|content) lấy wikitext + revid của 紫微斗數全書 卷一/二/三, 紫微斗數全書/全覽, 紫微斗數 (bản 全集); lưu raw/tu-vi-co-thu/<slug>.api.json (phản hồi API nguyên văn) + <slug>.wiki.txt + _fetch-log.txt. (2) giáo trình — tìm thêm trên tuvisaigon.vn và hocvienlyso.org bằng WordPress REST search (/wp-json/wp/v2/search) và công cụ tìm web; tải bằng curl (UA trình duyệt, -L), nghỉ 2,5 giây giữa hai lần tải; lưu <slug>.html (nguyên văn) + <slug>.txt (5 dòng meta + thân bài; ảnh → [HÌNH ẢNH: url]; bảng → [TABLE] | ô | ô | [/TABLE]) và ghi dòng vào _fetch-log.txt của thư mục site (url, file, http, bytes, sha256, last-modified, ngày tải). (3) trang web tiếng Trung/tiếng Việt có bảng hoặc khẩu quyết: ncc.com.tw, fushantang.com (2 trang), 108s.tw (2), hokming.com, ziweicn.com, lethuc.com. Trường `iztro` là đối tượng {moTa, trichCode, bang}: moTa = file:hàm trong docs/tham-khao/raw/iztro/src (2.7.1 @1a7f2a9), bang = bảng CHÉP BẰNG CHƯƠNG TRÌNH từ mã iztro (script iztro_tables.py). Trường `trich` là chuỗi con NGUYÊN VĂN cắt bằng chương trình từ file raw (.wiki.txt hoặc .txt) — không gõ tay; rỗng = nguồn không có đoạn dùng được. Script tạo file này và các script parse/so sánh lưu ở docs/tham-khao/raw/_cong-cu-dot2/ (build_dot2.py, dot2_lib.py, iztro_tables.py, cmp_brightness.py, fetch_wiki.py, fetch_page.py, extract.py, verify_dot2.py); chạy lại: python3 -I build_dot2.py rồi python3 -I verify_dot2.py. Mọi bảng `ma` dùng tên chi/can/sao của ENGINE (Tý, Sửu, Dần, Mão, Thìn, Tỵ, Ngọ, Mùi, Thân, Dậu, Tuất, Hợi; Phi Liêm, Thiên Đức, Nguyệt Đức, Niên Giải, Thiên Vu, Thiên Nguyệt, Âm Sát, Tướng Tinh, Bàn An, Tuế Dịch, Tức Thần, Hoa Cái (vòng Tướng Tinh), Kiếp Sát (vòng Tướng Tinh), Tai Sát, Thiên Sát, Chỉ Bối, Hàm Trì (vòng Tướng Tinh), Nguyệt Sát, Vong Thần); các biến thể chính tả của nguồn (Tí, Tị, Mẹo, Tuât, Dàn, 戍…) được chuẩn hóa khi parse. Ô không có nguồn → null. iztro CHỈ là đối chiếu, không phải nguồn quy tắc. Site đã dừng: ctext.org (HTTP 403), tuvi.cohoc.net (redirect 404 chống bot).",
+ "mucTieu": {
+  "Mệnh chủ / Thân chủ (命主/身主)": {
+   "trangThai": "có bảng rõ",
+   "iztro": {
+    "moTa": "src/data/earthlyBranches.ts (khóa soul/body) · src/astro/astro.ts L174–198 — soul: earthlyBranches[algorithm==='zhongzhou' ? chiNăm : chiCungMệnh].soul (astro.ts L181–183); body: earthlyBranches[chiNăm].body (L198)",
+    "trichCode": "// 中州派地支以年支找命主\n      // 通用派别以命宫地支找命主\n      const soul = t<StarName>(\n        earthlyBranches[getConfig().algorithm === 'zhongzhou' ? earthlyBranchOfYear : earthlyBranchOfSoulPalace].soul,",
+    "bang": {
+     "menhChu_theoChi": {
+      "Tý": "Tham Lang",
+      "Sửu": "Cự Môn",
+      "Dần": "Lộc Tồn",
+      "Mão": "Văn Khúc",
+      "Thìn": "Liêm Trinh",
+      "Tỵ": "Vũ Khúc",
+      "Ngọ": "Phá Quân",
+      "Mùi": "Vũ Khúc",
+      "Thân": "Liêm Trinh",
+      "Dậu": "Văn Khúc",
+      "Tuất": "Lộc Tồn",
+      "Hợi": "Cự Môn"
+     },
+     "thanChu_theoChiNam": {
+      "Tý": "Hỏa Tinh",
+      "Sửu": "Thiên Tướng",
+      "Dần": "Thiên Lương",
+      "Mão": "Thiên Đồng",
+      "Thìn": "Văn Xương",
+      "Tỵ": "Thiên Cơ",
+      "Ngọ": "Hỏa Tinh",
+      "Mùi": "Thiên Tướng",
+      "Thân": "Thiên Lương",
+      "Dậu": "Thiên Đồng",
+      "Tuất": "Văn Xương",
+      "Hợi": "Thiên Cơ"
+     }
+    }
+   },
+   "ma": {
+    "menhChu": {
+     "theoChiCungMenh (iztro mặc định, cổ thư Toàn Thư, hocvienlyso BÀN VỀ, fushantang)": {
+      "Tý": {
+       "coThu_Wikisource": "Tham Lang",
+       "hocvienlyso_BÀNVỀ": "Tham Lang",
+       "fushantang": "Tham Lang",
+       "iztro": "Tham Lang"
+      },
+      "Sửu": {
+       "coThu_Wikisource": "Cự Môn",
+       "hocvienlyso_BÀNVỀ": "Cự Môn",
+       "fushantang": "Cự Môn",
+       "iztro": "Cự Môn"
+      },
+      "Dần": {
+       "coThu_Wikisource": "Lộc Tồn",
+       "hocvienlyso_BÀNVỀ": "Lộc Tồn",
+       "fushantang": "Lộc Tồn",
+       "iztro": "Lộc Tồn"
+      },
+      "Mão": {
+       "coThu_Wikisource": "Văn Khúc",
+       "hocvienlyso_BÀNVỀ": "Văn Khúc",
+       "fushantang": "Văn Khúc",
+       "iztro": "Văn Khúc"
+      },
+      "Thìn": {
+       "coThu_Wikisource": "Liêm Trinh",
+       "hocvienlyso_BÀNVỀ": "Liêm Trinh",
+       "fushantang": "Liêm Trinh",
+       "iztro": "Liêm Trinh"
+      },
+      "Tỵ": {
+       "coThu_Wikisource": "Vũ Khúc",
+       "hocvienlyso_BÀNVỀ": "Vũ Khúc",
+       "fushantang": "Vũ Khúc",
+       "iztro": "Vũ Khúc"
+      },
+      "Ngọ": {
+       "coThu_Wikisource": "Phá Quân",
+       "hocvienlyso_BÀNVỀ": "Phá Quân",
+       "fushantang": "Phá Quân",
+       "iztro": "Phá Quân"
+      },
+      "Mùi": {
+       "coThu_Wikisource": "Vũ Khúc",
+       "hocvienlyso_BÀNVỀ": "Vũ Khúc",
+       "fushantang": "Vũ Khúc",
+       "iztro": "Vũ Khúc"
+      },
+      "Thân": {
+       "coThu_Wikisource": "Liêm Trinh",
+       "hocvienlyso_BÀNVỀ": "Liêm Trinh",
+       "fushantang": "Liêm Trinh",
+       "iztro": "Liêm Trinh"
+      },
+      "Dậu": {
+       "coThu_Wikisource": "Văn Khúc",
+       "hocvienlyso_BÀNVỀ": "Văn Khúc",
+       "fushantang": "Văn Khúc",
+       "iztro": "Văn Khúc"
+      },
+      "Tuất": {
+       "coThu_Wikisource": "Lộc Tồn",
+       "hocvienlyso_BÀNVỀ": "Lộc Tồn",
+       "fushantang": "Lộc Tồn",
+       "iztro": "Lộc Tồn"
+      },
+      "Hợi": {
+       "coThu_Wikisource": "Cự Môn",
+       "hocvienlyso_BÀNVỀ": "Cự Môn",
+       "fushantang": "Cự Môn",
+       "iztro": "Cự Môn"
+      }
+     },
+     "theoChiNamSinh (iztro zhongzhou, Toàn Tập QNB, Minh Tuệ, hocvienlyso Chương 4, ncc)": {
+      "Tý": {
+       "toanTap_QNB": "Tham Lang",
+       "hocvienlyso_Chương4": "Tham Lang",
+       "ncc": "Tham Lang",
+       "iztro(zhongzhou)": "Tham Lang"
+      },
+      "Sửu": {
+       "toanTap_QNB": "Cự Môn",
+       "hocvienlyso_Chương4": "Cự Môn",
+       "ncc": "Cự Môn",
+       "iztro(zhongzhou)": "Cự Môn"
+      },
+      "Dần": {
+       "toanTap_QNB": "Lộc Tồn",
+       "hocvienlyso_Chương4": "Lộc Tồn",
+       "ncc": "Lộc Tồn",
+       "iztro(zhongzhou)": "Lộc Tồn"
+      },
+      "Mão": {
+       "toanTap_QNB": "Văn Khúc",
+       "hocvienlyso_Chương4": "Văn Khúc",
+       "ncc": "Văn Khúc",
+       "iztro(zhongzhou)": "Văn Khúc"
+      },
+      "Thìn": {
+       "toanTap_QNB": "Liêm Trinh",
+       "hocvienlyso_Chương4": "Liêm Trinh",
+       "ncc": "Liêm Trinh",
+       "iztro(zhongzhou)": "Liêm Trinh"
+      },
+      "Tỵ": {
+       "toanTap_QNB": "Vũ Khúc",
+       "hocvienlyso_Chương4": "Vũ Khúc",
+       "ncc": "Vũ Khúc",
+       "iztro(zhongzhou)": "Vũ Khúc"
+      },
+      "Ngọ": {
+       "toanTap_QNB": "Phá Quân",
+       "hocvienlyso_Chương4": "Phá Quân",
+       "ncc": "Phá Quân",
+       "iztro(zhongzhou)": "Phá Quân"
+      },
+      "Mùi": {
+       "toanTap_QNB": "Vũ Khúc",
+       "hocvienlyso_Chương4": "Vũ Khúc",
+       "ncc": "Vũ Khúc",
+       "iztro(zhongzhou)": "Vũ Khúc"
+      },
+      "Thân": {
+       "toanTap_QNB": "Liêm Trinh",
+       "hocvienlyso_Chương4": "Liêm Trinh",
+       "ncc": "Liêm Trinh",
+       "iztro(zhongzhou)": "Liêm Trinh"
+      },
+      "Dậu": {
+       "toanTap_QNB": "Văn Khúc",
+       "hocvienlyso_Chương4": "Văn Khúc",
+       "ncc": "Văn Khúc",
+       "iztro(zhongzhou)": "Văn Khúc"
+      },
+      "Tuất": {
+       "toanTap_QNB": "Lộc Tồn",
+       "hocvienlyso_Chương4": "Lộc Tồn",
+       "ncc": "Lộc Tồn",
+       "iztro(zhongzhou)": "Lộc Tồn"
+      },
+      "Hợi": {
+       "toanTap_QNB": "Cự Môn",
+       "hocvienlyso_Chương4": "Cự Môn",
+       "ncc": "Cự Môn",
+       "iztro(zhongzhou)": "Cự Môn"
+      }
+     },
+     "viDu_MinhTue": {
+      "Tý": "Tham Lang",
+      "Dậu": "Văn Khúc"
+     }
+    },
+    "thanChu_theoChiNamSinh": {
+     "Tý": {
+      "coThu_Wikisource": "Hỏa Linh",
+      "toanTap_QNB": "Hỏa Linh",
+      "hocvienlyso_BÀNVỀ": "Hỏa Tinh",
+      "hocvienlyso_Chương4": "Linh Tinh",
+      "fushantang": "Hỏa Tinh",
+      "ncc": "Linh Hỏa",
+      "iztro": "Hỏa Tinh"
+     },
+     "Sửu": {
+      "coThu_Wikisource": "Thiên Tướng",
+      "toanTap_QNB": "Thiên Tướng",
+      "hocvienlyso_BÀNVỀ": "Thiên Tướng",
+      "hocvienlyso_Chương4": "Thiên Tướng",
+      "fushantang": "Thiên Tướng",
+      "ncc": "Thiên Tướng",
+      "iztro": "Thiên Tướng"
+     },
+     "Dần": {
+      "coThu_Wikisource": "Thiên Lương",
+      "toanTap_QNB": "Thiên Lương",
+      "hocvienlyso_BÀNVỀ": "Thiên Lương",
+      "hocvienlyso_Chương4": "Thiên Lương",
+      "fushantang": "Thiên Lương",
+      "ncc": "Thiên Lương",
+      "iztro": "Thiên Lương"
+     },
+     "Mão": {
+      "coThu_Wikisource": "Thiên Đồng",
+      "toanTap_QNB": "Thiên Đồng",
+      "hocvienlyso_BÀNVỀ": "Thiên Đồng",
+      "hocvienlyso_Chương4": "Thiên Đồng",
+      "fushantang": "Thiên Đồng",
+      "ncc": "Thiên Đồng",
+      "iztro": "Thiên Đồng"
+     },
+     "Thìn": {
+      "coThu_Wikisource": "Văn Xương",
+      "toanTap_QNB": "Văn Xương",
+      "hocvienlyso_BÀNVỀ": "Văn Xương",
+      "hocvienlyso_Chương4": "Văn Xương",
+      "fushantang": "Văn Xương",
+      "ncc": "Văn Xương",
+      "iztro": "Văn Xương"
+     },
+     "Tỵ": {
+      "coThu_Wikisource": "Thiên Cơ",
+      "toanTap_QNB": "Thiên Cơ",
+      "hocvienlyso_BÀNVỀ": "Thiên Cơ",
+      "hocvienlyso_Chương4": "Thiên Cơ",
+      "fushantang": "Thiên Cơ",
+      "ncc": "Thiên Cơ",
+      "iztro": "Thiên Cơ"
+     },
+     "Ngọ": {
+      "coThu_Wikisource": "Hỏa Linh",
+      "toanTap_QNB": "Hỏa Linh",
+      "hocvienlyso_BÀNVỀ": "Linh Tinh",
+      "hocvienlyso_Chương4": "Hỏa Tinh",
+      "fushantang": "Hỏa Tinh",
+      "ncc": "Linh Hỏa",
+      "iztro": "Hỏa Tinh"
+     },
+     "Mùi": {
+      "coThu_Wikisource": "Thiên Tướng",
+      "toanTap_QNB": "Thiên Tướng",
+      "hocvienlyso_BÀNVỀ": "Thiên Tướng",
+      "hocvienlyso_Chương4": "Thiên Tướng",
+      "fushantang": "Thiên Tướng",
+      "ncc": "Thiên Tướng",
+      "iztro": "Thiên Tướng"
+     },
+     "Thân": {
+      "coThu_Wikisource": "Thiên Lương",
+      "toanTap_QNB": "Thiên Lương",
+      "hocvienlyso_BÀNVỀ": "Thiên Lương",
+      "hocvienlyso_Chương4": "Thiên Lương",
+      "fushantang": "Thiên Lương",
+      "ncc": "Thiên Lương",
+      "iztro": "Thiên Lương"
+     },
+     "Dậu": {
+      "coThu_Wikisource": "Thiên Đồng",
+      "toanTap_QNB": "Thiên Đồng",
+      "hocvienlyso_BÀNVỀ": "Thiên Đồng",
+      "hocvienlyso_Chương4": "Thiên Đồng",
+      "fushantang": "Thiên Đồng",
+      "ncc": "Thiên Đồng",
+      "iztro": "Thiên Đồng"
+     },
+     "Tuất": {
+      "coThu_Wikisource": "Văn Xương",
+      "toanTap_QNB": "Văn Xương",
+      "hocvienlyso_BÀNVỀ": "Văn Xương",
+      "hocvienlyso_Chương4": "Văn Xương",
+      "fushantang": "Văn Xương",
+      "ncc": "Văn Xương",
+      "iztro": "Văn Xương"
+     },
+     "Hợi": {
+      "coThu_Wikisource": "Thiên Cơ",
+      "toanTap_QNB": "Thiên Cơ",
+      "hocvienlyso_BÀNVỀ": "Thiên Cơ",
+      "hocvienlyso_Chương4": "Thiên Cơ",
+      "fushantang": "Thiên Cơ",
+      "ncc": "Thiên Cơ",
+      "iztro": "Thiên Cơ"
+     }
+    }
+   },
+   "nguon": [
+    {
+     "loai": "cổ thư",
+     "url": "https://zh.wikisource.org/wiki/紫微斗數全書/卷二",
+     "ten": "紫微斗數全書 卷二 · 安命主 / 安身主 (Wikisource, revid 1963110) (đoạn 1/2)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-2.wiki.txt",
+     "trich": "安命主\n\n贪狼子宫，巨门丑亥宫，禄存寅戌宫，文曲卯酉宫，廉真申辰宫，武曲巳未宫，破军午宫。\n\n假如午宫安命寻破军星在何宫即命主也，子宫安命寻贪狼星在何宫即命主也，左辅随丑至午，右弼随亥至午。",
+     "ghiChu": "Mệnh chủ lấy theo chi CUNG MỆNH (\"假如午宫安命寻破军星在何宫即命主也\"); Thân chủ theo chi năm sinh."
+    },
+    {
+     "loai": "cổ thư",
+     "url": "https://zh.wikisource.org/wiki/紫微斗數全書/卷二",
+     "ten": "紫微斗數全書 卷二 · 安命主 / 安身主 (Wikisource, revid 1963110) (đoạn 2/2)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-2.wiki.txt",
+     "trich": "安身主\n\n子午人火玲星，丑未人天相星，寅申人天梁星，卯酉人天同星，辰戌人文昌星，巳亥人天机星。",
+     "ghiChu": "Mệnh chủ lấy theo chi CUNG MỆNH (\"假如午宫安命寻破军星在何宫即命主也\"); Thân chủ theo chi năm sinh."
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html",
+     "ten": "Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch QNB, §29–§30 (đoạn 1/2)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.txt",
+     "trich": "29. Định Mệnh chủ quyết\n\nTý thuộc Tham Lang Sửu Hợi Môn,\n\nDần Tuất sinh nhân thuộc Lộc Tồn,\n\nMão Dậu thuộc Văn, Tị Mùi Vũ,\n\nThìn Thân Liêm túc, Ngọ Phá Quân.\n\nPhàm mệnh đều lấy Chi năm sinh làm chủ, giả như người sinh năm Tý thì Tham Lang là sao Mệnh chủ, như người sinh năm Sửu năm Hợi thì lấy Cự Môn làm sao Mệnh chủ. Ngoài ra cứ phỏng theo đó.",
+     "ghiChu": "Bản dịch ghi Mệnh chủ \"lấy Chi năm sinh làm chủ\" (khác cổ thư Wikisource). Thân chủ Tý/Ngọ = \"Linh Hỏa\"."
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html",
+     "ten": "Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch QNB, §29–§30 (đoạn 2/2)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.txt",
+     "trich": "30. Định Thân chủ quyết\n\nTức là “Thân chủ chiếu tinh quân” vậy.\n\nTý Ngọ sinh nhân Linh Hỏa túc,\n\nSửu Mùi Thiên Tướng, Dần Thân Lương,\n\nMão Dậu Thiên Đồng thân chủ thị,\n\nTị Hợi Thiên Cơ, Thìn Tuất Xương.\n\nCũng lấy Chi năm sinh làm chủ, giả như người sinh năm Tý năm Ngọ thì lấy Hỏa Linh làm Thân Chủ, như người sinh năm Sửu năm Mùi thì lấy Thiên Tướng làm Thân Chủ, như sinh năm Dần Thân thì lấy Thiên Lương, sinh năm Mão Dậu thì lấy Thiên Đồng, sinh năm Tị Hợi thì lấy Thiên Cơ, sinh năm Thìn Tuất thì lấy Văn Xương.",
+     "ghiChu": "Bản dịch ghi Mệnh chủ \"lấy Chi năm sinh làm chủ\" (khác cổ thư Wikisource). Thân chủ Tý/Ngọ = \"Linh Hỏa\"."
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/cach-menh-chu-trong-tu-vi-dau.html",
+     "ten": "Minh Tuệ — Cách an Mệnh chủ trong tử vi đẩu số (bảng chỉ còn trong ảnh đã chết; giữ 2 ví dụ chữ)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/cach-menh-chu-trong-tu-vi-dau.txt",
+     "trich": "Theo bảng trên ví dụ: người sinh năm Tý ta bắt đầu tại cung Tý đếm là 1, vậy tương ứng với Nhất Bạch Tham Lang –> Mệnh chủ của người sinh năm Tý là Sao Tham Lang.\n\nVí dụ: người sinh năm Dậu, ta đếm Năm Tý tại cung Tý là 1, cung Sữu là 2, cung Dần là 3, cung Mão là 4, cung Thìn là 5, cung Tỵ là 6, cung Ngọ là 7, tới cung Ngọ ta lại đếm ngược về Mùi tại cung Tỵ là 6, cứ vậy tiếp tục cung Thân là 5, cung Dậu tại cung Mão là 4, mang số 4 – Tứ Lục Văn Khúc nên người này có mệnh chủ là Văn Khúc.",
+     "ghiChu": "An theo chi của năm sinh."
+    },
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/ban-ve-menh-chu-than-chu-trong-tu-vi-dau-so.html",
+     "ten": "hocvienlyso.org — BÀN VỀ MỆNH CHỦ – THÂN CHỦ TRONG TỬ VI ĐẨU SỐ (Nguyễn Trọng Tuệ, 2022-08-19)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/ban-ve-menh-chu-than-chu-trong-tu-vi-dau-so.txt",
+     "trich": "+ Mệnh Chủ: Phép khởi an Mệnh chủ là căn cứ theo Vị trí an của cung Mệnh đương số để xác định:\nMệnh an tại Tý => Mệnh chủ là sao Tham Lang\nMệnh an tại Sửu => Mệnh chủ là sao Cự Môn\nMệnh an tại Dần => Mệnh chủ là sao Lộc Tồn\nMệnh an tại Mão => Mệnh chủ là sao Văn Khúc\nMệnh an tại Thìn => Mệnh chủ là sao Liêm Trinh\nMệnh an tại Tỵ => Mệnh chủ là sao Vũ Khúc\nMệnh an tại Ngọ => Mệnh chủ là sao Phá Quân\nMệnh an tại Mùi => Mệnh chủ là sao Vũ Khúc\nMệnh an tại Thân => Mệnh chủ là sao Liêm Trinh\nMệnh an tại Dậu => Mệnh chủ là sao Văn Khúc\nMệnh an tại Tuất => Mệnh chủ là sao Lộc Tồn\nMệnh an tại Hợi => Mệnh chủ là sao Cự Môn\n+ Thân Chủ: Phép khởi an Thân Chủ là căn cứ vào Địa Chi của Năm sinh để xác định:\nSinh năm Tý => Thân chủ là sao Hỏa Tinh\nSinh năm Sửu => Thân chủ là sao Thiên tướng\nSinh năm Dần => Thân chủ là sao Thiên lương\nSinh năm Mão => Thân chủ là sao Thiên đồng\nSinh năm Thìn => Thân chủ là sao Văn xương\nSinh năm Tỵ => Thân chủ là sao Thiên cơ\nSinh năm Ngọ => Thân chủ là sao Linh tinh\nSinh năm Mùi => Thân chủ là sao Thiên tướng\nSinh năm Thân => Thân chủ là sao Thiên lương\nSinh năm Dậu => Thân chủ là sao Thiên đồng\nSinh năm Tuất => Thân chủ là sao Văn xương\nSinh năm Hợi => Thân chủ là sao Thiên cơ",
+     "ghiChu": "Mệnh chủ theo chi cung Mệnh; Thân chủ theo chi năm sinh."
+    },
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html",
+     "ten": "hocvienlyso.org — Chương 4: An Sao Lá Số Tử Vi (Phần 2), mục (38)(39) + bảng (dẫn theo huyenhocvadoisong.com) (đoạn 1/2)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.txt",
+     "trich": "(38) An Mệnh Chủ\n\nKhẩu quyết an mệnh chủ theo chi của năm sinh.\n\nNguyên Văn:\n\nTí thuộc Tham Lang Sửu Hợi môn;\n\nDần Tuất sinh nhân thuộc Lộc Tồn.\n\nMão Dậu thuộc Văn Tị Mùi Vũ;\n\nThìn Thân Liêm tú Ngọ Phá Quân.\n\nDịch Nghĩa:\n\nTí thuộc Tham Lang, Sửu Hợi là Cự Môn; Dần Tuất thuộc Lộc Tồn.\n\nMão Dậu thuộc Văn, Tị Mùi thuộc Vũ; Thìn Thân là Liêm, Ngọ là Phá Quân",
+     "ghiChu": "Cả hai mục ghi \"theo chi của năm sinh\"."
+    },
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html",
+     "ten": "hocvienlyso.org — Chương 4: An Sao Lá Số Tử Vi (Phần 2), mục (38)(39) + bảng (dẫn theo huyenhocvadoisong.com) (đoạn 2/2)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.txt",
+     "trich": "[TABLE]\n\n| Chi của năm sinh | Mệnh Chủ | Thân Chủ |\n\n| Tí | Tham Lang | Linh Tinh |\n\n| Sửu | Cự Môn | Thiên Tướng |\n\n| Dần | Lộc Tồn | Thiên Lương |\n\n| Mão | Văn Khúc | Thiên Đồng |\n\n| Thìn | Liêm Trinh | Văn Xương |\n\n| Tị | Vũ Khúc | Thiên Cơ |\n\n| Ngọ | Phá Quân | Hỏa Tinh |\n\n| Mùi | Vũ Khúc | Thiên Tướng |\n\n| Thân | Liêm Trinh | Thiên Lương |\n\n| Dậu | Văn Khúc | Thiên Đồng |\n\n| Tuất | Lộc Tồn | Văn Xương |\n\n| Hợi | Cự Môn | Thiên Cơ |\n\n[/TABLE]",
+     "ghiChu": "Cả hai mục ghi \"theo chi của năm sinh\"."
+    },
+    {
+     "loai": "trang web",
+     "url": "http://www.fushantang.com/1012/c/1012d/j4017.html",
+     "ten": "福山堂 — 紫微斗数基本功 (命主 theo cung Mệnh / 身主 theo chi năm) (đoạn 1/2)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/fushantang.com/1012d-j4017-luu-nien-van-xuong-van-khuc.txt",
+     "trich": "命主：\n\n先天俱有的特性，是指先天的格局与生俱有非自己今生努力的结果，乃先天魂所居之所，佛家曰人假四大地水火风而成形，此为之先天也。喜入于命、财、帛、官、禄、田、宅、子女、夫妻、福德宫与主星庙旺与长生帝旺等旺宫较好。如果在友、疾、迁、父宫则次之，加煞星则更不好。其星宿以命宫的为据。其命宫在子则命主为贪狼。\n\n在丑＝巨门。寅＝存禄。卯＝文曲。辰＝廉贞。巳＝武曲。午＝破军。未＝武曲。申＝廉贞。酉＝文曲。戌＝存禄。亥＝巨门。\n\n身主：\n\n后天造作的特质，是指后天的格局是您后天努力的结果是您一生的执着点，乃先天魄所居之所，未成形象前的执性，是先天所做所为导致如今的性为，应以前一年、月、日、时、分、秒视之，考承继因缘所致成。其星宿以生年支安排。喜入命、财、帛、田宅、子女、夫妻、官禄、福德宫与主星庙旺与长生帝旺等宫较好。如果在兄、友、疾、迁、父宫则次之，加煞星则不好，其生年支在子则身主为火星。\n\n在丑＝天相。寅＝天梁。卯＝天同。辰＝文昌。巳＝天机。午＝火星。未＝天相。申＝天梁。酉＝天同。戌＝文昌。亥＝天机。"
+    },
+    {
+     "loai": "trang web",
+     "url": "http://www.fushantang.com/1012/c/1012d/j4017.html",
+     "ten": "福山堂 — 紫微斗数基本功 (命主 theo cung Mệnh / 身主 theo chi năm) (đoạn 2/2)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/fushantang.com/1012d-j4017-luu-nien-van-xuong-van-khuc.txt",
+     "trich": "身主：\n\n后天造作的特质，是指后天的格局是您后天努力的结果是您一生的执着点，乃先天魄所居之所，未成形象前的执性，是先天所做所为导致如今的性为，应以前一年、月、日、时、分、秒视之，考承继因缘所致成。其星宿以生年支安排。喜入命、财、帛、田宅、子女、夫妻、官禄、福德宫与主星庙旺与长生帝旺等宫较好。如果在兄、友、疾、迁、父宫则次之，加煞星则不好，其生年支在子则身主为火星。\n\n在丑＝天相。寅＝天梁。卯＝天同。辰＝文昌。巳＝天机。午＝火星。未＝天相。申＝天梁。酉＝天同。戌＝文昌。亥＝天机。"
+    },
+    {
+     "loai": "trang web",
+     "url": "https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm",
+     "ten": "ncc.com.tw — 紫微教學「安星訣」: 安命主：年支 / 安身主：年支 (đoạn 1/2)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/ncc.com.tw/gv-15-an-tinh-quyet.txt",
+     "trich": "安命主：年支\n\n訣曰：「子屬貪狼丑亥門　寅戌生人屬祿存　卯酉屬文巳未武　辰申廉宿午破軍」"
+    },
+    {
+     "loai": "trang web",
+     "url": "https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm",
+     "ten": "ncc.com.tw — 紫微教學「安星訣」: 安命主：年支 / 安身主：年支 (đoạn 2/2)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/ncc.com.tw/gv-15-an-tinh-quyet.txt",
+     "trich": "安身主：年支\n\n訣曰：「子午安身鈴火宿　丑未天相寅申梁　卯酉天同身主是　巳亥天機辰戌昌」"
+    }
+   ],
+   "lechVoiIztro": "BẢNG ÁNH XẠ (nếu bỏ qua việc lấy theo chi nào): ToànTậpQNB: Mệnh chủ 12/12, Thân chủ 12/12; Wikisource全書: Mệnh chủ 12/12, Thân chủ 12/12; hocvienlyso_BÀNVỀ: Mệnh chủ 12/12, Thân chủ 11/12; hocvienlyso_Chương4_bảng: Mệnh chủ 12/12, Thân chủ 11/12; fushantang_j4017: Mệnh chủ 12/12, Thân chủ 12/12; ncc: Mệnh chủ 12/12, Thân chủ 12/12. ĐIỂM LỆCH THỰC SỰ: (1) CÁCH LẤY MỆNH CHỦ — iztro mặc định lấy theo chi CUNG MỆNH (khớp Wikisource 全書, hocvienlyso BÀN VỀ, fushantang); Toàn Tập QNB §29, Minh Tuệ, hocvienlyso Chương 4, ncc, và ví dụ Vương Đình Chi (hocvienlyso \"Ghi chú về phép định Tiểu hạn\") lấy theo chi NĂM SINH = iztro chỉ khi algorithm=\"zhongzhou\". Hai cách cho kết quả khác nhau trừ khi cung Mệnh trùng chi năm. (2) Thân chủ Tý/Ngọ: Wikisource/Toàn Tập/ncc ghi \"火玲星/Linh Hỏa\" (Hỏa Linh), hocvienlyso BÀN VỀ: Tý→Hỏa Tinh, Ngọ→Linh Tinh; Chương 4: Tý→Linh Tinh, Ngọ→Hỏa Tinh; fushantang và iztro: cả hai → Hỏa Tinh.",
+   "soSanh": {
+    "ToànTậpQNB": {
+     "menhChu": {
+      "khop": 12,
+      "tong": 12,
+      "lech": []
+     },
+     "thanChu": {
+      "khop": 12,
+      "tong": 12,
+      "lech": [
+       {
+        "chi": "Tý",
+        "nguon": "Hỏa Linh",
+        "iztro": "Hỏa Tinh",
+        "ghiChu": "cổ thư gộp Hỏa Linh; iztro chỉ lấy Hỏa Tinh"
+       },
+       {
+        "chi": "Ngọ",
+        "nguon": "Hỏa Linh",
+        "iztro": "Hỏa Tinh",
+        "ghiChu": "cổ thư gộp Hỏa Linh; iztro chỉ lấy Hỏa Tinh"
+       }
+      ]
+     }
+    },
+    "Wikisource全書": {
+     "menhChu": {
+      "khop": 12,
+      "tong": 12,
+      "lech": []
+     },
+     "thanChu": {
+      "khop": 12,
+      "tong": 12,
+      "lech": [
+       {
+        "chi": "Tý",
+        "nguon": "Hỏa Linh",
+        "iztro": "Hỏa Tinh",
+        "ghiChu": "cổ thư gộp Hỏa Linh; iztro chỉ lấy Hỏa Tinh"
+       },
+       {
+        "chi": "Ngọ",
+        "nguon": "Hỏa Linh",
+        "iztro": "Hỏa Tinh",
+        "ghiChu": "cổ thư gộp Hỏa Linh; iztro chỉ lấy Hỏa Tinh"
+       }
+      ]
+     }
+    },
+    "hocvienlyso_BÀNVỀ": {
+     "menhChu": {
+      "khop": 12,
+      "tong": 12,
+      "lech": []
+     },
+     "thanChu": {
+      "khop": 11,
+      "tong": 12,
+      "lech": [
+       {
+        "chi": "Ngọ",
+        "nguon": "Linh Tinh",
+        "iztro": "Hỏa Tinh"
+       }
+      ]
+     }
+    },
+    "hocvienlyso_Chương4_bảng": {
+     "menhChu": {
+      "khop": 12,
+      "tong": 12,
+      "lech": []
+     },
+     "thanChu": {
+      "khop": 11,
+      "tong": 12,
+      "lech": [
+       {
+        "chi": "Tý",
+        "nguon": "Linh Tinh",
+        "iztro": "Hỏa Tinh"
+       }
+      ]
+     }
+    },
+    "fushantang_j4017": {
+     "menhChu": {
+      "khop": 12,
+      "tong": 12,
+      "lech": []
+     },
+     "thanChu": {
+      "khop": 12,
+      "tong": 12,
+      "lech": []
+     }
+    },
+    "ncc": {
+     "menhChu": {
+      "khop": 12,
+      "tong": 12,
+      "lech": []
+     },
+     "thanChu": {
+      "khop": 12,
+      "tong": 12,
+      "lech": [
+       {
+        "chi": "Tý",
+        "nguon": "Linh Hỏa",
+        "iztro": "Hỏa Tinh",
+        "ghiChu": "cổ thư gộp Hỏa Linh; iztro chỉ lấy Hỏa Tinh"
+       },
+       {
+        "chi": "Ngọ",
+        "nguon": "Linh Hỏa",
+        "iztro": "Hỏa Tinh",
+        "ghiChu": "cổ thư gộp Hỏa Linh; iztro chỉ lấy Hỏa Tinh"
+       }
+      ]
+     }
+    }
+   },
+   "ghiChu": "Engine chưa có Mệnh chủ/Thân chủ. Muốn dùng cách theo chi năm sinh thì chọn bảng theoChiNamSinh; muốn theo cổ thư Toàn Thư thì theoChiCungMenh. Bảng Mệnh chủ của mọi nguồn đều là CÙNG một ánh xạ 12 chi → 7 sao, chỉ khác chi dùng để tra."
+  },
+  "Độ sáng sao (亮度: miếu/vượng/đắc/lợi/bình/bất/hãm)": {
+   "trangThai": "có bảng rõ",
+   "iztro": {
+    "moTa": "src/data/stars.ts (STARS_INFO.brightness, index 0 = Dần) · src/i18n/locales/vi-VN/brightness.ts — STARS_INFO.brightness là mảng 12 phần tử theo chi từ Dần; 7 mức miao/wang/de/li/ping/bu/xian (vi-VN: Miếu/Vượng/Đắc/Lợi/Bình/Bất/Hãm); chuỗi rỗng = sao không thể an ở chi đó (Kình/Đà).",
+    "bang": {
+     "Tử Vi": {
+      "Dần": "vượng",
+      "Mão": "vượng",
+      "Thìn": "đắc",
+      "Tỵ": "vượng",
+      "Ngọ": "miếu",
+      "Mùi": "miếu",
+      "Thân": "vượng",
+      "Dậu": "vượng",
+      "Tuất": "đắc",
+      "Hợi": "vượng",
+      "Tý": "bình",
+      "Sửu": "miếu"
+     },
+     "Thiên Cơ": {
+      "Dần": "đắc",
+      "Mão": "vượng",
+      "Thìn": "lợi",
+      "Tỵ": "bình",
+      "Ngọ": "miếu",
+      "Mùi": "hãm",
+      "Thân": "đắc",
+      "Dậu": "vượng",
+      "Tuất": "lợi",
+      "Hợi": "bình",
+      "Tý": "miếu",
+      "Sửu": "hãm"
+     },
+     "Thái Dương": {
+      "Dần": "vượng",
+      "Mão": "miếu",
+      "Thìn": "vượng",
+      "Tỵ": "vượng",
+      "Ngọ": "vượng",
+      "Mùi": "đắc",
+      "Thân": "đắc",
+      "Dậu": "bình",
+      "Tuất": "bất",
+      "Hợi": "hãm",
+      "Tý": "hãm",
+      "Sửu": "bất"
+     },
+     "Vũ Khúc": {
+      "Dần": "đắc",
+      "Mão": "lợi",
+      "Thìn": "miếu",
+      "Tỵ": "bình",
+      "Ngọ": "vượng",
+      "Mùi": "miếu",
+      "Thân": "đắc",
+      "Dậu": "lợi",
+      "Tuất": "miếu",
+      "Hợi": "bình",
+      "Tý": "vượng",
+      "Sửu": "miếu"
+     },
+     "Thiên Đồng": {
+      "Dần": "lợi",
+      "Mão": "bình",
+      "Thìn": "bình",
+      "Tỵ": "miếu",
+      "Ngọ": "hãm",
+      "Mùi": "bất",
+      "Thân": "vượng",
+      "Dậu": "bình",
+      "Tuất": "bình",
+      "Hợi": "miếu",
+      "Tý": "vượng",
+      "Sửu": "bất"
+     },
+     "Liêm Trinh": {
+      "Dần": "miếu",
+      "Mão": "bình",
+      "Thìn": "lợi",
+      "Tỵ": "hãm",
+      "Ngọ": "bình",
+      "Mùi": "lợi",
+      "Thân": "miếu",
+      "Dậu": "bình",
+      "Tuất": "lợi",
+      "Hợi": "hãm",
+      "Tý": "bình",
+      "Sửu": "lợi"
+     },
+     "Thiên Phủ": {
+      "Dần": "miếu",
+      "Mão": "đắc",
+      "Thìn": "miếu",
+      "Tỵ": "đắc",
+      "Ngọ": "vượng",
+      "Mùi": "miếu",
+      "Thân": "đắc",
+      "Dậu": "vượng",
+      "Tuất": "miếu",
+      "Hợi": "đắc",
+      "Tý": "miếu",
+      "Sửu": "miếu"
+     },
+     "Thái Âm": {
+      "Dần": "vượng",
+      "Mão": "hãm",
+      "Thìn": "hãm",
+      "Tỵ": "hãm",
+      "Ngọ": "bất",
+      "Mùi": "bất",
+      "Thân": "lợi",
+      "Dậu": "vượng",
+      "Tuất": "vượng",
+      "Hợi": "miếu",
+      "Tý": "miếu",
+      "Sửu": "miếu"
+     },
+     "Tham Lang": {
+      "Dần": "bình",
+      "Mão": "lợi",
+      "Thìn": "miếu",
+      "Tỵ": "hãm",
+      "Ngọ": "vượng",
+      "Mùi": "miếu",
+      "Thân": "bình",
+      "Dậu": "lợi",
+      "Tuất": "miếu",
+      "Hợi": "hãm",
+      "Tý": "vượng",
+      "Sửu": "miếu"
+     },
+     "Cự Môn": {
+      "Dần": "miếu",
+      "Mão": "miếu",
+      "Thìn": "hãm",
+      "Tỵ": "vượng",
+      "Ngọ": "vượng",
+      "Mùi": "bất",
+      "Thân": "miếu",
+      "Dậu": "miếu",
+      "Tuất": "hãm",
+      "Hợi": "vượng",
+      "Tý": "vượng",
+      "Sửu": "bất"
+     },
+     "Thiên Tướng": {
+      "Dần": "miếu",
+      "Mão": "hãm",
+      "Thìn": "đắc",
+      "Tỵ": "đắc",
+      "Ngọ": "miếu",
+      "Mùi": "đắc",
+      "Thân": "miếu",
+      "Dậu": "hãm",
+      "Tuất": "đắc",
+      "Hợi": "đắc",
+      "Tý": "miếu",
+      "Sửu": "miếu"
+     },
+     "Thiên Lương": {
+      "Dần": "miếu",
+      "Mão": "miếu",
+      "Thìn": "miếu",
+      "Tỵ": "hãm",
+      "Ngọ": "miếu",
+      "Mùi": "vượng",
+      "Thân": "hãm",
+      "Dậu": "đắc",
+      "Tuất": "miếu",
+      "Hợi": "hãm",
+      "Tý": "miếu",
+      "Sửu": "vượng"
+     },
+     "Thất Sát": {
+      "Dần": "miếu",
+      "Mão": "vượng",
+      "Thìn": "miếu",
+      "Tỵ": "bình",
+      "Ngọ": "vượng",
+      "Mùi": "miếu",
+      "Thân": "miếu",
+      "Dậu": "vượng",
+      "Tuất": "miếu",
+      "Hợi": "bình",
+      "Tý": "vượng",
+      "Sửu": "miếu"
+     },
+     "Phá Quân": {
+      "Dần": "đắc",
+      "Mão": "hãm",
+      "Thìn": "vượng",
+      "Tỵ": "bình",
+      "Ngọ": "miếu",
+      "Mùi": "vượng",
+      "Thân": "đắc",
+      "Dậu": "hãm",
+      "Tuất": "vượng",
+      "Hợi": "bình",
+      "Tý": "miếu",
+      "Sửu": "vượng"
+     },
+     "Văn Xương": {
+      "Dần": "hãm",
+      "Mão": "lợi",
+      "Thìn": "đắc",
+      "Tỵ": "miếu",
+      "Ngọ": "hãm",
+      "Mùi": "lợi",
+      "Thân": "đắc",
+      "Dậu": "miếu",
+      "Tuất": "hãm",
+      "Hợi": "lợi",
+      "Tý": "đắc",
+      "Sửu": "miếu"
+     },
+     "Văn Khúc": {
+      "Dần": "bình",
+      "Mão": "vượng",
+      "Thìn": "đắc",
+      "Tỵ": "miếu",
+      "Ngọ": "hãm",
+      "Mùi": "vượng",
+      "Thân": "đắc",
+      "Dậu": "miếu",
+      "Tuất": "hãm",
+      "Hợi": "vượng",
+      "Tý": "đắc",
+      "Sửu": "miếu"
+     },
+     "Hỏa Tinh": {
+      "Dần": "miếu",
+      "Mão": "lợi",
+      "Thìn": "hãm",
+      "Tỵ": "đắc",
+      "Ngọ": "miếu",
+      "Mùi": "lợi",
+      "Thân": "hãm",
+      "Dậu": "đắc",
+      "Tuất": "miếu",
+      "Hợi": "lợi",
+      "Tý": "hãm",
+      "Sửu": "đắc"
+     },
+     "Linh Tinh": {
+      "Dần": "miếu",
+      "Mão": "lợi",
+      "Thìn": "hãm",
+      "Tỵ": "đắc",
+      "Ngọ": "miếu",
+      "Mùi": "lợi",
+      "Thân": "hãm",
+      "Dậu": "đắc",
+      "Tuất": "miếu",
+      "Hợi": "lợi",
+      "Tý": "hãm",
+      "Sửu": "đắc"
+     },
+     "Kình Dương": {
+      "Dần": null,
+      "Mão": "hãm",
+      "Thìn": "miếu",
+      "Tỵ": null,
+      "Ngọ": "hãm",
+      "Mùi": "miếu",
+      "Thân": null,
+      "Dậu": "hãm",
+      "Tuất": "miếu",
+      "Hợi": null,
+      "Tý": "hãm",
+      "Sửu": "miếu"
+     },
+     "Đà La": {
+      "Dần": "hãm",
+      "Mão": null,
+      "Thìn": "miếu",
+      "Tỵ": "hãm",
+      "Ngọ": null,
+      "Mùi": "miếu",
+      "Thân": "hãm",
+      "Dậu": null,
+      "Tuất": "miếu",
+      "Hợi": "hãm",
+      "Tý": null,
+      "Sửu": "miếu"
+     }
+    }
+   },
+   "ma": {
+    "cachDoc": "Bảng cổ thư liệt kê SAO theo 7 mức cho từng chi. `bangCoThu[chi][mức]` = chuỗi chữ Hán của các sao; `theoSao[sao][chi]` = mức của sao tại chi (đã đối chiếu iztro).",
+    "muc": {
+     "庙 (miếu)": "miao",
+     "旺 (vượng)": "wang",
+     "得地 (đắc địa)": "de",
+     "利益 (lợi)": "li",
+     "平和 (bình hòa)": "ping",
+     "不得地 (bất đắc địa)": "bu",
+     "落陷 (lạc hãm)": "xian"
+    },
+    "bangCoThu": {
+     "Tý": {
+      "miao": "机府月相梁破禄",
+      "wang": "武同贪巨杀",
+      "de": "昌曲",
+      "li": null,
+      "ping": "紫廉",
+      "bu": null,
+      "xian": "日羊火铃"
+     },
+     "Sửu": {
+      "miao": "紫武府月贪相杀昌曲羊陀",
+      "wang": "梁破",
+      "de": "火铃",
+      "li": "廉",
+      "ping": null,
+      "bu": "日同巨",
+      "xian": "机"
+     },
+     "Dần": {
+      "miao": "廉府巨相梁杀禄火铃",
+      "wang": "紫日月",
+      "de": "机武破",
+      "li": "同",
+      "ping": "贪曲",
+      "bu": null,
+      "xian": "昌陀"
+     },
+     "Mão": {
+      "miao": "日巨梁禄",
+      "wang": "紫机杀曲",
+      "de": "府",
+      "li": "武贪昌火铃",
+      "ping": "同廉",
+      "bu": null,
+      "xian": "月相破羊"
+     },
+     "Thìn": {
+      "miao": "武府贪梁杀羊陀",
+      "wang": "日破",
+      "de": "紫相昌曲",
+      "li": "机廉",
+      "ping": "同",
+      "bu": null,
+      "xian": "月巨火铃"
+     },
+     "Tỵ": {
+      "miao": "同昌曲禄",
+      "wang": "紫日巨",
+      "de": "府相火铃",
+      "li": null,
+      "ping": "机武杀破",
+      "bu": null,
+      "xian": "廉月贪梁陀"
+     },
+     "Ngọ": {
+      "miao": "紫机相梁破禄火铃",
+      "wang": "日武府贪巨杀",
+      "de": null,
+      "li": null,
+      "ping": "廉",
+      "bu": "月",
+      "xian": "同昌曲羊"
+     },
+     "Mùi": {
+      "miao": "紫武府贪杀羊陀",
+      "wang": "梁破曲",
+      "de": "日相",
+      "li": "廉昌火铃",
+      "ping": null,
+      "bu": "同月巨",
+      "xian": "机"
+     },
+     "Thân": {
+      "miao": "廉巨相杀禄",
+      "wang": "紫同",
+      "de": "机日武府破昌曲",
+      "li": "月",
+      "ping": "贪",
+      "bu": null,
+      "xian": "梁陀火铃"
+     },
+     "Dậu": {
+      "miao": "巨昌曲禄",
+      "wang": "紫机府月杀",
+      "de": "梁火铃",
+      "li": "武贪",
+      "ping": "日同廉",
+      "bu": null,
+      "xian": "相破羊"
+     },
+     "Tuất": {
+      "miao": "武府贪梁杀羊陀火铃",
+      "wang": "月破",
+      "de": "紫相",
+      "li": "机廉",
+      "ping": "同",
+      "bu": "日",
+      "xian": "巨昌曲"
+     },
+     "Hợi": {
+      "miao": "同月禄",
+      "wang": "紫巨曲",
+      "de": "府相",
+      "li": "昌火铃",
+      "ping": "机武杀破",
+      "bu": null,
+      "xian": "日廉贪梁陀"
+     }
+    },
+    "theoSao": {
+     "Tử Vi": {
+      "Tý": {
+       "coThu": "ping",
+       "iztro": "ping",
+       "khop": true
+      },
+      "Sửu": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Dần": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Mão": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Thìn": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Tỵ": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Ngọ": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Mùi": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Thân": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Dậu": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Tuất": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Hợi": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      }
+     },
+     "Thiên Cơ": {
+      "Tý": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Sửu": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Dần": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Mão": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Thìn": {
+       "coThu": "li",
+       "iztro": "li",
+       "khop": true
+      },
+      "Tỵ": {
+       "coThu": "ping",
+       "iztro": "ping",
+       "khop": true
+      },
+      "Ngọ": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Mùi": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Thân": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Dậu": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Tuất": {
+       "coThu": "li",
+       "iztro": "li",
+       "khop": true
+      },
+      "Hợi": {
+       "coThu": "ping",
+       "iztro": "ping",
+       "khop": true
+      }
+     },
+     "Thái Dương": {
+      "Tý": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Sửu": {
+       "coThu": "bu",
+       "iztro": "bu",
+       "khop": true
+      },
+      "Dần": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Mão": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Thìn": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Tỵ": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Ngọ": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Mùi": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Thân": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Dậu": {
+       "coThu": "ping",
+       "iztro": "ping",
+       "khop": true
+      },
+      "Tuất": {
+       "coThu": "bu",
+       "iztro": "bu",
+       "khop": true
+      },
+      "Hợi": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      }
+     },
+     "Vũ Khúc": {
+      "Tý": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Sửu": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Dần": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Mão": {
+       "coThu": "li",
+       "iztro": "li",
+       "khop": true
+      },
+      "Thìn": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Tỵ": {
+       "coThu": "ping",
+       "iztro": "ping",
+       "khop": true
+      },
+      "Ngọ": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Mùi": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Thân": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Dậu": {
+       "coThu": "li",
+       "iztro": "li",
+       "khop": true
+      },
+      "Tuất": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Hợi": {
+       "coThu": "ping",
+       "iztro": "ping",
+       "khop": true
+      }
+     },
+     "Thiên Đồng": {
+      "Tý": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Sửu": {
+       "coThu": "bu",
+       "iztro": "bu",
+       "khop": true
+      },
+      "Dần": {
+       "coThu": "li",
+       "iztro": "li",
+       "khop": true
+      },
+      "Mão": {
+       "coThu": "ping",
+       "iztro": "ping",
+       "khop": true
+      },
+      "Thìn": {
+       "coThu": "ping",
+       "iztro": "ping",
+       "khop": true
+      },
+      "Tỵ": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Ngọ": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Mùi": {
+       "coThu": "bu",
+       "iztro": "bu",
+       "khop": true
+      },
+      "Thân": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Dậu": {
+       "coThu": "ping",
+       "iztro": "ping",
+       "khop": true
+      },
+      "Tuất": {
+       "coThu": "ping",
+       "iztro": "ping",
+       "khop": true
+      },
+      "Hợi": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      }
+     },
+     "Liêm Trinh": {
+      "Tý": {
+       "coThu": "ping",
+       "iztro": "ping",
+       "khop": true
+      },
+      "Sửu": {
+       "coThu": "li",
+       "iztro": "li",
+       "khop": true
+      },
+      "Dần": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Mão": {
+       "coThu": "ping",
+       "iztro": "ping",
+       "khop": true
+      },
+      "Thìn": {
+       "coThu": "li",
+       "iztro": "li",
+       "khop": true
+      },
+      "Tỵ": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Ngọ": {
+       "coThu": "ping",
+       "iztro": "ping",
+       "khop": true
+      },
+      "Mùi": {
+       "coThu": "li",
+       "iztro": "li",
+       "khop": true
+      },
+      "Thân": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Dậu": {
+       "coThu": "ping",
+       "iztro": "ping",
+       "khop": true
+      },
+      "Tuất": {
+       "coThu": "li",
+       "iztro": "li",
+       "khop": true
+      },
+      "Hợi": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      }
+     },
+     "Thiên Phủ": {
+      "Tý": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Sửu": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Dần": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Mão": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Thìn": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Tỵ": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Ngọ": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Mùi": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Thân": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Dậu": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Tuất": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Hợi": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      }
+     },
+     "Thái Âm": {
+      "Tý": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Sửu": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Dần": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Mão": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Thìn": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Tỵ": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Ngọ": {
+       "coThu": "bu",
+       "iztro": "bu",
+       "khop": true
+      },
+      "Mùi": {
+       "coThu": "bu",
+       "iztro": "bu",
+       "khop": true
+      },
+      "Thân": {
+       "coThu": "li",
+       "iztro": "li",
+       "khop": true
+      },
+      "Dậu": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Tuất": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Hợi": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      }
+     },
+     "Tham Lang": {
+      "Tý": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Sửu": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Dần": {
+       "coThu": "ping",
+       "iztro": "ping",
+       "khop": true
+      },
+      "Mão": {
+       "coThu": "li",
+       "iztro": "li",
+       "khop": true
+      },
+      "Thìn": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Tỵ": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Ngọ": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Mùi": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Thân": {
+       "coThu": "ping",
+       "iztro": "ping",
+       "khop": true
+      },
+      "Dậu": {
+       "coThu": "li",
+       "iztro": "li",
+       "khop": true
+      },
+      "Tuất": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Hợi": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      }
+     },
+     "Cự Môn": {
+      "Tý": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Sửu": {
+       "coThu": "bu",
+       "iztro": "bu",
+       "khop": true
+      },
+      "Dần": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Mão": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Thìn": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Tỵ": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Ngọ": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Mùi": {
+       "coThu": "bu",
+       "iztro": "bu",
+       "khop": true
+      },
+      "Thân": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Dậu": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Tuất": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Hợi": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      }
+     },
+     "Thiên Tướng": {
+      "Tý": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Sửu": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Dần": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Mão": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Thìn": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Tỵ": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Ngọ": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Mùi": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Thân": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Dậu": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Tuất": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Hợi": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      }
+     },
+     "Thiên Lương": {
+      "Tý": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Sửu": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Dần": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Mão": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Thìn": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Tỵ": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Ngọ": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Mùi": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Thân": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Dậu": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Tuất": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Hợi": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      }
+     },
+     "Thất Sát": {
+      "Tý": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Sửu": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Dần": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Mão": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Thìn": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Tỵ": {
+       "coThu": "ping",
+       "iztro": "ping",
+       "khop": true
+      },
+      "Ngọ": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Mùi": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Thân": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Dậu": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Tuất": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Hợi": {
+       "coThu": "ping",
+       "iztro": "ping",
+       "khop": true
+      }
+     },
+     "Phá Quân": {
+      "Tý": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Sửu": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Dần": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Mão": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Thìn": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Tỵ": {
+       "coThu": "ping",
+       "iztro": "ping",
+       "khop": true
+      },
+      "Ngọ": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Mùi": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Thân": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Dậu": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Tuất": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Hợi": {
+       "coThu": "ping",
+       "iztro": "ping",
+       "khop": true
+      }
+     },
+     "Văn Xương": {
+      "Tý": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Sửu": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Dần": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Mão": {
+       "coThu": "li",
+       "iztro": "li",
+       "khop": true
+      },
+      "Thìn": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Tỵ": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Ngọ": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Mùi": {
+       "coThu": "li",
+       "iztro": "li",
+       "khop": true
+      },
+      "Thân": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Dậu": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Tuất": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Hợi": {
+       "coThu": "li",
+       "iztro": "li",
+       "khop": true
+      }
+     },
+     "Văn Khúc": {
+      "Tý": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Sửu": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Dần": {
+       "coThu": "ping",
+       "iztro": "ping",
+       "khop": true
+      },
+      "Mão": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Thìn": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Tỵ": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Ngọ": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Mùi": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      },
+      "Thân": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Dậu": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Tuất": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Hợi": {
+       "coThu": "wang",
+       "iztro": "wang",
+       "khop": true
+      }
+     },
+     "Hỏa Tinh": {
+      "Tý": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Sửu": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Dần": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Mão": {
+       "coThu": "li",
+       "iztro": "li",
+       "khop": true
+      },
+      "Thìn": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Tỵ": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Ngọ": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Mùi": {
+       "coThu": "li",
+       "iztro": "li",
+       "khop": true
+      },
+      "Thân": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Dậu": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Tuất": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Hợi": {
+       "coThu": "li",
+       "iztro": "li",
+       "khop": true
+      }
+     },
+     "Linh Tinh": {
+      "Tý": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Sửu": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Dần": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Mão": {
+       "coThu": "li",
+       "iztro": "li",
+       "khop": true
+      },
+      "Thìn": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Tỵ": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Ngọ": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Mùi": {
+       "coThu": "li",
+       "iztro": "li",
+       "khop": true
+      },
+      "Thân": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Dậu": {
+       "coThu": "de",
+       "iztro": "de",
+       "khop": true
+      },
+      "Tuất": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Hợi": {
+       "coThu": "li",
+       "iztro": "li",
+       "khop": true
+      }
+     },
+     "Kình Dương": {
+      "Tý": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Sửu": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Dần": {
+       "coThu": null,
+       "iztro": null,
+       "khop": null
+      },
+      "Mão": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Thìn": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Tỵ": {
+       "coThu": null,
+       "iztro": null,
+       "khop": null
+      },
+      "Ngọ": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Mùi": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Thân": {
+       "coThu": null,
+       "iztro": null,
+       "khop": null
+      },
+      "Dậu": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Tuất": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Hợi": {
+       "coThu": null,
+       "iztro": null,
+       "khop": null
+      }
+     },
+     "Đà La": {
+      "Tý": {
+       "coThu": null,
+       "iztro": null,
+       "khop": null
+      },
+      "Sửu": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Dần": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Mão": {
+       "coThu": null,
+       "iztro": null,
+       "khop": null
+      },
+      "Thìn": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Tỵ": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Ngọ": {
+       "coThu": null,
+       "iztro": null,
+       "khop": null
+      },
+      "Mùi": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Thân": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      },
+      "Dậu": {
+       "coThu": null,
+       "iztro": null,
+       "khop": null
+      },
+      "Tuất": {
+       "coThu": "miao",
+       "iztro": "miao",
+       "khop": true
+      },
+      "Hợi": {
+       "coThu": "xian",
+       "iztro": "xian",
+       "khop": true
+      }
+     }
+    },
+    "theoSao_gon": {
+     "Tử Vi": {
+      "Tý": "ping",
+      "Sửu": "miao",
+      "Dần": "wang",
+      "Mão": "wang",
+      "Thìn": "de",
+      "Tỵ": "wang",
+      "Ngọ": "miao",
+      "Mùi": "miao",
+      "Thân": "wang",
+      "Dậu": "wang",
+      "Tuất": "de",
+      "Hợi": "wang"
+     },
+     "Thiên Cơ": {
+      "Tý": "miao",
+      "Sửu": "xian",
+      "Dần": "de",
+      "Mão": "wang",
+      "Thìn": "li",
+      "Tỵ": "ping",
+      "Ngọ": "miao",
+      "Mùi": "xian",
+      "Thân": "de",
+      "Dậu": "wang",
+      "Tuất": "li",
+      "Hợi": "ping"
+     },
+     "Thái Dương": {
+      "Tý": "xian",
+      "Sửu": "bu",
+      "Dần": "wang",
+      "Mão": "miao",
+      "Thìn": "wang",
+      "Tỵ": "wang",
+      "Ngọ": "wang",
+      "Mùi": "de",
+      "Thân": "de",
+      "Dậu": "ping",
+      "Tuất": "bu",
+      "Hợi": "xian"
+     },
+     "Vũ Khúc": {
+      "Tý": "wang",
+      "Sửu": "miao",
+      "Dần": "de",
+      "Mão": "li",
+      "Thìn": "miao",
+      "Tỵ": "ping",
+      "Ngọ": "wang",
+      "Mùi": "miao",
+      "Thân": "de",
+      "Dậu": "li",
+      "Tuất": "miao",
+      "Hợi": "ping"
+     },
+     "Thiên Đồng": {
+      "Tý": "wang",
+      "Sửu": "bu",
+      "Dần": "li",
+      "Mão": "ping",
+      "Thìn": "ping",
+      "Tỵ": "miao",
+      "Ngọ": "xian",
+      "Mùi": "bu",
+      "Thân": "wang",
+      "Dậu": "ping",
+      "Tuất": "ping",
+      "Hợi": "miao"
+     },
+     "Liêm Trinh": {
+      "Tý": "ping",
+      "Sửu": "li",
+      "Dần": "miao",
+      "Mão": "ping",
+      "Thìn": "li",
+      "Tỵ": "xian",
+      "Ngọ": "ping",
+      "Mùi": "li",
+      "Thân": "miao",
+      "Dậu": "ping",
+      "Tuất": "li",
+      "Hợi": "xian"
+     },
+     "Thiên Phủ": {
+      "Tý": "miao",
+      "Sửu": "miao",
+      "Dần": "miao",
+      "Mão": "de",
+      "Thìn": "miao",
+      "Tỵ": "de",
+      "Ngọ": "wang",
+      "Mùi": "miao",
+      "Thân": "de",
+      "Dậu": "wang",
+      "Tuất": "miao",
+      "Hợi": "de"
+     },
+     "Thái Âm": {
+      "Tý": "miao",
+      "Sửu": "miao",
+      "Dần": "wang",
+      "Mão": "xian",
+      "Thìn": "xian",
+      "Tỵ": "xian",
+      "Ngọ": "bu",
+      "Mùi": "bu",
+      "Thân": "li",
+      "Dậu": "wang",
+      "Tuất": "wang",
+      "Hợi": "miao"
+     },
+     "Tham Lang": {
+      "Tý": "wang",
+      "Sửu": "miao",
+      "Dần": "ping",
+      "Mão": "li",
+      "Thìn": "miao",
+      "Tỵ": "xian",
+      "Ngọ": "wang",
+      "Mùi": "miao",
+      "Thân": "ping",
+      "Dậu": "li",
+      "Tuất": "miao",
+      "Hợi": "xian"
+     },
+     "Cự Môn": {
+      "Tý": "wang",
+      "Sửu": "bu",
+      "Dần": "miao",
+      "Mão": "miao",
+      "Thìn": "xian",
+      "Tỵ": "wang",
+      "Ngọ": "wang",
+      "Mùi": "bu",
+      "Thân": "miao",
+      "Dậu": "miao",
+      "Tuất": "xian",
+      "Hợi": "wang"
+     },
+     "Thiên Tướng": {
+      "Tý": "miao",
+      "Sửu": "miao",
+      "Dần": "miao",
+      "Mão": "xian",
+      "Thìn": "de",
+      "Tỵ": "de",
+      "Ngọ": "miao",
+      "Mùi": "de",
+      "Thân": "miao",
+      "Dậu": "xian",
+      "Tuất": "de",
+      "Hợi": "de"
+     },
+     "Thiên Lương": {
+      "Tý": "miao",
+      "Sửu": "wang",
+      "Dần": "miao",
+      "Mão": "miao",
+      "Thìn": "miao",
+      "Tỵ": "xian",
+      "Ngọ": "miao",
+      "Mùi": "wang",
+      "Thân": "xian",
+      "Dậu": "de",
+      "Tuất": "miao",
+      "Hợi": "xian"
+     },
+     "Thất Sát": {
+      "Tý": "wang",
+      "Sửu": "miao",
+      "Dần": "miao",
+      "Mão": "wang",
+      "Thìn": "miao",
+      "Tỵ": "ping",
+      "Ngọ": "wang",
+      "Mùi": "miao",
+      "Thân": "miao",
+      "Dậu": "wang",
+      "Tuất": "miao",
+      "Hợi": "ping"
+     },
+     "Phá Quân": {
+      "Tý": "miao",
+      "Sửu": "wang",
+      "Dần": "de",
+      "Mão": "xian",
+      "Thìn": "wang",
+      "Tỵ": "ping",
+      "Ngọ": "miao",
+      "Mùi": "wang",
+      "Thân": "de",
+      "Dậu": "xian",
+      "Tuất": "wang",
+      "Hợi": "ping"
+     },
+     "Văn Xương": {
+      "Tý": "de",
+      "Sửu": "miao",
+      "Dần": "xian",
+      "Mão": "li",
+      "Thìn": "de",
+      "Tỵ": "miao",
+      "Ngọ": "xian",
+      "Mùi": "li",
+      "Thân": "de",
+      "Dậu": "miao",
+      "Tuất": "xian",
+      "Hợi": "li"
+     },
+     "Văn Khúc": {
+      "Tý": "de",
+      "Sửu": "miao",
+      "Dần": "ping",
+      "Mão": "wang",
+      "Thìn": "de",
+      "Tỵ": "miao",
+      "Ngọ": "xian",
+      "Mùi": "wang",
+      "Thân": "de",
+      "Dậu": "miao",
+      "Tuất": "xian",
+      "Hợi": "wang"
+     },
+     "Hỏa Tinh": {
+      "Tý": "xian",
+      "Sửu": "de",
+      "Dần": "miao",
+      "Mão": "li",
+      "Thìn": "xian",
+      "Tỵ": "de",
+      "Ngọ": "miao",
+      "Mùi": "li",
+      "Thân": "xian",
+      "Dậu": "de",
+      "Tuất": "miao",
+      "Hợi": "li"
+     },
+     "Linh Tinh": {
+      "Tý": "xian",
+      "Sửu": "de",
+      "Dần": "miao",
+      "Mão": "li",
+      "Thìn": "xian",
+      "Tỵ": "de",
+      "Ngọ": "miao",
+      "Mùi": "li",
+      "Thân": "xian",
+      "Dậu": "de",
+      "Tuất": "miao",
+      "Hợi": "li"
+     },
+     "Kình Dương": {
+      "Tý": "xian",
+      "Sửu": "miao",
+      "Dần": null,
+      "Mão": "xian",
+      "Thìn": "miao",
+      "Tỵ": null,
+      "Ngọ": "xian",
+      "Mùi": "miao",
+      "Thân": null,
+      "Dậu": "xian",
+      "Tuất": "miao",
+      "Hợi": null
+     },
+     "Đà La": {
+      "Tý": null,
+      "Sửu": "miao",
+      "Dần": "xian",
+      "Mão": null,
+      "Thìn": "miao",
+      "Tỵ": "xian",
+      "Ngọ": null,
+      "Mùi": "miao",
+      "Thân": "xian",
+      "Dậu": null,
+      "Tuất": "miao",
+      "Hợi": "xian"
+     }
+    },
+    "luuY": "thêm Lộc Tồn (iztro không có): Tý: miao; Dần: miao; Mão: miao; Tỵ: miao; Ngọ: miao; Thân: miao; Dậu: miao; Hợi: miao"
+   },
+   "nguon": [
+    {
+     "loai": "cổ thư",
+     "url": "https://zh.wikisource.org/wiki/紫微斗數全書/卷二",
+     "ten": "紫微斗數全書 卷二 — bảng 庙/旺/得地/利益/平和/不得地/落陷 theo 12 chi (cuối 安身命例; Wikisource, revid 1963110)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-2.wiki.txt",
+     "trich": "|   |庙       |旺       |得地     |利益     |平和     |不得地   |落陷     |\n ---+---------+---------+---------+---------+---------+---------+---------\n|   |机府月相 |武同贪巨 |昌曲     |         |紫廉     |         |日羊火铃 |\n|子 |梁破禄   |杀       |         |         |         |         |         |\n|   |         |         |         |         |         |         |         |\n ---+---------+---------+---------+---------+---------+---------+---------\n|   |紫武府月 |梁破     |火铃     |廉       |         |日同巨   |机       |\n|丑 |贪相杀昌 |         |         |         |         |         |         |\n|   |曲羊陀   |         |         |         |         |         |         |\n ---+---------+---------+---------+---------+---------+---------+---------\n|   |廉府巨相 |紫日月   |机武破   |同       |贪曲     |         |昌陀     |\n|寅 |梁杀禄火 |         |         |         |         |         |         |\n|   |铃       |         |         |         |         |         |         |\n ---+---------+---------+---------+---------+---------+---------+---------\n|   |日巨梁禄 |紫机杀曲 |府       |武贪昌火 |同廉     |         |月相破羊 |\n|卯 |         |         |         |铃       |         |         |         |\n|   |         |         |         |         |         |         |         |\n ---+---------+---------+---------+---------+---------+---------+---------\n|   |武府贪梁 |日破     |紫相昌曲 |机廉     |同       |         |月巨火铃 |\n|辰 |杀羊陀   |         |         |         |         |         |         |\n|   |         |         |         |         |         |         |         |\n ---+---------+---------+---------+---------+---------+---------+---------\n|   |同昌曲禄 |紫日巨   |府相火铃 |         |机武杀破 |         |廉月贪梁 |\n|巳 |         |         |         |         |         |         |陀       |\n|   |         |         |         |         |         |         |         |\n ---+---------+---------+---------+---------+---------+---------+---------\n|   |紫机相梁 |日武府贪 |         |         |廉       |月       |同昌曲羊 |\n|午 |破禄火铃 |巨杀     |         |         |         |         |         |\n|   |         |         |         |         |         |         |         |\n ---+---------+---------+---------+---------+---------+---------+---------\n|   |紫武府贪 |梁破曲   |日相     |廉昌火铃 |         |同月巨   |机       |\n|未 |杀羊陀   |         |         |         |         |         |         |\n|   |         |         |         |         |         |         |         |\n ---+---------+---------+---------+---------+---------+---------+---------\n|   |廉巨相杀 |紫同     |机日武府 |月       |贪       |         |梁陀火铃 |\n|申 |禄       |         |破昌曲   |         |         |         |         |\n|   |         |         |         |         |         |         |         |\n ---+---------+---------+---------+---------+---------+---------+---------\n|   |巨昌曲禄 |紫机府月 |梁火铃   |武贪     |日同廉   |         |相破羊   |\n|酉 |         |杀       |         |         |         |         |         |\n|   |         |         |         |         |         |         |         |\n ---+---------+---------+---------+---------+---------+---------+---------\n|   |武府贪梁 |月破     |紫相     |机廉     |同       |日       |巨昌曲   |\n|戌 |杀羊陀火 |         |         |         |         |         |         |\n|   |铃       |         |         |         |         |         |         |\n ---+---------+---------+---------+---------+---------+---------+---------\n|   |同月禄   |紫巨曲   |府相     |昌火铃   |机武杀破 |         |日廉贪梁 |\n|亥 |         |         |         |         |         |         |陀       |"
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/tu-hoc-tu-vi-bai-17-khai-niem-co-ban-ve-tinh-dieu.html",
+     "ten": "Minh Tuệ — Tự học tử vi bài 17: KHÁI NIỆM CƠ BẢN VỀ TINH DIỆU (định nghĩa các mức)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/tu-hoc-tu-vi-bai-17-khai-niem-co-ban-ve-tinh-dieu.txt",
+     "trich": "Sự Miếu – Vượng – Đắc – Hãm của tinh diệu:\n\n– Miếu: là vị trí đẹp nhất cho sao ấy (Đại cát)\n– Vượng: là vị trí tốt thứ nhì (Thứ cát)\n– Đắc địa: là vị trí tốt thứ ba (Tiểu cát )\n– Bình hòa: Trung bình (Không cát, Không hung)\n– Hãm địa: là vị trí bất lợi cho sao đấy (Hung).",
+     "ghiChu": "Chỉ định nghĩa 5 mức (Miếu, Vượng, Đắc địa, Bình hòa, Hãm địa), không có bảng."
+    }
+   ],
+   "lechVoiIztro": "So từng ô (20 sao iztro × 12 chi, chỉ tính ô mà cổ thư liệt kê sao tại chi đó): 232/232 ô khớp, 0 ô lệch; ô iztro có giá trị mà cổ thư không liệt kê: 0; ô cổ thư có mà iztro không có bảng: 8 (Lộc Tồn ở 8 chi). Bảng STARS_INFO của iztro 2.7.1 TRÙNG KHỚP HOÀN TOÀN với bảng cổ thư.",
+   "ghiChu": "Bảng cổ thư dùng tên mức 得地/利益/平和/不得地 = iztro de/li/ping/bu = vi-VN Đắc/Lợi/Bình/Bất (bài 17 của Minh Tuệ gọi \"Đắc địa\", \"Bình hòa\", \"Hãm địa\"). Bảng cổ thư KHÔNG có mức cho Lộc Tồn ở Tý, Sửu, Mão, Dậu (Lộc Tồn không thể an ở 4 chi này)."
+  },
+  "Tiểu hạn (小限)": {
+   "trangThai": "có bảng rõ",
+   "iztro": {
+    "moTa": "src/utils/index.ts (getAgeIndex L181–196) · src/astro/palace.ts (getHoroscope L184–233) — nam: fixIndex(ageIdx + i) (thuận) · nữ: fixIndex(ageIdx − i) (nghịch); age = 12*j + i + 1 (j = 0..9) → cung khởi 1 tuổi, chu kỳ 12 năm",
+    "trichCode": "const ageIdx = getAgeIndex(yearly[1]);\n  const ages = [];\n\n  for (let i = 0; i < 12; i++) {\n    const age = [];\n\n    for (let j = 0; j < 10; j++) {\n      age.push(12 * j + i + 1);\n    }\n\n    const idx = kot<GenderKey>(gender!) === 'male' ? fixIndex(ageIdx + i) : fixIndex(ageIdx - i);\n\n    ages[idx] = age;\n  }\n\n  return { decadals, ages };",
+    "bang": {
+     "cungKhoi1Tuoi_theoChiNam": {
+      "Dần": "Thìn",
+      "Ngọ": "Thìn",
+      "Tuất": "Thìn",
+      "Thân": "Tuất",
+      "Tý": "Tuất",
+      "Thìn": "Tuất",
+      "Tỵ": "Mùi",
+      "Dậu": "Mùi",
+      "Sửu": "Mùi",
+      "Hợi": "Sửu",
+      "Mão": "Sửu",
+      "Mùi": "Sửu"
+     }
+    }
+   },
+   "ma": {
+    "cungKhoi1Tuoi_theoChiNam": {
+     "Tý": {
+      "coThu_Wikisource": "Tuất",
+      "toanTap_QNB": "Tuất",
+      "ncc": "Tuất",
+      "hocvienlyso_Chương8": "Tuất",
+      "iztro": "Tuất"
+     },
+     "Sửu": {
+      "coThu_Wikisource": "Mùi",
+      "toanTap_QNB": "Mùi",
+      "ncc": "Mùi",
+      "hocvienlyso_Chương8": "Mùi",
+      "iztro": "Mùi"
+     },
+     "Dần": {
+      "coThu_Wikisource": "Thìn",
+      "toanTap_QNB": "Thìn",
+      "ncc": "Thìn",
+      "hocvienlyso_Chương8": "Thìn",
+      "iztro": "Thìn"
+     },
+     "Mão": {
+      "coThu_Wikisource": "Sửu",
+      "toanTap_QNB": "Sửu",
+      "ncc": "Sửu",
+      "hocvienlyso_Chương8": "Sửu",
+      "iztro": "Sửu"
+     },
+     "Thìn": {
+      "coThu_Wikisource": "Tuất",
+      "toanTap_QNB": "Tuất",
+      "ncc": "Tuất",
+      "hocvienlyso_Chương8": "Tuất",
+      "iztro": "Tuất"
+     },
+     "Tỵ": {
+      "coThu_Wikisource": "Mùi",
+      "toanTap_QNB": "Mùi",
+      "ncc": "Mùi",
+      "hocvienlyso_Chương8": "Mùi",
+      "iztro": "Mùi"
+     },
+     "Ngọ": {
+      "coThu_Wikisource": "Thìn",
+      "toanTap_QNB": "Thìn",
+      "ncc": "Thìn",
+      "hocvienlyso_Chương8": "Thìn",
+      "iztro": "Thìn"
+     },
+     "Mùi": {
+      "coThu_Wikisource": "Sửu",
+      "toanTap_QNB": "Sửu",
+      "ncc": "Sửu",
+      "hocvienlyso_Chương8": "Sửu",
+      "iztro": "Sửu"
+     },
+     "Thân": {
+      "coThu_Wikisource": "Tuất",
+      "toanTap_QNB": "Tuất",
+      "ncc": "Tuất",
+      "hocvienlyso_Chương8": "Tuất",
+      "iztro": "Tuất"
+     },
+     "Dậu": {
+      "coThu_Wikisource": "Mùi",
+      "toanTap_QNB": "Mùi",
+      "ncc": "Mùi",
+      "hocvienlyso_Chương8": "Mùi",
+      "iztro": "Mùi"
+     },
+     "Tuất": {
+      "coThu_Wikisource": "Thìn",
+      "toanTap_QNB": "Thìn",
+      "ncc": "Thìn",
+      "hocvienlyso_Chương8": "Thìn",
+      "iztro": "Thìn"
+     },
+     "Hợi": {
+      "coThu_Wikisource": "Sửu",
+      "toanTap_QNB": "Sửu",
+      "ncc": "Sửu",
+      "hocvienlyso_Chương8": "Sửu",
+      "iztro": "Sửu"
+     }
+    },
+    "chieu": {
+     "nam": "thuận",
+     "nữ": "nghịch",
+     "nguon": "cổ thư Wikisource \"男俱顺数…女俱逆数\"; Toàn Tập §50 \"nam thì đi thuận nữ đi nghịch\"; ncc \"男順女逆不相同\"; Chương 8 \"Nam khởi lưu theo chiều thuận, Nữ khởi lưu theo chiều nghịch\""
+    },
+    "chuKy": {
+     "iztro": "12 năm (age = 12*j + i + 1)",
+     "coThu": "chỉ ghi \"mỗi năm một cung\" / \"一年一度逢\"; Chương 8 ghi đủ 12 chi năm vào 12 cung ⇒ chu kỳ 12 năm"
+    },
+    "dongHan_1_6_tuoi": {
+     "1": "Mệnh",
+     "2": "Tài Bạch",
+     "3": "Tật Ách",
+     "4": "Phu Thê",
+     "5": "Phúc Đức",
+     "6": "Quan Lộc",
+     "nguon": "Wikisource 安童限诀 / Toàn Tập §51 / iztro FunctionalAstrolabe.ts L113–116 (palaces [命宫,财帛,疾厄,夫妻,福德,官禄])"
+    },
+    "viDu_MinhTue_namMao": {
+     "nam Dần": {
+      "tuoiMụ_nămMão": 2,
+      "cung_theoQuyTacIztro": "Tỵ",
+      "MinhTue": "Tỵ",
+      "khop": true
+     },
+     "nam Hợi": {
+      "tuoiMụ_nămMão": 5,
+      "cung_theoQuyTacIztro": "Tỵ",
+      "MinhTue": "Tỵ",
+      "khop": true
+     },
+     "nữ Sửu": {
+      "tuoiMụ_nămMão": 3,
+      "cung_theoQuyTacIztro": "Tỵ",
+      "MinhTue": "Tỵ",
+      "khop": true
+     }
+    }
+   },
+   "nguon": [
+    {
+     "loai": "cổ thư",
+     "url": "https://zh.wikisource.org/wiki/紫微斗數全書/卷二",
+     "ten": "紫微斗數全書 卷二 — 安小限诀 / 安童限诀 (Wikisource, revid 1963110) (đoạn 1/2)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-2.wiki.txt",
+     "trich": "安小限诀 不论阴阳男俱顺数不论阴阳女俱逆数\n\n寅午戌人起辰宫，申子辰人自戌宫，巳酉丑人起未宫，亥卯未人起丑宫。 "
+    },
+    {
+     "loai": "cổ thư",
+     "url": "https://zh.wikisource.org/wiki/紫微斗數全書/卷二",
+     "ten": "紫微斗數全書 卷二 — 安小限诀 / 安童限诀 (Wikisource, revid 1963110) (đoạn 2/2)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-2.wiki.txt",
+     "trich": "安童限诀\n\n一命二财三疾厄，四妻五福六官禄，余年一派顺流行，十五命宫看端的。"
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html",
+     "ten": "Toàn Tập (bản dịch QNB) §50 Định Tiểu Hạn quyết, §51 Định Tiểu Nhi Đồng Hạn quyết (đoạn 1/2)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.txt",
+     "trich": "50. Định Tiểu Hạn quyết\n\nDần Ngọ Tuất nhân Thìn thượng khởi,\n\nThân Tý Thần nhân Tuất thượng thôi,\n\nHợi Mão Mùi nhân Sửu thượng thị,\n\nTị Dậu Sửu nhân Mùi thượng quy.\n\nLấy Địa Chi năm sinh làm chủ, giả như người sinh vào các năm Dần Ngọ Tuất thì đều tại cung Thìn mà khởi 1 tuổi, mỗi năm một cung, nam thì đi thuận nữ đi nghịch. Ngoài ra cứ phỏng theo đó."
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html",
+     "ten": "Toàn Tập (bản dịch QNB) §50 Định Tiểu Hạn quyết, §51 Định Tiểu Nhi Đồng Hạn quyết (đoạn 2/2)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.txt",
+     "trich": "51. Định Tiểu Nhi Đồng Hạn quyết\n\n(xác định hạn của trẻ con)\n\nNhất Mệnh nhị Tài tam Tật Ách,\n\nTứ tuế Phu Thê ngũ Phúc Đức,\n\nLục tuế Quan Lộc thuận lưu hành,\n\nThất Bát Cửu tuế vô gian cách.\n\nPhàm mệnh của trẻ con thì chẳng kể nam nữ, đều tại cung Mệnh là cung hạn 1 tuổi, tại cung Tài Bạch là cung hạn 2 tuổi, tại Tật Ách là cung hạn 3 tuổi, tại cung Phu Thê là cung hạn 4 tuổi, tại cung Phúc Đức là cung hạn 5 tuổi, ngoài ra cứ phỏng theo đó, mỗi cung theo các sao cát hung mà đoán, xem Lưu Niên Thái Tuế có cát hung thần sát cùng đoán."
+    },
+    {
+     "loai": "trang web",
+     "url": "https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm",
+     "ten": "ncc.com.tw — 紫微教學「安星訣」: 起小限訣",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/ncc.com.tw/gv-15-an-tinh-quyet.txt",
+     "trich": "小限一年一度逢, 男順女逆不相同, 寅午戍人辰上起, 申子辰人自戍宮, 巳酉丑人未宮始, 亥卯未人起丑宮."
+    },
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/chuong-8-luu-nien-tieu-han.html",
+     "ten": "hocvienlyso.org — Chương 8: Lưu Niên Tiểu Hạn (Dương Lương, 2022-08-19; dẫn huyenhocvadoisong.com) (đoạn 1/3)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-8-luu-nien-tieu-han.txt",
+     "trich": "Muốn tính lưu niên tiểu hạn, trước hết phải khởi lưu niên, tùy theo nam nữ và năm sinh.\n\n– Nam khởi lưu theo chiều thuận.\n\n– Nữ khởi lưu theo chiều nghịch.\n\nCoi bảng dưới đây:",
+     "ghiChu": "Bảng chữ; 2 ảnh minh hoạ trong bài đã chết (cdn.shortpixel.ai)."
+    },
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/chuong-8-luu-nien-tieu-han.html",
+     "ten": "hocvienlyso.org — Chương 8: Lưu Niên Tiểu Hạn (Dương Lương, 2022-08-19; dẫn huyenhocvadoisong.com) (đoạn 2/3)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-8-luu-nien-tieu-han.txt",
+     "trich": "[TABLE]\n\n| Năm sinh | Cung khởi lưu niên | Năm sinh | Cung khởi lưu niên |\n\n| Dân, Ngọ, Tuất | Thìn | Tỵ, Dậu, Sửu | Mùi |\n\n| Thân, Tý, Thìn | Tuất | Hợi, Mão, Mùi | Sửu |\n\n[/TABLE]",
+     "ghiChu": "Bảng chữ; 2 ảnh minh hoạ trong bài đã chết (cdn.shortpixel.ai)."
+    },
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/chuong-8-luu-nien-tieu-han.html",
+     "ten": "hocvienlyso.org — Chương 8: Lưu Niên Tiểu Hạn (Dương Lương, 2022-08-19; dẫn huyenhocvadoisong.com) (đoạn 3/3)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-8-luu-nien-tieu-han.txt",
+     "trich": "Thí dụ: Con trai sinh năm Tý, vậy phải khởi Tý từ cung Tuất, ghi chữ Tý bên cung Tuất, rồi theo chiều thuận, ghi chữ Sửu bên cung Hợi, chữ Dần bên cung Tý, đoạn lần lượt ghi vào bên những cung liên tiếp thứ tự 12 Chi.",
+     "ghiChu": "Bảng chữ; 2 ảnh minh hoạ trong bài đã chết (cdn.shortpixel.ai)."
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/kinh-nghiem-luan-doan-tieu-han.html",
+     "ten": "Minh Tuệ — Kinh nghiệm luận đoán tiểu hạn (2017-11-15): ví dụ tiểu hạn năm Mão + Lưu Thiên Mã",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/kinh-nghiem-luan-doan-tieu-han.txt",
+     "trich": "Thực tế, ví dụ chẳng hạn như năm nay là năm Ất Mão , Lưu Thiên Mã ở cung Tỵ gây ảnh hưởng thay đổi cho rất nhiều tuổi, như tuổi Dần, Hợi (Nam), Sửu (Nữ) v.v… là những tuổi Tiểu Hạn năm Mão ở cung Tỵ, đó là chưa kể đến nhiều tuổi khác cũng gặp Lưu Thiên Mã chiếu. Nếu Tiểu hạn ở cung Hợi, Dậu, Sửu, Thân. Nhưng trên thực tế chắc chắn là ta không thể thấy các tuổi đó đều gặp sự thay đổi, ngay cả các tuổi Tiểu Hạn đi đến cung Tỵ. Đặt vấn đề như thế không có nghĩa là tôi phủ nhận ý nghĩa nguyên thủy của sao Thiên Mã, cố định cũng như lưu niên, nhưng tôi muốn nói rằng, ý nghĩa đó luôn luôn bị biến đổi dưới nhiều hình thức hoặc có trạng thái khiến cho ta nhầm lẫn, mặc dầu sau khi sự việc xảy ra ta vẫn thấy ý nghĩa của sao Thiên Mã phần nào.",
+     "ghiChu": "Bài về LUẬN ĐOẠN tiểu hạn; chỉ dùng làm ví dụ kiểm tra quy tắc an."
+    },
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/ghi-chu-ve-phep-dinh-tieu-han-trong-tu-vi-dau-so.html",
+     "ten": "hocvienlyso.org — Ghi chú về phép định Tiểu hạn (Vương Đình Chi/Trung Châu; dẫn phongthuythuatso.vn): ví dụ hạn 1–4 tuổi",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/ghi-chu-ve-phep-dinh-tieu-han-trong-tu-vi-dau-so.txt",
+     "trich": "– Một tuổi chưa vào hạn cung Dậu trong tinh bàn, lưu Niên Nhâm Tuất Vũ khúc hóa Kị ở tiểu hạn một tuổi (tức cung mệnh của thiên bàn), cho nên luận đoán là đường hô hấp có khối u.\n\n– Hạn 2 tuổi của bé gái ở cung Tài bạch tại cung Ất Tị, là năm Quý Hợi, gặp Kình Đà của lưu Niên của tam phương hội chiếu tiểu hạn tại cung Ất Tị, trong cung Tị lại có Tham lang hóa thành sao Kị, còn hội hợp với tạp diệu Thiên hình ở Sửu, Kiếp sát, Đại hao, chủ về mắc bệnh có tính chất hao tổn. Trong thực tế, năm đó bé gái tiếp nhận xạ trị, thể chất đương nhiên bị hao tổn.\n\n– Hạn 3 tuổi ở cung Tai ách tại Thìn",
+     "ghiChu": "Phái Trung Châu không dùng tiểu hạn; ví dụ chỉ kiểm tra đồng hạn 1–3 tuổi (Mệnh, Tài, Tật)."
+    }
+   ],
+   "lechVoiIztro": "Cung khởi theo chi năm: Wikisource 12/12, Toàn Tập 12/12, ncc 12/12, Chương 8 12/12 — trùng khớp hoàn toàn (4 nhóm × 3 chi). Chiều nam thuận/nữ nghịch: khớp ở cả 4 nguồn. Tuổi mụ 1 tại cung khởi: cổ thư/Toàn Tập nói rõ (\"khởi 1 tuổi\"). Chu kỳ 12 năm: chỉ Chương 8 mô tả tường minh (12 chi năm → 12 cung). Ví dụ Minh Tuệ (năm Mão): nam Dần (2 tuổi), nam Hợi (5 tuổi), nữ Sửu (3 tuổi) đều ở Tỵ — quy tắc iztro cho Tỵ ở cả 3 trường hợp (3/3). Đồng hạn 1–6 tuổi (Mệnh, Tài, Tật, Thê, Phúc, Quan) khớp iztro 6/6.",
+   "ghiChu": "Các nguồn cổ thư không mô tả tuổi mụ hay tuổi tuế; Chương 8 và ví dụ Minh Tuệ dùng tuổi mụ (năm sinh tính 1 tuổi)."
+  },
+  "Lưu diệu của năm (流祿/流羊/流陀/流馬/流鸞/流喜/流昌/流曲…)": {
+   "trangThai": "có một phần",
+   "iztro": {
+    "moTa": "src/star/horoscopeStar.ts (getHoroscopeStar) · src/star/location.ts (getKuiYueIndex, getChangQuIndexByHeavenlyStem, getLuYangTuoMaIndex, getLuanXiIndex, getNianjieIndex) — getHoroscopeStar(stem, branch, scope): dùng ĐÚNG các hàm an bản mệnh với can/chi của kỳ (yearly = can chi năm lưu niên): Khôi-Việt theo can, Xương-Khúc theo can (getChangQuIndexByHeavenlyStem), Lộc-Dương-Đà-Mã theo can+chi, Loan-Hỷ theo chi; riêng scope yearly thêm Niên Giải theo chi. Tên vi-VN: Lưu Khôi, Lưu Việt, Lưu Xương, Lưu Khúc, Lưu Lộc, Lưu Dương (Kình), Lưu Đà, Lưu Mã, Lưu Loan, Lưu Hỷ, Niên Giải.",
+    "trichCode": "/**\n * 获取流耀\n *\n * 魁钺昌曲禄羊陀马鸾喜\n *\n * @param heavenlyStem 天干\n * @param earthlyBranch 地支\n */",
+    "bang": {
+     "Lưu Lộc": {
+      "Giáp": "Dần",
+      "Ất": "Mão",
+      "Bính": "Tỵ",
+      "Mậu": "Tỵ",
+      "Đinh": "Ngọ",
+      "Kỷ": "Ngọ",
+      "Canh": "Thân",
+      "Tân": "Dậu",
+      "Nhâm": "Hợi",
+      "Quý": "Tý"
+     },
+     "Lưu Kình": {
+      "Giáp": "Mão",
+      "Ất": "Thìn",
+      "Bính": "Ngọ",
+      "Mậu": "Ngọ",
+      "Đinh": "Mùi",
+      "Kỷ": "Mùi",
+      "Canh": "Dậu",
+      "Tân": "Tuất",
+      "Nhâm": "Tý",
+      "Quý": "Sửu"
+     },
+     "Lưu Đà": {
+      "Giáp": "Sửu",
+      "Ất": "Dần",
+      "Bính": "Thìn",
+      "Mậu": "Thìn",
+      "Đinh": "Tỵ",
+      "Kỷ": "Tỵ",
+      "Canh": "Mùi",
+      "Tân": "Thân",
+      "Nhâm": "Tuất",
+      "Quý": "Hợi"
+     },
+     "Lưu Khôi": {
+      "Giáp": "Sửu",
+      "Mậu": "Sửu",
+      "Canh": "Sửu",
+      "Ất": "Tý",
+      "Kỷ": "Tý",
+      "Tân": "Ngọ",
+      "Bính": "Hợi",
+      "Đinh": "Hợi",
+      "Nhâm": "Mão",
+      "Quý": "Mão"
+     },
+     "Lưu Việt": {
+      "Giáp": "Mùi",
+      "Mậu": "Mùi",
+      "Canh": "Mùi",
+      "Ất": "Thân",
+      "Kỷ": "Thân",
+      "Tân": "Dần",
+      "Bính": "Dậu",
+      "Đinh": "Dậu",
+      "Nhâm": "Tỵ",
+      "Quý": "Tỵ"
+     },
+     "Lưu Xương": {
+      "Giáp": "Tỵ",
+      "Ất": "Ngọ",
+      "Bính": "Thân",
+      "Mậu": "Thân",
+      "Đinh": "Dậu",
+      "Kỷ": "Dậu",
+      "Canh": "Hợi",
+      "Tân": "Tý",
+      "Nhâm": "Dần",
+      "Quý": "Mão"
+     },
+     "Lưu Khúc": {
+      "Giáp": "Dậu",
+      "Ất": "Thân",
+      "Bính": "Ngọ",
+      "Mậu": "Ngọ",
+      "Đinh": "Tỵ",
+      "Kỷ": "Tỵ",
+      "Canh": "Mão",
+      "Tân": "Dần",
+      "Nhâm": "Tý",
+      "Quý": "Hợi"
+     },
+     "Lưu Mã": {
+      "Dần": "Thân",
+      "Ngọ": "Thân",
+      "Tuất": "Thân",
+      "Thân": "Dần",
+      "Tý": "Dần",
+      "Thìn": "Dần",
+      "Tỵ": "Hợi",
+      "Dậu": "Hợi",
+      "Sửu": "Hợi",
+      "Hợi": "Tỵ",
+      "Mão": "Tỵ",
+      "Mùi": "Tỵ"
+     },
+     "Lưu Loan": {
+      "Tý": "Mão",
+      "Sửu": "Dần",
+      "Dần": "Sửu",
+      "Mão": "Tý",
+      "Thìn": "Hợi",
+      "Tỵ": "Tuất",
+      "Ngọ": "Dậu",
+      "Mùi": "Thân",
+      "Thân": "Mùi",
+      "Dậu": "Ngọ",
+      "Tuất": "Tỵ",
+      "Hợi": "Thìn"
+     },
+     "Lưu Hỷ": {
+      "Tý": "Dậu",
+      "Sửu": "Thân",
+      "Dần": "Mùi",
+      "Mão": "Ngọ",
+      "Thìn": "Tỵ",
+      "Tỵ": "Thìn",
+      "Ngọ": "Mão",
+      "Mùi": "Dần",
+      "Thân": "Sửu",
+      "Dậu": "Tý",
+      "Tuất": "Hợi",
+      "Hợi": "Tuất"
+     },
+     "Niên Giải (chỉ scope yearly)": {
+      "Tý": "Tuất",
+      "Sửu": "Dậu",
+      "Dần": "Thân",
+      "Mão": "Mùi",
+      "Thìn": "Ngọ",
+      "Tỵ": "Tỵ",
+      "Ngọ": "Thìn",
+      "Mùi": "Mão",
+      "Thân": "Dần",
+      "Dậu": "Sửu",
+      "Tuất": "Tý",
+      "Hợi": "Hợi"
+     }
+    }
+   },
+   "ma": {
+    "LưuLộc_Kình_Đà_theoCanNăm": {
+     "Giáp": {
+      "Lưu Lộc": {
+       "hocvienlyso_Chương39": "Dần",
+       "iztro": "Dần"
+      },
+      "Lưu Kình (Lộc+1)": {
+       "iztro": "Mão"
+      },
+      "Lưu Đà (Lộc−1)": {
+       "iztro": "Sửu"
+      }
+     },
+     "Ất": {
+      "Lưu Lộc": {
+       "hocvienlyso_Chương39": "Mão",
+       "iztro": "Mão"
+      },
+      "Lưu Kình (Lộc+1)": {
+       "iztro": "Thìn"
+      },
+      "Lưu Đà (Lộc−1)": {
+       "iztro": "Dần"
+      }
+     },
+     "Bính": {
+      "Lưu Lộc": {
+       "hocvienlyso_Chương39": "Tỵ",
+       "iztro": "Tỵ"
+      },
+      "Lưu Kình (Lộc+1)": {
+       "iztro": "Ngọ"
+      },
+      "Lưu Đà (Lộc−1)": {
+       "iztro": "Thìn"
+      }
+     },
+     "Đinh": {
+      "Lưu Lộc": {
+       "hocvienlyso_Chương39": "Ngọ",
+       "iztro": "Ngọ"
+      },
+      "Lưu Kình (Lộc+1)": {
+       "iztro": "Mùi"
+      },
+      "Lưu Đà (Lộc−1)": {
+       "iztro": "Tỵ"
+      }
+     },
+     "Mậu": {
+      "Lưu Lộc": {
+       "hocvienlyso_Chương39": "Tỵ",
+       "iztro": "Tỵ"
+      },
+      "Lưu Kình (Lộc+1)": {
+       "iztro": "Ngọ"
+      },
+      "Lưu Đà (Lộc−1)": {
+       "iztro": "Thìn"
+      }
+     },
+     "Kỷ": {
+      "Lưu Lộc": {
+       "hocvienlyso_Chương39": "Ngọ",
+       "iztro": "Ngọ"
+      },
+      "Lưu Kình (Lộc+1)": {
+       "iztro": "Mùi"
+      },
+      "Lưu Đà (Lộc−1)": {
+       "iztro": "Tỵ"
+      }
+     },
+     "Canh": {
+      "Lưu Lộc": {
+       "hocvienlyso_Chương39": "Thân",
+       "iztro": "Thân"
+      },
+      "Lưu Kình (Lộc+1)": {
+       "iztro": "Dậu"
+      },
+      "Lưu Đà (Lộc−1)": {
+       "iztro": "Mùi"
+      }
+     },
+     "Tân": {
+      "Lưu Lộc": {
+       "hocvienlyso_Chương39": "Dậu",
+       "iztro": "Dậu"
+      },
+      "Lưu Kình (Lộc+1)": {
+       "iztro": "Tuất"
+      },
+      "Lưu Đà (Lộc−1)": {
+       "iztro": "Thân"
+      }
+     },
+     "Nhâm": {
+      "Lưu Lộc": {
+       "hocvienlyso_Chương39": "Hợi",
+       "iztro": "Hợi"
+      },
+      "Lưu Kình (Lộc+1)": {
+       "iztro": "Tý"
+      },
+      "Lưu Đà (Lộc−1)": {
+       "iztro": "Tuất"
+      }
+     },
+     "Quý": {
+      "Lưu Lộc": {
+       "hocvienlyso_Chương39": "Tý",
+       "iztro": "Tý"
+      },
+      "Lưu Kình (Lộc+1)": {
+       "iztro": "Sửu"
+      },
+      "Lưu Đà (Lộc−1)": {
+       "iztro": "Hợi"
+      }
+     }
+    },
+    "LưuMã_theoChiNăm": {
+     "Tý": {
+      "hocvienlyso_Chương39": "Dần",
+      "toanTap_QNB_§57_DịchMã": "Dần",
+      "iztro": "Dần"
+     },
+     "Sửu": {
+      "hocvienlyso_Chương39": "Hợi",
+      "toanTap_QNB_§57_DịchMã": "Hợi",
+      "iztro": "Hợi"
+     },
+     "Dần": {
+      "hocvienlyso_Chương39": "Thân",
+      "toanTap_QNB_§57_DịchMã": "Thân",
+      "iztro": "Thân"
+     },
+     "Mão": {
+      "hocvienlyso_Chương39": "Tỵ",
+      "toanTap_QNB_§57_DịchMã": "Tỵ",
+      "iztro": "Tỵ"
+     },
+     "Thìn": {
+      "hocvienlyso_Chương39": "Dần",
+      "toanTap_QNB_§57_DịchMã": "Dần",
+      "iztro": "Dần"
+     },
+     "Tỵ": {
+      "hocvienlyso_Chương39": "Hợi",
+      "toanTap_QNB_§57_DịchMã": "Hợi",
+      "iztro": "Hợi"
+     },
+     "Ngọ": {
+      "hocvienlyso_Chương39": "Thân",
+      "toanTap_QNB_§57_DịchMã": "Thân",
+      "iztro": "Thân"
+     },
+     "Mùi": {
+      "hocvienlyso_Chương39": "Tỵ",
+      "toanTap_QNB_§57_DịchMã": "Tỵ",
+      "iztro": "Tỵ"
+     },
+     "Thân": {
+      "hocvienlyso_Chương39": "Dần",
+      "toanTap_QNB_§57_DịchMã": "Dần",
+      "iztro": "Dần"
+     },
+     "Dậu": {
+      "hocvienlyso_Chương39": "Hợi",
+      "toanTap_QNB_§57_DịchMã": "Hợi",
+      "iztro": "Hợi"
+     },
+     "Tuất": {
+      "hocvienlyso_Chương39": "Thân",
+      "toanTap_QNB_§57_DịchMã": "Thân",
+      "iztro": "Thân"
+     },
+     "Hợi": {
+      "hocvienlyso_Chương39": "Tỵ",
+      "toanTap_QNB_§57_DịchMã": "Tỵ",
+      "iztro": "Tỵ"
+     }
+    },
+    "LưuXương_LưuKhúc_theoCanNăm": {
+     "Giáp": {
+      "hocvienlyso_Chương4_bảng": {
+       "Lưu Xương": "Tỵ",
+       "Lưu Khúc": "Dậu"
+      },
+      "iztro": {
+       "Lưu Xương": "Tỵ",
+       "Lưu Khúc": "Dậu"
+      }
+     },
+     "Ất": {
+      "hocvienlyso_Chương4_bảng": {
+       "Lưu Xương": "Ngọ",
+       "Lưu Khúc": "Thân"
+      },
+      "iztro": {
+       "Lưu Xương": "Ngọ",
+       "Lưu Khúc": "Thân"
+      }
+     },
+     "Bính": {
+      "hocvienlyso_Chương4_bảng": {
+       "Lưu Xương": "Thân",
+       "Lưu Khúc": "Ngọ"
+      },
+      "iztro": {
+       "Lưu Xương": "Thân",
+       "Lưu Khúc": "Ngọ"
+      }
+     },
+     "Đinh": {
+      "hocvienlyso_Chương4_bảng": {
+       "Lưu Xương": "Dậu",
+       "Lưu Khúc": "Tỵ"
+      },
+      "iztro": {
+       "Lưu Xương": "Dậu",
+       "Lưu Khúc": "Tỵ"
+      }
+     },
+     "Mậu": {
+      "hocvienlyso_Chương4_bảng": {
+       "Lưu Xương": "Thân",
+       "Lưu Khúc": "Ngọ"
+      },
+      "iztro": {
+       "Lưu Xương": "Thân",
+       "Lưu Khúc": "Ngọ"
+      }
+     },
+     "Kỷ": {
+      "hocvienlyso_Chương4_bảng": {
+       "Lưu Xương": "Dậu",
+       "Lưu Khúc": "Tỵ"
+      },
+      "iztro": {
+       "Lưu Xương": "Dậu",
+       "Lưu Khúc": "Tỵ"
+      }
+     },
+     "Canh": {
+      "hocvienlyso_Chương4_bảng": {
+       "Lưu Xương": "Hợi",
+       "Lưu Khúc": "Mão"
+      },
+      "iztro": {
+       "Lưu Xương": "Hợi",
+       "Lưu Khúc": "Mão"
+      }
+     },
+     "Tân": {
+      "hocvienlyso_Chương4_bảng": {
+       "Lưu Xương": "Tý",
+       "Lưu Khúc": "Dần"
+      },
+      "iztro": {
+       "Lưu Xương": "Tý",
+       "Lưu Khúc": "Dần"
+      }
+     },
+     "Nhâm": {
+      "hocvienlyso_Chương4_bảng": {
+       "Lưu Xương": "Dần",
+       "Lưu Khúc": "Tý"
+      },
+      "iztro": {
+       "Lưu Xương": "Dần",
+       "Lưu Khúc": "Tý"
+      }
+     },
+     "Quý": {
+      "hocvienlyso_Chương4_bảng": {
+       "Lưu Xương": "Mão",
+       "Lưu Khúc": "Hợi"
+      },
+      "iztro": {
+       "Lưu Xương": "Mão",
+       "Lưu Khúc": "Hợi"
+      }
+     }
+    },
+    "LưuLoan_LưuHỷ_theoChiNăm": {
+     "Tý": {
+      "toanTap_QNB_§56": {
+       "Hồng Loan": "Mão",
+       "Thiên Hỉ": "Dậu"
+      },
+      "iztro": {
+       "Lưu Loan": "Mão",
+       "Lưu Hỷ": "Dậu"
+      }
+     },
+     "Sửu": {
+      "toanTap_QNB_§56": {
+       "Hồng Loan": "Dần",
+       "Thiên Hỉ": "Thân"
+      },
+      "iztro": {
+       "Lưu Loan": "Dần",
+       "Lưu Hỷ": "Thân"
+      }
+     },
+     "Dần": {
+      "toanTap_QNB_§56": {
+       "Hồng Loan": "Sửu",
+       "Thiên Hỉ": "Mùi"
+      },
+      "iztro": {
+       "Lưu Loan": "Sửu",
+       "Lưu Hỷ": "Mùi"
+      }
+     },
+     "Mão": {
+      "toanTap_QNB_§56": {
+       "Hồng Loan": "Tý",
+       "Thiên Hỉ": "Ngọ"
+      },
+      "iztro": {
+       "Lưu Loan": "Tý",
+       "Lưu Hỷ": "Ngọ"
+      }
+     },
+     "Thìn": {
+      "toanTap_QNB_§56": {
+       "Hồng Loan": "Hợi",
+       "Thiên Hỉ": "Tỵ"
+      },
+      "iztro": {
+       "Lưu Loan": "Hợi",
+       "Lưu Hỷ": "Tỵ"
+      }
+     },
+     "Tỵ": {
+      "toanTap_QNB_§56": {
+       "Hồng Loan": "Tuất",
+       "Thiên Hỉ": "Thìn"
+      },
+      "iztro": {
+       "Lưu Loan": "Tuất",
+       "Lưu Hỷ": "Thìn"
+      }
+     },
+     "Ngọ": {
+      "toanTap_QNB_§56": {
+       "Hồng Loan": "Dậu",
+       "Thiên Hỉ": "Mão"
+      },
+      "iztro": {
+       "Lưu Loan": "Dậu",
+       "Lưu Hỷ": "Mão"
+      }
+     },
+     "Mùi": {
+      "toanTap_QNB_§56": {
+       "Hồng Loan": "Thân",
+       "Thiên Hỉ": "Dần"
+      },
+      "iztro": {
+       "Lưu Loan": "Thân",
+       "Lưu Hỷ": "Dần"
+      }
+     },
+     "Thân": {
+      "toanTap_QNB_§56": {
+       "Hồng Loan": "Mùi",
+       "Thiên Hỉ": "Sửu"
+      },
+      "iztro": {
+       "Lưu Loan": "Mùi",
+       "Lưu Hỷ": "Sửu"
+      }
+     },
+     "Dậu": {
+      "toanTap_QNB_§56": {
+       "Hồng Loan": "Ngọ",
+       "Thiên Hỉ": "Tý"
+      },
+      "iztro": {
+       "Lưu Loan": "Ngọ",
+       "Lưu Hỷ": "Tý"
+      }
+     },
+     "Tuất": {
+      "toanTap_QNB_§56": {
+       "Hồng Loan": "Tỵ",
+       "Thiên Hỉ": "Hợi"
+      },
+      "iztro": {
+       "Lưu Loan": "Tỵ",
+       "Lưu Hỷ": "Hợi"
+      }
+     },
+     "Hợi": {
+      "toanTap_QNB_§56": {
+       "Hồng Loan": "Thìn",
+       "Thiên Hỉ": "Tuất"
+      },
+      "iztro": {
+       "Lưu Loan": "Thìn",
+       "Lưu Hỷ": "Tuất"
+      }
+     }
+    },
+    "NiênGiải_theoChiNăm": {
+     "Tý": {
+      "toanTap_QNB_§56_GiảiThần": "Tuất",
+      "iztro": "Tuất"
+     },
+     "Sửu": {
+      "toanTap_QNB_§56_GiảiThần": "Dậu",
+      "iztro": "Dậu"
+     },
+     "Dần": {
+      "toanTap_QNB_§56_GiảiThần": "Thân",
+      "iztro": "Thân"
+     },
+     "Mão": {
+      "toanTap_QNB_§56_GiảiThần": "Mùi",
+      "iztro": "Mùi"
+     },
+     "Thìn": {
+      "toanTap_QNB_§56_GiảiThần": "Ngọ",
+      "iztro": "Ngọ"
+     },
+     "Tỵ": {
+      "toanTap_QNB_§56_GiảiThần": "Tỵ",
+      "iztro": "Tỵ"
+     },
+     "Ngọ": {
+      "toanTap_QNB_§56_GiảiThần": "Thìn",
+      "iztro": "Thìn"
+     },
+     "Mùi": {
+      "toanTap_QNB_§56_GiảiThần": "Mão",
+      "iztro": "Mão"
+     },
+     "Thân": {
+      "toanTap_QNB_§56_GiảiThần": "Dần",
+      "iztro": "Dần"
+     },
+     "Dậu": {
+      "toanTap_QNB_§56_GiảiThần": "Sửu",
+      "iztro": "Sửu"
+     },
+     "Tuất": {
+      "toanTap_QNB_§56_GiảiThần": "Tý",
+      "iztro": "Tý"
+     },
+     "Hợi": {
+      "toanTap_QNB_§56_GiảiThần": "Hợi",
+      "iztro": "Hợi"
+     }
+    },
+    "viDu_Wikisource_KỷSửu": {
+     "can": "Kỷ",
+     "Lưu Lộc": "Ngọ",
+     "Lưu Kình": "Mùi",
+     "Lưu Đà": "Tỵ",
+     "iztro": {
+      "Lưu Lộc": "Ngọ",
+      "Lưu Kình": "Mùi",
+      "Lưu Đà": "Tỵ"
+     }
+    },
+    "LưuPhiLiêm_§57 (tham khảo)": {
+     "Tý": {
+      "toanTap_QNB_§57_PhiLiêm": "Dần"
+     },
+     "Sửu": {
+      "toanTap_QNB_§57_PhiLiêm": "Mão"
+     },
+     "Dần": {
+      "toanTap_QNB_§57_PhiLiêm": "Thìn"
+     },
+     "Mão": {
+      "toanTap_QNB_§57_PhiLiêm": "Tỵ"
+     },
+     "Thìn": {
+      "toanTap_QNB_§57_PhiLiêm": "Ngọ"
+     },
+     "Tỵ": {
+      "toanTap_QNB_§57_PhiLiêm": "Mùi"
+     },
+     "Ngọ": {
+      "toanTap_QNB_§57_PhiLiêm": "Thân"
+     },
+     "Mùi": {
+      "toanTap_QNB_§57_PhiLiêm": "Dậu"
+     },
+     "Thân": {
+      "toanTap_QNB_§57_PhiLiêm": "Tuất"
+     },
+     "Dậu": {
+      "toanTap_QNB_§57_PhiLiêm": "Hợi"
+     },
+     "Tuất": {
+      "toanTap_QNB_§57_PhiLiêm": "Tý"
+     },
+     "Hợi": {
+      "toanTap_QNB_§57_PhiLiêm": "Sửu"
+     }
+    }
+   },
+   "nguon": [
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.html",
+     "ten": "hocvienlyso.org — Chương 39: Nhận Định Ảnh Hưởng Của Những Sao Lưu Động (dẫn huyenhocvadoisong.com): 2 BẢNG Lưu Lộc Tồn / Lưu Thiên Mã (đoạn 1/6)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.txt",
+     "trich": "Khi luận đoán vận hạn không những phải xem gốc đại hạn mười năm, lưu đại hạn một năm và lưu niên tiểu hạn, mà lại còn phải chú ý đến ảnh hưởng của nhưng sao lưu động vận trên các cung số tùy theo từng năm xem Hạn. Những sao đó là: Thái Tuế, Tang Môn, Bạch Hổ, Thiên Khốc, Thiên Hư, Lộc Tồn, Kình Dương, Đà La và Thiên Mã.\n\nTại các cung số cũng đã có sẵn những sao như trên, nhưng là sao tĩnh hay sao cố định. Để khỏi nhầm lẫn với sao cố định, mỗi sao lưu động được đặt thêm một chữ “Lưu” ở đầu. Khi xem hạn một năm phải áp dụng những phương pháp đặc biệt để tìm ra sao lưu động. Mỗi sao lưu động cũng có tính chất như mỗi sao cố định."
+    },
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.html",
+     "ten": "hocvienlyso.org — Chương 39: Nhận Định Ảnh Hưởng Của Những Sao Lưu Động (dẫn huyenhocvadoisong.com): 2 BẢNG Lưu Lộc Tồn / Lưu Thiên Mã (đoạn 2/6)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.txt",
+     "trich": "(3) Lưu Lộc Tồn, Lưu Kình Dương, Lưu Đà La\n\nĐể tìm Lưu Lộc Tồn, phải biết rõ tên của năm xem Hạn (theo thứ tự 10 Can). Nếu Lưu Lộc Tồn gặp nhiều sao sáng sủa tốt đẹp hội hợp, nhất là Lộc Tồn và Thiên Mã cố định, tất mọi sự hành thông, danh tài hưng vượng. Trái lại, gặp nhiều Sát tinh hay Bại tinh như Không, Kiếp, Song Hao, tất bị hao tán tiền bạc, và gặp nhiều sự phiền lòng. Coi bảng dưới đây:\n\n[TABLE]\n\n| Năm Xem Hạn | Lưu Lộc Tồn |\n\n| Giáp | Dần |\n\n| Ất | Mão |\n\n| Bính, Mậu | Tỵ |\n\n| Đinh, Kỷ | Ngọ |\n\n| Canh | Thân |\n\n| Tân | Dậu |\n\n| Nhâm | Hợi |\n\n| Quý | Tý |\n\n[/TABLE]\n\nLưu Kình Dường tại cung đằng trước cung có Lưu Lộc Tồn. Lưu Đà La tại cung đằng sau cung có Lưu Lộc Tồn. Lưu Kình Dương, Lưu Đà La gặp nhiều Sát tinh hay Bại tinh, thường gây nên tai ương họa hại. Lưu Kình Dương gặp Kình Dương cố định đồng cung, hay Lưu Đà La gặp Đà La cố định đồng cung, thật là khó tránh được những tai họa khủng khiếp. Đáng lo ngại nhất là Lưu Kình Dương hay Lưu Đà La gặp Thất Sát đồng cung.\n\nThí dụ: Tiểu hạn năm Ất Mùi, Lưu Lộc Tồn tại cung Mão, Lưu Kình Dương tại cung Thìn, Lưu Đà La tại cung Dần."
+    },
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.html",
+     "ten": "hocvienlyso.org — Chương 39: Nhận Định Ảnh Hưởng Của Những Sao Lưu Động (dẫn huyenhocvadoisong.com): 2 BẢNG Lưu Lộc Tồn / Lưu Thiên Mã (đoạn 3/6)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.txt",
+     "trich": "[TABLE]\n\n| Năm Xem Hạn | Lưu Lộc Tồn |\n\n| Giáp | Dần |\n\n| Ất | Mão |\n\n| Bính, Mậu | Tỵ |\n\n| Đinh, Kỷ | Ngọ |\n\n| Canh | Thân |\n\n| Tân | Dậu |\n\n| Nhâm | Hợi |\n\n| Quý | Tý |\n\n[/TABLE]"
+    },
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.html",
+     "ten": "hocvienlyso.org — Chương 39: Nhận Định Ảnh Hưởng Của Những Sao Lưu Động (dẫn huyenhocvadoisong.com): 2 BẢNG Lưu Lộc Tồn / Lưu Thiên Mã (đoạn 4/6)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.txt",
+     "trich": "(4) Lưu Thiên Mã\n\nĐể tìm Lưu Thiên Mã, phải biết rõ tên của năm xem Hạn (theo thứ tự 12 Chi). Coi bảng dưới đây:\n\n[TABLE]\n\n| Năm Xem Hạn | Lưu Thiên Mã |\n\n| Dần – Ngọ – Tuất | Thân |\n\n| Thân – Tý – Thìn | Dần |\n\n| Tỵ – Dậu – Sửu | Hợi |\n\n| Hợi – Mão – Mùi | Tỵ |\n\n[/TABLE]\n\nLưu Thiên Mã cũng như Thiên Mã cố định, rất cần gặp Lộc và rất kỵ gặp Tuần, Triệt án ngữ, Lưu Thiên Mã gặp Thiên Mã cố định đồng cung, hay gặp Lộc Tồn cố định đồng cung, hay Lưu Lộc Tồn đồng cung, tất danh tài hưng vượng. Lưu Thiên Mã tại cung nào, tất trong tiểu hạn có sự di chuyển hay thay đổi có liên quan đến cung đó.\n\nThí dụ: Tiểu hạn năm Tý, Lưu Thiên Mã tại cung Dần là cung Phụ Mẫu. Vậy trong năm Tý thường có sự di chuyển hay thay đổi có liên quan đến cha mẹ, như đổi chỗ ở, đổi nghề nghiệp hay đi xa."
+    },
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.html",
+     "ten": "hocvienlyso.org — Chương 39: Nhận Định Ảnh Hưởng Của Những Sao Lưu Động (dẫn huyenhocvadoisong.com): 2 BẢNG Lưu Lộc Tồn / Lưu Thiên Mã (đoạn 5/6)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.txt",
+     "trich": "[TABLE]\n\n| Năm Xem Hạn | Lưu Thiên Mã |\n\n| Dần – Ngọ – Tuất | Thân |\n\n| Thân – Tý – Thìn | Dần |\n\n| Tỵ – Dậu – Sửu | Hợi |\n\n| Hợi – Mão – Mùi | Tỵ |\n\n[/TABLE]"
+    },
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.html",
+     "ten": "hocvienlyso.org — Chương 39: Nhận Định Ảnh Hưởng Của Những Sao Lưu Động (dẫn huyenhocvadoisong.com): 2 BẢNG Lưu Lộc Tồn / Lưu Thiên Mã (đoạn 6/6)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.txt",
+     "trich": "(1) Lưu Thái Tuế, Lưu Tang Môn, Lưu Bạch Hổ\n\nTiểu hạn năm nào, tất có Lưu Thái Tuế tại cung có tên của năm đó, theo thứ tự 12 địa chi. Lưu Thái Tuế tại cung nào, phải đặc biệt chú ý đến cung đó. Mọi sự hay dở của năm xem Hạn đều có liên quan mật thiết đến cung có Lưu Thái Tuế. Lưu Thái Tuế gặp nhiều sao sáng sủa tốt đẹp lại càng rực rỡ. Trái lại mờ ám nếu gặp nhiều sao xấu xa.\n\nLưu Thái Tuế tại cung nào, Lưu Tang Môn sau đó hai cung theo chiều thuận, Lưu Bạch Hổ\n\ntại cung xung chiếu cung có Lưu Tang Môn. Nếu Lưu Tang Môn, Lưu Bạch Hổ gặp nhiều Sát tinh\n\nhay Bại tinh, tất trong Hạn phải gặp nhiều sự chẳng lành như ốm đau, tang tóc. Nguy hại nhất là\n\nLuu Tang Môn gặp Tang Môn cố định đồng cung, hay Lưu Bạch Hổ gặp Bạch Hổ cố định đồng\n\ncung. Trong trường hợp này, nếu gốc đại hạn xấu xa mờ ám, tiểu hạn cũng đen tối tất phải mạng\n\nvong, không thể cứu giải được.\n\nThí dụ: Tiểu hạn năm Mùi, Lưu Thái Tuế tại cung Mùi, Lưu Tang Môn tại cung Dậu, Lưu Bạch Hổ tại cung Mão. Lưu Thái Tuế tại cung Mùi là cung Tài Bạch, vậy trong năm Mùi những sự hay dở xảy ra đều có liên quan đến tiền bạc, của cải.\n\n(2) Lưu Thiên Khốc, Lưu Thiên Hư\n\nBắt đầu từ cung Ngọ, kể là năm Tý, đếm theo chiều nghịch đến cung có tên của năm xem Hạn (theo thứ tự 12 địa chi) đến cung nào Lưu Thiên Khốc tại cung đó, đếm theo chiều thuận đến cung có tên của năm xem Hạn (theo thứ tự 12 địa chi) đến cung nào Lưu Thiên Hư tại cung đó\n\nLưu Thiên Khốc, Lưu Thiên Hư, giống như Sát tinh hay Bại tinh, thường gây nên những sự buồn phiền, đau ốm. Nguy hại nhất là Lưu Thiên Khốc lại gặp Thiên Khốc cố định đồng cung, hay Lưu Thiên Hư lại gặp Thiên Hư cố định đồng cung, thật là khó tránh được tai ương, họa hại, nếu không gặp nhiều sao tốt đẹp hội hợp cứu giải.\n\nThí dụ: Tiểu hạn năm Mùi, Lưu Thiên Khốc tại cung Hợi, Lưu Thiên Hư tại cung Sửu."
+    },
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html",
+     "ten": "hocvienlyso.org — Chương 4 (44) An Lưu Văn Xương, Lưu Văn Khúc (bảng) + (45) Lưu Diệu (đoạn 1/3)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.txt",
+     "trich": "(44) An Lưu Văn Xương, Lưu Văn Khúc\n\nKhẩu quyết an Lưu Xương, Lưu Khúc.\n\nNguyên Văn:\n\nLưu Xương khởi Tị vị, Giáp Ất thuận lưu khú.\n\nBất dụng Tứ Mộ cung; Nhật Nguyệt đồng niên tuế.\n\nLưu Khúc khởi Dậu vị; Giáp Ất nghịch hành tung.\n\nDiệc bất dụng tứ Mộ; Niên Nhật Nguyệt tương đồng.\n\nDịch nghĩa:\n\nLưu Xương khởi ở cung Tị, Giáp Ất đi thuận.\n\nKhông dùng Tứ Mộ cung, lưu niên, lưu nhật, lưu nguyệt cũng an như vậy.\n\nLưu Khúc khởi ở cung Dậu, Giáp Ất đi nghịch.\n\nCũng không dùng Tứ Mộ cung, lưu niên, lưu nhật, lưu nguyệt cũng an như vậy.\n\nHai câu khẩu quyết cuối cùng nói, khi an Lưu Xương, Lưu Khúc của lưu niên, lưu nguyệt, lưu nhật, lưu thời, đều lấy theo Thiên Can.\n\nCác phái khác vốn không có Niên Giải và Lưu Khúc, đây là bí truyền của phái Trung Châu Vương Đình Chi."
+    },
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html",
+     "ten": "hocvienlyso.org — Chương 4 (44) An Lưu Văn Xương, Lưu Văn Khúc (bảng) + (45) Lưu Diệu (đoạn 2/3)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.txt",
+     "trich": "[TABLE]\n\n| Lưu Niên | Lưu Xương | Lưu Khúc |\n\n| Giáp | Tị | Dậu |\n\n| Ất | Ngọ | Thân |\n\n| Bính | Thân | Ngọ |\n\n| Đinh | Dậu | Tị |\n\n| Mậu | Thân | Ngọ |\n\n| Kỉ | Dậu | Tị |\n\n| Canh | Hợi | Mão |\n\n| Tân | Tí | Dần |\n\n| Nhâm | Dần | Tí |\n\n| Quý | Mão | Hợi |\n\n[/TABLE]"
+    },
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html",
+     "ten": "hocvienlyso.org — Chương 4 (44) An Lưu Văn Xương, Lưu Văn Khúc (bảng) + (45) Lưu Diệu (đoạn 3/3)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.txt",
+     "trich": "(45) Lưu Diệu\n\nPhái Trung Châu dùng các sao trong đại hạn, lưu niên, lưu nguyệt, lưu nhật, lưu thời, gồm có:\n\nLưu Khôi, Lưu Việt, Lưu Lọc, Lưu Dương (Kình Dương), Lưu Đà (La), Lưu Xương, Lưu Khúc, Lưu Tứ Hóa (Lộc-Quyền-Khoa-Kị).\n\nTrong đó, các lưu diệu như “Thiên Khôi, Thiên Việt, Kình Dương, Đà La, Lộc Tồn”, và các sao Lưu Tứ Hóa đều an giống như phương pháp an sao ở nguyên cục."
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html",
+     "ten": "Toàn Tập (QNB) §53 Định Lưu niên Văn Xương; §56 bảng Hồng Loan/Thiên Hỉ/Giải Thần; §57 Dịch Mã, Phi liêm, Thiên Không (đoạn 1/6)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.txt",
+     "trich": "53. Định Lưu niên Văn Xương tinh quyết\n\nGiáp xà Ất mã báo quân tri,\n\nBính Mậu thân cung Đinh Kỷ kê,\n\nCanh trư Tân thử Nhâm phùng hổ,\n\nQuý nhân kiến thỏ bộ vân thê.\n\nLấy Thiên Can lưu niên làm chủ, như năm Giáp Tý thì LN Văn Xương an tại cung Tị (xà), còn như lưu niên Ất Sửu thì LN Văn Xương an tại cung Ngọ (mã). Ngoài ra cứ phỏng theo đó."
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html",
+     "ten": "Toàn Tập (QNB) §53 Định Lưu niên Văn Xương; §56 bảng Hồng Loan/Thiên Hỉ/Giải Thần; §57 Dịch Mã, Phi liêm, Thiên Không (đoạn 2/6)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.txt",
+     "trich": "Hồng Loan chủ hỉ:\n\n………………………….mão…dần…..sửu……tý……..hợi……tuất….dậu…..thân…..mùi…..ngọ…..tị…..thìn"
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html",
+     "ten": "Toàn Tập (QNB) §53 Định Lưu niên Văn Xương; §56 bảng Hồng Loan/Thiên Hỉ/Giải Thần; §57 Dịch Mã, Phi liêm, Thiên Không (đoạn 3/6)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.txt",
+     "trich": "Thiên Hỉ chủ khánh:\n\n………………………….dậu…thân….mùi…..ngọ……..tị…….thìn….mão……dần…..sửu……tý…….hợi…tuất"
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html",
+     "ten": "Toàn Tập (QNB) §53 Định Lưu niên Văn Xương; §56 bảng Hồng Loan/Thiên Hỉ/Giải Thần; §57 Dịch Mã, Phi liêm, Thiên Không (đoạn 4/6)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.txt",
+     "trich": "Giải Thần giải ách:\n\n………………………….tuất…dậu…..thân…..mùi……ngọ…..tị……thìn….mão…..dần…….sửu…..tý……hợi"
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html",
+     "ten": "Toàn Tập (QNB) §53 Định Lưu niên Văn Xương; §56 bảng Hồng Loan/Thiên Hỉ/Giải Thần; §57 Dịch Mã, Phi liêm, Thiên Không (đoạn 5/6)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.txt",
+     "trich": "Dịch Mã viễn hành: lần lượt từ năm Tý đến năm Hợi nhảy các vị trí Dần – Hợi – Thân – Tị"
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html",
+     "ten": "Toàn Tập (QNB) §53 Định Lưu niên Văn Xương; §56 bảng Hồng Loan/Thiên Hỉ/Giải Thần; §57 Dịch Mã, Phi liêm, Thiên Không (đoạn 6/6)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.txt",
+     "trich": "Phi liêm hung ác: năm Tý tại Dần, năm Sửu tại Mão, lần lượt đi thuận, năm Hợi tại Sửu."
+    },
+    {
+     "loai": "cổ thư",
+     "url": "https://zh.wikisource.org/wiki/紫微斗數全書/卷二",
+     "ten": "紫微斗數全書 卷二 — 安流禄流羊流陀诀 论流年太岁 (chỉ 1 ví dụ 己丑)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-2.wiki.txt",
+     "trich": "安流禄流羊流陀诀 论流年太岁\n\n假如己丑流年流禄在午、流羊在未、流陀在巳，如甲子生人安命巳，小限又行在亥，小限擎羊。"
+    },
+    {
+     "loai": "trang web",
+     "url": "https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm",
+     "ten": "ncc.com.tw — 安星訣: 流昌流曲訣 + ghi chú 流曜",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/ncc.com.tw/gv-15-an-tinh-quyet.txt",
+     "trich": "流昌流曲：\n\n訣曰：「 流昌起巳位　甲乙順流去　不用四墓宮　日月同年歲\n\n流曲起酉位　甲乙逆行蹤　亦不用四墓　年日月相同」\n\n流曜：魁鉞祿羊陀昌曲四化加流馬\n\n和天盤一樣；流馬是以大限地支"
+    }
+   ],
+   "lechVoiIztro": "Lưu Lộc (10 can; bảng Chương 39 gộp Bính–Mậu, Đinh–Kỷ): 10/10; quy tắc Kình=Lộc+1, Đà=Lộc−1: Chương 39 và Wikisource ghi y hệt. Ví dụ Wikisource Kỷ Sửu: Lộc Ngọ/Kình Mùi/Đà Tỵ = iztro (3/3). Lưu Mã: Chương 39 bảng 12/12, Toàn Tập §57 12/12. Lưu Xương/Lưu Khúc: Chương 4 bảng 10/10 và 10/10; Toàn Tập §53 ví dụ Giáp→Tỵ, Ất→Ngọ khớp Lưu Xương (2/2). Lưu Loan/Hỷ: Toàn Tập §56 12/12, 12/12. Niên Giải: Toàn Tập §56 12/12. KHÔNG tìm được bảng riêng cho Lưu Khôi/Lưu Việt (chỉ có câu tổng quát 'an giống nguyên cục' — Chương 4 (45), ncc '流曜…和天盤一樣').",
+   "ghiChu": "Truyền thống Việt (Chương 39, Minh Tuệ \"Kinh nghiệm luận đoán tiểu hạn\") dùng bộ lưu tinh: Lộc Tồn, Kình Đà, Thái Tuế, Thiên Mã, Khốc Hư, Tang Hổ, Khôi Việt (+ Lưu Tuần/Triệt) — trùng tập sao của iztro trừ iztro không có lưu Khốc/Hư/Tang/Hổ/Tuần/Triệt và có thêm Loan/Hỷ/Niên Giải. Toàn Tập §57 \"Phi liêm\" (Dần+idx) KHÁC iztro feilian bản mệnh (6/12) — không nên dùng làm nguồn an Phi Liêm bản mệnh."
+  },
+  "Lưu Hà (流霞)": {
+   "trangThai": "có bảng rõ",
+   "iztro": {
+    "moTa": "KHÔNG CÓ trong iztro 2.7.1: grep -rniE \"流河|流霞|liuhe|liuxia\" trên docs/tham-khao/raw/iztro/src → 0 kết quả; star.js vi-VN không có tên này.",
+    "bang": null
+   },
+   "ma": {
+    "Giáp": {
+     "MệnhLýSáchẨn (lethuc.com)": "Dậu",
+     "ToànTập_QNB_§58_quyết": "Dậu",
+     "TửViTânBiên (lethuc.com)": "Dậu",
+     "hocvienlyso_CáchAnSao_bảng": "Dậu",
+     "Bài10_MinhTuệ (ví dụ)": null
+    },
+    "Ất": {
+     "MệnhLýSáchẨn (lethuc.com)": "Tuất",
+     "ToànTập_QNB_§58_quyết": "Tuất",
+     "TửViTânBiên (lethuc.com)": "Tuất",
+     "hocvienlyso_CáchAnSao_bảng": "Tuất",
+     "Bài10_MinhTuệ (ví dụ)": null
+    },
+    "Bính": {
+     "MệnhLýSáchẨn (lethuc.com)": "Mùi",
+     "ToànTập_QNB_§58_quyết": "Mùi",
+     "TửViTânBiên (lethuc.com)": "Mùi",
+     "hocvienlyso_CáchAnSao_bảng": "Mùi",
+     "Bài10_MinhTuệ (ví dụ)": null
+    },
+    "Đinh": {
+     "MệnhLýSáchẨn (lethuc.com)": "Thân",
+     "ToànTập_QNB_§58_quyết": "Thân",
+     "TửViTânBiên (lethuc.com)": "Thìn",
+     "hocvienlyso_CáchAnSao_bảng": "Thìn",
+     "Bài10_MinhTuệ (ví dụ)": "Thìn"
+    },
+    "Mậu": {
+     "MệnhLýSáchẨn (lethuc.com)": "Tỵ",
+     "ToànTập_QNB_§58_quyết": "Tỵ",
+     "TửViTânBiên (lethuc.com)": "Tỵ",
+     "hocvienlyso_CáchAnSao_bảng": "Tỵ",
+     "Bài10_MinhTuệ (ví dụ)": null
+    },
+    "Kỷ": {
+     "MệnhLýSáchẨn (lethuc.com)": "Ngọ",
+     "ToànTập_QNB_§58_quyết": "Ngọ",
+     "TửViTânBiên (lethuc.com)": "Ngọ",
+     "hocvienlyso_CáchAnSao_bảng": "Ngọ",
+     "Bài10_MinhTuệ (ví dụ)": null
+    },
+    "Canh": {
+     "MệnhLýSáchẨn (lethuc.com)": "Thìn",
+     "ToànTập_QNB_§58_quyết": "Thìn",
+     "TửViTânBiên (lethuc.com)": "Thân",
+     "hocvienlyso_CáchAnSao_bảng": "Thân",
+     "Bài10_MinhTuệ (ví dụ)": null
+    },
+    "Tân": {
+     "MệnhLýSáchẨn (lethuc.com)": "Mão",
+     "ToànTập_QNB_§58_quyết": "Mão",
+     "TửViTânBiên (lethuc.com)": "Mão",
+     "hocvienlyso_CáchAnSao_bảng": "Mão",
+     "Bài10_MinhTuệ (ví dụ)": null
+    },
+    "Nhâm": {
+     "MệnhLýSáchẨn (lethuc.com)": "Hợi",
+     "ToànTập_QNB_§58_quyết": "Hợi",
+     "TửViTânBiên (lethuc.com)": "Hợi",
+     "hocvienlyso_CáchAnSao_bảng": "Hợi",
+     "Bài10_MinhTuệ (ví dụ)": null
+    },
+    "Quý": {
+     "MệnhLýSáchẨn (lethuc.com)": "Dần",
+     "ToànTập_QNB_§58_quyết": "Dần",
+     "TửViTânBiên (lethuc.com)": "Dần",
+     "hocvienlyso_CáchAnSao_bảng": "Dần",
+     "Bài10_MinhTuệ (ví dụ)": null
+    }
+   },
+   "nguon": [
+    {
+     "loai": "trang web",
+     "url": "https://www.lethuc.com/2022/08/sao-luu-ha.html",
+     "ten": "Lê Thực — Sao Lưu Hà (bảng 2 cột: Mệnh Lý Sách Ẩn / Tử Vi đẩu số tân biên) (đoạn 1/2)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/lethuc.com/sao-luu-ha.txt",
+     "trich": "An sao Lưu Hà\n\n[TABLE]\n\n| Can | Mệnh ⏎ Lý Sách Ẩn | Tử ⏎ Vi đẩu số tân biên |\n\n| Giáp | Dậu | Dậu |\n\n| Ất | Tuất | Tuất |\n\n| Bính | Mùi | Mùi |\n\n| Đinh* | Thân | Thìn |\n\n| Mậu | Tỵ | Tỵ |\n\n| Kỷ | Ngọ | Ngọ |\n\n| Canh ⏎ * | Thìn | Thân |\n\n| Tân | Mão | Mão |\n\n| Nhâm | Hợi | Hợi |\n\n| Quý | Dần | Dần |\n\n[/TABLE]"
+    },
+    {
+     "loai": "trang web",
+     "url": "https://www.lethuc.com/2022/08/sao-luu-ha.html",
+     "ten": "Lê Thực — Sao Lưu Hà (bảng 2 cột: Mệnh Lý Sách Ẩn / Tử Vi đẩu số tân biên) (đoạn 2/2)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/lethuc.com/sao-luu-ha.txt",
+     "trich": "Một chút khác biệt trong tử vi Việt\n\nSách Mệnh Lý Sách Ẩn cho rằng Tỵ là đế vượng của âm hỏa, tức là giả sử âm hỏa trường sinh ở Dậu và đi nghịch.\n\n(thuyết ngũ hành âm sinh dương tử, cho rằng vòng trường sinh mỗi hành đều phân ra âm dương. Dương thuận, âm nghịch. Cung sinh của dương là cung tử của âm và ngược lại)\n\nTrong tử vi Việt. Vòng trường sinh của hành dương và âm đều theo chiều thuận và sinh tử giống hệt nhau.\n\nVậy thì đổi chỗ lưu hà của can Đinh\n\nCung Thân là vị trí Lộc Tồn của can Canh, thuộc kim. Tỵ là vị trí trường sinh của Kim vì chứa Mậu thổ, nhưng nó là chính vị của Bính hỏa khắc Canh Kim. Cung Thân vì thế là 1 vị trí đáng sợ của can Canh. => can Đinh cũng đổi."
+    },
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/cach-an-sao-lap-thanh-la-so-tu-vi-tren-giay.html",
+     "ten": "hocvienlyso.org — Cách An Sao – Lập Thành Lá Số Tử Vi Trên Giấy: bảng \"Những sao an theo hàng Can\" (dòng Lưu Hà)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/cach-an-sao-lap-thanh-la-so-tu-vi-tren-giay.txt",
+     "trich": "[TABLE]\n\n| Giáp | Ất | Bính | Đinh | Mậu | Kỷ | Canh | Tân | Nhâm | Quý |\n\n| Lộc Tồn | Dần | Mão | Tỵ | Ngọ | Tỵ | Ngọ | Thân | Dậu | Hợi | Tý |\n\n| Kình | Mão | Thìn | Ngọ | Mùi | Ngọ | Mùi | Dậu | Tuất | Tý | Sửu |\n\n| Đà La | Sửu | Dần | Thìn | Tỵ | Thìn | Tỵ | Mùi | Thân | Tuất | Hợi |\n\n| Q.Ấn | Tuất | Hợi | Sửu | Dần | Sửu | Dần | Thìn | Tỵ | Mùi | Thân |\n\n| Đ.Phù | Mùi | Thân | Tuất | Hợi | Tuất | Hợi | Sửu | Dần | Thìn | Tỵ |\n\n| T.Khôi | Sửu | Tý | Hợi | Hợi | Sửu | Tý | Ngọ | Ngọ | Mão | Mão |\n\n| T.Việt | Mùi | Thân | Dậu | Dần | Mùi | Thân | Dần | Dần | Tỵ | Tỵ |\n\n| T.Quang | Mùi | Thìn | Tỵ | Dần | Mão | Dậu | Hợi | Dậu | Tuất | Ngọ |\n\n| T.Phúc | Dậu | Thân | Tý | Hợi | Mão | Dần | Ngọ | Tỵ | NGọ | Tỵ |\n\n| Lưu Hà | Dậu | Tuất | Mùi | Thìn | Tỵ | Ngọ | Thân | Mão | Hợi | Dần |\n\n| T.Trù | Tỵ | Ngọ | Tý | Tỵ | Ngọ | Thân | Dần | Ngọ | Dậu | Tuất |\n\n| H.Lộc | Liêm | Cơ | Đồng | Nguyệt | Tham | Vũ | Nhật | Cự | Lương | Phá |\n\n| H.Quyền | Phá | Lương | Cơ | Đồng | Nguyệt | Tham | Vũ | Nhật | Tử Vi | Cự |\n\n| H.Khoa | Vũ | Tử Vi | Xương | Cơ | Hữu | Lương | Đồng | Khúc | Tả | Nguyệt |\n\n| H.Kỵ | Nhật | Nguyệt | Liêm | Cự | Cơ | Khúc | Nguyệt | Xương | Vũ | Tham |\n\n[/TABLE]"
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html",
+     "ten": "Toàn Tập (QNB) §58 — * Lưu Hà sát (quyết + chú giải chữ 流霞)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.txt",
+     "trich": "* Lưu Hà sát\n\nGiáp kê, Ất khuyển, Bính gia dương,\n\nĐinh thị hầu hương, Mậu thị xà,\n\nKỷ mã, Canh long, Tân trục thỏ,\n\nNhâm trư, Quý hổ thị Lưu Hà.\n\nKẻ phạm phải thì nam sẽ tha hương còn nữ chủ mắc sản nạn.\n\nQNB chú: chữ “Lưu” viết 流 nghĩa là chảy, trôi, lưu chuyển, lưu truyền, dòng nước,… chữ “Hà” viết 霞 nghĩa là ráng trời, đám mây có màu sắc với màu đỏ là chủ đạo."
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-10-cac-sao-hang-can.html",
+     "ten": "Minh Tuệ — Bài 10: An các sao hàng can (mục Lưu Hà; bảng chỉ còn trong ảnh đã chết)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-10-cac-sao-hang-can.txt",
+     "trich": "– An sao Lưu Hà:\n\nTùy theo hàng Can của năm sinh, coi bảng dưới đây:\n\n[HÌNH ẢNH: http://hocvienlyso.org/wp-content/uploads/2017/10/an-sao-luu-ha.png]\nCách an sao Lưu hà\n\nThí dụ:\n\nSinh năm Đinh Mão, an Lưu Hà ở cung Thìn."
+    },
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/chuong-38-luan-ve-sao-luu-ha-thien-tru.html",
+     "ten": "hocvienlyso.org — Chương 38: Luận Về Sao Lưu Hà – Thiên Trù (Dương Lương; dẫn blog Trần Nhật Thành)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-38-luan-ve-sao-luu-ha-thien-tru.txt",
+     "trich": "Lưu Hà sách Tử Vi Trung Quốc không nhắc đến. Nó đi cùng với Thiên Trù và được an theo hàng can của năm sinh tỉ dụ Giáp niên kê sà tàng (tuổi Giáp Lưu Hà ở Dậu, Thiên Trù ở Tỵ)"
+    }
+   ],
+   "lechVoiIztro": "iztro không có sao này (không có gì để so). GIỮA CÁC NGUỒN: 2 biến thể. Biến thể A (Toàn Tập §58 \"Giáp kê, Ất khuyển, Bính gia dương, Đinh thị hầu hương, Mậu thị xà, Kỷ mã, Canh long, Tân trục thỏ, Nhâm trư, Quý hổ\") = cột \"Mệnh Lý Sách Ẩn\" của lethuc.com: 10/10 (Đinh→Thân, Canh→Thìn). Biến thể B (cột \"Tử Vi đẩu số tân biên\" lethuc.com) = bảng hocvienlyso \"Cách An Sao\": 10/10 (Đinh→Thìn, Canh→Thân); ví dụ Bài 10 \"Sinh năm Đinh Mão, an Lưu Hà ở cung Thìn\" khớp biến thể B. 8 can còn lại giống nhau ở mọi nguồn; ví dụ Chương 38 Giáp→Dậu khớp cả hai.",
+   "ghiChu": "Brief ghi 流河; Toàn Tập §58 và lethuc.com xác nhận chữ đúng là 流霞 (Hà = ráng trời). Lưu Hà là sao an theo CAN NĂM SINH (bản mệnh), không phải lưu diệu. Engine chưa có sao này."
+  },
+  "Lưu niên Văn Tinh": {
+   "trangThai": "không tìm thấy",
+   "iztro": {
+    "moTa": "KHÔNG tìm thấy tên này trong iztro 2.7.1 (grep -rniE \"wenxin|文星|wenxing\" → 0). iztro chỉ có 流昌 (Lưu Xương) và 流曲 (Lưu Khúc) qua getChangQuIndexByHeavenlyStem (xem mục Lưu diệu).",
+    "bang": null
+   },
+   "ma": null,
+   "nguon": [
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-10-cac-sao-hang-can.html",
+     "ten": "Minh Tuệ — Bài 10: mục \"An sao Lưu niên Văn Tinh\" (bảng nằm trong ảnh http://hocvienlyso.org/wp-content/uploads/2017/10/an-luu-nien-van-tinh.png — ảnh ĐÃ CHẾT, Wayback không có)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-10-cac-sao-hang-can.txt",
+     "trich": "– An sao Lưu niên Văn Tinh:\n\nTùy theo hàng Can của năm sinh, coi bảng dưới đây:\n\n[HÌNH ẢNH: http://hocvienlyso.org/wp-content/uploads/2017/10/an-luu-nien-van-tinh.png]\nCách an Lưu niên Văn tinh trong tử vi",
+     "ghiChu": "Chỉ có tên sao + cách an \"theo hàng Can của năm sinh\"; không có ví dụ, không có ô nào."
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html",
+     "ten": "Toàn Tập (QNB) §53 Định Lưu niên Văn Xương tinh quyết (quyết an Lưu Văn XƯƠNG theo can LƯU NIÊN) — ứng viên gần nhất, CHƯA xác định là cùng một sao",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.txt",
+     "trich": "53. Định Lưu niên Văn Xương tinh quyết\n\nGiáp xà Ất mã báo quân tri,\n\nBính Mậu thân cung Đinh Kỷ kê,\n\nCanh trư Tân thử Nhâm phùng hổ,\n\nQuý nhân kiến thỏ bộ vân thê.\n\nLấy Thiên Can lưu niên làm chủ, như năm Giáp Tý thì LN Văn Xương an tại cung Tị (xà), còn như lưu niên Ất Sửu thì LN Văn Xương an tại cung Ngọ (mã). Ngoài ra cứ phỏng theo đó."
+    }
+   ],
+   "lechVoiIztro": "Không có bảng để so. Khác biệt cẩn lưu ý: Bài 10 an \"Lưu niên Văn Tinh\" theo hàng Can của NĂM SINH (bản mệnh), còn §53 an Lưu Văn Xương theo can của LƯU NIÊN (đã khớp iztro ở mục Lưu diệu).",
+   "ghiChu": "Không điền bảng. Cần bảng gốc (ảnh hoặc sách \"Tử vi diễn nghĩa\"/\"Tử Vi Đẩu Số Tân Biên\") để xác nhận."
+  },
+  "7a. Phi Liêm (蜚廉, theo chi năm)": {
+   "trangThai": "có bảng rõ",
+   "iztro": {
+    "moTa": "src/star/location.ts (getYearlyStarIndex L631–746, getNianjieIndex L778–788, getMonthlyStarIndex L813–843) · src/star/decorativeStar.ts (getJiangqian12StartIndex L172–187, getYearly12 L206–277) — feilianIndex = mảng 12 phần tử theo chi năm (Tý→Thân…)",
+    "trichCode": "const feilianIndex = fixIndex(\n    fixEarthlyBranchIndex(\n      ['shen', 'you', 'xu', 'si', 'woo', 'wei', 'yin', 'mao', 'chen', 'hai', 'zi', 'chou'][\n        EARTHLY_BRANCHES.indexOf(earthlyBranch)\n      ] as EarthlyBranchName,\n    ),\n  );",
+    "bang": {
+     "Tý": "Thân",
+     "Sửu": "Dậu",
+     "Dần": "Tuất",
+     "Mão": "Tỵ",
+     "Thìn": "Ngọ",
+     "Tỵ": "Mùi",
+     "Ngọ": "Dần",
+     "Mùi": "Mão",
+     "Thân": "Thìn",
+     "Dậu": "Hợi",
+     "Tuất": "Tý",
+     "Hợi": "Sửu"
+    }
+   },
+   "ma": {
+    "Tý": {
+     "ncc": "Thân",
+     "fushantang": "Thân",
+     "hocvienlyso_Chương4": "Thân",
+     "toanTap_QNB_§57_PhiLiêm (lưu niên, tham khảo)": "Dần",
+     "iztro": "Thân"
+    },
+    "Sửu": {
+     "ncc": "Dậu",
+     "fushantang": "Dậu",
+     "hocvienlyso_Chương4": "Dậu",
+     "toanTap_QNB_§57_PhiLiêm (lưu niên, tham khảo)": "Mão",
+     "iztro": "Dậu"
+    },
+    "Dần": {
+     "ncc": "Tuất",
+     "fushantang": "Tuất",
+     "hocvienlyso_Chương4": "Tuất",
+     "toanTap_QNB_§57_PhiLiêm (lưu niên, tham khảo)": "Thìn",
+     "iztro": "Tuất"
+    },
+    "Mão": {
+     "ncc": "Tỵ",
+     "fushantang": "Tỵ",
+     "hocvienlyso_Chương4": "Tỵ",
+     "toanTap_QNB_§57_PhiLiêm (lưu niên, tham khảo)": "Tỵ",
+     "iztro": "Tỵ"
+    },
+    "Thìn": {
+     "ncc": "Ngọ",
+     "fushantang": "Ngọ",
+     "hocvienlyso_Chương4": "Ngọ",
+     "toanTap_QNB_§57_PhiLiêm (lưu niên, tham khảo)": "Ngọ",
+     "iztro": "Ngọ"
+    },
+    "Tỵ": {
+     "ncc": "Mùi",
+     "fushantang": "Mùi",
+     "hocvienlyso_Chương4": "Mùi",
+     "toanTap_QNB_§57_PhiLiêm (lưu niên, tham khảo)": "Mùi",
+     "iztro": "Mùi"
+    },
+    "Ngọ": {
+     "ncc": "Dần",
+     "fushantang": "Dần",
+     "hocvienlyso_Chương4": "Dần",
+     "toanTap_QNB_§57_PhiLiêm (lưu niên, tham khảo)": "Thân",
+     "iztro": "Dần"
+    },
+    "Mùi": {
+     "ncc": "Mão",
+     "fushantang": "Mão",
+     "hocvienlyso_Chương4": "Mão",
+     "toanTap_QNB_§57_PhiLiêm (lưu niên, tham khảo)": "Dậu",
+     "iztro": "Mão"
+    },
+    "Thân": {
+     "ncc": "Thìn",
+     "fushantang": "Thìn",
+     "hocvienlyso_Chương4": "Thìn",
+     "toanTap_QNB_§57_PhiLiêm (lưu niên, tham khảo)": "Tuất",
+     "iztro": "Thìn"
+    },
+    "Dậu": {
+     "ncc": "Hợi",
+     "fushantang": "Hợi",
+     "hocvienlyso_Chương4": "Hợi",
+     "toanTap_QNB_§57_PhiLiêm (lưu niên, tham khảo)": "Hợi",
+     "iztro": "Hợi"
+    },
+    "Tuất": {
+     "ncc": "Tý",
+     "fushantang": "Tý",
+     "hocvienlyso_Chương4": "Tý",
+     "toanTap_QNB_§57_PhiLiêm (lưu niên, tham khảo)": "Tý",
+     "iztro": "Tý"
+    },
+    "Hợi": {
+     "ncc": "Sửu",
+     "fushantang": "Sửu",
+     "hocvienlyso_Chương4": "Sửu",
+     "toanTap_QNB_§57_PhiLiêm (lưu niên, tham khảo)": "Sửu",
+     "iztro": "Sửu"
+    }
+   },
+   "nguon": [
+    {
+     "loai": "trang web",
+     "url": "https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm",
+     "ten": "ncc.com.tw — 安星訣: 安蜚廉",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/ncc.com.tw/gv-15-an-tinh-quyet.txt",
+     "trich": "安蜚廉\n\n子丑寅年在申酉戍, 卯辰巳年在巳午未, 午未申年在寅卯辰, 酉戍亥年在亥子丑"
+    },
+    {
+     "loai": "trang web",
+     "url": "http://www.fushantang.com/1012/1012c/j3084.html",
+     "ten": "福山堂 — 紫微鬥數教學園地 起例歌訣總括（節錄）: 安蜚廉",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/fushantang.com/1012c-j3084-an-tinh-quyet.txt",
+     "trich": "安蜚廉\n\n子醜寅年在申酉戍，卯辰巳年在巳午未，\n\n午未申年在寅卯辰，酉戍亥年在亥子醜。"
+    },
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html",
+     "ten": "hocvienlyso.org — Chương 4 (26) An Phi Liêm… (quyết + dịch nghĩa) (đoạn 1/2)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.txt",
+     "trich": "(26) An Phi Liêm, Phá Toái, Hoa Cái, Hàm Trì, Long Đức, Nguyệt Đức\n\nKhẩu quyết an Phi Liêm, Phá Toái, Hoa Cái, Hàm Trì, Long Đức, Nguyệt Đức theo chi của năm sinh.\n\nNguyên Văn:\n\nPhỉ Liêm phân phương thuật niên di;\n\nTây nam đông bắc các luân chi/\n\nPhá toái luân bài Tị Sửu Dậu;\n\nBất quan sinh nguyệt dữ sinh thời.\n\nThìn Tuất Sửu Mùi luân Hoa Cái;\n\nTí Ngọ Mão Dậu bố Hàm Trì.\n\nLong Đức khởi Dương Nguyệt khởi Tị;\n\nLục tinh đô khởi cứ niên chi.\n\nDịch Nghĩa:\n\nPhi Liêm chia ra đi thuận theo chi của năm;\n\nLần lượt các phương tây nam đông bắc.\n\nPhá Toái luân phiên an ở Tị Sửu Dậu;\n\nBất kể tháng sinh giờ sinh.\n\nThìn Tuất Sửu Mùi luân phiên an Hoa Cái;\n\nTí Ngọ Mão Dậu bày Hàm Trì.\n\nLong Đức khởi ở Mùi, Nguyệt Đức khởi ở Tị;\n\nSáu sao đều khởi theo chi của năm sinh."
+    },
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html",
+     "ten": "hocvienlyso.org — Chương 4 (26) An Phi Liêm… (quyết + dịch nghĩa) (đoạn 2/2)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.txt",
+     "trich": "An sao Phi Liêm, năm Tí khởi từ cung Thân, theo thứ tự 12 chi của năm, trước tiên ở phương tây ( Thân Dậu Tuất ), kế đến là ở phương Nam ( Tị Ngọ Mùi ); tiếp theo là ở phương Đông ( Dần Mão Thìn ), cuối cùng an ở phương bắc ( Hợi Tí Sửu )."
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html",
+     "ten": "Toàn Tập (QNB) §57 — \"Phi liêm hung ác\" (danh mục lưu niên Thái Tuế)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.txt",
+     "trich": "Phi liêm hung ác: năm Tý tại Dần, năm Sửu tại Mão, lần lượt đi thuận, năm Hợi tại Sửu.",
+     "ghiChu": "LỆCH: an Dần+idx (Tý→Dần), chỉ trùng iztro ở 6/12 chi."
+    }
+   ],
+   "lechVoiIztro": "ncc 12/12, fushantang 12/12, hocvienlyso Chương 4 12/12 (khớp hoàn toàn: Tý→Thân, Sửu→Dậu, Dần→Tuất, Mão→Tỵ, Thìn→Ngọ, Tỵ→Mùi, Ngọ→Dần, Mùi→Mão, Thân→Thìn, Dậu→Hợi, Tuất→Tý, Hợi→Sửu). Toàn Tập §57 'Phi liêm' 6/12 — đây là dòng trong bảng lưu niên thần sát, khác cách an iztro.",
+   "ghiChu": "Cổ thư Wikisource 全書 chỉ có 蜚廉 trong vòng Bác Sĩ (博士十二神), không có sao 蜚廉 theo chi năm; không tìm thấy trong Wikisource."
+  },
+  "7b. Thiên Đức / Nguyệt Đức / Niên Giải (theo chi năm)": {
+   "trangThai": "có bảng rõ",
+   "iztro": {
+    "moTa": "src/star/location.ts (getYearlyStarIndex L631–746, getNianjieIndex L778–788, getMonthlyStarIndex L813–843) · src/star/decorativeStar.ts (getJiangqian12StartIndex L172–187, getYearly12 L206–277) — tiandeIndex = Dậu + chỉ số chi năm; yuedeIndex = Tỵ + chỉ số chi năm; Niên Giải (getNianjieIndex) = mảng theo chi năm",
+    "trichCode": "const tiandeIndex = fixIndex(fixEarthlyBranchIndex('you') + EARTHLY_BRANCHES.indexOf(earthlyBranch));\n  const yuedeIndex = fixIndex(fixEarthlyBranchIndex('si') + EARTHLY_BRANCHES.indexOf(earthlyBranch));\n\n/**\n * 获取年解的索引\n *\n * - 年解（按年支）\n *   - 解神从戌上起子，逆数至当生年太岁上是也\n *\n * @param earthlyBranch 地支（年）\n * @returns 年解索引\n */\nexport const getNianjieIndex = (earthlyBranchName: EarthlyBranchName) => {\n  const earthlyBranch = kot<EarthlyBranchKey>(earthlyBranchName, 'Earthly');\n\n  return fixIndex(\n    fixEarthlyBranchIndex(\n      ['xu', 'you', 'shen', 'wei', 'woo', 'si', 'chen', 'mao', 'yin', 'chou', 'zi', 'hai'][\n        EARTHLY_BRANCHES.indexOf(earthlyBranch)\n      ] as EarthlyBranchName,\n    ),\n  );\n};",
+    "bang": {
+     "Thiên Đức": {
+      "Tý": "Dậu",
+      "Sửu": "Tuất",
+      "Dần": "Hợi",
+      "Mão": "Tý",
+      "Thìn": "Sửu",
+      "Tỵ": "Dần",
+      "Ngọ": "Mão",
+      "Mùi": "Thìn",
+      "Thân": "Tỵ",
+      "Dậu": "Ngọ",
+      "Tuất": "Mùi",
+      "Hợi": "Thân"
+     },
+     "Nguyệt Đức": {
+      "Tý": "Tỵ",
+      "Sửu": "Ngọ",
+      "Dần": "Mùi",
+      "Mão": "Thân",
+      "Thìn": "Dậu",
+      "Tỵ": "Tuất",
+      "Ngọ": "Hợi",
+      "Mùi": "Tý",
+      "Thân": "Sửu",
+      "Dậu": "Dần",
+      "Tuất": "Mão",
+      "Hợi": "Thìn"
+     },
+     "Niên Giải": {
+      "Tý": "Tuất",
+      "Sửu": "Dậu",
+      "Dần": "Thân",
+      "Mão": "Mùi",
+      "Thìn": "Ngọ",
+      "Tỵ": "Tỵ",
+      "Ngọ": "Thìn",
+      "Mùi": "Mão",
+      "Thân": "Dần",
+      "Dậu": "Sửu",
+      "Tuất": "Tý",
+      "Hợi": "Hợi"
+     }
+    }
+   },
+   "ma": {
+    "Tý": {
+     "Thiên Đức": {
+      "coThu_Wikisource": "Dậu",
+      "toanTap_QNB_§56": "Dậu",
+      "hocvienlyso_CáchAnSao": "Dậu",
+      "iztro": "Dậu"
+     },
+     "Nguyệt Đức": {
+      "coThu_Wikisource": "Tý",
+      "toanTap_QNB_§56": "Tỵ",
+      "hocvienlyso_CáchAnSao": "Tỵ",
+      "hocvienlyso_Chương4 (Dậu→khởi Tỵ)": "Tỵ",
+      "iztro": "Tỵ"
+     },
+     "Niên Giải (Giải Thần)": {
+      "coThu_Wikisource": "Tuất",
+      "toanTap_QNB_§56_GiảiThần": "Tuất",
+      "hocvienlyso_CáchAnSao_GiảiThần": "Tuất",
+      "iztro": "Tuất"
+     }
+    },
+    "Sửu": {
+     "Thiên Đức": {
+      "coThu_Wikisource": "Tuất",
+      "toanTap_QNB_§56": "Tuất",
+      "hocvienlyso_CáchAnSao": "Tuất",
+      "iztro": "Tuất"
+     },
+     "Nguyệt Đức": {
+      "coThu_Wikisource": "Sửu",
+      "toanTap_QNB_§56": "Ngọ",
+      "hocvienlyso_CáchAnSao": "Ngọ",
+      "hocvienlyso_Chương4 (Dậu→khởi Tỵ)": null,
+      "iztro": "Ngọ"
+     },
+     "Niên Giải (Giải Thần)": {
+      "coThu_Wikisource": "Dậu",
+      "toanTap_QNB_§56_GiảiThần": "Dậu",
+      "hocvienlyso_CáchAnSao_GiảiThần": "Dậu",
+      "iztro": "Dậu"
+     }
+    },
+    "Dần": {
+     "Thiên Đức": {
+      "coThu_Wikisource": "Hợi",
+      "toanTap_QNB_§56": "Hợi",
+      "hocvienlyso_CáchAnSao": "Hợi",
+      "iztro": "Hợi"
+     },
+     "Nguyệt Đức": {
+      "coThu_Wikisource": "Dần",
+      "toanTap_QNB_§56": "Mùi",
+      "hocvienlyso_CáchAnSao": "Mùi",
+      "hocvienlyso_Chương4 (Dậu→khởi Tỵ)": null,
+      "iztro": "Mùi"
+     },
+     "Niên Giải (Giải Thần)": {
+      "coThu_Wikisource": "Thân",
+      "toanTap_QNB_§56_GiảiThần": "Thân",
+      "hocvienlyso_CáchAnSao_GiảiThần": "Thân",
+      "iztro": "Thân"
+     }
+    },
+    "Mão": {
+     "Thiên Đức": {
+      "coThu_Wikisource": "Tý",
+      "toanTap_QNB_§56": "Tý",
+      "hocvienlyso_CáchAnSao": "Tý",
+      "iztro": "Tý"
+     },
+     "Nguyệt Đức": {
+      "coThu_Wikisource": "Mão",
+      "toanTap_QNB_§56": "Thân",
+      "hocvienlyso_CáchAnSao": "Thân",
+      "hocvienlyso_Chương4 (Dậu→khởi Tỵ)": null,
+      "iztro": "Thân"
+     },
+     "Niên Giải (Giải Thần)": {
+      "coThu_Wikisource": "Mùi",
+      "toanTap_QNB_§56_GiảiThần": "Mùi",
+      "hocvienlyso_CáchAnSao_GiảiThần": "Mùi",
+      "iztro": "Mùi"
+     }
+    },
+    "Thìn": {
+     "Thiên Đức": {
+      "coThu_Wikisource": "Sửu",
+      "toanTap_QNB_§56": "Sửu",
+      "hocvienlyso_CáchAnSao": "Sửu",
+      "iztro": "Sửu"
+     },
+     "Nguyệt Đức": {
+      "coThu_Wikisource": "Thìn",
+      "toanTap_QNB_§56": "Dậu",
+      "hocvienlyso_CáchAnSao": "Dậu",
+      "hocvienlyso_Chương4 (Dậu→khởi Tỵ)": null,
+      "iztro": "Dậu"
+     },
+     "Niên Giải (Giải Thần)": {
+      "coThu_Wikisource": "Ngọ",
+      "toanTap_QNB_§56_GiảiThần": "Ngọ",
+      "hocvienlyso_CáchAnSao_GiảiThần": "Ngọ",
+      "iztro": "Ngọ"
+     }
+    },
+    "Tỵ": {
+     "Thiên Đức": {
+      "coThu_Wikisource": "Dần",
+      "toanTap_QNB_§56": "Dần",
+      "hocvienlyso_CáchAnSao": "Dần",
+      "iztro": "Dần"
+     },
+     "Nguyệt Đức": {
+      "coThu_Wikisource": "Tỵ",
+      "toanTap_QNB_§56": "Tuất",
+      "hocvienlyso_CáchAnSao": "Tuất",
+      "hocvienlyso_Chương4 (Dậu→khởi Tỵ)": null,
+      "iztro": "Tuất"
+     },
+     "Niên Giải (Giải Thần)": {
+      "coThu_Wikisource": "Tỵ",
+      "toanTap_QNB_§56_GiảiThần": "Tỵ",
+      "hocvienlyso_CáchAnSao_GiảiThần": "Tỵ",
+      "iztro": "Tỵ"
+     }
+    },
+    "Ngọ": {
+     "Thiên Đức": {
+      "coThu_Wikisource": "Mão",
+      "toanTap_QNB_§56": "Mão",
+      "hocvienlyso_CáchAnSao": "Mão",
+      "iztro": "Mão"
+     },
+     "Nguyệt Đức": {
+      "coThu_Wikisource": "Ngọ",
+      "toanTap_QNB_§56": "Hợi",
+      "hocvienlyso_CáchAnSao": "Hợi",
+      "hocvienlyso_Chương4 (Dậu→khởi Tỵ)": null,
+      "iztro": "Hợi"
+     },
+     "Niên Giải (Giải Thần)": {
+      "coThu_Wikisource": "Thìn",
+      "toanTap_QNB_§56_GiảiThần": "Thìn",
+      "hocvienlyso_CáchAnSao_GiảiThần": "Thìn",
+      "iztro": "Thìn"
+     }
+    },
+    "Mùi": {
+     "Thiên Đức": {
+      "coThu_Wikisource": "Thìn",
+      "toanTap_QNB_§56": "Thìn",
+      "hocvienlyso_CáchAnSao": "Thìn",
+      "iztro": "Thìn"
+     },
+     "Nguyệt Đức": {
+      "coThu_Wikisource": "Mùi",
+      "toanTap_QNB_§56": "Tý",
+      "hocvienlyso_CáchAnSao": "Tý",
+      "hocvienlyso_Chương4 (Dậu→khởi Tỵ)": null,
+      "iztro": "Tý"
+     },
+     "Niên Giải (Giải Thần)": {
+      "coThu_Wikisource": "Mão",
+      "toanTap_QNB_§56_GiảiThần": "Mão",
+      "hocvienlyso_CáchAnSao_GiảiThần": "Mão",
+      "iztro": "Mão"
+     }
+    },
+    "Thân": {
+     "Thiên Đức": {
+      "coThu_Wikisource": "Tỵ",
+      "toanTap_QNB_§56": "Tỵ",
+      "hocvienlyso_CáchAnSao": "Tỵ",
+      "iztro": "Tỵ"
+     },
+     "Nguyệt Đức": {
+      "coThu_Wikisource": "Thân",
+      "toanTap_QNB_§56": "Sửu",
+      "hocvienlyso_CáchAnSao": "Sửu",
+      "hocvienlyso_Chương4 (Dậu→khởi Tỵ)": null,
+      "iztro": "Sửu"
+     },
+     "Niên Giải (Giải Thần)": {
+      "coThu_Wikisource": "Dần",
+      "toanTap_QNB_§56_GiảiThần": "Dần",
+      "hocvienlyso_CáchAnSao_GiảiThần": "Dần",
+      "iztro": "Dần"
+     }
+    },
+    "Dậu": {
+     "Thiên Đức": {
+      "coThu_Wikisource": "Ngọ",
+      "toanTap_QNB_§56": "Ngọ",
+      "hocvienlyso_CáchAnSao": "Ngọ",
+      "iztro": "Ngọ"
+     },
+     "Nguyệt Đức": {
+      "coThu_Wikisource": "Dậu",
+      "toanTap_QNB_§56": "Dần",
+      "hocvienlyso_CáchAnSao": "Dần",
+      "hocvienlyso_Chương4 (Dậu→khởi Tỵ)": null,
+      "iztro": "Dần"
+     },
+     "Niên Giải (Giải Thần)": {
+      "coThu_Wikisource": "Sửu",
+      "toanTap_QNB_§56_GiảiThần": "Sửu",
+      "hocvienlyso_CáchAnSao_GiảiThần": "Sửu",
+      "iztro": "Sửu"
+     }
+    },
+    "Tuất": {
+     "Thiên Đức": {
+      "coThu_Wikisource": "Mùi",
+      "toanTap_QNB_§56": "Mùi",
+      "hocvienlyso_CáchAnSao": "Mùi",
+      "iztro": "Mùi"
+     },
+     "Nguyệt Đức": {
+      "coThu_Wikisource": "Tuất",
+      "toanTap_QNB_§56": "Mão",
+      "hocvienlyso_CáchAnSao": "Mão",
+      "hocvienlyso_Chương4 (Dậu→khởi Tỵ)": null,
+      "iztro": "Mão"
+     },
+     "Niên Giải (Giải Thần)": {
+      "coThu_Wikisource": "Tý",
+      "toanTap_QNB_§56_GiảiThần": "Tý",
+      "hocvienlyso_CáchAnSao_GiảiThần": "Tý",
+      "iztro": "Tý"
+     }
+    },
+    "Hợi": {
+     "Thiên Đức": {
+      "coThu_Wikisource": "Thân",
+      "toanTap_QNB_§56": "Thân",
+      "hocvienlyso_CáchAnSao": "Thân",
+      "iztro": "Thân"
+     },
+     "Nguyệt Đức": {
+      "coThu_Wikisource": "Hợi",
+      "toanTap_QNB_§56": "Thìn",
+      "hocvienlyso_CáchAnSao": "Thìn",
+      "hocvienlyso_Chương4 (Dậu→khởi Tỵ)": null,
+      "iztro": "Thìn"
+     },
+     "Niên Giải (Giải Thần)": {
+      "coThu_Wikisource": "Hợi",
+      "toanTap_QNB_§56_GiảiThần": "Hợi",
+      "hocvienlyso_CáchAnSao_GiảiThần": "Hợi",
+      "iztro": "Hợi"
+     }
+    }
+   },
+   "nguon": [
+    {
+     "loai": "cổ thư",
+     "url": "https://zh.wikisource.org/wiki/紫微斗數全書/卷二",
+     "ten": "紫微斗數全書 卷二 — 安天德月德解神诀",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-2.wiki.txt",
+     "trich": "安天德月德解神诀\n\n天德星从酉上起子，顺数至流年太岁上是也。月德星从子上起子，顺数至流年太岁上是也。\n\n解神从戌上起子，逆数至当生年太岁上是也。",
+     "ghiChu": "LỆCH: 月德 \"从子上起子\" (Tý→Tý) khác iztro/Toàn Tập (Tý→Tỵ)."
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html",
+     "ten": "Toàn Tập (QNB) §56 Định lưu niên thái tuế sở trị cát tinh định cục — bảng 12 chi (đoạn 1/3)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.txt",
+     "trich": "Thiên Đức chủ cát:\n\n………………………….dậu….tuất……hợi……tý…….sửu….dần….mão….thìn……tị……..ngọ……mùi…..thân"
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html",
+     "ten": "Toàn Tập (QNB) §56 Định lưu niên thái tuế sở trị cát tinh định cục — bảng 12 chi (đoạn 2/3)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.txt",
+     "trich": "Nguyệt Đức chủ cát:\n\n……………………………tị……ngọ…..mùi…..thân….dậu….tuất…..hợi……tý……sửu……dần……mão…thìn"
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html",
+     "ten": "Toàn Tập (QNB) §56 Định lưu niên thái tuế sở trị cát tinh định cục — bảng 12 chi (đoạn 3/3)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.txt",
+     "trich": "Giải Thần giải ách:\n\n………………………….tuất…dậu…..thân…..mùi……ngọ…..tị……thìn….mão…..dần…….sửu…..tý……hợi"
+    },
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/cach-an-sao-lap-thanh-la-so-tu-vi-tren-giay.html",
+     "ten": "hocvienlyso.org — Cách An Sao: bảng \"Những sao an theo hàng Chi năm sinh\" (dòng Thiên Đức, Nguyệt Đức, Giải Thần)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/cach-an-sao-lap-thanh-la-so-tu-vi-tren-giay.txt",
+     "trich": "[TABLE]\n\n| Tý | Sửu | Dần | Mẹo | Thìn | Tỵ | Ngọ | Mùi | Thân | Dậu | Tuất | Hợi |\n\n| Long Trì | Thìn | Tỵ | Ngọ | Mùi | Thân | Dậu | Tuất | Hợi | Tý | Sửu | Dần | Mẹo |\n\n| PhượngCác | Tuất | Dậu | Thân | Mùi | Ngọ | Tỵ | Thìn | Mẹo | Dần | Sửu | Tý | Hợi |\n\n| Giải Thần | Tuất | Dậu | Thân | Mùi | Ngọ | Tỵ | Thìn | Mẹo | Dần | Sửu | Tý | Hợi |\n\n| Thiên Khốc | Ngọ | Tỵ | Thìn | Mẹo | Dần | Sửu | Tý | Hợi | Tuất | Dậu | Thân | Mùi |\n\n| Thiên Hư | Ngọ | Mùi | Thân | Dậu | Tuất | Hợi | Tý | Sửu | Dần | Mẹo | Thìn | Tỵ |\n\n| Thiên Đức | Dậu | Tuất | Hợi | Tý | Sửu | Dần | Mẹo | Thìn | Tỵ | Ngọ | Mùi | Thân |\n\n| Nguyệt Đức | Tỵ | Ngọ | Mùi | Thân | Dậu | Tuất | Hợi | Tý | Sửu | Dần | Mẹo | Thìn |\n\n| Hồng Loan | Mẹo | Dân | Sửu | Tý | Hợi | Tuất | Dậu | Thân | Mùi | Ngọ | Tỵ | Thìn |\n\n| Thiên Hỷ | Dậu | Thân | Mùi | Ngọ | Tỵ | Thìn | Mẹo | Dần | Sửu | Tý | Hợi | Tuất |\n\n| Cô Thần | Dần | Dần | Tỵ | Tỵ | Tỵ | Thân | Thân | Thân | Hợi | Hợi | Hợi | Dần |\n\n| Quả Tú | Tuất | Tuất | Sửu | Sửu | Sửu | Thìn | Thìn | Thìn | Mùi | Mùi | Mùi | Tuất |\n\n| Đào Hoa | Dậu | Ngọ | Mẹo | Tý | Dậu | Ngọ | Mẹo | Tý | Dậu | Ngọ | Mẹo | Tý |\n\n| Thiên Mã | Dần | Hợi | Thân | Tỵ | Dần | Hợi | Thân | Tỵ | Dần | Hợi | Thần | Tỵ |\n\n| Kiếp Sát | Tỵ | Dần | Hợi | Thân | Tỵ | Dần | Hợi | Thân | Tỵ | Dần | Hợi | Thân |\n\n| Hoa cái | Thìn | sửu | Tuất | Mùi | Thìn | Sửu | Tuất | Mùi | Thìn | Sửu | Tuất | Mùi |\n\n| Phá Toái | Tỵ | Sửu | Dậu | Tỵ | Sửu | Dậu | Tỵ | Sửu | Dậu | Tỵ | Sửu | Dậu |\n\n| T.Không | Sửu | Dần | Mẹo | Thìn | Tỵ | Ngọ | Mùi | Thân | Dậu | Tuất | Hợi | Tý |\n\n[/TABLE]"
+    },
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html",
+     "ten": "hocvienlyso.org — Chương 4 (27) An Thiên Đức, Niên Giải Thần + (26) \"Nguyệt Đức khởi ở Tỵ\" (đoạn 1/2)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.txt",
+     "trich": "(27) An Thiên Đức, Niên Giải Thần\n\nKhẩu quyết an Thiên Đức, Niên Giải theo năm sinh.\n\nNguyên Văn:\n\nThiên Đức tinh quân khởi Dậu cung;\n\nThuận chí sinh niên định kì tung.\n\nNiên Giải Tuất cung nghịch hành khứ;\n\nSổ chí sinh niên khả giải hung.\n\nDịch Nghĩa:\n\nThiên Đức khởi ở cung Dậu;\n\nĐi thuận đến chi của năm sinh thì dừng.\n\nNiên Giải khởi từ cung Tuất đi nghịch;\n\nĐếm đến năm sinh có thể giải hung."
+    },
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html",
+     "ten": "hocvienlyso.org — Chương 4 (27) An Thiên Đức, Niên Giải Thần + (26) \"Nguyệt Đức khởi ở Tỵ\" (đoạn 2/2)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.txt",
+     "trich": "An Long Đức, khởi từ năm Tí cung Mùi, theo chiều thuận mà an 12 chi của năm sinh."
+    }
+   ],
+   "lechVoiIztro": "Thiên Đức: Wikisource 12/12, Toàn Tập 12/12, hocvienlyso bảng 12/12, Chương 4 'khởi Dậu thuận' — khớp hết. Nguyệt Đức: Toàn Tập 12/12, hocvienlyso bảng 12/12, Chương 4 'khởi Tỵ' — khớp; nhưng cổ thư Wikisource 全書 '月德星从子上起子' chỉ khớp 0/12 (lệch 5 cung: Tý→Tý thay vì Tỵ). Niên Giải: Wikisource 12/12, Toàn Tập 12/12, hocvienlyso 12/12 — khớp hết.",
+   "ghiChu": "Điểm lệch duy nhất giữa các nguồn là NGUYỆT ĐỨC: cổ thư Toàn Thư (Wikisource) khởi từ Tý, còn Toàn Tập QNB / Chương 4 / bảng hocvienlyso / iztro khởi từ Tỵ. Engine đang dùng Tỵ (= iztro)."
+  },
+  "7c. Thiên Vu / Thiên Nguyệt / Âm Sát (theo tháng)": {
+   "trangThai": "có bảng rõ",
+   "iztro": {
+    "moTa": "src/star/location.ts (getYearlyStarIndex L631–746, getNianjieIndex L778–788, getMonthlyStarIndex L813–843) · src/star/decorativeStar.ts (getJiangqian12StartIndex L172–187, getYearly12 L206–277) — getMonthlyStarIndex: tianwu = [Tỵ,Thân,Dần,Hợi][tháng % 4]; tianyue = mảng 12; yinsha = [Dần,Tý,Tuất,Thân,Ngọ,Thìn][tháng % 6] (tháng 0-based)",
+    "trichCode": "/**\n * 获取以月份索引为基准的星耀索引，包括解神，天姚，天刑，阴煞，天月，天巫\n * 解神分为年解和月解，月解作用更加直接快速，年解稍迟钝，且作用力没有月解那么大\n *\n * - 月解（按生月）\n *   - 正二在申三四在戍，五六在子七八在寅，九十月坐於辰宫，十一十二在午宫。\n *\n * - 安天刑天姚（三合必见）\n *   - 天刑从酉起正月，顺至生月便安之。天姚丑宫起正月，顺到生月即停留。\n *\n * - 安阴煞\n *   - 正七月在寅，二八月在子，三九月在戍，四十月在申，五十一在午，六十二在辰。\n *\n * - 安天月\n *   - 一犬二蛇三在龙，四虎五羊六兔宫。七猪八羊九在虎，十马冬犬腊寅中。\n *\n * - 安天巫\n *   - 正五九月在巳，二六十月在申，三七十一在寅，四八十二在亥。\n *\n * @param solarDate 阳历日期\n * @param timeIndex 时辰序号\n * @param fixLeap 是否修复闰月，假如当月不是闰月则不生效\n * @returns\n */\nexport const getMonthlyStarIndex",
+    "bang": {
+     "Thiên Vu": {
+      "1": "Tỵ",
+      "2": "Thân",
+      "3": "Dần",
+      "4": "Hợi",
+      "5": "Tỵ",
+      "6": "Thân",
+      "7": "Dần",
+      "8": "Hợi",
+      "9": "Tỵ",
+      "10": "Thân",
+      "11": "Dần",
+      "12": "Hợi"
+     },
+     "Thiên Nguyệt": {
+      "1": "Tuất",
+      "2": "Tỵ",
+      "3": "Thìn",
+      "4": "Dần",
+      "5": "Mùi",
+      "6": "Mão",
+      "7": "Hợi",
+      "8": "Mùi",
+      "9": "Dần",
+      "10": "Ngọ",
+      "11": "Tuất",
+      "12": "Dần"
+     },
+     "Âm Sát": {
+      "1": "Dần",
+      "2": "Tý",
+      "3": "Tuất",
+      "4": "Thân",
+      "5": "Ngọ",
+      "6": "Thìn",
+      "7": "Dần",
+      "8": "Tý",
+      "9": "Tuất",
+      "10": "Thân",
+      "11": "Ngọ",
+      "12": "Thìn"
+     }
+    }
+   },
+   "ma": {
+    "1": {
+     "Thiên Vu": {
+      "ncc": "Tỵ",
+      "hocvienlyso_Chương4 (diễn nghĩa mơ hồ, không parse)": null,
+      "iztro": "Tỵ"
+     },
+     "Thiên Nguyệt": {
+      "ncc": "Tuất",
+      "hocvienlyso_Chương4": "Tuất",
+      "iztro": "Tuất"
+     },
+     "Âm Sát": {
+      "ncc": "Dần",
+      "hocvienlyso_Chương4": "Dần",
+      "iztro": "Dần"
+     }
+    },
+    "2": {
+     "Thiên Vu": {
+      "ncc": "Thân",
+      "hocvienlyso_Chương4 (diễn nghĩa mơ hồ, không parse)": null,
+      "iztro": "Thân"
+     },
+     "Thiên Nguyệt": {
+      "ncc": "Tỵ",
+      "hocvienlyso_Chương4": "Tỵ",
+      "iztro": "Tỵ"
+     },
+     "Âm Sát": {
+      "ncc": "Tý",
+      "hocvienlyso_Chương4": "Tý",
+      "iztro": "Tý"
+     }
+    },
+    "3": {
+     "Thiên Vu": {
+      "ncc": "Dần",
+      "hocvienlyso_Chương4 (diễn nghĩa mơ hồ, không parse)": null,
+      "iztro": "Dần"
+     },
+     "Thiên Nguyệt": {
+      "ncc": "Thìn",
+      "hocvienlyso_Chương4": "Thìn",
+      "iztro": "Thìn"
+     },
+     "Âm Sát": {
+      "ncc": "Tuất",
+      "hocvienlyso_Chương4": "Tuất",
+      "iztro": "Tuất"
+     }
+    },
+    "4": {
+     "Thiên Vu": {
+      "ncc": "Hợi",
+      "hocvienlyso_Chương4 (diễn nghĩa mơ hồ, không parse)": null,
+      "iztro": "Hợi"
+     },
+     "Thiên Nguyệt": {
+      "ncc": "Dần",
+      "hocvienlyso_Chương4": "Dần",
+      "iztro": "Dần"
+     },
+     "Âm Sát": {
+      "ncc": "Thân",
+      "hocvienlyso_Chương4": "Thân",
+      "iztro": "Thân"
+     }
+    },
+    "5": {
+     "Thiên Vu": {
+      "ncc": "Tỵ",
+      "hocvienlyso_Chương4 (diễn nghĩa mơ hồ, không parse)": null,
+      "iztro": "Tỵ"
+     },
+     "Thiên Nguyệt": {
+      "ncc": "Mùi",
+      "hocvienlyso_Chương4": "Mùi",
+      "iztro": "Mùi"
+     },
+     "Âm Sát": {
+      "ncc": "Ngọ",
+      "hocvienlyso_Chương4": "Ngọ",
+      "iztro": "Ngọ"
+     }
+    },
+    "6": {
+     "Thiên Vu": {
+      "ncc": "Thân",
+      "hocvienlyso_Chương4 (diễn nghĩa mơ hồ, không parse)": null,
+      "iztro": "Thân"
+     },
+     "Thiên Nguyệt": {
+      "ncc": "Mão",
+      "hocvienlyso_Chương4": "Mão",
+      "iztro": "Mão"
+     },
+     "Âm Sát": {
+      "ncc": "Thìn",
+      "hocvienlyso_Chương4": "Thìn",
+      "iztro": "Thìn"
+     }
+    },
+    "7": {
+     "Thiên Vu": {
+      "ncc": "Dần",
+      "hocvienlyso_Chương4 (diễn nghĩa mơ hồ, không parse)": null,
+      "iztro": "Dần"
+     },
+     "Thiên Nguyệt": {
+      "ncc": "Hợi",
+      "hocvienlyso_Chương4": "Hợi",
+      "iztro": "Hợi"
+     },
+     "Âm Sát": {
+      "ncc": "Dần",
+      "hocvienlyso_Chương4": "Dần",
+      "iztro": "Dần"
+     }
+    },
+    "8": {
+     "Thiên Vu": {
+      "ncc": "Hợi",
+      "hocvienlyso_Chương4 (diễn nghĩa mơ hồ, không parse)": null,
+      "iztro": "Hợi"
+     },
+     "Thiên Nguyệt": {
+      "ncc": "Mùi",
+      "hocvienlyso_Chương4": "Mùi",
+      "iztro": "Mùi"
+     },
+     "Âm Sát": {
+      "ncc": "Tý",
+      "hocvienlyso_Chương4": "Tý",
+      "iztro": "Tý"
+     }
+    },
+    "9": {
+     "Thiên Vu": {
+      "ncc": "Tỵ",
+      "hocvienlyso_Chương4 (diễn nghĩa mơ hồ, không parse)": null,
+      "iztro": "Tỵ"
+     },
+     "Thiên Nguyệt": {
+      "ncc": "Dần",
+      "hocvienlyso_Chương4": "Dần",
+      "iztro": "Dần"
+     },
+     "Âm Sát": {
+      "ncc": "Tuất",
+      "hocvienlyso_Chương4": "Tuất",
+      "iztro": "Tuất"
+     }
+    },
+    "10": {
+     "Thiên Vu": {
+      "ncc": "Thân",
+      "hocvienlyso_Chương4 (diễn nghĩa mơ hồ, không parse)": null,
+      "iztro": "Thân"
+     },
+     "Thiên Nguyệt": {
+      "ncc": "Ngọ",
+      "hocvienlyso_Chương4": "Ngọ",
+      "iztro": "Ngọ"
+     },
+     "Âm Sát": {
+      "ncc": "Thân",
+      "hocvienlyso_Chương4": "Thân",
+      "iztro": "Thân"
+     }
+    },
+    "11": {
+     "Thiên Vu": {
+      "ncc": "Dần",
+      "hocvienlyso_Chương4 (diễn nghĩa mơ hồ, không parse)": null,
+      "iztro": "Dần"
+     },
+     "Thiên Nguyệt": {
+      "ncc": "Tuất",
+      "hocvienlyso_Chương4": "Tuất",
+      "iztro": "Tuất"
+     },
+     "Âm Sát": {
+      "ncc": "Ngọ",
+      "hocvienlyso_Chương4": "Ngọ",
+      "iztro": "Ngọ"
+     }
+    },
+    "12": {
+     "Thiên Vu": {
+      "ncc": "Hợi",
+      "hocvienlyso_Chương4 (diễn nghĩa mơ hồ, không parse)": null,
+      "iztro": "Hợi"
+     },
+     "Thiên Nguyệt": {
+      "ncc": "Dần",
+      "hocvienlyso_Chương4": "Dần",
+      "iztro": "Dần"
+     },
+     "Âm Sát": {
+      "ncc": "Thìn",
+      "hocvienlyso_Chương4": "Thìn",
+      "iztro": "Thìn"
+     }
+    }
+   },
+   "nguon": [
+    {
+     "loai": "trang web",
+     "url": "https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm",
+     "ten": "ncc.com.tw — 安星訣: 安天巫 / 安天月 / 安陰煞 (đoạn 1/3)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/ncc.com.tw/gv-15-an-tinh-quyet.txt",
+     "trich": "安天巫\n\n正五九月在巳, 二六十月在申, 三七十一在寅, 四八十二在亥."
+    },
+    {
+     "loai": "trang web",
+     "url": "https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm",
+     "ten": "ncc.com.tw — 安星訣: 安天巫 / 安天月 / 安陰煞 (đoạn 2/3)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/ncc.com.tw/gv-15-an-tinh-quyet.txt",
+     "trich": "安天月 (生月)\n\n訣曰：「一犬二蛇三在龍　四虎五羊六兔宮　七豬八羊九在虎　十馬冬犬臘寅中」"
+    },
+    {
+     "loai": "trang web",
+     "url": "https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm",
+     "ten": "ncc.com.tw — 安星訣: 安天巫 / 安天月 / 安陰煞 (đoạn 3/3)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/ncc.com.tw/gv-15-an-tinh-quyet.txt",
+     "trich": "安陰煞\n\n正七月在寅, 二八月在子, 三九月在戍, 四十月在申, 五十一在午, 六十二在辰"
+    },
+    {
+     "loai": "trang web",
+     "url": "http://www.fushantang.com/1012/1012c/j3084.html",
+     "ten": "福山堂 — 起例歌訣總括: 安天巫 / 安天月 / 安陰煞 (đoạn 1/3)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/fushantang.com/1012c-j3084-an-tinh-quyet.txt",
+     "trich": "安天巫\n\n正五九月在巳，二六十月在申，\n\n三七十一在寅，四八十二在亥。"
+    },
+    {
+     "loai": "trang web",
+     "url": "http://www.fushantang.com/1012/1012c/j3084.html",
+     "ten": "福山堂 — 起例歌訣總括: 安天巫 / 安天月 / 安陰煞 (đoạn 2/3)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/fushantang.com/1012c-j3084-an-tinh-quyet.txt",
+     "trich": "安天月（生月）\n\n一犬二蛇三在龍，四虎五羊六兔宮。\n\n七豬八羊九在虎，十馬冬犬臘寅中。"
+    },
+    {
+     "loai": "trang web",
+     "url": "http://www.fushantang.com/1012/1012c/j3084.html",
+     "ten": "福山堂 — 起例歌訣總括: 安天巫 / 安天月 / 安陰煞 (đoạn 3/3)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/fushantang.com/1012c-j3084-an-tinh-quyet.txt",
+     "trich": "安陰煞\n\n正七月在寅，二八月在子，\n\n三九月在戍，四十月在申，\n\n五十一在午，六十二在辰。"
+    },
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html",
+     "ten": "hocvienlyso.org — Chương 4 (32) An Nguyệt Giải, Thiên Vu; (33) An Thiên Nguyệt; (34) An Âm Sát (quyết + dịch nghĩa tiếng Việt) (đoạn 1/3)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.txt",
+     "trich": "(32) An Nguyệt Giải, Thiên Vu\n\nKhẩu quyết an Nguyệt Giải, Thiên Vu theo tháng sinh.\n\nNguyên Văn:\n\nĐơn nguyệt xung cung mịch Giải Thần;\n\nSong nguyệt hoàn y đơn nguyệt Thìn.\n\nDần Thân Tị Hợi Thiên Vu vị;\n\nPhân luân thập nhị nguyệt tinh quân.\n\nDịch Nghĩa:\n\nMột tháng tìm Giả Thần ở cung xung;\n\nHai tháng vẫn như một tháng ở cung Thìn.\n\nDần Thân Tị Hơi là cung vị an Thiên Vu;\n\nChia ra luân phiên 12 tháng an sao.\n\nGiải Thần này còn gọi là Nguyệt Giải, khác với Niên Giải an theo năm sinh. Phép khởi Nguyệt Giải là cứ hai tháng khởi một cung. Ví dụ như tháng giêng tháng hai cùng một cung, mà tháng giêng là kiến Dần, cho nên Nguyệt Giải của tháng giêng và tháng hai cùng ở đối cung của cung Dần, tức là cung Thân.\n\nThiên Vu khởi từ cung Tị, theo thứ tự bốn cung Dần Thân Tị Hợi, chia ra an Thiên Vu của 12 tháng."
+    },
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html",
+     "ten": "hocvienlyso.org — Chương 4 (32) An Nguyệt Giải, Thiên Vu; (33) An Thiên Nguyệt; (34) An Âm Sát (quyết + dịch nghĩa tiếng Việt) (đoạn 2/3)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.txt",
+     "trich": "(33) An Thiên Nguyệt\n\nKhẩu quyết an Thiên Nguyệt theo tháng sinh.\n\nNguyên Văn:\n\nNhất khuyển nhị xà tam tại long;\n\nTứ hổ ngũ dương lục thố cung.\n\nThất trư bát dương cửu tại hổ;\n\nThập mã đông khuyển lạp Dần trung.\n\nDịch Nghĩa:\n\nMột chó, hai rắn, ba ở rồng.\n\nBốn cọp, năm dê, sáu cung thỏ.\n\nBảy heo, tám dê, chín tại cọp.\n\nMười ngựa, đông chỗ hạp ở Dần."
+    },
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html",
+     "ten": "hocvienlyso.org — Chương 4 (32) An Nguyệt Giải, Thiên Vu; (33) An Thiên Nguyệt; (34) An Âm Sát (quyết + dịch nghĩa tiếng Việt) (đoạn 3/3)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.txt",
+     "trich": "(34) An Âm Sát\n\nKhẩu quyết an Âm Sát theo tháng sinh.\n\nNguyên Văn:\n\nDần Tí Tuất, Thân Ngọ Thìn, phân lục nguyệt, Âm Sát Lâm.\n\nDịch Nghĩa:\n\nDần Tí Tuất, Thân Ngọ Thìn, chia sáu tháng, Âm Sát đến.\n\nPhép an Âm Sát là tháng giêng khởi từ cung Dần, cách một cung an tháng hai, cứ như vậy đi nghịch tuần tự bày bố đủ 12 tháng."
+    },
+    {
+     "loai": "trang web",
+     "url": "https://tuvisaigon.vn/sao-am-sat-trong-tu-vi.html",
+     "ten": "Minh Tuệ — Sao Âm sát trong Tử vi (trích \"Tử vi diễn giải\"): chỉ tính chất, KHÔNG có cách an",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/sao-am-sat-trong-tu-vi.txt",
+     "trich": "Sao Âm sát được dùng trong nhiều môn thuật số. Tuy nhiên với Tử vi tài liệu nói về sao âm sát không nhiều, và cách áp dụng cũng không thống nhất với nhau."
+    }
+   ],
+   "lechVoiIztro": "Thiên Vu: ncc 12/12 (tháng 1 Tỵ, 2 Thân, 3 Dần, 4 Hợi, lặp mỗi 4 tháng). Thiên Nguyệt: ncc 12/12, hocvienlyso Chương 4 12/12. Âm Sát: ncc 12/12, hocvienlyso Chương 4 12/12. Chương 4 (32) diễn nghĩa Thiên Vu viết 'khởi từ cung Tị, theo thứ tự bốn cung Dần Thân Tị Hợi' — diễn nghĩa mơ hồ; KHÔNG dùng để so; bảng theo ncc/fushantang (正五九月在巳…).",
+   "ghiChu": "Cả 3 sao KHÔNG có trong cổ thư Wikisource 全書 (grep 天巫/天月/陰煞 → 0 trong 3 quyển) — chỉ có ở các trang thu thập khẩu quyết (ncc, fushantang) và bản dịch Việt (Chương 4). Các câu khẩu quyết trùng khớp với comment trong mã iztro (location.ts L796–806)."
+  },
+  "7d. Vòng Tướng Tinh (將前十二星, 12 sao)": {
+   "trangThai": "có bảng rõ",
+   "iztro": {
+    "moTa": "src/star/decorativeStar.ts — getJiangqian12StartIndex: chi năm theo nhóm tam hợp → cung Tướng Tinh; getYearly12: 12 sao đi thuận từ Tướng Tinh theo thứ tự jq12shen",
+    "trichCode": "/**\n * 安流年将前诸星（按流年地支起将星）\n * - 寅午戍年将星午，申子辰年子将星，\n * - 巳酉丑将酉上驻，亥卯未将卯上停。\n * - 攀鞍岁驿并息神，华盖劫煞灾煞轻，\n * - 天煞指背咸池续，月煞亡神次第行。\n *\n * @param earthlyBranchName 地支\n * @returns 将前诸星起始索引\n */",
+    "bang": {
+     "thuTu": [
+      "Tướng Tinh",
+      "Bàn An",
+      "Tuế Dịch",
+      "Tức Thần",
+      "Hoa Cái (vòng Tướng Tinh)",
+      "Kiếp Sát (vòng Tướng Tinh)",
+      "Tai Sát",
+      "Thiên Sát",
+      "Chỉ Bối",
+      "Hàm Trì (vòng Tướng Tinh)",
+      "Nguyệt Sát",
+      "Vong Thần"
+     ],
+     "khoiTheoChiNam": {
+      "Dần": "Ngọ",
+      "Ngọ": "Ngọ",
+      "Tuất": "Ngọ",
+      "Thân": "Tý",
+      "Tý": "Tý",
+      "Thìn": "Tý",
+      "Tỵ": "Dậu",
+      "Dậu": "Dậu",
+      "Sửu": "Dậu",
+      "Hợi": "Mão",
+      "Mão": "Mão",
+      "Mùi": "Mão"
+     },
+     "viTri12x12": {
+      "Dần": {
+       "Tướng Tinh": "Ngọ",
+       "Bàn An": "Mùi",
+       "Tuế Dịch": "Thân",
+       "Tức Thần": "Dậu",
+       "Hoa Cái (vòng Tướng Tinh)": "Tuất",
+       "Kiếp Sát (vòng Tướng Tinh)": "Hợi",
+       "Tai Sát": "Tý",
+       "Thiên Sát": "Sửu",
+       "Chỉ Bối": "Dần",
+       "Hàm Trì (vòng Tướng Tinh)": "Mão",
+       "Nguyệt Sát": "Thìn",
+       "Vong Thần": "Tỵ"
+      },
+      "Ngọ": {
+       "Tướng Tinh": "Ngọ",
+       "Bàn An": "Mùi",
+       "Tuế Dịch": "Thân",
+       "Tức Thần": "Dậu",
+       "Hoa Cái (vòng Tướng Tinh)": "Tuất",
+       "Kiếp Sát (vòng Tướng Tinh)": "Hợi",
+       "Tai Sát": "Tý",
+       "Thiên Sát": "Sửu",
+       "Chỉ Bối": "Dần",
+       "Hàm Trì (vòng Tướng Tinh)": "Mão",
+       "Nguyệt Sát": "Thìn",
+       "Vong Thần": "Tỵ"
+      },
+      "Tuất": {
+       "Tướng Tinh": "Ngọ",
+       "Bàn An": "Mùi",
+       "Tuế Dịch": "Thân",
+       "Tức Thần": "Dậu",
+       "Hoa Cái (vòng Tướng Tinh)": "Tuất",
+       "Kiếp Sát (vòng Tướng Tinh)": "Hợi",
+       "Tai Sát": "Tý",
+       "Thiên Sát": "Sửu",
+       "Chỉ Bối": "Dần",
+       "Hàm Trì (vòng Tướng Tinh)": "Mão",
+       "Nguyệt Sát": "Thìn",
+       "Vong Thần": "Tỵ"
+      },
+      "Thân": {
+       "Tướng Tinh": "Tý",
+       "Bàn An": "Sửu",
+       "Tuế Dịch": "Dần",
+       "Tức Thần": "Mão",
+       "Hoa Cái (vòng Tướng Tinh)": "Thìn",
+       "Kiếp Sát (vòng Tướng Tinh)": "Tỵ",
+       "Tai Sát": "Ngọ",
+       "Thiên Sát": "Mùi",
+       "Chỉ Bối": "Thân",
+       "Hàm Trì (vòng Tướng Tinh)": "Dậu",
+       "Nguyệt Sát": "Tuất",
+       "Vong Thần": "Hợi"
+      },
+      "Tý": {
+       "Tướng Tinh": "Tý",
+       "Bàn An": "Sửu",
+       "Tuế Dịch": "Dần",
+       "Tức Thần": "Mão",
+       "Hoa Cái (vòng Tướng Tinh)": "Thìn",
+       "Kiếp Sát (vòng Tướng Tinh)": "Tỵ",
+       "Tai Sát": "Ngọ",
+       "Thiên Sát": "Mùi",
+       "Chỉ Bối": "Thân",
+       "Hàm Trì (vòng Tướng Tinh)": "Dậu",
+       "Nguyệt Sát": "Tuất",
+       "Vong Thần": "Hợi"
+      },
+      "Thìn": {
+       "Tướng Tinh": "Tý",
+       "Bàn An": "Sửu",
+       "Tuế Dịch": "Dần",
+       "Tức Thần": "Mão",
+       "Hoa Cái (vòng Tướng Tinh)": "Thìn",
+       "Kiếp Sát (vòng Tướng Tinh)": "Tỵ",
+       "Tai Sát": "Ngọ",
+       "Thiên Sát": "Mùi",
+       "Chỉ Bối": "Thân",
+       "Hàm Trì (vòng Tướng Tinh)": "Dậu",
+       "Nguyệt Sát": "Tuất",
+       "Vong Thần": "Hợi"
+      },
+      "Tỵ": {
+       "Tướng Tinh": "Dậu",
+       "Bàn An": "Tuất",
+       "Tuế Dịch": "Hợi",
+       "Tức Thần": "Tý",
+       "Hoa Cái (vòng Tướng Tinh)": "Sửu",
+       "Kiếp Sát (vòng Tướng Tinh)": "Dần",
+       "Tai Sát": "Mão",
+       "Thiên Sát": "Thìn",
+       "Chỉ Bối": "Tỵ",
+       "Hàm Trì (vòng Tướng Tinh)": "Ngọ",
+       "Nguyệt Sát": "Mùi",
+       "Vong Thần": "Thân"
+      },
+      "Dậu": {
+       "Tướng Tinh": "Dậu",
+       "Bàn An": "Tuất",
+       "Tuế Dịch": "Hợi",
+       "Tức Thần": "Tý",
+       "Hoa Cái (vòng Tướng Tinh)": "Sửu",
+       "Kiếp Sát (vòng Tướng Tinh)": "Dần",
+       "Tai Sát": "Mão",
+       "Thiên Sát": "Thìn",
+       "Chỉ Bối": "Tỵ",
+       "Hàm Trì (vòng Tướng Tinh)": "Ngọ",
+       "Nguyệt Sát": "Mùi",
+       "Vong Thần": "Thân"
+      },
+      "Sửu": {
+       "Tướng Tinh": "Dậu",
+       "Bàn An": "Tuất",
+       "Tuế Dịch": "Hợi",
+       "Tức Thần": "Tý",
+       "Hoa Cái (vòng Tướng Tinh)": "Sửu",
+       "Kiếp Sát (vòng Tướng Tinh)": "Dần",
+       "Tai Sát": "Mão",
+       "Thiên Sát": "Thìn",
+       "Chỉ Bối": "Tỵ",
+       "Hàm Trì (vòng Tướng Tinh)": "Ngọ",
+       "Nguyệt Sát": "Mùi",
+       "Vong Thần": "Thân"
+      },
+      "Hợi": {
+       "Tướng Tinh": "Mão",
+       "Bàn An": "Thìn",
+       "Tuế Dịch": "Tỵ",
+       "Tức Thần": "Ngọ",
+       "Hoa Cái (vòng Tướng Tinh)": "Mùi",
+       "Kiếp Sát (vòng Tướng Tinh)": "Thân",
+       "Tai Sát": "Dậu",
+       "Thiên Sát": "Tuất",
+       "Chỉ Bối": "Hợi",
+       "Hàm Trì (vòng Tướng Tinh)": "Tý",
+       "Nguyệt Sát": "Sửu",
+       "Vong Thần": "Dần"
+      },
+      "Mão": {
+       "Tướng Tinh": "Mão",
+       "Bàn An": "Thìn",
+       "Tuế Dịch": "Tỵ",
+       "Tức Thần": "Ngọ",
+       "Hoa Cái (vòng Tướng Tinh)": "Mùi",
+       "Kiếp Sát (vòng Tướng Tinh)": "Thân",
+       "Tai Sát": "Dậu",
+       "Thiên Sát": "Tuất",
+       "Chỉ Bối": "Hợi",
+       "Hàm Trì (vòng Tướng Tinh)": "Tý",
+       "Nguyệt Sát": "Sửu",
+       "Vong Thần": "Dần"
+      },
+      "Mùi": {
+       "Tướng Tinh": "Mão",
+       "Bàn An": "Thìn",
+       "Tuế Dịch": "Tỵ",
+       "Tức Thần": "Ngọ",
+       "Hoa Cái (vòng Tướng Tinh)": "Mùi",
+       "Kiếp Sát (vòng Tướng Tinh)": "Thân",
+       "Tai Sát": "Dậu",
+       "Thiên Sát": "Tuất",
+       "Chỉ Bối": "Hợi",
+       "Hàm Trì (vòng Tướng Tinh)": "Tý",
+       "Nguyệt Sát": "Sửu",
+       "Vong Thần": "Dần"
+      }
+     }
+    }
+   },
+   "ma": {
+    "thuTuThuan": {
+     "ncc": [
+      "Tướng Tinh",
+      "Bàn An",
+      "Tuế Dịch",
+      "Tức Thần",
+      "Hoa Cái (vòng Tướng Tinh)",
+      "Kiếp Sát (vòng Tướng Tinh)",
+      "Tai Sát",
+      "Thiên Sát",
+      "Chỉ Bối",
+      "Hàm Trì (vòng Tướng Tinh)",
+      "Nguyệt Sát",
+      "Vong Thần"
+     ],
+     "108s.tw": [
+      "Tướng Tinh",
+      "Bàn An",
+      "Tuế Dịch",
+      "Tức Thần",
+      "Hoa Cái (vòng Tướng Tinh)",
+      "Kiếp Sát (vòng Tướng Tinh)",
+      "Tai Sát",
+      "Thiên Sát",
+      "Chỉ Bối",
+      "Hàm Trì (vòng Tướng Tinh)",
+      "Nguyệt Sát",
+      "Vong Thần"
+     ],
+     "hokming": [
+      "Tướng Tinh",
+      "Bàn An",
+      "Tuế Dịch",
+      "Tức Thần",
+      "Hoa Cái (vòng Tướng Tinh)",
+      "Kiếp Sát (vòng Tướng Tinh)",
+      "Tai Sát",
+      "Thiên Sát",
+      "Chỉ Bối",
+      "Hàm Trì (vòng Tướng Tinh)",
+      "Nguyệt Sát",
+      "Vong Thần"
+     ],
+     "hocvienlyso_Chương4": [
+      "Tướng Tinh",
+      "Bàn An",
+      "Tuế Dịch",
+      "Tức Thần",
+      "Hoa Cái (vòng Tướng Tinh)",
+      "Kiếp Sát (vòng Tướng Tinh)",
+      "Tai Sát",
+      "Thiên Sát",
+      "Chỉ Bối",
+      "Hàm Trì (vòng Tướng Tinh)",
+      "Nguyệt Sát",
+      "Vong Thần"
+     ],
+     "iztro": [
+      "Tướng Tinh",
+      "Bàn An",
+      "Tuế Dịch",
+      "Tức Thần",
+      "Hoa Cái (vòng Tướng Tinh)",
+      "Kiếp Sát (vòng Tướng Tinh)",
+      "Tai Sát",
+      "Thiên Sát",
+      "Chỉ Bối",
+      "Hàm Trì (vòng Tướng Tinh)",
+      "Nguyệt Sát",
+      "Vong Thần"
+     ]
+    },
+    "TướngTinh_khoiTheoChiNam": {
+     "Tý": {
+      "ncc": "Tý",
+      "108s.tw": "Tý",
+      "iztro": "Tý"
+     },
+     "Sửu": {
+      "ncc": "Dậu",
+      "108s.tw": "Dậu",
+      "iztro": "Dậu"
+     },
+     "Dần": {
+      "ncc": "Ngọ",
+      "108s.tw": "Ngọ",
+      "iztro": "Ngọ"
+     },
+     "Mão": {
+      "ncc": "Mão",
+      "108s.tw": "Mão",
+      "iztro": "Mão"
+     },
+     "Thìn": {
+      "ncc": "Tý",
+      "108s.tw": "Tý",
+      "iztro": "Tý"
+     },
+     "Tỵ": {
+      "ncc": "Dậu",
+      "108s.tw": "Dậu",
+      "iztro": "Dậu"
+     },
+     "Ngọ": {
+      "ncc": "Ngọ",
+      "108s.tw": "Ngọ",
+      "iztro": "Ngọ"
+     },
+     "Mùi": {
+      "ncc": "Mão",
+      "108s.tw": "Mão",
+      "iztro": "Mão"
+     },
+     "Thân": {
+      "ncc": "Tý",
+      "108s.tw": "Tý",
+      "iztro": "Tý"
+     },
+     "Dậu": {
+      "ncc": "Dậu",
+      "108s.tw": "Dậu",
+      "iztro": "Dậu"
+     },
+     "Tuất": {
+      "ncc": "Ngọ",
+      "108s.tw": "Ngọ",
+      "iztro": "Ngọ"
+     },
+     "Hợi": {
+      "ncc": "Mão",
+      "108s.tw": "Mão",
+      "iztro": "Mão"
+     }
+    },
+    "viTri12x12_nguonTrungQuoc (ncc = 108s.tw = iztro)": {
+     "Dần": {
+      "Tướng Tinh": "Ngọ",
+      "Bàn An": "Mùi",
+      "Tuế Dịch": "Thân",
+      "Tức Thần": "Dậu",
+      "Hoa Cái (vòng Tướng Tinh)": "Tuất",
+      "Kiếp Sát (vòng Tướng Tinh)": "Hợi",
+      "Tai Sát": "Tý",
+      "Thiên Sát": "Sửu",
+      "Chỉ Bối": "Dần",
+      "Hàm Trì (vòng Tướng Tinh)": "Mão",
+      "Nguyệt Sát": "Thìn",
+      "Vong Thần": "Tỵ"
+     },
+     "Ngọ": {
+      "Tướng Tinh": "Ngọ",
+      "Bàn An": "Mùi",
+      "Tuế Dịch": "Thân",
+      "Tức Thần": "Dậu",
+      "Hoa Cái (vòng Tướng Tinh)": "Tuất",
+      "Kiếp Sát (vòng Tướng Tinh)": "Hợi",
+      "Tai Sát": "Tý",
+      "Thiên Sát": "Sửu",
+      "Chỉ Bối": "Dần",
+      "Hàm Trì (vòng Tướng Tinh)": "Mão",
+      "Nguyệt Sát": "Thìn",
+      "Vong Thần": "Tỵ"
+     },
+     "Tuất": {
+      "Tướng Tinh": "Ngọ",
+      "Bàn An": "Mùi",
+      "Tuế Dịch": "Thân",
+      "Tức Thần": "Dậu",
+      "Hoa Cái (vòng Tướng Tinh)": "Tuất",
+      "Kiếp Sát (vòng Tướng Tinh)": "Hợi",
+      "Tai Sát": "Tý",
+      "Thiên Sát": "Sửu",
+      "Chỉ Bối": "Dần",
+      "Hàm Trì (vòng Tướng Tinh)": "Mão",
+      "Nguyệt Sát": "Thìn",
+      "Vong Thần": "Tỵ"
+     },
+     "Thân": {
+      "Tướng Tinh": "Tý",
+      "Bàn An": "Sửu",
+      "Tuế Dịch": "Dần",
+      "Tức Thần": "Mão",
+      "Hoa Cái (vòng Tướng Tinh)": "Thìn",
+      "Kiếp Sát (vòng Tướng Tinh)": "Tỵ",
+      "Tai Sát": "Ngọ",
+      "Thiên Sát": "Mùi",
+      "Chỉ Bối": "Thân",
+      "Hàm Trì (vòng Tướng Tinh)": "Dậu",
+      "Nguyệt Sát": "Tuất",
+      "Vong Thần": "Hợi"
+     },
+     "Tý": {
+      "Tướng Tinh": "Tý",
+      "Bàn An": "Sửu",
+      "Tuế Dịch": "Dần",
+      "Tức Thần": "Mão",
+      "Hoa Cái (vòng Tướng Tinh)": "Thìn",
+      "Kiếp Sát (vòng Tướng Tinh)": "Tỵ",
+      "Tai Sát": "Ngọ",
+      "Thiên Sát": "Mùi",
+      "Chỉ Bối": "Thân",
+      "Hàm Trì (vòng Tướng Tinh)": "Dậu",
+      "Nguyệt Sát": "Tuất",
+      "Vong Thần": "Hợi"
+     },
+     "Thìn": {
+      "Tướng Tinh": "Tý",
+      "Bàn An": "Sửu",
+      "Tuế Dịch": "Dần",
+      "Tức Thần": "Mão",
+      "Hoa Cái (vòng Tướng Tinh)": "Thìn",
+      "Kiếp Sát (vòng Tướng Tinh)": "Tỵ",
+      "Tai Sát": "Ngọ",
+      "Thiên Sát": "Mùi",
+      "Chỉ Bối": "Thân",
+      "Hàm Trì (vòng Tướng Tinh)": "Dậu",
+      "Nguyệt Sát": "Tuất",
+      "Vong Thần": "Hợi"
+     },
+     "Tỵ": {
+      "Tướng Tinh": "Dậu",
+      "Bàn An": "Tuất",
+      "Tuế Dịch": "Hợi",
+      "Tức Thần": "Tý",
+      "Hoa Cái (vòng Tướng Tinh)": "Sửu",
+      "Kiếp Sát (vòng Tướng Tinh)": "Dần",
+      "Tai Sát": "Mão",
+      "Thiên Sát": "Thìn",
+      "Chỉ Bối": "Tỵ",
+      "Hàm Trì (vòng Tướng Tinh)": "Ngọ",
+      "Nguyệt Sát": "Mùi",
+      "Vong Thần": "Thân"
+     },
+     "Dậu": {
+      "Tướng Tinh": "Dậu",
+      "Bàn An": "Tuất",
+      "Tuế Dịch": "Hợi",
+      "Tức Thần": "Tý",
+      "Hoa Cái (vòng Tướng Tinh)": "Sửu",
+      "Kiếp Sát (vòng Tướng Tinh)": "Dần",
+      "Tai Sát": "Mão",
+      "Thiên Sát": "Thìn",
+      "Chỉ Bối": "Tỵ",
+      "Hàm Trì (vòng Tướng Tinh)": "Ngọ",
+      "Nguyệt Sát": "Mùi",
+      "Vong Thần": "Thân"
+     },
+     "Sửu": {
+      "Tướng Tinh": "Dậu",
+      "Bàn An": "Tuất",
+      "Tuế Dịch": "Hợi",
+      "Tức Thần": "Tý",
+      "Hoa Cái (vòng Tướng Tinh)": "Sửu",
+      "Kiếp Sát (vòng Tướng Tinh)": "Dần",
+      "Tai Sát": "Mão",
+      "Thiên Sát": "Thìn",
+      "Chỉ Bối": "Tỵ",
+      "Hàm Trì (vòng Tướng Tinh)": "Ngọ",
+      "Nguyệt Sát": "Mùi",
+      "Vong Thần": "Thân"
+     },
+     "Hợi": {
+      "Tướng Tinh": "Mão",
+      "Bàn An": "Thìn",
+      "Tuế Dịch": "Tỵ",
+      "Tức Thần": "Ngọ",
+      "Hoa Cái (vòng Tướng Tinh)": "Mùi",
+      "Kiếp Sát (vòng Tướng Tinh)": "Thân",
+      "Tai Sát": "Dậu",
+      "Thiên Sát": "Tuất",
+      "Chỉ Bối": "Hợi",
+      "Hàm Trì (vòng Tướng Tinh)": "Tý",
+      "Nguyệt Sát": "Sửu",
+      "Vong Thần": "Dần"
+     },
+     "Mão": {
+      "Tướng Tinh": "Mão",
+      "Bàn An": "Thìn",
+      "Tuế Dịch": "Tỵ",
+      "Tức Thần": "Ngọ",
+      "Hoa Cái (vòng Tướng Tinh)": "Mùi",
+      "Kiếp Sát (vòng Tướng Tinh)": "Thân",
+      "Tai Sát": "Dậu",
+      "Thiên Sát": "Tuất",
+      "Chỉ Bối": "Hợi",
+      "Hàm Trì (vòng Tướng Tinh)": "Tý",
+      "Nguyệt Sát": "Sửu",
+      "Vong Thần": "Dần"
+     },
+     "Mùi": {
+      "Tướng Tinh": "Mão",
+      "Bàn An": "Thìn",
+      "Tuế Dịch": "Tỵ",
+      "Tức Thần": "Ngọ",
+      "Hoa Cái (vòng Tướng Tinh)": "Mùi",
+      "Kiếp Sát (vòng Tướng Tinh)": "Thân",
+      "Tai Sát": "Dậu",
+      "Thiên Sát": "Tuất",
+      "Chỉ Bối": "Hợi",
+      "Hàm Trì (vòng Tướng Tinh)": "Tý",
+      "Nguyệt Sát": "Sửu",
+      "Vong Thần": "Dần"
+     }
+    },
+    "ToanTap_QNB_cacSaoTrungKiem": {
+     "Tý": {
+      "§54 Kiếp Sát": "Tỵ",
+      "§54 Tai Sát": "Ngọ",
+      "§54 Thiên Sát": "Mùi",
+      "§57 Kiếp Sát": "Tỵ",
+      "§57 Thiên Sát": "Ngọ",
+      "§57 Địa Sát": "Mùi",
+      "§57 Nguyệt Sát": "Dậu",
+      "§57 Vong Thần": "Tuất",
+      "§57 Tướng Tinh": "Hợi",
+      "§57 Phan An": "Tý",
+      "§57 Hoa Cái": "Thìn",
+      "§58 Chỉ Bối": "Thân",
+      "iztro Kiếp Sát": "Tỵ",
+      "iztro Tai Sát": "Ngọ",
+      "iztro Thiên Sát": "Mùi",
+      "iztro Chỉ Bối": "Thân",
+      "iztro Hàm Trì": "Dậu",
+      "iztro Nguyệt Sát": "Tuất",
+      "iztro Vong Thần": "Hợi",
+      "iztro Tướng Tinh": "Tý",
+      "iztro Bàn An": "Sửu",
+      "iztro Hoa Cái": "Thìn"
+     },
+     "Sửu": {
+      "§54 Kiếp Sát": "Dần",
+      "§54 Tai Sát": "Mão",
+      "§54 Thiên Sát": "Thìn",
+      "§57 Kiếp Sát": "Dần",
+      "§57 Thiên Sát": "Mão",
+      "§57 Địa Sát": "Thìn",
+      "§57 Nguyệt Sát": "Ngọ",
+      "§57 Vong Thần": "Mùi",
+      "§57 Tướng Tinh": "Thân",
+      "§57 Phan An": "Dậu",
+      "§57 Hoa Cái": "Sửu",
+      "§58 Chỉ Bối": "Tỵ",
+      "iztro Kiếp Sát": "Dần",
+      "iztro Tai Sát": "Mão",
+      "iztro Thiên Sát": "Thìn",
+      "iztro Chỉ Bối": "Tỵ",
+      "iztro Hàm Trì": "Ngọ",
+      "iztro Nguyệt Sát": "Mùi",
+      "iztro Vong Thần": "Thân",
+      "iztro Tướng Tinh": "Dậu",
+      "iztro Bàn An": "Tuất",
+      "iztro Hoa Cái": "Sửu"
+     },
+     "Dần": {
+      "§54 Kiếp Sát": "Hợi",
+      "§54 Tai Sát": "Tý",
+      "§54 Thiên Sát": "Sửu",
+      "§57 Kiếp Sát": "Hợi",
+      "§57 Thiên Sát": "Tý",
+      "§57 Địa Sát": "Sửu",
+      "§57 Nguyệt Sát": "Mão",
+      "§57 Vong Thần": "Thìn",
+      "§57 Tướng Tinh": "Tỵ",
+      "§57 Phan An": "Ngọ",
+      "§57 Hoa Cái": "Tuất",
+      "§58 Chỉ Bối": "Dần",
+      "iztro Kiếp Sát": "Hợi",
+      "iztro Tai Sát": "Tý",
+      "iztro Thiên Sát": "Sửu",
+      "iztro Chỉ Bối": "Dần",
+      "iztro Hàm Trì": "Mão",
+      "iztro Nguyệt Sát": "Thìn",
+      "iztro Vong Thần": "Tỵ",
+      "iztro Tướng Tinh": "Ngọ",
+      "iztro Bàn An": "Mùi",
+      "iztro Hoa Cái": "Tuất"
+     },
+     "Mão": {
+      "§54 Kiếp Sát": "Thân",
+      "§54 Tai Sát": "Dậu",
+      "§54 Thiên Sát": "Tuất",
+      "§57 Kiếp Sát": "Thân",
+      "§57 Thiên Sát": "Dậu",
+      "§57 Địa Sát": "Tuất",
+      "§57 Nguyệt Sát": "Tý",
+      "§57 Vong Thần": "Sửu",
+      "§57 Tướng Tinh": "Dần",
+      "§57 Phan An": "Mão",
+      "§57 Hoa Cái": "Mùi",
+      "§58 Chỉ Bối": "Hợi",
+      "iztro Kiếp Sát": "Thân",
+      "iztro Tai Sát": "Dậu",
+      "iztro Thiên Sát": "Tuất",
+      "iztro Chỉ Bối": "Hợi",
+      "iztro Hàm Trì": "Tý",
+      "iztro Nguyệt Sát": "Sửu",
+      "iztro Vong Thần": "Dần",
+      "iztro Tướng Tinh": "Mão",
+      "iztro Bàn An": "Thìn",
+      "iztro Hoa Cái": "Mùi"
+     },
+     "Thìn": {
+      "§54 Kiếp Sát": "Tỵ",
+      "§54 Tai Sát": "Ngọ",
+      "§54 Thiên Sát": "Mùi",
+      "§57 Kiếp Sát": "Tỵ",
+      "§57 Thiên Sát": "Ngọ",
+      "§57 Địa Sát": "Mùi",
+      "§57 Nguyệt Sát": "Dậu",
+      "§57 Vong Thần": "Tuất",
+      "§57 Tướng Tinh": "Hợi",
+      "§57 Phan An": "Tý",
+      "§57 Hoa Cái": "Thìn",
+      "§58 Chỉ Bối": "Thân",
+      "iztro Kiếp Sát": "Tỵ",
+      "iztro Tai Sát": "Ngọ",
+      "iztro Thiên Sát": "Mùi",
+      "iztro Chỉ Bối": "Thân",
+      "iztro Hàm Trì": "Dậu",
+      "iztro Nguyệt Sát": "Tuất",
+      "iztro Vong Thần": "Hợi",
+      "iztro Tướng Tinh": "Tý",
+      "iztro Bàn An": "Sửu",
+      "iztro Hoa Cái": "Thìn"
+     },
+     "Tỵ": {
+      "§54 Kiếp Sát": "Dần",
+      "§54 Tai Sát": "Mão",
+      "§54 Thiên Sát": "Thìn",
+      "§57 Kiếp Sát": "Dần",
+      "§57 Thiên Sát": "Mão",
+      "§57 Địa Sát": "Thìn",
+      "§57 Nguyệt Sát": "Ngọ",
+      "§57 Vong Thần": "Mùi",
+      "§57 Tướng Tinh": "Thân",
+      "§57 Phan An": "Dậu",
+      "§57 Hoa Cái": "Sửu",
+      "§58 Chỉ Bối": "Tỵ",
+      "iztro Kiếp Sát": "Dần",
+      "iztro Tai Sát": "Mão",
+      "iztro Thiên Sát": "Thìn",
+      "iztro Chỉ Bối": "Tỵ",
+      "iztro Hàm Trì": "Ngọ",
+      "iztro Nguyệt Sát": "Mùi",
+      "iztro Vong Thần": "Thân",
+      "iztro Tướng Tinh": "Dậu",
+      "iztro Bàn An": "Tuất",
+      "iztro Hoa Cái": "Sửu"
+     },
+     "Ngọ": {
+      "§54 Kiếp Sát": "Hợi",
+      "§54 Tai Sát": "Tý",
+      "§54 Thiên Sát": "Sửu",
+      "§57 Kiếp Sát": "Hợi",
+      "§57 Thiên Sát": "Tý",
+      "§57 Địa Sát": "Sửu",
+      "§57 Nguyệt Sát": "Mão",
+      "§57 Vong Thần": "Thìn",
+      "§57 Tướng Tinh": "Tỵ",
+      "§57 Phan An": "Ngọ",
+      "§57 Hoa Cái": "Tuất",
+      "§58 Chỉ Bối": "Dần",
+      "iztro Kiếp Sát": "Hợi",
+      "iztro Tai Sát": "Tý",
+      "iztro Thiên Sát": "Sửu",
+      "iztro Chỉ Bối": "Dần",
+      "iztro Hàm Trì": "Mão",
+      "iztro Nguyệt Sát": "Thìn",
+      "iztro Vong Thần": "Tỵ",
+      "iztro Tướng Tinh": "Ngọ",
+      "iztro Bàn An": "Mùi",
+      "iztro Hoa Cái": "Tuất"
+     },
+     "Mùi": {
+      "§54 Kiếp Sát": "Thân",
+      "§54 Tai Sát": "Dậu",
+      "§54 Thiên Sát": "Tuất",
+      "§57 Kiếp Sát": "Thân",
+      "§57 Thiên Sát": "Dậu",
+      "§57 Địa Sát": "Tuất",
+      "§57 Nguyệt Sát": "Tý",
+      "§57 Vong Thần": "Sửu",
+      "§57 Tướng Tinh": "Dần",
+      "§57 Phan An": "Mão",
+      "§57 Hoa Cái": "Mùi",
+      "§58 Chỉ Bối": "Hợi",
+      "iztro Kiếp Sát": "Thân",
+      "iztro Tai Sát": "Dậu",
+      "iztro Thiên Sát": "Tuất",
+      "iztro Chỉ Bối": "Hợi",
+      "iztro Hàm Trì": "Tý",
+      "iztro Nguyệt Sát": "Sửu",
+      "iztro Vong Thần": "Dần",
+      "iztro Tướng Tinh": "Mão",
+      "iztro Bàn An": "Thìn",
+      "iztro Hoa Cái": "Mùi"
+     },
+     "Thân": {
+      "§54 Kiếp Sát": "Tỵ",
+      "§54 Tai Sát": "Ngọ",
+      "§54 Thiên Sát": "Mùi",
+      "§57 Kiếp Sát": "Tỵ",
+      "§57 Thiên Sát": "Ngọ",
+      "§57 Địa Sát": "Mùi",
+      "§57 Nguyệt Sát": "Dậu",
+      "§57 Vong Thần": "Tuất",
+      "§57 Tướng Tinh": "Hợi",
+      "§57 Phan An": "Tý",
+      "§57 Hoa Cái": "Thìn",
+      "§58 Chỉ Bối": "Thân",
+      "iztro Kiếp Sát": "Tỵ",
+      "iztro Tai Sát": "Ngọ",
+      "iztro Thiên Sát": "Mùi",
+      "iztro Chỉ Bối": "Thân",
+      "iztro Hàm Trì": "Dậu",
+      "iztro Nguyệt Sát": "Tuất",
+      "iztro Vong Thần": "Hợi",
+      "iztro Tướng Tinh": "Tý",
+      "iztro Bàn An": "Sửu",
+      "iztro Hoa Cái": "Thìn"
+     },
+     "Dậu": {
+      "§54 Kiếp Sát": "Dần",
+      "§54 Tai Sát": "Mão",
+      "§54 Thiên Sát": "Thìn",
+      "§57 Kiếp Sát": "Dần",
+      "§57 Thiên Sát": "Mão",
+      "§57 Địa Sát": "Thìn",
+      "§57 Nguyệt Sát": "Ngọ",
+      "§57 Vong Thần": "Mùi",
+      "§57 Tướng Tinh": "Thân",
+      "§57 Phan An": "Dậu",
+      "§57 Hoa Cái": "Sửu",
+      "§58 Chỉ Bối": "Tỵ",
+      "iztro Kiếp Sát": "Dần",
+      "iztro Tai Sát": "Mão",
+      "iztro Thiên Sát": "Thìn",
+      "iztro Chỉ Bối": "Tỵ",
+      "iztro Hàm Trì": "Ngọ",
+      "iztro Nguyệt Sát": "Mùi",
+      "iztro Vong Thần": "Thân",
+      "iztro Tướng Tinh": "Dậu",
+      "iztro Bàn An": "Tuất",
+      "iztro Hoa Cái": "Sửu"
+     },
+     "Tuất": {
+      "§54 Kiếp Sát": "Hợi",
+      "§54 Tai Sát": "Tý",
+      "§54 Thiên Sát": "Sửu",
+      "§57 Kiếp Sát": "Hợi",
+      "§57 Thiên Sát": "Tý",
+      "§57 Địa Sát": "Sửu",
+      "§57 Nguyệt Sát": "Mão",
+      "§57 Vong Thần": "Thìn",
+      "§57 Tướng Tinh": "Tỵ",
+      "§57 Phan An": "Ngọ",
+      "§57 Hoa Cái": "Tuất",
+      "§58 Chỉ Bối": "Dần",
+      "iztro Kiếp Sát": "Hợi",
+      "iztro Tai Sát": "Tý",
+      "iztro Thiên Sát": "Sửu",
+      "iztro Chỉ Bối": "Dần",
+      "iztro Hàm Trì": "Mão",
+      "iztro Nguyệt Sát": "Thìn",
+      "iztro Vong Thần": "Tỵ",
+      "iztro Tướng Tinh": "Ngọ",
+      "iztro Bàn An": "Mùi",
+      "iztro Hoa Cái": "Tuất"
+     },
+     "Hợi": {
+      "§54 Kiếp Sát": "Thân",
+      "§54 Tai Sát": "Dậu",
+      "§54 Thiên Sát": "Tuất",
+      "§57 Kiếp Sát": "Thân",
+      "§57 Thiên Sát": "Dậu",
+      "§57 Địa Sát": "Tuất",
+      "§57 Nguyệt Sát": "Tý",
+      "§57 Vong Thần": "Sửu",
+      "§57 Tướng Tinh": "Dần",
+      "§57 Phan An": "Mão",
+      "§57 Hoa Cái": "Mùi",
+      "§58 Chỉ Bối": "Hợi",
+      "iztro Kiếp Sát": "Thân",
+      "iztro Tai Sát": "Dậu",
+      "iztro Thiên Sát": "Tuất",
+      "iztro Chỉ Bối": "Hợi",
+      "iztro Hàm Trì": "Tý",
+      "iztro Nguyệt Sát": "Sửu",
+      "iztro Vong Thần": "Dần",
+      "iztro Tướng Tinh": "Mão",
+      "iztro Bàn An": "Thìn",
+      "iztro Hoa Cái": "Mùi"
+     }
+    }
+   },
+   "nguon": [
+    {
+     "loai": "trang web",
+     "url": "https://www.ncc.com.tw/fate/paleo/gv/gv_15.htm",
+     "ten": "ncc.com.tw — 安星訣: 安流年將前諸星 (按流年地支起將星)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/ncc.com.tw/gv-15-an-tinh-quyet.txt",
+     "trich": "安流年將前諸星 (按流年地支起將星)\n\n寅午戍年將星午, 申子辰年子將星, 巳酉丑將酉上駐, 亥卯未將卯上停\n\n攀鞍歲驛並息神, 華蓋劫煞災煞輕, 天煞指背咸池續, 月煞亡神次第行"
+    },
+    {
+     "loai": "trang web",
+     "url": "https://www.108s.tw/article/info/101",
+     "ten": "星林學苑 108s.tw — 紫微斗數手工排盤，第十五步驟：安將前十二星",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/108s.tw/article-info-101-an-tuong-truoc-12-sao.txt",
+     "trich": "★「生年」安將前十二星，先依據生年地支起將星，對照表如下：\n生年地支為寅、午、戌，將星定位在午位。\n生年地支為申、子、辰，將星定位在子位。\n生年地支為巳、酉、丑，將星定位在酉位。\n生年地支為亥、卯、未，將星定位在卯位。\n不分男女陰陽，一律順行，將星>攀鞍>歲驛>息神>華蓋>劫煞>災煞>天煞>指背>咸池>月煞>亡神。"
+    },
+    {
+     "loai": "trang web",
+     "url": "https://www.hokming.com/zi-wei-1.htm",
+     "ten": "hokming.com — 紫微斗數總訣註解 (chỉ danh sách thứ tự 將前諸星)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hokming.com/zi-wei-1-tong-quyet-chu-giai.txt",
+     "trich": "流年將前諸星︰將星、攀鞍、歲驛、息神、華蓋、劫煞、災煞、天煞、指背、咸池、月煞、亡神。"
+    },
+    {
+     "loai": "trang web",
+     "url": "https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html",
+     "ten": "hocvienlyso.org — Chương 4 (42) An Tướng Tiền Chư Tinh (quyết + dịch nghĩa)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.txt",
+     "trich": "(42) An Tướng Tiền Chư Tinh\n\nKhẩu quyết an Tướng Tiền Chư Tinh theo chi của năm lưu niên.\n\nNguyên Văn:\n\nTướng Tinh tam hợp khởi vượng địa;\n\nPhan An Tuế Dịch Tức Thần phương.\n\nHoa Cái Kiếp Tai tam sát;\n\nChỉ Bối Hàm Trì Nguyệt Sát Vong.\n\nDịch Nghĩa:\n\nTướng Tinh khởi ở cung vượng tam hợp;\n\nRồi đến Phan An, Tuế Dịch, Tức Thần.\n\nHoa Cái, Kiếp Sát, Tai Sát, Thiên Sát;\n\nChỉ Bối, Hàm Trì, Nguyệt Sát, Vong Thần.",
+     "ghiChu": "\"Tướng Tinh khởi ở cung vượng tam hợp\" = cung Đế Vượng của tam hợp (Dần Ngọ Tuất→Ngọ, Thân Tý Thìn→Tý, Tỵ Dậu Sửu→Dậu, Hợi Mão Mùi→Mão)."
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html",
+     "ten": "Toàn Tập (QNB) §54 Định Lưu Sát; §57 các dòng Kiếp Sát/Thiên Sát/Địa Sát/Nguyệt Sát/Vong Thần/Tướng Tinh/Phan An/Hoa Cái; §58 Chỉ Bối sát (đoạn 1/10)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.txt",
+     "trich": "54. Định Lưu Sát quyết\n\nDần Ngọ Tuất, Sát tại bắc phương Hợi Tý Sửu,\n\nHợi Mão Mùi, sát tại tây phương Thân Dậu Tuất,\n\nThân Tý Thìn, sát tại nam phương Tị Ngọ Mùi,\n\nTị Dậu Sửu, sát tại đông phương Dần Mão Thìn.\n\nLấy Địa Chi năm Lưu Niên làm chủ, giả như Lưu Niên thuộc các năm Dần Ngọ Tuất thì an Sát tại các cung Hợi Tý Sửu, ngoài ra cứ phỏng theo đó.\n\nQNB chú: thực ra đây chính là vị trí của các sao Kiếp Sát, Đại Sát (Tai Sát) và Thiên Sát của vòng Tướng Tinh an theo Tam Hợp Cục."
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html",
+     "ten": "Toàn Tập (QNB) §54 Định Lưu Sát; §57 các dòng Kiếp Sát/Thiên Sát/Địa Sát/Nguyệt Sát/Vong Thần/Tướng Tinh/Phan An/Hoa Cái; §58 Chỉ Bối sát (đoạn 2/10)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.txt",
+     "trich": "Kiếp Sát chủ cướp đường: lần lượt từng năm từ Tý đến Hợi sẽ nhảy qua các vị trí “Tị Dần Hợi Thân”."
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html",
+     "ten": "Toàn Tập (QNB) §54 Định Lưu Sát; §57 các dòng Kiếp Sát/Thiên Sát/Địa Sát/Nguyệt Sát/Vong Thần/Tướng Tinh/Phan An/Hoa Cái; §58 Chỉ Bối sát (đoạn 3/10)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.txt",
+     "trich": "Thiên Sát chủ hung ách: lần lượt từng năm từ Tý đến Hợi sẽ nhảy qua các vị trí “Ngọ Mão Tý Dậu”."
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html",
+     "ten": "Toàn Tập (QNB) §54 Định Lưu Sát; §57 các dòng Kiếp Sát/Thiên Sát/Địa Sát/Nguyệt Sát/Vong Thần/Tướng Tinh/Phan An/Hoa Cái; §58 Chỉ Bối sát (đoạn 4/10)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.txt",
+     "trich": "Địa Sát chủ hung ách: lần lượt từng năm từ Tý đến Hợi sẽ nhảy qua các vị trí “Mùi Thìn Sửu Tuất”."
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html",
+     "ten": "Toàn Tập (QNB) §54 Định Lưu Sát; §57 các dòng Kiếp Sát/Thiên Sát/Địa Sát/Nguyệt Sát/Vong Thần/Tướng Tinh/Phan An/Hoa Cái; §58 Chỉ Bối sát (đoạn 5/10)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.txt",
+     "trich": "Nguyệt Sát tai nạn một tháng: lần lượt từng năm từ Tý đến Hợi sẽ nhảy qua các vị trí “Dậu Ngọ Mão Tý”."
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html",
+     "ten": "Toàn Tập (QNB) §54 Định Lưu Sát; §57 các dòng Kiếp Sát/Thiên Sát/Địa Sát/Nguyệt Sát/Vong Thần/Tướng Tinh/Phan An/Hoa Cái; §58 Chỉ Bối sát (đoạn 6/10)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.txt",
+     "trich": "Vong Thần tử vong: lần lượt từng năm từ Tý đến Hợi sẽ nhảy qua các vị trí “Tuất Mùi Thìn Sửu”."
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html",
+     "ten": "Toàn Tập (QNB) §54 Định Lưu Sát; §57 các dòng Kiếp Sát/Thiên Sát/Địa Sát/Nguyệt Sát/Vong Thần/Tướng Tinh/Phan An/Hoa Cái; §58 Chỉ Bối sát (đoạn 7/10)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.txt",
+     "trich": "Tướng Tinh binh nghiệp chính trị: lần lượt từng năm từ Tý đến Hợi sẽ nhảy qua các vị trí “Hợi Thân Tị Dần”."
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html",
+     "ten": "Toàn Tập (QNB) §54 Định Lưu Sát; §57 các dòng Kiếp Sát/Thiên Sát/Địa Sát/Nguyệt Sát/Vong Thần/Tướng Tinh/Phan An/Hoa Cái; §58 Chỉ Bối sát (đoạn 8/10)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.txt",
+     "trich": "Phan An tùy theo xa giá: lần lượt từng năm từ Tý đến Hợi sẽ nhảy qua các vị trí “Tý Dậu Ngọ Mão”."
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html",
+     "ten": "Toàn Tập (QNB) §54 Định Lưu Sát; §57 các dòng Kiếp Sát/Thiên Sát/Địa Sát/Nguyệt Sát/Vong Thần/Tướng Tinh/Phan An/Hoa Cái; §58 Chỉ Bối sát (đoạn 9/10)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.txt",
+     "trich": "Hoa Cái cao ngạo: lần lượt từng năm từ Tý đến Hợi sẽ nhảy qua các vị trí “Thìn – Sửu – Tuất – Mùi”."
+    },
+    {
+     "loai": "giáo trình",
+     "url": "https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html",
+     "ten": "Toàn Tập (QNB) §54 Định Lưu Sát; §57 các dòng Kiếp Sát/Thiên Sát/Địa Sát/Nguyệt Sát/Vong Thần/Tướng Tinh/Phan An/Hoa Cái; §58 Chỉ Bối sát (đoạn 10/10)",
+     "truyCap": "2026-12-27",
+     "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.txt",
+     "trich": "* Chỉ Bối sát\n\nThân Tý Thìn nhân kiến Thân thị,\n\nHợi Mão Mùi sinh nhân kiến Hợi,\n\nDần Ngọ Tuất nhân hựu phùng Dần,\n\nTị Dậu Sửu nhân hựu kiến Tị."
+    }
+   ],
+   "lechVoiIztro": "Thứ tự 12 sao: ncc, 108s.tw, hokming, hocvienlyso Chương 4 đều đúng thứ tự iztro (12/12 tên, cùng chiều thuận). Cung khởi Tướng Tinh theo nhóm chi năm: ncc 12/12, 108s.tw 12/12. Bàn 12×12: ncc 144/144 ô, 108s.tw 144/144 ô khớp iztro. Đối chiếu riêng với Toàn Tập (bảng thần sát lưu niên): §54 Kiếp Sát/Tai Sát/Thiên Sát 36/36 ô khớp; §57 Kiếp Sát 12/12, Hoa Cái 12/12, §58 Chỉ Bối 12/12 khớp. LỆCH TÊN/VỊ TRÍ ở §57: 'Thiên Sát' của Toàn Tập nằm đúng chỗ Tai Sát iztro (12/12; với Thiên Sát iztro 0/12), 'Địa Sát' = chỗ Thiên Sát iztro (12/12), 'Nguyệt Sát' = chỗ Hàm Trì iztro (12/12; với Nguyệt Sát iztro 0/12), 'Vong Thần' = chỗ Nguyệt Sát iztro (12/12), 'Phan An' = chỗ Tướng Tinh iztro (12/12), 'Tướng Tinh' của Toàn Tập (Hợi/Thân/Tỵ/Dần) 0/12 (nằm đối xung Kiếp Sát).",
+   "ghiChu": "Không tìm thấy khẩu quyết 將前 trong cổ thư Wikisource (全書 và 全集 đều không có). Vòng Tướng Tinh trong engine hiện lấy từ iztro; nguồn văn bản phù hợp nhất để ghi khoQuyet: quyết ncc/fushantang (\"寅午戍年將星午…\") hoặc bản dịch Chương 4 (\"Tướng Tinh tam hợp khởi vượng địa…\"). Bảng §57 của Toàn Tập là danh sách thần sát khác hệ tên — không dùng để an vòng Tướng Tinh."
+  }
+ },
+ "giaoTrinhTaiThem": [
+  {
+   "ten": "Chương 6: Đại Hạn",
+   "url": "https://hocvienlyso.org/chuong-6-dai-han.html",
+   "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-6-dai-han.txt"
+  },
+  {
+   "ten": "Chương 7: Lưu Đại Hạn",
+   "url": "https://hocvienlyso.org/chuong-7-luu-dai-han.html",
+   "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-7-luu-dai-han.txt"
+  },
+  {
+   "ten": "Chương 8: Lưu Niên Tiểu Hạn",
+   "url": "https://hocvienlyso.org/chuong-8-luu-nien-tieu-han.html",
+   "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-8-luu-nien-tieu-han.txt"
+  },
+  {
+   "ten": "Chương 9: Lưu Nguyệt Hạn",
+   "url": "https://hocvienlyso.org/chuong-9-luu-nguyet-han.html",
+   "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-9-luu-nguyet-han.txt"
+  },
+  {
+   "ten": "Chương 31: Làm Sao Để Suy Đoán Vận Lưu Niên",
+   "url": "https://hocvienlyso.org/chuong-31-lam-sao-de-suy-doan-van-luu-nien.html",
+   "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-31-lam-sao-de-suy-doan-van-luu-nien.txt"
+  },
+  {
+   "ten": "Chương 39: Ảnh Hưởng Của Những Sao Lưu Động",
+   "url": "https://hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.html",
+   "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-39-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.txt"
+  },
+  {
+   "ten": "Lưu tinh",
+   "url": "https://hocvienlyso.org/luu-tinh.html",
+   "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/luu-tinh.txt"
+  },
+  {
+   "ten": "Lưu niên",
+   "url": "https://hocvienlyso.org/luu-nien.html",
+   "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/luu-nien.txt"
+  },
+  {
+   "ten": "Cách xem ĐẠI HẠN, TIỂU HẠN trong Tử Vi (Phong Nguyên)",
+   "url": "https://hocvienlyso.org/cach-xem-dai-han-tieu-han-trong-tu-vi.html",
+   "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/cach-xem-dai-han-tieu-han-trong-tu-vi.txt"
+  },
+  {
+   "ten": "Luận tiểu hạn",
+   "url": "https://hocvienlyso.org/luan-tieu-han.html",
+   "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/luan-tieu-han.txt"
+  },
+  {
+   "ten": "Agape- Thêm phần coi tiểu hạn",
+   "url": "https://hocvienlyso.org/agape-them-phan-coi-tieu-han.html",
+   "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/agape-them-phan-coi-tieu-han.txt"
+  },
+  {
+   "ten": "Ghi chú về phép định Tiểu hạn (Vương Đình Chi)",
+   "url": "https://hocvienlyso.org/ghi-chu-ve-phep-dinh-tieu-han-trong-tu-vi-dau-so.html",
+   "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/ghi-chu-ve-phep-dinh-tieu-han-trong-tu-vi-dau-so.txt"
+  },
+  {
+   "ten": "Chương 38: Luận Về Sao Lưu Hà – Thiên Trù",
+   "url": "https://hocvienlyso.org/chuong-38-luan-ve-sao-luu-ha-thien-tru.html",
+   "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-38-luan-ve-sao-luu-ha-thien-tru.txt"
+  },
+  {
+   "ten": "BÀN VỀ MỆNH CHỦ – THÂN CHỦ",
+   "url": "https://hocvienlyso.org/ban-ve-menh-chu-than-chu-trong-tu-vi-dau-so.html",
+   "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/ban-ve-menh-chu-than-chu-trong-tu-vi-dau-so.txt"
+  },
+  {
+   "ten": "Chương 3: An Sao Lá Số Tử Vi (Phần 1)",
+   "url": "https://hocvienlyso.org/chuong-3-an-sao-la-so-tu-vi-phan-1.html",
+   "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-3-an-sao-la-so-tu-vi-phan-1.txt"
+  },
+  {
+   "ten": "Chương 4: An Sao Lá Số Tử Vi (Phần 2)",
+   "url": "https://hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.html",
+   "raw": "raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-4-an-sao-la-so-tu-vi-phan-2.txt"
+  },
+  {
+   "ten": "Kinh nghiệm luận đoán tiểu hạn (Minh Tuệ, 2017-11-15)",
+   "url": "https://tuvisaigon.vn/kinh-nghiem-luan-doan-tieu-han.html",
+   "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/kinh-nghiem-luan-doan-tieu-han.txt"
+  },
+  {
+   "ten": "Tự học tử vi bài 17: KHÁI NIỆM CƠ BẢN VỀ TINH DIỆU (2017-11-26)",
+   "url": "https://tuvisaigon.vn/tu-hoc-tu-vi-bai-17-khai-niem-co-ban-ve-tinh-dieu.html",
+   "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/tu-hoc-tu-vi-bai-17-khai-niem-co-ban-ve-tinh-dieu.txt"
+  },
+  {
+   "ten": "Học tử vi: Phú Tử Vi Thông Thơ",
+   "url": "https://tuvisaigon.vn/hoc-tu-vi-phu-tu-vi-thong-tho.html",
+   "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/hoc-tu-vi-phu-tu-vi-thong-tho.txt"
+  },
+  {
+   "ten": "Những thuật ngữ trong Tử vi",
+   "url": "https://tuvisaigon.vn/nhung-thuat-ngu-trong-tu-vi.html",
+   "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/nhung-thuat-ngu-trong-tu-vi.txt"
+  },
+  {
+   "ten": "Sao Âm sát trong Tử vi",
+   "url": "https://tuvisaigon.vn/sao-am-sat-trong-tu-vi.html",
+   "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/sao-am-sat-trong-tu-vi.txt"
+  },
+  {
+   "ten": "Sao Phi Liêm – trích Tử vi diễn nghĩa",
+   "url": "https://tuvisaigon.vn/sao-phi-liem-trich-tu-vi-dien-nghia.html",
+   "raw": "raw/tu-vi-giao-trinh/tuvisaigon.vn/sao-phi-liem-trich-tu-vi-dien-nghia.txt"
+  }
+ ],
+ "khongTimThay": [
+  {
+   "ten": "Bảng an \"Lưu niên Văn Tinh\" (Bài 10, Minh Tuệ)",
+   "daThu": [
+    "tuvisaigon.vn/wp-json search \"văn tinh\"",
+    "hocvienlyso.org/wp-json search \"văn tinh\", \"lưu hà\", \"an sao\"",
+    "WebSearch tiếng Việt/Trung (流年文星 紫微斗数 安星诀)",
+    "ảnh hocvienlyso.org/wp-content/uploads/2017/10/an-luu-nien-van-tinh.png (404, Wayback không snapshot — ghi ở MUC-LUC.txt)",
+    "grep 文星 trong 紫微斗數全書 卷一/二/三 + 紫微斗數 (Wikisource): chỉ là văn xuôi \"文星在命主聰明\", không có khẩu quyết an"
+   ]
+  },
+  {
+   "ten": "Khẩu quyết 將前十二星 / 天巫 / 天月 / 陰煞 / 蜚廉(theo chi năm) trong cổ thư Wikisource",
+   "daThu": [
+    "zh.wikisource.org API search \"攀鞍歲驛\" (0), \"亥卯未將卯上停\" (0), \"息神\" \"指背\" (0), \"天巫\" \"陰煞\" (1, không liên quan)",
+    "grep trên 5 wikitext đã tải: 天巫/天月/陰煞 = 0; 將前 = 0; 蜚廉 chỉ ở vòng 博士",
+    "ctext.org wiki.pl?res=979714 → HTTP 403 (dừng site)"
+   ]
+  },
+  {
+   "ten": "Bảng độ sáng tiếng Việt đầy đủ (14 chính tinh × 12 cung)",
+   "daThu": [
+    "tuvi.cohoc.net/14-chinh-tinh-nid-3487.html → redirect 404 \"ip-spam\" (chống bot), dừng site",
+    "WebSearch \"bảng miếu vượng đắc lợi bình hãm\" → chỉ Facebook/Scribd/YouTube (không tải được)",
+    "tuvisaigon.vn WP search \"miếu vượng\", \"đắc địa\", \"độ sáng\" → chỉ bài 17 (định nghĩa mức)"
+   ],
+   "ghiChu": "Đã có bảng đầy đủ từ cổ thư (Wikisource 全書 卷二) nên mục này không thiếu nguồn."
+  },
+  {
+   "ten": "Bảng riêng cho Lưu Khôi / Lưu Việt",
+   "daThu": [
+    "hocvienlyso Chương 4 (45): chỉ câu \"an giống như phương pháp an sao ở nguyên cục\"",
+    "ncc: \"流曜：魁鉞祿羊陀昌曲四化加流馬 和天盤一樣\"",
+    "WebSearch \"lưu khôi lưu việt\""
+   ]
+  },
+  {
+   "ten": "Bài 11, 12, 16 của bộ \"Tự học Tử Vi\" (Minh Tuệ)",
+   "daThu": [
+    "hocvienlyso.org/wp-json search \"tự học tử vi\", \"an sao\", \"tiểu hạn\", \"lưu niên\", \"đại hạn\" → có bài 17, 18, 20 nhưng không có 11/12/16",
+    "tuvisaigon.vn/wp-json search (22 truy vấn) → không có"
+   ]
+  },
+  {
+   "ten": "Lưu Hà / Văn Tinh trong iztro",
+   "daThu": [
+    "grep -rniE \"流河|流霞|liuhe|liuxia|wenxin|文星\" docs/tham-khao/raw/iztro/src → 0",
+    "iztro/src/i18n/locales/vi-VN/star.js: không có tên"
+   ]
+  }
+ ]
+}

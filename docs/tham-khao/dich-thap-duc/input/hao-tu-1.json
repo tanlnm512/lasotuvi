@@ -1,0 +1,622 @@
+[
+ {
+  "so": 1,
+  "queTuHan": "乾：元亨。利貞。",
+  "queTu": "Càn: khởi đầu lớn, hanh thông, thuận lợi, chính bền.",
+  "label": "初九",
+  "han": "潛龍勿用。",
+  "viet": "Rồng ẩn dưới đáy — chớ dùng (chờ thời).",
+  "tieuTuong": "潛龍勿用，陽在下也。",
+  "tieuTuongViet": "Rồng ẩn — dương ở dưới, thời chưa đến."
+ },
+ {
+  "so": 1,
+  "queTuHan": "乾：元亨。利貞。",
+  "queTu": "Càn: khởi đầu lớn, hanh thông, thuận lợi, chính bền.",
+  "label": "九二",
+  "han": "見龍在田，利見大人。",
+  "viet": "Rồng hiện ở ruộng — lợi gặp người lớn.",
+  "tieuTuong": "見龍在田，德施普也。",
+  "tieuTuongViet": "Rồng hiện ở ruộng — đức tỏa rộng."
+ },
+ {
+  "so": 1,
+  "queTuHan": "乾：元亨。利貞。",
+  "queTu": "Càn: khởi đầu lớn, hanh thông, thuận lợi, chính bền.",
+  "label": "九三",
+  "han": "君子終日乾乾，夕惕若；厲，无咎。",
+  "viet": "Quân tử suốt ngày kiệm lực, đêm càng cảnh giác — dù nguy vẫn không lỗi.",
+  "tieuTuong": "終日乾乾，反復道也。",
+  "tieuTuongViet": "Suốt ngày kiệm lực — đi lại đều trên đạo."
+ },
+ {
+  "so": 1,
+  "queTuHan": "乾：元亨。利貞。",
+  "queTu": "Càn: khởi đầu lớn, hanh thông, thuận lợi, chính bền.",
+  "label": "九四",
+  "han": "或躍在淵，无咎。",
+  "viet": "Có khi phóng lên vực sâu — không lỗi.",
+  "tieuTuong": "或躍在淵，進无咎也。",
+  "tieuTuongViet": "Phóng lên vực — tiến không lỗi."
+ },
+ {
+  "so": 1,
+  "queTuHan": "乾：元亨。利貞。",
+  "queTu": "Càn: khởi đầu lớn, hanh thông, thuận lợi, chính bền.",
+  "label": "九五",
+  "han": "飛龍在天，利見大人。",
+  "viet": "Rồng bay trên trời — lợi gặp người lớn.",
+  "tieuTuong": "飛龍在天，大人造也。",
+  "tieuTuongViet": "Rồng bay trên trời — đại nhân đứng ra (thời đến)."
+ },
+ {
+  "so": 1,
+  "queTuHan": "乾：元亨。利貞。",
+  "queTu": "Càn: khởi đầu lớn, hanh thông, thuận lợi, chính bền.",
+  "label": "上九",
+  "han": "亢龍，有悔。",
+  "viet": "Rồng bay quá đỉnh — sẽ có ân hận.",
+  "tieuTuong": "亢龍有悔，盈不可久也。",
+  "tieuTuongViet": "Bay quá đỉnh — đầy tràn không giữ lâu được."
+ },
+ {
+  "so": 1,
+  "queTuHan": "乾：元亨。利貞。",
+  "queTu": "Càn: khởi đầu lớn, hanh thông, thuận lợi, chính bền.",
+  "label": "用九",
+  "han": "見羣龍无首，吉。",
+  "viet": "Thấy đàn rồng không ai đội đầu — tốt.",
+  "tieuTuong": "用九，天德不可為首也。",
+  "tieuTuongViet": "Dùng chín: đức trời không làm đầu (không cứng đầu)."
+ },
+ {
+  "so": 2,
+  "queTuHan": "坤：元亨。利牝馬之貞。君子有攸往，先迷後得主。利西南得朋，東北喪朋。安貞，吉。",
+  "queTu": "Khôn: khởi đầu lớn, hanh thông; lợi giữ chính bền như ngựa cái. Quân tử có việc đi: đi trước thì lạc, đi sau mới được chủ. Lợi ở Tây Nam được bạn, Đông Bắc mất bạn. An Trinh thì tốt.",
+  "label": "初六",
+  "han": "履霜，堅冰至。",
+  "viet": "Đi trên sương muối — băng giá chắc sẽ đến (nhận biết sớm).",
+  "tieuTuong": "履霜堅冰，陰始凝也。馴致其道，至堅冰也。",
+  "tieuTuongViet": "Đi trên sương gặp băng — âm mới kết; theo dần sẽ tới băng dày."
+ },
+ {
+  "so": 2,
+  "queTuHan": "坤：元亨。利牝馬之貞。君子有攸往，先迷後得主。利西南得朋，東北喪朋。安貞，吉。",
+  "queTu": "Khôn: khởi đầu lớn, hanh thông; lợi giữ chính bền như ngựa cái. Quân tử có việc đi: đi trước thì lạc, đi sau mới được chủ. Lợi ở Tây Nam được bạn, Đông Bắc mất bạn. An Trinh thì tốt.",
+  "label": "六二",
+  "han": "直方大，不習无不利。",
+  "viet": "Thẳng, vuông, rộng — chưa rèn cũng chẳng bất lợi.",
+  "tieuTuong": "六二之動，直以方也。不習无不利，地道光也。",
+  "tieuTuongViet": "Hành động của lục nhị: thẳng và vuông; chưa rèn mà chẳng bất lợi — đạo đất sáng."
+ },
+ {
+  "so": 2,
+  "queTuHan": "坤：元亨。利牝馬之貞。君子有攸往，先迷後得主。利西南得朋，東北喪朋。安貞，吉。",
+  "queTu": "Khôn: khởi đầu lớn, hanh thông; lợi giữ chính bền như ngựa cái. Quân tử có việc đi: đi trước thì lạc, đi sau mới được chủ. Lợi ở Tây Nam được bạn, Đông Bắc mất bạn. An Trinh thì tốt.",
+  "label": "六三",
+  "han": "含章，可貞。或從王事，无成有終。",
+  "viet": "Giữ vẻ đẹp bên trong, giữ chính bền; làm việc vương triều — không tự nhận công nhưng trọn việc.",
+  "tieuTuong": "含章可貞，以時發也。或從王事，知光大也。",
+  "tieuTuongViet": "Giữ đẹp ẩn — phát đúng thời; làm việc vương triều — trí tỏa rộng."
+ },
+ {
+  "so": 2,
+  "queTuHan": "坤：元亨。利牝馬之貞。君子有攸往，先迷後得主。利西南得朋，東北喪朋。安貞，吉。",
+  "queTu": "Khôn: khởi đầu lớn, hanh thông; lợi giữ chính bền như ngựa cái. Quân tử có việc đi: đi trước thì lạc, đi sau mới được chủ. Lợi ở Tây Nam được bạn, Đông Bắc mất bạn. An Trinh thì tốt.",
+  "label": "六四",
+  "han": "括囊，无咎无譽。",
+  "viet": "Buộc chặt bao — không lỗi, cũng không khen.",
+  "tieuTuong": "括囊无咎，慎不害也。",
+  "tieuTuongViet": "Buộc chặt bao — cẩn thận khỏi hại."
+ },
+ {
+  "so": 2,
+  "queTuHan": "坤：元亨。利牝馬之貞。君子有攸往，先迷後得主。利西南得朋，東北喪朋。安貞，吉。",
+  "queTu": "Khôn: khởi đầu lớn, hanh thông; lợi giữ chính bền như ngựa cái. Quân tử có việc đi: đi trước thì lạc, đi sau mới được chủ. Lợi ở Tây Nam được bạn, Đông Bắc mất bạn. An Trinh thì tốt.",
+  "label": "六五",
+  "han": "黃裳，元吉。",
+  "viet": "Váy vàng (màu trung, hạ khiêm) — rất tốt.",
+  "tieuTuong": "黃裳元吉，文在中也。",
+  "tieuTuongViet": "Váy vàng rất tốt — văn ở trong."
+ },
+ {
+  "so": 2,
+  "queTuHan": "坤：元亨。利牝馬之貞。君子有攸往，先迷後得主。利西南得朋，東北喪朋。安貞，吉。",
+  "queTu": "Khôn: khởi đầu lớn, hanh thông; lợi giữ chính bền như ngựa cái. Quân tử có việc đi: đi trước thì lạc, đi sau mới được chủ. Lợi ở Tây Nam được bạn, Đông Bắc mất bạn. An Trinh thì tốt.",
+  "label": "上六",
+  "han": "龍戰于野，其血玄黃。",
+  "viet": "Rồng đánh nhau ngoài đồng — máu đổ đen vàng.",
+  "tieuTuong": "龍戰于野，其道窮也。",
+  "tieuTuongViet": "Rồng đánh ngoài đồng — đạo cùng cạn."
+ },
+ {
+  "so": 2,
+  "queTuHan": "坤：元亨。利牝馬之貞。君子有攸往，先迷後得主。利西南得朋，東北喪朋。安貞，吉。",
+  "queTu": "Khôn: khởi đầu lớn, hanh thông; lợi giữ chính bền như ngựa cái. Quân tử có việc đi: đi trước thì lạc, đi sau mới được chủ. Lợi ở Tây Nam được bạn, Đông Bắc mất bạn. An Trinh thì tốt.",
+  "label": "用六",
+  "han": "利永貞。",
+  "viet": "Lợi giữ chính bền mãi mãi.",
+  "tieuTuong": "用六永貞，以大終也。",
+  "tieuTuongViet": "Dùng sáu: chính bền lâu — kết thúc bằng cái lớn."
+ },
+ {
+  "so": 3,
+  "queTuHan": "屯：元亨，利貞。勿用有攸往，利建侯。",
+  "queTu": "Truân: khởi đầu lớn hanh thông, lợi chính bền. Chớ vội có việc đi xa; lợi việc dựng nền lập cánh.",
+  "label": "初九",
+  "han": "磐桓，利居貞，利建侯。",
+  "viet": "Rào quanh lúng túng — lợi ở yên chính bền, lợi lập chư hầu (cánh tay).",
+  "tieuTuong": "雖磐桓，志行正也。以貴下賤，大得民也。",
+  "tieuTuongViet": "Dù còn quanh quynh chần chừ, nhưng chí hướng hành động là ngay chính. Lấy địa vị quý mà hạ mình xuống với kẻ hèn — nhờ thế được lòng dân rất lớn."
+ },
+ {
+  "so": 3,
+  "queTuHan": "屯：元亨，利貞。勿用有攸往，利建侯。",
+  "queTu": "Truân: khởi đầu lớn hanh thông, lợi chính bền. Chớ vội có việc đi xa; lợi việc dựng nền lập cánh.",
+  "label": "六二",
+  "han": "屯如邅如，乘馬班如，匪寇婚媾，女子貞不字，十年乃字。",
+  "viet": "Khó nhích, ngựa xoay quanh — không phải giặc mà là cầu hôn; gái giữ mình mười năm mới sinh.",
+  "tieuTuong": "六二之難，乘剛也。十年乃字，反常也。",
+  "tieuTuongViet": "Nạn ở lục nhị là do cưỡi lên hào cương (âm nằm trên dương). Mười năm rồi mới sinh con — là trở về lẽ thường."
+ },
+ {
+  "so": 3,
+  "queTuHan": "屯：元亨，利貞。勿用有攸往，利建侯。",
+  "queTu": "Truân: khởi đầu lớn hanh thông, lợi chính bền. Chớ vội có việc đi xa; lợi việc dựng nền lập cánh.",
+  "label": "六三",
+  "han": "即鹿无虞，惟入于林中，君子幾不如舍，往吝。",
+  "viet": "Đuổi hươu không người chỉ đường, lạc vào rừng — quân tử thấy rõ thì不如 buông, cứ đi là hối.",
+  "tieuTuong": "即鹿无虞，以從禽也。君子舍之，往吝窮也。",
+  "tieuTuongViet": "Đuổi hươu mà không có người dẫn đường — là vì chỉ mải theo con mồi. Quân tử biết buông; cứ đi tiếp thì lúng túng, đường cùng."
+ },
+ {
+  "so": 3,
+  "queTuHan": "屯：元亨，利貞。勿用有攸往，利建侯。",
+  "queTu": "Truân: khởi đầu lớn hanh thông, lợi chính bền. Chớ vội có việc đi xa; lợi việc dựng nền lập cánh.",
+  "label": "六四",
+  "han": "乘馬班如，求婚媾，往，吉无不利。",
+  "viet": "Ngựa xoay quanh, cầu hôn — cứ đi thì tốt, chẳng bất lợi gì.",
+  "tieuTuong": "求而往，明也。",
+  "tieuTuongViet": "Tự mình cầu người rồi mới tiến — là sáng suốt."
+ },
+ {
+  "so": 3,
+  "queTuHan": "屯：元亨，利貞。勿用有攸往，利建侯。",
+  "queTu": "Truân: khởi đầu lớn hanh thông, lợi chính bền. Chớ vội có việc đi xa; lợi việc dựng nền lập cánh.",
+  "label": "九五",
+  "han": "屯其膏；小貞吉，大貞凶。",
+  "viet": "Bôi trơn bị vón — việc nhỏ chính bền tốt, việc lớn chính bền thì xấu.",
+  "tieuTuong": "屯其膏，施未光也。",
+  "tieuTuongViet": "Dè giữ phần của béo (ân trạch ban phát) — nên việc ban cho chưa được rộng rãi."
+ },
+ {
+  "so": 3,
+  "queTuHan": "屯：元亨，利貞。勿用有攸往，利建侯。",
+  "queTu": "Truân: khởi đầu lớn hanh thông, lợi chính bền. Chớ vội có việc đi xa; lợi việc dựng nền lập cánh.",
+  "label": "上六",
+  "han": "乘馬班如，泣血漣如。",
+  "viet": "Ngựa xoay quanh, nước mắt chảy máu thành dòng (bế tắc cùng).",
+  "tieuTuong": "泣血漣如，何可長也。",
+  "tieuTuongViet": "Khóc đến nước mắt lẫn máu thành dòng — làm sao kéo dài mãi được (nạn đến cùng ắt phải chuyển)."
+ },
+ {
+  "so": 4,
+  "queTuHan": "蒙：亨。匪我求童蒙，童蒙求我。初筮告，再三瀆，瀆則不告。利貞。",
+  "queTu": "Mông: hanh thông. Không phải ta tìm kẻ dại, mà kẻ dại tìm ta. Bói lần đầu thì nói, lần hai ba là xúc phạm — xúc phạm thì không nói. Lợi chính bền.",
+  "label": "初六",
+  "han": "發蒙，利用刑人，用說桎梏，以往吝。",
+  "viet": "Khơi dậy kẻ dại: lợi dùng hình kỷ luật để gỡ xiềng — nhưng tiến vội là hối.",
+  "tieuTuong": "利用刑人，以正法也。",
+  "tieuTuongViet": "Lợi dùng hình phạt để răn người — là để lập pháp độ cho ngay chính."
+ },
+ {
+  "so": 4,
+  "queTuHan": "蒙：亨。匪我求童蒙，童蒙求我。初筮告，再三瀆，瀆則不告。利貞。",
+  "queTu": "Mông: hanh thông. Không phải ta tìm kẻ dại, mà kẻ dại tìm ta. Bói lần đầu thì nói, lần hai ba là xúc phạm — xúc phạm thì không nói. Lợi chính bền.",
+  "label": "九二",
+  "han": "包蒙吉，納婦吉，子克家。",
+  "viet": "Bao dung kẻ dại — tốt; cưới vợ — tốt; con giữ được gia.",
+  "tieuTuong": "子克家，剛柔接也。",
+  "tieuTuongViet": "Con giữ được nhà — là vì cương với nhu tiếp nối, ứng hợp nhau."
+ },
+ {
+  "so": 4,
+  "queTuHan": "蒙：亨。匪我求童蒙，童蒙求我。初筮告，再三瀆，瀆則不告。利貞。",
+  "queTu": "Mông: hanh thông. Không phải ta tìm kẻ dại, mà kẻ dại tìm ta. Bói lần đầu thì nói, lần hai ba là xúc phạm — xúc phạm thì không nói. Lợi chính bền.",
+  "label": "六三",
+  "han": "勿用取女，見金夫，不有躬，无攸利。",
+  "viet": "Chớ lấy người nữ này: thấy đàn ông có của là quên thân mình — chẳng lợi gì.",
+  "tieuTuong": "勿用取女，行不順也。",
+  "tieuTuongViet": "Chớ cưới người nữ này — vì hành động của nàng không thuận lẽ."
+ },
+ {
+  "so": 4,
+  "queTuHan": "蒙：亨。匪我求童蒙，童蒙求我。初筮告，再三瀆，瀆則不告。利貞。",
+  "queTu": "Mông: hanh thông. Không phải ta tìm kẻ dại, mà kẻ dại tìm ta. Bói lần đầu thì nói, lần hai ba là xúc phạm — xúc phạm thì không nói. Lợi chính bền.",
+  "label": "六四",
+  "han": "困蒙，吝。",
+  "viet": "Kẻ dại bị bỏ quên — hối.",
+  "tieuTuong": "困蒙之吝，獨遠實也。",
+  "tieuTuongViet": "Nỗi lúng túng của kẻ mờ dại bị bỏ quên — là vì một mình ở quá xa bậc thực học."
+ },
+ {
+  "so": 4,
+  "queTuHan": "蒙：亨。匪我求童蒙，童蒙求我。初筮告，再三瀆，瀆則不告。利貞。",
+  "queTu": "Mông: hanh thông. Không phải ta tìm kẻ dại, mà kẻ dại tìm ta. Bói lần đầu thì nói, lần hai ba là xúc phạm — xúc phạm thì không nói. Lợi chính bền.",
+  "label": "六五",
+  "han": "童蒙，吉。",
+  "viet": "Dại một cách thuần khiết — tốt.",
+  "tieuTuong": "童蒙之吉，順以巽也。",
+  "tieuTuongViet": "Kẻ dại thuần khiết được cát — là vì biết thuận theo và khiêm nhường."
+ },
+ {
+  "so": 4,
+  "queTuHan": "蒙：亨。匪我求童蒙，童蒙求我。初筮告，再三瀆，瀆則不告。利貞。",
+  "queTu": "Mông: hanh thông. Không phải ta tìm kẻ dại, mà kẻ dại tìm ta. Bói lần đầu thì nói, lần hai ba là xúc phạm — xúc phạm thì không nói. Lợi chính bền.",
+  "label": "上九",
+  "han": "擊蒙，不利為寇，利禦寇。",
+  "viet": "Đánh thức kẻ dại bằng vũ lực: bất lợi nếu là cướp, lợi nếu để chống cướp.",
+  "tieuTuong": "利禦寇，上下順也。",
+  "tieuTuongViet": "Lợi để chống cướp — là vì bậc trên với bậc dưới đều thuận theo lẽ."
+ },
+ {
+  "so": 5,
+  "queTuHan": "需：有孚，光亨。貞吉，利涉大川。",
+  "queTu": "Nhu: có tín, sáng hanh. Chính bền tốt, lợi bơi qua sông lớn.",
+  "label": "初九",
+  "han": "需于郊，利用恆，无咎。",
+  "viet": "Chờ ở ngoại thành — lợi bền tâm, không lỗi.",
+  "tieuTuong": "需于郊，不犯難行也。利用恆，无咎，未失常也。",
+  "tieuTuongViet": "Chờ ở ngoại thành — không mạo hiểm đi vào chỗ nguy. Lợi bền tâm, không có lỗi lầm — vì chưa rời lệ thường."
+ },
+ {
+  "so": 5,
+  "queTuHan": "需：有孚，光亨。貞吉，利涉大川。",
+  "queTu": "Nhu: có tín, sáng hanh. Chính bền tốt, lợi bơi qua sông lớn.",
+  "label": "九二",
+  "han": "需于沙，小有言，終吉。",
+  "viet": "Chờ trên cát — chút lời cà kheo, cuối vẫn tốt.",
+  "tieuTuong": "需于沙，衍在中也。雖小有言，以吉終也。",
+  "tieuTuongViet": "Chờ trên cát — vì trong lòng còn khoan thai, rộng rãi. Dù có chút lời cà kheo, cuối cùng vẫn cát."
+ },
+ {
+  "so": 5,
+  "queTuHan": "需：有孚，光亨。貞吉，利涉大川。",
+  "queTu": "Nhu: có tín, sáng hanh. Chính bền tốt, lợi bơi qua sông lớn.",
+  "label": "九三",
+  "han": "需于泥，致寇至。",
+  "viet": "Chờ trong bùn — mời cọp tới (tự sinh họa).",
+  "tieuTuong": "需于泥，災在外也。自我致寇，敬慎不敗也。",
+  "tieuTuongViet": "Chờ trong bùn — tai họa đã ngay bên ngoài. Cướp tới là do mình tự chuốc; nhưng kính cẩn, dè dặt thì không thất bại."
+ },
+ {
+  "so": 5,
+  "queTuHan": "需：有孚，光亨。貞吉，利涉大川。",
+  "queTu": "Nhu: có tín, sáng hanh. Chính bền tốt, lợi bơi qua sông lớn.",
+  "label": "六四",
+  "han": "需于血，出自穴。",
+  "viet": "Chờ nơi máu — thoát ra khỏi hang.",
+  "tieuTuong": "需于血，順以聽也。",
+  "tieuTuongViet": "Chờ nơi vũng máu — là vì biết thuận theo và lắng nghe (bậc trên)."
+ },
+ {
+  "so": 5,
+  "queTuHan": "需：有孚，光亨。貞吉，利涉大川。",
+  "queTu": "Nhu: có tín, sáng hanh. Chính bền tốt, lợi bơi qua sông lớn.",
+  "label": "九五",
+  "han": "需于酒食，貞吉。",
+  "viet": "Chờ trong rượu thịt — chính bền tốt.",
+  "tieuTuong": "酒食，貞吉，以中正也。",
+  "tieuTuongViet": "Rượu thịt, chính bền thì cát — là vì giữ giữa mà ngay chính."
+ },
+ {
+  "so": 5,
+  "queTuHan": "需：有孚，光亨。貞吉，利涉大川。",
+  "queTu": "Nhu: có tín, sáng hanh. Chính bền tốt, lợi bơi qua sông lớn.",
+  "label": "上六",
+  "han": "入于穴，有不速之客三人來，敬之終吉。",
+  "viet": "Vào hang — ba khách không mời đến; kính trọng họ thì cuối tốt.",
+  "tieuTuong": "不速之客來，敬之終吉。雖不當位，未大失也。",
+  "tieuTuongViet": "Khách không mời mà tới — kính trọng họ thì cuối cùng cát. Tuy đứng không đúng vị, nhưng chưa có lỗi lầm lớn."
+ },
+ {
+  "so": 6,
+  "queTuHan": "訟：有孚，窒，惕，中吉，終凶。利見大人，不利涉大川。",
+  "queTu": "Tụng: có tín nhưng bị nghẽn, phải cảnh giác; giữa thì tốt, cuối cùng xấu. Lợi gặp người lớn, không lợi bơi sông lớn.",
+  "label": "初六",
+  "han": "不永所事，小有言，終吉。",
+  "viet": "Đừng kéo dài vụ kiện — chút tranh cãi, cuối vẫn tốt.",
+  "tieuTuong": "不永所事，訟不可長也。雖小有言，其辯明也。",
+  "tieuTuongViet": "Không kéo dài vụ kiện — vì việc kiện không nên để lâu. Dù có chút lời qua tiếng lại, lý lẽ vẫn được bàn cho rõ."
+ },
+ {
+  "so": 6,
+  "queTuHan": "訟：有孚，窒，惕，中吉，終凶。利見大人，不利涉大川。",
+  "queTu": "Tụng: có tín nhưng bị nghẽn, phải cảnh giác; giữa thì tốt, cuối cùng xấu. Lợi gặp người lớn, không lợi bơi sông lớn.",
+  "label": "九二",
+  "han": "不克訟，歸而逋，其邑人三百戶无眚。",
+  "viet": "Kiện không thắng, bỏ về trốn — ấp ba trăm hộ tránh được tai vạ.",
+  "tieuTuong": "不克訟，歸逋竄也。自下訟上，患至掇也。",
+  "tieuTuongViet": "Kiện không thắng, trốn về — là phải lẩn tránh cho thoát thân. Kẻ dưới kiện bậc trên — họa tới tự như chính tay mình nhặt lấy."
+ },
+ {
+  "so": 6,
+  "queTuHan": "訟：有孚，窒，惕，中吉，終凶。利見大人，不利涉大川。",
+  "queTu": "Tụng: có tín nhưng bị nghẽn, phải cảnh giác; giữa thì tốt, cuối cùng xấu. Lợi gặp người lớn, không lợi bơi sông lớn.",
+  "label": "六三",
+  "han": "食舊德，貞厲，終吉。或從王事，无成。",
+  "viet": "Ăn theo đức cũ, chính bền trong nguy — cuối tốt; làm việc vương triều đừng nhận công.",
+  "tieuTuong": "食舊德，從上吉也。",
+  "tieuTuongViet": "Ăn theo đức cũ — là vì theo bậc trên nên cát."
+ },
+ {
+  "so": 6,
+  "queTuHan": "訟：有孚，窒，惕，中吉，終凶。利見大人，不利涉大川。",
+  "queTu": "Tụng: có tín nhưng bị nghẽn, phải cảnh giác; giữa thì tốt, cuối cùng xấu. Lợi gặp người lớn, không lợi bơi sông lớn.",
+  "label": "九四",
+  "han": "不克訟，復即命渝，安貞吉。",
+  "viet": "Kiện không thắng, trở về theo mệnh, đổi thiện — yên chính bền tốt.",
+  "tieuTuong": "復即命渝，安貞，不失也。",
+  "tieuTuongViet": "Trở về theo mệnh, đổi ý hướng thiện — ở yên giữ chính bền thì không mất mát gì."
+ },
+ {
+  "so": 6,
+  "queTuHan": "訟：有孚，窒，惕，中吉，終凶。利見大人，不利涉大川。",
+  "queTu": "Tụng: có tín nhưng bị nghẽn, phải cảnh giác; giữa thì tốt, cuối cùng xấu. Lợi gặp người lớn, không lợi bơi sông lớn.",
+  "label": "九五",
+  "han": "訟，元吉。",
+  "viet": "Kiện trước người công minh — rất tốt.",
+  "tieuTuong": "訟，元吉，以中正也。",
+  "tieuTuongViet": "Việc kiện mà được đại cát — là nhờ giữ giữa mà ngay chính."
+ },
+ {
+  "so": 6,
+  "queTuHan": "訟：有孚，窒，惕，中吉，終凶。利見大人，不利涉大川。",
+  "queTu": "Tụng: có tín nhưng bị nghẽn, phải cảnh giác; giữa thì tốt, cuối cùng xấu. Lợi gặp người lớn, không lợi bơi sông lớn.",
+  "label": "上九",
+  "han": "或錫之鞶帶，終朝三褫之。",
+  "viet": "Được ban đai lưng nhưng một sáng bị tước ba lần (khoe thắng kiện).",
+  "tieuTuong": "以訟受服，亦不足敬也。",
+  "tieuTuongViet": "Được ban áo đai nhờ kiện cáo — cũng chẳng đáng để ai kính trọng."
+ },
+ {
+  "so": 7,
+  "queTuHan": "師：貞丈人吉，无咎。",
+  "queTu": "Sư: chính bền với bậc trưởng lão thì tốt, không lỗi.",
+  "label": "初六",
+  "han": "師出以律，否臧，凶。",
+  "viet": "Quân xuất phải có kỷ luật; rối loạn thì xấu.",
+  "tieuTuong": "師出以律；失律，凶也。",
+  "tieuTuongViet": "Quân xuất trận phải theo kỷ luật — mất kỷ luật thì hung."
+ },
+ {
+  "so": 7,
+  "queTuHan": "師：貞丈人吉，无咎。",
+  "queTu": "Sư: chính bền với bậc trưởng lão thì tốt, không lỗi.",
+  "label": "九二",
+  "han": "在師中吉，无咎；王三錫命。",
+  "viet": "Ở giữa quân — tốt, không lỗi; vua ba lần ban mệnh.",
+  "tieuTuong": "在師中吉，承天寵也。王三錫命，懷萬邦也。",
+  "tieuTuongViet": "Ở giữa quân mà cát — là nhờ mang ơn sủng của trời. Vua ba lần ban mệnh — là để vỗ về muôn nước."
+ },
+ {
+  "so": 7,
+  "queTuHan": "師：貞丈人吉，无咎。",
+  "queTu": "Sư: chính bền với bậc trưởng lão thì tốt, không lỗi.",
+  "label": "六三",
+  "han": "師或輿尸，凶。",
+  "viet": "Quân trở về chở thiếp (thất bại) — xấu.",
+  "tieuTuong": "師或輿尸，大无功也。",
+  "tieuTuongViet": "Quân có thể phải chở xác về — là thất bại lớn, chẳng có công gì."
+ },
+ {
+  "so": 7,
+  "queTuHan": "師：貞丈人吉，无咎。",
+  "queTu": "Sư: chính bền với bậc trưởng lão thì tốt, không lỗi.",
+  "label": "六四",
+  "han": "師左次，无咎。",
+  "viet": "Quân lùi về cánh trái (tránh mạnh) — không lỗi.",
+  "tieuTuong": "左次无咎，未失常也。",
+  "tieuTuongViet": "Quân lui về cánh trái để trú — không lỗi, vì chưa rời phép thường của dùng binh."
+ },
+ {
+  "so": 7,
+  "queTuHan": "師：貞丈人吉，无咎。",
+  "queTu": "Sư: chính bền với bậc trưởng lão thì tốt, không lỗi.",
+  "label": "六五",
+  "han": "田有禽，利執言，无咎。長子帥師，弟子輿尸，貞凶。",
+  "viet": "Săn có bắt được — lợi giữ đường chính, không lỗi; con trưởng cầm quân tốt, con thứ cầm quân thì chở thiếp — xấu.",
+  "tieuTuong": "長子帥師，以中行也。弟子輿尸，使不當也。",
+  "tieuTuongViet": "Con trưởng thống lĩnh quân — là vì hành động hợp đạo giữa. Con thứ chở xác về — là vì sai phó không đúng người."
+ },
+ {
+  "so": 7,
+  "queTuHan": "師：貞丈人吉，无咎。",
+  "queTu": "Sư: chính bền với bậc trưởng lão thì tốt, không lỗi.",
+  "label": "上六",
+  "han": "大君有命，開國承家，小人勿用。",
+  "viet": "Đại quân có mệnh: khai quốc cho người, chớ dùng tiểu nhân.",
+  "tieuTuong": "大君有命，以正功也。小人勿用，必亂邦也。",
+  "tieuTuongViet": "Vua ra lệnh — là để định công lao cho đúng. Tiểu nhân chớ dùng — dùng tất làm loạn nước."
+ },
+ {
+  "so": 8,
+  "queTuHan": "比：吉。原筮元永貞，无咎。不寧方來，後夫凶。",
+  "queTu": "Tỷ: tốt. Bói lại từ gốc: nguyên vĩnh chính bền, không lỗi. Kẻ chưa yên mới đến chậm thì xấu.",
+  "label": "初六",
+  "han": "有孚，比之，无咎。有孚盈缶，終來有它，吉。",
+  "viet": "Có tín mà gần gũi — không lỗi; tín đầy chum, cuối còn có phúc thêm — tốt.",
+  "tieuTuong": "比之初六，有它吉也。",
+  "tieuTuongViet": "Sự gần gũi ngay từ hào đầu — còn mang lại thêm điềm cát (ngoài điều tốt sẵn có)."
+ },
+ {
+  "so": 8,
+  "queTuHan": "比：吉。原筮元永貞，无咎。不寧方來，後夫凶。",
+  "queTu": "Tỷ: tốt. Bói lại từ gốc: nguyên vĩnh chính bền, không lỗi. Kẻ chưa yên mới đến chậm thì xấu.",
+  "label": "六二",
+  "han": "比之自內，貞吉。",
+  "viet": "Gần gũi tự lòng mình — chính bền tốt.",
+  "tieuTuong": "比之自內，不自失也。",
+  "tieuTuongViet": "Gần gũi từ trong lòng mình (tự thân chủ động) — là không tự đánh mất mình."
+ },
+ {
+  "so": 8,
+  "queTuHan": "比：吉。原筮元永貞，无咎。不寧方來，後夫凶。",
+  "queTu": "Tỷ: tốt. Bói lại từ gốc: nguyên vĩnh chính bền, không lỗi. Kẻ chưa yên mới đến chậm thì xấu.",
+  "label": "六三",
+  "han": "比之匪人。",
+  "viet": "Gần gũi nhầm người không xứng — (âm thầm tổn hại).",
+  "tieuTuong": "比之匪人，不亦傷乎！",
+  "tieuTuongViet": "Gần gũi nhầm kẻ chẳng phải người — chẳng phải là điều đau lòng sao!"
+ },
+ {
+  "so": 8,
+  "queTuHan": "比：吉。原筮元永貞，无咎。不寧方來，後夫凶。",
+  "queTu": "Tỷ: tốt. Bói lại từ gốc: nguyên vĩnh chính bền, không lỗi. Kẻ chưa yên mới đến chậm thì xấu.",
+  "label": "六四",
+  "han": "外比之，貞吉。",
+  "viet": "Gần gũi kẻ ngoài贤 — chính bền tốt.",
+  "tieuTuong": "外比於賢，以從上也。",
+  "tieuTuongViet": "Gần gũi ra ngoài với bậc hiền — là để theo bậc trên."
+ },
+ {
+  "so": 8,
+  "queTuHan": "比：吉。原筮元永貞，无咎。不寧方來，後夫凶。",
+  "queTu": "Tỷ: tốt. Bói lại từ gốc: nguyên vĩnh chính bền, không lỗi. Kẻ chưa yên mới đến chậm thì xấu.",
+  "label": "九五",
+  "han": "顯比。王用三敺，失前禽，邑人不誡，吉。",
+  "viet": "Gần gũi công khai: vua săn ba vòng, buông con trước, dân không sợ hãi — tốt.",
+  "tieuTuong": "顯比之吉，位正中也。舍逆取順，失前禽也。邑人不誡，上使中也。",
+  "tieuTuongViet": "Gần gũi quang minh chính đại mà được cát — là vì vị trí ngay chính, giữ giữa. Bỏ kẻ nghịch (quay lưng đi), lấy kẻ thuận (tự mình đến) — nên mới buông mất con mồi chạy về phía trước. Dân trong ấp không kinh động — là vì bậc trên hành sự hợp đạo giữa."
+ },
+ {
+  "so": 8,
+  "queTuHan": "比：吉。原筮元永貞，无咎。不寧方來，後夫凶。",
+  "queTu": "Tỷ: tốt. Bói lại từ gốc: nguyên vĩnh chính bền, không lỗi. Kẻ chưa yên mới đến chậm thì xấu.",
+  "label": "上六",
+  "han": "比之无首，凶。",
+  "viet": "Gần gũi nhưng không đầu mối — xấu.",
+  "tieuTuong": "比之无首，无所終也。",
+  "tieuTuongViet": "Gần gũi mà không có đầu mối — là cuối cùng chẳng đi đến đâu."
+ },
+ {
+  "so": 9,
+  "queTuHan": "小畜：亨。密雲不雨，自我西郊。",
+  "queTu": "Tiểu Súc: hanh thông. Mây dày nhưng chưa mưa, tự từ ngoại thành phía tây.",
+  "label": "初九",
+  "han": "復自道，何其咎，吉。",
+  "viet": "Trở về đúng đạo mình — lỗi gì, tốt.",
+  "tieuTuong": "復自道，其義吉也。",
+  "tieuTuongViet": "Trở về đúng đạo của mình — xét về nghĩa thì được cát."
+ },
+ {
+  "so": 9,
+  "queTuHan": "小畜：亨。密雲不雨，自我西郊。",
+  "queTu": "Tiểu Súc: hanh thông. Mây dày nhưng chưa mưa, tự từ ngoại thành phía tây.",
+  "label": "九二",
+  "han": "牽復，吉。",
+  "viet": "Được kéo theo trở lại đạo — tốt.",
+  "tieuTuong": "牽復在中，亦不自失也。",
+  "tieuTuongViet": "Được kéo theo trở lại đạo, vẫn giữ được chỗ giữa — cũng không tự đánh mất mình."
+ },
+ {
+  "so": 9,
+  "queTuHan": "小畜：亨。密雲不雨，自我西郊。",
+  "queTu": "Tiểu Súc: hanh thông. Mây dày nhưng chưa mưa, tự từ ngoại thành phía tây.",
+  "label": "九三",
+  "han": "車說輹，夫妻反目。",
+  "viet": "Xe tuột nan — vợ chồng đảo mắt ghét nhau.",
+  "tieuTuong": "夫妻反目，不能正室也。",
+  "tieuTuongViet": "Vợ chồng đảo mắt ghét nhau — là vì không làm cho phòng the được ngay lại."
+ },
+ {
+  "so": 9,
+  "queTuHan": "小畜：亨。密雲不雨，自我西郊。",
+  "queTu": "Tiểu Súc: hanh thông. Mây dày nhưng chưa mưa, tự từ ngoại thành phía tây.",
+  "label": "六四",
+  "han": "有孚，血去惕出，无咎。",
+  "viet": "Có tín — máu và lo rút khỏi mình, không lỗi.",
+  "tieuTuong": "有孚。惕出。上合志也。",
+  "tieuTuongViet": "Có lòng tin, nỗi lo sợ tan đi — là vì hợp chí với bậc trên."
+ },
+ {
+  "so": 9,
+  "queTuHan": "小畜：亨。密雲不雨，自我西郊。",
+  "queTu": "Tiểu Súc: hanh thông. Mây dày nhưng chưa mưa, tự từ ngoại thành phía tây.",
+  "label": "九五",
+  "han": "有孚攣如，富以其鄰。",
+  "viet": "Tín gắn bó — giàu nhờ cả láng giềng.",
+  "tieuTuong": "有孚攣如，不獨富也。",
+  "tieuTuongViet": "Có lòng tin gắn bó, giàu cùng láng giềng — là không một mình giàu."
+ },
+ {
+  "so": 9,
+  "queTuHan": "小畜：亨。密雲不雨，自我西郊。",
+  "queTu": "Tiểu Súc: hanh thông. Mây dày nhưng chưa mưa, tự từ ngoại thành phía tây.",
+  "label": "上九",
+  "han": "既雨既處，尚得載，婦貞厲，月幾望，君子征凶。",
+  "viet": "Đã mưa đã yên, còn chở thêm là quá — người nữ giữ bền trong nguy, trăng sắp tròn, quân tử tiến thì xấu.",
+  "tieuTuong": "既雨既處，德積載也。君子征凶，有所疑也。",
+  "tieuTuongViet": "Đã mưa đã yên — là vì đức đã tích tụ đầy. Quân tử tiến lên thì hung — là vì còn chỗ phải e dè (thế đã khác xưa)."
+ },
+ {
+  "so": 10,
+  "queTuHan": "履虎尾，不咥人，亨。",
+  "queTu": "Lý: đạp lên đuôi hổ mà hổ không cắn — hanh thông.",
+  "label": "初九",
+  "han": "素履，往无咎。",
+  "viet": "Đi giản dị theo thường — không lỗi.",
+  "tieuTuong": "素履之往，獨行願也。",
+  "tieuTuongViet": "Đi giản dị theo lẽ thường mà tiến — là cứ một lòng theo nguyện vọng của mình."
+ },
+ {
+  "so": 10,
+  "queTuHan": "履虎尾，不咥人，亨。",
+  "queTu": "Lý: đạp lên đuôi hổ mà hổ không cắn — hanh thông.",
+  "label": "九二",
+  "han": "履道坦坦，幽人貞吉。",
+  "viet": "Đi đạo bằng phẳng — kẻ ẩn dật chính bền tốt.",
+  "tieuTuong": "幽人貞吉，中不自亂也。",
+  "tieuTuongViet": "Kẻ ẩn dật giữ chính bền thì cát — là vì giữ giữa, không tự làm rối mình."
+ },
+ {
+  "so": 10,
+  "queTuHan": "履虎尾，不咥人，亨。",
+  "queTu": "Lý: đạp lên đuôi hổ mà hổ không cắn — hanh thông.",
+  "label": "六三",
+  "han": "眇能視，跛能履，履虎尾，咥人，凶。武人為于大君。",
+  "viet": "Mụ một mắt mà kêu thấy, què mà kêu đi được — đạp đuôi hổ sẽ bị cắn, xấu; việc mạnh bạo của võ phu.",
+  "tieuTuong": "眇能視，不足以有明也。跛能履，不足以與行也。咥人之凶，位不當也。武人為于大君，志剛也。",
+  "tieuTuongViet": "Mù một mắt mà cho là thấy — chẳng đủ gọi là sáng. Què mà cho là đi được — chẳng đủ để cùng người tiến bước. Bị hổ cắn mà hung — là vì vị trí không thích hợp. Kẻ võ biền mà làm việc của đại quân — là vì chí khí cương cường."
+ },
+ {
+  "so": 10,
+  "queTuHan": "履虎尾，不咥人，亨。",
+  "queTu": "Lý: đạp lên đuôi hổ mà hổ không cắn — hanh thông.",
+  "label": "九四",
+  "han": "履虎尾，愬愬終吉。",
+  "viet": "Đạp đuôi hổ — run sợ cẩn thận thì cuối tốt.",
+  "tieuTuong": "愬愬終吉，志行也。",
+  "tieuTuongViet": "Run giữ, dè dặt mà cuối cùng cát — chí hướng vẫn được thực hiện."
+ },
+ {
+  "so": 10,
+  "queTuHan": "履虎尾，不咥人，亨。",
+  "queTu": "Lý: đạp lên đuôi hổ mà hổ không cắn — hanh thông.",
+  "label": "九五",
+  "han": "夬履，貞厲。",
+  "viet": "Đi quá quyết — chính bền trong nguy.",
+  "tieuTuong": "夬履貞厲，位正當也。",
+  "tieuTuongViet": "Bước đi quá quyết liệt, chính bền trong nguy — chính vì ngồi ở ngôi vị chính đáng (bậc tôn mà cương quá thì nguy)."
+ },
+ {
+  "so": 10,
+  "queTuHan": "履虎尾，不咥人，亨。",
+  "queTu": "Lý: đạp lên đuôi hổ mà hổ không cắn — hanh thông.",
+  "label": "上九",
+  "han": "視履考詳，其旋元吉。",
+  "viet": "Xem lại đường đã đi mà xét kỹ — quay về đầy đủ thì rất tốt.",
+  "tieuTuong": "元吉在上，大有慶也。",
+  "tieuTuongViet": "Đại cát ở bậc trên — là có nhiều điềm mừng lắm."
+ }
+]

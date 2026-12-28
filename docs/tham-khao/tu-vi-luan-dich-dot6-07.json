@@ -1,0 +1,730 @@
+[
+ {
+  "id": "c_Tử Tức_天同",
+  "nhom": "C",
+  "sao": [
+   "天同"
+  ],
+  "cung": "Tử Tức",
+  "ten": "",
+  "trich": "天同庙旺五子有贵，巨门同三人，太阴同五人，在午宫陷地减半，天梁同先女后男有二子，守在申宫只可留一子送终，\n在寅宫加吉星有三子，加羊陀火铃空劫见刑克，子少送终。",
+  "dich": "Thiên Đồng ở đất miếu vượng có năm con trai, trong đó có con quý; cùng Cự Môn thì ba người; cùng Thái Âm thì năm người; ở cung Ngọ đất hãm thì giảm nửa; cùng Thiên Lương thì con gái trước, con trai sau, có hai con trai; thủ ở cung Thân thì chỉ có thể giữ lại một con trai để song sung,\nở cung Dần thêm sao cát thì có ba con trai; thêm Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không thì thấy hình khắc, con ít song sung."
+ },
+ {
+  "id": "c_Tử Tức_廉贞",
+  "nhom": "C",
+  "sao": [
+   "廉贞"
+  ],
+  "cung": "Tử Tức",
+  "ten": "",
+  "trich": "廉贞一人，天府同主贵子三人，若贪狼破军七杀同主孤，再加羊陀火铃空劫全无，天相同有二子。",
+  "dich": "Liêm Trinh một con; cùng Thiên Phủ chủ có con quý ba người; nếu cùng Tham Lang, Phá Quân, Thất Sát thì chủ cô độc; lại thêm Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không thì không còn con nào; cùng Thiên Tướng thì có hai con."
+ },
+ {
+  "id": "c_Tử Tức_天府",
+  "nhom": "C",
+  "sao": [
+   "天府"
+  ],
+  "cung": "Tử Tức",
+  "ten": "",
+  "trich": "天府五人，武曲同二人，紫微同四五人，廉贞同三人，加羊陀火铃空劫止三人。",
+  "dich": "Thiên Phủ năm người; cùng Vũ Khúc hai người; cùng Tử Vi bốn, năm người; cùng Liêm Trinh ba người; thêm Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không thì chỉ còn ba người."
+ },
+ {
+  "id": "c_Tử Tức_太阴",
+  "nhom": "C",
+  "sao": [
+   "太阴"
+  ],
+  "cung": "Tử Tức",
+  "ten": "",
+  "trich": "太阴女三男二先女后男，庙旺有贵子，陷地减半，招软弱之子，或虚花不成器，\n太阳同五人，天机同二人，天同同五人，庙地无克，陷宫有克，加羊陀火铃空劫子少。",
+  "dich": "Thái Âm: con gái ba, con trai hai, con gái trước, con trai sau; miếu vượng có con trai quý; đất hãm giảm nửa, được con yếu đuối, hoặc hư hoa không nên người,\ncùng Thái Dương năm người; cùng Thiên Cơ hai người; cùng Thiên Đồng năm người; đất miếu thì không khắc; cung hãm thì có khắc; thêm Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không thì con ít."
+ },
+ {
+  "id": "c_Tử Tức_贪狼",
+  "nhom": "C",
+  "sao": [
+   "贪狼"
+  ],
+  "cung": "Tử Tức",
+  "ten": "",
+  "trich": "贪狼庙旺二人，早有刑克，紫微同二人，廉贞同子少，如占星二人，武曲同三人，先难后易。",
+  "dich": "Tham Lang miếu vượng hai người, sớm đã có hình khắc; cùng Tử Vi hai người; cùng Liêm Trinh con ít; theo phép chiêm tinh thì hai người; cùng Vũ Khúc ba người, trước khó sau dễ.",
+  "ghiChu": "nguyên văn [如占星二人] nghĩa mờ, nghi có lỗi in; tạm dịch theo nghĩa hợp lý nhất."
+ },
+ {
+  "id": "c_Tử Tức_巨门",
+  "nhom": "C",
+  "sao": [
+   "巨门"
+  ],
+  "cung": "Tử Tức",
+  "ten": "",
+  "trich": "巨门入庙二入，先难后易，太阳同居一二子易养，加羊陀火铃子少，天机同一人，有吉星同二人加空劫全无。",
+  "dich": "Cự Môn vào miếu hai người, trước khó sau dễ; cùng Thái Dương ở chung thì một, hai con dễ nuôi; thêm Kình Dương, Đà La, Hỏa Tinh, Linh Tinh thì con ít; cùng Thiên Cơ một người; có sao cát cùng thì hai người, thêm Không Kiếp thì không còn con nào.",
+  "ghiChu": "nguyên văn [巨门入庙二入] chữ [入] nghi là lỗi in của [人], đã dịch là hai người."
+ },
+ {
+  "id": "c_Tử Tức_天相",
+  "nhom": "C",
+  "sao": [
+   "天相"
+  ],
+  "cung": "Tử Tức",
+  "ten": "",
+  "trich": "天相无羊陀火铃同有二子成器，有杀先招祀子居长，亲生一二子，\n紫微同如昌曲左右有三四人，武曲同有三人，见羊陀火铃空劫必克，宜偏室生。",
+  "dich": "Thiên Tướng không có Kình Dương, Đà La, Hỏa Tinh, Linh Tinh cùng thì có hai con trai nên người; có Thất Sát thì trước phải nhận con nối tự đứng làm trưởng, con đẻ một, hai con,\ncùng Tử Vi như có Văn Xương, Văn Khúc, Tả Phụ, Hữu Bật thì có ba, bốn người; cùng Vũ Khúc có ba người; gặp Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không thì ắt khắc, nên dựa con do vợ lẽ sinh."
+ },
+ {
+  "id": "c_Tử Tức_天梁",
+  "nhom": "C",
+  "sao": [
+   "天梁"
+  ],
+  "cung": "Tử Tức",
+  "ten": "",
+  "trich": "天梁庙旺二人，加羊陀火铃空劫早克，天同同加昌曲左右吉星有三人，天机同有二人，加羊陀火铃空劫全无。",
+  "dich": "Thiên Lương miếu vượng hai người; thêm Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không thì khắc sớm; cùng Thiên Đồng, thêm Văn Xương, Văn Khúc, Tả Phụ, Hữu Bật và các sao cát thì có ba người; cùng Thiên Cơ có hai người; thêm Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không thì không còn con nào."
+ },
+ {
+  "id": "c_Tử Tức_七杀",
+  "nhom": "C",
+  "sao": [
+   "七杀"
+  ],
+  "cung": "Tử Tức",
+  "ten": "",
+  "trich": "七杀主孤一人之分，紫微同再吉星有三人，见羊陀火铃空劫全无，纵有不成器，必强横败家之子。",
+  "dich": "Thất Sát chủ cô độc, phần chỉ một người; cùng Tử Vi, thêm sao cát thì có ba người; gặp Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không thì không còn con nào; dẫu có cũng không nên người, ắt là đứa con hống hách cưỡng ngang, làm bại nhà."
+ },
+ {
+  "id": "c_Tử Tức_破军",
+  "nhom": "C",
+  "sao": [
+   "破军"
+  ],
+  "cung": "Tử Tức",
+  "ten": "",
+  "trich": "破军入庙三人，刚强之子，紫微同三人，武曲同加昌曲左右有三人，廉贞同一人，见羊陀相生有制，无制见空劫火陀少子。",
+  "dich": "Phá Quân vào miếu ba người, là con trai cương cường; cùng Tử Vi ba người; cùng Vũ Khúc thêm Văn Xương, Văn Khúc, Tả Phụ, Hữu Bật thì có ba người; cùng Liêm Trinh một người; gặp Kình Dương, Đà La tương sinh thì có chế ngự; chẳng có chế ngự mà gặp Không Kiếp, Hỏa Tinh, Đà La thì con ít."
+ },
+ {
+  "id": "c_Tử Tức_左辅",
+  "nhom": "C",
+  "sao": [
+   "左辅"
+  ],
+  "cung": "Tử Tức",
+  "ten": "",
+  "trich": "左辅单居男三女一，见紫微天府诸吉星主贵子，见破杀羊陀火铃空劫止二人，有也不成器。",
+  "dich": "Tả Phụ ở một mình thì con trai ba, con gái một; gặp Tử Vi, Thiên Phủ và các sao cát chủ có con quý; gặp Phá Quân, Thất Sát, Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không thì chỉ hai người, dẫu có cũng không nên người."
+ },
+ {
+  "id": "c_Tử Tức_右弼",
+  "nhom": "C",
+  "sao": [
+   "右弼"
+  ],
+  "cung": "Tử Tức",
+  "ten": "",
+  "trich": "右弼三人加吉星有贵子，见羊陀火铃空劫减半。",
+  "dich": "Hữu Bật ba người, thêm sao cát có con quý; gặp Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không thì giảm nửa."
+ },
+ {
+  "id": "c_Tử Tức_文昌",
+  "nhom": "C",
+  "sao": [
+   "文昌"
+  ],
+  "cung": "Tử Tức",
+  "ten": "",
+  "trich": "文昌三人，加吉星更多，有擎陀火铃空劫只可一子之分。",
+  "dich": "Văn Xương ba người, thêm sao cát thì càng nhiều; có Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không thì chỉ còn phần một con trai."
+ },
+ {
+  "id": "c_Tử Tức_文曲",
+  "nhom": "C",
+  "sao": [
+   "文曲"
+  ],
+  "cung": "Tử Tức",
+  "ten": "",
+  "trich": "文曲庙旺有四人，陷地有二三人，加擎羊罗陀火铃子少。",
+  "dich": "Văn Khúc miếu vượng có bốn người, đất hãm có hai, ba người; thêm Kình Dương, Đà La, Hỏa Tinh, Linh Tinh thì con ít.",
+  "ghiChu": "nguyên văn [擎羊罗陀火铃] chữ [罗] nghi là lỗi in, hiểu là Kình Dương, Đà La, Hỏa Tinh, Linh Tinh."
+ },
+ {
+  "id": "c_Tử Tức_禄存",
+  "nhom": "C",
+  "sao": [
+   "禄存"
+  ],
+  "cung": "Tử Tức",
+  "ten": "",
+  "trich": "禄存主孤宜庶出一螟蛉之子，加吉星有一人，加火星诸杀孤刑。",
+  "dich": "Lộc Tồn chủ cô độc, nên là con do vợ lẽ sinh hoặc con nuôi (minh linh); thêm sao cát thì có một người; thêm Hỏa Tinh cùng các sát tinh thì cô độc khắc."
+ },
+ {
+  "id": "c_Tử Tức_擎羊_陀罗",
+  "nhom": "C",
+  "sao": [
+   "擎羊",
+   "陀罗"
+  ],
+  "cung": "Tử Tức",
+  "ten": "",
+  "trich": "羊陀陷宫孤单，加吉星庙旺有一人，如对宫有吉星多无杀冲，亦有三四人，见耗杀忌，在本宫绝嗣。",
+  "dich": "Kình Dương, Đà La ở cung hãm thì cô đơn; thêm sao cát, ở miếu vượng có một người; nếu cung đối có nhiều sao cát mà chẳng có sát xung thì cũng có ba, bốn người; gặp Hao (Đại Hao), sát tinh, Hóa Kỵ thì tuyệt tự ở chính cung này."
+ },
+ {
+  "id": "c_Tử Tức_火星",
+  "nhom": "C",
+  "sao": [
+   "火星"
+  ],
+  "cung": "Tử Tức",
+  "ten": "",
+  "trich": "火星逢吉同不孤，陷宫加杀刑伤。",
+  "dich": "Hỏa Tinh nếu gặp sao cát cùng cung thì không cô độc; cung hãm thêm sát thì hình thương."
+ },
+ {
+  "id": "c_Tử Tức_铃星",
+  "nhom": "C",
+  "sao": [
+   "铃星"
+  ],
+  "cung": "Tử Tức",
+  "ten": "",
+  "trich": "铃星独守孤单，加吉星入庙可许庶出，看对宫吉多二三人。",
+  "dich": "Linh Tinh độc thủ thì cô đơn; thêm sao cát, vào miếu thì có thể hy vọng có con do vợ lẽ sinh; xem cung đối cát nhiều thì có hai, ba người."
+ },
+ {
+  "id": "c_Tử Tức_魁钺",
+  "nhom": "C",
+  "sao": [
+   "魁钺"
+  ],
+  "cung": "Tử Tức",
+  "ten": "",
+  "trich": "魁钺单守主有贵子。",
+  "dich": "Thiên Khôi, Thiên Việt độc thủ chủ có con quý."
+ },
+ {
+  "id": "c_Tử Tức_斗君",
+  "nhom": "C",
+  "sao": [
+   "斗君"
+  ],
+  "cung": "Tử Tức",
+  "ten": "",
+  "trich": "斗君在子女宫过度，逢吉子女昌盛，逢凶刑克或子破家。",
+  "dich": "Đẩu Quân đi ngang qua cung Tử Tức: gặp cát thì con cái thịnh vượng; gặp hung thì hình khắc, hoặc vì con mà phá nhà."
+ },
+ {
+  "id": "c_Tài Bạch_紫微",
+  "nhom": "C",
+  "sao": [
+   "紫微"
+  ],
+  "cung": "Tài Bạch",
+  "ten": "",
+  "trich": "紫微丰足仓箱，加羊陀火铃空劫不旺，破军同先难后易，天相同财帛蓄积，\n天府同富足终身保守，加左右为财富之官，七杀同加吉财帛横发。",
+  "dich": "Tử Vi tiền của đầy đủ, lương thực đầy kho đầy thùng; thêm Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không thì không vượng; cùng Phá Quân trước khó sau dễ; cùng Thiên Tướng tiền của tích lũy,\ncùng Thiên Phủ giàu đủ, giữ gìn trọn đời; thêm Tả Phụ, Hữu Bật làm quan giàu có; cùng Thất Sát thêm cát thì tiền của phát đột ngột."
+ },
+ {
+  "id": "c_Tài Bạch_天机",
+  "nhom": "C",
+  "sao": [
+   "天机"
+  ],
+  "cung": "Tài Bạch",
+  "ten": "",
+  "trich": "天机劳心费力生财，巨门同闹中求取，天梁同机关巧计生外财，太阴同陷宫成败，加羊陀火铃空劫一生有成有败。",
+  "dich": "Thiên Cơ lao tâm tốn sức mà sinh của; cùng Cự Môn kiếm của trong chỗ ồn ào tranh giành; cùng Thiên Lương dùng mưu cơ xảo quyệt sinh ra của bên ngoài; cùng Thái Âm cung hãm thì có thành có bại; thêm Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không thì cả đời có thành có bại."
+ },
+ {
+  "id": "c_Tài Bạch_太阳",
+  "nhom": "C",
+  "sao": [
+   "太阳"
+  ],
+  "cung": "Tài Bạch",
+  "ten": "",
+  "trich": "太阳入庙丰足，陷宫劳碌不遂，太阴同加左右吉星发财不小，禄存同操心得财玫大富，巨门同早年成败中未充盈。",
+  "dich": "Thái Dương vào miếu đủ đầy; cung hãm lao nhọc chẳng như ý; cùng Thái Âm thêm Tả Phụ, Hữu Bật và sao cát thì phát tài không nhỏ; cùng Lộc Tồn, công phu tâm trí mà được của, đến giàu lớn; cùng Cự Môn năm sớm có thành có bại, giữa đời chưa đầy đủ.",
+  "ghiChu": "nguyên văn [得财玫大富] chữ [玫] nghi là lỗi in của [致] (đến), đã dịch theo nghĩa đó."
+ },
+ {
+  "id": "c_Tài Bạch_武曲",
+  "nhom": "C",
+  "sao": [
+   "武曲"
+  ],
+  "cung": "Tài Bạch",
+  "ten": "",
+  "trich": "武曲丰足化吉有巨万家资，无吉加闹中进财，破军同东来西去先无后有，天相同财帛丰盈，遇贵生财成家，\n七杀同白手生财成家，贪狼同三十年后方发财，加羊陀火铃不聚极怕空亡。",
+  "dich": "Vũ Khúc đủ đầy, hóa cát thì có gia sản nghìn vạn ức; chẳng có cát thêm thì kiếm của trong chỗ ồn ào; cùng Phá Quân thì của từ đông trôi sang tây, trước không sau có; cùng Thiên Tướng tiền của dồi dào, gặp quý nhân sinh của, lập nên cơ nghiệp,\ncùng Thất Sát trắng tay sinh của lập nghiệp; cùng Tham Lang ba mươi năm sau mới phát tài; thêm Kình Dương, Đà La, Hỏa Tinh, Linh Tinh thì của không tụ, hết sức sợ Không Vong."
+ },
+ {
+  "id": "c_Tài Bạch_天同",
+  "nhom": "C",
+  "sao": [
+   "天同"
+  ],
+  "cung": "Tài Bạch",
+  "ten": "",
+  "trich": "天同白手生财晚发，巨门同财气进退，天梁同财大旺，加四杀空劫或九流人生财成家。",
+  "dich": "Thiên Đồng trắng tay sinh của, phát muộn; cùng Cự Môn vận tài lúc tiến lúc thoái; cùng Thiên Lương của rất vượng; thêm tứ sát, Không Kiếp thì hoặc là người chín lưu mới sinh được của, lập nên cơ nghiệp."
+ },
+ {
+  "id": "c_Tài Bạch_廉贞",
+  "nhom": "C",
+  "sao": [
+   "廉贞"
+  ],
+  "cung": "Tài Bạch",
+  "ten": "",
+  "trich": "廉贞在申寅宫闹中生财，陷宫先难后易，贪狼生横发横破，见羊火极生横进之财，\n七杀同闹中取，天相同富足仓箱，如耗劫天空常在官府中破财。",
+  "dich": "Liêm Trinh ở cung Thân, Dần sinh của trong chỗ ồn ào; cung hãm trước khó sau dễ; cùng Tham Lang thì phát mạnh rồi bại mạnh; gặp Kình Dương, Hỏa Tinh thì sinh ra của tiến đột ngột,\ncùng Thất Sát lấy của trong chỗ ồn ào; cùng Thiên Tướng đủ đầy, lương thực đầy kho; nếu có Hao (Đại Hao), Kiếp (Địa Kiếp), Địa Không thì thường bị mất của trong quan phủ."
+ },
+ {
+  "id": "c_Tài Bạch_天府",
+  "nhom": "C",
+  "sao": [
+   "天府"
+  ],
+  "cung": "Tài Bạch",
+  "ten": "",
+  "trich": "天府富足，见羊陀火铃空劫有成败，紫微同巨积，廉贞武曲同加权禄为富奢翁。",
+  "dich": "Thiên Phủ giàu đủ; gặp Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không thì có thành có bại; cùng Tử Vi tích lũy to lớn; cùng Liêm Trinh, Vũ Khúc thêm Hóa Quyền, Hóa Lộc thì làm ông giàu sang xa xỉ."
+ },
+ {
+  "id": "c_Tài Bạch_太阴",
+  "nhom": "C",
+  "sao": [
+   "太阴"
+  ],
+  "cung": "Tài Bạch",
+  "ten": "",
+  "trich": "太阴入庙富足仓箱，陷宫成败不聚，太阳同先少后多，天机同白手生财成家，天同同财旺生身，禄存兼左右同主大富。",
+  "dich": "Thái Âm vào miếu giàu đủ, lương thực đầy kho đầy thùng; cung hãm có thành có bại, của không tụ; cùng Thái Dương trước ít sau nhiều; cùng Thiên Cơ trắng tay sinh của lập nghiệp; cùng Thiên Đồng vận tài vượng, nuôi dưỡng thân; cùng Lộc Tồn lại thêm Tả Phụ, Hữu Bật chủ đại phú."
+ },
+ {
+  "id": "c_Tài Bạch_贪狼",
+  "nhom": "C",
+  "sao": [
+   "贪狼"
+  ],
+  "cung": "Tài Bạch",
+  "ten": "",
+  "trich": "贪狼庙旺横发，陷地贫穷，紫微同守现成，家计自后更丰盈，见火星三十年前成败，三十年后横发。",
+  "dich": "Tham Lang miếu vượng phát đột ngột; đất hãm nghèo; cùng Tử Vi thủ được của có sẵn, gia kế sau này càng dồi dào; gặp Hỏa Tinh thì ba mươi năm trước có thành có bại, ba mươi năm sau phát mạnh."
+ },
+ {
+  "id": "c_Tài Bạch_巨门",
+  "nhom": "C",
+  "sao": [
+   "巨门"
+  ],
+  "cung": "Tài Bạch",
+  "ten": "",
+  "trich": "巨门白手生财成家，宜闹中取，气高之人横破，\n太阳同入庙守见成家计，天机同财气生身，所作不一，天同同白手成家，九流人吉，加羊陀火铃空劫破财多端。",
+  "dich": "Cự Môn trắng tay sinh của lập nghiệp, nên lấy của trong chỗ ồn ào; người khí cao tự phụ thì bại đột ngột,\ncùng Thái Dương vào miếu, thủ được cơ nghiệp có sẵn; cùng Thiên Cơ vận tài nuôi thân, việc làm chẳng một mực; cùng Thiên Đồng trắng tay lập nghiệp, người chín lưu thì cát; thêm Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không thì phá của đủ kiểu."
+ },
+ {
+  "id": "c_Tài Bạch_天相",
+  "nhom": "C",
+  "sao": [
+   "天相"
+  ],
+  "cung": "Tài Bạch",
+  "ten": "",
+  "trich": "天相富足，紫微同财气横进，武曲同加四杀百工生财，廉贞同商贾生财，加羊陀火铃空劫耗忌，成败无积聚。",
+  "dich": "Thiên Tướng giàu đủ; cùng Tử Vi của tiến mạnh; cùng Vũ Khúc thêm tứ sát thì trăm nghề sinh của; cùng Liêm Trinh buôn bán sinh của; thêm Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không, Hao, Kỵ thì có thành có bại, chẳng tích lũy được."
+ },
+ {
+  "id": "c_Tài Bạch_天梁",
+  "nhom": "C",
+  "sao": [
+   "天梁"
+  ],
+  "cung": "Tài Bạch",
+  "ten": "",
+  "trich": "天梁富足入庙上等富贵，陷宫辛勤求财度日，天同同白手生财胜祖，\n天机同劳心用力发财不多，更改方见成家，加羊陀火铃空劫，先难后易仅足度日。",
+  "dich": "Thiên Lương giàu đủ, vào miếu là phú quý bậc trên; cung hãm cần cù tìm của qua ngày; cùng Thiên Đồng trắng tay sinh của, hơn hẳn cơ nghiệp tổ tiên,\ncùng Thiên Cơ lao tâm dùng sức, phát của không nhiều, phải đổi thay mới thấy lập nên cơ nghiệp; thêm Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không thì trước khó sau dễ, chỉ vừa đủ qua ngày."
+ },
+ {
+  "id": "c_Tài Bạch_破军",
+  "nhom": "C",
+  "sao": [
+   "破军"
+  ],
+  "cung": "Tài Bạch",
+  "ten": "",
+  "trich": "破军在子午宫，多有金银宝贝蓄积，辰戌旺宫亦财盛，陷宫破不祖聚，\n武曲同守巳亥宫，东来西去，紫微同先去后生，廉贞同劳碌生财，先难后遂，加空劫极贫。",
+  "dich": "Phá Quân ở cung Tý, Ngọ có nhiều vàng bạc bảo vật tích trữ; cung Thìn, Tuất vượng thì của cũng thịnh; cung hãm phá tán, chẳng giữ được nghiệp tổ,\ncùng Vũ Khúc thủ cung Tỵ, Hợi thì của từ đông sang tây; cùng Tử Vi của đi trước rồi sinh lại sau; cùng Liêm Trinh lao nhọc sinh của, trước khó sau như ý; thêm Không Kiếp thì cùng kiệt nghèo.",
+  "ghiChu": "nguyên văn [破不祖聚] nghi thiếu chữ, đáng lẽ là [破祖不聚], đã dịch theo nghĩa đó."
+ },
+ {
+  "id": "c_Tài Bạch_文昌",
+  "nhom": "C",
+  "sao": [
+   "文昌"
+  ],
+  "cung": "Tài Bạch",
+  "ten": "",
+  "trich": "文昌富足仓箱，加吉星财气旺，巨门同富，陷地将同陀火铃空败寒儒辈。",
+  "dich": "Văn Xương giàu đủ, lương thực đầy kho; thêm sao cát thì vận tài vượng; cùng Cự Môn giàu; đất hãm cùng Đà La, Hỏa Tinh, Linh Tinh, Địa Không thì bại, thành bọn hàn nho nghèo khó.",
+  "ghiChu": "nguyên văn [陷地将同陀火铃空败寒儒辈] chữ [将] nghi là lỗi in (có thể là [逢]/[遇]), đã dịch theo nghĩa đất hãm gặp Đà, Hỏa, Linh, Không thì bại."
+ },
+ {
+  "id": "c_Tài Bạch_文曲",
+  "nhom": "C",
+  "sao": [
+   "文曲"
+  ],
+  "cung": "Tài Bạch",
+  "ten": "",
+  "trich": "文曲入庙富足，加吉星得贵人财，加羊陀火铃空劫家忌，东来西去成败不遂。",
+  "dich": "Văn Khúc vào miếu giàu đủ; thêm sao cát được của quý nhân; thêm Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không thì trong nhà hao kỵ, của từ đông sang tây, có thành có bại chẳng như ý.",
+  "ghiChu": "nguyên văn [家忌] nghĩa không rõ, nghi là lỗi in của [耗忌], tạm dịch là hao kỵ trong nhà."
+ },
+ {
+  "id": "c_Tài Bạch_左辅_右弼",
+  "nhom": "C",
+  "sao": [
+   "左辅",
+   "右弼"
+  ],
+  "cung": "Tài Bạch",
+  "ten": "",
+  "trich": "左辅右弼，诸宫富足，会诸吉星得贵人财，加羊陀火铃空劫耗忌，主成败而不聚。",
+  "dich": "Tả Phụ, Hữu Bật ở mọi cung đều giàu đủ; hội các sao cát được của quý nhân; thêm Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không, Hao, Kỵ thì chủ có thành có bại mà của không tụ."
+ },
+ {
+  "id": "c_Tài Bạch_禄存",
+  "nhom": "C",
+  "sao": [
+   "禄存"
+  ],
+  "cung": "Tài Bạch",
+  "ten": "",
+  "trich": "禄存富足仓箱堆金积玉，加吉美不待劳而财自加，羊陀火铃空劫耗忌先无后有。",
+  "dich": "Lộc Tồn giàu đủ, lương đầy kho thùng, chất vàng chất ngọc; thêm sao cát đẹp thì chẳng cần nhọc lòng mà của tự thêm; có Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không, Hao, Kỵ thì trước không sau có."
+ },
+ {
+  "id": "c_Tài Bạch_擎羊",
+  "nhom": "C",
+  "sao": [
+   "擎羊"
+  ],
+  "cung": "Tài Bạch",
+  "ten": "",
+  "trich": "擎羊辰戌丑未宫闹中生财，陷地破祖不聚终不能发达，只鱼盐污垢中生财。",
+  "dich": "Kình Dương ở cung Thìn, Tuất, Sửu, Mùi thì sinh của trong chỗ ồn ào; đất hãm phá nghiệp tổ, của không tụ, rốt cuộc chẳng thể phát đạt, chỉ sinh được của trong nghề cá mặn bụi bẩn."
+ },
+ {
+  "id": "c_Tài Bạch_陀罗",
+  "nhom": "C",
+  "sao": [
+   "陀罗"
+  ],
+  "cung": "Tài Bạch",
+  "ten": "",
+  "trich": "陀罗闹中生财，陷宫辛勤求财度日，加空劫东来西去。",
+  "dich": "Đà La sinh của trong chỗ ồn ào; cung hãm cần cù tìm của qua ngày; thêm Không Kiếp thì của từ đông sang tây."
+ },
+ {
+  "id": "c_Tài Bạch_火星",
+  "nhom": "C",
+  "sao": [
+   "火星"
+  ],
+  "cung": "Tài Bạch",
+  "ten": "",
+  "trich": "火星独守横发横破，陷宫辛勤，加吉星财多遂志。",
+  "dich": "Hỏa Tinh độc thủ thì phát mạnh rồi bại mạnh; cung hãm cần cù; thêm sao cát thì của nhiều, toại chí."
+ },
+ {
+  "id": "c_Tài Bạch_铃星",
+  "nhom": "C",
+  "sao": [
+   "铃星"
+  ],
+  "cung": "Tài Bạch",
+  "ten": "",
+  "trich": "铃星入庙独守横发，陷地孤寒辛苦度日。",
+  "dich": "Linh Tinh vào miếu độc thủ thì phát mạnh; đất hãm cô độc nghèo hàn, vất vả qua ngày."
+ },
+ {
+  "id": "c_Tài Bạch_魁钺",
+  "nhom": "C",
+  "sao": [
+   "魁钺"
+  ],
+  "cung": "Tài Bạch",
+  "ten": "",
+  "trich": "魁钺主清高中生财一生遂意。",
+  "dich": "Thiên Khôi, Thiên Việt chủ sinh của trong thanh cao, cả đời toại ý."
+ },
+ {
+  "id": "c_Tài Bạch_斗君",
+  "nhom": "C",
+  "sao": [
+   "斗君"
+  ],
+  "cung": "Tài Bạch",
+  "ten": "",
+  "trich": "斗君遇吉其月发财。遇凶恶空劫耗忌星其月损财，招口舌官非为财而逃。",
+  "dich": "Đẩu Quân gặp cát thì tháng ấy phát tài; gặp sao hung ác, Không Kiếp, Hao, Kỵ thì tháng ấy hao của, sinh miệng tiếng và kiện cáo, phải vì của mà bỏ trốn."
+ },
+ {
+  "id": "c_Tật Ách_chung_1",
+  "nhom": "C.chung",
+  "sao": [],
+  "cung": "Tật Ách",
+  "ten": "",
+  "trich": "先看命宫星曜落陷加羊陀火铃空劫化忌守照如何，又看疾厄宫星曜善恶庙旺落陷如何断之。",
+  "dich": "Trước xem các sao ở cung Mệnh có rơi hãm hay không, thêm Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không, Hóa Kỵ thủ, chiếu ra sao; lại xem các sao ở cung Tật Ách thiện hay ác, miếu vượng hay rơi hãm thế nào, rồi quyết đoán."
+ },
+ {
+  "id": "c_Tật Ách_紫微",
+  "nhom": "C",
+  "sao": [
+   "紫微"
+  ],
+  "cung": "Tật Ách",
+  "ten": "",
+  "trich": "紫微灾少，天府同亦少，天相同皮胎劳，如加破军血气不和，同羊铃主有暗疾，加空劫主疢疾心气疾。",
+  "dich": "Tử Vi ít tai ương; cùng Thiên Phủ cũng ít; cùng Thiên Tướng thì ngoài da lao nhọc; nếu thêm Phá Quân thì huyết khí chẳng hòa; cùng Kình Dương, Linh Tinh chủ có bệnh âm thầm; thêm Không Kiếp chủ bệnh nhiệt và bệnh tâm khí.",
+  "ghiChu": "nguyên văn [皮胎劳] nghi là lỗi in của [皮肤劳], tạm dịch là ngoài da lao nhọc."
+ },
+ {
+  "id": "c_Tật Ách_天机",
+  "nhom": "C",
+  "sao": [
+   "天机"
+  ],
+  "cung": "Tật Ách",
+  "ten": "",
+  "trich": "天机襁褓多灾，陷地头面破相，巨门同血气疾，天梁同下部疾，太阴同疮灾，加羊火陷宫有目疾，四肢无力。",
+  "dich": "Thiên Cơ hồi còn trong tã nhiều tai ương; đất hãm đầu mặt phá tướng; cùng Cự Môn bệnh huyết khí; cùng Thiên Lương bệnh phần hạ bộ; cùng Thái Âm bệnh ghẻ lở; thêm Kình Dương, Hỏa Tinh cung hãm thì có bệnh mắt, tay chân không có sức."
+ },
+ {
+  "id": "c_Tật Ách_太阳",
+  "nhom": "C",
+  "sao": [
+   "太阳"
+  ],
+  "cung": "Tật Ách",
+  "ten": "",
+  "trich": "太阳头风，太阴同加化忌，羊陀主眼目有伤，陷宫亦主目疾欠光明。",
+  "dich": "Thái Dương chứng đau đầu gió; cùng Thái Âm thêm Hóa Kỵ, Kình Đà chủ mắt bị thương tổn; cung hãm cũng chủ bệnh mắt, thiếu sáng sủa."
+ },
+ {
+  "id": "c_Tật Ách_武曲",
+  "nhom": "C",
+  "sao": [
+   "武曲"
+  ],
+  "cung": "Tật Ách",
+  "ten": "",
+  "trich": "武曲襁褓灾迍手足头面有伤，羊陀同一生常有灾，天相同招暗疾，七杀同血疾，贪狼同庙旺无疾，陷地加四杀，眼手足疾痔疾疯疮。",
+  "dich": "Vũ Khúc hồi còn trong tã tai ương gian nan, tay chân đầu mặt bị thương; cùng Kình Đà cả đời thường có tai ương; cùng Thiên Tướng mắc bệnh âm thầm; cùng Thất Sát bệnh huyết; cùng Tham Lang miếu vượng thì không bệnh, đất hãm thêm tứ sát thì bệnh mắt, tay chân, bệnh trĩ, phong ghẻ."
+ },
+ {
+  "id": "c_Tật Ách_天同",
+  "nhom": "C",
+  "sao": [
+   "天同"
+  ],
+  "cung": "Tật Ách",
+  "ten": "",
+  "trich": "天同入庙灾少，巨门同心气疾，太阴同加羊火血气疾，天梁同加四杀心气疾。",
+  "dich": "Thiên Đồng vào miếu ít tai ương; cùng Cự Môn bệnh tâm khí; cùng Thái Âm thêm Kình Dương, Hỏa Tinh thì bệnh huyết khí; cùng Thiên Lương thêm tứ sát thì bệnh tâm khí."
+ },
+ {
+  "id": "c_Tật Ách_廉贞",
+  "nhom": "C",
+  "sao": [
+   "廉贞"
+  ],
+  "cung": "Tật Ách",
+  "ten": "",
+  "trich": "廉贞襁褓灾疮腰足之疾，入庙加吉和平，遇贪狼同，陷地眼疾灾多，七杀破军天府同灾少。",
+  "dich": "Liêm Trinh hồi còn trong tã tai ương, ghẻ lở, bệnh lưng chân; vào miếu thêm cát thì bình hòa; gặp Tham Lang cùng cung mà đất hãm thì bệnh mắt, tai ương nhiều; cùng Thất Sát, Phá Quân, Thiên Phủ thì ít tai ương."
+ },
+ {
+  "id": "c_Tật Ách_天府",
+  "nhom": "C",
+  "sao": [
+   "天府"
+  ],
+  "cung": "Tật Ách",
+  "ten": "",
+  "trich": "天府灾少临灾有救，紫微同灾少，加羊陀火铃空劫有疯疾，廉贞同加劫杀空亡，半途伤残。",
+  "dich": "Thiên Phủ ít tai ương, khi có tai ương thì có cứu; cùng Tử Vi ít tai ương; thêm Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không thì có bệnh phong; cùng Liêm Trinh thêm Kiếp Sát, Không Vong thì giữa đường tàn tạ, mang thương tật."
+ },
+ {
+  "id": "c_Tật Ách_太阴",
+  "nhom": "C",
+  "sao": [
+   "太阴"
+  ],
+  "cung": "Tật Ách",
+  "ten": "",
+  "trich": "太阴庙旺无灾，陷地灾多主劳伤之症，女人主大伤残，\n若太阳同加吉美一生灾少，羊陀火铃眼目疾，加空劫有疯疾，天同同加羊陀，陷宫主加症同火铃多灾。",
+  "dich": "Thái Âm miếu vượng không tai ương; đất hãm tai ương nhiều, chủ chứng lao tổn; đàn bà chủ thương tật lớn,\nnếu cùng Thái Dương thêm sao cát đẹp thì cả đời ít tai ương; Kình Đà Hỏa Linh thì bệnh mắt; thêm Không Kiếp thì có bệnh phong; cùng Thiên Đồng thêm Kình Đà ở cung hãm thì chủ bệnh tật thêm; cùng Hỏa Tinh, Linh Tinh thì nhiều tai ương.",
+  "ghiChu": "nguyên văn [陷宫主加症同火铃多灾] chữ [加症] nghĩa mờ, nghi có lỗi in; tạm dịch theo ý hợp lý nhất."
+ },
+ {
+  "id": "c_Tật Ách_巨门",
+  "nhom": "C",
+  "sao": [
+   "巨门"
+  ],
+  "cung": "Tật Ách",
+  "ten": "",
+  "trich": "巨门少年脓血之厄，太阳同有头疯疽，天同同下部主有疯症，加羊火酒免之疾，加忌有耳目之忧。",
+  "dich": "Cự Môn tuổi trẻ có nạn mưng mủ rỉ máu; cùng Thái Dương có chứng đầu gió, ung nhọt; cùng Thiên Đồng phần hạ bộ chủ có chứng phong; thêm Kình Dương, Hỏa Tinh thì có bệnh do rượu khó tránh; thêm Hóa Kỵ có lo về tai mắt.",
+  "ghiChu": "nguyên văn [加羊火酒免之疾] chữ [免] nghi là lỗi in (đoạn ý nói bệnh do rượu), tạm dịch theo nghĩa đó."
+ },
+ {
+  "id": "c_Tật Ách_天相",
+  "nhom": "C",
+  "sao": [
+   "天相"
+  ],
+  "cung": "Tật Ách",
+  "ten": "",
+  "trich": "天相灾少面皮黄肿血气之疾，紫微同灾少，武曲同加四杀破相，廉贞同加空劫手足伤。",
+  "dich": "Thiên Tướng ít tai ương; mặt vàng sưng, bệnh huyết khí; cùng Tử Vi ít tai ương; cùng Vũ Khúc thêm tứ sát thì phá tướng; cùng Liêm Trinh thêm Không Kiếp thì tay chân bị thương."
+ },
+ {
+  "id": "c_Tật Ách_七杀",
+  "nhom": "C",
+  "sao": [
+   "七杀"
+  ],
+  "cung": "Tật Ách",
+  "ten": "",
+  "trich": "七杀幼年多灾，长主痔疾，武曲同加四杀手足伤残，廉贞同主目疾，加擎羊四肢有伤残。",
+  "dich": "Thất Sát thuở nhỏ nhiều tai ương, lớn lên chủ bệnh trĩ; cùng Vũ Khúc thêm tứ sát thì tay chân thương tật; cùng Liêm Trinh chủ bệnh mắt; thêm Kình Dương thì tứ chi bị thương tật."
+ },
+ {
+  "id": "c_Tật Ách_破军",
+  "nhom": "C",
+  "sao": [
+   "破军"
+  ],
+  "cung": "Tật Ách",
+  "ten": "",
+  "trich": "破军幼年疮癞浓血羸黄，武曲同目视疾，紫微同灾少，廉贞同加羊火四肢有伤残。",
+  "dich": "Phá Quân thuở nhỏ ghẻ lở mưng mủ rỉ máu, gầy sèo vàng vọt; cùng Vũ Khúc bệnh mắt; cùng Tử Vi ít tai ương; cùng Liêm Trinh thêm Kình Dương, Hỏa Tinh thì tứ chi bị thương tật.",
+  "ghiChu": "nguyên văn [目视疾] nghi là lỗi in của [目疾], đã dịch là bệnh mắt."
+ },
+ {
+  "id": "c_Tật Ách_文昌",
+  "nhom": "C",
+  "sao": [
+   "文昌"
+  ],
+  "cung": "Tật Ách",
+  "ten": "",
+  "trich": "文昌独守灾少，加羊陀火铃空劫灾多，同诸吉星一生无灾。",
+  "dich": "Văn Xương độc thủ ít tai ương; thêm Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không thì tai ương nhiều; cùng các sao cát thì cả đời không tai ương."
+ },
+ {
+  "id": "c_Tật Ách_文曲",
+  "nhom": "C",
+  "sao": [
+   "文曲"
+  ],
+  "cung": "Tật Ách",
+  "ten": "",
+  "trich": "文曲灾少加吉星一世无灾，加羊陀火铃空劫，坐陷宫灾有。",
+  "dich": "Văn Khúc ít tai ương; thêm sao cát thì một đời không tai ương; thêm Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không mà ngồi ở cung hãm thì có tai ương."
+ },
+ {
+  "id": "c_Tật Ách_左辅",
+  "nhom": "C",
+  "sao": [
+   "左辅"
+  ],
+  "cung": "Tật Ách",
+  "ten": "",
+  "trich": "左辅独守平和，加吉星灾少，见羊陀火铃空劫常有灾。",
+  "dich": "Tả Phụ độc thủ thì bình hòa; thêm sao cát ít tai ương; gặp Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không thì thường có tai ương."
+ },
+ {
+  "id": "c_Tật Ách_右弼",
+  "nhom": "C",
+  "sao": [
+   "右弼"
+  ],
+  "cung": "Tật Ách",
+  "ten": "",
+  "trich": "右弼独守逢灾有救，见羊陀火铃空劫灾多。",
+  "dich": "Hữu Bật độc thủ, gặp tai ương có cứu; gặp Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không thì tai ương nhiều."
+ },
+ {
+  "id": "c_Tật Ách_禄存",
+  "nhom": "C",
+  "sao": [
+   "禄存"
+  ],
+  "cung": "Tật Ách",
+  "ten": "",
+  "trich": "禄存少年多灾，加吉星灾少，见羊陀火铃四肢必伤残，加空劫玫暗疾延生。",
+  "dich": "Lộc Tồn thuở nhỏ nhiều tai ương; thêm sao cát ít tai ương; gặp Kình Dương, Đà La, Hỏa Tinh, Linh Tinh thì tứ chi ắt mang thương tật; thêm Không Kiếp thì sinh bệnh âm thầm dai dẳng.",
+  "ghiChu": "nguyên văn [加空劫玫暗疾延生] chữ [玫] nghi là lỗi in của [致] (gây ra)."
+ },
+ {
+  "id": "c_Tật Ách_陀罗",
+  "nhom": "C",
+  "sao": [
+   "陀罗"
+  ],
+  "cung": "Tật Ách",
+  "ten": "",
+  "trich": "陀罗幼年灾，磨唇齿头面，有伤破方可延寿。",
+  "dich": "Đà La thuở nhỏ tai ương, mài mòn môi, răng, đầu mặt; phải có thương tổn phá tướng thì tuổi thọ mới dài."
+ },
+ {
+  "id": "c_Tật Ách_擎羊",
+  "nhom": "C",
+  "sao": [
+   "擎羊"
+  ],
+  "cung": "Tật Ách",
+  "ten": "",
+  "trich": "擎羊有头疯之症，或四肢欠力，头面破相延寿，加吉星灾少。",
+  "dich": "Kình Dương có chứng đau đầu gió, hoặc tứ chi thiếu sức; đầu mặt phá tướng thì kéo dài tuổi thọ; thêm sao cát ít tai ương."
+ },
+ {
+  "id": "c_Tật Ách_擎羊_铃星",
+  "nhom": "C",
+  "sao": [
+   "擎羊",
+   "铃星"
+  ],
+  "cung": "Tật Ách",
+  "ten": "",
+  "trich": "羊铃主一生灾少，身体健旺伶俐。",
+  "dich": "Kình Dương, Linh Tinh chủ cả đời ít tai ương, thân thể khỏe mạnh lanh lẹ."
+ },
+ {
+  "id": "c_Tật Ách_斗君",
+  "nhom": "C",
+  "sao": [
+   "斗君"
+  ],
+  "cung": "Tật Ách",
+  "ten": "",
+  "trich": "斗君遇吉身心安宁其年无灾。遇凶杀本生人有畏忌其年多灾。",
+  "dich": "Đẩu Quân gặp cát thì thân tâm an ninh, năm ấy không tai ương; gặp hung sát thì người bản mệnh có sự sợ hãi kiêng khem, năm ấy nhiều tai ương."
+ }
+]

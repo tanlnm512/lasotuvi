@@ -1,0 +1,18 @@
+{
+  "source": "《渊海子平》(Uyên Hải Tử Bình) — bảng tàng can (藏干) mười hai địa chi, quy ước thư tự chính khí đứng đầu. Đối chiếu trùng khớp LunarUtil.ZHI_HIDE_GAN của lunar-typescript 1.8.8.",
+  "note": "Tàng can đầu tiên là chính khí (chủ khí) của chi. Chi Tỵ: một số sách (tam mệnh thông hội) liệt kê 丙戊庚; engine theo thứ tự 丙庚戊 của lunar-typescript — tập tàng can giống hệt, chỉ khác thứ tự phụ khí.",
+  "tangCan": {
+    "Tý": ["Quý"],
+    "Sửu": ["Kỷ", "Quý", "Tân"],
+    "Dần": ["Giáp", "Bính", "Mậu"],
+    "Mão": ["Ất"],
+    "Thìn": ["Mậu", "Ất", "Quý"],
+    "Tỵ": ["Bính", "Canh", "Mậu"],
+    "Ngọ": ["Đinh", "Kỷ"],
+    "Mùi": ["Kỷ", "Đinh", "Ất"],
+    "Thân": ["Canh", "Nhâm", "Mậu"],
+    "Dậu": ["Tân"],
+    "Tuất": ["Mậu", "Tân", "Đinh"],
+    "Hợi": ["Nhâm", "Giáp"]
+  }
+}

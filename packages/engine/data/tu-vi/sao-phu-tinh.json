@@ -1,0 +1,248 @@
+{
+  "source": "14 phụ tinh (lục cát, Lộc Tồn, Thiên Mã, lục sát). Giáo trình Minh Tuệ \"Tự học Tử Vi Đẩu Số\": Bài 9: Cách an vòng Lộc Tồn – Kình Dương – Đà La – Thiên khôi – Thiên Việt (https://tuvisaigon.vn/cach-an-vong-loc-ton-kinh-duong-da-la-thien-khoi-thien-viet.html), Bài 13: an các sao theo tháng sinh (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-13-cac-sao-theo-thang-sinh.html), Bài 14: AN CÁC SAO THEO GIỜ SINH (https://tuvisaigon.vn/tu-hoc-tu-vi-bai-14-cac-sao-theo-gio-sinh.html); cổ thư Toàn Tập phần 1 §20–§28 (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html); truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/Bảng/công thức máy đọc: iztro 2.7.1, commit 1a7f2a9e37b0eef91d4928e37aa3c768102a6f39 — https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/location.ts, https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/minorStar.ts (MIT).",
+  "note": "chieu: thuận/nghịch tính từ chi khởi (khoi), mỗi bước một cung. chieuAmDuong: chiều phụ thuộc dương nam–âm nữ hay âm nam–dương nữ (Hỏa/Linh theo Bài 14). ma: tra can năm → chi. maNhomChi: tra nhóm 3 chi năm (tam hợp) → chi. theo sao khác: cach = số cung tính từ sao gốc (âm = nghịch).",
+  "cacNhomTamHop": [
+    [
+      "Dần",
+      "Ngọ",
+      "Tuất"
+    ],
+    [
+      "Thân",
+      "Tý",
+      "Thìn"
+    ],
+    [
+      "Tỵ",
+      "Dậu",
+      "Sửu"
+    ],
+    [
+      "Hợi",
+      "Mão",
+      "Mùi"
+    ]
+  ],
+  "sao": [
+    {
+      "ten": "Tả Phụ",
+      "tenHan": "左辅",
+      "nhom": "phụ tinh",
+      "anTheo": "tháng",
+      "khoQuyet": "Sao Tả Phụ− Bắt đầu từ cung Thìn, kể là tháng Giêng, đếm theo chiều thuận, đến tháng sinh, ngừng lại ở cung nào, an Tả Phụ ở cung đó.\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §20): 20. — Thìn thượng thuận chính tầm Tả Phụ, Tuất thượng nghịch chính Hữu Bật đương, Thìn thượng thuận thời tầm Văn Khúc, Tuất thượng nghịch thời mịch Văn Xương. / Hợi thượng khởi Tý thuận an kiếp, Nghịch hành tiện thị Địa Không vong, Số chí sinh nguyệt sinh thì trụ, Thập nhị cung trung tử tế tường.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 13: an các sao theo tháng sinh\" (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-13-cac-sao-theo-thang-sinh.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §20), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/minorStar.ts · getMinorStar (L24–116) · getZuoYouIndex (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/minorStar.ts)",
+      "ghiChu": "",
+      "khoi": "Thìn",
+      "chieu": "thuận",
+      "tenIztroVi": "Tả Phù"
+    },
+    {
+      "ten": "Hữu Bật",
+      "tenHan": "右弼",
+      "nhom": "phụ tinh",
+      "anTheo": "tháng",
+      "khoQuyet": "Sao Hữu Bật − Bắt đầu từ cung Tuất, kể là tháng Giêng, đếm theo chiều nghịch, đến tháng sinh, ngừng lại ở cung nào, an Hữu Bật ở cung đó.\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §20): 20. — Thìn thượng thuận chính tầm Tả Phụ, Tuất thượng nghịch chính Hữu Bật đương, Thìn thượng thuận thời tầm Văn Khúc, Tuất thượng nghịch thời mịch Văn Xương. / Hợi thượng khởi Tý thuận an kiếp, Nghịch hành tiện thị Địa Không vong, Số chí sinh nguyệt sinh thì trụ, Thập nhị cung trung tử tế tường.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 13: an các sao theo tháng sinh\" (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-13-cac-sao-theo-thang-sinh.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §20), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/minorStar.ts · getMinorStar · getZuoYouIndex (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/minorStar.ts)",
+      "ghiChu": "",
+      "khoi": "Tuất",
+      "chieu": "nghịch"
+    },
+    {
+      "ten": "Văn Xương",
+      "tenHan": "文昌",
+      "nhom": "phụ tinh",
+      "anTheo": "giờ",
+      "khoQuyet": "Văn Xương − Bắt đầu từ cung Tuất, kể là giờ Tý, đếm theo chiều nghịch, đến giờ sinh, ngừng lại ở cung nào, an Văn Xương ở cung đó.\nVăn Khúc − Bắt đầu từ cung Thìn, kể là giờ Tý, đếm theo chiều thuận, đến giờ sinh ngừng lại ở cung nào, an Văn Khúc ở cung đó\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §20): 20. — Thìn thượng thuận chính tầm Tả Phụ, Tuất thượng nghịch chính Hữu Bật đương, Thìn thượng thuận thời tầm Văn Khúc, Tuất thượng nghịch thời mịch Văn Xương. / Hợi thượng khởi Tý thuận an kiếp, Nghịch hành tiện thị Địa Không vong, Số chí sinh nguyệt sinh thì trụ, Thập nhị cung trung tử tế tường.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 14: AN CÁC SAO THEO GIỜ SINH\" (https://tuvisaigon.vn/tu-hoc-tu-vi-bai-14-cac-sao-theo-gio-sinh.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §20), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/minorStar.ts · getMinorStar · getChangQuIndex (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/minorStar.ts)",
+      "ghiChu": "",
+      "khoi": "Tuất",
+      "chieu": "nghịch"
+    },
+    {
+      "ten": "Văn Khúc",
+      "tenHan": "文曲",
+      "nhom": "phụ tinh",
+      "anTheo": "giờ",
+      "khoQuyet": "Văn Xương − Bắt đầu từ cung Tuất, kể là giờ Tý, đếm theo chiều nghịch, đến giờ sinh, ngừng lại ở cung nào, an Văn Xương ở cung đó.\nVăn Khúc − Bắt đầu từ cung Thìn, kể là giờ Tý, đếm theo chiều thuận, đến giờ sinh ngừng lại ở cung nào, an Văn Khúc ở cung đó\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §20): 20. — Thìn thượng thuận chính tầm Tả Phụ, Tuất thượng nghịch chính Hữu Bật đương, Thìn thượng thuận thời tầm Văn Khúc, Tuất thượng nghịch thời mịch Văn Xương. / Hợi thượng khởi Tý thuận an kiếp, Nghịch hành tiện thị Địa Không vong, Số chí sinh nguyệt sinh thì trụ, Thập nhị cung trung tử tế tường.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 14: AN CÁC SAO THEO GIỜ SINH\" (https://tuvisaigon.vn/tu-hoc-tu-vi-bai-14-cac-sao-theo-gio-sinh.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §20), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/minorStar.ts · getMinorStar · getChangQuIndex (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/minorStar.ts)",
+      "ghiChu": "",
+      "khoi": "Thìn",
+      "chieu": "thuận"
+    },
+    {
+      "ten": "Thiên Khôi",
+      "tenHan": "天魁",
+      "nhom": "phụ tinh",
+      "anTheo": "can năm",
+      "khoQuyet": "An bộ sao Khôi Việt theo hàng Can của năm sinh, xem bảng dưới đây:\n*Lưu ý: Đối với tuổi Canh-Tân có 2 trường phái an Khôi Việt khác nhau:\n– Thiên Khôi an tại Dần, Thiên Việt an tại Ngọ (Canh – Tân tầm Hổ – Mã ).\n– Thiên Khôi an tại Ngọ, Thiên Việt an tại Dần (Canh – Tân tầm Mã-Hổ )\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §23): 23. Định Thiên Khôi Thiên Việt — Giáp mậu canh ngưu dương, Ất kỷ thử hầu hương, Lục tân phùng mã hổ, Nhâm quý thố xà tàng, Bính đinh trư kê vị, Thử thị quý nhân hương. (… sinh năm Giáp Mậu Canh thì Sửu cung an Thiên Khôi còn Mùi cung an Thiên Việt, như người sinh năm Ất Kỷ thì Tý cung an Thiên Khôi còn Thân cung an Thiên Việt)",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 9: Cách an vòng Lộc Tồn – Kình Dương – Đà La – Thiên khôi – Thiên Việt\" (https://tuvisaigon.vn/cach-an-vong-loc-ton-kinh-duong-da-la-thien-khoi-thien-viet.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\n\nBảng Khôi–Việt trong giáo trình là ảnh (cach-an-sao-thien-khoi-thien-viet, Bang-an-sao-thien-khoi-thien-viet) đã chết; bảng theo iztro + cổ thư §23: Giáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §23), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/location.ts · getKuiYueIndex (L195–229) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/location.ts)",
+      "ghiChu": "Bảng lấy theo iztro + cổ thư §23 (Giáp-Mậu-Canh → Sửu/Mùi; Ất-Kỷ → Tý/Thân; Tân → Ngọ/Dần; Bính-Đinh → Hợi/Dậu; Nhâm-Quý → Mão/Tỵ). Giáo trình Bài 9 nêu 2 trường phái riêng cho tuổi Canh–Tân (Khôi Dần/Việt Ngọ hoặc Khôi Ngọ/Việt Dần) — engine không áp dụng, ghi nhận làm khác biệt trường phái.",
+      "ma": {
+        "Giáp": "Sửu",
+        "Ất": "Tý",
+        "Bính": "Hợi",
+        "Đinh": "Hợi",
+        "Mậu": "Sửu",
+        "Kỷ": "Tý",
+        "Canh": "Sửu",
+        "Tân": "Ngọ",
+        "Nhâm": "Mão",
+        "Quý": "Mão"
+      }
+    },
+    {
+      "ten": "Thiên Việt",
+      "tenHan": "天钺",
+      "nhom": "phụ tinh",
+      "anTheo": "can năm",
+      "khoQuyet": "An bộ sao Khôi Việt theo hàng Can của năm sinh, xem bảng dưới đây:\n*Lưu ý: Đối với tuổi Canh-Tân có 2 trường phái an Khôi Việt khác nhau:\n– Thiên Khôi an tại Dần, Thiên Việt an tại Ngọ (Canh – Tân tầm Hổ – Mã ).\n– Thiên Khôi an tại Ngọ, Thiên Việt an tại Dần (Canh – Tân tầm Mã-Hổ )\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §23): 23. Định Thiên Khôi Thiên Việt — Giáp mậu canh ngưu dương, Ất kỷ thử hầu hương, Lục tân phùng mã hổ, Nhâm quý thố xà tàng, Bính đinh trư kê vị, Thử thị quý nhân hương. (… sinh năm Giáp Mậu Canh thì Sửu cung an Thiên Khôi còn Mùi cung an Thiên Việt, như người sinh năm Ất Kỷ thì Tý cung an Thiên Khôi còn Thân cung an Thiên Việt)",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 9: Cách an vòng Lộc Tồn – Kình Dương – Đà La – Thiên khôi – Thiên Việt\" (https://tuvisaigon.vn/cach-an-vong-loc-ton-kinh-duong-da-la-thien-khoi-thien-viet.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\n\nBảng Khôi–Việt trong giáo trình là ảnh (cach-an-sao-thien-khoi-thien-viet, Bang-an-sao-thien-khoi-thien-viet) đã chết; bảng theo iztro + cổ thư §23: Giáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §23), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/location.ts · getKuiYueIndex (L195–229) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/location.ts)",
+      "ghiChu": "Như Thiên Khôi.",
+      "ma": {
+        "Giáp": "Mùi",
+        "Ất": "Thân",
+        "Bính": "Dậu",
+        "Đinh": "Dậu",
+        "Mậu": "Mùi",
+        "Kỷ": "Thân",
+        "Canh": "Mùi",
+        "Tân": "Dần",
+        "Nhâm": "Tỵ",
+        "Quý": "Tỵ"
+      }
+    },
+    {
+      "ten": "Lộc Tồn",
+      "tenHan": "禄存",
+      "nhom": "phụ tinh",
+      "anTheo": "can năm",
+      "khoQuyet": "Trước hết phải an LỘC TỒN, theo hàng Can của năm sinh. Sao LỘC TỒN được an theo hang CAN của tuổi theo bảng sau.\nVí dụ:\nsinh năm Giáp, an Lộc Tồn tại cung Dần. Sinh năm Bính, năm Mâu, an Lộc Tồn tại cung Tỵ.\n“Lộc Tồn bất khả cư Tứ Mộ”, có nghĩa là sao Lộc Tồn không đóng ở 4 cung Thìn Tuất Sửu Mùi. Nếu thấy rơi vào 4 cung này phải kiểm tra lại. Lý do tại sao thì xin gợi mở cho các bạn một chìa khóa: Lộc Tồn là LỘC VI của hành khí can năm sinh. Có nghĩa, Lộc Tồn được án tại Lâm Quan của hành khí can năm sinh.\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §24): 24. Định Lộc Tồn Dương Đà quyết — Giáp lộc đáo Dần cung, Ất lộc cư Mão phủ, Bính Mậu lộc tại Tị, Đinh Kỷ lộc cư Ngọ, Canh lộc định cư Thân, Tân lộc Dậu thượng bổ, Nhâm lộc Hợi trung tàng, Quý lộc cư tại Tý. Lộc tiền nhất vị Dương Nhận đương, Lộc hậu nhất vị Đà La khổ.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 9: Cách an vòng Lộc Tồn – Kình Dương – Đà La – Thiên khôi – Thiên Việt\" (https://tuvisaigon.vn/cach-an-vong-loc-ton-kinh-duong-da-la-thien-khoi-thien-viet.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §24), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/location.ts · getLuYangTuoMaIndex (L108–181) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/location.ts)",
+      "ghiChu": "SỬA LỖI: bản MVP (phu-tinh.json cũ) ghi Nhâm → Tý, Quý → Hợi (đảo hai vị trí). Cả giáo trình (\"Lộc Tồn được án tại Lâm Quan của hành khí can năm sinh\"), cổ thư §24 (\"Nhâm lộc Hợi trung tàng, Quý lộc cư tại Tý\") và iztro đều cho Nhâm → Hợi, Quý → Tý; khớp bảng Trường sinh của chính engine (data/rules/truong-sinh.json: Nhâm Lâm Quan tại Hợi, Quý Lâm Quan tại Tý). Bảng Lộc Tồn trong Bài 9 là ảnh đã chết nên lấy bảng theo iztro.",
+      "ma": {
+        "Giáp": "Dần",
+        "Ất": "Mão",
+        "Bính": "Tỵ",
+        "Đinh": "Ngọ",
+        "Mậu": "Tỵ",
+        "Kỷ": "Ngọ",
+        "Canh": "Thân",
+        "Tân": "Dậu",
+        "Nhâm": "Hợi",
+        "Quý": "Tý"
+      }
+    },
+    {
+      "ten": "Kình Dương",
+      "tenHan": "擎羊",
+      "nhom": "lục sát",
+      "anTheo": "theo sao khác",
+      "khoQuyet": "An Kình Dương ở cung đằng trước cung đã an Lộc Tồn. An Đà La ở cung đằng sau cung đã an Lộc Tồn.\nVD: Lộc Tồn ở Tý, Kình Dương an ở Sửu, Đà La an ở Hợi.\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §24): 24. Định Lộc Tồn Dương Đà quyết — Giáp lộc đáo Dần cung, Ất lộc cư Mão phủ, Bính Mậu lộc tại Tị, Đinh Kỷ lộc cư Ngọ, Canh lộc định cư Thân, Tân lộc Dậu thượng bổ, Nhâm lộc Hợi trung tàng, Quý lộc cư tại Tý. Lộc tiền nhất vị Dương Nhận đương, Lộc hậu nhất vị Đà La khổ.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 9: Cách an vòng Lộc Tồn – Kình Dương – Đà La – Thiên khôi – Thiên Việt\" (https://tuvisaigon.vn/cach-an-vong-loc-ton-kinh-duong-da-la-thien-khoi-thien-viet.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §24), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/location.ts · getLuYangTuoMaIndex (L178): yangIndex = luIndex + 1 (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/location.ts)",
+      "ghiChu": "",
+      "khoiTu": "Lộc Tồn",
+      "cach": 1
+    },
+    {
+      "ten": "Đà La",
+      "tenHan": "陀罗",
+      "nhom": "lục sát",
+      "anTheo": "theo sao khác",
+      "khoQuyet": "An Kình Dương ở cung đằng trước cung đã an Lộc Tồn. An Đà La ở cung đằng sau cung đã an Lộc Tồn.\nVD: Lộc Tồn ở Tý, Kình Dương an ở Sửu, Đà La an ở Hợi.\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §24): 24. Định Lộc Tồn Dương Đà quyết — Giáp lộc đáo Dần cung, Ất lộc cư Mão phủ, Bính Mậu lộc tại Tị, Đinh Kỷ lộc cư Ngọ, Canh lộc định cư Thân, Tân lộc Dậu thượng bổ, Nhâm lộc Hợi trung tàng, Quý lộc cư tại Tý. Lộc tiền nhất vị Dương Nhận đương, Lộc hậu nhất vị Đà La khổ.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 9: Cách an vòng Lộc Tồn – Kình Dương – Đà La – Thiên khôi – Thiên Việt\" (https://tuvisaigon.vn/cach-an-vong-loc-ton-kinh-duong-da-la-thien-khoi-thien-viet.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §24), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/location.ts · getLuYangTuoMaIndex (L179): tuoIndex = luIndex − 1 (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/location.ts)",
+      "ghiChu": "",
+      "khoiTu": "Lộc Tồn",
+      "cach": -1
+    },
+    {
+      "ten": "Thiên Mã",
+      "tenHan": "天马",
+      "nhom": "phụ tinh",
+      "anTheo": "chi năm",
+      "khoQuyet": "26. An Thiên Mã quyết — Dần Ngọ Tuất nhân mã cư Thân, Thân Tý Thìn nhân mã cư Dần, Tị Dậu Sửu nhân mã cư Hợi, Hợi Mão Mùi nhân mã cư Tỵ.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §26), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/location.ts · getLuYangTuoMaIndex (L115–136) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/location.ts)",
+      "ghiChu": "Các bài 9–15 của giáo trình không nói về Thiên Mã; lấy theo cổ thư §26 (cùng site) + iztro.",
+      "maNhomChi": {
+        "Dần Ngọ Tuất": "Thân",
+        "Thân Tý Thìn": "Dần",
+        "Tỵ Dậu Sửu": "Hợi",
+        "Hợi Mão Mùi": "Tỵ"
+      }
+    },
+    {
+      "ten": "Hỏa Tinh",
+      "tenHan": "火星",
+      "nhom": "lục sát",
+      "anTheo": "chi năm + giờ",
+      "khoQuyet": "Hỏa tinh, Linh Tinh:\nTrước hết phải xác định vị trí khởi an sao Hỏa Tinh và sao Linh Tinh, phụ thuộc vào năm sinh, xem bảng sau: (bảng dạng ảnh hoa-tinh-linh-tinh.png — đã chết)\nTrường hợp thứ nhất: DƯƠNG NAM, ÂM NỮ:\nHỏa tinh:\nBắt đầu từ cung đã xác định ở trên, kể là giờ Tý, đếm theo chiều thuận, đến giờ sinh, ngừng lại ở cung nào, an Hỏa tinh ở cung đó.\nLinh Tinh:\nBắt đầu từ cung đã xác định ở trên, kể là giờ Tý, đếm theo chiều nghịch, đến giờ sinh, ngừng lại ở cung nào an Linh Tinh ở cung đó\nTrường hợp thứ hai: ÂM NAM, DƯƠNG NỮ\nHỏa tinh:\nBắt đầu từ một cung đã xác định ở trên, kể là giờ Tý, đếm theo chiều nghịch, đến giờ sinh, ngừng lại ở cung nào an Hỏa tinh ở cung đó.\nLinh Tinh:\nBắt đầu từ một cung đã định trước, kể là giờ Tý, đếm theo chiều thuận, đến giờ sinh, ngừng lại ở cung nào, an Linh Tinh ở cung đó.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 14: AN CÁC SAO THEO GIỜ SINH\" (https://tuvisaigon.vn/tu-hoc-tu-vi-bai-14-cac-sao-theo-gio-sinh.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §25), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/location.ts · getHuoLingIndex (L363–404) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/location.ts)",
+      "ghiChu": "Engine theo giáo trình Bài 14: DƯƠNG NAM–ÂM NỮ đếm THUẬN theo giờ, ÂM NAM–DƯƠNG NỮ đếm NGHỊCH (Hỏa và Linh ngược chiều nhau). KHÁC TRƯỜNG PHÁI: iztro và phần chú giải cổ thư §25 đếm thuận cho cả Hỏa và Linh ở mọi giới tính (iztro: huoIndex = khởi + giờ) — test đối chiếu ghi nhận lệch này. Vị trí khởi (maNhomChi) lấy theo iztro + bản MVP cũ vì bảng ảnh hoa-tinh-linh-tinh.png của Bài 14 đã chết; cổ thư §25 có biến thể đảo cho tuổi Tỵ Dậu Sửu (Hỏa Tuất, Linh Mão) — không áp dụng.",
+      "maNhomChi": {
+        "Dần Ngọ Tuất": "Sửu",
+        "Thân Tý Thìn": "Dần",
+        "Tỵ Dậu Sửu": "Mão",
+        "Hợi Mão Mùi": "Dậu"
+      },
+      "chieuAmDuong": {
+        "duongNamAmNu": "thuận",
+        "amNamDuongNu": "nghịch"
+      },
+      "bienThe": "iztro và chú giải cổ thư §25: luôn THUẬN theo giờ cho mọi giới tính (muốn dùng cách này thì thay chieuAmDuong bằng chieu = thuận)."
+    },
+    {
+      "ten": "Linh Tinh",
+      "tenHan": "铃星",
+      "nhom": "lục sát",
+      "anTheo": "chi năm + giờ",
+      "khoQuyet": "Hỏa tinh, Linh Tinh:\nTrước hết phải xác định vị trí khởi an sao Hỏa Tinh và sao Linh Tinh, phụ thuộc vào năm sinh, xem bảng sau: (bảng dạng ảnh hoa-tinh-linh-tinh.png — đã chết)\nTrường hợp thứ nhất: DƯƠNG NAM, ÂM NỮ:\nHỏa tinh:\nBắt đầu từ cung đã xác định ở trên, kể là giờ Tý, đếm theo chiều thuận, đến giờ sinh, ngừng lại ở cung nào, an Hỏa tinh ở cung đó.\nLinh Tinh:\nBắt đầu từ cung đã xác định ở trên, kể là giờ Tý, đếm theo chiều nghịch, đến giờ sinh, ngừng lại ở cung nào an Linh Tinh ở cung đó\nTrường hợp thứ hai: ÂM NAM, DƯƠNG NỮ\nHỏa tinh:\nBắt đầu từ một cung đã xác định ở trên, kể là giờ Tý, đếm theo chiều nghịch, đến giờ sinh, ngừng lại ở cung nào an Hỏa tinh ở cung đó.\nLinh Tinh:\nBắt đầu từ một cung đã định trước, kể là giờ Tý, đếm theo chiều thuận, đến giờ sinh, ngừng lại ở cung nào, an Linh Tinh ở cung đó.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 14: AN CÁC SAO THEO GIỜ SINH\" (https://tuvisaigon.vn/tu-hoc-tu-vi-bai-14-cac-sao-theo-gio-sinh.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §25), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/location.ts · getHuoLingIndex (L363–404) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/location.ts)",
+      "ghiChu": "Như Hỏa Tinh: engine theo Bài 14 (DƯƠNG NAM–ÂM NỮ đếm NGHỊCH, ÂM NAM–DƯƠNG NỮ đếm THUẬN); iztro đếm thuận — khác biệt trường phái.",
+      "maNhomChi": {
+        "Dần Ngọ Tuất": "Mão",
+        "Thân Tý Thìn": "Tuất",
+        "Tỵ Dậu Sửu": "Tuất",
+        "Hợi Mão Mùi": "Tuất"
+      },
+      "chieuAmDuong": {
+        "duongNamAmNu": "nghịch",
+        "amNamDuongNu": "thuận"
+      }
+    },
+    {
+      "ten": "Địa Không",
+      "tenHan": "地空",
+      "nhom": "lục sát",
+      "anTheo": "giờ",
+      "khoQuyet": "Địa Kiếp, Địa Không:\nBắt đầu từ cung Hợi, kể là giờ Tý, đếm theo chiều thuận đến giờ sinh, ngừng lại ở cung nào an Địa Kiếp ở cung đó.\nCũng như trên, nhưng đếm theo chiều nghịch, đến giờ sinh ngừng lại ở cung nào, là an Địa Không ở cung đó.\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §20): 20. — Thìn thượng thuận chính tầm Tả Phụ, Tuất thượng nghịch chính Hữu Bật đương, Thìn thượng thuận thời tầm Văn Khúc, Tuất thượng nghịch thời mịch Văn Xương. / Hợi thượng khởi Tý thuận an kiếp, Nghịch hành tiện thị Địa Không vong, Số chí sinh nguyệt sinh thì trụ, Thập nhị cung trung tử tế tường.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 14: AN CÁC SAO THEO GIỜ SINH\" (https://tuvisaigon.vn/tu-hoc-tu-vi-bai-14-cac-sao-theo-gio-sinh.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §20), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/location.ts · getKongJieIndex (L338–345) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/location.ts)",
+      "ghiChu": "",
+      "khoi": "Hợi",
+      "chieu": "nghịch"
+    },
+    {
+      "ten": "Địa Kiếp",
+      "tenHan": "地劫",
+      "nhom": "lục sát",
+      "anTheo": "giờ",
+      "khoQuyet": "Địa Kiếp, Địa Không:\nBắt đầu từ cung Hợi, kể là giờ Tý, đếm theo chiều thuận đến giờ sinh, ngừng lại ở cung nào an Địa Kiếp ở cung đó.\nCũng như trên, nhưng đếm theo chiều nghịch, đến giờ sinh ngừng lại ở cung nào, là an Địa Không ở cung đó.\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §20): 20. — Thìn thượng thuận chính tầm Tả Phụ, Tuất thượng nghịch chính Hữu Bật đương, Thìn thượng thuận thời tầm Văn Khúc, Tuất thượng nghịch thời mịch Văn Xương. / Hợi thượng khởi Tý thuận an kiếp, Nghịch hành tiện thị Địa Không vong, Số chí sinh nguyệt sinh thì trụ, Thập nhị cung trung tử tế tường.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 14: AN CÁC SAO THEO GIỜ SINH\" (https://tuvisaigon.vn/tu-hoc-tu-vi-bai-14-cac-sao-theo-gio-sinh.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §20), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/location.ts · getKongJieIndex (L338–345) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/location.ts)",
+      "ghiChu": "",
+      "khoi": "Hợi",
+      "chieu": "thuận"
+    }
+  ]
+}

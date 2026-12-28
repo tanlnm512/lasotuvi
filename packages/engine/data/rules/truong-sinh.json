@@ -1,0 +1,31 @@
+{
+  "source": "Trường Sinh thập nhị cung (五行寄生十二宫) — vị trí Trường Sinh của 10 thiên can và chiều đi, theo 《渊海子平》 (dương sinh thuận, âm sinh nghịch). Đối chiếu trùng khớp LunarUtil.CHANG_SHENG_OFFSET của lunar-typescript 1.8.8 (Giáp→Hợi, Bính→Dần, Mậu→Dần, Canh→Tỵ, Nhâm→Thân, Ất→Ngọ, Đinh→Dậu, Kỷ→Dậu, Tân→Tý, Quý→Mão).",
+  "note": "Trường phái Tử Bình Chân Thuyền có tranh luận về chiều nghịch của can âm; engine theo trường phái Uyên Hải Tử Bình (chuẩn phổ biến ở Việt Nam).",
+  "giaiDoan": ["Trường Sinh", "Mộc Dục", "Quan Đới", "Lâm Quan", "Đế Vượng", "Suy", "Bệnh", "Tử", "Mộ", "Tuyệt", "Thai", "Dưỡng"],
+  "viTriTruongSinh": {
+    "Giáp": { "tai": "Hợi", "chieu": "thuận" },
+    "Ất": { "tai": "Ngọ", "chieu": "nghịch" },
+    "Bính": { "tai": "Dần", "chieu": "thuận" },
+    "Đinh": { "tai": "Dậu", "chieu": "nghịch" },
+    "Mậu": { "tai": "Dần", "chieu": "thuận" },
+    "Kỷ": { "tai": "Dậu", "chieu": "nghịch" },
+    "Canh": { "tai": "Tỵ", "chieu": "thuận" },
+    "Tân": { "tai": "Tý", "chieu": "nghịch" },
+    "Nhâm": { "tai": "Thân", "chieu": "thuận" },
+    "Quý": { "tai": "Mão", "chieu": "nghịch" }
+  },
+  "hanViet": {
+    "长生": "Trường Sinh",
+    "沐浴": "Mộc Dục",
+    "冠带": "Quan Đới",
+    "临官": "Lâm Quan",
+    "帝旺": "Đế Vượng",
+    "衰": "Suy",
+    "病": "Bệnh",
+    "死": "Tử",
+    "墓": "Mộ",
+    "绝": "Tuyệt",
+    "胎": "Thai",
+    "养": "Dưỡng"
+  }
+}

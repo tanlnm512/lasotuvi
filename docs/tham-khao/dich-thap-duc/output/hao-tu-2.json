@@ -1,0 +1,398 @@
+[
+ {
+  "so": 11,
+  "label": "初九",
+  "han": "拔茅茹以其彙，征吉。",
+  "viet": "Nhổ một cây cỏ mau thì rễ kéo theo cả cụm cùng loại — tiến lên thì cát."
+ },
+ {
+  "so": 11,
+  "label": "九二",
+  "han": "包荒。用馮河，不遐遺；朋亡。得尚于中行。",
+  "viet": "Bao dung cả điều hoang sơ, lấy sự quả quyết dám lội sông không thuyền mà hành sự; không bỏ sót kẻ ở xa, không lập bè đảng — như thế mới hợp được với trung đạo."
+ },
+ {
+  "so": 11,
+  "label": "九三",
+  "han": "无平不陂，无往不復，艱貞无咎。勿恤其孚，于食有福。",
+  "viet": "Không có gì bằng phẳng mà không nghiêng, không có gì đi mà không trở về — trong gian khó giữ được chính bền thì không có lỗi lầm. Đừng lo mình không được tin, ăn uống sẽ có phúc."
+ },
+ {
+  "so": 11,
+  "label": "六四",
+  "han": "翩翩，不富以其鄰；不戒以孚。",
+  "viet": "Nhẹ nhàng bay xuống, không giàu mà láng giềng vẫn theo mình — không cần răn bảo mà người ta đã tin."
+ },
+ {
+  "so": 11,
+  "label": "六五",
+  "han": "帝乙歸妹，以祉，元吉。",
+  "viet": "Đế Ất gả em gái — mang phúc lành, được đại cát."
+ },
+ {
+  "so": 11,
+  "label": "上六",
+  "han": "城復于隍，勿用師，自邑告命，貞吝。",
+  "viet": "Thành sập xuống hào — đừng dùng quân; mệnh lệnh chỉ ban từ chính ấp của mình; dù giữ chính bền cũng lúng túng."
+ },
+ {
+  "so": 12,
+  "label": "初六",
+  "han": "拔茅茹以其彙，貞吉。亨。",
+  "viet": "Nhổ một cây cỏ mau thì rễ kéo theo cả cụm cùng loại — giữ chính bền thì cát, hanh thông."
+ },
+ {
+  "so": 12,
+  "label": "六二",
+  "han": "包承，小人吉，大人否。亨。",
+  "viet": "Bao dung, vâng thuận — tiểu nhân thì cát; đại nhân tạm chịu bế tắc, rồi sẽ hanh thông."
+ },
+ {
+  "so": 12,
+  "label": "六三",
+  "han": "包羞。",
+  "viet": "Chấp nhận điều xấu hổ."
+ },
+ {
+  "so": 12,
+  "label": "九四",
+  "han": "有命，无咎，疇離祉。",
+  "viet": "Có mệnh trời — không có lỗi lầm, đồng bè cùng hưởng phúc."
+ },
+ {
+  "so": 12,
+  "label": "九五",
+  "han": "休否，大人吉。其亡其亡，繫于包桑。",
+  "viet": "Làm cho cảnh bế tắc ngừng lại — đại nhân được cát. Luôn tự nhủ 'sắp mất, sắp mất' — như được buộc chặt vào bụi dâu."
+ },
+ {
+  "so": 12,
+  "label": "上九",
+  "han": "傾否，先否後喜。",
+  "viet": "Lật đổ cảnh bế tắc — trước bế tắc, sau vui mừng."
+ },
+ {
+  "so": 13,
+  "label": "初九",
+  "han": "同人于門，無咎。",
+  "viet": "Kết người đồng chí ngay từ cánh cổng — không có lỗi lầm."
+ },
+ {
+  "so": 13,
+  "label": "六二",
+  "han": "同人于宗，吝。",
+  "viet": "Chỉ kết người đồng chí trong dòng họ — lúng túng."
+ },
+ {
+  "so": 13,
+  "label": "九三",
+  "han": "伏戎于莽，升其高陵，三歲不興。",
+  "viet": "Giấu quân trong bụi gai, trèo lên gò cao — ba năm không dấy lên."
+ },
+ {
+  "so": 13,
+  "label": "九四",
+  "han": "乘其庸，弗克攻，吉。",
+  "viet": "Trèo lên tường thành nhưng không thể tấn công — cát."
+ },
+ {
+  "so": 13,
+  "label": "九五",
+  "han": "同人，先號啕而後笑。大師克相遇。",
+  "viet": "Kết người đồng chí — lúc đầu khóc lớn, sau mới cười; phải nhờ đại quân thắng mới gặp được nhau."
+ },
+ {
+  "so": 13,
+  "label": "上九",
+  "han": "同人于郊，無悔。",
+  "viet": "Kết người đồng chí nơi ngoại thành — không hối tiếc."
+ },
+ {
+  "so": 14,
+  "label": "初九",
+  "han": "无交害，匪咎，艱則无咎。",
+  "viet": "Chưa dính líu đến điều hại — không có lỗi; chịu được gian khó thì không có lỗi lầm."
+ },
+ {
+  "so": 14,
+  "label": "九二",
+  "han": "大轝以載，有攸往，无咎。",
+  "viet": "Xe lớn chở nặng — có chỗ đi thì không có lỗi lầm."
+ },
+ {
+  "so": 14,
+  "label": "九三",
+  "han": "公用亨于天子，小人弗克。",
+  "viet": "Bậc công hầu dâng lễ cho thiên tử — tiểu nhân không thể làm được."
+ },
+ {
+  "so": 14,
+  "label": "九四",
+  "han": "匪其尫，无咎。",
+  "viet": "Không để mình thịnh vượng quá mức — không có lỗi lầm."
+ },
+ {
+  "so": 14,
+  "label": "六五",
+  "han": "厥孚交如，威如；吉。",
+  "viet": "Lòng thành tín kết khắp với mọi người, lại có oai nghiêm — cát."
+ },
+ {
+  "so": 14,
+  "label": "上九",
+  "han": "自天佑之，吉无不利。",
+  "viet": "Trời phù trợ — cát, không gì bất lợi."
+ },
+ {
+  "so": 15,
+  "label": "初六",
+  "han": "謙謙君子，用涉大川，吉。",
+  "viet": "Quân tử khiêm lại càng khiêm — dùng đức ấy mà vượt sông lớn thì cát."
+ },
+ {
+  "so": 15,
+  "label": "六二",
+  "han": "鳴謙，貞吉。",
+  "viet": "Khiêm mà có tiếng vang — giữ chính bền thì cát."
+ },
+ {
+  "so": 15,
+  "label": "九三",
+  "han": "勞謙君子，有終吉。",
+  "viet": "Quân tử có công lao mà vẫn khiêm — giữ được đến cuối thì cát."
+ },
+ {
+  "so": 15,
+  "label": "六四",
+  "han": "无不利，撝謙。",
+  "viet": "Không gì bất lợi — phát huy đức khiêm nhường."
+ },
+ {
+  "so": 15,
+  "label": "六五",
+  "han": "不富，以其鄰，利用侵伐，无不利。",
+  "viet": "Không giàu mà láng giềng vẫn theo mình — lợi việc xuất quân đánh phạt, không gì bất lợi."
+ },
+ {
+  "so": 15,
+  "label": "上六",
+  "han": "鳴謙，利用行師，征邑國。",
+  "viet": "Khiêm mà có tiếng vang — lợi việc xuất quân, đánh dẹp ấp nước của chính mình."
+ },
+ {
+  "so": 16,
+  "label": "初六",
+  "han": "鳴豫，凶。",
+  "viet": "Rao khoe niềm vui — hung."
+ },
+ {
+  "so": 16,
+  "label": "六二",
+  "han": "介于石，不終日，貞吉。",
+  "viet": "Kiên định như đá, không đợi hết ngày — giữ chính bền thì cát."
+ },
+ {
+  "so": 16,
+  "label": "六三",
+  "han": "盱豫，悔。遲有悔。",
+  "viet": "Ngước mắt nhìn lên bậc trên mà mải vui — có hối tiếc; chậm trễ thì cũng hối tiếc."
+ },
+ {
+  "so": 16,
+  "label": "九四",
+  "han": "由豫，大有得。勿疑。朋盍戠。",
+  "viet": "Mọi nguồn vui đều do mình — được nhiều lắm; đừng nghi ngờ, bạn bè sẽ mau tụ họp."
+ },
+ {
+  "so": 16,
+  "label": "六五",
+  "han": "貞疾，恆不死。",
+  "viet": "Mang bệnh kinh niên — mãi vẫn không chết."
+ },
+ {
+  "so": 16,
+  "label": "上六",
+  "han": "冥豫，成有渝，无咎。",
+  "viet": "Chìm đắm trong vui đến mù tối — việc tuy đã thành nhưng biết đổi đi thì không có lỗi lầm."
+ },
+ {
+  "so": 17,
+  "label": "初九",
+  "han": "官有渝，貞吉。出門交有功。",
+  "viet": "Chức vị có đổi thay — giữ chính bền thì cát; ra khỏi cổng mà giao thiệp thì có công."
+ },
+ {
+  "so": 17,
+  "label": "六二",
+  "han": "係小子，失丈夫。",
+  "viet": "Bám đứa nhỏ mà mất bậc đàn anh."
+ },
+ {
+  "so": 17,
+  "label": "六三",
+  "han": "係丈夫，失小子。隨，有求得利，居貞。",
+  "viet": "Bám lấy bậc đàn anh, mất đứa nhỏ — cứ theo thì có cầu được; lợi ở việc an giữ chính bền."
+ },
+ {
+  "so": 17,
+  "label": "九四",
+  "han": "隨有獲，貞凶。有孚在道，以明，何咎。",
+  "viet": "Theo người mà chiếm được về mình — dù giữ chính bền cũng hung; nhưng có lòng tin, ở đúng đạo mà sáng suốt — còn lỗi gì."
+ },
+ {
+  "so": 17,
+  "label": "九五",
+  "han": "孚于嘉，吉。",
+  "viet": "Đặt lòng tin ở điều tốt đẹp — cát."
+ },
+ {
+  "so": 17,
+  "label": "上六",
+  "han": "拘係之，乃從維之。王用亨于西山。",
+  "viet": "Phải trói buộc thì mới theo, rồi lại ghì chặt thêm — vua nhờ đó mà cúng tế ở núi Tây."
+ },
+ {
+  "so": 18,
+  "label": "初六",
+  "han": "幹父之蠱，有子考，无咎，厲終吉。",
+  "viet": "Sửa việc hỏng của cha — có người con như thế thì cha không có lỗi lầm; tuy nguy, cuối cùng cát."
+ },
+ {
+  "so": 18,
+  "label": "九二",
+  "han": "幹母之蠱，不可貞。",
+  "viet": "Sửa việc hỏng của mẹ — không thể giữ chính bền một cách cứng nhắc."
+ },
+ {
+  "so": 18,
+  "label": "九三",
+  "han": "幹父之蠱，小有悔，无大咎。",
+  "viet": "Sửa việc hỏng của cha — hơi có hối tiếc, không có lỗi lớn."
+ },
+ {
+  "so": 18,
+  "label": "六四",
+  "han": "裕父之蠱，往見吝。",
+  "viet": "Khoan dung, buông lỏng việc hỏng của cha — cứ tiến thì sẽ lúng túng."
+ },
+ {
+  "so": 18,
+  "label": "六五",
+  "han": "幹父之蠱，用譽。",
+  "viet": "Sửa việc hỏng của cha — được tiếng tốt."
+ },
+ {
+  "so": 18,
+  "label": "上九",
+  "han": "不事王侯，高尚其事。",
+  "viet": "Không thờ phụng vua chư hầu — giữ cho chí sự của mình cao thượng."
+ },
+ {
+  "so": 19,
+  "label": "初九",
+  "han": "咸臨，貞吉。",
+  "viet": "Cảm hóa mà cai trị — giữ chính bền thì cát."
+ },
+ {
+  "so": 19,
+  "label": "九二",
+  "han": "咸臨，吉无不利。",
+  "viet": "Cảm hóa mà cai trị — cát, không gì bất lợi."
+ },
+ {
+  "so": 19,
+  "label": "六三",
+  "han": "甘臨，无攸利。既憂之，无咎。",
+  "viet": "Cai trị bằng ngọt xớt — chẳng có lợi gì; đã biết lo thì không có lỗi lầm."
+ },
+ {
+  "so": 19,
+  "label": "六四",
+  "han": "至臨，无咎。",
+  "viet": "Cai trị tận nơi, tận tình — không có lỗi lầm."
+ },
+ {
+  "so": 19,
+  "label": "六五",
+  "han": "知臨，大君之宜，吉。",
+  "viet": "Cai trị bằng trí tuệ — đúng với tư cách bậc đại quân, cát."
+ },
+ {
+  "so": 19,
+  "label": "上六",
+  "han": "敦臨，吉无咎。",
+  "viet": "Cai trị bằng đôn hậu — cát, không có lỗi lầm."
+ },
+ {
+  "so": 20,
+  "label": "初六",
+  "han": "童觀，小人无咎，君子吝。",
+  "viet": "Nhìn như trẻ con — tiểu nhân thì không có lỗi lầm, quân tử thì lúng túng."
+ },
+ {
+  "so": 20,
+  "label": "六二",
+  "han": "窺觀，利女貞。",
+  "viet": "Nhìn lén qua khe — lợi cho sự chính bền của người nữ."
+ },
+ {
+  "so": 20,
+  "label": "六三",
+  "han": "觀我生，進退。",
+  "viet": "Soi đời sống của mình để tiến hay lùi."
+ },
+ {
+  "so": 20,
+  "label": "六四",
+  "han": "觀國之光，利用賓于王。",
+  "viet": "Xem rạng vẻ nước — lợi làm khách của vua."
+ },
+ {
+  "so": 20,
+  "label": "九五",
+  "han": "觀我生，君子无咎。",
+  "viet": "Soi đời sống của chính mình — quân tử không có lỗi lầm."
+ },
+ {
+  "so": 20,
+  "label": "上九",
+  "han": "觀其生，君子无咎。",
+  "viet": "Soi đời sống người khác — quân tử không có lỗi lầm."
+ },
+ {
+  "so": 21,
+  "label": "初九",
+  "han": "屨校滅趾，无咎。",
+  "viet": "Đeo cùm che mất ngón chân — không có lỗi lầm."
+ },
+ {
+  "so": 21,
+  "label": "六二",
+  "han": "噬膚滅鼻，无咎。",
+  "viet": "Cắn vào da thịt, chìm cả mũi — không có lỗi lầm."
+ },
+ {
+  "so": 21,
+  "label": "六三",
+  "han": "噬昔肉，遇毒；小吝，无咎。",
+  "viet": "Cắn miếng thịt khô mà gặp chất độc — hơi lúng túng, nhưng không có lỗi lầm."
+ },
+ {
+  "so": 21,
+  "label": "九四",
+  "han": "噬乾胏，得金矢，利艱貞，吉。",
+  "viet": "Cắn miếng thịt khô còn xương, được vàng và mũi tên — lợi ở chỗ giữ chính bền trong gian khó thì cát."
+ },
+ {
+  "so": 21,
+  "label": "六五",
+  "han": "噬乾肉，得黃金，貞厲，无咎。",
+  "viet": "Cắn miếng thịt khô, được vàng — giữ chính bền mà vẫn nguy, nhưng không có lỗi lầm."
+ },
+ {
+  "so": 21,
+  "label": "上九",
+  "han": "何校滅耳，凶。",
+  "viet": "Vác cùm che mất tai — hung."
+ }
+]

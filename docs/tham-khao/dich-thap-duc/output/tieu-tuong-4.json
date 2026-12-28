@@ -1,0 +1,362 @@
+[
+ {
+  "so": 34,
+  "label": "初九",
+  "tieuTuong": "壯于趾，其孚窮也。",
+  "tieuTuongViet": "Mạnh ở chân — tin ở sức mạnh ấy thì chắc chắn cùng đường."
+ },
+ {
+  "so": 34,
+  "label": "九二",
+  "tieuTuong": "九二貞吉，以中也。",
+  "tieuTuongViet": "Cửu nhị chính bền thì cát — là vì giữ được giữa."
+ },
+ {
+  "so": 34,
+  "label": "九三",
+  "tieuTuong": "小人用壯，君子罔也。",
+  "tieuTuongViet": "Tiểu nhân thì dùng sức mạnh — còn với quân tử, đó chính là cái lưới tự trói mình (nên phải kiêng)."
+ },
+ {
+  "so": 34,
+  "label": "九四",
+  "tieuTuong": "藩決不羸，尚往也。",
+  "tieuTuongViet": "Hàng rào đã gãy, sừng không còn bị kẹt — còn có thể tiến lên."
+ },
+ {
+  "so": 34,
+  "label": "六五",
+  "tieuTuong": "喪羊于易，位不當也。",
+  "tieuTuongViet": "Mất dê nơi đồng — là vì vị trí không phù hợp (nhờ vậy bớt được sự cứng đầu)."
+ },
+ {
+  "so": 34,
+  "label": "上六",
+  "tieuTuong": "不能退，不能遂，不詳也。艱則吉，咎不長也。",
+  "tieuTuongViet": "Không lui được, không tiến được — là vì không suy xét kỹ (để rơi vào thế tiến thoái lưỡng nan). Giữ vững qua gian khó thì cát — lỗi lầm sẽ không kéo dài."
+ },
+ {
+  "so": 35,
+  "label": "初六",
+  "tieuTuong": "晉如，摧如；獨行正也。裕无咎；未受命也。",
+  "tieuTuongViet": "Tiến lên mà bị đè — vẫn một lòng đi theo đường chính. Rộng rãi thì không có lỗi lầm — là vì (mới ở bước đầu) chưa nhận mệnh lệnh, chưa có chức trách."
+ },
+ {
+  "so": 35,
+  "label": "六二",
+  "tieuTuong": "受茲介福，以中正也。",
+  "tieuTuongViet": "Nhận được phúc lớn ấy — là vì giữ giữa mà ngay chính."
+ },
+ {
+  "so": 35,
+  "label": "六三",
+  "tieuTuong": "眾允之志，上行也。",
+  "tieuTuongViet": "Người được mọi người tin theo — chí hướng là cùng tiến lên trên."
+ },
+ {
+  "so": 35,
+  "label": "九四",
+  "tieuTuong": "鼫鼠貞厲，位不當也。",
+  "tieuTuongViet": "Tiến kiểu chuột chũi, dù giữ chính bền cũng nguy — là vì vị trí không phù hợp (không có tài thực, lại chiếm chỗ cao)."
+ },
+ {
+  "so": 35,
+  "label": "六五",
+  "tieuTuong": "失得勿恤，往有慶也。",
+  "tieuTuongViet": "Được hay mất cũng đừng lo — cứ tiến thì có điềm mừng."
+ },
+ {
+  "so": 35,
+  "label": "上九",
+  "tieuTuong": "維用伐邑，道未光也。",
+  "tieuTuongViet": "Chỉ dùng vào việc đánh ấp của mình — là vì đạo chưa được sáng rộng."
+ },
+ {
+  "so": 36,
+  "label": "初九",
+  "tieuTuong": "君子于行，義不食也。",
+  "tieuTuongViet": "Quân tử ra đi (chạy nan) — là vì theo nghĩa không thể dừng lại kiếm ăn."
+ },
+ {
+  "so": 36,
+  "label": "六二",
+  "tieuTuong": "六二之吉，順以則也。",
+  "tieuTuongViet": "Lục nhị được cát — là vì thuận theo mà giữ chuẩn tắc (cho nên không bị nghi ngờ)."
+ },
+ {
+  "so": 36,
+  "label": "九三",
+  "tieuTuong": "南狩之志，乃大得也。",
+  "tieuTuongViet": "Chí hướng ở chuyến săn phương Nam — là để đạt được điều lớn (trừ được chúa tối)."
+ },
+ {
+  "so": 36,
+  "label": "六四",
+  "tieuTuong": "入于左腹，獲心意也。",
+  "tieuTuongViet": "Vào tận nơi trái bụng (chốn kín đáo) — là nắm được tâm ý (của bậc tối)."
+ },
+ {
+  "so": 36,
+  "label": "六五",
+  "tieuTuong": "箕子之貞，明不可息也。",
+  "tieuTuongViet": "Sự chính bền của Cơ Tử — là vì ánh sáng không thể bị dập tắt."
+ },
+ {
+  "so": 36,
+  "label": "上六",
+  "tieuTuong": "初登于天，照四國也。後入于地，失則也。",
+  "tieuTuongViet": "Lúc đầu lên trời — là (ở ngôi cao mà) chiếu rọi khắp bốn nước. Về sau xuống đất — là vì đánh mất chuẩn tắc."
+ },
+ {
+  "so": 37,
+  "label": "初九",
+  "tieuTuong": "閑有家，志未變也。",
+  "tieuTuongViet": "Rào giữ gia đình từ sớm — là làm khi lòng người trong nhà chưa đổi."
+ },
+ {
+  "so": 37,
+  "label": "六二",
+  "tieuTuong": "六二之吉，順以巽也。",
+  "tieuTuongViet": "Lục nhị được cát — là vì biết thuận theo và khiêm nhường."
+ },
+ {
+  "so": 37,
+  "label": "九三",
+  "tieuTuong": "家人嗃嗃，未失也；婦子嘻嘻，失家節也。",
+  "tieuTuongViet": "Người trong nhà nghiêm khắc chặt chẽ — vẫn chưa mất phép tắc; vợ con cười đùa quá trớn — là mất tiết độ của gia đình."
+ },
+ {
+  "so": 37,
+  "label": "六四",
+  "tieuTuong": "富家大吉，順在位也。",
+  "tieuTuongViet": "Làm giàu cho gia đình mà được đại cát — là vì thuận theo (phép tắc) mà giữ đúng vị trí."
+ },
+ {
+  "so": 37,
+  "label": "九五",
+  "tieuTuong": "王假有家，交相愛也。",
+  "tieuTuongViet": "Vua đến với gia đình — là trên dưới yêu thương lẫn nhau."
+ },
+ {
+  "so": 37,
+  "label": "上九",
+  "tieuTuong": "威如之吉，反身之謂也。",
+  "tieuTuongViet": "Oai nghiêm mà được cát — là nói việc quay lại với chính thân mình (tự nghiêm chỉnh thì người kính phục, chứ không phải ra oai)."
+ },
+ {
+  "so": 38,
+  "label": "初九",
+  "tieuTuong": "見惡人，以辟咎也。",
+  "tieuTuongViet": "Chấp nhận gặp kẻ xấu — là để tránh tai họa, lỗi lầm."
+ },
+ {
+  "so": 38,
+  "label": "九二",
+  "tieuTuong": "遇主于巷，未失道也。",
+  "tieuTuongViet": "Gặp chủ trong ngõ — vẫn chưa lạc mất đạo."
+ },
+ {
+  "so": 38,
+  "label": "六三",
+  "tieuTuong": "見輿曳，位不當也。无初有終，遇剛也。",
+  "tieuTuongViet": "Thấy xe bị kéo lại — là vì vị trí không phù hợp. Ban đầu chẳng được gì mà sau cùng có kết quả — là vì gặp được bậc cương cường (hào dương ứng trên)."
+ },
+ {
+  "so": 38,
+  "label": "九四",
+  "tieuTuong": "交孚无咎，志行也。",
+  "tieuTuongViet": "Tin cậy lẫn nhau mà không có lỗi lầm — là vì chí hướng được thực hiện."
+ },
+ {
+  "so": 38,
+  "label": "六五",
+  "tieuTuong": "厥宗噬膚，往有慶也。",
+  "tieuTuongViet": "Người cùng tông cắn vào lớp da mềm — tức dễ dàng hợp lại; cứ tiến thì có điềm mừng."
+ },
+ {
+  "so": 38,
+  "label": "上九",
+  "tieuTuong": "遇雨之吉，群疑亡也。",
+  "tieuTuongViet": "Gặp mưa mà được cát — là mọi nghi ngờ đều tan biến."
+ },
+ {
+  "so": 39,
+  "label": "初六",
+  "tieuTuong": "往蹇來譽，宜待也。",
+  "tieuTuongViet": "Đi thì gặp cảnh khổ, quay về thì được tiếng khen — là nên đứng chờ thời."
+ },
+ {
+  "so": 39,
+  "label": "六二",
+  "tieuTuong": "王臣蹇蹇，終无尤也。",
+  "tieuTuongViet": "Bề tôi của vua chịu cảnh khổ này đến cảnh khổ khác (vẫn hết lòng) — rốt cuộc không có gì phải trách (dù việc có thành hay không)."
+ },
+ {
+  "so": 39,
+  "label": "九三",
+  "tieuTuong": "往蹇來反，內喜之也。",
+  "tieuTuongViet": "Đi thì gặp cảnh khổ, quay về chỗ cũ — là người bên trong (nội quái) vui mừng."
+ },
+ {
+  "so": 39,
+  "label": "六四",
+  "tieuTuong": "往蹇來連，當位實也。",
+  "tieuTuongViet": "Đi thì gặp cảnh khổ, quay về được hợp sức — là vì đứng đúng vị mà có thực, không phải hư danh."
+ },
+ {
+  "so": 39,
+  "label": "九五",
+  "tieuTuong": "大蹇朋來，以中節也。",
+  "tieuTuongViet": "Gặp cảnh khổ lớn mà bạn bè tìm đến — là nhờ giữ giữa và không đổi khí tiết."
+ },
+ {
+  "so": 39,
+  "label": "上六",
+  "tieuTuong": "往蹇來碩，志在內也。利見大人，以從貴也。",
+  "tieuTuongViet": "Đi thì gặp cảnh khổ, quay về thì thành việc lớn — là vì chí hướng về với người trong (hào ứng của mình). Lợi gặp đại nhân — là để theo bậc tôn quý."
+ },
+ {
+  "so": 40,
+  "label": "初六",
+  "tieuTuong": "剛柔之際，義无咎也。",
+  "tieuTuongViet": "Ở chỗ cương nhu gặp gỡ, khó khăn vừa tan — xét về nghĩa thì không có lỗi lầm."
+ },
+ {
+  "so": 40,
+  "label": "九二",
+  "tieuTuong": "九二貞吉，得中道也。",
+  "tieuTuongViet": "Cửu nhị chính bền thì cát — là vì được đạo giữ giữa."
+ },
+ {
+  "so": 40,
+  "label": "六三",
+  "tieuTuong": "負且乘，亦可丑也，自我致戎，又誰咎也。",
+  "tieuTuongViet": "Vừa vác gánh vừa ngồi xe — cũng là điều đáng xấu hổ; tự mình rước giặc đến — còn trách ai được."
+ },
+ {
+  "so": 40,
+  "label": "九四",
+  "tieuTuong": "解而拇，未當位也。",
+  "tieuTuongViet": "Phải cởi cái ngón cái (tách kẻ bám dính) — là vì vị trí chưa phù hợp."
+ },
+ {
+  "so": 40,
+  "label": "六五",
+  "tieuTuong": "君子有解，小人退也。",
+  "tieuTuongViet": "Quân tử giải trừ được (nạn, tà) — là khiến tiểu nhân phải lui đi (xem tiểu nhân lui là bằng chứng)."
+ },
+ {
+  "so": 40,
+  "label": "上六",
+  "tieuTuong": "公用射隼，以解悖也。",
+  "tieuTuongViet": "Bậc công bắn chim ưng — là để trừ bỏ kẻ nghịch loạn."
+ },
+ {
+  "so": 41,
+  "label": "初九",
+  "tieuTuong": "已事遄往，尚合志也。",
+  "tieuTuongViet": "Xong việc thì đi ngay — là để hợp chí với bậc trên."
+ },
+ {
+  "so": 41,
+  "label": "九二",
+  "tieuTuong": "九二利貞，中以為志也。",
+  "tieuTuongViet": "Cửu nhị lợi ở chỗ giữ chính bền — là vì lấy đạo giữa làm chí hướng."
+ },
+ {
+  "so": 41,
+  "label": "六三",
+  "tieuTuong": "一人行，三則疑也。",
+  "tieuTuongViet": "Một mình đi thì được bạn; ba người cùng đi thì sinh nghi kỵ."
+ },
+ {
+  "so": 41,
+  "label": "六四",
+  "tieuTuong": "損其疾，亦可喜也。",
+  "tieuTuongViet": "Bớt được cái bệnh (khiếm khuyết) — cũng là điều đáng mừng."
+ },
+ {
+  "so": 41,
+  "label": "六五",
+  "tieuTuong": "六五元吉，自上佑也。",
+  "tieuTuongViet": "Lục ngũ được đại cát — là nhờ từ trên (trời) phù hộ."
+ },
+ {
+  "so": 41,
+  "label": "上九",
+  "tieuTuong": "弗損益之，大得志也。",
+  "tieuTuongViet": "Không phải tổn giảm mình mà vẫn làm lợi cho người — là chí hướng được thỏa to lớn."
+ },
+ {
+  "so": 42,
+  "label": "初九",
+  "tieuTuong": "元吉无咎，下不厚事也。",
+  "tieuTuongViet": "Đại cát thì mới không có lỗi lầm — là vì bậc dưới vốn không phải kẻ gánh việc lớn (nên việc lớn phải nên trọn mới đủ)."
+ },
+ {
+  "so": 42,
+  "label": "六二",
+  "tieuTuong": "或益之，自外來也。",
+  "tieuTuongViet": "Được người đến giúp thêm — là vì lợi ích tự bên ngoài tìm đến, không phải mình cầu."
+ },
+ {
+  "so": 42,
+  "label": "六三",
+  "tieuTuong": "益用凶事，固有之也。",
+  "tieuTuongViet": "Được lợi nhờ vào việc hung (việc không may) — là để (nhờ cảnh tỉnh mà) giữ vững điều mình vốn có."
+ },
+ {
+  "so": 42,
+  "label": "六四",
+  "tieuTuong": "告公從，以益志也。",
+  "tieuTuongViet": "Bày với công mà được theo — là vì chí muốn làm lợi cho dân (hợp lòng người nên được thỏa chí)."
+ },
+ {
+  "so": 42,
+  "label": "九五",
+  "tieuTuong": "有孚惠心，勿問之矣。惠我德，大得志也。",
+  "tieuTuongViet": "Có lòng tin và tấm lòng ban ơn — khỏi hỏi cũng biết (là đại cát). Người dưới tin theo, đáp lại đức của mình — là chí hướng được thỏa to lớn."
+ },
+ {
+  "so": 42,
+  "label": "上九",
+  "tieuTuong": "莫益之，偏辭也。或擊之，自外來也。",
+  "tieuTuongViet": "Chẳng ai giúp mình — đó mới chỉ là lời nói một phía (của kẻ chỉ biết đòi hỏi); còn có kẻ đến đánh — là họa từ bên ngoài tìm đến (tự mình chuốc lấy)."
+ },
+ {
+  "so": 43,
+  "label": "初九",
+  "tieuTuong": "不勝而往，咎也。",
+  "tieuTuongViet": "Không đủ sức mà vẫn tiến — đó là lỗi."
+ },
+ {
+  "so": 43,
+  "label": "九二",
+  "tieuTuong": "莫夜有戎，得中道也。",
+  "tieuTuongViet": "Ban đêm có binh tới (mà không phải lo) — là vì được đạo giữ giữa."
+ },
+ {
+  "so": 43,
+  "label": "九三",
+  "tieuTuong": "君子夬夬，終无咎也。",
+  "tieuTuongViet": "Quân tử quyết đoán (dứt khoát với tiểu nhân) — rốt cuộc không có lỗi lầm."
+ },
+ {
+  "so": 43,
+  "label": "九四",
+  "tieuTuong": "其行次且，位不當也。聞言不信，聰不明也。",
+  "tieuTuongViet": "Bước đi chần chừ — là vì vị trí không phù hợp. Nghe lời mà không tin — là vì tai nghe không sáng (không nghe ra lẽ phải)."
+ },
+ {
+  "so": 43,
+  "label": "九五",
+  "tieuTuong": "中行无咎，中未光也。",
+  "tieuTuongViet": "Giữ giữa mà hành thì không có lỗi lầm — là vì đạo giữ giữa chưa được sáng rộng (chưa trọn vẹn)."
+ },
+ {
+  "so": 43,
+  "label": "上六",
+  "tieuTuong": "无號之凶，終不可長也。",
+  "tieuTuongViet": "Không kêu cứu mà vẫn hung — là vì rốt cuộc không thể kéo dài (thế tiểu nhân đã cùng, kêu cũng vô ích)."
+ }
+]

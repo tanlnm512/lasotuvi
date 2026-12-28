@@ -1,0 +1,139 @@
+{
+  "source": "Vector kiểm chứng. Mỗi fixture được xác nhận bởi HAI phép tính độc lập đồng thuận: (a) engine dùng lunar-typescript 1.8.8; (b) scripts/verify-vectors.ts suy diễn từ công thức JDN lịch Gregorian neo mốc công bố 1949-10-01 = Giáp Tý (kiểm chéo mốc 2000-01-01 = Mậu Ngọ) + Ngu Thử Độn + Ngu Hổ Độn. Cột 'published' ghi nguồn công bố bên ngoài khi có (fixture canhlong khớp lá số lịch sử công bố).",
+  "moCotNgayGiapTy": {
+    "ngay": "1949-10-01",
+    "nguon": "Ngày 01/10/1949 = 甲子 (Giáp Tý) — mốc công bố rộng rãi trong sách lịch pháp/bát tự; tự kiểm chéo bằng mốc 2000-01-01 = 戊午 (Mậu Ngọ) trong scripts/verify-vectors.ts"
+  },
+  "fixtures": [
+    {
+      "id": "canhlong",
+      "solar": "1711-09-25 00:00",
+      "gender": "nam",
+      "tz": 7,
+      "expected": { "nien": "Tân Mão", "nguyet": "Đinh Dậu", "nhat": "Canh Ngọ", "thoi": "Bính Tý" },
+      "published": "Bát tự vua Càn Long (Khâm định Đại Thanh hội điển / phổ biến trong 《掌故丛编》): 辛卯 丁酉 庚午 丙子 = Tân Mão / Đinh Dậu / Canh Ngọ / Bính Tý — KHỚP KHỚP nhau"
+    },
+    {
+      "id": "truoctetlaxuan1984",
+      "solar": "1984-01-15 12:00",
+      "gender": "nam",
+      "tz": 7,
+      "expected": { "nien": "Quý Hợi", "nguyet": "Ất Sửu", "nhat": "Mậu Thân", "thoi": "Mậu Ngọ" },
+      "published": "Trước Lập Xuân 1984 (04/02) → năm vẫn là Quý Hợi; sau Tiểu Hàn (06/01) → tháng Sửu (Ngu Hổ Độn năm Quý → tháng Giáp Dần đầu, Sửu = Ất Sửu)"
+    },
+    {
+      "id": "sautetlaxuan1984",
+      "solar": "1984-02-05 12:00",
+      "gender": "nam",
+      "tz": 7,
+      "expected": { "nien": "Giáp Tý", "nguyet": "Bính Dần", "nhat": "Kỷ Tỵ", "thoi": "Canh Ngọ" },
+      "published": "Sau Lập Xuân 1984 → năm Giáp Tý, tháng Dần (Ngu Hổ Độn năm Giáp → tháng Bính đầu)"
+    },
+    {
+      "id": "fixture-chinh",
+      "solar": "1990-05-15 14:30",
+      "gender": "nam",
+      "tz": 7,
+      "expected": { "nien": "Canh Ngọ", "nguyet": "Tân Tỵ", "nhat": "Canh Thìn", "thoi": "Quý Mùi" },
+      "published": "15/05 sau Lập Hạ 1990 (06/05) → tháng Tỵ; năm 1990 = Canh Ngọ công bố rộng rãi"
+    },
+    {
+      "id": "truoctet2000",
+      "solar": "2000-01-01 12:00",
+      "gender": "nu",
+      "tz": 7,
+      "expected": { "nien": "Kỷ Mão", "nguyet": "Bính Tý", "nhat": "Mậu Ngọ", "thoi": "Mậu Ngọ" },
+      "published": "01/01/2000 trước Lập Xuân 2000 → năm Kỷ Mão; sau Đại Tuyết 1999 → tháng Tý (Ngu Hổ Độn năm Kỷ → tháng Bính đầu); trụ ngày 2000-01-01 = 戊午 công bố (đồng thời là mốc kiểm chéo của scripts)"
+    },
+    {
+      "id": "sautetlaxuan2000",
+      "solar": "2000-02-05 10:00",
+      "gender": "nam",
+      "tz": 7,
+      "expected": { "nien": "Canh Thìn", "nguyet": "Mậu Dần", "nhat": "Quý Tỵ", "thoi": "Đinh Tỵ" },
+      "published": "Sau Lập Xuân 2000 (04/02) → năm Canh Thìn, tháng Dần (Ngu Hổ Độn năm Canh → tháng Mậu đầu)"
+    },
+    {
+      "id": "tymuon-2330",
+      "solar": "1990-08-08 23:30",
+      "gender": "nam",
+      "tz": 7,
+      "expected": { "nien": "Canh Ngọ", "nguyet": "Giáp Thân", "nhat": "Bính Ngọ", "thoi": "Mậu Tý" },
+      "published": "Tý muộn (sect=1): trụ NGÀY tính theo 09/08/1990 = Bính Ngọ; giờ Tý an theo can ngày mới (Bính → Mậu Tý)"
+    },
+    {
+      "id": "tymuon-control-2230",
+      "solar": "1990-08-08 22:30",
+      "gender": "nam",
+      "tz": 7,
+      "expected": { "nien": "Canh Ngọ", "nguyet": "Giáp Thân", "nhat": "Ất Tỵ", "thoi": "Đinh Hợi" },
+      "published": "22:30 → giờ Hợi (21–23h), ngày giữ nguyên 08/08/1990 = Ất Tỵ; so với tymuon-2330 chứng minh ranh giới Tý"
+    },
+    {
+      "id": "kinhtrup-truoc",
+      "solar": "2024-03-05 08:00",
+      "gender": "nam",
+      "tz": 7,
+      "expected": { "nien": "Giáp Thìn", "nguyet": "Bính Dần", "nhat": "Mậu Thìn", "thoi": "Bính Thìn" },
+      "published": "Kinh Trập 2024 ~10:23 (giờ VN) → 08:00 vẫn thuộc tháng Dần (Lập Xuân mở); năm Giáp Thìn sau Lập Xuân 2024"
+    },
+    {
+      "id": "kinhtrup-sau",
+      "solar": "2024-03-05 11:00",
+      "gender": "nam",
+      "tz": 7,
+      "expected": { "nien": "Giáp Thìn", "nguyet": "Đinh Mão", "nhat": "Mậu Thìn", "thoi": "Mậu Ngọ" },
+      "published": "Qua Kinh Trập → tháng Mão (Ngu Hổ Độn năm Giáp: Bính Dần → Đinh Mão); cùng trụ ngày/giờ với kinhtrup-truoc, CHỈ trụ tháng khác → chứng minh ranh giới tiết khí"
+    },
+    {
+      "id": "amlich-nhuarn2-2023",
+      "solar": "2023-04-05 10:00",
+      "lunar": "2023-02-15 10:00",
+      "leap": true,
+      "gender": "nam",
+      "tz": 7,
+      "expected": { "nien": "Quý Mão", "nguyet": "Bính Thìn", "nhat": "Quý Tỵ", "thoi": "Đinh Tỵ" },
+      "published": "Âm lịch nhuận 2/2023: 15 nhuận 2 = 05/04/2023 dương lịch; qua Thanh Minh 2023 (~10:13 VN) → tháng Thìn (Ngu Hổ Độn năm Quý → Giáp Dần đầu)"
+    },
+    {
+      "id": "am-lich-1990-12-05",
+      "solar": "1990-12-05 10:30",
+      "gender": "nam",
+      "tz": 7,
+      "expected": { "nien": "Canh Ngọ", "nguyet": "Đinh Hợi", "nhat": "Giáp Thìn", "thoi": "Kỷ Tỵ" },
+      "published": "Báo Nghệ An / Báo Lâm Đồng / xemlicham.com: 05/12/1990 = 19/10 âm lịch Canh Ngọ, NGÀY GIÁP THÌN, tháng Đinh Hợi (trước Đại Tuyết 07/12) — khớp 3 trụ công bố; âm lịch khớp thêm thuật toán Hồ Ngọc Đức (+7)"
+    },
+    {
+      "id": "davvan-duongnam",
+      "solar": "1980-06-15 08:00",
+      "gender": "nam",
+      "tz": 7,
+      "expected": { "nien": "Canh Thân", "nguyet": "Nhâm Ngọ", "nhat": "Kỷ Mùi", "thoi": "Mậu Thìn" },
+      "published": "Dương nam (Canh = dương) → đại vận THUẬN"
+    },
+    {
+      "id": "davvan-amnam",
+      "solar": "1985-02-20 03:00",
+      "gender": "nam",
+      "tz": 7,
+      "expected": { "nien": "Ất Sửu", "nguyet": "Mậu Dần", "nhat": "Canh Dần", "thoi": "Mậu Dần" },
+      "published": "Âm nam (Ất = âm) → đại vận NGHỊCH"
+    },
+    {
+      "id": "davvan-duongnu",
+      "solar": "1984-03-10 05:00",
+      "gender": "nu",
+      "tz": 7,
+      "expected": { "nien": "Giáp Tý", "nguyet": "Đinh Mão", "nhat": "Quý Mão", "thoi": "Ất Mão" },
+      "published": "Dương nữ (Giáp = dương) → đại vận NGHỊCH"
+    },
+    {
+      "id": "davvan-amnu",
+      "solar": "1987-07-20 20:00",
+      "gender": "nu",
+      "tz": 7,
+      "expected": { "nien": "Đinh Mão", "nguyet": "Đinh Mùi", "nhat": "Canh Ngọ", "thoi": "Bính Tuất" },
+      "published": "Âm nữ (Đinh = âm) → đại vận THUẬN"
+    }
+  ]
+}

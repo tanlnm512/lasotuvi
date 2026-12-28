@@ -1,0 +1,668 @@
+[
+ {
+  "id": "dd_子",
+  "nhom": "G.menhChiDat",
+  "ten": "子安命",
+  "tenMuc": "十二宫诸星得地合格诀",
+  "chiNhom": [
+   "子"
+  ],
+  "trich": "子宫贪狼杀阴星，机梁相拱福兴隆，庚辛乙癸生人美，一生富贵足丰荣。",
+  "dich": "Mệnh lập ở cung Tý có Tham Lang, Thất Sát, Thái Âm\nThiên Cơ, Thiên Lương củng chiếu thì phúc thịnh vượng\nNgười sinh năm Canh, Tân, Ất, Quý tốt đẹp\nMột đời giàu sang phú quý, đủ đầy vinh hiển"
+ },
+ {
+  "id": "dd_丑",
+  "nhom": "G.menhChiDat",
+  "ten": "丑安命",
+  "tenMuc": "十二宫诸星得地合格诀",
+  "chiNhom": [
+   "丑"
+  ],
+  "trich": "丑宫立命日月朝，丙戍生人福禄饶，正坐平常中局论，对照富贵祸皆消。",
+  "dich": "Lập Mệnh ở cung Sửu có Thái Dương, Thái Âm triều bái\nNgười sinh năm Bính Tuất thì phúc lộc dồi dào\nNgồi đúng chính vị thì bình thường, luận là cục vừa\nChiếu đối thì giàu sang, họa nạn đều tiêu tan",
+  "ghiChu": "戍 là lỗi in của 戌: 丙戍生人 = người sinh năm Bính Tuất."
+ },
+ {
+  "id": "dd_寅",
+  "nhom": "G.menhChiDat",
+  "ten": "寅安命",
+  "tenMuc": "十二宫诸星得地合格诀",
+  "chiNhom": [
+   "寅"
+  ],
+  "trich": "寅宫巨日足丰隆，七杀天梁百事通，申巳庚人皆为吉，男子为官女受封。",
+  "dich": "Cung Dần có Cự Môn, Thái Dương thì đủ dồi dào\nThất Sát, Thiên Lương thì trăm sự hanh thông\nNgười sinh năm Thân, năm Tỵ và người tuổi Canh đều cát\nCon trai làm quan, con gái được phong thưởng",
+  "ghiChu": "申巳庚人 kết hợp chi (Thân, Tỵ) và can (Canh), khó xác định năm sinh chính xác; bản dịch hiểu là người sinh năm Thân, năm Tỵ và người tuổi Canh; nghi nguyên văn có lỗi chép."
+ },
+ {
+  "id": "dd_卯",
+  "nhom": "G.menhChiDat",
+  "ten": "卯安命",
+  "tenMuc": "十二宫诸星得地合格诀",
+  "chiNhom": [
+   "卯"
+  ],
+  "trich": "卯宫机巨武曲逢，辛乙生人福气隆，男子为当縻廪禄，女人享福受褒封。",
+  "dich": "Cung Mão gặp Thiên Cơ, Cự Môn, Vũ Khúc\nNgười sinh năm Tân, Ất thì phúc khí hưng long\nCon trai làm quan hưởng lương bổng\nCon gái hưởng phúc, được ban ân khen thưởng",
+  "ghiChu": "为当縻廪禄 chữ 当 nghi là lỗi in của 官, hiểu là làm quan hưởng lương lộc (縻廪禄)."
+ },
+ {
+  "id": "dd_辰",
+  "nhom": "G.menhChiDat",
+  "ten": "辰安命",
+  "tenMuc": "十二宫诸星得地合格诀",
+  "chiNhom": [
+   "辰"
+  ],
+  "trich": "辰位机梁坐命宫，天府戍地最盈丰，腰金衣紫真荣显，富华贵辉宜到终。",
+  "dich": "Vị Thìn có Thiên Cơ, Thiên Lương ngồi ở cung Mệnh\nThiên Phủ ở đất Tuất thì đầy đủ phong túc nhất\nLưng đeo vàng, mặc áo tía, thật vẻ vang hiển hách\nGiàu sang quý phái, vinh hiển đến cuối đời",
+  "ghiChu": "戍地 là lỗi in của 戌地 (đất Tuất); Thiên Phủ ở Tuất củng chiếu cung Mệnh ở Thìn."
+ },
+ {
+  "id": "dd_巳",
+  "nhom": "G.menhChiDat",
+  "ten": "巳安命",
+  "tenMuc": "十二宫诸星得地合格诀",
+  "chiNhom": [
+   "巳"
+  ],
+  "trich": "巳位天机天相临，紫府朝垣福更深，戊辛壬丙皆为贵，一生顺遂少灾侵。",
+  "dich": "Vị Tỵ có Thiên Cơ, Thiên Tướng lâm đến\nTử Vi, Thiên Phủ triều chiếu về cung thì phúc càng sâu dày\nNgười sinh năm Mậu, Tân, Nhâm, Bính đều quý\nMột đời hanh thông, ít tai ương xâm hại"
+ },
+ {
+  "id": "dd_午",
+  "nhom": "G.menhChiDat",
+  "ten": "午安命",
+  "tenMuc": "十二宫诸星得地合格诀",
+  "chiNhom": [
+   "午"
+  ],
+  "trich": "午宫紫府太阳同，机梁破杀喜相逢，甲丁己癸生人福，一世风光廪禄丰。",
+  "dich": "Cung Ngọ có Tử Vi, Thiên Phủ, Thái Dương cùng ở\nThiên Cơ, Thiên Lương, Phá Quân, Thất Sát vui mừng gặp nhau\nNgười sinh năm Giáp, Đinh, Kỷ, Quý được phúc\nCả đời phong quang, lương lộc dồi dào"
+ },
+ {
+  "id": "dd_未",
+  "nhom": "G.menhChiDat",
+  "ten": "未安命",
+  "tenMuc": "十二宫诸星得地合格诀",
+  "chiNhom": [
+   "未"
+  ],
+  "trich": "未宫紫武廉贞同，日月巨门喜相逢，女人值此全福寿，男子逢之位三公。",
+  "dich": "Cung Mùi có Tử Vi, Vũ Khúc, Liêm Trinh cùng ở\nThái Dương, Thái Âm, Cự Môn vui mừng gặp nhau\nCon gái gặp vậy được trọn phúc thọ\nCon trai gặp thì tước vị đến tam công"
+ },
+ {
+  "id": "dd_申",
+  "nhom": "G.menhChiDat",
+  "ten": "申安命",
+  "tenMuc": "十二宫诸星得地合格诀",
+  "chiNhom": [
+   "申"
+  ],
+  "trich": "申宫紫帝贞梁同，武曲巨门喜相逢，甲庚癸人如得喜，一生富贵逞英雄。",
+  "dich": "Cung Thân có Tử Vi, Liêm Trinh, Thiên Lương cùng ở\nVũ Khúc, Cự Môn vui mừng gặp nhau\nNgười tuổi Giáp, Canh, Quý như gặp được điều vui\nMột đời phú quý, dáng vẻ anh hùng"
+ },
+ {
+  "id": "dd_酉",
+  "nhom": "G.menhChiDat",
+  "ten": "酉安命",
+  "tenMuc": "十二宫诸星得地合格诀",
+  "chiNhom": [
+   "酉"
+  ],
+  "trich": "酉宫最喜太阴逢，巨日又逢当面冲，辛乙生人为贵格，一生福禄永亨通。",
+  "dich": "Cung Dậu vui nhất khi gặp Thái Âm\nCự Môn, Thái Dương lại gặp xung chiếu ngay trước mặt\nNgười sinh năm Tân, Ất lập thành quý cách\nMột đời phúc lộc vĩnh viễn hanh thông"
+ },
+ {
+  "id": "dd_戌",
+  "nhom": "G.menhChiDat",
+  "ten": "戌安命",
+  "tenMuc": "十二宫诸星得地合格诀",
+  "chiNhom": [
+   "戌"
+  ],
+  "bienThe": "戍 là lỗi in của 戌",
+  "trich": "戍宫紫微对冲辰，富而不贵有虚名，更加吉曜多权禄，只利开张贸易人。",
+  "dich": "Cung Tuất có Tử Vi xung đối với cung Thìn\nGiàu mà không quý, chỉ có danh ảo\nThêm nữa hội cát diệu thì nhiều quyền lộc\nChỉ lợi cho kẻ mở hàng kinh doanh buôn bán"
+ },
+ {
+  "id": "dd_亥",
+  "nhom": "G.menhChiDat",
+  "ten": "亥安命",
+  "tenMuc": "十二宫诸星得地合格诀",
+  "chiNhom": [
+   "亥"
+  ],
+  "trich": "亥宫最喜太阴逢，若人值此福禄隆，男女逢之皆称意，富贵荣华直到终。",
+  "dich": "Cung Hợi vui nhất khi gặp Thái Âm\nNếu người gặp vậy thì phúc lộc hưng long\nTrai gái gặp đều toại ý\nPhú quý vinh hoa cho đến cuối đời"
+ },
+ {
+  "id": "sp_子丑",
+  "nhom": "G.menhChiDot",
+  "ten": "子丑安命",
+  "tenMuc": "十二宫诸星失陷破格诀",
+  "chiNhom": [
+   "子",
+   "丑"
+  ],
+  "trich": "子午天机丑巨铃，此星落陷果为真，纵然化吉更为美，任他富贵不清宁。",
+  "dich": "Ở Tý, Ngọ là Thiên Cơ; ở Sửu là Cự Môn, Linh Tinh\nNhững sao này rơi hãm thì quả đúng như vậy\nDẫu hóa cát khiến đẹp hơn\nCũng kệ cho giàu sang mà chẳng được thanh yên",
+  "ghiChu": "Vế 1 nêu các sao khi hãm theo cung chi (Thiên Cơ hãm ở Tý, Ngọ; Cự Môn, Linh Tinh hãm ở Sửu), không riêng cung Mệnh Tý, Sửu của nhóm."
+ },
+ {
+  "id": "sp_寅",
+  "nhom": "G.menhChiDot",
+  "ten": "寅安命",
+  "tenMuc": "十二宫诸星失陷破格诀",
+  "chiNhom": [
+   "寅"
+  ],
+  "trich": "寅上机昌曲月逢，虽然吉拱不丰隆，男为伴仆女娼婢，若非夭折即贫穷。",
+  "dich": "Ở Dần gặp Thiên Cơ, Văn Xương, Văn Khúc, Thái Âm\nDù có cát tinh củng chiếu cũng không hưng thịnh\nCon trai làm kẻ hầu, con gái làm kỹ nữ nô tỳ\nChẳng chết yểu thì cũng nghèo khó"
+ },
+ {
+  "id": "sp_卯辰",
+  "nhom": "G.menhChiDot",
+  "ten": "卯辰安命",
+  "tenMuc": "十二宫诸星失陷破格诀",
+  "chiNhom": [
+   "卯",
+   "辰"
+  ],
+  "trich": "卯上太阴擎羊逢，辰宫巨宿紫微同，纵然化吉非全美，若非加杀到头凶。",
+  "dich": "Ở Mão gặp Thái Âm với Kình Dương\nCung Thìn có sao Cự Môn cùng Tử Vi\nDẫu hóa cát cũng không toàn mỹ\nNếu còn thêm sát tinh thì đến cuối càng hung",
+  "ghiChu": "若非 (nếu không) nghi là lỗi in của 若还 (nếu còn); bản dịch theo nghĩa nếu thêm sát tinh thì cuối cùng hung."
+ },
+ {
+  "id": "sp_巳",
+  "nhom": "G.menhChiDot",
+  "ten": "巳安命",
+  "tenMuc": "十二宫诸星失陷破格诀",
+  "chiNhom": [
+   "巳"
+  ],
+  "trich": "巳宫武月天梁巨，贪宿廉贞共到蛇，三方吉曜皆不贵，下贱贫穷度岁华。",
+  "dich": "Cung Tỵ có Vũ Khúc, Thái Âm, Thiên Lương, Cự Môn\nSao Tham Lang, Liêm Trinh cũng cùng đến cung Tỵ [cung rắn]\nTam phương có cát diệu cũng chẳng quý\nHèn hạ nghèo khó mà qua năm tháng"
+ },
+ {
+  "id": "sp_午",
+  "nhom": "G.menhChiDot",
+  "ten": "午安命",
+  "tenMuc": "十二宫诸星失陷破格诀",
+  "chiNhom": [
+   "午"
+  ],
+  "trich": "午宫贪巨月昌从，羊刃三合最嫌冲，虽然化吉居仕路，横破横成到老穷。",
+  "dich": "Cung Ngọ tụ họp Tham Lang, Cự Môn, Thái Âm, Văn Xương\nKình Dương hợp tam hợp, điều tối kỵ là bị xung\nDẫu hóa cát, đi trên đường làm quan\nCũng bất ngờ bại, bất ngờ thành, đến già vẫn nghèo"
+ },
+ {
+  "id": "sp_未",
+  "nhom": "G.menhChiDot",
+  "ten": "未安命",
+  "tenMuc": "十二宫诸星失陷破格诀",
+  "chiNhom": [
+   "未"
+  ],
+  "trich": "未宫巨宿太阳嫌，纵少灾危有克伤，劳碌奔波官事至，随缘下贱度时光。",
+  "dich": "Cung Mùi có sao Cự Môn với Thái Dương là tối kỵ\nDẫu ít tai nguy vẫn có khắc tổn\nLao nhọc phiêu bạt, việc quan sự đến\nTùy duyên hèn hạ mà qua thời gian"
+ },
+ {
+  "id": "sp_申酉",
+  "nhom": "G.menhChiDot",
+  "ten": "申酉安命",
+  "tenMuc": "十二宫诸星失陷破格诀",
+  "chiNhom": [
+   "申",
+   "酉"
+  ],
+  "trich": "申宫机巨为破格，男人浪荡女人贫，二宫若然桃花见，男女逢之总不荣。",
+  "dich": "Cung Thân có Thiên Cơ, Cự Môn là phá cách\nĐàn ông du đãng, đàn bà nghèo khó\nHai cung này nếu gặp đào hoa\nTrai gái gặp đều chẳng vẻ vang"
+ },
+ {
+  "id": "sp_戌",
+  "nhom": "G.menhChiDot",
+  "ten": "戌安命",
+  "tenMuc": "十二宫诸星失陷破格诀",
+  "chiNhom": [
+   "戌"
+  ],
+  "bienThe": "戍 là lỗi in của 戌",
+  "trich": "戍上紫破若相逢，天同太阳皆主凶，若还孤寒更殀折，随缘勤苦免贫穷。",
+  "dich": "Ở Tuất nếu Tử Vi, Phá Quân gặp nhau\nThiên Đồng, Thái Dương đều chủ hung\nNếu thêm cô độc nghèo hàn thì càng yểu mệnh\nTùy duyên chịu lao khổ mới tránh được nghèo nàn"
+ },
+ {
+  "id": "sp_亥",
+  "nhom": "G.menhChiDot",
+  "ten": "亥安命",
+  "tenMuc": "十二宫诸星失陷破格诀",
+  "chiNhom": [
+   "亥"
+  ],
+  "trich": "亥宫贪火天梁同，飘荡浪子走西东，若还富贵也年促，不然隶仆与贫穷。",
+  "dich": "Cung Hợi có Tham Lang, Hỏa Tinh, Thiên Lương cùng ở\nNhư kẻ du tử lang thang đi Đông đi Tây\nNếu được giàu sang thì tuổi thọ cũng ngắn\nChẳng vậy thì làm tôi tớ cùng với nghèo khó"
+ },
+ {
+  "id": "dc_01",
+  "nhom": "G.menhSaoChi",
+  "tenMuc": "十二宫诸星得地富贵论",
+  "trich": "子宫得地太阴星，杀破昌贪文曲明，丑未紫破朝日月，未贞梁丑福非轻，",
+  "dich": "Cung Tý đắc địa có sao Thái Âm\nThất Sát, Phá Quân, Văn Xương, Tham Lang, Văn Khúc sáng\nSửu, Mùi có Tử Vi, Phá Quân triều chiếu Nhật Nguyệt\nMùi có Liêm Trinh, Thiên Lương, Sửu thì phúc không nhẹ",
+  "ghiChu": "Vế 4 nén chữ, hiểu là ở Mùi có Liêm Trinh, Thiên Lương, còn ở Sửu thì phúc không nhỏ."
+ },
+ {
+  "id": "dc_02",
+  "nhom": "G.menhSaoChi",
+  "tenMuc": "十二宫诸星得地富贵论",
+  "trich": "寅宫最喜逢阳巨，七杀天同梁文清，卯上巨机为贵格，武曲守卯福丰盈，",
+  "dich": "Cung Dần vui nhất khi gặp Thái Dương, Cự Môn\nThất Sát, Thiên Đồng, Thiên Lương và Văn Xương thì thanh quý\nỞ Mão có Cự Môn, Thiên Cơ lập thành quý cách\nVũ Khúc giữ cung Mão thì phúc đầy dày",
+  "ghiChu": "七杀天同梁文清 chữ 文 có thể chỉ Văn Xương/Văn Khúc; bản dịch hiểu là có Thất Sát, Thiên Đồng, Thiên Lương, Văn Xương thì văn chương thanh quý."
+ },
+ {
+  "id": "dc_03",
+  "nhom": "G.menhSaoChi",
+  "tenMuc": "十二宫诸星得地富贵论",
+  "trich": "辰戍机梁非小补，戍宫天府累千金，巳亥天机天相贵，午宫紫府梁俱荣，",
+  "dich": "Thiên Cơ, Thiên Lương ở Thìn, Tuất là phúc không nhỏ\nCung Tuất có Thiên Phủ thì tích lũy nghìn vàng\nTỵ, Hợi có Thiên Cơ, Thiên Tướng thì quý\nCung Ngọ có Tử Vi, Thiên Phủ, Thiên Lương đều vẻ vang",
+  "ghiChu": "戍 là lỗi in của 戌 (Tuất)."
+ },
+ {
+  "id": "dc_04",
+  "nhom": "G.menhSaoChi",
+  "tenMuc": "十二宫诸星得地富贵论",
+  "trich": "申宫贞巨阴杀美，酉戍亥上太阴停，卯辰巳午阳正照，紫府巨宿巳亥兴，",
+  "dich": "Cung Thân có Liêm Trinh, Cự Môn, Thái Âm, Thất Sát thì đẹp\nỞ Dậu, Tuất, Hợi thì Thái Âm an ổn\nMão, Thìn, Tỵ, Ngọ có Thái Dương củng chiếu chính diện\nTử Vi, Thiên Phủ, sao Cự Môn ở Tỵ, Hợi thì hưng vượng",
+  "ghiChu": "戍 là lỗi in của 戌 (Tuất)."
+ },
+ {
+  "id": "dc_05",
+  "nhom": "G.menhSaoChi",
+  "tenMuc": "十二宫诸星得地富贵论",
+  "trich": "亥宫天府天梁吉，子宫机宿亦中平，七杀子午逢左右，文曲加之格最清，",
+  "dich": "Cung Hợi có Thiên Phủ, Thiên Lương thì cát\nCung Tý có sao Thiên Cơ cũng trung bình\nThất Sát ở Tý, Ngọ gặp Tả Phụ, Hữu Bật\nThêm Văn Khúc vào thì cách tối thanh quý"
+ },
+ {
+  "id": "dc_06",
+  "nhom": "G.menhSaoChi",
+  "tenMuc": "十二宫诸星得地富贵论",
+  "trich": "廉坐中宫逢辅弼，更兼化吉祸尤兴。",
+  "dich": "Liêm Trinh ngồi chính cung, gặp Tả Phụ, Hữu Bật\nCàng thêm hóa cát thì phúc càng hưng vượng",
+  "ghiChu": "祸尤兴 nghi là lỗi in của 福尤兴 (phúc càng hưng), vì đây là luận 'đắc địa'; bản dịch theo nghĩa hợp lý."
+ },
+ {
+  "id": "dc_07",
+  "nhom": "G.menhSaoChi",
+  "tenMuc": "十二宫诸星得地富贵论",
+  "trich": "武曲巳亥逢，六甲帅边庭，贪狼居卯酉，遇火作公卿，",
+  "dich": "Vũ Khúc gặp ở Tỵ, Hợi\nNgười sinh sáu năm Giáp làm tướng soái nơi biên thùy\nTham Lang ở Mão, Dậu\nGặp Hỏa Tinh thì nên công khanh"
+ },
+ {
+  "id": "dc_08",
+  "nhom": "G.menhSaoChi",
+  "tenMuc": "十二宫诸星得地富贵论",
+  "trich": "天机坐卯贵，寅月六丁荣，巨卯逢左右，六乙立边庭，",
+  "dich": "Thiên Cơ ngồi Mão thì quý\nThái Âm ở Dần thì người sinh sáu năm Đinh vẻ vang\nCự Môn ở Mão gặp Tả Phụ, Hữu Bật\nNgười sinh sáu năm Ất dựng nghiệp nơi biên thùy"
+ },
+ {
+  "id": "dc_09",
+  "nhom": "G.menhSaoChi",
+  "tenMuc": "十二宫诸星得地富贵论",
+  "trich": "巨坐寅申位，偏喜甲庚生，二宫逢七杀，左右会昌星，",
+  "dich": "Cự Môn ngồi vị Dần, Thân\nĐặc biệt hợp với người sinh năm Giáp, Canh\nHai cung này gặp Thất Sát\nTả Phụ, Hữu Bật hội sao Văn Xương"
+ },
+ {
+  "id": "dc_10",
+  "nhom": "G.menhSaoChi",
+  "tenMuc": "十二宫诸星得地富贵论",
+  "trich": "辰戍遇三宿，必主位公卿。",
+  "dich": "Thìn, Tuất gặp ba sao\nNhất định chủ tước vị công khanh",
+  "ghiChu": "三宿 (ba sao) không rõ chỉ sao nào; theo ngữ cảnh có thể là Thiên Cơ, Thiên Lương cùng một sao khác ở Thìn, Tuất."
+ },
+ {
+  "id": "dp_01",
+  "nhom": "G.menhSaoChi",
+  "tenMuc": "十二宫诸星失陷贫贱论",
+  "trich": "丑未巨机为值福，失陷此月福须轻，卯酉不喜逢羊刃，辰戌紫破朝罗网，",
+  "dich": "Ở Sửu, Mùi có Cự Môn, Thiên Cơ là gặp phúc\nNhưng khi rơi hãm thì phúc phải giảm\nMão, Dậu không thích gặp Kình Dương\nThìn, Tuất có Tử Vi, Phá Quân sa vào Thiên La Địa Võng",
+  "ghiChu": "此月 (mặt trăng này) khó xác định: có thể chỉ Thái Âm hoặc lỗi in; bản dịch theo nghĩa khi hãm thì phúc phải giảm."
+ },
+ {
+  "id": "dp_02",
+  "nhom": "G.menhSaoChi",
+  "tenMuc": "十二宫诸星失陷贫贱论",
+  "trich": "辰休戌囚贪贞陷，午宫阴巨不堪称，申宫合武为下格，酉逢机巨日无精，",
+  "dich": "Tham Lang, Liêm Trinh ở Thìn thì ức, ở Tuất thì tù, đều hãm\nCung Ngọ có Thái Âm, Cự Môn chẳng đáng khen\nCung Thân có Vũ Khúc hợp cung là hạ cách\nỞ Dậu gặp Thiên Cơ, Cự Môn thì Mặt Trời mất tinh anh",
+  "ghiChu": "休/囚 là hai trạng thái ngũ hành (ức/yếu và tù/bị vây) dùng chỉ độ sáng."
+ },
+ {
+  "id": "dp_03",
+  "nhom": "G.menhSaoChi",
+  "tenMuc": "十二宫诸星失陷贫贱论",
+  "trich": "卯辰巳午逢阴宿，戌亥逢阳亦不容，贪杀巳亥居陷地，破军卯酉不为清，",
+  "dich": "Mão, Thìn, Tỵ, Ngọ gặp sao Thái Âm\nTuất, Hợi gặp Thái Dương cũng không dung nạp\nTham Lang, Thất Sát ở Tỵ, Hợi nằm đất hãm\nPhá Quân ở Mão, Dậu chẳng trong sạch"
+ },
+ {
+  "id": "dp_04",
+  "nhom": "G.menhSaoChi",
+  "tenMuc": "十二宫诸星失陷贫贱论",
+  "trich": "加杀遇劫为奸盗，此是刑邪不必论，贪狼化禄居四墓，纵然遇吉亦中平，",
+  "dich": "Thêm sát tinh, gặp Địa Kiếp là gian tà trộm cắp\nĐó là mệnh hình thương tà ác, khỏi phải bàn\nTham Lang hóa Lộc nằm ở tứ mộ\nDẫu gặp cát cũng chỉ trung bình"
+ },
+ {
+  "id": "dp_05",
+  "nhom": "G.menhSaoChi",
+  "tenMuc": "十二宫诸星失陷贫贱论",
+  "trich": "命缠弱地休逢忌，空劫擎羊加火铃，若非夭折主下贱，六畜之命不可平，",
+  "dich": "Mệnh đóng đất suy yếu chớ gặp Hóa Kỵ\nĐịa Không, Địa Kiếp, Kình Dương, thêm Hỏa Tinh, Linh Tinh\nChẳng chết yểu thì chủ hèn hạ\nMệnh sa bậc sáu súc, không thể khá lên",
+  "ghiChu": "六畜之命不可平 nghĩa mệnh hạ liệt như sáu loài gia súc; bản dịch theo ý không thể an bình/khá lên."
+ },
+ {
+  "id": "dp_06",
+  "nhom": "G.menhSaoChi",
+  "tenMuc": "十二宫诸星失陷贫贱论",
+  "trich": "旺地发福终远大，陷地峥嵘到底倾，二论不过五百字，富贵贫贱别得明。",
+  "dich": "Đất vượng thì phát phúc, cuối cùng lớn xa\nĐất hãm thì dù có oai phong đến cuối cũng sụp đổ\nHai bài luận chẳng quá năm trăm chữ\nPhú quý bần hèn phân biệt rõ ràng"
+ },
+ {
+  "id": "gc_ngu_hanh",
+  "nhom": "G.thamKhao",
+  "ten": "五行遇八卦",
+  "tenMuc": "论立命行限宫歌",
+  "bai": "nguHanh",
+  "trich": "金人遇坎命须伤，木命落离有祸殃，水遇艮宫应蹇滞，火来兑上祸难藏，\n土到东南逢震巽，须防脓血及惊慌，纵然吉曜相逢照，未免官灾闹一场。",
+  "dich": "Người mệnh Kim gặp quẻ Khảm [phương Tý] thì Mệnh hẳn bị tổn thương\nNgười mệnh Mộc rơi vào quẻ Ly [phương Ngọ] thì có họa ương\nNgười mệnh Thủy gặp cung Cấn [phương Sửu–Mùi] hẳn gian nan trệ ngõng\nNgười mệnh Hỏa đến cung Đoài [phương Dậu] thì họa khó giấu\nNgười mệnh Thổ đến phương Đông Nam gặp Chấn, Tốn\nPhải phòng mủ máu cùng kinh hoàng\nDẫu có cát diệu gặp củng chiếu\nCũng chẳng tránh được một trận tai quan ầm ĩ"
+ },
+ {
+  "id": "tn_子_1",
+  "nhom": "G.namChi",
+  "ten": "子年太岁并小限到子宫入庙化吉",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "子",
+  "khoi": 1,
+  "trich": "七杀破军在子宫守岁限癸庚己生人发福，巨门天机乙癸生人发福，天府天相天梁丁己庚人财旺遂心，又天同丙丁生人财官双美。",
+  "dich": "Thất Sát, Phá Quân ở cung Tý cầm cung tuổi hạn: người sinh năm Quý, Canh, Kỷ phát phúc\nCự Môn, Thiên Cơ: người sinh năm Ất, Quý phát phúc\nThiên Phủ, Thiên Tướng, Thiên Lương: người năm Đinh, Kỷ, Canh thì tài vượng toại lòng\nCòn Thiên Đồng: người sinh năm Bính, Đinh thì tài quan song mỹ"
+ },
+ {
+  "id": "tn_子_2",
+  "nhom": "G.namChi",
+  "ten": "子年太岁并小限到子宫不入庙化凶",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "子",
+  "khoi": 2,
+  "trich": "紫微在子宫守命及岁限丙戊生人悔吝，破财灾殃。",
+  "dich": "Tử Vi ở cung Tý cầm Mệnh và cung tuổi hạn: người sinh năm Bính, Mậu hối tiếc bế tắc\nPhá tài, gặp tai ương"
+ },
+ {
+  "id": "tn_子_3",
+  "nhom": "G.namChi",
+  "ten": "子年太岁所值吉凶星",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "子",
+  "khoi": 3,
+  "trich": "禄存天机天同太阴昌曲辅弼破军天相廉真武曲天府巨门七杀，可断其年人财两美事事遂心。若遇贪狼紫微天梁忌星太阳擎羊，便断人财耗散孝服，本身灾晦不宁，减半论之。",
+  "dich": "Lộc Tồn, Thiên Cơ, Thiên Đồng, Thái Âm, Văn Xương, Văn Khúc, Tả Phụ, Hữu Bật, Phá Quân, Thiên Tướng, Liêm Trinh [sách in: 廉真], Vũ Khúc, Thiên Phủ, Cự Môn, Thất Sát\nCó thể đoán năm ấy người và tài đều đẹp, việc gì cũng toại lòng\nNếu gặp Tham Lang, Tử Vi, Thiên Lương, sao Hóa Kỵ, Thái Dương, Kình Dương\nThì đoán người và tài hao tán, mặc phục\nBản thân gặp tai ương, chẳng yên ổn\nTrừ nửa mà luận"
+ },
+ {
+  "id": "tn_丑_1",
+  "nhom": "G.namChi",
+  "ten": "丑年太岁并小限到丑宫入庙化吉",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "丑",
+  "khoi": 1,
+  "trich": "天机在丑守命丙辛生人发旺，天相戊生人发旺，太阴武曲丙戊生人发旺，天府廉贞戊生人发旺，天梁丙戊辛生人发旺。",
+  "dich": "Thiên Cơ ở Sửu cầm Mệnh: người sinh năm Bính, Tân phát vượng\nThiên Tướng: người sinh năm Mậu phát vượng\nThái Âm, Vũ Khúc: người sinh năm Bính, Mậu phát vượng\nThiên Phủ, Liêm Trinh: người sinh năm Mậu phát vượng\nThiên Lương: người sinh năm Bính, Mậu, Tân phát vượng"
+ },
+ {
+  "id": "tn_丑_2",
+  "nhom": "G.namChi",
+  "ten": "丑年太岁并小限到丑宫不入庙化凶",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "丑",
+  "khoi": 2,
+  "trich": "太阴在丑宫守命戊生人悔吝，太阳星甲乙生人悔吝，天机丙辛癸生人悔吝，天同廉贞丁庚生人招官非。",
+  "dich": "Thái Âm ở cung Sửu cầm Mệnh: người sinh năm Mậu hối tiếc bế tắc\nThái Dương: người sinh năm Giáp, Ất hối tiếc bế tắc\nThiên Cơ: người sinh năm Bính, Tân, Quý hối tiếc bế tắc\nThiên Đồng, Liêm Trinh: người sinh năm Đinh, Canh mắc quan phi"
+ },
+ {
+  "id": "tn_丑_3",
+  "nhom": "G.namChi",
+  "ten": "丑年太岁所值吉凶星",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "丑",
+  "khoi": 3,
+  "trich": "紫微天相天梁太阴天府禄存廉贞破军昌曲天机辅弼，可断其年事事遂心。若遇天同巨门武曲贪狼忌宿太阳擎羊，便断其年人财耗散，官灾口舌孝服，本身遭晦，减半论之。",
+  "dich": "Tử Vi, Thiên Tướng, Thiên Lương, Thái Âm, Thiên Phủ, Lộc Tồn, Liêm Trinh, Phá Quân, Văn Xương, Văn Khúc, Thiên Cơ, Tả Phụ, Hữu Bật\nCó thể đoán năm ấy việc gì cũng toại lòng\nNếu gặp Thiên Đồng, Cự Môn, Vũ Khúc, Tham Lang, sao Hóa Kỵ, Thái Dương, Kình Dương\nThì đoán năm ấy người và tài hao tán\nTai quan khẩu thiệt, mặc phục\nBản thân gặp điều u ám\nTrừ nửa mà luận"
+ },
+ {
+  "id": "tn_寅_1",
+  "nhom": "G.namChi",
+  "ten": "寅年太岁并小限到寅宫入庙化吉",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "寅",
+  "khoi": 1,
+  "trich": "紫微太阳武曲天梁七杀，甲庚丁己生人财官双美。",
+  "dich": "Tử Vi, Thái Dương, Vũ Khúc, Thiên Lương, Thất Sát\nNgười sinh năm Giáp, Canh, Đinh, Kỷ thì tài quan song mỹ"
+ },
+ {
+  "id": "tn_寅_2",
+  "nhom": "G.namChi",
+  "ten": "寅年太岁并小限到寅宫不入庙化凶",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "寅",
+  "khoi": 2,
+  "trich": "廉贞贪狼破军在寅，丙戊生人招官非，甲子生人不喜寅申岁限。",
+  "dich": "Liêm Trinh, Tham Lang, Phá Quân ở Dần\nNgười sinh năm Bính, Mậu mắc quan phi\nNgười sinh năm Giáp Tý không thích tuổi hạn Dần, Thân"
+ },
+ {
+  "id": "tn_寅_3",
+  "nhom": "G.namChi",
+  "ten": "寅年太岁所值吉凶星",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "寅",
+  "khoi": 3,
+  "trich": "紫微天府天机太阴武曲七杀天同天相太阳巨门天梁，便断其年人财进益作事遂心。若遇贪狼陀忌，便断其年人财破散，官非孝服，本身见灾，减半论之。",
+  "dich": "Tử Vi, Thiên Phủ, Thiên Cơ, Thái Âm, Vũ Khúc, Thất Sát, Thiên Đồng, Thiên Tướng, Thái Dương, Cự Môn, Thiên Lương\nThì đoán năm ấy người và tài tiến lợi, việc làm toại lòng\nNếu gặp Tham Lang, Đà La, Hóa Kỵ\nThì đoán năm ấy người và tài vỡ tán\nQuan phi mặc phục\nBản thân gặp tai\nTrừ nửa mà luận",
+  "ghiChu": "贪狼陀忌: 陀忌 = Đà La và Hóa Kỵ; Tham Lang đã nằm trong danh sách cát phía trước, nguyên văn nghi có lỗi, giữ theo nguyên văn."
+ },
+ {
+  "id": "tn_卯_1",
+  "nhom": "G.namChi",
+  "ten": "卯年太岁并小限到卯宫入庙化吉",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "卯",
+  "khoi": 1,
+  "trich": "紫微天机太阳天相天府天同武曲在命乙辛生人发旺。",
+  "dich": "Tử Vi, Thiên Cơ, Thái Dương, Thiên Tướng, Thiên Phủ, Thiên Đồng, Vũ Khúc ở Mệnh\nNgười sinh năm Ất, Tân phát vượng"
+ },
+ {
+  "id": "tn_卯_2",
+  "nhom": "G.namChi",
+  "ten": "卯年太岁并小限到卯宫不入庙化凶",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "卯",
+  "khoi": 2,
+  "trich": "廉贞甲丙生人横破财，太阴甲乙生人财破灾害，庚生人亦不宜主灾害。",
+  "dich": "Liêm Trinh: người sinh năm Giáp, Bính đột ngột phá tài\nThái Âm: người sinh năm Giáp, Ất tài vỡ, tai họa\nNgười sinh năm Canh cũng chẳng hợp, chủ tai họa"
+ },
+ {
+  "id": "tn_卯_3",
+  "nhom": "G.namChi",
+  "ten": "卯年太岁所值吉凶星",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "卯",
+  "khoi": 3,
+  "trich": "太阴天梁紫微天机天同天府贪狼巨门七杀，即断其年人财兴旺，婚姻喜事重重，诸事称心。若遇廉贞破军太阴天相擎羊忌宿，其年破财，官灾口舌，本身见晦，减半论之。",
+  "dich": "Thái Âm, Thiên Lương, Tử Vi, Thiên Cơ, Thiên Đồng, Thiên Phủ, Tham Lang, Cự Môn, Thất Sát\nThì đoán ngay năm ấy người và tài hưng vượng\nHôn nhân, chuyện vui tầng tầng\nViệc gì cũng vừa lòng\nNếu gặp Liêm Trinh, Phá Quân, Thái Âm, Thiên Tướng, Kình Dương, sao Hóa Kỵ\nNăm ấy phá tài\nTai quan khẩu thiệt\nBản thân gặp điều u ám\nTrừ nửa mà luận",
+  "ghiChu": "Thái Âm xuất hiện cả trong danh sách cát lẫn danh sách hung, nguyên văn nghi có lỗi."
+ },
+ {
+  "id": "tn_辰_1",
+  "nhom": "G.namChi",
+  "ten": "辰年太岁并小限到辰宫入庙化吉",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "辰",
+  "khoi": 1,
+  "trich": "紫微贪狼七杀在辰宫守命限癸甲生人财官禄旺，天机太阳丁庚癸生人财禄发旺，天同戊庚癸生人顺遂，巨门丙辛生人遂意。",
+  "dich": "Tử Vi, Tham Lang, Thất Sát ở cung Thìn cầm Mệnh và hạn: người sinh năm Quý, Giáp thì tài quan lộc vượng\nThiên Cơ, Thái Dương: người sinh năm Đinh, Canh, Quý tài lộc phát vượng\nThiên Đồng: người sinh năm Mậu, Canh, Quý hanh thông\nCự Môn: người sinh năm Bính, Tân toại ý"
+ },
+ {
+  "id": "tn_辰_2",
+  "nhom": "G.namChi",
+  "ten": "辰年太岁并小限到辰宫不入庙化凶",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "辰",
+  "khoi": 2,
+  "trich": "贪狼武曲在辰壬癸生人灾晦，天同巨门丁庚生人灾晦，廉贞壬癸生人主灾晦至重，太阴太阳天机甲乙戊己生人灾晦。",
+  "dich": "Tham Lang, Vũ Khúc ở Thìn: người sinh năm Nhâm, Quý gặp tai ương\nThiên Đồng, Cự Môn: người sinh năm Đinh, Canh gặp tai ương\nLiêm Trinh: người sinh năm Nhâm, Quý chủ tai ương tối trọng\nThái Âm, Thái Dương, Thiên Cơ: người sinh năm Giáp, Ất, Mậu, Kỷ gặp tai ương"
+ },
+ {
+  "id": "tn_辰_3",
+  "nhom": "G.namChi",
+  "ten": "辰年太岁所值吉凶星",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "辰",
+  "khoi": 3,
+  "trich": "太阳天机天梁七杀贪狼文昌左辅右弼，便断其年财禄大进益，家道更兴隆，添丁进口，婚姻喜庆重重。若遇紫微天同廉贞天府太阴巨门天相破军忌宿，便断其年破财孝服，官灾口舌。",
+  "dich": "Thái Dương, Thiên Cơ, Thiên Lương, Thất Sát, Tham Lang, Văn Xương, Tả Phụ, Hữu Bật\nThì đoán năm ấy tài lộc tiến lợi lớn\nGia đạo càng hưng long\nSinh thêm con cái\nHôn nhân mừng vui tầng tầng\nNếu gặp Tử Vi, Thiên Đồng, Liêm Trinh, Thiên Phủ, Thái Âm, Cự Môn, Thiên Tướng, Phá Quân, sao Hóa Kỵ\nThì đoán năm ấy phá tài, mặc phục\nTai quan khẩu thiệt"
+ },
+ {
+  "id": "tn_巳_1",
+  "nhom": "G.namChi",
+  "ten": "巳年太岁并小限到巳宫入庙化吉",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "巳",
+  "khoi": 1,
+  "trich": "紫微天府天同巨门天相天梁破军丙戊辛人发福，太阴天机丁壬辛丙生人破财，贪狼甲戊生人平平。",
+  "dich": "Tử Vi, Thiên Phủ, Thiên Đồng, Cự Môn, Thiên Tướng, Thiên Lương, Phá Quân: người tuổi Bính, Mậu, Tân phát phúc\nThái Âm, Thiên Cơ: người sinh năm Đinh, Nhâm, Tân, Bính phá tài\nTham Lang: người sinh năm Giáp, Mậu bình thường"
+ },
+ {
+  "id": "tn_巳_2",
+  "nhom": "G.namChi",
+  "ten": "巳年太岁并小限到巳宫不入庙化凶",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "巳",
+  "khoi": 2,
+  "trich": "巨门贪狼癸丙生人口舌灾晦，太阴破军灾晦多端。",
+  "dich": "Cự Môn, Tham Lang: người sinh năm Quý, Bính khẩu thiệt, tai ương\nThái Âm, Phá Quân: tai ương muôn vàn"
+ },
+ {
+  "id": "tn_巳_3",
+  "nhom": "G.namChi",
+  "ten": "巳年太岁所值吉凶星",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "巳",
+  "khoi": 3,
+  "trich": "紫微太阳天同天府天梁禄存，便断其年人财称意，喜事重重。若遇武曲廉贞太阴贪狼巨门天相破军忌星，便断其年人财损失，官灾口舌，本身病患，减半论之。",
+  "dich": "Tử Vi, Thái Dương, Thiên Đồng, Thiên Phủ, Thiên Lương, Lộc Tồn\nThì đoán năm ấy người và tài vừa ý\nChuyện vui tầng tầng\nNếu gặp Vũ Khúc, Liêm Trinh, Thái Âm, Tham Lang, Cự Môn, Thiên Tướng, Phá Quân, sao Hóa Kỵ\nThì đoán năm ấy người và tài tổn thất\nTai quan khẩu thiệt\nBản thân đau bệnh\nTrừ nửa mà luận"
+ },
+ {
+  "id": "tn_午_1",
+  "nhom": "G.namChi",
+  "ten": "午年太岁并小限到午宫入庙化吉",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "午",
+  "khoi": 1,
+  "trich": "紫微太阳武曲天同天梁廉贞七杀破军丁己甲癸生人进财遂心。",
+  "dich": "Tử Vi, Thái Dương, Vũ Khúc, Thiên Đồng, Thiên Lương, Liêm Trinh, Thất Sát, Phá Quân\nNgười sinh năm Đinh, Kỷ, Giáp, Quý tiến tài toại lòng"
+ },
+ {
+  "id": "tn_午_2",
+  "nhom": "G.namChi",
+  "ten": "午年太岁并小限到午宫不入庙化凶",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "午",
+  "khoi": 2,
+  "trich": "贪狼在丙午壬癸生人破财官灾口舌。",
+  "dich": "Tham Lang ở cung Bính Ngọ: người sinh năm Nhâm, Quý phá tài, tai quan khẩu thiệt",
+  "ghiChu": "在丙午 hiểu là cung Ngọ (kèm can Bính), hoặc hiểu Tham Lang hóa Kỵ do người sinh năm Bính; nguyên văn nén chữ."
+ },
+ {
+  "id": "tn_午_3",
+  "nhom": "G.namChi",
+  "ten": "午年太岁所值吉凶星",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "午",
+  "khoi": 3,
+  "trich": "紫微天府天机太阳武曲廉贞天相巨门天梁破军禄存，便断其年人财兴旺，婚姻喜事重重。若值太阴贪狼天同羊陀忌星，便断其年人财破败，官灾口舌孝服，本身灾厄可免。",
+  "dich": "Tử Vi, Thiên Phủ, Thiên Cơ, Thái Dương, Vũ Khúc, Liêm Trinh, Thiên Tướng, Cự Môn, Thiên Lương, Phá Quân, Lộc Tồn\nThì đoán năm ấy người và tài hưng vượng\nHôn nhân, chuyện vui tầng tầng\nNếu gặp Thái Âm, Tham Lang, Thiên Đồng, Kình Dương, Đà La, sao Hóa Kỵ\nThì đoán năm ấy người và tài vỡ bại\nTai quan khẩu thiệt, mặc phục\nBản thân tai ách có thể tránh được",
+  "ghiChu": "可免 (có thể tránh) nghi là lỗi in của 难免 (khó tránh) theo ý cả đoạn; bản dịch giữ nguyên văn."
+ },
+ {
+  "id": "tn_未_1",
+  "nhom": "G.namChi",
+  "ten": "未年太岁并小限到未宫入庙化吉",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "未",
+  "khoi": 1,
+  "trich": "紫微天机天府天相天梁壬乙生人发福，太阴庚壬生人发福生财。",
+  "dich": "Tử Vi, Thiên Cơ, Thiên Phủ, Thiên Tướng, Thiên Lương: người sinh năm Nhâm, Ất phát phúc\nThái Âm: người sinh năm Canh, Nhâm phát phúc sinh tài"
+ },
+ {
+  "id": "tn_未_2",
+  "nhom": "G.namChi",
+  "ten": "未年太岁并小限到未宫不入庙化凶",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "未",
+  "khoi": 2,
+  "trich": "太阳甲乙生人多灾晦，天同丁庚生人多灾，武曲壬癸生人生灾招官非横祸。",
+  "dich": "Thái Dương: người sinh năm Giáp, Ất nhiều tai ương\nThiên Đồng: người sinh năm Đinh, Canh nhiều tai ương\nVũ Khúc: người sinh năm Nhâm, Quý sinh tai, mắc quan phi họa bất ngờ"
+ },
+ {
+  "id": "tn_未_3",
+  "nhom": "G.namChi",
+  "ten": "未年太岁所值吉凶星",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "未",
+  "khoi": 3,
+  "trich": "紫微天府廉贞天机破军天相，便断其年人财增益，作事如意，婚姻产育之喜。若遇太阴太阳武曲天同贪狼巨门羊陀忌宿，便断其年人财耗散，孝服官灾，阴人小口不宁，本人灾厄难免。",
+  "dich": "Tử Vi, Thiên Phủ, Liêm Trinh, Thiên Cơ, Phá Quân, Thiên Tướng\nThì đoán năm ấy người và tài tăng lợi\nViệc làm như ý\nMừng hôn nhân, sinh đẻ\nNếu gặp Thái Âm, Thái Dương, Vũ Khúc, Thiên Đồng, Tham Lang, Cự Môn, Kình Dương, Đà La, sao Hóa Kỵ\nThì đoán năm ấy người và tài hao tán\nMặc phục, tai quan\nNgười âm [phụ nữ], trẻ nhỏ chẳng yên\nBản thân khó tránh tai ách"
+ },
+ {
+  "id": "tn_申_1",
+  "nhom": "G.namChi",
+  "ten": "申年太岁并小限到申宫入庙化吉",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "申",
+  "khoi": 1,
+  "trich": "廉侦破军紫微甲庚癸生人发福，巨门甲庚癸生人发福，天机丁甲癸生人发福，庚生人亦发财发福。",
+  "dich": "Liêm Trinh [sách in: 廉侦], Phá Quân, Tử Vi: người sinh năm Giáp, Canh, Quý phát phúc\nCự Môn: người sinh năm Giáp, Canh, Quý phát phúc\nThiên Cơ: người sinh năm Đinh, Giáp, Quý phát phúc\nNgười sinh năm Canh cũng phát tài phát phúc"
+ },
+ {
+  "id": "tn_申_2",
+  "nhom": "G.namChi",
+  "ten": "申年太岁并小限到申宫不入庙化凶",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "申",
+  "khoi": 2,
+  "trich": "天机乙戊生人灾晦，巨门丁生人不宜，廉贞丙壬生人有灾，天同甲庚生人灾祸，贪狼癸丙生人有灾祸。",
+  "dich": "Thiên Cơ: người sinh năm Ất, Mậu gặp tai ương\nCự Môn: người sinh năm Đinh chẳng hợp\nLiêm Trinh: người sinh năm Bính, Nhâm có tai\nThiên Đồng: người sinh năm Giáp, Canh gặp tai họa\nTham Lang: người sinh năm Quý, Bính có tai họa"
+ },
+ {
+  "id": "tn_申_3",
+  "nhom": "G.namChi",
+  "ten": "申年太岁所值吉凶星",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "申",
+  "khoi": 3,
+  "trich": "紫微太阳廉贞天府巨门七杀文昌武曲禄存，便断其年人财利益，喜事重重。若遇天机天同天梁天相太阴破军忌星，便断其年人财散失，官非孝服，本身灾病。",
+  "dich": "Tử Vi, Thái Dương, Liêm Trinh, Thiên Phủ, Cự Môn, Thất Sát, Văn Xương, Vũ Khúc, Lộc Tồn\nThì đoán năm ấy người và tài được lợi\nChuyện vui tầng tầng\nNếu gặp Thiên Cơ, Thiên Đồng, Thiên Lương, Thiên Tướng, Thái Âm, Phá Quân, sao Hóa Kỵ\nThì đoán năm ấy người và tài tan mất\nQuan phi mặc phục\nBản thân tai bệnh"
+ },
+ {
+  "id": "tn_酉_1",
+  "nhom": "G.namChi",
+  "ten": "酉年太岁并小限到酉宫入庙化吉",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "酉",
+  "khoi": 1,
+  "trich": "紫微天机太阴酉宫守命丙戊乙辛生人进财吉利。",
+  "dich": "Tử Vi, Thiên Cơ, Thái Âm ở cung Dậu cầm Mệnh\nNgười sinh năm Bính, Mậu, Ất, Tân tiến tài cát lợi"
+ },
+ {
+  "id": "tn_酉_2",
+  "nhom": "G.namChi",
+  "ten": "酉年太岁并小限到酉宫不入庙化凶",
+  "tenMuc": "论太岁小限星辰庙陷遇十二宫中吉凶",
+  "chiNam": "酉",
+  "khoi": 2,
+  "trich": "太阳天同甲乙生人不宜，武曲庚壬生人不宜，天相甲庚生人不宜，廉贞甲庚丙辛生人不宜，天府甲庚壬生人不宜。",
+  "dich": "Thái Dương, Thiên Đồng: người sinh năm Giáp, Ất chẳng hợp\nVũ Khúc: người sinh năm Canh, Nhâm chẳng hợp\nThiên Tướng: người sinh năm Giáp, Canh chẳng hợp\nLiêm Trinh: người sinh năm Giáp, Canh, Bính, Tân chẳng hợp\nThiên Phủ: người sinh năm Giáp, Canh, Nhâm chẳng hợp"
+ }
+]

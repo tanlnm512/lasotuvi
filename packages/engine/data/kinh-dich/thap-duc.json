@@ -1,0 +1,1958 @@
+{
+          "source": "Thập Dực (十翼) NGUYÊN VĂN — trích từ zh.wikisource.org (phạm vi công cộng) qua MediaWiki API, truy cập 2026-12-27; bản thảo wikitext + revid từng trang lưu tại docs/tham-khao/raw/kinh-dich/ và trường nguonTrang. Bộ chữ giữ đúng bản Wikisource (无/無, 羣/群, 恆/恒… không chuẩn hóa). Phần dịch Việt (trường viet) là DỊCH THAM KHẢO (DICH-THAM-KHAO), chưa hiệu đính theo bản in; rỗng = chưa dịch.",
+          "note": "Thoán truyện (彖) & Văn ngôn (文言) lấy từ chính 64 trang 周易/<quẻ>; 繫辭上/下 · 序卦 · 說卦 · 雜卦 là 5 trang riêng (Wikisource đặt tại 易傳/…). Mỗi phần tử han = một dòng của bản Wikisource (\"\" = dấu ngăn tiểu mục); ghiChu = chú dị bản của Wikisource đã tách khỏi nguyên văn; khoảng trắng trong câu đã bỏ. Đối chiếu chéo Thoán & Văn ngôn với trang tổng hợp 周易/彖 · 文言 (so chuỗi chữ Hán sau khi bỏ dấu câu): 0 mục không so được; 16 dị bản chữ giữa hai bản hiệu đính của Wikisource (xem truong dibanThoan).",
+          "nguonTrang": {
+                    "周易/乾": {
+                              "revid": 2404991,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E4%B9%BE"
+                    },
+                    "周易/坤": {
+                              "revid": 2404999,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E5%9D%A4"
+                    },
+                    "周易/屯": {
+                              "revid": 10643482,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E5%B1%AF"
+                    },
+                    "周易/蒙": {
+                              "revid": 10645379,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E8%92%99"
+                    },
+                    "周易/需": {
+                              "revid": 10643261,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E9%9C%80"
+                    },
+                    "周易/訟": {
+                              "revid": 10645409,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E8%A8%9F"
+                    },
+                    "周易/師": {
+                              "revid": 2405011,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E5%B8%AB"
+                    },
+                    "周易/比": {
+                              "revid": 10645543,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E6%AF%94"
+                    },
+                    "周易/小畜": {
+                              "revid": 10645530,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E5%B0%8F%E7%95%9C"
+                    },
+                    "周易/履": {
+                              "revid": 10647513,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E5%B1%A5"
+                    },
+                    "周易/泰": {
+                              "revid": 2106138,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E6%B3%B0"
+                    },
+                    "周易/否": {
+                              "revid": 10645603,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E5%90%A6"
+                    },
+                    "周易/同人": {
+                              "revid": 10645635,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E5%90%8C%E4%BA%BA"
+                    },
+                    "周易/大有": {
+                              "revid": 10645712,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E5%A4%A7%E6%9C%89"
+                    },
+                    "周易/謙": {
+                              "revid": 2106142,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E8%AC%99"
+                    },
+                    "周易/豫": {
+                              "revid": 10645735,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E8%B1%AB"
+                    },
+                    "周易/隨": {
+                              "revid": 13682578,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E9%9A%A8"
+                    },
+                    "周易/蠱": {
+                              "revid": 2106145,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E8%A0%B1"
+                    },
+                    "周易/臨": {
+                              "revid": 2106146,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E8%87%A8"
+                    },
+                    "周易/觀": {
+                              "revid": 10645159,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E8%A7%80"
+                    },
+                    "周易/噬嗑": {
+                              "revid": 10645753,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E5%99%AC%E5%97%91"
+                    },
+                    "周易/賁": {
+                              "revid": 2405035,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E8%B3%81"
+                    },
+                    "周易/剝": {
+                              "revid": 10645800,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E5%89%9D"
+                    },
+                    "周易/復": {
+                              "revid": 10643037,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E5%BE%A9"
+                    },
+                    "周易/无妄": {
+                              "revid": 10645038,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E6%97%A0%E5%A6%84"
+                    },
+                    "周易/大畜": {
+                              "revid": 10646304,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E5%A4%A7%E7%95%9C"
+                    },
+                    "周易/頤": {
+                              "revid": 10643091,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E9%A0%A4"
+                    },
+                    "周易/大過": {
+                              "revid": 10645184,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E5%A4%A7%E9%81%8E"
+                    },
+                    "周易/坎": {
+                              "revid": 10646381,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E5%9D%8E"
+                    },
+                    "周易/離": {
+                              "revid": 14150014,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E9%9B%A2"
+                    },
+                    "周易/咸": {
+                              "revid": 10646450,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E5%92%B8"
+                    },
+                    "周易/恒": {
+                              "revid": 10646486,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E6%81%92"
+                    },
+                    "周易/遯": {
+                              "revid": 10645108,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E9%81%AF"
+                    },
+                    "周易/大壯": {
+                              "revid": 10646529,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E5%A4%A7%E5%A3%AF"
+                    },
+                    "周易/晉": {
+                              "revid": 10646579,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E6%99%89"
+                    },
+                    "周易/明夷": {
+                              "revid": 10644507,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E6%98%8E%E5%A4%B7"
+                    },
+                    "周易/家人": {
+                              "revid": 2405005,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E5%AE%B6%E4%BA%BA"
+                    },
+                    "周易/睽": {
+                              "revid": 10646622,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E7%9D%BD"
+                    },
+                    "周易/蹇": {
+                              "revid": 2405036,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E8%B9%87"
+                    },
+                    "周易/解": {
+                              "revid": 10646666,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E8%A7%A3"
+                    },
+                    "周易/損": {
+                              "revid": 10646704,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E6%90%8D"
+                    },
+                    "周易/益": {
+                              "revid": 10646726,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E7%9B%8A"
+                    },
+                    "周易/夬": {
+                              "revid": 2405003,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E5%A4%AC"
+                    },
+                    "周易/姤": {
+                              "revid": 10646826,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E5%A7%A4"
+                    },
+                    "周易/萃": {
+                              "revid": 10647546,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E8%90%83"
+                    },
+                    "周易/升": {
+                              "revid": 10646879,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E5%8D%87"
+                    },
+                    "周易/困": {
+                              "revid": 10647032,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E5%9B%B0"
+                    },
+                    "周易/井": {
+                              "revid": 10645240,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E4%BA%95"
+                    },
+                    "周易/革": {
+                              "revid": 10643173,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E9%9D%A9"
+                    },
+                    "周易/鼎": {
+                              "revid": 10647086,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E9%BC%8E"
+                    },
+                    "周易/震": {
+                              "revid": 10644930,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E9%9C%87"
+                    },
+                    "周易/艮": {
+                              "revid": 10647135,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E8%89%AE"
+                    },
+                    "周易/漸": {
+                              "revid": 2560535,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E6%BC%B8"
+                    },
+                    "周易/歸妹": {
+                              "revid": 10647182,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E6%AD%B8%E5%A6%B9"
+                    },
+                    "周易/豐": {
+                              "revid": 10645290,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E8%B1%90"
+                    },
+                    "周易/旅": {
+                              "revid": 10647234,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E6%97%85"
+                    },
+                    "周易/巽": {
+                              "revid": 10644966,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E5%B7%BD"
+                    },
+                    "周易/兌": {
+                              "revid": 2404993,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E5%85%8C"
+                    },
+                    "周易/渙": {
+                              "revid": 10647580,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E6%B8%99"
+                    },
+                    "周易/節": {
+                              "revid": 2405027,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E7%AF%80"
+                    },
+                    "周易/中孚": {
+                              "revid": 10647425,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E4%B8%AD%E5%AD%9A"
+                    },
+                    "周易/小過": {
+                              "revid": 10643238,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E5%B0%8F%E9%81%8E"
+                    },
+                    "周易/既濟": {
+                              "revid": 2572417,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E6%97%A2%E6%BF%9F"
+                    },
+                    "周易/未濟": {
+                              "revid": 10647450,
+                              "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93%2F%E6%9C%AA%E6%BF%9F"
+                    },
+                    "易傳/繫辭上": {
+                              "revid": 2611140,
+                              "url": "https://zh.wikisource.org/wiki/%E6%98%93%E5%82%B3%2F%E7%B9%AB%E8%BE%AD%E4%B8%8A"
+                    },
+                    "易傳/繫辭下": {
+                              "revid": 2611136,
+                              "url": "https://zh.wikisource.org/wiki/%E6%98%93%E5%82%B3%2F%E7%B9%AB%E8%BE%AD%E4%B8%8B"
+                    },
+                    "易傳/序卦": {
+                              "revid": 2611127,
+                              "url": "https://zh.wikisource.org/wiki/%E6%98%93%E5%82%B3%2F%E5%BA%8F%E5%8D%A6"
+                    },
+                    "易傳/說卦": {
+                              "revid": 2614055,
+                              "url": "https://zh.wikisource.org/wiki/%E6%98%93%E5%82%B3%2F%E8%AA%AA%E5%8D%A6"
+                    },
+                    "易傳/雜卦": {
+                              "revid": 2611129,
+                              "url": "https://zh.wikisource.org/wiki/%E6%98%93%E5%82%B3%2F%E9%9B%9C%E5%8D%A6"
+                    }
+          },
+          "thoanTruyen": {
+                    "1": {
+                              "tenTrang": "周易/乾",
+                              "revid": 2404991,
+                              "han": [
+                                        "大哉乾元，萬物資始，乃統天。雲行雨施，品物流形，大明終始，六位時成。",
+                                        "時乘六龍以御天，乾道變化，各正性命，保合大和，乃利貞。",
+                                        "首出庶物，萬國咸寧。"
+                              ],
+                              "ghiChu": [
+                                        "一作太和"
+                              ],
+                              "viet": [
+                                        "To lớn thay khí nguyên của Càn: muôn vật nhờ đó mà khởi sinh, và chính nó thống lĩnh cả trời. Mây vận hành, mưa ban rải, muôn loài vật lưu chuyển mà thành hình; cái sáng lớn soi rõ cái đạo từ đầu đến cuối, nên sáu vị hào theo thời mà thành.",
+                                        "Tùy thời mà cưỡi sáu con rồng (sáu hào dương) để điều khiển trời; đạo Càn biến hóa, khiến mỗi loài được đúng tính mạng của mình, giữ gìn sự hòa hợp lớn (Thái Hòa), thì lợi ở chỗ giữ chính bền.",
+                                        "Đứng đầu mà nhô lên trên muôn vật, muôn nước đều được yên ổn."
+                              ]
+                    },
+                    "2": {
+                              "tenTrang": "周易/坤",
+                              "revid": 2404999,
+                              "han": [
+                                        "至哉坤元，萬物資生，乃順承天。坤厚載物，德合无疆；含弘光大，品物咸亨。牝馬地類，行地无疆，柔順利貞。",
+                                        "君子攸行，先迷失道，後順得常。",
+                                        "西南得朋，乃與類行，東北喪朋，乃終有慶。安貞之吉，應地无疆。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Chí thay khí nguyên của Khôn: muôn vật nhờ đó mà sinh thành, và vâng thuận tiếp lấy trời. Khôn dày mà chở muôn vật, đức hợp với cái không bờ; chứa đựng rộng rãi và sáng lớn, muôn loài vật đều hanh thông. Ngựa cái là loài thuộc về đất, đi trên đất không có giới hạn, đức nhu thuận thì lợi ở chỗ giữ chính bền.",
+                                        "Quân tử có việc đi: đi trước thì lạc mất đạo, đi sau thuận theo thì được lẽ thường.",
+                                        "Về Tây Nam được bạn, là đi cùng với đồng loại; sang Đông Bắc mất bạn, là sau cùng có điềm mừng. Sự cát của đức an nhiên giữ chính bền là ứng hợp với cái không bờ của đất."
+                              ]
+                    },
+                    "3": {
+                              "tenTrang": "周易/屯",
+                              "revid": 10643482,
+                              "han": [
+                                        "屯，剛柔始交而難生，動乎險中，大亨貞。雷雨之動滿盈，天造草昧，宜建侯而不寧。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Truân là lúc cương với nhu mới giao nhau mà khó khăn đã sinh ra, động trong chỗ nguy hiểm, nên phải đại hanh thông và chính bền. Sấm mưa vận động đầy tràn; trời mới tạo dựng muôn vật lúc còn mờ mịt hỗn độn, nên lập chư hầu, song chưa thể gọi là yên ổn."
+                              ]
+                    },
+                    "4": {
+                              "tenTrang": "周易/蒙",
+                              "revid": 10645379,
+                              "han": [
+                                        "蒙，山下有險，險而止，蒙。蒙亨，以亨行，時中也。匪我求童蒙，童蒙求我，志應也。初筮告，以剛中也。再三瀆，瀆則不告，瀆蒙也。蒙以養正，聖功也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Mông là dưới núi có chỗ nguy hiểm, gặp nguy hiểm thì dừng lại, ấy là sự mờ dại. Mông hanh thông, là vì đi theo đạo hanh thông, đúng thời mà giữ giữa. Không phải ta tìm kẻ dại, mà kẻ dại tìm ta, là chí hướng ứng hợp với nhau. Bói lần đầu thì nói, là nhờ cương mà giữ giữa. Lần hai lần ba là xúc phạm, xúc phạm thì không nói, là vì (cách hỏi như vậy) làm vẩn đục cả sự ngây dại. Ở sự mờ dại mà nuôi lấy sự ngay chính, là công của thánh nhân."
+                              ]
+                    },
+                    "5": {
+                              "tenTrang": "周易/需",
+                              "revid": 10643261,
+                              "han": [
+                                        "需，須也，險在前也；剛健而不陷，其義不困窮矣。需，有孚，光亨，貞吉，位乎天位，以正中也。利涉大川，往有功也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Cần là chờ đợi, vì chỗ nguy hiểm ở phía trước; cương kiện mà không sa vào, thì xét về nghĩa là không cùng đường. Cần có lòng tin, sáng và hanh thông, chính bền thì cát, vì (hào chủ) ở ngôi trời, nhờ ngay chính và giữ giữa. Lợi vượt sông lớn, vì đi đến thì có công."
+                              ]
+                    },
+                    "6": {
+                              "tenTrang": "周易/訟",
+                              "revid": 10645409,
+                              "han": [
+                                        "訟，上剛下險，險而健，訟。訟，有孚，窒，惕，中吉，剛來而得中也。終凶，訟不可成也。利見大人，尚中正也。不利涉大川，入于淵也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Tụng là trên cương mà dưới hiểm, hiểm mà kiện, nên thành Tụng. Tụng có lòng tin, bị nghẽn, cảnh giác, giữ giữa thì cát, vì hào cương đến mà được giữ giữa. Cuối cùng thì hung, vì việc kiện không thể để thành. Lợi gặp đại nhân, vì tôn quý bậc giữ giữa ngay chính. Bất lợi vượt sông lớn, vì sẽ sa vào vực sâu."
+                              ]
+                    },
+                    "7": {
+                              "tenTrang": "周易/師",
+                              "revid": 2405011,
+                              "han": [
+                                        "師，眾也。貞，正也。能以眾正，可以王矣。剛中而應，行險而順，以此毒天下，而民從之，吉又何咎矣。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Sư là đám đông. Chính bền là ngay chính. Có thể lấy sự ngay chính mà dựng đám đông thì có thể làm vua được rồi. Cương mà giữ giữa lại có ứng, hành động trong chỗ nguy hiểm mà thuận theo lẽ, dùng đạo này mà điều động thiên hạ (làm thiên hạ chịu khó nhọc) mà dân theo, được cát thì còn có lỗi gì nữa."
+                              ]
+                    },
+                    "8": {
+                              "tenTrang": "周易/比",
+                              "revid": 10645543,
+                              "han": [
+                                        "比，吉也。比，輔也，下順從也。原筮，元永貞，无咎，以剛中也。不寧方來，上下應也。後夫凶，其道窮也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Tỷ là được cát. Tỷ là phụ tá, là bậc dưới thuận theo. Bói lại từ đầu, nguyên (lớn), lâu dài, chính bền thì không có lỗi lầm, là nhờ cương mà giữ giữa. Những nơi chưa được yên mới kéo đến, là vì bậc trên với bậc dưới ứng nhau. Kẻ đến sau thì hung, vì đạo của họ đã cùng đường."
+                              ]
+                    },
+                    "9": {
+                              "tenTrang": "周易/小畜",
+                              "revid": 10645530,
+                              "han": [
+                                        "小畜，柔得位而上下應之，曰小畜。健而巽，剛中而志行，乃亨。密雲不雨，尚往也。自我西郊，施未行也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Tiểu Súc là hào nhu được đúng vị mà bậc trên lẫn bậc dưới đều ứng theo, nên gọi là Tiểu Súc. Kiện mà thuận, cương mà giữ giữa nên chí được thực hiện, vậy mới hanh thông. Mây dày mà chưa mưa, là vì (khí dương) còn đang tiến lên. “Từ ngoại thành phía tây của ta”, là sự ban phát chưa được thi hành."
+                              ]
+                    },
+                    "10": {
+                              "tenTrang": "周易/履",
+                              "revid": 10647513,
+                              "han": [
+                                        "履，柔履剛也。說而應乎乾，是以履虎尾，不咥人，亨，利貞。剛中正，履帝位而不疚，光明也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Lý là cái nhu đi trên cái cương. Vui vẻ mà ứng với Càn, cho nên đạp lên đuôi hổ mà hổ không cắn, hanh thông, lợi ở chỗ giữ chính bền. Cương mà giữ giữa, ngay chính, bước lên ngôi vua mà không có gì hổ thẹn, ấy là quang minh."
+                              ]
+                    },
+                    "11": {
+                              "tenTrang": "周易/泰",
+                              "revid": 2106138,
+                              "han": [
+                                        "泰，小往大來，吉亨。則是天地交而萬物通也，上下交而其志同也。內陽而外陰，內健而外順，內君子而外小人，君子道長，小人道消也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Thái là nhỏ đi, lớn đến, cát và hanh thông. Ấy là trời đất giao nhau mà muôn vật thông suốt, bậc trên với bậc dưới giao nhau mà chí hướng như một. Trong là dương mà ngoài là âm, trong là cương kiện mà ngoài là nhu thuận, trong là quân tử mà ngoài là tiểu nhân; đạo quân tử ngày càng lớn, đạo tiểu nhân ngày càng tiêu."
+                              ]
+                    },
+                    "12": {
+                              "tenTrang": "周易/否",
+                              "revid": 10645603,
+                              "han": [
+                                        "否之匪人，不利君子貞，大往小來。則是天地不交而萬物不通也，上下不交而天下无邦也。內陰而外陽，內柔而外剛，內小人而外君子，小人道長，君子道消也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Bĩ là thời chẳng phải đạo người, bất lợi cho quân tử giữ chính bền, lớn đi mà nhỏ đến. Ấy là trời đất không giao nhau nên muôn vật không thông suốt, bậc trên với bậc dưới không giao nhau nên trong thiên hạ không còn bang giao. Trong là âm mà ngoài là dương, trong là nhu mà ngoài là cương, trong là tiểu nhân mà ngoài là quân tử; đạo tiểu nhân ngày càng lớn, đạo quân tử ngày càng tiêu."
+                              ]
+                    },
+                    "13": {
+                              "tenTrang": "周易/同人",
+                              "revid": 10645635,
+                              "han": [
+                                        "同人，柔得位得中，而應乎乾，曰同人。同人曰，同人于野，亨。利涉大川，乾行也。文明以健，中正而應，君子正也。唯君子為能通天下之志。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Đồng Nhân là hào nhu được vị, được giữ giữa, mà ứng với Càn, nên gọi là Đồng Nhân. Quẻ Đồng Nhân nói: cùng người ở nơi đồng hoang, hanh thông. Lợi vượt sông lớn, là nhờ sự vận hành của Càn. Văn minh mà cương kiện, giữ giữa ngay chính mà có ứng, là sự ngay chính của quân tử. Chỉ có quân tử mới thông được chí hướng của cả thiên hạ."
+                              ]
+                    },
+                    "14": {
+                              "tenTrang": "周易/大有",
+                              "revid": 10645712,
+                              "han": [
+                                        "大有，柔得尊位，大中而上下應之，曰大有。其德剛健而文明，應乎天而時行，是以元亨。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Đại Hữu là hào nhu được ngôi tôn, giữ được cái giữa rộng lớn mà bậc trên lẫn bậc dưới đều ứng theo, nên gọi là Đại Hữu. Đức của quẻ cương kiện mà văn minh, ứng với trời mà hành động đúng thời, cho nên nguyên hanh thông."
+                              ]
+                    },
+                    "15": {
+                              "tenTrang": "周易/謙",
+                              "revid": 2106142,
+                              "han": [
+                                        "謙，亨，天道下濟而光明，地道卑而上行。天道虧盈而益謙，地道變盈而流謙，鬼神害盈而福謙，人道惡盈而好謙。謙尊而光，卑而不可逾，君子之終也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Khiêm là hanh thông: đạo trời hạ xuống mà sinh thành (muôn vật) nhưng vẫn quang minh, đạo đất ở chỗ thấp mà đi lên. Đạo trời bớt chỗ đầy để thêm cho chỗ khiêm, đạo đất làm đổi chỗ đầy mà dồn về chỗ khiêm, quỷ thần hại chỗ đầy mà ban phúc cho chỗ khiêm, đạo người ghét chỗ đầy mà yêu chuộng chỗ khiêm. Khiêm thì dù tôn quý vẫn càng sáng láng, dù ở chỗ thấp mà không ai vượt nổi, đó là điều quân tử giữ được đến cùng."
+                              ]
+                    },
+                    "16": {
+                              "tenTrang": "周易/豫",
+                              "revid": 10645735,
+                              "han": [
+                                        "豫，剛應而志行，順以動，豫。豫，順以動，故天地如之，而況建侯行師乎？天地以順動，故日月不過，而四時不忒；聖人以順動，則刑罰清而民服。豫之時義大矣哉！"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Dự là hào cương có ứng mà chí được thực hiện, thuận theo lẽ mà hành động, ấy là Dự. Dự là thuận theo lẽ mà hành động, cho nên trời đất cũng như thế, huống chi việc lập chư hầu và xuất quân? Trời đất thuận mà vận hành, nên mặt trời mặt trăng không sai lệch, mà bốn mùa không chệch lệch; thánh nhân thuận mà hành động, thì hình phạt được sạch và dân phục. Cái nghĩa đúng thời của Dự lớn thay!"
+                              ]
+                    },
+                    "17": {
+                              "tenTrang": "周易/隨",
+                              "revid": 13682578,
+                              "han": [
+                                        "隨，剛來而下柔，動而說，隨。大亨貞，无咎，而天下隨時，隨時之義大矣哉！"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Tùy là hào cương đến mà ở dưới hào nhu, động mà vui vẻ, ấy là Tùy. Đại hanh thông, chính bền, không có lỗi lầm, thì thiên hạ theo (mình) theo thời; cái nghĩa của sự tùy thời lớn thay!"
+                              ]
+                    },
+                    "18": {
+                              "tenTrang": "周易/蠱",
+                              "revid": 2106145,
+                              "han": [
+                                        "蠱，剛上而柔下，巽而止，蠱。蠱，元亨，而天下治也。利涉大川，往有事也。先甲三日，後甲三日，終則有始，天行也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Cổ là cương ở trên mà nhu ở dưới, thuận mà dừng lại, ấy là Cổ. Cổ nguyên hanh thông, là để thiên hạ được an trị. Lợi vượt sông lớn, vì đi đến là có việc phải làm. Ba ngày trước ngày Giáp, ba ngày sau ngày Giáp, là có kết thúc rồi lại có bắt đầu, ấy là phép vận hành của trời."
+                              ]
+                    },
+                    "19": {
+                              "tenTrang": "周易/臨",
+                              "revid": 2106146,
+                              "han": [
+                                        "臨，剛浸而長。說而順，剛中而應，大亨以正，天之道也。至于八月有凶，消不久也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Lâm là (hai hào) cương dần dần lớn lên. Vui vẻ mà thuận theo, cương mà giữ giữa lại có ứng, đại hanh thông nhờ sự ngay chính, ấy là đạo trời. Đến tháng Tám thì có hung, vì (thế dương) sẽ tiêu, không được lâu."
+                              ]
+                    },
+                    "20": {
+                              "tenTrang": "周易/觀",
+                              "revid": 10645159,
+                              "han": [
+                                        "大觀在上，順而巽，中正以觀天下。觀，盥而不薦，有孚顒若，下觀而化也。觀天之神道，而四時不忒，聖人以神道設教，而天下服矣。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Cái đại quán (điều lớn để thiên hạ ngắm nhìn) ở bậc trên, thuận mà khiêm nhu, giữ giữa ngay chính để quán sát thiên hạ. Quán là rửa tay mà chưa dâng lễ, có lòng tin với nét nghiêm trang, thì kẻ dưới ngắm nhìn mà được cảm hóa. Ngắm nhìn đạo thần diệu của trời mà thấy bốn mùa không hề sai lệch; thánh nhân lấy đạo thần mà lập giáo hóa, thì thiên hạ đều phục."
+                              ]
+                    },
+                    "21": {
+                              "tenTrang": "周易/噬嗑",
+                              "revid": 10645753,
+                              "han": [
+                                        "頤中有物，曰噬嗑，噬嗑而亨。剛柔分，動而明，雷電合而章。柔得中而上行，雖不當位，利用獄也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Trong hàm có vật, gọi là Phệ Hạp; cắn cho khít thì hanh thông. Cương với nhu phân rõ, động mà sáng, sấm với điện hợp nhau mà rực rỡ. Hào nhu được giữ giữa mà đi lên, tuy không đúng vị, nhưng lợi cho việc dùng đến hình ngục."
+                              ]
+                    },
+                    "22": {
+                              "tenTrang": "周易/賁",
+                              "revid": 2405035,
+                              "han": [
+                                        "賁，亨；柔來而文剛，故亨。分剛上而文柔，故小利有攸往。剛柔交錯，天文也；文明以止，人文也。觀乎天文，以察時變；觀乎人文，以化成天下。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Bí là hanh thông: hào nhu đến mà làm đẹp cho cái cương, nên hanh thông. Một hào cương được tách lên trên mà làm đẹp cho cái nhu, nên có lợi nhỏ cho việc đi. Cương với nhu đan xen, là thiên văn (vẻ văn của trời); văn minh mà biết dừng, là nhân văn (vẻ văn của người). Quán sát thiên văn, để xem xét sự thay đổi của thời; quán sát nhân văn, để cảm hóa mà dựng nên thiên hạ."
+                              ]
+                    },
+                    "23": {
+                              "tenTrang": "周易/剝",
+                              "revid": 10645800,
+                              "han": [
+                                        "剝，剝也，柔變剛也。不利有攸往，小人長也。順而止之，觀象也。君子尚消息盈虛，天行也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Bác là bào mòn, là hào nhu làm đổi thay hào cương. Bất lợi cho việc đi, vì thế tiểu nhân đang lớn mạnh. Thuận theo mà dừng lại, là (biết) quan sát tượng. Quân tử coi trọng sự tiêu trưởng đầy vơi, ấy là phép vận hành của trời."
+                              ]
+                    },
+                    "24": {
+                              "tenTrang": "周易/復",
+                              "revid": 10643037,
+                              "han": [
+                                        "復亨；剛反，動而以順行，是以出入无疾，朋來无咎。反復其道，七日來復，天行也。利有攸往，剛長也。復其見天地之心乎？"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Phục hanh thông; hào cương trở về, động mà đi theo lối thuận, cho nên ra vào không gặp điều hại, bạn đến không có lỗi lầm. Quay đi quay lại theo đạo của mình, bảy ngày thì trở về, ấy là phép vận hành của trời. Lợi có chỗ đi, vì thế cương đang lớn lên. Ở quẻ Phục, hẳn thấy được tấm lòng của trời đất chăng?"
+                              ]
+                    },
+                    "25": {
+                              "tenTrang": "周易/无妄",
+                              "revid": 10645038,
+                              "han": [
+                                        "无妄，剛自外來，而為主於內。動而健，剛中而應，大亨以正，天之命也。其匪正有眚，不利有攸往。无妄之往，何之矣？天命不佑，行矣哉？"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Vô Vọng là hào cương từ ngoài đến mà làm chủ ở phần trong. Động mà cương kiện, cương giữ giữa lại có ứng, đại hanh thông nhờ sự ngay chính, ấy là mệnh trời. Nếu chẳng ngay chính thì có tai họa, bất lợi cho việc đi. Ở thời Vô Vọng mà (bất chính) cứ đi, thì còn đi đến đâu được? Trời không phù hộ, thì còn đi được sao?"
+                              ]
+                    },
+                    "26": {
+                              "tenTrang": "周易/大畜",
+                              "revid": 10646304,
+                              "han": [
+                                        "大畜，剛健篤實輝光，日新其德，剛上而尚賢。能止健，大正也。不家食吉，養賢也。利涉大川，應乎天也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Đại Súc là cương kiện, chắc chất, rực rỡ, ngày ngày đổi mới đức của mình; hào cương ở trên mà tôn quý hiền nhân. Có thể làm cho cái kiện dừng lại, ấy là sự ngay chính lớn. Không ăn ở nhà thì cát, là vì (bậc trên) nuôi dưỡng hiền nhân. Lợi vượt sông lớn, là vì ứng với trời."
+                              ]
+                    },
+                    "27": {
+                              "tenTrang": "周易/頤",
+                              "revid": 10643091,
+                              "han": [
+                                        "頤貞吉，養正則吉也。觀頤，觀其所養也；自求口實，觀其自養也。天地養萬物，聖人養賢，以及萬民；頤之時大矣哉！"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Di chính bền thì cát, là vì nuôi dưỡng sự ngay chính thì được cát. Xem sự nuôi dưỡng, là xem người ta nuôi cái gì; tự tìm miếng ăn, là xem người ta tự nuôi mình thế nào. Trời đất nuôi muôn vật, thánh nhân nuôi hiền nhân, rồi nhờ đó mà đến muôn dân; cái thời của Di lớn thay!"
+                              ]
+                    },
+                    "28": {
+                              "tenTrang": "周易/大過",
+                              "revid": 10645184,
+                              "han": [
+                                        "大過，大者過也。棟橈，本末弱也。剛過而中，巽而說行，利有攸往，乃亨。大過之時大矣哉！"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Đại Quá là cái lớn quá mức. Xà nhà cong, là vì gốc và ngọn đều yếu. Hào cương tuy quá mà vẫn giữ giữa, thuận mà vui vẻ mà đi, lợi có chỗ đi, vậy mới hanh thông. Cái thời của Đại Quá lớn thay!"
+                              ]
+                    },
+                    "29": {
+                              "tenTrang": "周易/坎",
+                              "revid": 10646381,
+                              "han": [
+                                        "習坎，重險也。水流而不盈，行險而不失其信。維心亨，乃以剛中也。行有尚，往有功也。天險不可升也，地險山川丘陵也，王公設險以守其國，坎之時用大矣哉！"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Tập Khảm là hiểm chồng hiểm. Nước chảy mà không đầy, đi trong chỗ nguy hiểm mà không mất lòng tin của mình. Giữ được lòng thì hanh thông, là nhờ hào cương giữ giữa. Hành động thì có điều đáng tôn quý, vì đi đến thì có công. Chỗ hiểm của trời thì không thể leo lên; chỗ hiểm của đất là núi sông gò đống; vua và công hầu đặt chỗ hiểm để giữ nước mình; cái dụng đúng thời của Khảm lớn thay!"
+                              ]
+                    },
+                    "30": {
+                              "tenTrang": "周易/離",
+                              "revid": 14150014,
+                              "han": [
+                                        "離，麗也；日月麗乎天，百穀草木麗乎土，重明以麗乎正，乃化成天下。柔麗乎中正，故亨；是以畜牝牛吉也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Ly là lệ (bám vào): mặt trời mặt trăng bám vào trời, muôn giống hạt và cây cỏ bám vào đất; sáng chồng sáng mà bám vào sự ngay chính, mới cảm hóa mà dựng nên thiên hạ. Hào nhu bám vào chỗ giữa ngay chính, nên hanh thông; cho nên nuôi bò cái thì cát."
+                              ]
+                    },
+                    "31": {
+                              "tenTrang": "周易/咸",
+                              "revid": 10646450,
+                              "han": [
+                                        "咸，感也。柔上而剛下，二氣感應以相與，止而說，男下女，是以亨利貞，取女吉也。天地感而萬物化生，聖人感人心而天下和平；觀其所感，而天地萬物之情可見矣！"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Hàm là cảm. Nhu ở trên mà cương ở dưới, hai khí cảm ứng mà giao với nhau; dừng lại mà vui vẻ, nam hạ mình với nữ, cho nên hanh thông, lợi, chính bền, cưới vợ thì cát. Trời đất cảm nhau mà muôn vật hóa sinh, thánh nhân cảm được lòng người mà thiên hạ hòa bình; xem chỗ cảm của họ, thì tình thực của trời đất muôn vật thấy rõ!"
+                              ]
+                    },
+                    "32": {
+                              "tenTrang": "周易/恒",
+                              "revid": 10646486,
+                              "han": [
+                                        "恆，久也。剛上而柔下，雷風相與，巽而動，剛柔皆應，恆。恆亨无咎，利貞；久于其道也，天地之道，恆久而不已也。利有攸往，終則有始也。日月得天，而能久照，四時變化，而能久成，聖人久于其道，而天下化成；觀其所恆，而天地萬物之情可見矣！"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Hằng là lâu dài. Cương ở trên mà nhu ở dưới, sấm với gió đi cùng nhau, thuận mà động, cương với nhu đều ứng với nhau, ấy là Hằng. Hằng hanh thông, không có lỗi lầm, lợi ở chỗ giữ chính bền; là vì bền lâu ở cái đạo của mình; đạo của trời đất là hằng lâu mà không ngớt. Lợi có chỗ đi, là vì có kết thúc thì lại có bắt đầu. Mặt trời mặt trăng theo phép trời mà soi sáng mãi, bốn mùa biến hóa mà thành tạo bền lâu, thánh nhân bền lâu ở đạo của mình mà thiên hạ được cảm hóa nên; xem chỗ bền lâu của họ, thì tình thực của trời đất muôn vật thấy rõ!"
+                              ]
+                    },
+                    "33": {
+                              "tenTrang": "周易/遯",
+                              "revid": 10645108,
+                              "han": [
+                                        "遯亨，遯而亨也。剛當位而應，與時行也。小利貞，浸而長也。遯之時義大矣哉！"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Độn hanh thông, là vì lùi vào ẩn mà hanh thông. Hào cương đúng vị mà có ứng, là đi cùng với thời thế. Chỉ có lợi nhỏ ở chỗ giữ chính bền, vì (thế âm) đang dần dần lớn lên. Cái nghĩa đúng thời của Độn lớn thay!"
+                              ]
+                    },
+                    "34": {
+                              "tenTrang": "周易/大壯",
+                              "revid": 10646529,
+                              "han": [
+                                        "大壯，大者壯也。剛以動，故壯。大壯利貞；大者正也。正大而天地之情可見矣！"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Đại Tráng là cái lớn thì mạnh. Vì cương mà động, nên mạnh. Đại Tráng lợi ở chỗ giữ chính bền, là để cái lớn được ngay chính. Ngay chính mà rộng lớn, thì tình thực của trời đất thấy rõ!"
+                              ]
+                    },
+                    "35": {
+                              "tenTrang": "周易/晉",
+                              "revid": 10646579,
+                              "han": [
+                                        "晉，進也。明出地上，順而麗乎大明，柔進而上行。是以康侯用錫馬蕃庶，晝日三接也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Tấn là tiến lên. Ánh sáng mọc lên trên đất, thuận mà bám vào ánh sáng lớn, hào nhu tiến lên trên cao. Cho nên “Khang hầu được ban ngựa giống nhiều, trong ngày được vua tiếp ba lần”."
+                              ]
+                    },
+                    "36": {
+                              "tenTrang": "周易/明夷",
+                              "revid": 10644507,
+                              "han": [
+                                        "明入地中，明夷。內文明而外柔順，以蒙大難，文王以之。利艱貞，晦其明也，內難而能正其志，箕子以之。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Ánh sáng lặn vào trong đất, ấy là Minh Di. Trong văn minh mà ngoài nhu thuận, mà gánh lấy đại nạn, vua Văn đã ở theo đạo này. Lợi ở chỗ giữ chính bền trong gian khó, là che khuất ánh sáng của mình; ở trong nạn mà vẫn giữ chí cho ngay chính, Cơ Tử đã ở theo đạo này."
+                              ]
+                    },
+                    "37": {
+                              "tenTrang": "周易/家人",
+                              "revid": 2405005,
+                              "han": [
+                                        "家人，女正位乎內，男正位乎外，男女正，天地之大義也。家人有嚴君焉，父母之謂也。父父，子子，兄兄，弟弟，夫夫，婦婦，而家道正；正家而天下定矣。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Gia Nhân là người nữ giữ đúng vị ở trong, người nam giữ đúng vị ở ngoài; nam nữ đều ngay chính, đó là đại nghĩa của trời đất. Trong nhà có bậc “vua nghiêm”, là nói đến cha mẹ. Cha giữ đạo cha, con giữ đạo con, anh giữ đạo anh, em giữ đạo em, chồng giữ đạo chồng, vợ giữ đạo vợ, thì đạo gia đình được ngay chính; làm cho gia đình ngay chính thì thiên hạ được an định."
+                              ]
+                    },
+                    "38": {
+                              "tenTrang": "周易/睽",
+                              "revid": 10646622,
+                              "han": [
+                                        "睽，火動而上，澤動而下；二女同居，其志不同行；說而麗乎明，柔進而上行，得中而應乎剛；是以小事吉。天地睽，而其事同也；男女睽，而其志通也；萬物睽，而其事類也；睽之時用大矣哉！"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Khuê là lửa động thì bốc lên, đầm động thì chảy xuống; hai người con gái ở cùng chỗ mà chí hướng không đi cùng một lối; vui vẻ mà bám vào sự sáng, hào nhu tiến lên trên, được giữ giữa mà ứng với hào cương; cho nên việc nhỏ thì cát. Trời đất khác biệt, mà việc của họ thì như nhau; nam với nữ khác biệt, mà chí hướng lại thông nhau; muôn vật khác biệt, mà việc của chúng lại đồng loại; cái dụng đúng thời của Khuê lớn thay!"
+                              ]
+                    },
+                    "39": {
+                              "tenTrang": "周易/蹇",
+                              "revid": 2405036,
+                              "han": [
+                                        "蹇，難也，險在前也。見險而能止，知矣哉！蹇利西南，往得中也；不利東北，其道窮也。利見大人，往有功也。當位貞吉，以正邦也。蹇之時用大矣哉！"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Kiển là khó khăn, vì hiểm trở ở phía trước. Thấy hiểm mà biết dừng lại — trí khôn thay! “Kiển lợi (đi về) Tây Nam” — đi đến thì giữ được cái giữa; “bất lợi (đi về) Đông Bắc” — đường đi là đường cùng. “Lợi gặp đại nhân” — đi đến thì có công. Các hào (từ hào hai đến hào năm) đều đúng vị trí, chính bền thì cát — là đạo làm cho quốc gia ngay lại. Công dụng đúng thời của Kiển lớn thay!"
+                              ]
+                    },
+                    "40": {
+                              "tenTrang": "周易/解",
+                              "revid": 10646666,
+                              "han": [
+                                        "解，險以動，動而免乎險，解。解利西南，往得眾也。其來復吉，乃得中也。有攸往夙吉，往有功也。天地解，而雷雨作，雷雨作，而百果草木皆甲坼，解之時義大矣哉！"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Giải là ở trong hiểm mà động, động rồi thoát khỏi hiểm — đó là Giải. “Giải lợi (đi về) Tây Nam” — đi đến thì được đông người. “Trở về thì cát” — là nhờ giữ được cái giữa. “Có chỗ đi thì sớm làm là cát” — đi đến thì có công. Trời đất mở ra thì sấm mưa nổi lên, sấm mưa nổi lên thì trăm loại quả, cây, cỏ đều nứt vỏ nảy mầm — ý nghĩa đúng thời của Giải lớn thay!"
+                              ]
+                    },
+                    "41": {
+                              "tenTrang": "周易/損",
+                              "revid": 10646704,
+                              "han": [
+                                        "損，損下益上，其道上行。損而有孚，元吉，无咎，可貞，利有攸往。曷之用？二簋可用享；二簋應有時。損剛益柔有時，損益盈虛，與時偕行。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Tổn là bớt ở dưới để thêm cho trên, đạo của nó đi lên. Bớt đi mà có lòng tin thì đại cát, không có lỗi lầm, giữ được chính bền, lợi có chỗ đi. Dùng gì để dâng lễ? “Hai đĩa (lễ mọn) cũng dùng để dâng cúng được”; “hai đĩa ấy cũng phải dùng đúng lúc (khi nên tiết giảm)”. Bớt cương để thêm nhu cũng có đúng lúc, bớt thêm đầy vơi, đều cùng đi với thời."
+                              ]
+                    },
+                    "42": {
+                              "tenTrang": "周易/益",
+                              "revid": 10646726,
+                              "han": [
+                                        "益，損上益下，民說无疆，自上下下，其道大光。利有攸往，中正有慶。利涉大川，木道乃行。益動而巽，日進无疆。天施地生，其益无方。凡益之道，與時偕行。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Ích là bớt ở trên để thêm cho dưới, dân vui không giới hạn, mà từ bậc trên hạ mình xuống bậc dưới, thì đạo của nó lớn lao rực rỡ. “Lợi có chỗ đi” — nhờ giữ giữa ngay chính nên có điềm mừng. “Lợi vượt sông lớn” — nhờ đạo gỗ (cưỡi gỗ nổi, tức thuyền) mới đi được. Ích là động mà thuận theo, ngày nào cũng tiến không giới hạn. Trời ban xuống, đất sinh ra, sự ích của nó không phân biệt nơi đâu. Hễ là đạo của Ích thì cùng đi với thời."
+                              ]
+                    },
+                    "43": {
+                              "tenTrang": "周易/夬",
+                              "revid": 2405003,
+                              "han": [
+                                        "夬，決也，剛決柔也。健而說，決而和，揚于王庭，柔乘五剛也。孚號有厲，其危乃光也。告自邑，不利即戎，所尚乃窮也。利有攸往，剛長乃終也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Quải là quyết đoán, là hào cương quyết liệt đối với hào nhu. Kiên kiện mà vui vẻ, quyết đoán mà hòa hợp, “tuyên dương nơi triều đình vua” — là vì hào nhu cưỡi lên năm hào cương. “Có lòng tin mà hô kêu, tuy có nguy” — chính chỗ nguy mới làm cho lẽ phải sáng rõ. “Báo cho trong ấp mình, bất lợi vội dùng đến vũ lực” — vì lối mình còn chuộng chính là đường cùng. “Lợi có chỗ đi” — cương càng thêm trưởng thì đạo Quải mới trọn."
+                              ]
+                    },
+                    "44": {
+                              "tenTrang": "周易/姤",
+                              "revid": 10646826,
+                              "han": [
+                                        "姤，遇也，柔遇剛也。勿用取女，不可與長也。天地相遇，品物咸章也。剛遇中正，天下大行也。姤之時義大矣哉！"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Cấu là gặp, là hào nhu gặp (năm) hào cương. “Chớ cưới người con gái ấy” — vì không thể cùng nó cho lâu dài được. Trời đất gặp nhau thì muôn loài vật đều hiển hiện. Hào cương gặp được chỗ giữa ngay chính, thì (đạo ấy) được thi hành rộng khắp thiên hạ. Ý nghĩa đúng thời của Cấu lớn thay!"
+                              ]
+                    },
+                    "45": {
+                              "tenTrang": "周易/萃",
+                              "revid": 10647546,
+                              "han": [
+                                        "萃，聚也；順以說，剛中而應，故聚也。王假有廟，致孝享也。利見大人亨，聚以正也。用大牲吉，利有攸往，順天命也。觀其所聚，而天地萬物之情可見矣。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Tụy là tụ họp; thuận theo mà vui vẻ, cương giữ giữa mà có ứng, cho nên mới tụ họp. “Vua đến miếu thờ” — là để trọn đạo hiếu trong lễ dâng cúng. “Lợi gặp đại nhân, hanh thông” — vì tụ họp bằng đạo ngay chính. “Dùng con vật tế lớn thì cát, lợi có chỗ đi” — là thuận theo mệnh trời. Nhìn vào cái mà người ta tụ họp, thì tình thực của trời đất và muôn vật có thể thấy được."
+                              ]
+                    },
+                    "46": {
+                              "tenTrang": "周易/升",
+                              "revid": 10646879,
+                              "han": [
+                                        "柔以時升，巽而順，剛中而應，是以大亨。用見大人，勿恤；有慶也。南征吉，志行也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Hào nhu đúng thời mà thăng lên, thuận theo mà êm dịu, cương giữ giữa mà có ứng, nhờ thế đại hanh thông. “Đi gặp đại nhân, đừng lo”; như vậy là có điềm mừng. “Tiến về Nam thì cát” — là chí hướng được thực hiện."
+                              ]
+                    },
+                    "47": {
+                              "tenTrang": "周易/困",
+                              "revid": 10647032,
+                              "han": [
+                                        "困，剛掩也。險以說，困而不失其所，亨；其唯君子乎？貞大人吉，以剛中也。有言不信，尚口乃窮也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Khốn là hào cương bị che lấp. Ở trong hiểm mà vẫn vui, khốn mà không mất chỗ ở (lẽ sống) của mình, nên hanh thông; như thế chỉ có quân tử mới làm được chăng? “Chính bền thì đại nhân cát” — là nhờ cương giữ được giữa. “Có nói mà không được tin” — vì chuộng miệng lưỡi thì cùng đường."
+                              ]
+                    },
+                    "48": {
+                              "tenTrang": "周易/井",
+                              "revid": 10645240,
+                              "han": [
+                                        "巽乎水而上水，井；井養而不窮也。改邑不改井，乃以剛中也。汔至亦未繘井，未有功也。羸其瓶，是以凶也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Đi vào dưới nước mà đưa nước lên trên, đó là giếng; giếng nuôi người mà không bao giờ cạn. “Đổi ấp mà không đổi giếng” — là nhờ cương giữ được giữa. “Gần kéo đến nơi mà vẫn chưa đưa nước ra khỏi giếng” — là chưa có công. “Làm vỡ chiếc bình” — vì thế mà hung."
+                              ]
+                    },
+                    "49": {
+                              "tenTrang": "周易/革",
+                              "revid": 10643173,
+                              "han": [
+                                        "革，水火相息，二女同居，其志不相得，曰革。已日乃孚；革而信也。文明以說，大亨以正，革而當，其悔乃亡。天地革而四時成，湯武革命，順乎天而應乎人，革之時義大矣哉！"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Cách là nước với lửa dập tắt lẫn nhau, hai người con gái ở cùng nhau mà chí hướng không hợp, nên gọi là Cách. “Qua ngày đã định (thời đã chín) mới có lòng tin”; là đổi thay mà người ta tin. Văn minh mà vui vẻ, đại hanh thông nhờ ngay chính, đổi thay mà hợp lẽ thì hối tiếc tan. Trời đất đổi thay mà bốn mùa thành, Thang, Võ đổi mệnh trời (cách mệnh), thuận với trời mà ứng với người — ý nghĩa đúng thời của Cách lớn thay!"
+                              ]
+                    },
+                    "50": {
+                              "tenTrang": "周易/鼎",
+                              "revid": 10647086,
+                              "han": [
+                                        "鼎，象也。以木巽火，亨飪也。聖人亨以享上帝，而大亨以養聖賢。巽而耳目聰明，柔進而上行，得中而應乎剛，是以元亨。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Đỉnh là (quẻ) có hình tượng cái đỉnh. Đem gỗ vào lửa, là nấu nướng. Thánh nhân nấu (lễ vật) để dâng Thượng Đế, lại nấu thật thịnh soạn để nuôi bậc thánh hiền. Thuận theo (đức Tốn) mà tai mắt sáng suốt, hào nhu tiến lên mà đi ở trên, giữ được giữa mà ứng với hào cương — nhờ thế nguyên hanh (mở đầu lớn mà hanh thông)."
+                              ]
+                    },
+                    "51": {
+                              "tenTrang": "周易/震",
+                              "revid": 10644930,
+                              "han": [
+                                        "震，亨。震來虩虩，恐致福也。笑言啞啞，後有則也。震驚百里，驚遠而懼邇也。出可以守宗廟社稷，以為祭主也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Chấn hanh thông. “Sấm tới, run sợ” — là nhờ biết sợ nên được phúc. “Cười nói vui vẻ” — là vì về sau có nếp phép. “Sấm kinh động trăm dặm” — là kinh động nơi xa và khiếp sợ nơi gần. Đứng ra (khi vua ra ngoài, hoặc khi nối ngôi) có thể giữ tông miếu, xã tắc, làm chủ việc tế lễ."
+                              ]
+                    },
+                    "52": {
+                              "tenTrang": "周易/艮",
+                              "revid": 10647135,
+                              "han": [
+                                        "艮，止也。時止則止，時行則行，動靜不失其時，其道光明。艮其止，止其所也。上下敵應，不相與也。是以不獲其身，行其庭不見其人，无咎也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Cấn là dừng. Đến lúc nên dừng thì dừng, đến lúc nên đi thì đi, động tĩnh không lỡ mất đúng thời — đạo của nó sáng láng. “Cấn ở chỗ dừng” (lời quẻ viết là “lưng”, ở đây đổi thành “dừng” để nói rõ lưng tức là chỗ dừng) — là dừng ở đúng chỗ của mình. Trên dưới (các hào) ứng với nhau ngang sức (cùng âm hoặc cùng dương), nên không kết hợp với nhau. Vì thế “không thấy lấy thân mình, đi trong sân không gặp người — không có lỗi lầm”."
+                              ]
+                    },
+                    "53": {
+                              "tenTrang": "周易/漸",
+                              "revid": 2560535,
+                              "han": [
+                                        "漸之進也，女歸吉也。進得位，往有功也。進以正，可以正邦也。其位剛，得中也。止而巽，動不窮也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Tiệm là tiến dần dần, như “con gái về nhà chồng thì cát”. Tiến lên mà được đúng vị trí, đi đến thì có công. Tiến bằng đạo ngay chính, có thể làm cho quốc gia ngay lại. Còn vị trí thì là hào cương được giữ giữa (nói đến hào chín năm). Biết dừng mà biết thuận theo, thì động không cùng đường."
+                              ]
+                    },
+                    "54": {
+                              "tenTrang": "周易/歸妹",
+                              "revid": 10647182,
+                              "han": [
+                                        "歸妹，天地之大義也。天地不交，而萬物不興，歸妹人之終始也。說以動，所歸妹也。征凶，位不當也。无攸利，柔乘剛也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Quy Muội là đại nghĩa của trời đất. Trời đất không giao hòa thì muôn vật không sinh sôi, Quy Muội là chỗ tận và chỗ khởi của đời người. Vui vẻ mà cử động — đó là (nguyên nhân đưa đến) Quy Muội. “Tiến lên thì hung” — vì vị trí không phù hợp. “Chẳng có lợi gì” — vì hào nhu cưỡi lên hào cương."
+                              ]
+                    },
+                    "55": {
+                              "tenTrang": "周易/豐",
+                              "revid": 10645290,
+                              "han": [
+                                        "豐，大也。明以動，故豐。王假之，尚大也。勿憂宜日中，宜照天下也。日中則昃，月盈則食，天地盈虛，與時消息，而況于人乎？況于鬼神乎？"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Phong là to lớn. Sáng suốt mà hành động, nên mới to lớn. “Vua đạt đến (cảnh ấy)” — vì vua tôn sùng cái lớn. “Đừng lo, hợp lúc mặt trời đứng giữa trời” — là hợp để rọi sáng thiên hạ. Mặt trời đến giữa trời thì xế tây, trăng đầy thì khuyết, trời đất đầy lên vơi đi, cùng với thời mà tiêu sinh — huống chi là người? Huống chi là quỷ thần?"
+                              ]
+                    },
+                    "56": {
+                              "tenTrang": "周易/旅",
+                              "revid": 10647234,
+                              "han": [
+                                        "旅，小亨，柔得中乎外，而順乎剛，止而麗乎明，是以小亨，旅貞吉也。旅之時義大矣哉！"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "“Lữ nhỏ hanh thông” — hào nhu giữ được cái giữa ở quái ngoài mà thuận theo hào cương, biết dừng mà bám vào sự sáng, cho nên “nhỏ hanh thông, lữ hành chính bền thì cát”. Ý nghĩa đúng thời của Lữ lớn thay!"
+                              ]
+                    },
+                    "57": {
+                              "tenTrang": "周易/巽",
+                              "revid": 10644966,
+                              "han": [
+                                        "重巽以申命，剛巽乎中正而志行。柔皆順乎剛，是以小亨，利有攸往，利見大人。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Tốn chồng Tốn (hai quái Tốn) để truyền đạt mệnh lệnh, hào cương thuận theo chỗ giữa ngay chính thì chí hướng được thi hành. Hào nhu đều thuận theo hào cương, cho nên “nhỏ hanh thông, lợi có chỗ đi, lợi gặp đại nhân”."
+                              ]
+                    },
+                    "58": {
+                              "tenTrang": "周易/兌",
+                              "revid": 2404993,
+                              "han": [
+                                        "兌，說也。剛中而柔外，說以利貞，是以順乎天，而應乎人。說以先民，民忘其勞；說以犯難，民忘其死；說之大，民勸矣哉！"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Đoài là vui vẻ. Cương giữ giữa mà nhu ở ngoài, vui vẻ mà lợi ở chỗ giữ chính bền, nhờ vậy thuận với trời mà ứng với người. Lấy niềm vui mà đi trước dẫn dắt dân, dân quên cả nhọc nhằn; lấy niềm vui mà đưa dân vào chỗ gian nan, dân quên cả cái chết; cái lớn của niềm vui — nó khiến dân hăng hái thay!"
+                              ]
+                    },
+                    "59": {
+                              "tenTrang": "周易/渙",
+                              "revid": 10647580,
+                              "han": [
+                                        "渙，亨。剛來而不窮，柔得位乎外而上同。王假有廟，王乃在中也。利涉大川，乘木有功也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Hoán hanh thông. Hào cương đến mà không cùng đường, hào nhu được đúng vị ở quái ngoài mà cùng hợp với bậc trên. “Vua đến miếu thờ” — là vì vua ở ngay giữa (trong thế hiểm nạn đã tan, lòng người hướng về vua). “Lợi vượt sông lớn” — vì cưỡi gỗ (thuyền) nên có công."
+                              ]
+                    },
+                    "60": {
+                              "tenTrang": "周易/節",
+                              "revid": 2405027,
+                              "han": [
+                                        "節，亨，剛柔分，而剛得中。苦節不可貞，其道窮也。說以行險，當位以節，中正以通。天地節而四時成，節以制度，不傷財，不害民。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Tiết hanh thông, cương nhu phân minh, mà cương giữ được giữa. “Tiết chế quá mức thành khổ thì không thể giữ chính bền” — vì đạo đã cùng đường. Vui vẻ mà đi vào chỗ hiểm, đúng vị mà tiết chế, giữ giữa ngay chính để thông suốt. Trời đất giữ tiết độ mà bốn mùa thành, lấy chế độ phép tắc mà tiết chế, thì không hao tổn của cải, không làm hại dân."
+                              ]
+                    },
+                    "61": {
+                              "tenTrang": "周易/中孚",
+                              "revid": 10647425,
+                              "han": [
+                                        "中孚，柔在內而剛得中。說而巽，孚，乃化邦也。豚魚吉，信及豚魚也。利涉大川，乘木舟虛也。中孚以利貞，乃應乎天也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Trung Phu là hào nhu ở trong mà hào cương giữ được giữa. Vui vẻ mà thuận theo, có lòng tin, thì mới giáo hóa được quốc gia. “Heo cá thì cát” — là vì lòng tín lan tới cả heo và cá (những loài mờ tối nhất). “Lợi vượt sông lớn” — là như cưỡi gỗ (thuyền) mà thuyền rỗng, nhẹ. Trung Phu mà lợi ở chỗ giữ chính bền — là ứng với trời."
+                              ]
+                    },
+                    "62": {
+                              "tenTrang": "周易/小過",
+                              "revid": 10643238,
+                              "han": [
+                                        "小過，小者過而亨也。過以利貞，與時行也。柔得中，是以小事吉也。剛失位而不中，是以不可大事也。有飛鳥之象焉，有飛鳥遺之音，不宜上宜下，大吉；上逆而下順也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Tiểu Quá là cái nhỏ vượt (quá mức) mà hanh thông. Vượt mà vẫn lợi ở chỗ giữ chính bền — là cùng đi với thời. Hào nhu giữ được giữa, nên “việc nhỏ thì cát”. Hào cương mất vị trí mà không giữ giữa, nên “không thể làm việc lớn”. Ở đây có tượng chim bay: “chim bay để lại tiếng kêu, không hợp bay lên mà hợp bay xuống — đại cát”; vì bay lên là nghịch, bay xuống là thuận."
+                              ]
+                    },
+                    "63": {
+                              "tenTrang": "周易/既濟",
+                              "revid": 2572417,
+                              "han": [
+                                        "既濟，亨，小者亨也。利貞，剛柔正而位當也。初吉，柔得中也。終止則亂，其道窮也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Ký Tế hanh thông, là (đến) cái nhỏ cũng hanh thông. “Lợi ở chỗ giữ chính bền” — vì cương nhu đều ngay chính mà vị trí đều đúng. “Đầu thì cát” — vì hào nhu giữ được giữa. “Cuối cùng mà dừng lại thì loạn” — vì đạo đã cùng đường."
+                              ]
+                    },
+                    "64": {
+                              "tenTrang": "周易/未濟",
+                              "revid": 10647450,
+                              "han": [
+                                        "未濟，亨；柔得中也。小狐汔濟，未出中也。濡其尾，无攸利；不續終也。雖不當位，剛柔應也。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "“Vị Tế hanh thông”; vì hào nhu giữ được giữa. “Cáo nhỏ gần qua sông” — là chưa ra khỏi giữa dòng nước. “Ướt đuôi, chẳng có lợi gì”; là không tiếp tục được đến cuối. Tuy các hào không đúng vị trí, nhưng cương nhu vẫn ứng với nhau."
+                              ]
+                    }
+          },
+          "vanNgon": {
+                    "1": {
+                              "tenTrang": "周易/乾",
+                              "revid": 2404991,
+                              "han": [
+                                        "元者，善之長也。亨者，嘉之會也。利者，義之和也。貞者，事之幹也。君子體仁足以長人，嘉會足以合禮，利物足以和義，貞固足以幹事。君子行此四德者，故曰：「乾，元、亨、利、貞。」",
+                                        "初九曰：「潛龍，勿用。」何謂也？子曰：「龍德而隱者也。不易乎世，不成乎名，遯世无悶，不見是而无悶，樂則行之，憂則違之，確乎其不可拔，潛龍也。」",
+                                        "九二曰：「見龍在田，利見大人。」何謂也？子曰：「龍德而正中者也。庸言之信，庸行之謹；閑邪存其誠，善世而不伐，德博而化。易曰：『見龍在田，利見大人。』君德也。」",
+                                        "九三曰：「君子終日乾乾，夕惕若，厲，无咎。」何謂也？子曰：「君子進德脩業。忠信，所以進德也；脩辭立其誠，所以居業也。知至至之，可與言幾也。知終終之，可與存義也。是故居上位而不驕，在下位而不憂，故乾乾因其時而惕，雖危无咎矣。」",
+                                        "九四曰：「或躍在淵，无咎。」何謂也？子曰：「上下无常，非為邪也。進退无恒，非離羣也。君子進德脩業，欲及時也。故无咎。」",
+                                        "九五曰：「飛龍在天，利見大人。」何謂也？子曰：「同聲相應，同氣相求；水流濕，火就燥，雲從龍，風從虎；聖人作而萬物覩；本乎天者親上，本乎地者親下，則各從其類也。」",
+                                        "上九曰：「亢龍，有悔。」何謂也？子曰：「貴而无位，高而无民，賢人在下位而无輔，是以動而有悔也。」",
+                                        "",
+                                        "「潛龍勿用」，下也。",
+                                        "「見龍在田」，時舍也。",
+                                        "「終日乾乾」，行事也。",
+                                        "「或躍在淵」，自試也。",
+                                        "「飛龍在天」，上治也。",
+                                        "「亢龍有悔」，窮之災也。",
+                                        "「乾元用九」，天下治也。",
+                                        "",
+                                        "「潛龍勿用」，陽氣潛藏。",
+                                        "「見龍在田」，天下文明。",
+                                        "「終日乾乾」，與時偕行。",
+                                        "「或躍在淵」，乾道乃革。",
+                                        "「飛龍在天」，乃位乎天德。",
+                                        "「亢龍有悔」，與時偕極。",
+                                        "「乾元用九」，乃見天則。",
+                                        "",
+                                        "乾元者，始而亨者也。利貞者，性情也。乾始能以美利利天下，不言所利，大矣哉！大哉乾元，剛健中正，純粹精也。六爻發揮，旁通情也。時乘六龍，以御天也。雲行雨施，天下平也。",
+                                        "君子以成德為行，日可見之行也。潛之為言也，隱而未見，行而未成，是以君子弗用也。",
+                                        "君子學以聚之，問以辯之，寬以居之，仁以行之，易曰：「見龍在田，利見大人。」君德也。",
+                                        "九三，重剛而不中，上不在天，下不在田；故乾乾因其時而惕，雖危，无咎矣。",
+                                        "九四，重剛而不中，上不在天，下不在田，中不在人，故或之。或之者，疑之也，故无咎。",
+                                        "夫大人者，與天地合其德，與日月合其明，與四時合其序，與鬼神合其吉凶；先天而天弗違，後天而奉天時，天且弗違，而況於人乎？況於鬼神乎？",
+                                        "亢之為言也，知進而不知退，知存而不知亡，知得而不知喪；其唯聖人乎？知進退存亡而不失其正者，其唯聖人乎！"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Nguyên là điều thiện đứng đầu. Hanh là chỗ hội tụ của điều tốt đẹp. Lợi là sự hòa hợp của nghĩa. Chính là gốc rễ của mọi việc. Quân tử lấy nhân làm thể thì đủ để đứng đầu người khác, hội tụ điều tốt đẹp thì đủ để hợp với lễ, lợi cho muôn vật thì đủ để hòa hợp với nghĩa, giữ chính bền thì đủ để làm gốc rễ cho mọi việc. Quân tử hành bốn đức này, nên mới nói: \"Càn: Nguyên, Hanh, Lợi, Chính\" (khởi đầu lớn, hanh thông, thuận lợi, chính bền).",
+                                        "Sơ cửu nói: \"Rồng ẩn — chớ dùng.\" Nghĩa là gì? Khổng tử nói: \"Là bậc có đức rồng mà ẩn dật. Không đổi theo thế tục, không gây dựng danh tiếng, lánh đời mà không u uất, không được đời công nhận mà cũng không u uất; việc nào mình thấy vui thì làm, việc nào mình thấy lo thì tránh, kiên định đến mức không gì lay chuyển nổi — đó là rồng ẩn.\"",
+                                        "Cửu nhị nói: \"Rồng hiện ở ruộng — lợi gặp đại nhân.\" Nghĩa là gì? Khổng tử nói: \"Là bậc có đức rồng mà ngay chính, giữ giữa. Lời nói thường ngày cũng có tín, việc làm thường ngày cũng cẩn trọng; ngăn giữ điều tà để giữ lòng thành, làm điều thiện cho đời mà không khoe công, đức rộng lớn mà cảm hóa người đời. Kinh Dịch nói: 'Rồng hiện ở ruộng — lợi gặp đại nhân.' Đó là đức của bậc vua.\"",
+                                        "Cửu tam nói: \"Quân tử suốt ngày kiệm lực, đêm càng cảnh giác — dù nguy vẫn không lỗi.\" Nghĩa là gì? Khổng tử nói: \"Quân tử tiến đức, tu nghiệp. Trung với người, giữ tín với vật là cách để tiến đức; chỉn chu lời nói, lập lòng thành thật là cách để giữ nghiệp. Biết chỗ phải đến mà đi đến, thì có thể cùng người ấy bàn về cơ vi (điểm manh nha của sự việc). Biết chỗ phải kết thúc mà kết thúc ở đó, thì có thể cùng người ấy giữ gìn nghĩa. Vì thế ở vị trên mà không kiêu ngạo, ở vị dưới mà không lo âu; nên cứ kiệm lực, theo thời mà cảnh giác, tuy nguy cũng không có lỗi lầm.\"",
+                                        "Cửu tứ nói: \"Hoặc vọt lên, hoặc ở lại vực sâu — không có lỗi lầm.\" Nghĩa là gì? Khổng tử nói: \"Lên xuống không nhất định, chẳng phải vì làm điều tà. Tiến lui không cố định, chẳng phải vì muốn lìa đàn. Quân tử tiến đức, tu nghiệp, chỉ mong cho kịp thời. Vì thế không có lỗi lầm.\"",
+                                        "Cửu ngũ nói: \"Rồng bay trên trời — lợi gặp đại nhân.\" Nghĩa là gì? Khổng tử nói: \"Cùng thanh âm thì ứng với nhau, cùng khí thì tìm đến nhau; nước chảy về chỗ ẩm, lửa tìm đến chỗ khô, mây theo rồng, gió theo hổ; thánh nhân hưng lên mà muôn vật đều ngước nhìn; cái gì gốc ở trời thì thân với bậc trên, cái gì gốc ở đất thì thân với bậc dưới — tức là mỗi thứ đều theo loại của mình.\"",
+                                        "Thượng cửu nói: \"Rồng bay quá đỉnh — có hối tiếc.\" Nghĩa là gì? Khổng tử nói: \"Quý mà không có vị trí, cao mà không có dân, hiền nhân ở bên dưới mà không đến phù trợ, vì thế cứ động là có hối tiếc.\"",
+                                        "",
+                                        "\"Rồng ẩn — chớ dùng\" — là vì còn ở bậc dưới.",
+                                        "\"Rồng hiện ở ruộng\" — là thời thế đã mở ra (cách hiểu khác: chưa được thời dùng).",
+                                        "\"Suốt ngày kiệm lực\" — là đang đem việc ra thực hành.",
+                                        "\"Hoặc vọt lên, hoặc ở lại vực sâu\" — là tự thử sức mình.",
+                                        "\"Rồng bay trên trời\" — là ở bậc trên để trị bậc dưới.",
+                                        "\"Rồng bay quá đỉnh — có hối tiếc\": là tai họa của chỗ cùng cực.",
+                                        "\"Càn nguyên dùng chín\" (sáu hào dương cùng biến) — thiên hạ được trị.",
+                                        "",
+                                        "\"Rồng ẩn — chớ dùng\" — khí dương đang ẩn tàng.",
+                                        "\"Rồng hiện ở ruộng\" — thiên hạ văn minh (có văn chương mà sáng láng).",
+                                        "\"Suốt ngày kiệm lực\" — cùng với thời mà song hành.",
+                                        "\"Hoặc vọt lên, hoặc ở lại vực sâu\" — đạo Càn đến đây mới chuyển biến (bước từ quẻ dưới sang quẻ trên).",
+                                        "\"Rồng bay trên trời\" — bèn được đặt vào ngôi của đức trời.",
+                                        "\"Rồng bay quá đỉnh — có hối tiếc\": cùng với thời mà đi đến chỗ tận cùng.",
+                                        "\"Càn nguyên dùng chín\" — bèn thấy phép tắc của trời.",
+                                        "",
+                                        "Càn nguyên là cái khiến muôn vật khởi đầu mà hanh thông. Lợi và Chính là tính và tình của nó. Càn khởi đầu mà có thể lấy lợi đẹp để lợi cho thiên hạ, không nói ra điều gì mình lợi — lớn thay! Cao lớn thay, Càn nguyên: cương kiện, giữ giữa, ngay chính, thuần túy mà tinh khiết. Sáu hào phát huy, thông suốt khắp mọi tình lý. Theo thời cưỡi sáu con rồng, để điều khiển sự vận hành của trời. Mây trôi mưa rải, thiên hạ được bình trị.",
+                                        "Quân tử lấy đức đã thành làm hành vi, là hành vi ngày nào cũng có thể thấy được. Chữ \"tầm\" (rồng ẩn) là nói: ẩn mà chưa hiện ra, làm mà chưa thành, vì thế quân tử chưa đem thân ra dùng.",
+                                        "Quân tử học để tụ tích, hỏi để biện giải cho rõ, lấy khoan dung để giữ mình, lấy nhân để hành động; Kinh Dịch nói: \"Rồng hiện ở ruộng — lợi gặp đại nhân.\" Đó là đức của bậc vua.",
+                                        "Cửu tam là hào trùng cương (cương chồng lên cương) mà không giữ giữa (không đứng vào hào giữa), trên thì không ở ngôi trời, dưới thì không ở ngôi ruộng; nên cứ kiệm lực, theo thời mà cảnh giác, tuy nguy nhưng không có lỗi lầm.",
+                                        "Cửu tứ là hào trùng cương mà không giữ giữa, trên thì không ở ngôi trời, dưới thì không ở ngôi ruộng, giữa cũng không ở ngôi người, nên mới nói chữ \"hoặc\". Chữ \"hoặc\" là nói sự do dự, vì thế không có lỗi lầm.",
+                                        "Về bậc đại nhân: đức hợp với trời đất, sự sáng láng hợp với mặt trời mặt trăng, thứ tự hợp với bốn mùa, cát hung hợp với quỷ thần; hành động trước cả trời mà trời không trái lại, hành động sau trời thì tuân theo thời của trời; trời còn không trái lại, huống chi là người? Huống chi là quỷ thần?",
+                                        "Chữ \"kháng\" (bay quá đỉnh)là nói: biết tiến mà không biết lui, biết tồn tại mà không biết diệt vong, biết được mà không biết mất mát — phải chăng chỉ có thánh nhân mới khỏi như vậy? Biết tiến lui tồn vong mà không đánh mất cái chính của mình — ấy chỉ có thánh nhân thôi!"
+                              ]
+                    },
+                    "2": {
+                              "tenTrang": "周易/坤",
+                              "revid": 2404999,
+                              "han": [
+                                        "坤至柔而動也剛，至靜而德方。後得主而有常，含萬物而化光。坤道其順乎！承天而時行。",
+                                        "積善之家，必有餘慶；積不善之家，必有餘殃。臣弒其君，子弒其父，非一朝一夕之故，其所由來者漸矣。由辨之不早辨也。易曰：「履霜，堅冰至。」蓋言順也。",
+                                        "直其正也，方其義也。君子敬以直內，義以方外，敬義立而德不孤。「直方大，不習无不利。」則不疑其所行也。",
+                                        "陰雖有美，含之。以從王事，弗敢成也。地道也，妻道也，臣道也。地道无成，而代有終也。",
+                                        "天地變化，草木蕃；天地閉，賢人隱。易曰：「括囊，无咎，无譽。」蓋言謹也。",
+                                        "君子黃中通理，正位居體，美在其中，而暢於四支，發於事業，美之至也。",
+                                        "陰疑於陽必戰，為其嫌於无陽也，故稱龍焉。猶未離其類也，故稱血焉。夫玄黃者，天地之雜也。天玄而地黃。"
+                              ],
+                              "ghiChu": [],
+                              "viet": [
+                                        "Khôn mềm đến cùng cực mà động thì cứng rắn, tĩnh đến cùng cực mà đức thì vuông vắn. Đi sau mới được chủ mà có phép thường, chứa đựng muôn vật mà đức hóa rộng lớn, sáng láng. Đạo Khôn ấy là thuận đấy thôi! Vâng theo trời mà tùy thời hành động.",
+                                        "Nhà tích điều thiện, ắt có phúc dư; nhà tích điều bất thiện, ắt có họa dư. Bề tôi giết vua, con giết cha, đó không phải là chuyện của một sớm một chiều, nguồn cội của nó là tích dần mà thành. Đó là vì không sớm nhận rõ mà phòng. Kinh Dịch nói: \"Đi trên sương muối — băng cứng sẽ đến.\" Đại ý là nói về sự thuận theo mà tích dần (cách đọc khác: đây là chữ \"thận\" — phải cảnh giác từ khi sự việc còn nhỏ).",
+                                        "Thẳng là sự ngay chính của nó, vuông là sự hợp nghĩa của nó. Quân tử lấy sự kính cẩn để làm thẳng bên trong, lấy nghĩa để làm vuông bên ngoài; kính và nghĩa đều lập thì đức không cô đơn. \"Thẳng, vuông, rộng — chưa rèn cũng chẳng bất lợi.\" Như thế thì không nghi ngờ gì về việc mình làm.",
+                                        "Âm tuy có vẻ đẹp, cũng chứa nó trong lòng. Khi theo làm việc vương triều thì không dám nhận công thành là của mình. Đó là đạo của đất, đạo của người vợ, đạo của bề tôi. Đạo đất không dám đứng đầu làm nên, mà thay (dương) đưa việc đến chỗ kết thúc.",
+                                        "Trời đất biến hóa thì cỏ cây sum sê; trời đất đóng bế thì hiền nhân ẩn mình. Kinh Dịch nói: \"Buộc chặt miệng túi — không có lỗi lầm, cũng không có tiếng khen.\" Đại ý là nói về sự cẩn thận.",
+                                        "Quân tử có đức trung (màu vàng) ở trong lòng mà thông suốt mọi lẽ, ngồi đúng vị trí ngay chính mà giữ mình ở phận dưới; cái đẹp nằm ở bên trong, thông suốt ra tứ chi, phát ra trong sự nghiệp — đó là cái đẹp tột bậc.",
+                                        "Âm đến lúc bị dương nghi kỵ thì tất sẽ giao chiến; vì nó bị coi là thuần âm không có dương, nên mới gọi là \"rồng\". Vậy mà nó vẫn chưa lìa khỏi loại âm của mình, nên mới nói đến \"máu\". Còn huyền hoàng (đen và vàng) là sự pha trộn của trời đất. Trời màu huyền, đất màu vàng."
+                              ]
+                    }
+          },
+          "truyenDocLap": {
+                    "heTuThuong": [
+                              {
+                                        "ten": "第一章",
+                                        "tenTrang": "易傳/繫辭上",
+                                        "revid": 2611140,
+                                        "han": [
+                                                  "天尊地卑，乾坤定矣。卑高以陳，貴賤位矣。動靜有常，剛柔斷矣。方以類聚，物以羣分，吉凶生矣。在天成象，在地成形，變化見矣。是故剛柔相摩，八卦相荡，鼓之以雷霆，潤之以風雨，日月運行，一寒一暑。乾道成男，坤道成女；乾知大始，坤作成物；乾以易知，坤以簡能；易則易知，簡則易從；易知則有親，易從則有功；有親則可久，有功則可大；可久則賢人之德，可大則賢人之業。易簡，而天下之理得矣。天下之理得，而成位乎其中矣。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Trời ở ngôi tôn, đất ở ngôi thấp, Càn với Khôn nhờ đó mà xác định. Thấp và cao đã bày ra, quý và tiện nhờ đó mà có vị. Động tĩnh có phép thường, cương với nhu nhờ đó mà phân định. Sự tình theo phương nào thì tụ họp theo loại ấy, muôn vật thì phân chia theo đàn, cát và hung nhờ đó mà sinh ra. Ở trời thành ra các tượng (như mặt trời, mặt trăng, sao), ở đất thành ra các hình (như núi sông, cỏ cây), biến hóa nhờ đó mà hiển hiện. Vì thế cương với nhu cọ xát vào nhau, bát quái đẩy chuyển lẫn nhau; sấm sét thúc cho động, gió mưa tưới cho ẩm; mặt trời mặt trăng vận hành, một rét một nóng. Đạo Càn làm thành con trai, đạo Khôn làm thành con gái; Càn làm chủ sự khởi đầu lớn, Khôn tác tạo mà hoàn thành muôn vật; Càn lấy sự dễ dàng mà làm chủ, Khôn lấy sự đơn giản mà làm nên; dễ dàng thì dễ hiểu, đơn giản thì dễ theo; dễ hiểu thì có người thân cận, dễ theo thì thành được công; có người thân cận thì giữ được lâu, thành được công thì phát được lớn; giữ được lâu là đức của hiền nhân, phát được lớn là nghiệp của hiền nhân. Dễ dàng và đơn giản, thì được hết cái lý của thiên hạ. Được hết cái lý của thiên hạ, thì con người đặt xong vị trí của mình ở giữa (trời đất) rồi."
+                                        ]
+                              },
+                              {
+                                        "ten": "第二章",
+                                        "tenTrang": "易傳/繫辭上",
+                                        "revid": 2611140,
+                                        "han": [
+                                                  "聖人設卦觀象，繫辭焉而明吉凶；剛柔相推而生變化。是故吉凶者，失得之象也。悔吝者，憂虞之象也。變化者，進退之象也。剛柔者，晝夜之象也。六爻之動，三極之道也。是故君子所居而安者，易之序也。所樂而玩者，爻之辭也。是故君子居則觀其象而玩其辭，動則觀其變而玩其占；是以自天祐之，吉无不利。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Thánh nhân đặt ra các quẻ để quan sát tượng, gắn lời (hệ từ) vào đó mà làm rõ cát hung; cương với nhu đẩy chuyển lẫn nhau mà sinh ra biến hóa. Vì thế, cát hung là tượng của được mất. Hối tiếc và lúng túng là tượng của lo âu nghi ngại. Biến hóa là tượng của tiến lui. Cương nhu là tượng của ngày đêm. Sự động của sáu hào là đạo của ba cực (trời, đất, người). Vì thế, chỗ quân tử ở mà được yên là thứ tự vị trí của Dịch. Điều quân tử lấy làm vui mà nghiền ngẫm là lời của hào. Vì thế, quân tử khi ở yên thì quan sát tượng mà nghiền ngẫm lời, khi hành động thì quan sát sự biến mà nghiền ngẫm điềm chiêm; nhờ vậy mà \"trời phù trợ — cát, không gì bất lợi\"."
+                                        ]
+                              },
+                              {
+                                        "ten": "第三章",
+                                        "tenTrang": "易傳/繫辭上",
+                                        "revid": 2611140,
+                                        "han": [
+                                                  "彖者，言乎象者也。爻者，言乎變者也。吉凶者，言乎其失得也。悔吝者，言乎其小疵也。无咎者，善補過也。是故列貴賤者存乎位，齊小大者存乎卦，辯吉凶者存乎辭，憂悔吝者存乎介，震无咎者存乎悔。是故卦有小大，辭有險易，辭也者，各指其所之。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Thoán là lời nói về cái tượng của quẻ. Hào là lời nói về cái biến. Cát hung là lời nói về được mất. Hối tiếc và lúng túng là lời nói về tì vết nhỏ. Không có lỗi lầm là biết bù đắp cái sai cho tốt. Vì thế, sự bày ra quý tiện nằm ở vị trí, sự phân định nhỏ lớn nằm ở quẻ, sự biện rõ cát hung nằm ở lời, sự lo trước hối tiếc lúng túng nằm ở điểm manh nha, sự động mà không có lỗi lầm nằm ở chỗ biết hối cải. Vì thế, quẻ có nhỏ có lớn, lời có hiểm trở có dễ dàng; lời nói, mỗi câu chỉ rõ nơi mình sẽ đi tới."
+                                        ]
+                              },
+                              {
+                                        "ten": "第四章",
+                                        "tenTrang": "易傳/繫辭上",
+                                        "revid": 2611140,
+                                        "han": [
+                                                  "易與天地準，故能彌綸天地之道。仰以觀於天文，俯以察於地理，是故知幽明之故。原始反終，故知死生之說。精氣為物，遊魂為變，是故知鬼神之情狀。與天地相似，故不違；知周乎萬物，而道濟天下，故不過；旁行而不流，樂天知命，故不憂；安土敦乎仁，故能愛；範圍天地之化而不過，曲成萬物而不遺，通乎晝夜之道而知，故神无方而易无體。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Dịch lấy trời đất làm chuẩn (giống hệt trời đất), nên có thể bao trùm trọn vẹn đạo của trời đất. Ngước lên quan sát thiên văn, cúi xuống xét kỹ địa lý, nhờ đó biết được duyên cớ của chỗ tối và chỗ sáng. Truy nguyên cái đầu, suy ngược tới cái cuối, nhờ đó biết được lẽ chết sống. Tinh khí hợp lại mà thành vật, hồn phiêu tán mà thành biến, nhờ đó biết được tình trạng của quỷ thần. (Dịch) giống với trời đất, nên không trái (với trời đất); trí biết trọn khắp muôn vật, mà đạo cứu giúp thiên hạ, nên không sai lạc; đi khắp mọi ngả mà không trôi theo dòng tục, vui với trời và biết mệnh, nên không lo âu; an với nơi ở và thuần hậu về nhân, nên có thể thương yêu; đặt khuôn cho sự vận hóa của trời đất mà không để vượt quá, uốn nắn khéo léo mà thành toàn muôn vật không bỏ sót, thông suốt cả đạo ngày lẫn đạo đêm mà biết, nên thần không có phương vị cố định, mà Dịch không có hình thể nhất định."
+                                        ]
+                              },
+                              {
+                                        "ten": "第五章",
+                                        "tenTrang": "易傳/繫辭上",
+                                        "revid": 2611140,
+                                        "han": [
+                                                  "一陰一陽之謂道：繼之者善也，成之者性也；仁者見之謂之仁，知者見之謂之知；百姓日用而不知，故君子之道鮮矣。顯諸仁，藏諸用，鼓萬物而不與聖人同憂，盛德大業至矣哉！富有之謂大業，日新之謂盛德，生生之謂易，成象之謂乾，效法之謂坤，極數知來之謂占，通變之謂事，陰陽不測之謂神。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Một âm một dương (đổi nhau không ngớt) ấy gọi là đạo: kế thừa nó là điều thiện, hoàn thành nó là tính; kẻ nhân thấy nó thì gọi là nhân, kẻ trí thấy nó thì gọi là trí; trăm họ ngày ngày dùng nó mà không biết, cho nên đạo của quân tử hiếm thay. Nó hiển hiện ở nơi nhân, cất giấu ở nơi dụng, thúc đẩy muôn vật mà không cùng thánh nhân đồng lo — đức sung mãn, nghiệp lớn, đến tột bậc thay! Giàu có (rộng khắp không bờ) gọi là nghiệp lớn, ngày ngày đổi mới gọi là đức sung mãn, sinh sinh không ngớt gọi là Dịch, thành ra tượng gọi là Càn, trình bày phép tắc gọi là Khôn, cùng cực con số mà biết việc tới gọi là chiêm, thông biến gọi là sự, âm dương không thể lường gọi là thần."
+                                        ]
+                              },
+                              {
+                                        "ten": "第六章",
+                                        "tenTrang": "易傳/繫辭上",
+                                        "revid": 2611140,
+                                        "han": [
+                                                  "夫易，廣矣！大矣！以言乎遠則不禦，以言乎邇則靜而正，以言乎天地之間則備矣！夫乾，其靜也專，其動也直，是以大生焉。夫坤，其靜也翕，其動也闢，是以廣生焉。廣大配天地，變通配四時，陰陽之義配日月，易簡之善配至德。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Dịch rộng thay! Lớn thay! Nói về chỗ xa thì không gì ngăn nổi, nói về chỗ gần thì lặng lẽ mà ngay chính, nói về khoảng giữa trời đất thì đầy đủ trọn vẹn! Còn Càn, lúc tĩnh thì chuyên nhất, lúc động thì thẳng, cho nên sinh ra cái lớn. Còn Khôn, lúc tĩnh thì khép lại, lúc động thì mở ra, cho nên sinh ra cái rộng. Cái rộng lớn ấy ứng với trời đất, sự biến thông ứng với bốn mùa, nghĩa âm dương ứng với mặt trời mặt trăng, cái thiện của dễ dàng và đơn giản ứng với đức cao nhất."
+                                        ]
+                              },
+                              {
+                                        "ten": "第七章",
+                                        "tenTrang": "易傳/繫辭上",
+                                        "revid": 2611140,
+                                        "han": [
+                                                  "子曰：「易其至矣乎！夫易，聖人所以崇德而廣業也，知崇禮卑，崇效天，卑法地。天地設位，而易行乎其中矣。成性存存，道義之門。」"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Khổng tử nói: \"Dịch chắc đến tột bậc rồi thay! Dịch là chỗ thánh nhân nhờ đó mà làm cao đức và mở rộng nghiệp; trí thì tôn cao, lễ thì khiêm hạ; cao thì hiệu pháp trời, hạ thì theo phép đất. Trời đất thiết lập vị trí, mà Dịch vận hành ở giữa đó. Hoàn thiện tính và giữ gìn không ngừng, đó là cửa ngõ của đạo và nghĩa.\""
+                                        ]
+                              },
+                              {
+                                        "ten": "第八章",
+                                        "tenTrang": "易傳/繫辭上",
+                                        "revid": 2611140,
+                                        "han": [
+                                                  "聖人有以見天下之賾，而擬諸其形容，象其物宜，是故謂之象。聖人有以見天下之動，而觀其會通，以行其典禮，繫辭焉以斷其吉凶，是故謂之爻。言天下之至賾而不可惡也，言天下之至動而不可亂也。擬之而後言，議之而後動，擬議以成其變化。",
+                                                  "「鳴鶴在陰，其子和之。我有好爵，吾與爾靡之。」子曰：「君子居其室，出其言善，則千里之外應之，況其邇者乎！居其室，出其言不善，則千里之外違之，況其邇者乎！言出乎身加乎民；行發乎邇見乎遠。言行，君子之樞機；樞機之發，榮辱之主也。言行，君子之所以動天地也，可不慎乎！」「同人，先號咷而後笑。」子曰：「君子之道，或出或處，或默或語。二人同心，其利斷金。同心之言，其臭如蘭。」",
+                                                  "「初六，藉用白茅，无咎。」子曰：「苟錯諸地而可矣。藉之用茅，何咎之有！慎之至也。夫茅之為物薄而用可重也，慎斯術也以往，其无所失矣。」",
+                                                  "「勞謙，君子有終，吉。」子曰：「勞而不伐，有功而不德，厚之至也；語以其功下人者也。德言盛，禮言恭；謙也者，致恭以存其位者也。」",
+                                                  "「亢龍有悔。」子曰：「貴而无位，高而无民，賢人在下位而无輔，是以動而有悔也。」",
+                                                  "「不出戶庭，无咎。」子曰：「亂之所生也，則言語以為階。君不密則失臣，臣不密則失身，幾事不密則害成；是以君子慎密而不出也。」",
+                                                  "子曰：「作易者，其知盜乎！易曰：『負且乘，致寇至。』負也者，小人之事也。乘也者，君子之器也。小人而乘君子之器，盜思奪之矣。上慢下暴，盜思伐之矣。慢藏誨盜，冶容誨淫。易曰：『負且乘，致寇至。』盜之招也。」"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Thánh nhân có cách thấy cái sâu xa phức tạp của thiên hạ, bèn mô phỏng theo hình dung của nó, tượng ra cái thỏa đáng của vật, vì thế gọi là tượng. Thánh nhân có cách thấy sự động của thiên hạ, bèn quan sát chỗ hội họp thông suốt của nó, để thi hành điển lễ (lễ nghi thường pháp), gắn lời vào đó để quyết cát hung, vì thế gọi là hào. Nói về cái sâu xa phức tạp tột bậc của thiên hạ mà không khiến người ta chán ghét; nói về sự động tột bậc của thiên hạ mà không rối loạn. Mô phỏng rồi hẵng nói, bàn bạc rồi hẵng động; mô phỏng và bàn bạc như thế để hoàn thành sự biến hóa.",
+                                                  "\"Hạc kêu trong bóng râm — con nó họa lại. Ta có chén rượu ngon, ta cùng ngươi chia dùng.\" Khổng tử nói: \"Quân tử ngồi trong nhà, nói ra lời thiện, thì nghìn dặm ngoài kia ứng họa, huống chi kẻ ở gần! Quân tử ngồi trong nhà, nói ra lời không thiện, thì nghìn dặm ngoài kia quay lưng lại, huống chi kẻ ở gần! Lời nói phát ra từ thân mình mà tác động tới dân; việc làm phát ra từ chỗ gần mà thấy rõ ở chỗ xa. Lời nói việc làm là trục cửa và cò máy (cái then chốt) của quân tử; trục cửa cò máy vừa phát ra là chủ vinh nhục. Lời nói việc làm là cái để quân tử lay động trời đất, sao có thể không cẩn thận!\" \"Quẻ Đồng Nhân (kết người đồng chí): lúc đầu khóc lớn, sau mới cười.\" Khổng tử nói: \"Đạo của quân tử, hoặc ra (làm việc đời), hoặc ở (ẩn dật), hoặc im lặng, hoặc lên tiếng. Hai người cùng lòng, cái sắc bén của họ chặt được kim loại. Lời nói cùng lòng, mùi thơm của nó như hoa lan.\"",
+                                                  "\"Sơ lục: lót bằng cỏ trắng mà dâng — không có lỗi lầm.\" Khổng tử nói: \"Nếu cứ đặt xuống đất thì cũng đã được rồi. Vậy mà lại lót bằng cỏ, thì nào có lỗi gì! Đó là cẩn thận đến tột bậc. Cỏ là vật mỏng manh mà công dụng lại có thể nặng ký; cứ cẩn thận theo lối này mà đi, thì không có gì sai sót.\"",
+                                                  "\"Có công lao mà vẫn khiêm — quân tử giữ được đến cuối thì cát.\" Khổng tử nói: \"Có công mà không khoe, có công lao mà không tự cho là ơn đức, là thuần hậu đến tột bậc; đó là nói về kẻ có công mà vẫn hạ mình với người. Đức thì nói đến sự sung mãn, lễ thì nói đến sự cung kính; khiêm là đem lòng cung kính đến cùng để giữ được vị trí của mình.\"",
+                                                  "\"Rồng bay quá đỉnh — có hối tiếc.\" Khổng tử nói: \"Quý mà không có vị trí, cao mà không có dân, hiền nhân ở bên dưới mà không đến phù trợ, vì thế cứ động là có hối tiếc.\"",
+                                                  "\"Không ra khỏi cửa trong — không có lỗi lầm.\" Khổng tử nói: \"Chỗ rối loạn sinh ra, là do lời nói làm bậc thang. Vua không giữ kín thì mất bề tôi, bề tôi không giữ kín thì mất thân, việc cơ vi (việc hệ trọng) không giữ kín thì tai họa thành hình; vì thế quân tử cẩn thận kín đáo mà không để lộ ra.\"",
+                                                  "Khổng tử nói: \"Người làm ra Dịch hẳn hiểu rõ kẻ cướp thay! Kinh Dịch nói: 'Vừa vác gánh vừa ngồi xe — tự khiến kẻ cướp tìm đến.' Vác gánh là việc của tiểu nhân. Xe cộ là đồ dùng của quân tử. Tiểu nhân mà dùng đồ của quân tử, thì kẻ cướp nảy lòng muốn chiếm đoạt. Bậc trên kiêu mạn, bậc dưới hà hiệp, thì kẻ cướp nảy lòng muốn tấn công. Cất giữ cẩu thả là mời kẻ cướp đến, trang điểm quá đà là mời kẻ dâm đến. Kinh Dịch nói: 'Vừa vác gánh vừa ngồi xe — tự khiến kẻ cướp tìm đến.' Đó là tự mời kẻ cướp đến thôi.\""
+                                        ]
+                              },
+                              {
+                                        "ten": "第九章",
+                                        "tenTrang": "易傳/繫辭上",
+                                        "revid": 2611140,
+                                        "han": [
+                                                  "天一地二，天三地四，天五地六，天七地八，天九地十。天數五，地數五，五位相得而各有合。天數二十有五，地數三十，凡天地之數，五十有五，此所以成變化，而行鬼神也。大衍之數五十，其用四十有九，分而為二以象兩，掛一以象三，揲之以四以象四時，歸奇於扐以象閏，五歲再閏，故再扐而後掛。",
+                                                  "乾之策，二百一十有六，坤之策，百四十有四，凡三百有六十，當期之日。二篇之策，萬有一千五百二十，當萬物之數也。是故四營而成易，十有八變而成卦，八卦而小成；引而伸之，觸類而長之，天下之能事畢矣。顯道神德行，是故可與酬酢，可與祐神矣。子曰：「知變化之道者，其知神之所為乎！」"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Trời một, đất hai; trời ba, đất bốn; trời năm, đất sáu; trời bảy, đất tám; trời chín, đất mười. Số trời có năm, số đất có năm; năm số trời và năm số đất tương đắc với nhau, mà mỗi số có cặp hợp với mình. Số trời là hai mươi lăm, số đất là ba mươi; tổng cộng số của trời đất là năm mươi lăm; chính cái đó dùng để thành biến hóa và vận hành quỷ thần. Số Đại Diễn là năm mươi, cái dùng chỉ bốn mươi chín; chia làm hai để tượng Lưỡng Nghi; treo một que để tượng tam tài; đếm từng bốn que để tượng bốn mùa; để số dư vào kẽ ngón tay để tượng tháng nhuận; năm năm có hai lần nhuận, nên phải kẹp vào kẽ tay hai lần rồi mới treo (que cho lần kế tiếp).",
+                                                  "Số que của Càn là hai trăm mười sáu, số que của Khôn là một trăm bốn mươi bốn, tổng cộng là ba trăm sáu mươi, ứng với số ngày của một năm. Số que của hai thiên (Thượng kinh và Hạ kinh) là mười một nghìn năm trăm hai mươi, ứng với số của muôn vật. Vì thế, bốn lần thao tác (chia hai, treo một, đếm bốn, gom dư) thì thành một lần biến của Dịch, mười tám lần biến thì thành một quẻ, đến bát quái thì là thành tựu bước đầu; kéo dài ra, gặp loại thì nhân rộng, thì mọi việc có thể làm của thiên hạ hoàn tất. (Dịch) làm cho đạo hiển lộ, làm cho đức hạnh thêm thần diệu, vì thế có thể dùng nó mà ứng đáp với người, có thể dùng nó mà trợ giúp sự thần của tạo hóa. Khổng tử nói: \"Ai biết đạo biến hóa, hẳn biết việc thần làm thay!\""
+                                        ]
+                              },
+                              {
+                                        "ten": "第十章",
+                                        "tenTrang": "易傳/繫辭上",
+                                        "revid": 2611140,
+                                        "han": [
+                                                  "易有聖人之道四焉：以言者尚其辭，以動者尚其變，以制器者尚其象，以卜筮者尚其占。是以君子將有為也，將有行也，問焉而以言，其受命也如響，无有遠近幽深，遂知來物。非天下之至精，其孰能與於此！",
+                                                  "參伍以變，錯綜其數，通其變，遂成天下之文，極其數，遂定天下之象；非天下之至變，其孰能與於此！",
+                                                  "易，无思也，无為也，寂然不動，感而遂通天下之故。非天下之至神，其孰能與於此！",
+                                                  "夫易，聖人之所以極深而研幾也！唯深也，故能通天下之志；唯幾也，故能成天下之務；唯神也，故不疾而速，不行而至。",
+                                                  "子曰「易有聖人之道四焉」者，此之謂也。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Dịch có bốn đạo của thánh nhân: ai dùng nó để nói năng thì coi trọng lời của nó, ai dùng nó để hành động thì coi trọng sự biến của nó, ai dùng nó để chế tạo dụng cụ thì coi trọng tượng của nó, ai dùng nó để bói toán thì coi trọng điềm chiêm của nó. Vì thế, khi quân tử sắp làm việc gì, sắp đi đâu đó, hỏi nó bằng lời, thì nó nhận mệnh như tiếng vang đáp lại; không kể xa gần, u tối hay sâu thẳm, bèn biết được việc sắp đến. Nếu không phải cái tinh vi tột bậc của thiên hạ, thì ai có thể đạt tới đây!",
+                                                  "Hoặc ba hoặc năm mà biến đổi, xen kẽ và tổng hợp những con số; thông suốt sự biến của nó, bèn thành ra cái văn của thiên hạ; cùng cực con số của nó, bèn định ra cái tượng của thiên hạ; nếu không phải cái biến hóa tột bậc của thiên hạ, thì ai có thể đạt tới đây!",
+                                                  "Dịch không nghĩ ngợi, không làm gì, lặng lẽ mà không động, có cảm thì lập tức thông suốt mọi sự tình của thiên hạ. Nếu không phải cái thần diệu tột bậc của thiên hạ, thì ai có thể đạt tới đây!",
+                                                  "Dịch là cái thánh nhân dùng để đi đến chỗ sâu tột bậc và nghiên kỹ chỗ cơ vi (điểm manh nha của sự việc)! Chính vì sâu, nên thông được chí hướng của cả thiên hạ; chính vì nắm được cơ vi, nên thành được mọi việc của thiên hạ; chính vì thần, nên không vội mà vẫn nhanh, không đi mà vẫn đến.",
+                                                  "Khổng tử nói \"Dịch có bốn đạo của thánh nhân\" — nói về chính điều này đấy."
+                                        ]
+                              },
+                              {
+                                        "ten": "第十一章",
+                                        "tenTrang": "易傳/繫辭上",
+                                        "revid": 2611140,
+                                        "han": [
+                                                  "子曰：「夫易，何為者也？夫易，開物成務，冒天下之道，如斯而已者也。」是故聖人以通天下之志，以定天下之業，以斷天下之疑。是故蓍之德圓而神，卦之德方以知，六爻之義易以貢；聖人以此洗心，退藏於密，吉凶與民同患，神以知來，知以藏往，其孰能與此哉？古之聦明叡知神武而不殺者夫！是以明於天之道，而察於民之故，是興神物以前民用；聖人以此齊戒以神明其德夫！是故闔戶謂之坤，闢戶謂之乾，一闔一闢謂之變；往來不窮謂之通，見乃謂之象，形乃謂之器，制而用之謂之法，利用出入，民咸用之謂之神。是故易有太極，是生兩儀，兩儀生四象，四象生八卦，八卦定吉凶，吉凶生大業。是故法象莫大乎天地；變通莫大乎四時；縣象著明莫大乎日月；崇高莫大乎富貴；備物致用，立成器以為天下利，莫大乎聖人；探賾索隱，鉤深致遠，以定天下之吉凶，成天下之亹亹者，莫大乎蓍龜。是故天生神物，聖人則之。天地變化，聖人效之。天垂象，見吉凶，聖人象之。河出圖，洛出書，聖人則之。易有四象，所以示也。繫辭焉，所以告也。定之以吉凶，所以斷也。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Khổng tử nói: \"Dịch là cái gì vậy? Dịch là cái khai thông muôn vật mà thành toàn công việc, bao trùm đạo của thiên hạ, chỉ như thế thôi vậy.\" Vì thế thánh nhân dùng nó để thông chí hướng của cả thiên hạ, để định nghiệp của thiên hạ, để quyết điều nghi ngờ của thiên hạ. Vì thế, đức của cỏ thi là tròn mà thần diệu, đức của quẻ là vuông mà sáng suốt, nghĩa của sáu hào thì biến dịch để báo cho người; thánh nhân lấy cái đó mà rửa lòng, lui về ẩn mình trong chỗ kín đáo, cát hung thì cùng dân gánh chung nỗi lo, nhờ thần mà biết việc tới, nhờ trí mà cất giữ điều đã qua — ai có thể đạt được tới đây? Ấy là bậc xưa kia tai thính mắt sáng, trí tuệ sâu xa, oai thần mà không cần giết hại thay! Vì thế (thánh nhân) làm rõ đạo của trời, xét kỹ cảnh ngộ của dân, bèn dựng lên vật thần (cỏ thi, mai rùa) để mở đường trước cho dân dùng; thánh nhân nhờ đó mà trai giới, để làm cho đức của mình thêm thần minh thay! Vì thế, đóng cửa gọi là Khôn, mở cửa gọi là Càn; đóng rồi lại mở gọi là biến; đi đến đi lui không cùng tận gọi là thông; hiện ra thì gọi là tượng, có hình thì gọi là khí (dụng cụ); chế tạo ra mà dùng thì gọi là phép tắc; lợi cho sự ra vào, dân chúng đều dùng nó, gọi là thần. Vì thế, trong Dịch có Thái Cực, Thái Cực sinh ra Lưỡng Nghi, Lưỡng Nghi sinh ra Tứ Tượng, Tứ Tượng sinh ra bát quái, bát quái định ra cát hung, cát hung sinh ra đại nghiệp. Vì thế, về cái khuôn phép của tượng, không gì lớn bằng trời đất; về sự biến thông, không gì lớn bằng bốn mùa; về cái treo lên mà sáng tỏ, không gì lớn bằng mặt trời mặt trăng; về sự cao quý, không gì lớn bằng phú quý; về việc sắm đủ muôn vật để đem ra dùng, dựng thành dụng cụ mà làm lợi cho thiên hạ, không gì lớn bằng thánh nhân; về việc dò tìm cái sâu xa phức tạp, lần kiếm chỗ khuất ẩn, móc lấy cái sâu, đưa tới cái xa, để định cát hung cho thiên hạ, làm nên sự cần mẫn của thiên hạ, không gì lớn bằng cỏ thi và mai rùa. Vì thế, trời sinh ra vật thần, thánh nhân lấy đó làm phép. Trời đất biến hóa, thánh nhân bắt chước. Trời treo ra các tượng, hiện rõ cát hung, thánh nhân tượng theo. Sông Hà sinh ra Hà Đồ, sông Lạc sinh ra Lạc Thư, thánh nhân lấy đó làm phép. Dịch có Tứ Tượng, là để chỉ bày. Gắn lời vào đó, là để báo cho biết. Định rõ bằng cát hung, là để quyết đoán."
+                                        ]
+                              },
+                              {
+                                        "ten": "第十二章",
+                                        "tenTrang": "易傳/繫辭上",
+                                        "revid": 2611140,
+                                        "han": [
+                                                  "易曰：「自天祐之，吉无不利」。子曰：「祐者，助也。天之所助者，順也。人之所助者，信也。履信思乎順，又以尚賢也，是以『自天祐之，吉无不利。』也。」",
+                                                  "子曰：「書不盡言，言不盡意。」然則聖人之意，其不可見乎？子曰：「聖人立象以盡意，設卦以盡情偽，繫辭以盡其言，變而通之以盡利，鼓之舞之以盡神。」",
+                                                  "乾坤，其易之縕邪！乾坤成列，而易立乎其中矣。乾坤毀，則无以見易，易不可見，則乾坤或幾乎息矣。是故形而上者謂之道，形而下者謂之器，化而裁之謂之變，推而行之謂之通，舉而錯之天下之民謂之事業。是故夫象，聖人有以見天下之賾，而擬諸其形容，象其物宜，是故謂之象。聖人有以見天下之動，而觀其會通，以行其典禮，繫辭焉以斷其吉凶，是故謂之爻。極天下之賾者存乎卦；鼓天下之動者存乎辭；化而裁之存乎變；推而行之存乎通；神而明之，存乎其人；默而成之，不言而信，存乎德行。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Kinh Dịch nói: \"Trời phù trợ — cát, không gì bất lợi.\" Khổng tử nói: \"Hộ là giúp. Điều trời giúp là sự thuận. Điều người giúp là lòng tin. Đi theo lòng tin, nghĩ đến sự thuận, lại còn tôn quý hiền nhân, nên mới có câu 'Trời phù trợ — cát, không gì bất lợi.'\"",
+                                                  "Khổng tử nói: \"Chữ viết không nói hết lời, lời nói không diễn hết ý.\" Vậy thì ý của thánh nhân, lẽ nào không thể thấy được sao? Khổng tử nói: \"Thánh nhân lập tượng để diễn hết ý, đặt quẻ để tỏ hết điều thật và điều giả, gắn lời để nói hết lời, biến mà thông nó để đem lại hết cái lợi, khích động nó để phát huy hết cái thần.\"",
+                                                  "Càn với Khôn, hẳn là cái kho chứa của Dịch chăng! Càn Khôn đã xếp thành hàng, thì Dịch đứng ở giữa đó rồi. Càn Khôn mà hủy đi, thì không còn gì để thấy Dịch; Dịch mà không thấy, thì Càn Khôn cũng gần như ngừng nghỉ rồi. Vì thế, thứ ở trên hình (hình thượng) gọi là đạo, thứ ở dưới hình (hình hạ) gọi là khí (dụng cụ); hóa mà cắt đặt nó gọi là biến; đẩy ra mà thi hành gọi là thông; nhấc lên mà đặt vào dân thiên hạ gọi là sự nghiệp. Vì thế, về cái tượng: thánh nhân có cách thấy cái sâu xa phức tạp của thiên hạ, bèn mô phỏng theo hình dung của nó, tượng ra cái thỏa đáng của vật, vì thế gọi là tượng. Thánh nhân có cách thấy sự động của thiên hạ, bèn quan sát chỗ hội họp thông suốt của nó, để thi hành điển lễ (lễ nghi thường pháp), gắn lời vào đó để quyết cát hung, vì thế gọi là hào. Đi đến cùng cái sâu xa phức tạp của thiên hạ thì ở tại quẻ; khích lệ sự động của thiên hạ thì ở tại lời; hóa mà cắt đặt thì ở tại biến; đẩy ra thi hành thì ở tại thông; làm cho thần diệu mà sáng tỏ, thì ở tại con người; lặng lẽ mà thành, không nói mà được tin, thì ở tại đức hạnh."
+                                        ]
+                              }
+                    ],
+                    "heTuHa": [
+                              {
+                                        "ten": "第一章",
+                                        "tenTrang": "易傳/繫辭下",
+                                        "revid": 2611136,
+                                        "han": [
+                                                  "八卦成列，象在其中矣；因而重之，爻在其中矣；剛柔相推，變在其中矣；繫辭焉而命之，動在其中矣。吉凶悔吝者，生乎動者也。剛柔者，立本者也；變通者，趣時者也；吉凶者，貞勝者也。天地之道，貞觀者也；日月之道，貞明者也；天下之動，貞夫一者也。夫乾，確然示人易矣；夫坤，隤然示人簡矣。爻也者，效此者也；象也者，像此者也。爻象動乎內，吉凶見乎外，功業見乎變，聖人之情見乎辭。天地之大德曰生，聖人之大寶曰位，何以守位曰仁，何以聚人曰財，理財正辭，禁民為非曰義。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Bát quái sắp thành hàng, thì tượng ở ngay trong đó; nhân đó mà chồng lên nhau (thành sáu mươi tư quẻ), thì hào ở ngay trong đó; cương nhu xô đẩy lẫn nhau, thì sự biến ở ngay trong đó; gắn lời vào quẻ hào mà nêu điềm báo cho người ta, thì sự động ở ngay trong đó. Cát, hung, hối tiếc, lúng túng đều sinh ra từ sự động. Cương nhu là cái lập nên gốc; biến thông là cái theo kịp thời; cát với hung là cái mà chính bền thắng được (giữ được chính bền thì không còn bị cát hung làm phiền). Đạo của trời đất là chính bền mới đáng cho người ta quan sát; đạo của mặt trời, mặt trăng là chính bền mới sáng; mọi sự động trong thiên hạ đều chính ở chỗ quy về một lẽ. Càn thì kiên định chắc chắn, cho người ta thấy cái dễ; Khôn thì nhu thuận êm dịu, cho người ta thấy cái giản. Hào là cái noi theo lẽ ấy; tượng là cái hình dung ra lẽ ấy. Hào và tượng động ở bên trong (trong quẻ), cát hung hiện ra bên ngoài (nơi sự việc), công nghiệp thấy ở chỗ biến, tình ý của thánh nhân thấy ở nơi lời hệ từ. Đại đức của trời đất gọi là sinh, báu vật lớn của thánh nhân gọi là vị trí; giữ vị trí bằng nhân, tụ họp người bằng tài; sắp đặt của cải cho phải lẽ, chỉnh đốn lời lẽ cho ngay chính, cấm dân làm điều phi đạo gọi là nghĩa."
+                                        ]
+                              },
+                              {
+                                        "ten": "第二章",
+                                        "tenTrang": "易傳/繫辭下",
+                                        "revid": 2611136,
+                                        "han": [
+                                                  "古者包犧氏之王天下也，仰則觀象於天，俯則觀法於地，觀鳥獸之文，與地之宜，近取諸身，遠取諸物；於是始作八卦，以通神明之德，以類萬物之情。作結繩而為罔罟，以佃以漁，蓋取諸離。",
+                                                  "包犧氏沒，神農氏作，斲木為耜，揉木為耒，耒耨之利，以教天下，蓋取諸益。日中為市，致天下之民，聚天下之貨，交易而退，各得其所，蓋取諸噬嗑。",
+                                                  "神農氏沒，黃帝、堯、舜氏作，通其變，使民不倦；神而化之，使民宜之；易窮則變，變則通，通則久；是以自天祐之，吉无不利。黃帝、堯、舜垂衣裳而天下治，蓋取諸乾坤。",
+                                                  "刳木為舟，剡木為楫，舟楫之利以濟不通，致遠以利天下，蓋取諸渙。",
+                                                  "服牛乘馬，引重致遠以利天下，蓋取諸隨。重門擊柝以待暴客，蓋取諸豫。",
+                                                  "斷木為杵，掘地為臼，臼杵之利，萬民以濟，蓋取諸小過。",
+                                                  "弦木為弧，剡木為矢，弧矢之利，以威天下，蓋取諸睽。",
+                                                  "上古穴居而野處，後世聖人易之以宮室，上棟下宇，以待風雨，蓋取諸大壯。",
+                                                  "古之葬者，厚衣之以薪，葬之中野，不封不樹，喪期无數，後世聖人易之以棺槨，蓋取諸大過。",
+                                                  "上古結繩而治，後世聖人易之以書契，百官以治，萬民以察，蓋取諸周易/夬。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Xưa kia Bào Hy thị (tức Phục Hy) làm vua thiên hạ, ngước lên thì quan sát hiện tượng ở trời, cúi xuống thì quan sát phép tắc ở đất, xem vằn lông của chim thú cùng sự thích hợp của đất đai, gần thì lấy ở chính thân mình, xa thì lấy ở muôn vật; bấy giờ mới bắt đầu làm ra bát quái, để thông suốt đức của thần minh, để phân loại tình trạng của muôn vật. Ngài bện dây làm lưới, dùng để săn bắt và đánh cá; đại khái là lấy ở quẻ Ly.",
+                                                  "Bào Hy thị mất, Thần Nông thị thế lên, đẽo gỗ làm lưỡi cày, uốn gỗ làm cán cày; lợi ích của dụng cụ cày bừa, dùng để dạy thiên hạ; đại khái là lấy ở quẻ Ích. Giữa ngày thì lập chợ, thu hút dân thiên hạ đến, tụ họp của cải thiên hạ, trao đổi xong rồi lui về, mỗi người được chỗ mong muốn của mình; đại khái là lấy ở quẻ Phệ Hạp.",
+                                                  "Thần Nông thị mất, Hoàng Đế, Nghiêu, Thuấn thế lên; thông suốt sự biến chuyển, khiến dân không mỏi mệt; thần diệu mà biến hóa, khiến dân được hợp ý; đạo Dịch đến chỗ cùng thì biến, biến thì thông suốt, thông suốt thì lâu bền; cho nên \"Trời phù trợ — cát, không gì bất lợi\". Hoàng Đế, Nghiêu, Thuấn chỉ cần thả vạt áo (không phải tự lo liệu) mà thiên hạ được trị; đại khái là lấy ở quẻ Càn, Khôn.",
+                                                  "Đục rỗng gỗ làm thuyền, bào nhọn gỗ làm mái chèo; cái lợi của thuyền chèo là để đi qua những chỗ không thông, đi đến nơi xa mà lợi cho thiên hạ; đại khái là lấy ở quẻ Hoán.",
+                                                  "Thuần hóa trâu để kéo, thuần hóa ngựa để cưỡi, kéo vật nặng đi đến nơi xa mà lợi cho thiên hạ; đại khái là lấy ở quẻ Tùy. Làm cửa lớp trên lớp dưới và gõ mõ canh gác, để đề phòng kẻ lạ đến gây hại; đại khái là lấy ở quẻ Dự.",
+                                                  "Cắt gỗ làm chày, đào đất làm cối; cái lợi của cối chày khiến vạn dân được nhờ; đại khái là lấy ở quẻ Tiểu Quá.",
+                                                  "Gắn dây vào gỗ làm cung, bào nhọn gỗ làm tên; cái lợi của cung tên là để uy phục thiên hạ; đại khái là lấy ở quẻ Khuê.",
+                                                  "Thượng cổ người ta ở trong hang, ở ngoài đồng; thánh nhân đời sau đổi lại, thay bằng nhà cửa; trên có xà nóc, dưới có mái hiên, để che chắn gió mưa; đại khái là lấy ở quẻ Đại Tráng.",
+                                                  "Người xưa khi chôn cất, bọc thi hài bằng nhiều lớp củi, chôn giữa đồng hoang; không đắp mộ, không trồng cây, thời gian để tang không có định số; thánh nhân đời sau đổi lại, thay bằng quan quách; đại khái là lấy ở quẻ Đại Quá.",
+                                                  "Thượng cổ người ta trị dân bằng nút dây; thánh nhân đời sau đổi lại, thay bằng chữ viết và khế ước; trăm quan nhờ đó mà cai trị, vạn dân nhờ đó mà soi xét; đại khái là lấy ở quẻ Quải."
+                                        ]
+                              },
+                              {
+                                        "ten": "第三章",
+                                        "tenTrang": "易傳/繫辭下",
+                                        "revid": 2611136,
+                                        "han": [
+                                                  "是故易者，象也。象也者，像也。彖者，材也。爻也者，效天下之動者也。是故吉凶生而悔吝著也。",
+                                                  "陽卦多陰，陰卦多陽，其故何也？陽卦奇，陰卦偶。其德行何也？陽一君而二民，君子之道也；陰二君而一民，小人之道也。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Cho nên Dịch là tượng. Tượng là cái mô phỏng hình ảnh. Thoán là cái tài (phẩm chất thành ra quẻ). Hào là cái noi theo sự động của thiên hạ. Cho nên cát hung sinh ra, hối tiếc lúng túng hiển hiện.",
+                                                  "Quẻ dương nhiều hào âm, quẻ âm nhiều hào dương, là cớ sao? Quẻ dương lấy số lẻ, quẻ âm lấy số chẵn. Còn đức hạnh của chúng thế nào? Dương là một vua mà hai dân, là đạo quân tử; âm là hai vua mà một dân, là đạo tiểu nhân."
+                                        ]
+                              },
+                              {
+                                        "ten": "第四章",
+                                        "tenTrang": "易傳/繫辭下",
+                                        "revid": 2611136,
+                                        "han": [
+                                                  "易曰：「憧憧往來，朋從爾思。」子曰：「天下何思何慮！天下同歸而殊途，一致而百慮，天下何思何慮！日往則月來，月往則日來，日月相推而明生焉。寒往則暑來，暑往則寒來，寒暑相推而歲成焉。往者，屈也；來者，信也。屈信相感而利生焉。尺蠖之屈，以求信也。龍蛇之蟄，以存身也。精義入神，以致用也。利用安身，以崇德也。過此以往，未之或知也。窮神知化，德之盛也。」",
+                                                  "易曰：「困于石，據于蒺蔾，入于其宮，不見其妻，凶。」子曰：「非所困而困焉，名必辱；非所據而據焉，身必危；既辱且危，死期將至，妻其可得見耶！」",
+                                                  "易曰：「公用射隼于高墉之上，獲之，无不利。」子曰：「隼者，禽也；弓矢者，器也。射之者，人也。君子藏器於身，待時而動，何不利之有。動而不括，是以出而有獲，語成器而動者也。」",
+                                                  "子曰：「小人不恥不仁，不畏不義，不見利不勸，不威不懲，小懲而大誡，此小人之福也。易曰：『履校滅趾，无咎。』此之謂也。善不積不足以成名，惡不積不足以滅身，小人以小善為无益而弗為也，以小惡為无傷而弗去也；故惡積而不可揜，罪大而不可解。易曰：『何校滅耳，凶。』」",
+                                                  "子曰：「危者，安其位者也。亡者，保其存者也。亂者，有其治者也。是故君子安而不忘危，存而不忘亡，治而不忘亂，是以身安而國家可保也。易曰：『其亡其亡，繫于苞桑。』」",
+                                                  "子曰：「德薄而位尊，知小而謀大，力小而任重，鮮不及矣。易曰：『鼎折足，覆公餗，其形渥，凶。』言不勝其任也。」",
+                                                  "子曰：「知幾其神乎！君子上交不諂，下交不瀆，其知幾乎！幾者，動之微，吉之先見者也。君子見幾而作，不俟終日。易曰：『介于石，不終日，貞吉。』介如石焉，寧用終日，斷可識矣。君子知微知彰，知柔知剛，萬夫之望。」",
+                                                  "子曰：「顏氏之子，其殆庶幾乎！有不善，未嘗不知；知之，未嘗復行也。易曰：『不遠復，无祇悔，元吉。』天地絪縕，萬物化醇；男女構精，萬物化生。易曰：『三人行，則損一人；一人行，則得其友。』言致一也。」",
+                                                  "子曰：「君子安其身而後動，易其心而後語，定其交而後求。君子脩此三者，故全也。危以動，則民不與也。懼以語，則民不應也。无交而求，則民不與也。莫之與，則傷之者至矣。易曰：『莫益之，或擊之。立心勿恒，凶。』」"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Dịch nói: \"Lòng xao xuyến tới lui — bè bạn chỉ theo ý nghĩ của mình thôi.\" Khổng tử nói: \"Thiên hạ cần gì phải nghĩ, cần gì phải lo! Thiên hạ cùng về một nơi mà lối đi khác nhau, cùng đến một đích mà trăm mối lo, thì thiên hạ cần gì phải nghĩ, cần gì phải lo! Mặt trời đi thì mặt trăng đến, mặt trăng đi thì mặt trời đến; mặt trời mặt trăng xô đẩy nhau mà ánh sáng sinh ra. Rét đi thì nắng đến, nắng đi thì rét đến; rét nắng xô đẩy nhau mà một năm thành. Cái đi là co lại, cái đến là duỗi ra (chữ 'tín' ở đây thông với chữ 'thân', nghĩa là duỗi). Co duỗi cảm ứng với nhau mà lợi ích sinh ra. Sâu đo (xích hoắc) co mình lại là để chuẩn bị duỗi ra. Rồng rắn ẩn nấp là để giữ thân. Tinh thông nghĩa lý đến chỗ nhập thần là để đem ra ứng dụng. Lấy cái lợi mà an thân là để tôn thêm đức. Vượt lên trên hai điều ấy thì chưa ai biết được. Cùng tận thần diệu mà biết được sự biến hóa, ấy là đức cực thịnh.\"",
+                                                  "Dịch nói: \"Vướng vì đá, tựa vào bãi gai — về đến nhà không thấy vợ: hung.\" Khổng tử nói: \"Không phải chỗ phải bị khốn mà cứ đem thân vào khốn ở đó, thì danh ắt bị nhục; không phải chỗ dựa của mình mà cứ dựa vào đó, thì thân ắt nguy; đã nhục mà lại nguy, ngày chết sắp đến, làm sao còn có thể gặp được vợ!\"",
+                                                  "Dịch nói: \"Bậc công bắn chim ưng trên tường cao — bắt được, không gì bất lợi.\" Khổng tử nói: \"Chim ưng là loài chim; cung tên là dụng cụ. Kẻ bắn là người. Quân tử cất dụng cụ sẵn ở nơi thân, chờ thời mà động, thì có gì là bất lợi. Động mà không vướng víu, cho nên vừa ra tay là có thu được; đây là nói kẻ có dụng cụ đã thành rồi mới động.\"",
+                                                  "Khổng tử nói: \"Tiểu nhân không biết hổ thẹn về sự bất nhân của mình, không biết sợ về sự thiếu nghĩa của mình; không thấy lợi thì không chịu gắng sức, không bị sức ép thì không biết răn mình; bị trừng phạt nhỏ mà được răn dạy cho điều lớn, đó là phúc của tiểu nhân. Dịch nói: 'Đeo cùm che mất ngón chân — không có lỗi lầm.' Nói chính là chuyện này. Thiện không tích thì không đủ để thành danh, ác không tích thì không đủ để hủy thân; tiểu nhân coi điều thiện nhỏ là vô ích nên không làm, coi điều ác nhỏ là vô hại nên không bỏ; vì thế điều ác tích đến mức không che nổi, tội lớn đến mức không thể thoát. Dịch nói: 'Vác cùm che mất tai — hung.'\"",
+                                                  "Khổng tử nói: \"Nguy là hệ quả của kẻ đã từng yên tâm ở vị trí của mình. Mất là hệ quả của kẻ đã từng tưởng mình giữ chắc sự tồn tại. Loạn là hệ quả của kẻ đã từng tự hào về sự thịnh trị của mình. Vì thế quân tử an mà không quên nguy, còn tồn tại mà không quên mất, trị mà không quên loạn; nhờ đó thân được an mà quốc gia được giữ vững. Dịch nói: 'Luôn tự nhủ “sắp mất, sắp mất” — như được buộc chặt vào bụi dâu.'\"",
+                                                  "Khổng tử nói: \"Đức mỏng mà vị trí tôn quý, trí nhỏ mà mưu đồ việc lớn, sức ít mà gánh nặng thì ít khi không vấp phải họa. Dịch nói: 'Đỉnh gãy chân, đổ mất thức ăn của bậc công — hình phạt nặng nề: hung.' Là nói kẻ không đủ sức gánh phận sự của mình.\"",
+                                                  "Khổng tử nói: \"Biết cơ (cơ vi, điểm manh nha của sự việc) thì gần như là thần chăng! Quân tử giao với bậc trên không a dua, giao với kẻ dưới không khinh nhờn, ấy là biết cơ chăng! Cơ là cái vi mô của sự động, là điềm báo trước của điều cát. Quân tử thấy cơ liền hành động, không đợi hết ngày. Dịch nói: 'Kiên định như đá, không đợi hết ngày — giữ chính bền thì cát.' Kiên định như đá, thì cần gì đợi hết ngày, lập tức có thể nhận ra mà quyết đoán. Quân tử biết cái vi mô, biết cái hiển hiện, biết cái nhu, biết cái cương, là người mà vạn người ngưỡng vọng.\"",
+                                                  "Khổng tử nói: \"Cậu con nhà họ Nhan, phỏng chừng đã gần đạt cái cơ ấy rồi chứ! Có điều gì bất thiện thì chưa từng không biết; đã biết thì chưa từng làm lại. Dịch nói: 'Lạc không xa đã quay về — không đến nỗi hối tiếc, đại cát.' Khí trời đất quyện hòa đùn đẩy, muôn vật hóa thành mà thuần hậu; trai gái kết hợp tinh khí, muôn vật hóa sinh ra. Dịch nói: 'Ba người đi thì mất một; một người đi thì được bạn.' Là nói đưa về chỗ thuần nhất.\"",
+                                                  "Khổng tử nói: \"Quân tử an thân rồi mới động; làm cho lòng mình êm dịu rồi mới nói; định chắc quan hệ rồi mới cầu xin. Quân tử tu ba điều này nên được toàn vẹn. Nguy mà động thì dân không ủng hộ. Sợ mà nói thì dân không ứng đáp. Không có quan hệ mà cầu xin thì dân không ủng hộ. Không ai ủng hộ thì những kẻ làm hại mình sẽ đến. Dịch nói: 'Chẳng ai đem lợi cho mình, thậm chí có kẻ đánh mình — lập tâm không bền, hung.'\""
+                                        ]
+                              },
+                              {
+                                        "ten": "第五章",
+                                        "tenTrang": "易傳/繫辭下",
+                                        "revid": 2611136,
+                                        "han": [
+                                                  "子曰：「乾坤，其易之門邪！乾，陽物也；坤，陰物也。陰陽合德，而剛柔有體，以體天地之撰，以通神明之德。」其稱名也，雜而不越，於稽其類，其衰世之意邪！夫易，彰往而察來，而微顯闡幽，開而當名辨物，正言斷辭，則備矣。其稱名也小，其取類也大，其旨遠，其辭文，其言曲而中，其事肆而隱，因貳以濟民行，以明失得之報。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Khổng tử nói: \"Càn Khôn là cánh cửa của Dịch chăng! Càn là vật dương; Khôn là vật âm. Âm dương hợp đức mà cương nhu mới có hình thể, để thể hiện sự tạo tác của trời đất, để thông suốt đức của thần minh.\" Những tên gọi nó dùng thì tạp mà không vượt quá loại; xét đến cái loại của nó, thì chẳng phải là tấm lòng của thời suy bại chăng! Còn Dịch thì làm rõ việc đã qua, soi xét việc sắp đến; làm cho điều kín đáo được hiển hiện, điều u tối được sáng tỏ; mở ra cho đúng tên, phân biệt sự vật; nói ngay chính, quyết đoán bằng lời, thế là đầy đủ. Những tên nó gọi thì nhỏ, cái loại nó lấy thì lớn; ý nó xa, lời nó văn nhã; nói thì uyển chuyển mà trúng, việc thì nêu công khai mà lý thì ẩn; nhờ cả hai (mất và được, cát và hung) mà giúp dân biết đường hành động, để làm rõ quả báo của được và mất."
+                                        ]
+                              },
+                              {
+                                        "ten": "第六章",
+                                        "tenTrang": "易傳/繫辭下",
+                                        "revid": 2611136,
+                                        "han": [
+                                                  "易之興也，其於中古乎！作易者，其有憂患乎！是故：",
+                                                  "履，德之基也。謙，德之柄也。復，德之本也。恒，德之固也。損，德之脩也。益，德之裕也。困，德之辨也。井，德之地也。巽，德之制也。",
+                                                  "履，和而至。謙，尊而光。復，小而辨於物。恒，雜而不厭。損，先難而後易。益，長裕而不没。困，窮而通。井，居其所而遷。巽，稱而隱。",
+                                                  "履，以和行。謙，以制禮。復，以自知。恒，以一德。損，以遠害。益，以興利。困，以寡怨。井，以辯義。巽，以行權。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Sự hưng khởi của Dịch, hẳn là vào thời trung cổ (thời Văn Vương) chăng! Kẻ làm ra Dịch, hẳn là mang nỗi ưu hoạn chăng! Vì thế:",
+                                                  "Lý là nền của đức. Khiêm là cán của đức. Phục là gốc của đức. Hằng là chỗ đức được vững vàng. Tổn là điều giúp đức được tu dưỡng. Ích là điều giúp đức được mở rộng. Khốn là chỗ đức được phân biệt (thử thách). Tỉnh là nơi đức ở. Tốn là điều giúp đức chế định sự việc.",
+                                                  "Lý: hòa mà vẫn đi đến cùng (không a dua theo vật). Khiêm: tôn quý mà sáng láng. Phục: còn nhỏ mà đã phân biệt rõ trong đám vật. Hằng: giữa cảnh tạp mà không mỏi mệt. Tổn: trước khó sau dễ. Ích: nuôi lớn cho rộng rãi mà không mất đi (có dị bản chép là \"không bày đặt\"). Khốn: cùng cực mà thông. Tỉnh: ở nguyên một chỗ mà vẫn chuyển sự nuôi dưỡng đi khắp nơi. Tốn: xứng đáng mà không phô trương.",
+                                                  "Lý: để hành động hòa hợp. Khiêm: để chế định lễ. Phục: để tự biết mình. Hằng: để thuần nhất đức. Tổn: để tránh xa điều hại. Ích: để khởi xướng điều lợi. Khốn: để ít oán trách. Tỉnh: để phân biệt nghĩa. Tốn: để thi hành quyền biến."
+                                        ]
+                              },
+                              {
+                                        "ten": "第七章",
+                                        "tenTrang": "易傳/繫辭下",
+                                        "revid": 2611136,
+                                        "han": [
+                                                  "易之為書也不可遠，為道也屢遷；變動不居，周流六虛，上下无常，剛柔相易，不可為典要，唯變所適。其出入以度，外內使知懼。又明於憂患與故，无有師保，如臨父母。初率其辭而揆其方，既有典常，苟非其人，道不虛行。",
+                                                  "易之為書也，原始要終以為質也。六爻相雜，唯其時物也。其初難知，其上易知，本末也。初辭擬之，卒成之終。若夫雜物撰德，辨是與非，則非其中爻不備。噫，亦要存亡吉凶，則居可知矣。知者觀其彖辭，則思過半矣。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Dịch với tư cách một cuốn sách thì không thể rời xa (không thể lãng quên được); còn với tư cách là đạo thì luôn luôn biến chuyển: biến động không ngụ yên một chỗ, chảy trọn khắp sáu chỗ trống (sáu hào vị), lên xuống không cố định, cương nhu trao đổi cho nhau, không thể lấy làm chuẩn mực cố định, chỉ tùy theo sự biến mà đi đến. Nó khiến người ta ra vào (hành động hay ẩn mình) đều có phép tắc, trong ngoài (ẩn hay hiện) đều biết sợ mà cảnh giác. Nó lại làm rõ cho người ta những nỗi lo âu và nguyên nhân của chúng, nên dù không có thầy bảo ở cạnh dạy dỗ cũng như cha mẹ đang ngự ngay trước mặt. Ban đầu cứ theo lời văn của nó mà đoán lấy phương hướng của đạo, sẽ thấy nó vốn có phép thường; nhưng nếu không phải là người đúng (người hiểu đạo), thì đạo không tự vận hành nơi hư không (phải có người mới hành được đạo).",
+                                                  "Dịch với tư cách một cuốn sách là truy nguyên từ đầu và nắm lấy cuối cùng để làm thành cái thể của nó (mỗi quẻ ắt nêu cả đầu lẫn cuối mới thành thể). Sáu hào giao pha với nhau, mỗi hào chỉ tùy theo thời và sự việc của mình mà thôi. Hào đầu khó biết, hào trên dễ biết — ấy là gốc và ngọn (đầu và cuối) của việc. Lời của hào đầu chỉ phác họa sự việc, đến hào trên mới hoàn thành và kết thúc. Còn như gom các vật, xếp các đức, phân biệt đúng sai, thì nếu không có các hào giữa (bốn hào ở giữa quẻ) thì không thể đầy đủ. Ôi, cũng chỉ cần nắm lấy yếu lý về tồn vong cát hung, thì ngồi yên cũng có thể biết được. Người trí xem thoán từ (lời thoán của quẻ), thì sự suy xét đã được quá nửa."
+                                        ]
+                              },
+                              {
+                                        "ten": "第八章",
+                                        "tenTrang": "易傳/繫辭下",
+                                        "revid": 2611136,
+                                        "han": [
+                                                  "二與四同功而異位，其善不同：二多譽，四多懼，近也。柔之為道，不利近者，其要無咎，其用柔中也。三與五同功而異位，其遇不同：三多凶，五多功，貴賤之等也。其柔危，其剛勝邪？",
+                                                  "《易》之為書也，廣大悉備：有天道焉，有人道焉，有地道焉，兼三材而兩之，故六。六者，非它也，三材之道也。道有變動，故曰爻；爻有等，故曰物；物相雜，故曰文；文不當，故吉凶生焉。",
+                                                  "《易》之興也，其當殷之末世，周之盛德邪！當文王與紂之事邪！是故其辭危，危者使平，易者使傾，其道甚大，百物不廢，懼以終始，其要无咎；此之謂易之道也。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Hào nhị và hào tứ cùng công (cùng là hào vị âm) mà khác vị trí, cái thiện của chúng không như nhau: hào nhị nhiều tiếng khen, hào tứ nhiều lo sợ, vì ở gần (vị quân chủ). Lấy nhu làm đạo thì không lợi cho kẻ ở gần quân chủ (bản Chu Hy có chữ \"xa\" thay cho \"gần\"); cốt yếu là không có lỗi lầm, cái được dùng là ở nhu mà giữ giữa (như hào nhị). Hào tam và hào ngũ cùng công (cùng là hào vị dương) mà khác vị trí, cảnh ngộ của chúng không như nhau: hào tam nhiều hung, hào ngũ nhiều công, ấy là thứ bậc quý tiện của vị trí. Ở hai vị ấy, nếu ở bằng nhu thì nguy, ở bằng cương thì thắng (đủ sức gánh vác) — phải chăng vậy?",
+                                                  "Dịch với tư cách một cuốn sách thì rộng lớn và đầy đủ mọi điều: có đạo trời, có đạo người, có đạo đất; gộp tam tài (trời, người, đất) mà nhân đôi lên, nên thành sáu (hào). Sáu hào ấy chẳng phải gì khác, chính là đạo của tam tài. Đạo có biến hóa dịch chuyển, nên gọi là hào; hào có đẳng cấp (xa gần, quý tiện), nên gọi là vật; vật giao pha với nhau, nên gọi là văn; văn không tương xứng (hào không đúng vị), nên cát hung sinh ra.",
+                                                  "Việc Kinh Dịch được sáng tác hẳn là vào thời mạt vận nhà Ân, khi nhà Chu đang thịnh đức chăng! Hẳn là nhân chuyện vua Văn Vương và vua Trụ chăng! Vì thế lời văn của nó đầy sự cảnh báo về nguy hiểm: kẻ biết lo sợ thì nó khiến được bình an, kẻ khinh nhờn thì nó khiến phải lật đổ. Đạo của nó rất lớn, muôn vật không gì bị bỏ phế; giữ lòng kính sợ từ đầu đến cuối, cốt yếu là không có lỗi lầm — đó gọi là đạo của Dịch."
+                                        ]
+                              },
+                              {
+                                        "ten": "第九章",
+                                        "tenTrang": "易傳/繫辭下",
+                                        "revid": 2611136,
+                                        "han": [
+                                                  "夫乾，天下之至健也；德行恒易以知險。夫坤，天下之至順也；德行恒簡以知阻。能說諸心，能研諸侯之慮，定天下之吉凶，成天下之亹亹者。是故變化云為，吉事有祥，象事知器，占事知來。",
+                                                  "天地設位，聖人成能；人謀鬼謀，百姓與能。八卦以象告，爻彖以情言，剛柔雜居，而吉凶可見矣。變動以利言，吉凶以情遷。是故愛惡相攻而吉凶生，遠近相取而悔吝生，情偽相感而利害生。凡易之情，近而不相得，則凶或害之，悔且吝。",
+                                                  "將叛者其辭慚，中心疑者其辭枝；吉人之辭寡，躁人之辭多；誣善之人其辭游，失其守者其辭屈。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Càn là cái kiện mạnh nhất trong thiên hạ; đức hạnh của nó luôn dễ dàng nên biết được chỗ hiểm trở. Khôn là cái thuận theo nhất trong thiên hạ; đức hạnh của nó luôn giản dị nên biết được chỗ trở ngại. Dịch có thể làm cho mọi lòng người vui vẻ, có thể làm cho mưu tính của chư hầu thêm sâu sắc (Chu Hy cho hai chữ \"chư hầu\" là chữ dư, hiểu là: suy xét kỹ mọi mưu tính), định được cát hung của thiên hạ, thành tựu được những việc cần mẫn không ngừng của thiên hạ. Vì thế, trong mọi sự biến hóa, lời nói và việc làm, việc cát (việc lành) thì có điềm lành; xem tượng của sự việc thì biết cách tạo nên khí cụ; bói xét sự việc thì biết được điều sắp đến.",
+                                                  "Trời đất an đặt vị trí, thánh nhân hoàn thành công năng (làm ra Dịch để thành toàn cái năng của trời đất); cùng người mưu tính, cùng quỷ thần mưu tính (qua bói), trăm họ cũng được tham dự vào công năng ấy. Bát quái dùng tượng để báo cho người ta, hào từ và thoán từ nói lên theo tình lý, cương nhu ở lẫn với nhau, mà cát hung có thể thấy được. Sự biến động được nói lên bằng cái lợi (biến cho thông thì được lợi), cát hung chuyển theo cái tình (tâm tình con người). Vì thế yêu và ghét công kích lẫn nhau thì cát hung sinh ra, những hào xa gần cậy lấy lẫn nhau thì hối tiếc và lúng túng sinh ra, thật và giả cảm với nhau thì lợi và hại sinh ra. Xét cái tình của Dịch: những hào ở gần nhau mà không hòa hợp được với nhau, thì hoặc là hung, hoặc bị hại, hoặc hối tiếc và lúng túng.",
+                                                  "Kẻ sắp phản bội thì lời nói xấu hổ; kẻ trong lòng nghi ngờ thì lời nói phân nhánh (lắp bắp, không nhất quán). Người lành thì nói ít, kẻ nôn nóng thì nói nhiều. Kẻ vu khống người thiện thì lời nói bồng bềnh (hư vô, không chốt); kẻ đánh mất điều mình giữ thì lời nói khuất phục (yếu đuối, không dám nói đến cùng)."
+                                        ]
+                              }
+                    ],
+                    "tuQuai": [
+                              {
+                                        "ten": "上篇",
+                                        "tenTrang": "易傳/序卦",
+                                        "revid": 2611127,
+                                        "han": [
+                                                  "有天地，然後萬物生焉。",
+                                                  "盈天地之間者，唯萬物，故受之以屯；屯者盈也，屯者物之始生也。",
+                                                  "物生必蒙，故受之以蒙；蒙者蒙也，物之穉也。",
+                                                  "物穉不可不養也，故受之以需；需者飲食之道也。",
+                                                  "飲食必有訟，故受之以訟。",
+                                                  "訟必有眾起，故受之以師；師者眾也。",
+                                                  "眾必有所比，故受之以比；比者比也。",
+                                                  "比必有所畜也，故受之以小畜。",
+                                                  "物畜然後有禮，故受之以履。",
+                                                  "履而泰，然後安，故受之以泰；泰者通也。",
+                                                  "物不可以終通，故受之以否。",
+                                                  "物不可以終否，故受之以同人。",
+                                                  "與人同者，物必歸焉，故受之以大有。",
+                                                  "有大者不可以盈，故受之以謙。",
+                                                  "有大而能謙，必豫，故受之以豫。",
+                                                  "豫必有隨，故受之以隨。",
+                                                  "以喜隨人者，必有事，故受之以蠱；蠱者事也。",
+                                                  "有事而后可大，故受之以臨；臨者大也。",
+                                                  "物大然後可觀，故受之以觀。",
+                                                  "可觀而后有所合，故受之以噬嗑；嗑者合也。",
+                                                  "物不可以苟合而已，故受之以賁；賁者飾也。",
+                                                  "致飾然後亨，則盡矣，故受之以剝；剝者剝也。",
+                                                  "物不可以終盡，剝窮上反下，故受之以復。",
+                                                  "復則不妄矣，故受之以无妄。",
+                                                  "有无妄然後可畜，故受之以大畜。",
+                                                  "物畜然後可養，故受之以頤；頤者養也。",
+                                                  "不養則不可動，故受之以大過。",
+                                                  "物不可以終過，故受之以坎；坎者陷也。",
+                                                  "陷必有所麗，故受之以離；離者麗也。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Có trời đất, rồi sau đó muôn vật mới sinh ra.",
+                                                  "Đầy khắp giữa trời đất chỉ có muôn vật, nên tiếp đó bằng quẻ Truân; Truân là đầy, Truân là lúc muôn vật mới bắt đầu sinh ra.",
+                                                  "Vật sinh ra ắt còn mờ mịt, nên tiếp đó bằng quẻ Mông; Mông là mờ mịt, là thuở vật còn non nớt.",
+                                                  "Vật còn non nớt thì không thể không được nuôi dưỡng, nên tiếp đó bằng quẻ Cần; Cần là đạo ăn uống.",
+                                                  "Có ăn uống thì ắt có tranh chấp (kiện tụng), nên tiếp đó bằng quẻ Tụng.",
+                                                  "Có tranh chấp thì ắt có đám đông nổi lên, nên tiếp đó bằng quẻ Sư; Sư là đám đông.",
+                                                  "Có đám đông thì ắt có sự thân cận, dựa vào nhau, nên tiếp đó bằng quẻ Tỷ; Tỷ là thân cận.",
+                                                  "Thân cận nhau rồi thì ắt có sự tụ chứa, nên tiếp đó bằng quẻ Tiểu Súc.",
+                                                  "Muôn vật đã tụ chứa rồi thì mới có lễ, nên tiếp đó bằng quẻ Lý.",
+                                                  "Có lễ mà được thái hòa, sau đó mới yên ổn, nên tiếp đó bằng quẻ Thái; Thái là thông suốt.",
+                                                  "Sự vật không thể thông suốt mãi, nên tiếp đó bằng quẻ Bĩ.",
+                                                  "Sự vật không thể bế tắc mãi, nên tiếp đó bằng quẻ Đồng Nhân.",
+                                                  "Kẻ đồng lòng với người thì muôn vật ắt quy về, nên tiếp đó bằng quẻ Đại Hữu.",
+                                                  "Người có cái lớn thì không được để đầy tràn (thỏa mãn quá mức), nên tiếp đó bằng quẻ Khiêm.",
+                                                  "Có cái lớn mà lại biết khiêm thì ắt được an vui, nên tiếp đó bằng quẻ Dự.",
+                                                  "Được an vui thì ắt có kẻ theo về, nên tiếp đó bằng quẻ Tùy.",
+                                                  "Vui vẻ mà theo người thì ắt có việc phát sinh, nên tiếp đó bằng quẻ Cổ; Cổ là sự việc.",
+                                                  "Có việc rồi thì mới có thể lớn lên, nên tiếp đó bằng quẻ Lâm; Lâm là to lớn.",
+                                                  "Vật đã lớn rồi thì đáng xem (đáng được ngắm), nên tiếp đó bằng quẻ Quán.",
+                                                  "Đã đáng xem rồi thì có sự hợp lại, nên tiếp đó bằng quẻ Phệ Hạp; Hạp là hợp.",
+                                                  "Sự vật không thể chỉ hợp lại một cách tuỳ tiện rồi thôi, nên tiếp đó bằng quẻ Bí; Bí là trang trí.",
+                                                  "Trang điểm đến cùng rồi thì hanh thông, nhưng như thế là cũng đã hết (cùng cực), nên tiếp đó bằng quẻ Bác; Bác là bóc mất.",
+                                                  "Sự vật không thể cùng tận mãi; bóc hết ở bậc trên thì quay lại bậc dưới, nên tiếp đó bằng quẻ Phục.",
+                                                  "Đã trở lại đúng đạo thì không còn vọng động, nên tiếp đó bằng quẻ Vô Vọng.",
+                                                  "Có được sự không vọng rồi thì mới có thể tụ chứa nhiều, nên tiếp đó bằng quẻ Đại Súc.",
+                                                  "Đã tụ chứa rồi thì mới có thể nuôi dưỡng, nên tiếp đó bằng quẻ Di; Di là nuôi dưỡng.",
+                                                  "Không nuôi dưỡng thì không thể hành động, nên tiếp đó bằng quẻ Đại Quá (ý nói nuôi dưỡng phải vượt mức thường).",
+                                                  "Sự vật không thể vượt quá mãi, nên tiếp đó bằng quẻ Khảm; Khảm là rơi vào hố.",
+                                                  "Rơi xuống thì ắt phải có chỗ bám víu, nên tiếp đó bằng quẻ Ly; Ly là bám víu."
+                                        ]
+                              },
+                              {
+                                        "ten": "下篇",
+                                        "tenTrang": "易傳/序卦",
+                                        "revid": 2611127,
+                                        "han": [
+                                                  "有天地然後有萬物，有萬物然後有男女，有男女然後有夫婦，有夫婦然後有父子，有父子然後有君臣，有君臣然後有上下，有上下然後禮儀有所錯。",
+                                                  "夫婦之道，不可以不久也，故受之以恆；恆者久也。",
+                                                  "物不可以久居其所，故受之以遯；遯者退也。",
+                                                  "物不可終遯，故受之以大壯。",
+                                                  "物不可以終壯，故受之以晉；晉者進也。",
+                                                  "進必有所傷，故受之以明夷；夷者傷也。",
+                                                  "傷於外者，必反其家，故受之以家人。",
+                                                  "家道窮必乖，故受之以睽；睽者乖也。",
+                                                  "乖必有難，故受之以蹇；蹇者難也。",
+                                                  "物不可終難，故受之以解；解者緩也。",
+                                                  "緩必有所失，故受之以損。",
+                                                  "損而不已，必益，故受之以益。",
+                                                  "益而不已，必決，故受之以夬；夬者決也。",
+                                                  "決必有所遇，故受之以姤；姤者遇也。",
+                                                  "物相遇而后聚，故受之以萃；萃者聚也。",
+                                                  "聚而上者，謂之升，故受之以升。",
+                                                  "升而不已，必困，故受之以困。",
+                                                  "困乎上者，必反下，故受之以井。",
+                                                  "井道不可不革，故受之以革。",
+                                                  "革物者莫若鼎，故受之以鼎。",
+                                                  "主器者莫若長子，故受之以震；震者動也。",
+                                                  "物不可以終動，止之，故受之以艮；艮者止也。",
+                                                  "物不可以終止，故受之以漸；漸者進也。",
+                                                  "進必有所歸，故受之以歸妹。",
+                                                  "得其所歸者必大，故受之以豐；豐者大也。",
+                                                  "窮大者必失其居，故受之以旅。",
+                                                  "旅而無所容，故受之以巽；巽者入也。",
+                                                  "入而后說之，故受之以兌；兌者說也。",
+                                                  "說而后散之，故受之以渙；渙者離也。",
+                                                  "物不可以終離，故受之以節。",
+                                                  "節而信之，故受之以中孚。",
+                                                  "有其信者，必行之，故受之以小過。",
+                                                  "有過物者，必濟，故受之既濟。",
+                                                  "物不可窮也，故受之以未濟；終焉。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Có trời đất rồi mới có muôn vật; có muôn vật rồi mới có trai gái; có trai gái rồi mới có vợ chồng; có vợ chồng rồi mới có cha con; có cha con rồi mới có vua tôi; có vua tôi rồi mới có bậc trên bậc dưới; có bậc trên bậc dưới rồi mới có chỗ đặt lễ nghi.",
+                                                  "Đạo vợ chồng không thể không bền lâu, nên tiếp đó bằng quẻ Hằng; Hằng là bền lâu.",
+                                                  "Sự vật không thể ở mãi một chỗ, nên tiếp đó bằng quẻ Độn; Độn là lùi.",
+                                                  "Sự vật không thể lùi mãi, nên tiếp đó bằng quẻ Đại Tráng.",
+                                                  "Sự vật không thể mạnh mãi mãi, nên tiếp đó bằng quẻ Tấn; Tấn là tiến.",
+                                                  "Tiến lên ắt có chỗ bị tổn thương, nên tiếp đó bằng quẻ Minh Di; Di là tổn thương.",
+                                                  "Bị tổn thương bên ngoài thì ắt quay về nhà, nên tiếp đó bằng quẻ Gia Nhân.",
+                                                  "Đạo gia đình đến chỗ cùng thì ắt sinh trái ngang, nên tiếp đó bằng quẻ Khuê; Khuê là trái ngang.",
+                                                  "Trái ngang thì ắt sinh gian nan, nên tiếp đó bằng quẻ Kiển; Kiển là gian nan.",
+                                                  "Sự vật không thể gian nan mãi, nên tiếp đó bằng quẻ Giải; Giải là nới lỏng (thư giãn).",
+                                                  "Nới lỏng thì ắt có chỗ hao mất, nên tiếp đó bằng quẻ Tổn.",
+                                                  "Bớt mãi thì ắt đến lúc được thêm, nên tiếp đó bằng quẻ Ích.",
+                                                  "Thêm mãi thì ắt đầy tràn mà phải quyết (tràn ra), nên tiếp đó bằng quẻ Quải; Quải là quả quyết.",
+                                                  "Đã quyết rồi thì ắt có sự gặp gỡ, nên tiếp đó bằng quẻ Cấu; Cấu là gặp gỡ.",
+                                                  "Muôn vật gặp nhau rồi mới tụ họp, nên tiếp đó bằng quẻ Tụy; Tụy là tụ họp.",
+                                                  "Tụ họp rồi đi lên, gọi là thăng, nên tiếp đó bằng quẻ Thăng.",
+                                                  "Thăng mãi thì ắt cùng túng, nên tiếp đó bằng quẻ Khốn.",
+                                                  "Bị cùng ở trên thì ắt quay xuống dưới, nên tiếp đó bằng quẻ Tỉnh.",
+                                                  "Đạo của cái giếng không thể không đổi mới (sửa sang), nên tiếp đó bằng quẻ Cách.",
+                                                  "Muốn cải tạo sự vật thì không gì bằng chiếc đỉnh, nên tiếp đó bằng quẻ Đỉnh.",
+                                                  "Người giữ chiếc đỉnh (trọng khí của tông miếu) thì không ai bằng con trai trưởng, nên tiếp đó bằng quẻ Chấn; Chấn là động.",
+                                                  "Sự vật không thể cứ động mãi, phải khiến nó dừng lại, nên tiếp đó bằng quẻ Cấn; Cấn là dừng.",
+                                                  "Sự vật không thể dừng mãi, nên tiếp đó bằng quẻ Tiệm; Tiệm là tiến dần.",
+                                                  "Tiến lên ắt có chỗ quy về, nên tiếp đó bằng quẻ Quy Muội.",
+                                                  "Được chỗ quy về thì ắt lớn mạnh, nên tiếp đó bằng quẻ Phong; Phong là to lớn (no đầy).",
+                                                  "To lớn đến cùng cực thì ắt mất chỗ ở, nên tiếp đó bằng quẻ Lữ.",
+                                                  "Lữ khách không có chỗ dung thân thì phải đi vào, nên tiếp đó bằng quẻ Tốn; Tốn là đi vào.",
+                                                  "Đã đi vào rồi thì được vui vẻ, nên tiếp đó bằng quẻ Đoài; Đoài là vui vẻ.",
+                                                  "Vui vẻ rồi thì trải tan ra, nên tiếp đó bằng quẻ Hoán; Hoán là tan ra (xa cách).",
+                                                  "Sự vật không thể tan tác mãi, nên tiếp đó bằng quẻ Tiết.",
+                                                  "Có tiết độ mà giữ được lòng tin, nên tiếp đó bằng quẻ Trung Phu.",
+                                                  "Có được lòng tin ấy thì ắt đem ra thực hành, nên tiếp đó bằng quẻ Tiểu Quá.",
+                                                  "Có cái vượt hơn người thường thì ắt thành sự, nên tiếp đó bằng quẻ Ký Tế.",
+                                                  "Sự vật không thể nào cùng tận, nên tiếp đó bằng quẻ Vị Tế; đến đây là hết."
+                                        ]
+                              }
+                    ],
+                    "thuyetQuai": [
+                              {
+                                        "ten": "第一章",
+                                        "tenTrang": "易傳/說卦",
+                                        "revid": 2614055,
+                                        "han": [
+                                                  "昔者，聖人之作《易》也，幽贊於神明而生蓍。參天兩地而倚數，觀變於陰陽而立卦；發揮於剛柔而生爻；和順於道德而理於義；窮理盡性以至於命。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Xưa kia, khi thánh nhân làm ra Kinh Dịch, ngài âm thầm phụ giúp công hóa dục của thần minh mà sinh ra phép dùng cỏ thi (để bói). Lấy số ba của trời, số hai của đất mà dựa vào đó để lập số (bảy, tám, chín, sáu), quan sát sự biến hóa của âm dương mà lập ra quẻ; phát huy sự biến động ở cương nhu mà sinh ra hào; hòa thuận với đạo và đức mà làm cho mọi việc được sắp đặt theo nghĩa; cùng hết lý, tận hết tính, mà đi đến chỗ mệnh."
+                                        ]
+                              },
+                              {
+                                        "ten": "第二章",
+                                        "tenTrang": "易傳/說卦",
+                                        "revid": 2614055,
+                                        "han": [
+                                                  "昔者，聖人之作《易》也，將以順性命之理。是以立天之道，曰陰與陽；立地之道，曰柔與剛；立人之道，曰仁與義。兼三才而兩之，故易六畫而成卦。分陰分陽，迭用柔剛，故易六位而成章。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Xưa kia, thánh nhân làm ra Kinh Dịch là để thuận theo lý của tính và mệnh. Vì thế, lập đạo của trời thì gọi là âm và dương; lập đạo của đất thì gọi là nhu và cương; lập đạo của người thì gọi là nhân và nghĩa. Gộp cả ba tài (trời, đất, người) mà nhân đôi lên, nên Dịch dùng sáu vạch mà thành quẻ. Phân ra vị âm, vị dương, thay nhau dùng hào nhu, hào cương, nên Dịch dùng sáu vị mà thành văn chương."
+                                        ]
+                              },
+                              {
+                                        "ten": "第三章",
+                                        "tenTrang": "易傳/說卦",
+                                        "revid": 2614055,
+                                        "han": [
+                                                  "天地定位，山澤通氣，雷風相薄，水火不相射。八卦相錯，數往者順，知來者逆。是故易逆數也。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Trời đất xác định vị trí, núi với đầm thông khí với nhau, sấm với gió xô đẩy vào nhau, nước với lửa không bài trừ nhau. Bát quái giao xen với nhau: đếm việc đã qua thì đi xuôi, biết việc sắp đến thì đi ngược. Vì thế, Dịch là phép đếm ngược (để đoán trước điều chưa đến)."
+                                        ]
+                              },
+                              {
+                                        "ten": "第四章",
+                                        "tenTrang": "易傳/說卦",
+                                        "revid": 2614055,
+                                        "han": [
+                                                  "雷以動之，風以散之，雨以潤之，日以烜之，艮以止之，兌以說之，乾以君之，坤以藏之。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Sấm dùng để làm cho (muôn vật) động, gió dùng để làm cho tán tỏa, mưa dùng để làm cho ẩm nhuận, mặt trời dùng để làm cho khô ấm, Cấn dùng để làm cho dừng lại, Đoài dùng để làm cho vui vẻ, Càn dùng để làm chủ tể, Khôn dùng để cất giữ."
+                                        ]
+                              },
+                              {
+                                        "ten": "第五章",
+                                        "tenTrang": "易傳/說卦",
+                                        "revid": 2614055,
+                                        "han": [
+                                                  "帝出乎震，齊乎巽，相見乎離，致役乎坤，說言乎兌，戰乎乾，勞乎坎，成言乎艮。",
+                                                  "萬物出乎震，震，東方也。",
+                                                  "齊乎巽，巽，東南也，齊也者，言萬物之潔齊也。",
+                                                  "離也者，明也，萬物皆相見，南方之卦也。聖人南面而聽天下，嚮明而治，蓋取諸此也。",
+                                                  "坤也者，地也，萬物皆致養焉，故曰致役乎坤。",
+                                                  "兌，正秋也。萬物之所說也。故曰說；言乎兌。",
+                                                  "戰乎乾，乾，西北之卦也。言陰陽相薄也。",
+                                                  "坎者，水也，正北方之卦也，勞卦也，萬物之所歸也，故曰勞乎坎。",
+                                                  "艮，東北之卦也，萬物之所成，終而所成始也，故曰成言乎艮。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Thiên đế (Đế, chủ tể sự sinh thành của muôn vật) xuất hiện ở Chấn, làm cho muôn vật chỉnh tề ở Tốn, cho muôn vật thấy nhau ở Ly, dốc công nuôi dưỡng ở Khôn, vui vẻ mà nói ở Đoài, giao tranh ở Càn, cần lao ở Khảm, tròn thành ở Cấn.",
+                                                  "Muôn vật sinh ra ở Chấn; Chấn là (quẻ của) phương Đông.",
+                                                  "(Muôn vật) chỉnh tề ở Tốn; Tốn là (quẻ của) phương Đông Nam; nói “chỉnh tề” là nói muôn vật đều sạch sẽ, đồng đều.",
+                                                  "Còn Ly là sáng, muôn vật đều thấy nhau, là quẻ của phương Nam. Thánh nhân ngồi quay mặt về phương Nam mà nghe chính sự thiên hạ, hướng về phía sáng mà trị nước — đại khái là lấy ở chỗ này.",
+                                                  "Còn Khôn là đất, muôn vật đều nhờ đó mà được nuôi thành, nên nói là dốc công (nuôi dưỡng) ở Khôn.",
+                                                  "Đoài là đúng giữa mùa thu. Là chỗ muôn vật đều vui thích. Vì thế nói là “vui”; là lời nói về Đoài.",
+                                                  "Giao tranh ở Càn; Càn là quẻ của phương Tây Bắc. Nói rằng (ở đó) âm dương xô đẩy vào nhau.",
+                                                  "Khảm là nước, là quẻ của chính phương Bắc, là quẻ cần lao, là chỗ muôn vật quay về, nên nói là cần lao ở Khảm.",
+                                                  "Cấn là quẻ của phương Đông Bắc, là chỗ muôn vật được thành tựu: vừa là nơi kết thúc, vừa là nơi bắt đầu, nên nói là tròn thành ở Cấn."
+                                        ]
+                              },
+                              {
+                                        "ten": "第六章",
+                                        "tenTrang": "易傳/說卦",
+                                        "revid": 2614055,
+                                        "han": [
+                                                  "神也者。妙萬物而為言者也。",
+                                                  "動萬物者，莫疾乎雷。",
+                                                  "橈萬物者，莫疾乎風。",
+                                                  "燥萬物者，莫熯乎火。",
+                                                  "說萬物者，莫說乎澤。",
+                                                  "潤萬物者，莫潤乎水。",
+                                                  "終萬物、始萬物者，莫盛乎艮。",
+                                                  "故水火相逮，雷風不相悖，山澤通氣，然後能變化，既成萬物也。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Nói “thần”. Là nói về cái làm cho muôn vật biến hóa diệu vợi (không biết vậy mà vậy).",
+                                                  "Xét cái làm muôn vật động, không gì nhanh bằng sấm.",
+                                                  "Xét cái làm muôn vật cong nghiêng (tán tỏa), không gì nhanh bằng gió.",
+                                                  "Xét cái làm muôn vật khô ráo, không gì bằng lửa.",
+                                                  "Xét cái làm muôn vật vui vẻ, không gì bằng đầm.",
+                                                  "Xét cái làm muôn vật ẩm nhuận, không gì bằng nước.",
+                                                  "Xét cái kết thúc muôn vật và khởi sinh muôn vật, không gì thịnh bằng Cấn.",
+                                                  "Vì thế, nước với lửa đến với nhau, sấm với gió không trái nghịch nhau, núi với đầm thông khí với nhau; sau đó mới có thể biến hóa, mà hoàn thành cả muôn vật."
+                                        ]
+                              },
+                              {
+                                        "ten": "第七章",
+                                        "tenTrang": "易傳/說卦",
+                                        "revid": 2614055,
+                                        "han": [
+                                                  "乾，健也。坤，順也。震，動也。巽，入也。坎，陷也。離，麗也。艮，止也。兌，說也。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Càn là kiện (cương khỏe không ngớt). Khôn là thuận. Chấn là động. Tốn là nhập (thấm vào, lọt vào khắp nơi). Khảm là hạm (rơi xuống chỗ hiểm). Ly là lệ (bám vào, nương tựa). Cấn là chỉ (dừng lại). Đoài là duyệt (vui vẻ)."
+                                        ]
+                              },
+                              {
+                                        "ten": "第八章",
+                                        "tenTrang": "易傳/說卦",
+                                        "revid": 2614055,
+                                        "han": [
+                                                  "乾為馬，坤為牛，震為龍，巽為雞，坎為豕，離為雉，艮為狗，兌為羊。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Càn là ngựa, Khôn là trâu, Chấn là rồng, Tốn là gà, Khảm là lợn, Ly là chim trĩ, Cấn là chó, Đoài là dê."
+                                        ]
+                              },
+                              {
+                                        "ten": "第九章",
+                                        "tenTrang": "易傳/說卦",
+                                        "revid": 2614055,
+                                        "han": [
+                                                  "乾為首，坤為腹，震為足，巽為股，坎為耳，離為目，艮為手，兌為口。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Càn là đầu, Khôn là bụng, Chấn là chân, Tốn là đùi, Khảm là tai, Ly là mắt, Cấn là tay, Đoài là miệng."
+                                        ]
+                              },
+                              {
+                                        "ten": "第十章",
+                                        "tenTrang": "易傳/說卦",
+                                        "revid": 2614055,
+                                        "han": [
+                                                  "乾，天也，故稱乎父；坤，地也，故稱乎母；",
+                                                  "震一索而得男，故謂之長男；巽一索而得女，故謂之長女；",
+                                                  "坎再索而得男，故謂之中男；離再索而得女，故謂之中女；",
+                                                  "艮三索而得男，故謂之少男；兌三索而得女，故謂之少女。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Càn là trời, nên gọi là cha; Khôn là đất, nên gọi là mẹ;",
+                                                  "Chấn là (Khôn) cầu xin một lần mà được con trai, nên gọi là trưởng nam; Tốn là (Càn) cầu xin một lần mà được con gái, nên gọi là trưởng nữ;",
+                                                  "Khảm là (Khôn) cầu xin lần thứ hai mà được con trai, nên gọi là trung nam; Ly là (Càn) cầu xin lần thứ hai mà được con gái, nên gọi là trung nữ;",
+                                                  "Cấn là (Khôn) cầu xin lần thứ ba mà được con trai, nên gọi là thiếu nam; Đoài là (Càn) cầu xin lần thứ ba mà được con gái, nên gọi là thiếu nữ."
+                                        ]
+                              },
+                              {
+                                        "ten": "第十一章",
+                                        "tenTrang": "易傳/說卦",
+                                        "revid": 2614055,
+                                        "han": [
+                                                  "乾為天、為圜、為君、為父、為玉、為金、為寒、為冰、為大赤、為良馬、為老馬、為瘠馬、為駁馬、為木果。",
+                                                  "坤為地、為母、為布、為釜、為吝嗇、為均、為子母牛、為大輿、為文、為眾、為柄。",
+                                                  "其於地也為黑。",
+                                                  "震為雷、為龍、為玄黃、為敷、為大涂、為長子、為決躁、為蒼筤竹、為萑葦。",
+                                                  "其於馬也，為善鳴、為馵足，為的顙。",
+                                                  "其於稼也，為反生。",
+                                                  "其究為健，為蕃鮮。",
+                                                  "巽為木、為風、為長女、為繩直、為工、為白、為長、為高、為進退、為不果、為臭。",
+                                                  "其於人也，為寡髮、為廣顙、為多白眼、為近利市三倍。",
+                                                  "其究為躁卦。",
+                                                  "坎為水、為溝瀆、為隱伏、為矯輮、為弓輪。",
+                                                  "其於人也，為加憂、為心病、為耳痛、為血卦、為赤。",
+                                                  "其於馬也，為美脊、為亟心、為下首、為薄蹄、為曳。",
+                                                  "其於輿也，為多眚、為通、為月、為盜。",
+                                                  "其於木也，為堅多心。",
+                                                  "離為火、為日、為電、為中女、為甲冑、為戈兵。",
+                                                  "其於人也，為大腹、為乾卦、為鱉、為蟹、為蠃、為蚌、為龜。",
+                                                  "其於木也，為科上槁。",
+                                                  "艮為山、為徑路、為小石、為門闕、為果蓏、為閽寺、為指、為狗、為鼠、為黔喙之屬。",
+                                                  "其於木也，為堅多節。",
+                                                  "兌為澤、為少女、為巫、為口舌、為毀折、為附決。",
+                                                  "其於地也，為剛鹵，為妾、為羊。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Càn là trời, là hình tròn, là vua, là cha, là ngọc, là vàng (kim loại), là lạnh, là băng, là màu đỏ thắm, là ngựa tốt, là ngựa già, là ngựa gầy, là ngựa vằn, là quả cây.",
+                                                  "Khôn là đất, là mẹ, là vải vóc, là cái nồi, là sự hẹp hòi, là sự đồng đều, là bò mẹ cùng bò con, là cỗ xe lớn, là hoa văn, là đám đông, là cán (gốc để nắm muôn vật).",
+                                                  "Xét về đất, là màu đen.",
+                                                  "Chấn là sấm, là rồng, là màu huyền hoàng (xanh thẫm pha vàng), là sự lan tỏa (mầm mọc khắp nơi), là con đường lớn, là trưởng tử, là tính bồng bột quyết liệt, là tre non màu xanh, là lau sậy.",
+                                                  "Xét về ngựa, là (ngựa) hay hý, là chân sau trắng, là trán trắng.",
+                                                  "Xét về cây trồng, là loại mọc ngược (mầm bật lên, đội vỏ hạt mà ra).",
+                                                  "Đến chỗ cùng cực, thì là kiện (mạnh mẽ không ngớt), là sự tươi tốt rực rỡ.",
+                                                  "Tốn là cây, là gió, là trưởng nữ, là dây dọi thẳng, là người thợ, là màu trắng, là cái dài, là cái cao, là tiến lui (chần chừ), là không quả quyết, là mùi (hương khí theo gió).",
+                                                  "Xét về người, là (người) tóc thưa, trán rộng, nhiều lòng trắng mắt, là kẻ mưu lợi trước mắt (buôn bán được lời gấp ba).",
+                                                  "Đến chỗ cùng cực, là quẻ nóng vội.",
+                                                  "Khảm là nước, là mương rãnh, là sự ẩn náu, là sự uốn nắn (làm thẳng cái cong, làm cong cái thẳng), là cung tên và bánh xe.",
+                                                  "Xét về người, là (người) thêm lo âu, bệnh lòng, đau tai; là quẻ của máu, là màu đỏ.",
+                                                  "Xét về ngựa, là (ngựa) lưng đẹp, tính vội vàng, cúi đầu, móng mỏng, (dáng đi) kéo lê.",
+                                                  "Xét về xe, là (xe) nhiều tai họa (hay hỏng hóc); là sự thông suốt, là mặt trăng, là kẻ trộm cắp.",
+                                                  "Xét về cây, là cây cứng, nhiều lõi (lõi chắc).",
+                                                  "Ly là lửa, là mặt trời, là chớp, là trung nữ, là giáp mũ (áo giáp và mũ), là vũ khí.",
+                                                  "Xét về người, là (người) bụng to; là quẻ khô (cái làm cho khô ráo); là con ba ba, con cua, con ốc, con trai, con rùa.",
+                                                  "Xét về cây, là cây rỗng ruột mà phần trên khô.",
+                                                  "Cấn là núi, là lối mòn, là hòn đá nhỏ, là cổng (với đài hai bên), là quả cây cùng quả mọc trên cỏ (dưa, bầu), là kẻ gác cửa, là ngón tay, là chó, là chuột, là các loài mõm đen.",
+                                                  "Xét về cây, là cây cứng, nhiều đốt.",
+                                                  "Đoài là đầm, là thiếu nữ, là thầy cúng (người giao thiệp với thần linh), là miệng lưỡi (lời ăn tiếng nói), là sự vỡ gãy, là cái bám vào mà rồi tách rời (quả chín rụng khỏi cành).",
+                                                  "Xét về đất, là đất cứng mặn; lại là người thiếp, là con dê."
+                                        ]
+                              }
+                    ],
+                    "tapQuai": [
+                              {
+                                        "ten": "一篇",
+                                        "tenTrang": "易傳/雜卦",
+                                        "revid": 2611129,
+                                        "han": [
+                                                  "乾剛坤柔，比樂師憂。",
+                                                  "臨、觀之義，或與或求。",
+                                                  "屯見而不失其居，蒙雜而著。",
+                                                  "震起也，艮止也。",
+                                                  "損、益，盛衰之始也。",
+                                                  "大畜時也，无妄災也。",
+                                                  "萃聚，而升不來也。",
+                                                  "謙輕，而豫怠也。",
+                                                  "噬嗑食也，賁无色也。",
+                                                  "兌見，而巽伏也。",
+                                                  "隨无故也，蠱則飭也。",
+                                                  "剝爛也，復反也。",
+                                                  "晉晝也，明夷誅也。",
+                                                  "井通，而困相遇也。",
+                                                  "咸速也，恒久也。",
+                                                  "渙離也，節止也。",
+                                                  "解緩也，蹇難也。",
+                                                  "睽外也，家人內也。",
+                                                  "否、泰，反其類也。",
+                                                  "大壯則止，遯則退也。",
+                                                  "大有眾也，同人親也。",
+                                                  "革去故也，鼎取新也。",
+                                                  "小過過也，中孚信也。",
+                                                  "豐多故也，親寡旅也。",
+                                                  "離上，而坎下也。",
+                                                  "小畜寡也，履不處也。",
+                                                  "需不進也，訟不親也。",
+                                                  "大過顛也，姤遇也，柔遇剛也。",
+                                                  "漸女歸待男行也，頤養正也，既濟定也。",
+                                                  "歸妹女之終也，未濟男之窮也。",
+                                                  "夬決也，剛決柔也。君子道長，小人道消也。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Càn cương, Khôn nhu; Tỷ (thân cận) thì vui, Sư (dùng đông người) thì lo.",
+                                                  "Nghĩa của Lâm và Quán là hoặc cho đi, hoặc cầu xin.",
+                                                  "Truân là hiện ra mà không mất chỗ ở của mình, Mông là hỗn tạp (còn mờ mịt) mà sáng tỏ.",
+                                                  "Chấn là dấy lên, Cấn là dừng lại.",
+                                                  "Tổn và Ích là khởi đầu của thịnh và suy.",
+                                                  "Đại Súc là đúng thời, Vô Vọng là (gặp) tai họa (dù không vọng động, tai họa vẫn từ ngoài đến).",
+                                                  "Tụy là tụ họp, còn Thăng là không quay về (đang đi lên thì không trở lại).",
+                                                  "Khiêm là nhẹ (không tự coi trọng mình), còn Dự là lơi lỏng (buông xuôi).",
+                                                  "Phệ Hạp là ăn, Bí là không màu sắc (không nhất định một màu).",
+                                                  "Đoài là hiện ra, còn Tốn là ẩn phục.",
+                                                  "Tùy là không bám vào cái cũ, còn Cổ thì phải chấn chỉnh.",
+                                                  "Bác là mục nát (vật chín thì bong ra), Phục là trở về.",
+                                                  "Tấn là ban ngày, Minh Di là bị tổn thương.",
+                                                  "Tỉnh là thông suốt, còn Khốn là (cương nhu) gặp nhau (mà cương bị che lấp).",
+                                                  "Hàm là mau (cảm ứng tức thì), Hằng là lâu.",
+                                                  "Hoán là tan rã, Tiết là dừng lại (có chừng mực).",
+                                                  "Giải là nới lỏng, Kiển là khó khăn.",
+                                                  "Khuê là ở ngoài (xa cách), Gia Nhân là ở trong (tụ họp).",
+                                                  "Bĩ và Thái là đảo ngược của nhau (trái ngược về loại).",
+                                                  "Đại Tráng thì dừng lại (không lùi), Độn thì lùi về.",
+                                                  "Đại Hữu là đông người, Đồng Nhân là thân thiết.",
+                                                  "Cách là bỏ cái cũ, Đỉnh là lấy cái mới.",
+                                                  "Tiểu Quá là vượt quá (mức nhỏ), Trung Phu là lòng tin.",
+                                                  "Phong là nhiều chuyện (nhiều biến cố), Lữ là ít người thân (lữ khách nơi đất khách).",
+                                                  "Ly là ở trên (lửa bốc lên), còn Khảm là ở dưới (nước thấm xuống).",
+                                                  "Tiểu Súc là ít (sức chưa đủ), Lý là không ở yên một chỗ (phải tiến đi).",
+                                                  "Cần là không tiến lên, Tụng là không thân thiết.",
+                                                  "Đại Quá là lộn ngược (đầu cuối đều yếu), Cấu là gặp, là nhu gặp cương.",
+                                                  "Tiệm là người nữ về nhà chồng phải đợi người nam tiến đến (cưới hỏi đúng lễ), Di là nuôi dưỡng điều chính, Ký Tế là định (ổn định).",
+                                                  "Quy Muội là điểm kết thúc của người nữ (việc trọn đời), Vị Tế là chỗ cùng tận của người nam.",
+                                                  "Quải là quyết (dọn hẳn), là cương quyết đối với nhu. Đạo quân tử trưởng, đạo tiểu nhân tiêu."
+                                        ]
+                              },
+                              {
+                                        "ten": "校詁版",
+                                        "tenTrang": "易傳/雜卦",
+                                        "revid": 2611129,
+                                        "han": [
+                                                  "乾剛坤柔。比樂師憂。臨觀之義。或與或求。屯見而不失其居。蒙稚而著。震起也。艮止也。損益。盛衰之始也。大畜。時也。無妄。災也。萃聚而升不來也。謙輕而豫怠也。噬嗑。食也。賁。無色也。兌見而巽伏也。隨。無事也。蠱則飭也。剝。爛也。復。反也。晉。晝也。明夷。誅也。井通而困相遇也。咸。速也。恆。久也。渙。離也。節。止也。解。緩也。蹇。難也。睽。外也。家人。內也。否泰。反其類也。大壯則止。遯則退也。大有。眾也。同人。親也。革去故也。鼎取新也。小過過也。中孚信也。豐多故也。旅寡親也。離上而坎下也。小畜。寡也。履。不處也。需。不進也。訟。不親也。大過。顛也。姤。遇也。柔遇剛也。漸。女歸待男行也。頤。養正也。既濟。定也。歸妹。女之終也。未濟。男之窮也。夬。決也。剛決柔也。君子道長。小人道憂也。"
+                                        ],
+                                        "ghiChu": [],
+                                        "viet": [
+                                                  "Càn cương, Khôn nhu. Tỷ (thân cận) thì vui, Sư (dùng đông người) thì lo. Nghĩa của Lâm và Quán. Hoặc cho đi, hoặc cầu xin. Truân là hiện ra mà không mất chỗ ở của mình. Mông là non nớt mà sáng tỏ. Chấn là dấy lên. Cấn là dừng lại. Tổn và Ích. Là khởi đầu của thịnh và suy. Đại Súc. Là đúng thời. Vô Vọng. Là (gặp) tai họa (dù không vọng động, tai họa vẫn từ ngoài đến). Tụy là tụ họp mà Thăng không quay về (đang đi lên thì không trở lại). Khiêm là nhẹ (không tự coi trọng mình) mà Dự là lơi lỏng (buông xuôi). Phệ Hạp. Là ăn. Bí. Là không màu sắc (không nhất định một màu). Đoài là hiện ra mà Tốn là ẩn phục. Tùy. Là không có việc gì (không bám vào cái cũ). Cổ thì phải chấn chỉnh. Bác. Là mục nát (vật chín thì bong ra). Phục. Là trở về. Tấn. Là ban ngày. Minh Di. Là bị tổn thương. Tỉnh là thông suốt mà Khốn là (cương nhu) gặp nhau (mà cương bị che lấp). Hàm. Là mau (cảm ứng tức thì). Hằng. Là lâu. Hoán. Là tan rã. Tiết. Là dừng lại (có chừng mực). Giải. Là nới lỏng. Kiển. Là khó khăn. Khuê. Là ở ngoài (xa cách). Gia Nhân. Là ở trong (tụ họp). Bĩ và Thái. Là đảo ngược của nhau (trái ngược về loại). Đại Tráng thì dừng lại (không lùi). Độn thì lùi về. Đại Hữu. Là đông người. Đồng Nhân. Là thân thiết. Cách là bỏ cái cũ. Đỉnh là lấy cái mới. Tiểu Quá là vượt quá (mức nhỏ). Trung Phu là lòng tin. Phong là nhiều chuyện (nhiều biến cố). Lữ là ít người thân (lữ khách nơi đất khách). Ly là ở trên (lửa bốc lên) mà Khảm là ở dưới (nước thấm xuống). Tiểu Súc. Là ít (sức chưa đủ). Lý. Là không ở yên một chỗ (phải tiến đi). Cần. Là không tiến lên. Tụng. Là không thân thiết. Đại Quá. Là lộn ngược (đầu cuối đều yếu). Cấu. Là gặp. Là nhu gặp cương. Tiệm. Là người nữ về nhà chồng phải đợi người nam tiến đến (cưới hỏi đúng lễ). Di. Là nuôi dưỡng điều chính. Ký Tế. Là định (ổn định). Quy Muội. Là điểm kết thúc của người nữ (việc trọn đời). Vị Tế. Là chỗ cùng tận của người nam. Quải. Là quyết (dọn hẳn). Là cương quyết đối với nhu. Đạo quân tử trưởng. Đạo tiểu nhân là lo âu."
+                                        ]
+                              }
+                    ]
+          },
+          "dibanThoanVanNgon": [
+                    {
+                              "viTri": "Thoán quẻ 1",
+                              "tuTrangQue": "各正性命保合大和乃利貞首出庶物萬",
+                              "tuTrangTongHop": "各正性命保合太和乃利貞"
+                    },
+                    {
+                              "viTri": "Văn ngôn quẻ 1",
+                              "tuTrangQue": "知至至之可與言幾也知終終之可與存",
+                              "tuTrangTongHop": "知至至之可與幾也知終終之可與存義"
+                    },
+                    {
+                              "viTri": "Văn ngôn quẻ 2",
+                              "tuTrangQue": "由來者漸矣由辨之不早辨也易曰履霜",
+                              "tuTrangTongHop": "由來者漸矣由辯之不早辯也易曰履霜"
+                    },
+                    {
+                              "viTri": "Thoán quẻ 3",
+                              "tuTrangQue": "盈天造草昧宜建侯而不寧",
+                              "tuTrangTongHop": "盈天造草昧宜尋建侯而不寧"
+                    },
+                    {
+                              "viTri": "Thoán quẻ 10",
+                              "tuTrangQue": "虎尾不咥人亨利貞剛中正履帝位而不",
+                              "tuTrangTongHop": "虎尾不咥人亨剛中正履帝位而不疚光"
+                    },
+                    {
+                              "viTri": "Thoán quẻ 25",
+                              "tuTrangQue": "何之矣天命不佑行矣哉",
+                              "tuTrangTongHop": "何之矣天命不祐行矣哉"
+                    },
+                    {
+                              "viTri": "Thoán quẻ 28",
+                              "tuTrangQue": "過大者過也棟橈本末弱也剛過而中巽",
+                              "tuTrangTongHop": "過大者過也棟撓本末弱也剛過而中巽"
+                    },
+                    {
+                              "viTri": "Thoán quẻ 29",
+                              "tuTrangQue": "功也天險不可升也地險山川丘陵也王",
+                              "tuTrangTongHop": "功也天險不可陞也地險山川丘陵也王"
+                    },
+                    {
+                              "viTri": "Thoán quẻ 30",
+                              "tuTrangQue": "日月麗乎天百穀草木麗乎土重明以麗",
+                              "tuTrangTongHop": "日月麗乎天百谷草木麗乎土重明以麗"
+                    },
+                    {
+                              "viTri": "Thoán quẻ 40",
+                              "tuTrangQue": "皆甲坼解之時義大矣哉",
+                              "tuTrangTongHop": "皆甲坼解之時大矣哉"
+                    },
+                    {
+                              "viTri": "Thoán quẻ 47",
+                              "tuTrangQue": "剛掩也險以說困而不失其所亨其唯君",
+                              "tuTrangTongHop": "剛掩也險以說因而不失其所亨其唯君"
+                    },
+                    {
+                              "viTri": "Thoán quẻ 48",
+                              "tuTrangQue": "未有功也羸其瓶是以凶也",
+                              "tuTrangTongHop": "未有功也羸其甁是以凶也"
+                    },
+                    {
+                              "viTri": "Thoán quẻ 49",
+                              "tuTrangQue": "日乃孚革而信也文明以說大亨以正革",
+                              "tuTrangTongHop": "日乃孚革而信之文明以說大亨以正革"
+                    },
+                    {
+                              "viTri": "Thoán quẻ 51",
+                              "tuTrangQue": "驚遠而懼邇也出可以守宗廟社稷以為",
+                              "tuTrangTongHop": "驚遠而懼邇也不喪匕鬯出可以守宗廟"
+                    },
+                    {
+                              "viTri": "Thoán quẻ 54",
+                              "tuTrangQue": "以動所歸妹也征凶位不當也无攸利柔",
+                              "tuTrangTongHop": "以動所歸妹也徵凶位不當也无攸利柔"
+                    },
+                    {
+                              "viTri": "Thoán quẻ 62",
+                              "tuTrangQue": "有飛鳥之象焉有飛鳥遺之音不宜上宜",
+                              "tuTrangTongHop": "有飛鳥之象焉飛鳥遺之音不宜上宜下"
+                    }
+          ]
+}

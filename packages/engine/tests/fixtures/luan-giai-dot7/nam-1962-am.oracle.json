@@ -1,0 +1,4276 @@
+{
+ "ten": "nam-1962-am",
+ "input": {
+  "calendar": "am",
+  "date": {
+   "year": 1962,
+   "month": 11,
+   "day": 11
+  },
+  "hour": 18,
+  "minute": 45,
+  "gender": "nam",
+  "tz": 7
+ },
+ "cacNam": [
+  2027,
+  2050
+ ],
+ "sha256Data": "5facef00c9ba1b23c847d3ab678ae450779309f29092facecc474b63a6937b38",
+ "laSoTomTat": {
+  "namCanChi": "Nhâm Dần",
+  "cuc": "Kim Tứ",
+  "menh": "Mão",
+  "than": "Dậu",
+  "gioi": "nam"
+ },
+ "ketQua": {
+  "menhChi": [
+   {
+    "id": "dd_卯",
+    "nhom": "G.menhChiDat",
+    "chuDe": "Mệnh lập ở cung Mão — được đất, hợp cách (卷一 十二宫诸星得地合格诀)",
+    "dieuKien": [
+     "「卯宫机巨武曲逢」 Thiên Cơ: ngoài tam phương tứ chính (Huynh Đệ) · Cự Môn: ngoài tam phương tứ chính (Phụ Mẫu) · Vũ Khúc: tam phương tứ chính (Tài Bạch)",
+     "「辛乙生人福气隆」 Thiên Cơ: ngoài tam phương tứ chính (Huynh Đệ) · Cự Môn: ngoài tam phương tứ chính (Phụ Mẫu) · Vũ Khúc: tam phương tứ chính (Tài Bạch) · can năm sinh nhắc: Tân, Ất — lá số Nhâm (không khớp)"
+    ]
+   },
+   {
+    "id": "sp_卯辰",
+    "nhom": "G.menhChiDot",
+    "chuDe": "Mệnh lập ở cung Mão — mất đất, phá cách (卷一 十二宫诸星失陷破格诀)",
+    "dieuKien": [
+     "「卯上太阴擎羊逢」 Thái Âm: ngoài tam phương tứ chính (Huynh Đệ) · Kình Dương: ngoài tam phương tứ chính (Tử Tức)",
+     "「辰宫巨宿紫微同」 Cự Môn: ngoài tam phương tứ chính (Phụ Mẫu) · Tử Vi: ở Mệnh · Thiên Đồng: ngoài tam phương tứ chính (Tật Ách)",
+     "「若非加杀到头凶」 Kình Dương: ngoài tam phương tứ chính (Tử Tức) · Đà La: ngoài tam phương tứ chính (Tật Ách) · Hỏa Tinh: ngoài tam phương tứ chính (Tật Ách) · Linh Tinh: ngoài tam phương tứ chính (Điền Trạch) · Địa Kiếp: ngoài tam phương tứ chính (Nô Bộc) · Địa Không: ngoài tam phương tứ chính (Huynh Đệ)"
+    ]
+   }
+  ],
+  "saoOChi": {
+   "Mệnh": [
+    {
+     "id": "dc_07",
+     "nhom": "G.menhSaoChi",
+     "chuDe": "Sao Tham Lang ở cung Mão (Mệnh) — Thập nhị cung chư tinh đắc địa phú quý luận (卷一)",
+     "dieuKien": [
+      "「贪狼居卯酉」 chi Mão, Dậu: cung có Tham Lang"
+     ],
+     "trangThai": "khớp"
+    }
+   ],
+   "Phúc Đức": [
+    {
+     "id": "dc_03",
+     "nhom": "G.menhSaoChi",
+     "chuDe": "Sao Thiên Tướng ở cung Tỵ (Phúc Đức) — Thập nhị cung chư tinh đắc địa phú quý luận (卷一)",
+     "dieuKien": [
+      "「巳亥天机天相贵」 chi Tỵ, Hợi: cung có Thiên Tướng [cung thiếu: Thiên Cơ]"
+     ],
+     "trangThai": "khớp"
+    }
+   ],
+   "Điền Trạch": [
+    {
+     "id": "dc_03",
+     "nhom": "G.menhSaoChi",
+     "chuDe": "Sao Thiên Lương ở cung Ngọ (Điền Trạch) — Thập nhị cung chư tinh đắc địa phú quý luận (卷一)",
+     "dieuKien": [
+      "「午宫紫府梁俱荣」 chi Ngọ: cung có Thiên Lương [cung thiếu: Tử Vi, Thiên Phủ]"
+     ],
+     "trangThai": "khớp"
+    }
+   ],
+   "Quan Lộc": [
+    {
+     "id": "dc_01",
+     "nhom": "G.menhSaoChi",
+     "chuDe": "Sao Liêm Trinh ở cung Mùi (Quan Lộc) — Thập nhị cung chư tinh đắc địa phú quý luận (卷一)",
+     "dieuKien": [
+      "「未贞梁丑福非轻」 chi Mùi, Sửu: cung có Liêm Trinh [cung thiếu: Thiên Lương] [câu nêu nhiều chi trong một vế]"
+     ],
+     "trangThai": "khớp"
+    }
+   ],
+   "Tài Bạch": [
+    {
+     "id": "dc_07",
+     "nhom": "G.menhSaoChi",
+     "chuDe": "Sao Vũ Khúc ở cung Hợi (Tài Bạch) — Thập nhị cung chư tinh đắc địa phú quý luận (卷一)",
+     "dieuKien": [
+      "「武曲巳亥逢」 chi Tỵ, Hợi: cung có Vũ Khúc",
+      "「六甲帅边庭」 chi Tỵ, Hợi: cung có Vũ Khúc [vế kế thừa chi/sao của vế trước]"
+     ],
+     "trangThai": "khớp"
+    }
+   ],
+   "Tử Tức": [
+    {
+     "id": "dc_05",
+     "nhom": "G.menhSaoChi",
+     "chuDe": "Sao Hữu Bật ở cung Tý (Tử Tức) — Thập nhị cung chư tinh đắc địa phú quý luận (卷一)",
+     "dieuKien": [
+      "「七杀子午逢左右」 chi Tý, Ngọ: cung có Hữu Bật [cung thiếu: Thất Sát, Tả Phụ]"
+     ],
+     "trangThai": "khớp"
+    }
+   ],
+   "Huynh Đệ": [
+    {
+     "id": "dc_09",
+     "nhom": "G.menhSaoChi",
+     "chuDe": "Sao Tả Phụ ở cung Dần (Huynh Đệ) — Thập nhị cung chư tinh đắc địa phú quý luận (卷一)",
+     "dieuKien": [
+      "「左右会昌星」 chi Dần, Thân: cung có Tả Phụ [cung thiếu: Hữu Bật, Văn Xương] [vế kế thừa chi/sao của vế trước]"
+     ],
+     "trangThai": "khớp"
+    }
+   ]
+  },
+  "toHop": {
+   "Tài Bạch": [
+    {
+     "id": "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_05",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Vũ Khúc (Tài Bạch) + Liêm Trinh + Tham Lang, Thất Sát — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "cụm neo Vũ Khúc: Vũ Khúc ở Tài Bạch",
+      "Liêm Trinh — Liêm Trinh ở Quan Lộc",
+      "Tham Lang hoặc Thất Sát — Tham Lang, Thất Sát ở Mệnh, Quan Lộc"
+     ],
+     "trangThai": "khớp"
+    }
+   ],
+   "Tử Tức": [
+    {
+     "id": "ty_太阳太阴拱照_09",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Thái Dương (Tử Tức) + Hữu Bật — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "cụm neo Thái Âm hoặc Thái Dương: Thái Dương ở Tử Tức",
+      "Tả Phụ hoặc Hữu Bật — Hữu Bật ở Tử Tức"
+     ],
+     "trangThai": "khớp"
+    },
+    {
+     "id": "ty_太阳太阴拱照_11",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Thái Dương (Tử Tức) + Kình Dương — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "cụm neo Thái Dương hoặc Thái Âm: Thái Dương ở Tử Tức",
+      "Kình Dương hoặc Đà La — Kình Dương ở Tử Tức"
+     ],
+     "trangThai": "khớp"
+    }
+   ],
+   "Huynh Đệ": [
+    {
+     "id": "ty_太阳太阴拱照_09",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Thái Âm (Huynh Đệ) + Tả Phụ — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "cụm neo Thái Âm hoặc Thái Dương: Thái Âm ở Huynh Đệ",
+      "Tả Phụ hoặc Hữu Bật — Tả Phụ ở Huynh Đệ"
+     ],
+     "trangThai": "khớp"
+    },
+    {
+     "id": "ty_太阳太阴拱照_11",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Thái Âm (Huynh Đệ) + Đà La — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "cụm neo Thái Dương hoặc Thái Âm: Thái Âm ở Huynh Đệ",
+      "Kình Dương hoặc Đà La — Đà La ở Tật Ách"
+     ],
+     "trangThai": "khớp"
+    }
+   ]
+  },
+  "cachCuc": [
+   {
+    "id": "cg_01",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Đối diện triều Đẩu cách (论对面朝斗格) — Luận các cách (quyển một): Cung Tý, Ngọ gặp Lộc Tồn là như vậy.",
+    "dieuKien": [
+     "[Mệnh] chi Mệnh ở Mão: không thuộc Tý, Ngọ → sai",
+     "[Mệnh] đối Lộc Tồn — cung đối Thiên Di: không có → sai",
+     "thêm (engine không kiểm): 禄有对面在迁移 (Lộc Tồn ở cung đối, tức Thiên Di) — lấy từ câu thơ."
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "cg_01_t",
+    "nhom": "G.cach",
+    "chuDe": "Thơ minh họa cách Đối diện triều Đẩu cách — Luận các cách (quyển một)",
+    "dieuKien": [
+     "cách không khớp"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "cg_02",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Khoa Quyền Lộc chủ cách (论科权禄主格) — Luận các cách (quyển một): Luận về cách chủ Khoa, Quyền, Lộc.",
+    "dieuKien": [
+     "[Mệnh] trong Hóa Lộc + Hóa Quyền (đủ) tại Mệnh: có Hóa Quyền (Tử Vi) → sai",
+     "thêm (engine không kiểm): Không có câu định nghĩa; theo câu thơ 禄权…命中逢 (Lộc và Quyền gặp nhau ở Mệnh). Tiêu đề nêu 科权禄 (thêm Hóa Khoa) — engine theo câu thơ."
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "cg_02_t",
+    "nhom": "G.cach",
+    "chuDe": "Thơ minh họa cách Khoa Quyền Lộc chủ cách — Luận các cách (quyển một)",
+    "dieuKien": [
+     "cách không khớp"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "cg_03",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Tả Hữu triều viên cách (论左右朝垣格) — Luận các cách (quyển một): Luận về cách Tả Phụ, Hữu Bật chầu triều đình.",
+    "dieuKien": [
+     "[Mệnh] tup Tả Phụ + Hữu Bật (đủ) — tam phương tứ chính của Mệnh: Tả Phụ — không có trong tam phương tứ chính; Hữu Bật — không có trong tam phương tứ chính → sai",
+     "thêm (engine không kiểm): Không có câu định nghĩa; lấy từ câu thơ 若在三方禄位兴."
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "cg_03_t",
+    "nhom": "G.cach",
+    "chuDe": "Thơ minh họa cách Tả Hữu triều viên cách — Luận các cách (quyển một)",
+    "dieuKien": [
+     "cách không khớp"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "cg_04",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Kiêm văn võ cách (论兼文武格) — Luận các cách (quyển một): Văn Khúc, Vũ Khúc ở Thân cung, Mệnh cung là như vậy.",
+    "dieuKien": [
+     "[Mệnh] trong Văn Khúc + Vũ Khúc (đủ) tại Mệnh: không có → sai",
+     "[Thân] trong Văn Khúc + Vũ Khúc (đủ) tại Thiên Di: không có → sai"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "cg_04_t",
+    "nhom": "G.cach",
+    "chuDe": "Thơ minh họa cách Kiêm văn võ cách — Luận các cách (quyển một)",
+    "dieuKien": [
+     "cách không khớp"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "cg_05",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Văn tinh triều Mệnh cách (论文星朝命格) — Luận các cách (quyển một): Luận về cách Văn tinh triều kiến Mệnh.",
+    "dieuKien": [
+     "[Mệnh] trong Văn Xương + Văn Khúc (đủ) tại Mệnh: không có → sai",
+     "thêm (engine không kiểm): Không có câu định nghĩa; lấy từ câu thơ 文昌文曲…值此."
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "cg_05_t",
+    "nhom": "G.cach",
+    "chuDe": "Thơ minh họa cách Văn tinh triều Mệnh cách — Luận các cách (quyển một)",
+    "dieuKien": [
+     "cách không khớp"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "cg_06",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Thạch trung ẩn ngọc cách (论石中隐玉格) — Luận các cách (quyển một): Mệnh ở Tý, Ngọ gặp Cự Môn là như vậy.",
+    "dieuKien": [
+     "[Mệnh] chi Mệnh ở Mão: không thuộc Tý, Ngọ → sai",
+     "[Mệnh] trong Cự Môn tại Mệnh: không có → sai"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "cg_06_t",
+    "nhom": "G.cach",
+    "chuDe": "Thơ minh họa cách Thạch trung ẩn ngọc cách — Luận các cách (quyển một)",
+    "dieuKien": [
+     "cách không khớp"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "cg_07",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Tham Lang ngộ Hỏa, gọi là Hỏa quý cách (论贪狼遇火名为火贵格) — Luận các cách (quyển một): Tam hợp hội chiếu vào Thân cung, Mệnh cung là như vậy.",
+    "dieuKien": [
+     "[Mệnh] tup Tham Lang + Hỏa Tinh (đủ) — tam phương tứ chính của Mệnh: Tham Lang — Tham Lang ở Mệnh; Hỏa Tinh — không có trong tam phương tứ chính → sai",
+     "thêm (engine không kiểm): 三合照身命 — engine lấy tam phương tứ chính của cung Mệnh."
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "cg_07_t",
+    "nhom": "G.cach",
+    "chuDe": "Thơ minh họa cách Tham Lang ngộ Hỏa, gọi là Hỏa quý cách — Luận các cách (quyển một)",
+    "dieuKien": [
+     "cách không khớp"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "kc_ban_01",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Sinh bất phùng thời (生不逢时) — Định bần tiện cục: không dò",
+    "dieuKien": [
+     "không dò: Dùng Không Vong (命坐空亡) — engine không tính Không Vong."
+    ],
+    "trangThai": "không dò"
+   },
+   {
+    "id": "kc_ban_02",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Lộc phùng lưỡng sát (禄逢两杀) — Định bần tiện cục: không dò",
+    "dieuKien": [
+     "không dò: Dùng Không Vong (禄坐空亡) — engine không tính Không Vong."
+    ],
+    "trangThai": "không dò"
+   },
+   {
+    "id": "kc_ban_03",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Mã lạc Không Vong (马落空亡) — Định bần tiện cục: không dò",
+    "dieuKien": [
+     "không dò: Dùng Không Vong (马落空亡) — engine không tính Không Vong."
+    ],
+    "trangThai": "không dò"
+   },
+   {
+    "id": "kc_ban_04",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Nhật Nguyệt tàng huy (日月藏辉) — Định bần tiện cục: không dò",
+    "dieuKien": [
+     "không dò: 日月反背 là khái niệm vị trí chưa được định nghĩa trong data — không diễn được."
+    ],
+    "trangThai": "không dò"
+   },
+   {
+    "id": "kc_ban_05",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Tài dữ Tù cừu (财与囚仇) — Định bần tiện cục: Tài với Tù kết thù — Vũ Khúc và Liêm Trinh cùng cầm Thân cung, Mệnh là như vậy",
+    "dieuKien": [
+     "[Mệnh] trong Vũ Khúc + Liêm Trinh (đủ) tại Mệnh: không có → sai",
+     "[Thân] trong Vũ Khúc + Liêm Trinh (đủ) tại Thiên Di: không có → sai"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "kc_ban_06",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Nhất sinh cô bần (一生孤贫) — Định bần tiện cục: Một đời cô nghèo — nghĩa là Phá Quân cầm cung Mệnh, sao rơi đất hãm là như vậy",
+    "dieuKien": [
+     "[Mệnh] trong Phá Quân tại Mệnh: không có → sai",
+     "[Mệnh] độ sáng Phá Quân tại Mệnh: không sao nào trong danh sách ở Mệnh → sai"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "kc_ban_07",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Quân tử tại dã (君子在野) — Định bần tiện cục: Quân tử tại dã — nghĩa là tứ sát cầm Thân cung, Mệnh, mà lâm đất hãm là như vậy",
+    "dieuKien": [
+     "[Mệnh] trong Kình Dương + Đà La + Hỏa Tinh + Linh Tinh tại Mệnh: không có → sai",
+     "[Mệnh] độ sáng Kình Dương + Đà La + Hỏa Tinh + Linh Tinh tại Mệnh: không sao nào trong danh sách ở Mệnh → sai",
+     "[Thân] trong Kình Dương + Đà La + Hỏa Tinh + Linh Tinh tại Thiên Di: không có → sai",
+     "[Thân] độ sáng Kình Dương + Đà La + Hỏa Tinh + Linh Tinh tại Thiên Di: không sao nào trong danh sách ở Thiên Di → sai"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "kc_ban_08",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Lưỡng trùng Hoa Cái (两重华盖) — Định bần tiện cục: Hai tầng Hoa Cái — nghĩa là Lộc Tồn, Hóa Lộc tọa cung Mệnh, gặp Địa Không, Địa Kiếp là như vậy",
+    "dieuKien": [
+     "[Mệnh] trong Lộc Tồn + Hóa Lộc tại Mệnh: không có → sai",
+     "[Mệnh] tup Địa Không + Địa Kiếp (đủ) — tam phương tứ chính của Mệnh: Địa Không — không có trong tam phương tứ chính; Địa Kiếp — không có trong tam phương tứ chính → sai",
+     "thêm (engine không kiểm): Đọc: Lộc Tồn hoặc Hóa Lộc tọa Mệnh, gặp cả Địa Kiếp lẫn Địa Không (两重 = hai lớp Kiếp-Không)."
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "kc_phu_01",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Tài Ấm giáp Ấn (财荫夹印) — Định phú cục: Tài Ẩn giáp Ấn — Thiên Tướng cầm cung Mệnh, Vũ Khúc và Thiên Lương đến giáp hai bên là như vậy",
+    "dieuKien": [
+     "[Mệnh] trong Thiên Tướng tại Mệnh: không có → sai",
+     "[Mệnh] giáp Vũ Khúc | Thiên Lương quanh Mệnh: Vũ Khúc không ở cung kề; Thiên Lương không ở cung kề → sai",
+     "[Điền Trạch] trong Thiên Tướng tại Điền Trạch: không có → sai",
+     "[Điền Trạch] giáp Vũ Khúc | Thiên Lương quanh Điền Trạch: Vũ Khúc không ở cung kề; Thiên Lương không ở cung kề → sai"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "kc_phu_02",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Nhật Nguyệt giáp Tài (日月夹财) — Định phú cục: Nhật Nguyệt giáp Tài — Vũ Khúc cầm cung Mệnh, Thái Dương và Thái Âm đến giáp hai bên là như vậy",
+    "dieuKien": [
+     "[Mệnh] trong Vũ Khúc tại Mệnh: không có → sai",
+     "[Mệnh] giáp Thái Dương | Thái Âm quanh Mệnh: Thái Dương không ở cung kề; Thái Âm ở Huynh Đệ (kề) → sai",
+     "[Tài Bạch] trong Vũ Khúc tại Tài Bạch: có Vũ Khúc → đúng",
+     "[Tài Bạch] giáp Thái Dương | Thái Âm quanh Tài Bạch: Thái Dương ở Tử Tức (kề); Thái Âm không ở cung kề → sai"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "kc_phu_03",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Tài Lộc giáp Mã (财禄夹马) — Định phú cục: Tài Lộc giáp Mã — Thiên Mã cầm cung Mệnh, Vũ Khúc và Lộc [Lộc Tồn hoặc Hóa Lộc] đến giáp hai bên là như vậy",
+    "dieuKien": [
+     "[Mệnh] trong Thiên Mã tại Mệnh: không có → sai",
+     "[Mệnh] giáp Vũ Khúc | Lộc Tồn / Hóa Lộc quanh Mệnh: Vũ Khúc không ở cung kề; Lộc Tồn / Hóa Lộc không ở cung kề → sai",
+     "thêm (engine không kiểm): 逢生旺尤妙 (gặp trường sinh/vượng càng tốt) — engine không kiểm."
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "kc_phu_04",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Ấn Ấm củng Thân (荫印拱身) — Định phú cục: Ẩn Ấn củng Thân — Thân cung lâm cung Điền Trạch, Thiên Lương và Thiên Tướng củng, xung chiếu là như vậy",
+    "dieuKien": [
+     "[Điền Trạch] Thân cung tại Điền Trạch: Thân cung là Thiên Di → sai",
+     "[Điền Trạch] tup Thiên Lương + Thiên Tướng (đủ) — tam phương tứ chính của Điền Trạch: Thiên Lương — Thiên Lương ở Điền Trạch; Thiên Tướng — không có trong tam phương tứ chính → sai",
+     "không kiểm được: Không Vong (勿坐空亡): engine không tính Không Vong"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "kc_phu_05",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Nhật Nguyệt chiếu Bích (日月照璧) — Định phú cục: Nhật Nguyệt chiếu Bích — Thái Dương và Thái Âm lâm cung Điền Trạch là như vậy",
+    "dieuKien": [
+     "[Điền Trạch] trong Thái Dương + Thái Âm (đủ) tại Điền Trạch: không có → sai",
+     "thêm (engine không kiểm): 喜居墓库 (mừng ở mộ khố) — engine không kiểm."
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "kc_phu_06",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Kim Xán Quang Huy (金灿光辉) — Định phú cục: Kim Xán Quang Huy — Thái Dương cầm cung một mình",
+    "dieuKien": [
+     "[Mệnh] donThu Thái Dương là chính tinh duy nhất tại Mệnh: chính tinh ở cung: Tử Vi, Tham Lang → sai",
+     "[Mệnh] chi Mệnh ở Mão: không thuộc Ngọ → sai"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "kc_quy_01",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Nhật Nguyệt giáp Mệnh (日月夹命) — Định quý cục: Nhật Nguyệt giáp Mệnh — không tọa cung Không Vong, mà gặp chính cung có cát tinh là như vậy",
+    "dieuKien": [
+     "[Mệnh] giáp Thái Dương | Thái Âm quanh Mệnh: Thái Dương không ở cung kề; Thái Âm ở Huynh Đệ (kề) → sai",
+     "không kiểm được: Không Vong (不坐空亡)",
+     "không kiểm được: 本宫有吉星: sách không định nghĩa bộ cát tinh"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "kc_quy_02",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Nhật xuất Phù Tang (日出扶桑) — Định quý cục: Nhật xuất Phù Tang — Thái Dương ở cung Mão cầm cung Mệnh là như vậy",
+    "dieuKien": [
+     "[Mệnh] trong Thái Dương tại Mệnh: không có → sai",
+     "[Mệnh] chi Mệnh ở Mão: thuộc Mão → đúng",
+     "[Quan Lộc] trong Thái Dương tại Quan Lộc: không có → sai",
+     "[Quan Lộc] chi Quan Lộc ở Mùi: không thuộc Mão → sai"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "kc_quy_03",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Nguyệt lạc Hợi cung (月落亥宫) — Định quý cục: Nguyệt lạc cung Hợi — Thái Âm ở cung Hợi cầm cung Mệnh là như vậy",
+    "dieuKien": [
+     "[Mệnh] trong Thái Âm tại Mệnh: không có → sai",
+     "[Mệnh] chi Mệnh ở Mão: không thuộc Hợi → sai"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "kc_quy_04",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Nguyệt sinh Thương Hải (月生沧海) — Định quý cục: Nguyệt sinh Thương Hải — Thái Âm ở cung Tý cầm cung Điền Trạch là như vậy",
+    "dieuKien": [
+     "[Điền Trạch] trong Thái Âm tại Điền Trạch: không có → sai",
+     "[Điền Trạch] chi Điền Trạch ở Ngọ: không thuộc Tý → sai"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "kc_quy_05",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Phụ Bật củng Chủ (辅弼拱主) — Định quý cục: Phụ Bật củng Chủ — Tử Vi cầm cung Mệnh, hai sao đến củng là như vậy",
+    "dieuKien": [
+     "[Mệnh] trong Tử Vi tại Mệnh: có Tử Vi → đúng",
+     "[Mệnh] tup Tả Phụ + Hữu Bật (đủ) — tam phương tứ chính của Mệnh: Tả Phụ — không có trong tam phương tứ chính; Hữu Bật — không có trong tam phương tứ chính → sai",
+     "thêm (engine không kiểm): 夹之亦然 (hai sao giáp hai bên cũng tính) — engine chỉ kiểm tam phương tứ chính."
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "kc_quy_06",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Quân Thần khánh hội (君臣庆会) — Định quý cục: Quân Thần khánh hội — Tử Vi cùng Tả Phụ, Hữu Bật cùng cầm cung Mệnh là như vậy",
+    "dieuKien": [
+     "[Mệnh] trong Tử Vi + Tả Phụ + Hữu Bật (đủ) tại Mệnh: có Tử Vi → sai",
+     "thêm (engine không kiểm): 更会相武阴 (hội thêm Thiên Tướng, Vũ Khúc, Thái Âm càng hay) — engine không kiểm."
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "kc_quy_07",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Tài Ấn giáp Lộc (财印夹禄) — Định quý cục: Tài Ấn giáp Lộc — Lộc [Lộc Tồn hoặc Hóa Lộc] cầm cung Mệnh, Thiên Lương và Thiên Tướng đến giáp là như vậy",
+    "dieuKien": [
+     "[Mệnh] trong Lộc Tồn + Hóa Lộc tại Mệnh: không có → sai",
+     "[Mệnh] giáp Thiên Lương | Thiên Tướng quanh Mệnh: Thiên Lương không ở cung kề; Thiên Tướng không ở cung kề → sai",
+     "[Tài Bạch] trong Lộc Tồn + Hóa Lộc tại Tài Bạch: có Lộc Tồn → đúng",
+     "[Tài Bạch] giáp Thiên Lương | Thiên Tướng quanh Tài Bạch: Thiên Lương không ở cung kề; Thiên Tướng không ở cung kề → sai"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "kc_quy_08",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Lộc Mã phối Ấn (禄马佩印) — Định quý cục: không dò",
+    "dieuKien": [
+     "không dò: Định nghĩa 马前有禄印星同宫 không rõ vị trí (mã \"trước\" là cung nào) — không diễn được."
+    ],
+    "trangThai": "không dò"
+   },
+   {
+    "id": "kc_quy_09",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Tọa quý hướng quý (坐贵向贵) — Định quý cục: Tọa Quý hướng Quý — nghĩa là Thiên Khôi, Thiên Việt ở cung Mệnh, lần lượt tọa và củng lẫn nhau là như vậy",
+    "dieuKien": [
+     "[Mệnh] trong Thiên Khôi + Thiên Việt tại Mệnh: có Thiên Khôi → đúng",
+     "[Mệnh] tup Thiên Khôi + Thiên Việt (đủ) — tam phương tứ chính của Mệnh: Thiên Khôi — Thiên Khôi ở Mệnh; Thiên Việt — không có trong tam phương tứ chính → sai"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "kc_quy_10",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Mã đầu đới kiếm (马头带剑) — Định quý cục: không dò",
+    "dieuKien": [
+     "không dò: Định nghĩa 谓马有刃是也不是居午格 nói mâu thuẫn về cung Ngọ — không diễn được."
+    ],
+    "trangThai": "không dò"
+   },
+   {
+    "id": "kc_quy_11",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Thất Sát triều Đẩu (七杀朝斗) — Định quý cục: không dò",
+    "dieuKien": [
+     "không dò: Sách chỉ ghi \"见前批注\"; bản Wikisource không có chú thích ấy."
+    ],
+    "trangThai": "không dò"
+   },
+   {
+    "id": "kc_quy_12",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Nhật Nguyệt tịnh minh (日月并明) — Định quý cục: không dò",
+    "dieuKien": [
+     "không dò: Sách chỉ ghi \"见前批注\"; bản Wikisource không có chú thích ấy."
+    ],
+    "trangThai": "không dò"
+   },
+   {
+    "id": "kc_quy_13",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Minh châu xuất hải (明珠出海) — Định quý cục: không dò",
+    "dieuKien": [
+     "không dò: Sách chỉ ghi \"见前批注\"; bản Wikisource không có chú thích ấy."
+    ],
+    "trangThai": "không dò"
+   },
+   {
+    "id": "kc_quy_14",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Nhật Nguyệt đồng lâm (日月同临) — Định quý cục: không dò",
+    "dieuKien": [
+     "không dò: Sách chỉ ghi \"见前批注\"; bản Wikisource không có chú thích ấy."
+    ],
+    "trangThai": "không dò"
+   },
+   {
+    "id": "kc_quy_15",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Hình Tù giáp Ấn (刑囚夹印) — Định quý cục: Hình Tù giáp Ấn — Thiên Hình và Liêm Trinh cùng lâm Thân cung, Mệnh, chủ về người võ dũng",
+    "dieuKien": [
+     "[Mệnh] trong Thiên Hình + Liêm Trinh (đủ) tại Mệnh: không có → sai",
+     "[Thân] trong Thiên Hình + Liêm Trinh (đủ) tại Thiên Di: không có → sai"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "kc_quy_16",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Khoa Quyền Lộc củng (科权禄拱) — Định quý cục: không dò",
+    "dieuKien": [
+     "không dò: Sách chỉ ghi \"见前批注\"; bản Wikisource không có chú thích ấy."
+    ],
+    "trangThai": "không dò"
+   },
+   {
+    "id": "kc_quy_17",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Tham Hỏa tương phùng (贪火相逢) — Định quý cục: Tham, Hỏa gặp nhau — nghĩa là hai sao cầm cung Mệnh, cùng ở miếu vượng là như vậy",
+    "dieuKien": [
+     "[Mệnh] trong Tham Lang + Hỏa Tinh (đủ) tại Mệnh: có Tham Lang → sai",
+     "[Mệnh] độ sáng Tham Lang + Hỏa Tinh tại Mệnh: Tham Lang độ sáng Lợi ∈ Miếu, Vượng (sai) → sai"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "kc_quy_18",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Vũ Khúc thủ viên (武曲守垣) — Định quý cục: Vũ Khúc thủ viên — Vũ Khúc cầm cung Mệnh ở cung Mão là như vậy",
+    "dieuKien": [
+     "[Mệnh] trong Vũ Khúc tại Mệnh: không có → sai",
+     "[Mệnh] chi Mệnh ở Mão: thuộc Mão → đúng"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "kc_quy_19",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Phủ Tướng triều viên (府相朝垣) — Định quý cục: không dò",
+    "dieuKien": [
+     "không dò: Sách chỉ ghi \"见前批注\"; bản Wikisource không có chú thích ấy."
+    ],
+    "trangThai": "không dò"
+   },
+   {
+    "id": "kc_quy_20",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Tử Phủ triều viên (紫府朝垣) — Định quý cục: không dò",
+    "dieuKien": [
+     "không dò: Sách chỉ ghi \"见前批注\"; bản Wikisource không có chú thích ấy."
+    ],
+    "trangThai": "không dò"
+   },
+   {
+    "id": "kc_quy_21",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Văn tinh ám củng (文星暗拱) — Định quý cục: không dò",
+    "dieuKien": [
+     "không dò: Sách chỉ ghi \"见前批注\"; bản Wikisource không có chú thích ấy."
+    ],
+    "trangThai": "không dò"
+   },
+   {
+    "id": "kc_quy_22",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Quyền Lộc sinh phùng (权禄生逢) — Định quý cục: Quyền Lộc sinh phùng — hai sao cầm cung Mệnh ở miếu vượng là như vậy",
+    "dieuKien": [
+     "[Mệnh] trong Hóa Quyền + Hóa Lộc (đủ) tại Mệnh: có Hóa Quyền (Tử Vi) → sai",
+     "[Mệnh] độ sáng Hóa Quyền + Hóa Lộc tại Mệnh: Hóa Quyền (Tử Vi) độ sáng Vượng ∈ Miếu, Vượng (đúng) → đúng"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "kc_quy_23",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Kình Dương nhập miếu (羊刃入庙) — Định quý cục: Kình Dương nhập miếu — Kình Dương ở Thìn, Tuất, Sửu, Mùi cầm cung Mệnh gặp cát là như vậy",
+    "dieuKien": [
+     "[Mệnh] trong Kình Dương tại Mệnh: không có → sai",
+     "[Mệnh] chi Mệnh ở Mão: không thuộc Thìn, Tuất, Sửu, Mùi → sai",
+     "thêm (engine không kiểm): 遇吉 (gặp cát) — engine không kiểm."
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "kc_quy_24",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Cự Cơ cư Mão (巨机居卯) — Định quý cục: không dò",
+    "dieuKien": [
+     "không dò: Sách chỉ ghi \"见前批注\"; bản Wikisource không có chú thích ấy."
+    ],
+    "trangThai": "không dò"
+   },
+   {
+    "id": "kc_quy_25",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Minh Lộc ám Lộc (明禄暗禄) — Định quý cục: không dò",
+    "dieuKien": [
+     "không dò: Sách chỉ ghi \"见前批注\"; bản Wikisource không có chú thích ấy."
+    ],
+    "trangThai": "không dò"
+   },
+   {
+    "id": "kc_quy_26",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Khoa minh ám Lộc (科明暗禄) — Định quý cục: không dò",
+    "dieuKien": [
+     "không dò: Sách chỉ ghi \"见前批注\"; bản Wikisource không có chú thích ấy."
+    ],
+    "trangThai": "không dò"
+   },
+   {
+    "id": "kc_quy_27",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Kim Dư phù giá (金舆扶驾) — Định quý cục: Kim Dư phù giá — Tử Vi cầm cung Mệnh, trước sau có Thái Dương, Thái Âm đến giáp là như vậy",
+    "dieuKien": [
+     "[Mệnh] trong Tử Vi tại Mệnh: có Tử Vi → đúng",
+     "[Mệnh] giáp Thái Dương | Thái Âm quanh Mệnh: Thái Dương không ở cung kề; Thái Âm ở Huynh Đệ (kề) → sai"
+    ],
+    "trangThai": "không khớp"
+   },
+   {
+    "id": "kc_tap_01",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Phong Vân tế hội (风云际会) — Định tạp cục: không dò",
+    "dieuKien": [
+     "không dò: Cách của đại hạn/tiểu hạn (限) — engine đợt 7 chưa gắn cách cục vào hạn."
+    ],
+    "trangThai": "không dò"
+   },
+   {
+    "id": "kc_tap_02",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Cẩm thượng thiêm hoa (锦上添花) — Định tạp cục: không dò",
+    "dieuKien": [
+     "không dò: Cách của đại hạn/tiểu hạn (限) — engine đợt 7 chưa gắn cách cục vào hạn."
+    ],
+    "trangThai": "không dò"
+   },
+   {
+    "id": "kc_tap_03",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Lộc suy Mã khốn (禄衰马困) — Định tạp cục: không dò",
+    "dieuKien": [
+     "không dò: Cách của đại hạn/tiểu hạn (限) — engine đợt 7 chưa gắn cách cục vào hạn."
+    ],
+    "trangThai": "không dò"
+   },
+   {
+    "id": "kc_tap_04",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Y cẩm hoàn hương (衣锦还乡) — Định tạp cục: không dò",
+    "dieuKien": [
+     "không dò: Cách của đại hạn/tiểu hạn (限) — engine đợt 7 chưa gắn cách cục vào hạn."
+    ],
+    "trangThai": "không dò"
+   },
+   {
+    "id": "kc_tap_05",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Bộ số vô y (步数无依) — Định tạp cục: không dò",
+    "dieuKien": [
+     "không dò: Cách của đại hạn/tiểu hạn (限) — engine đợt 7 chưa gắn cách cục vào hạn."
+    ],
+    "trangThai": "không dò"
+   },
+   {
+    "id": "kc_tap_06",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Thủy thượng giá tinh (水上驾星) — Định tạp cục: không dò",
+    "dieuKien": [
+     "không dò: Cách của đại hạn/tiểu hạn (限) — engine đợt 7 chưa gắn cách cục vào hạn."
+    ],
+    "trangThai": "không dò"
+   },
+   {
+    "id": "kc_tap_07",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Cát hung tương bạn (吉凶相伴) — Định tạp cục: không dò",
+    "dieuKien": [
+     "không dò: Cách của đại hạn/tiểu hạn (限) — engine đợt 7 chưa gắn cách cục vào hạn."
+    ],
+    "trangThai": "không dò"
+   },
+   {
+    "id": "kc_tap_08",
+    "nhom": "G.cach",
+    "chuDe": "Cách cục Khô mộc phùng xuân (枯木逢春) — Định tạp cục: không dò",
+    "dieuKien": [
+     "không dò: Cách của đại hạn/tiểu hạn (限) — engine đợt 7 chưa gắn cách cục vào hạn."
+    ],
+    "trangThai": "không dò"
+   }
+  ],
+  "thamKhao": [
+   {
+    "id": "gc_ngu_hanh",
+    "nhom": "G.thamKhao",
+    "chuDe": "Luận lập mệnh hành hạn cung ca (cả hai giới) — Ngũ hành ngộ bát quái (câu mở đầu bài Luận lập mệnh hành hạn cung ca)",
+    "dieuKien": [
+     "「金人遇坎命须伤」 mệnh Kim gặp Tý: cục lá số Kim Tứ (Kim) — Mệnh ở Mão (không khớp)",
+     "「木命落离有祸殃」 mệnh Mộc gặp Ngọ: cục lá số Kim Tứ (Kim) — Mệnh ở Mão (không khớp)",
+     "「水遇艮宫应蹇滞」 mệnh Thủy gặp Sửu, Mùi: cục lá số Kim Tứ (Kim) — Mệnh ở Mão (không khớp)",
+     "「火来兑上祸难藏」 mệnh Hỏa gặp Dậu: cục lá số Kim Tứ (Kim) — Mệnh ở Mão (không khớp)",
+     "「土到东南逢震巽」 mệnh Thổ gặp Mão, Tỵ, Hợi: cục lá số Kim Tứ (Kim) — Mệnh ở Mão (không khớp)",
+     "ba vế sau là lời tổng kết, engine không đối chiếu"
+    ]
+   },
+   {
+    "id": "tk_cot_01",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 1/84",
+    "dieuKien": [
+     "sao được nhắc — Tử Vi: ở Mệnh"
+    ]
+   },
+   {
+    "id": "tk_cot_02",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 2/84",
+    "dieuKien": [
+     "sao được nhắc — Thái Âm: ngoài tam phương tứ chính (Huynh Đệ) · Thiên Đồng: ngoài tam phương tứ chính (Tật Ách) · Thái Dương: ngoài tam phương tứ chính (Tử Tức)"
+    ]
+   },
+   {
+    "id": "tk_cot_03",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 3/84",
+    "dieuKien": [
+     "câu không nêu tên sao nào được nhận diện"
+    ]
+   },
+   {
+    "id": "tk_cot_04",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 4/84",
+    "dieuKien": [
+     "câu không nêu tên sao nào được nhận diện"
+    ]
+   },
+   {
+    "id": "tk_cot_05",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 5/84",
+    "dieuKien": [
+     "câu không nêu tên sao nào được nhận diện"
+    ]
+   },
+   {
+    "id": "tk_cot_06",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 6/84",
+    "dieuKien": [
+     "câu không nêu tên sao nào được nhận diện"
+    ]
+   },
+   {
+    "id": "tk_cot_07",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 7/84",
+    "dieuKien": [
+     "sao được nhắc — Thiên Tướng: ngoài tam phương tứ chính (Phúc Đức)"
+    ]
+   },
+   {
+    "id": "tk_cot_08",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 8/84",
+    "dieuKien": [
+     "câu không nêu tên sao nào được nhận diện"
+    ]
+   },
+   {
+    "id": "tk_cot_09",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 9/84",
+    "dieuKien": [
+     "sao được nhắc — Lộc Tồn, Hóa Lộc = Lộc Tồn: tam phương tứ chính (Tài Bạch) · Hóa Lộc (Thiên Lương): ngoài tam phương tứ chính (Điền Trạch) · Hóa Quyền (Tử Vi): ở Mệnh · Hóa Khoa (Thiên Phủ): ngoài tam phương tứ chính (Phu Thê)"
+    ]
+   },
+   {
+    "id": "tk_cot_10",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 10/84",
+    "dieuKien": [
+     "sao được nhắc — Thái Dương: ngoài tam phương tứ chính (Tử Tức) · Thái Âm: ngoài tam phương tứ chính (Huynh Đệ) · Văn Xương: ngoài tam phương tứ chính (Phu Thê) · Văn Khúc: ngoài tam phương tứ chính (Phu Thê)"
+    ]
+   },
+   {
+    "id": "tk_cot_11",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 11/84",
+    "dieuKien": [
+     "sao được nhắc — Địa Không: ngoài tam phương tứ chính (Huynh Đệ) · Địa Kiếp: ngoài tam phương tứ chính (Nô Bộc) · Kình Dương: ngoài tam phương tứ chính (Tử Tức) · Đà La: ngoài tam phương tứ chính (Tật Ách)"
+    ]
+   },
+   {
+    "id": "tk_cot_12",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 12/84",
+    "dieuKien": [
+     "sao được nhắc — Liêm Trinh: tam phương tứ chính (Quan Lộc) · Thất Sát: tam phương tứ chính (Quan Lộc) · Thiên Lương: ngoài tam phương tứ chính (Điền Trạch) · Thái Âm: ngoài tam phương tứ chính (Huynh Đệ)"
+    ]
+   },
+   {
+    "id": "tk_cot_13",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 13/84",
+    "dieuKien": [
+     "sao được nhắc — Liêm Trinh: tam phương tứ chính (Quan Lộc) · Thái Âm: ngoài tam phương tứ chính (Huynh Đệ)"
+    ]
+   },
+   {
+    "id": "tk_cot_14",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 14/84",
+    "dieuKien": [
+     "sao được nhắc — Vũ Khúc: tam phương tứ chính (Tài Bạch) · Tham Lang: ở Mệnh"
+    ]
+   },
+   {
+    "id": "tk_cot_15",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 15/84",
+    "dieuKien": [
+     "sao được nhắc — Hóa Quyền (Tử Vi): ở Mệnh · Hóa Lộc (Thiên Lương): ngoài tam phương tứ chính (Điền Trạch) · Địa Kiếp: ngoài tam phương tứ chính (Nô Bộc) · Địa Không: ngoài tam phương tứ chính (Huynh Đệ)"
+    ]
+   },
+   {
+    "id": "tk_cot_16",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 16/84",
+    "dieuKien": [
+     "sao được nhắc — Văn Khúc: ngoài tam phương tứ chính (Phu Thê) · Vũ Khúc: tam phương tứ chính (Tài Bạch) · Tả Phụ: ngoài tam phương tứ chính (Huynh Đệ) · Hữu Bật: ngoài tam phương tứ chính (Tử Tức)"
+    ]
+   },
+   {
+    "id": "tk_cot_17",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 17/84",
+    "dieuKien": [
+     "sao được nhắc — Thiên Phủ: ngoài tam phương tứ chính (Phu Thê) · Thiên Tướng: ngoài tam phương tứ chính (Phúc Đức)"
+    ]
+   },
+   {
+    "id": "tk_cot_18",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 18/84",
+    "dieuKien": [
+     "câu không nêu tên sao nào được nhận diện"
+    ]
+   },
+   {
+    "id": "tk_cot_19",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 19/84",
+    "dieuKien": [
+     "sao được nhắc — Thất Sát: tam phương tứ chính (Quan Lộc) · Tử Vi: ở Mệnh · Thiên Phủ: ngoài tam phương tứ chính (Phu Thê)"
+    ]
+   },
+   {
+    "id": "tk_cot_20",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 20/84",
+    "dieuKien": [
+     "sao được nhắc — Tử Vi: ở Mệnh · Kình Dương: ngoài tam phương tứ chính (Tử Tức) · Đà La: ngoài tam phương tứ chính (Tật Ách) · Hỏa Tinh: ngoài tam phương tứ chính (Tật Ách) · Linh Tinh: ngoài tam phương tứ chính (Điền Trạch) · Địa Kiếp: ngoài tam phương tứ chính (Nô Bộc) · Địa Không: ngoài tam phương tứ chính (Huynh Đệ) · Thiên Phủ: ngoài tam phương tứ chính (Phu Thê)"
+    ]
+   },
+   {
+    "id": "tk_cot_21",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 21/84",
+    "dieuKien": [
+     "sao được nhắc — Hóa Khoa (Thiên Phủ): ngoài tam phương tứ chính (Phu Thê) · Hóa Quyền (Tử Vi): ở Mệnh · Hóa Lộc (Thiên Lương): ngoài tam phương tứ chính (Điền Trạch) · Vũ Khúc: tam phương tứ chính (Tài Bạch)"
+    ]
+   },
+   {
+    "id": "tk_cot_22",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 22/84",
+    "dieuKien": [
+     "sao được nhắc — Thái Dương: ngoài tam phương tứ chính (Tử Tức) · Thái Âm: ngoài tam phương tứ chính (Huynh Đệ)"
+    ]
+   },
+   {
+    "id": "tk_cot_23",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 23/84",
+    "dieuKien": [
+     "sao được nhắc — Cự Môn: ngoài tam phương tứ chính (Phụ Mẫu) · Thiên Cơ: ngoài tam phương tứ chính (Huynh Đệ) · Tham Lang: ở Mệnh · Linh Tinh: ngoài tam phương tứ chính (Điền Trạch)"
+    ]
+   },
+   {
+    "id": "tk_cot_24",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 24/84",
+    "dieuKien": [
+     "sao được nhắc — Thiên Khôi, Thiên Việt = Thiên Khôi: ở Mệnh · Thiên Việt: ngoài tam phương tứ chính (Phúc Đức) · Lộc Tồn: tam phương tứ chính (Tài Bạch) · Thiên Mã: ngoài tam phương tứ chính (Nô Bộc)"
+    ]
+   },
+   {
+    "id": "tk_cot_25",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 25/84",
+    "dieuKien": [
+     "sao được nhắc — Tả Phụ: ngoài tam phương tứ chính (Huynh Đệ) · Văn Xương: ngoài tam phương tứ chính (Phu Thê) · Tham Lang: ở Mệnh · Hỏa Tinh: ngoài tam phương tứ chính (Tật Ách)"
+    ]
+   },
+   {
+    "id": "tk_cot_26",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 26/84",
+    "dieuKien": [
+     "sao được nhắc — Cự Môn: ngoài tam phương tứ chính (Phụ Mẫu) · Thái Dương: ngoài tam phương tứ chính (Tử Tức) · Tử Vi: ở Mệnh · Thiên Phủ: ngoài tam phương tứ chính (Phu Thê)"
+    ]
+   },
+   {
+    "id": "tk_cot_27",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 27/84",
+    "dieuKien": [
+     "sao được nhắc — Hóa Khoa (Thiên Phủ): ngoài tam phương tứ chính (Phu Thê) · Hóa Quyền (Tử Vi): ở Mệnh · Thái Dương: ngoài tam phương tứ chính (Tử Tức) · Thái Âm: ngoài tam phương tứ chính (Huynh Đệ)"
+    ]
+   },
+   {
+    "id": "tk_cot_28",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 28/84",
+    "dieuKien": [
+     "sao được nhắc — Thiên Phủ: ngoài tam phương tứ chính (Phu Thê) · Thiên Tướng: ngoài tam phương tứ chính (Phúc Đức)"
+    ]
+   },
+   {
+    "id": "tk_cot_29",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 29/84",
+    "dieuKien": [
+     "sao được nhắc — Thất Sát: tam phương tứ chính (Quan Lộc) · Phá Quân: tam phương tứ chính (Tài Bạch) · Thiên Cơ: ngoài tam phương tứ chính (Huynh Đệ) · Thái Âm: ngoài tam phương tứ chính (Huynh Đệ) · Thiên Đồng: ngoài tam phương tứ chính (Tật Ách) · Thiên Lương: ngoài tam phương tứ chính (Điền Trạch)"
+    ]
+   },
+   {
+    "id": "tk_cot_30",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 30/84",
+    "dieuKien": [
+     "sao được nhắc — Tử Vi: ở Mệnh · Thiên Phủ: ngoài tam phương tứ chính (Phu Thê) · Thái Dương: ngoài tam phương tứ chính (Tử Tức) · Thái Âm: ngoài tam phương tứ chính (Huynh Đệ) · Hóa Khoa (Thiên Phủ): ngoài tam phương tứ chính (Phu Thê) · Hóa Lộc (Thiên Lương): ngoài tam phương tứ chính (Điền Trạch)"
+    ]
+   },
+   {
+    "id": "tk_cot_31",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 31/84",
+    "dieuKien": [
+     "sao được nhắc — Thiên Lương: ngoài tam phương tứ chính (Điền Trạch) · Thiên Mã: ngoài tam phương tứ chính (Nô Bộc) · Liêm Trinh: tam phương tứ chính (Quan Lộc) · Thất Sát: tam phương tứ chính (Quan Lộc)"
+    ]
+   },
+   {
+    "id": "tk_cot_32",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 32/84",
+    "dieuKien": [
+     "sao được nhắc — Thái Dương: ngoài tam phương tứ chính (Tử Tức)"
+    ]
+   },
+   {
+    "id": "tk_cot_33",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 33/84",
+    "dieuKien": [
+     "sao được nhắc — Thiên Phủ: ngoài tam phương tứ chính (Phu Thê) · Thiên Tướng: ngoài tam phương tứ chính (Phúc Đức) · Tả Phụ: ngoài tam phương tứ chính (Huynh Đệ) · Hữu Bật: ngoài tam phương tứ chính (Tử Tức)"
+    ]
+   },
+   {
+    "id": "tk_cot_34",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 34/84",
+    "dieuKien": [
+     "sao được nhắc — Thiên Lương: ngoài tam phương tứ chính (Điền Trạch) · Văn Khúc: ngoài tam phương tứ chính (Phu Thê)"
+    ]
+   },
+   {
+    "id": "tk_cot_35",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 35/84",
+    "dieuKien": [
+     "sao được nhắc — Hóa Khoa (Thiên Phủ): ngoài tam phương tứ chính (Phu Thê) · Hóa Lộc (Thiên Lương): ngoài tam phương tứ chính (Điền Trạch) · Thiên Tướng: ngoài tam phương tứ chính (Phúc Đức)"
+    ]
+   },
+   {
+    "id": "tk_cot_36",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 36/84",
+    "dieuKien": [
+     "sao được nhắc — Kình Dương: ngoài tam phương tứ chính (Tử Tức) · Hỏa Tinh: ngoài tam phương tứ chính (Tật Ách) · Tham Lang: ở Mệnh · Vũ Khúc: tam phương tứ chính (Tài Bạch)"
+    ]
+   },
+   {
+    "id": "tk_cot_37",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 37/84",
+    "dieuKien": [
+     "sao được nhắc — Kình Dương: ngoài tam phương tứ chính (Tử Tức) · Văn Xương: ngoài tam phương tứ chính (Phu Thê) · Thiên Thương: ngoài tam phương tứ chính (Nô Bộc)"
+    ]
+   },
+   {
+    "id": "tk_cot_38",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 38/84",
+    "dieuKien": [
+     "sao được nhắc — Liêm Trinh: tam phương tứ chính (Quan Lộc) · Cự Môn: ngoài tam phương tứ chính (Phụ Mẫu) · Thiên Đồng: ngoài tam phương tứ chính (Tật Ách) · Thiên Lương: ngoài tam phương tứ chính (Điền Trạch)"
+    ]
+   },
+   {
+    "id": "tk_cot_39",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 39/84",
+    "dieuKien": [
+     "sao được nhắc — Thiên Đồng: ngoài tam phương tứ chính (Tật Ách) · Thiên Lương: ngoài tam phương tứ chính (Điền Trạch) · Cự Môn: ngoài tam phương tứ chính (Phụ Mẫu)"
+    ]
+   },
+   {
+    "id": "tk_cot_40",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 40/84",
+    "dieuKien": [
+     "sao được nhắc — Địa Kiếp: ngoài tam phương tứ chính (Nô Bộc) · Địa Không: ngoài tam phương tứ chính (Huynh Đệ) · Tử Vi: ở Mệnh"
+    ]
+   },
+   {
+    "id": "tk_cot_41",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 41/84",
+    "dieuKien": [
+     "câu không nêu tên sao nào được nhận diện"
+    ]
+   },
+   {
+    "id": "tk_cot_42",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 42/84",
+    "dieuKien": [
+     "câu không nêu tên sao nào được nhận diện"
+    ]
+   },
+   {
+    "id": "tk_cot_43",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 43/84",
+    "dieuKien": [
+     "sao được nhắc — Địa Kiếp: ngoài tam phương tứ chính (Nô Bộc) · Địa Không: ngoài tam phương tứ chính (Huynh Đệ)"
+    ]
+   },
+   {
+    "id": "tk_cot_44",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 44/84",
+    "dieuKien": [
+     "sao được nhắc — Văn Xương: ngoài tam phương tứ chính (Phu Thê) · Văn Khúc: ngoài tam phương tứ chính (Phu Thê) · Liêm Trinh: tam phương tứ chính (Quan Lộc)"
+    ]
+   },
+   {
+    "id": "tk_cot_45",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 45/84",
+    "dieuKien": [
+     "sao được nhắc — Địa Không: ngoài tam phương tứ chính (Huynh Đệ) · Địa Kiếp: ngoài tam phương tứ chính (Nô Bộc)"
+    ]
+   },
+   {
+    "id": "tk_cot_46",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 46/84",
+    "dieuKien": [
+     "sao được nhắc — Địa Không: ngoài tam phương tứ chính (Huynh Đệ)"
+    ]
+   },
+   {
+    "id": "tk_cot_47",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 47/84",
+    "dieuKien": [
+     "sao được nhắc — Lộc Tồn: tam phương tứ chính (Tài Bạch) · Thiên Mã: ngoài tam phương tứ chính (Nô Bộc) · Văn Khúc: ngoài tam phương tứ chính (Phu Thê) · Văn Xương: ngoài tam phương tứ chính (Phu Thê)"
+    ]
+   },
+   {
+    "id": "tk_cot_48",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 48/84",
+    "dieuKien": [
+     "sao được nhắc — Thiên Lương: ngoài tam phương tứ chính (Điền Trạch) · Thiên Mã: ngoài tam phương tứ chính (Nô Bộc) · Văn Xương: ngoài tam phương tứ chính (Phu Thê) · Văn Khúc: ngoài tam phương tứ chính (Phu Thê)"
+    ]
+   },
+   {
+    "id": "tk_cot_49",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 49/84",
+    "dieuKien": [
+     "sao được nhắc — Tử Vi: ở Mệnh · Liêm Trinh: tam phương tứ chính (Quan Lộc)"
+    ]
+   },
+   {
+    "id": "tk_cot_50",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 50/84",
+    "dieuKien": [
+     "sao được nhắc — Tả Phụ: ngoài tam phương tứ chính (Huynh Đệ) · Thiên Phủ: ngoài tam phương tứ chính (Phu Thê) · Liêm Trinh: tam phương tứ chính (Quan Lộc) · Thất Sát: tam phương tứ chính (Quan Lộc)"
+    ]
+   },
+   {
+    "id": "tk_cot_51",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 51/84",
+    "dieuKien": [
+     "sao được nhắc — Thiên Thương: ngoài tam phương tứ chính (Nô Bộc)"
+    ]
+   },
+   {
+    "id": "tk_cot_52",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 52/84",
+    "dieuKien": [
+     "sao được nhắc — Linh Tinh: ngoài tam phương tứ chính (Điền Trạch) · Văn Xương: ngoài tam phương tứ chính (Phu Thê) · Vũ Khúc: tam phương tứ chính (Tài Bạch) · Cự Môn: ngoài tam phương tứ chính (Phụ Mẫu) · Hỏa Tinh: ngoài tam phương tứ chính (Tật Ách) · Kình Dương: ngoài tam phương tứ chính (Tử Tức)"
+    ]
+   },
+   {
+    "id": "tk_cot_53",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 53/84",
+    "dieuKien": [
+     "sao được nhắc — Địa Không: ngoài tam phương tứ chính (Huynh Đệ) · Thiên Mã: ngoài tam phương tứ chính (Nô Bộc)"
+    ]
+   },
+   {
+    "id": "tk_cot_54",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 54/84",
+    "dieuKien": [
+     "sao được nhắc — Phá Quân: tam phương tứ chính (Tài Bạch) · Văn Xương: ngoài tam phương tứ chính (Phu Thê) · Tham Lang: ở Mệnh"
+    ]
+   },
+   {
+    "id": "tk_cot_55",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 55/84",
+    "dieuKien": [
+     "câu không nêu tên sao nào được nhận diện"
+    ]
+   },
+   {
+    "id": "tk_cot_56",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 56/84",
+    "dieuKien": [
+     "sao được nhắc — Lộc Tồn, Hóa Lộc = Lộc Tồn: tam phương tứ chính (Tài Bạch) · Hóa Lộc (Thiên Lương): ngoài tam phương tứ chính (Điền Trạch)"
+    ]
+   },
+   {
+    "id": "tk_cot_57",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 57/84",
+    "dieuKien": [
+     "sao được nhắc — Thái Âm: ngoài tam phương tứ chính (Huynh Đệ) · Thái Dương: ngoài tam phương tứ chính (Tử Tức) · Văn Xương: ngoài tam phương tứ chính (Phu Thê) · Văn Khúc: ngoài tam phương tứ chính (Phu Thê) · Tả Phụ: ngoài tam phương tứ chính (Huynh Đệ) · Hữu Bật: ngoài tam phương tứ chính (Tử Tức)"
+    ]
+   },
+   {
+    "id": "tk_cot_58",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 58/84",
+    "dieuKien": [
+     "sao được nhắc — Cự Môn: ngoài tam phương tứ chính (Phụ Mẫu) · Thiên Lương: ngoài tam phương tứ chính (Điền Trạch) · Liêm Trinh: tam phương tứ chính (Quan Lộc) · Lộc Tồn, Hóa Lộc = Lộc Tồn: tam phương tứ chính (Tài Bạch) · Hóa Lộc (Thiên Lương): ngoài tam phương tứ chính (Điền Trạch)"
+    ]
+   },
+   {
+    "id": "tk_cot_59",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 59/84",
+    "dieuKien": [
+     "sao được nhắc — Vũ Khúc: tam phương tứ chính (Tài Bạch) · Tham Lang: ở Mệnh"
+    ]
+   },
+   {
+    "id": "tk_cot_60",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 60/84",
+    "dieuKien": [
+     "sao được nhắc — Lộc Tồn: tam phương tứ chính (Tài Bạch) · Thiên Khôi, Thiên Việt = Thiên Khôi: ở Mệnh · Thiên Việt: ngoài tam phương tứ chính (Phúc Đức)"
+    ]
+   },
+   {
+    "id": "tk_cot_61",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 61/84",
+    "dieuKien": [
+     "sao được nhắc — Vũ Khúc: tam phương tứ chính (Tài Bạch) · Thái Âm: ngoài tam phương tứ chính (Huynh Đệ) · Tham Lang: ở Mệnh"
+    ]
+   },
+   {
+    "id": "tk_cot_62",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 62/84",
+    "dieuKien": [
+     "sao được nhắc — Hóa Lộc (Thiên Lương): ngoài tam phương tứ chính (Điền Trạch)"
+    ]
+   },
+   {
+    "id": "tk_cot_63",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 63/84",
+    "dieuKien": [
+     "sao được nhắc — Cự Môn: ngoài tam phương tứ chính (Phụ Mẫu) · Lộc Tồn, Hóa Lộc = Lộc Tồn: tam phương tứ chính (Tài Bạch) · Hóa Lộc (Thiên Lương): ngoài tam phương tứ chính (Điền Trạch)"
+    ]
+   },
+   {
+    "id": "tk_cot_64",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 64/84",
+    "dieuKien": [
+     "sao được nhắc — Tử Vi: ở Mệnh · Phá Quân: tam phương tứ chính (Tài Bạch)"
+    ]
+   },
+   {
+    "id": "tk_cot_65",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 65/84",
+    "dieuKien": [
+     "sao được nhắc — Văn Xương: ngoài tam phương tứ chính (Phu Thê) · Văn Khúc: ngoài tam phương tứ chính (Phu Thê) · Phá Quân: tam phương tứ chính (Tài Bạch) · Tham Lang: ở Mệnh · Vũ Khúc: tam phương tứ chính (Tài Bạch)"
+    ]
+   },
+   {
+    "id": "tk_cot_66",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 66/84",
+    "dieuKien": [
+     "sao được nhắc — Thiên Đồng: ngoài tam phương tứ chính (Tật Ách)"
+    ]
+   },
+   {
+    "id": "tk_cot_67",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 67/84",
+    "dieuKien": [
+     "sao được nhắc — Cự Môn: ngoài tam phương tứ chính (Phụ Mẫu)"
+    ]
+   },
+   {
+    "id": "tk_cot_68",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 68/84",
+    "dieuKien": [
+     "sao được nhắc — Thiên Cơ: ngoài tam phương tứ chính (Huynh Đệ) · Thiên Lương: ngoài tam phương tứ chính (Điền Trạch)"
+    ]
+   },
+   {
+    "id": "tk_cot_69",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 69/84",
+    "dieuKien": [
+     "sao được nhắc — Thái Dương: ngoài tam phương tứ chính (Tử Tức) · Thái Âm: ngoài tam phương tứ chính (Huynh Đệ)"
+    ]
+   },
+   {
+    "id": "tk_cot_70",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 70/84",
+    "dieuKien": [
+     "câu không nêu tên sao nào được nhận diện"
+    ]
+   },
+   {
+    "id": "tk_cot_71",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 71/84",
+    "dieuKien": [
+     "câu không nêu tên sao nào được nhận diện"
+    ]
+   },
+   {
+    "id": "tk_cot_72",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 72/84",
+    "dieuKien": [
+     "sao được nhắc — Cự Môn: ngoài tam phương tứ chính (Phụ Mẫu) · Phá Quân: tam phương tứ chính (Tài Bạch) · Kình Dương: ngoài tam phương tứ chính (Tử Tức)"
+    ]
+   },
+   {
+    "id": "tk_cot_73",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 73/84",
+    "dieuKien": [
+     "sao được nhắc — Thiên Phủ: ngoài tam phương tứ chính (Phu Thê) · Thiên Tướng: ngoài tam phương tứ chính (Phúc Đức) · Thiên Đồng: ngoài tam phương tứ chính (Tật Ách) · Thiên Lương: ngoài tam phương tứ chính (Điền Trạch) · Hỏa Tinh: ngoài tam phương tứ chính (Tật Ách) · Địa Kiếp: ngoài tam phương tứ chính (Nô Bộc) · Địa Không: ngoài tam phương tứ chính (Huynh Đệ) · Tham Lang: ở Mệnh"
+    ]
+   },
+   {
+    "id": "tk_cot_74",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 74/84",
+    "dieuKien": [
+     "sao được nhắc — Văn Xương: ngoài tam phương tứ chính (Phu Thê) · Văn Khúc: ngoài tam phương tứ chính (Phu Thê) · Lộc Tồn, Hóa Lộc = Lộc Tồn: tam phương tứ chính (Tài Bạch) · Hóa Lộc (Thiên Lương): ngoài tam phương tứ chính (Điền Trạch) · Thiên Cơ: ngoài tam phương tứ chính (Huynh Đệ) · Thái Âm: ngoài tam phương tứ chính (Huynh Đệ) · Thái Dương: ngoài tam phương tứ chính (Tử Tức) · Tả Phụ: ngoài tam phương tứ chính (Huynh Đệ) · Hữu Bật: ngoài tam phương tứ chính (Tử Tức)"
+    ]
+   },
+   {
+    "id": "tk_cot_75",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 75/84",
+    "dieuKien": [
+     "sao được nhắc — Vũ Khúc: tam phương tứ chính (Tài Bạch) · Phá Quân: tam phương tứ chính (Tài Bạch) · Liêm Trinh: tam phương tứ chính (Quan Lộc) · Tham Lang: ở Mệnh · Kình Dương: ngoài tam phương tứ chính (Tử Tức) · Đà La: ngoài tam phương tứ chính (Tật Ách) · Thất Sát: tam phương tứ chính (Quan Lộc)"
+    ]
+   },
+   {
+    "id": "tk_cot_76",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 76/84",
+    "dieuKien": [
+     "sao được nhắc — Tham Lang: ở Mệnh · Liêm Trinh: tam phương tứ chính (Quan Lộc) · Phá Quân: tam phương tứ chính (Tài Bạch) · Thất Sát: tam phương tứ chính (Quan Lộc) · Kình Dương: ngoài tam phương tứ chính (Tử Tức) · Đà La: ngoài tam phương tứ chính (Tật Ách)"
+    ]
+   },
+   {
+    "id": "tk_cot_77",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 77/84",
+    "dieuKien": [
+     "sao được nhắc — Hỏa Tinh: ngoài tam phương tứ chính (Tật Ách) · Linh Tinh: ngoài tam phương tứ chính (Điền Trạch) · Địa Kiếp: ngoài tam phương tứ chính (Nô Bộc) · Địa Không: ngoài tam phương tứ chính (Huynh Đệ)"
+    ]
+   },
+   {
+    "id": "tk_cot_78",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 78/84",
+    "dieuKien": [
+     "sao được nhắc — Cự Môn: ngoài tam phương tứ chính (Phụ Mẫu) · Hóa Kỵ (Vũ Khúc): tam phương tứ chính (Tài Bạch)"
+    ]
+   },
+   {
+    "id": "tk_cot_79",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 79/84",
+    "dieuKien": [
+     "sao được nhắc — Địa Không: ngoài tam phương tứ chính (Huynh Đệ)"
+    ]
+   },
+   {
+    "id": "tk_cot_80",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 80/84",
+    "dieuKien": [
+     "câu không nêu tên sao nào được nhận diện"
+    ]
+   },
+   {
+    "id": "tk_cot_81",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 81/84",
+    "dieuKien": [
+     "sao được nhắc — Thất Sát: tam phương tứ chính (Quan Lộc) · Tham Lang: ở Mệnh"
+    ]
+   },
+   {
+    "id": "tk_cot_82",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 82/84",
+    "dieuKien": [
+     "sao được nhắc — Tử Vi: ở Mệnh"
+    ]
+   },
+   {
+    "id": "tk_cot_83",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 83/84",
+    "dieuKien": [
+     "câu không nêu tên sao nào được nhận diện"
+    ]
+   },
+   {
+    "id": "tk_cot_84",
+    "nhom": "G.thamKhao",
+    "chuDe": "Đấu số cốt tủy phú (nam mệnh) — câu 84/84",
+    "dieuKien": [
+     "câu không nêu tên sao nào được nhận diện"
+    ]
+   },
+   {
+    "id": "ln_08_1",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Luận người có mệnh thương nhân hay không (cả hai giới) — câu 1/3",
+    "dieuKien": [
+     "sao được nhắc — Cự Môn: ngoài tam phương tứ chính (Phụ Mẫu) · Thái Dương: ngoài tam phương tứ chính (Tử Tức) · Tử Vi: ở Mệnh · Thiên Phủ: ngoài tam phương tứ chính (Phu Thê) · Thái Âm: ngoài tam phương tứ chính (Huynh Đệ) · Tham Lang: ở Mệnh · Thiên Đồng: ngoài tam phương tứ chính (Tật Ách) · Thất Sát: tam phương tứ chính (Quan Lộc) · Hóa Kỵ (Vũ Khúc): tam phương tứ chính (Tài Bạch)"
+    ]
+   },
+   {
+    "id": "ln_08_2",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Luận người có mệnh thương nhân hay không (cả hai giới) — câu 2/3",
+    "dieuKien": [
+     "sao được nhắc — Tham Lang: ở Mệnh · Thái Âm: ngoài tam phương tứ chính (Huynh Đệ) · Thiên Đồng: ngoài tam phương tứ chính (Tật Ách) · Thất Sát: tam phương tứ chính (Quan Lộc) · Thiên Cơ: ngoài tam phương tứ chính (Huynh Đệ) · Thiên Lương: ngoài tam phương tứ chính (Điền Trạch)"
+    ]
+   },
+   {
+    "id": "ln_08_3",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Luận người có mệnh thương nhân hay không (cả hai giới) — câu 3/3",
+    "dieuKien": [
+     "sao được nhắc — Tử Vi: ở Mệnh · Thiên Phủ: ngoài tam phương tứ chính (Phu Thê) · Kình Dương: ngoài tam phương tứ chính (Tử Tức) · Vũ Khúc: tam phương tứ chính (Tài Bạch) · Thất Sát: tam phương tứ chính (Quan Lộc) · Phá Quân: tam phương tứ chính (Tài Bạch) · Liêm Trinh: tam phương tứ chính (Quan Lộc) · Tả Phụ: ngoài tam phương tứ chính (Huynh Đệ) · Hữu Bật: ngoài tam phương tứ chính (Tử Tức) · Linh Tinh: ngoài tam phương tứ chính (Điền Trạch) · Hỏa Tinh: ngoài tam phương tứ chính (Tật Ách)"
+    ]
+   },
+   {
+    "id": "ln_09_1",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Luận mệnh có nghề nghệ thuật hay không (cả hai giới) — câu 1/4",
+    "dieuKien": [
+     "sao được nhắc — Tham Lang: ở Mệnh · Vũ Khúc: tam phương tứ chính (Tài Bạch) · Hóa Kỵ (Vũ Khúc): tam phương tứ chính (Tài Bạch) · Kình Dương: ngoài tam phương tứ chính (Tử Tức) · Đà La: ngoài tam phương tứ chính (Tật Ách) · Hỏa Tinh: ngoài tam phương tứ chính (Tật Ách) · Linh Tinh: ngoài tam phương tứ chính (Điền Trạch) · Địa Kiếp: ngoài tam phương tứ chính (Nô Bộc) · Địa Không: ngoài tam phương tứ chính (Huynh Đệ)"
+    ]
+   },
+   {
+    "id": "ln_09_2",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Luận mệnh có nghề nghệ thuật hay không (cả hai giới) — câu 2/4",
+    "dieuKien": [
+     "sao được nhắc — Tham Lang: ở Mệnh"
+    ]
+   },
+   {
+    "id": "ln_09_3",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Luận mệnh có nghề nghệ thuật hay không (cả hai giới) — câu 3/4",
+    "dieuKien": [
+     "sao được nhắc — Phá Quân: tam phương tứ chính (Tài Bạch) · Vũ Khúc: tam phương tứ chính (Tài Bạch) · Liêm Trinh: tam phương tứ chính (Quan Lộc)"
+    ]
+   },
+   {
+    "id": "ln_09_4",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Luận mệnh có nghề nghệ thuật hay không (cả hai giới) — câu 4/4",
+    "dieuKien": [
+     "sao được nhắc — Thiên Cơ: ngoài tam phương tứ chính (Huynh Đệ) · Thiên Tướng: ngoài tam phương tứ chính (Phúc Đức) · Thiên Phủ: ngoài tam phương tứ chính (Phu Thê)"
+    ]
+   },
+   {
+    "id": "ln_10_1",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Luận mệnh xuất gia làm tăng, đạo sĩ (cả hai giới) — câu 1/4",
+    "dieuKien": [
+     "sao được nhắc — Tử Vi: ở Mệnh · Địa Kiếp: ngoài tam phương tứ chính (Nô Bộc) · Địa Không: ngoài tam phương tứ chính (Huynh Đệ) · Kình Dương: ngoài tam phương tứ chính (Tử Tức) · Hỏa Tinh: ngoài tam phương tứ chính (Tật Ách) · Hóa Kỵ (Vũ Khúc): tam phương tứ chính (Tài Bạch) · Đà La: ngoài tam phương tứ chính (Tật Ách) · Linh Tinh: ngoài tam phương tứ chính (Điền Trạch)"
+    ]
+   },
+   {
+    "id": "ln_10_2",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Luận mệnh xuất gia làm tăng, đạo sĩ (cả hai giới) — câu 2/4",
+    "dieuKien": [
+     "sao được nhắc — Tử Vi: ở Mệnh · Địa Kiếp: ngoài tam phương tứ chính (Nô Bộc) · Địa Không: ngoài tam phương tứ chính (Huynh Đệ)"
+    ]
+   },
+   {
+    "id": "ln_10_3",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Luận mệnh xuất gia làm tăng, đạo sĩ (cả hai giới) — câu 3/4",
+    "dieuKien": [
+     "sao được nhắc — Văn Khúc: ngoài tam phương tứ chính (Phu Thê)"
+    ]
+   },
+   {
+    "id": "ln_10_4",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Luận mệnh xuất gia làm tăng, đạo sĩ (cả hai giới) — câu 4/4",
+    "dieuKien": [
+     "sao được nhắc — Thiên Cơ: ngoài tam phương tứ chính (Huynh Đệ) · Thất Sát: tam phương tứ chính (Quan Lộc) · Phá Quân: tam phương tứ chính (Tài Bạch) · Thiên Lương: ngoài tam phương tứ chính (Điền Trạch) · Thiên Đồng: ngoài tam phương tứ chính (Tật Ách) · Thái Dương: ngoài tam phương tứ chính (Tử Tức) · Tử Vi: ở Mệnh"
+    ]
+   },
+   {
+    "id": "ln_11_1",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Luận mệnh phạm cô khắc (cả hai giới) — câu 1/1",
+    "dieuKien": [
+     "sao được nhắc — Kình Dương: ngoài tam phương tứ chính (Tử Tức) · Đà La: ngoài tam phương tứ chính (Tật Ách) · Hỏa Tinh: ngoài tam phương tứ chính (Tật Ách) · Linh Tinh: ngoài tam phương tứ chính (Điền Trạch) · Địa Kiếp: ngoài tam phương tứ chính (Nô Bộc) · Địa Không: ngoài tam phương tứ chính (Huynh Đệ) · Hóa Kỵ (Vũ Khúc): tam phương tứ chính (Tài Bạch)"
+    ]
+   },
+   {
+    "id": "ln_12_1",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Luận thọ, yểu, dâm đãng (cả hai giới) — câu 1/3",
+    "dieuKien": [
+     "sao được nhắc — Tham Lang: ở Mệnh · Tử Vi: ở Mệnh · Kình Dương: ngoài tam phương tứ chính (Tử Tức) · Đà La: ngoài tam phương tứ chính (Tật Ách) · Hỏa Tinh: ngoài tam phương tứ chính (Tật Ách) · Linh Tinh: ngoài tam phương tứ chính (Điền Trạch) · Địa Kiếp: ngoài tam phương tứ chính (Nô Bộc) · Địa Không: ngoài tam phương tứ chính (Huynh Đệ)"
+    ]
+   },
+   {
+    "id": "ln_12_2",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Luận thọ, yểu, dâm đãng (cả hai giới) — câu 2/3",
+    "dieuKien": [
+     "sao được nhắc — Thất Sát: tam phương tứ chính (Quan Lộc) · Tham Lang: ở Mệnh"
+    ]
+   },
+   {
+    "id": "ln_12_3",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Luận thọ, yểu, dâm đãng (cả hai giới) — câu 3/3",
+    "dieuKien": [
+     "câu không nêu tên sao nào được nhận diện"
+    ]
+   },
+   {
+    "id": "ln_13_1",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Luận định người tàn tật (cả hai giới) — câu 1/2",
+    "dieuKien": [
+     "sao được nhắc — Kình Dương: ngoài tam phương tứ chính (Tử Tức) · Đà La: ngoài tam phương tứ chính (Tật Ách) · Hỏa Tinh: ngoài tam phương tứ chính (Tật Ách) · Linh Tinh: ngoài tam phương tứ chính (Điền Trạch) · Địa Kiếp: ngoài tam phương tứ chính (Nô Bộc) · Địa Không: ngoài tam phương tứ chính (Huynh Đệ) · Hóa Kỵ (Vũ Khúc): tam phương tứ chính (Tài Bạch)"
+    ]
+   },
+   {
+    "id": "ln_13_2",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Luận định người tàn tật (cả hai giới) — câu 2/2",
+    "dieuKien": [
+     "sao được nhắc — Kình Dương: ngoài tam phương tứ chính (Tử Tức) · Đà La: ngoài tam phương tứ chính (Tật Ách) · Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không = Kình Dương: ngoài tam phương tứ chính (Tử Tức) · Đà La: ngoài tam phương tứ chính (Tật Ách) · Hỏa Tinh: ngoài tam phương tứ chính (Tật Ách) · Linh Tinh: ngoài tam phương tứ chính (Điền Trạch) · Địa Kiếp: ngoài tam phương tứ chính (Nô Bộc) · Địa Không: ngoài tam phương tứ chính (Huynh Đệ) · Hỏa Tinh: ngoài tam phương tứ chính (Tật Ách) · Linh Tinh: ngoài tam phương tứ chính (Điền Trạch)"
+    ]
+   },
+   {
+    "id": "ln_14_1",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Luận định người bị phá tướng (cả hai giới) — câu 1/1",
+    "dieuKien": [
+     "sao được nhắc — Kình Dương: ngoài tam phương tứ chính (Tử Tức) · Đà La: ngoài tam phương tứ chính (Tật Ách) · Hỏa Tinh: ngoài tam phương tứ chính (Tật Ách) · Linh Tinh: ngoài tam phương tứ chính (Điền Trạch) · Địa Kiếp: ngoài tam phương tứ chính (Nô Bộc) · Địa Không: ngoài tam phương tứ chính (Huynh Đệ)"
+    ]
+   },
+   {
+    "id": "ln_15_1",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Luận định người thông minh (cả hai giới) — câu 1/1",
+    "dieuKien": [
+     "sao được nhắc — Văn Khúc: ngoài tam phương tứ chính (Phu Thê) · Thiên Tướng: ngoài tam phương tứ chính (Phúc Đức) · Phá Quân: tam phương tứ chính (Tài Bạch) · Văn Xương: ngoài tam phương tứ chính (Phu Thê)"
+    ]
+   },
+   {
+    "id": "ln_16_1",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Luận định người phú túc (cả hai giới) — câu 1/1",
+    "dieuKien": [
+     "sao được nhắc — Thái Âm: ngoài tam phương tứ chính (Huynh Đệ)"
+    ]
+   },
+   {
+    "id": "ln_17_1",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Luận định người bần tiện (cả hai giới) — câu 1/1",
+    "dieuKien": [
+     "sao được nhắc — Hỏa Tinh: ngoài tam phương tứ chính (Tật Ách) · Hóa Kỵ (Vũ Khúc): tam phương tứ chính (Tài Bạch) · Kình Dương: ngoài tam phương tứ chính (Tử Tức) · Đà La: ngoài tam phương tứ chính (Tật Ách) · Vũ Khúc: tam phương tứ chính (Tài Bạch) · Liêm Trinh: tam phương tứ chính (Quan Lộc) · Cự Môn: ngoài tam phương tứ chính (Phụ Mẫu) · Phá Quân: tam phương tứ chính (Tài Bạch)"
+    ]
+   },
+   {
+    "id": "ln_18_1",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Luận định người làm trộm cướp (cả hai giới) — câu 1/1",
+    "dieuKien": [
+     "sao được nhắc — Liêm Trinh: tam phương tứ chính (Quan Lộc) · Thất Sát: tam phương tứ chính (Quan Lộc) · Vũ Khúc: tam phương tứ chính (Tài Bạch)"
+    ]
+   },
+   {
+    "id": "ln_19_1",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Luận định người cả đời pha tạp (cả hai giới) — câu 1/1",
+    "dieuKien": [
+     "câu không nêu tên sao nào được nhận diện"
+    ]
+   },
+   {
+    "id": "td_01",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Định phú quý bần tiện thập đẳng luận (cả hai giới) — Phúc thọ luận",
+    "dieuKien": [
+     "sao được nhắc — Thiên Đồng: ngoài tam phương tứ chính (Tật Ách) · Thiên Lương: ngoài tam phương tứ chính (Điền Trạch) · Tử Vi: ở Mệnh · Vũ Khúc: tam phương tứ chính (Tài Bạch) · Phá Quân: tam phương tứ chính (Tài Bạch) · Tham Lang: ở Mệnh"
+    ]
+   },
+   {
+    "id": "td_02",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Định phú quý bần tiện thập đẳng luận (cả hai giới) — Thông minh luận",
+    "dieuKien": [
+     "sao được nhắc — Văn Xương: ngoài tam phương tứ chính (Phu Thê) · Văn Khúc: ngoài tam phương tứ chính (Phu Thê) · Thiên Tướng: ngoài tam phương tứ chính (Phúc Đức) · Thiên Phủ: ngoài tam phương tứ chính (Phu Thê) · Vũ Khúc: tam phương tứ chính (Tài Bạch) · Phá Quân: tam phương tứ chính (Tài Bạch) · Tả Phụ: ngoài tam phương tứ chính (Huynh Đệ) · Hữu Bật: ngoài tam phương tứ chính (Tử Tức)"
+    ]
+   },
+   {
+    "id": "td_03",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Định phú quý bần tiện thập đẳng luận (cả hai giới) — Uy dũng luận",
+    "dieuKien": [
+     "sao được nhắc — Vũ Khúc: tam phương tứ chính (Tài Bạch) · Văn Xương: ngoài tam phương tứ chính (Phu Thê) · Kình Dương: ngoài tam phương tứ chính (Tử Tức) · Thất Sát: tam phương tứ chính (Quan Lộc) · Hóa Quyền (Tử Vi): ở Mệnh · Hóa Lộc (Thiên Lương): ngoài tam phương tứ chính (Điền Trạch) · Tử Vi: ở Mệnh · Thiên Phủ: ngoài tam phương tứ chính (Phu Thê) · Tả Phụ: ngoài tam phương tứ chính (Huynh Đệ) · Hữu Bật: ngoài tam phương tứ chính (Tử Tức)"
+    ]
+   },
+   {
+    "id": "td_04",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Định phú quý bần tiện thập đẳng luận (cả hai giới) — Văn chức luận",
+    "dieuKien": [
+     "sao được nhắc — Văn Xương: ngoài tam phương tứ chính (Phu Thê) · Văn Khúc: ngoài tam phương tứ chính (Phu Thê) · Tả Phụ: ngoài tam phương tứ chính (Huynh Đệ) · Hữu Bật: ngoài tam phương tứ chính (Tử Tức) · Thiên Khôi, Thiên Việt = Thiên Khôi: ở Mệnh · Thiên Việt: ngoài tam phương tứ chính (Phúc Đức) · Hóa Khoa (Thiên Phủ): ngoài tam phương tứ chính (Phu Thê) · Hóa Quyền (Tử Vi): ở Mệnh · Hóa Lộc (Thiên Lương): ngoài tam phương tứ chính (Điền Trạch)"
+    ]
+   },
+   {
+    "id": "td_05",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Định phú quý bần tiện thập đẳng luận (cả hai giới) — Vũ chức luận",
+    "dieuKien": [
+     "sao được nhắc — Vũ Khúc: tam phương tứ chính (Tài Bạch) · Thất Sát: tam phương tứ chính (Quan Lộc) · Hóa Quyền (Tử Vi): ở Mệnh · Lộc Tồn, Hóa Lộc = Lộc Tồn: tam phương tứ chính (Tài Bạch) · Hóa Lộc (Thiên Lương): ngoài tam phương tứ chính (Điền Trạch) · Thiên Khôi, Thiên Việt = Thiên Khôi: ở Mệnh · Thiên Việt: ngoài tam phương tứ chính (Phúc Đức)"
+    ]
+   },
+   {
+    "id": "td_06",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Định phú quý bần tiện thập đẳng luận (cả hai giới) — Hình danh luận",
+    "dieuKien": [
+     "sao được nhắc — Kình Dương: ngoài tam phương tứ chính (Tử Tức) · Đà La: ngoài tam phương tứ chính (Tật Ách) · Hỏa Tinh: ngoài tam phương tứ chính (Tật Ách) · Linh Tinh: ngoài tam phương tứ chính (Điền Trạch) · Vũ Khúc: tam phương tứ chính (Tài Bạch) · Phá Quân: tam phương tứ chính (Tài Bạch) · Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không = Kình Dương: ngoài tam phương tứ chính (Tử Tức) · Đà La: ngoài tam phương tứ chính (Tật Ách) · Hỏa Tinh: ngoài tam phương tứ chính (Tật Ách) · Linh Tinh: ngoài tam phương tứ chính (Điền Trạch) · Địa Kiếp: ngoài tam phương tứ chính (Nô Bộc) · Địa Không: ngoài tam phương tứ chính (Huynh Đệ)"
+    ]
+   },
+   {
+    "id": "td_07",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Định phú quý bần tiện thập đẳng luận (cả hai giới) — Phú quý luận",
+    "dieuKien": [
+     "sao được nhắc — Tử Vi: ở Mệnh · Thiên Phủ: ngoài tam phương tứ chính (Phu Thê) · Thiên Tướng: ngoài tam phương tứ chính (Phúc Đức) · Hóa Lộc (Thiên Lương): ngoài tam phương tứ chính (Điền Trạch) · Hóa Quyền (Tử Vi): ở Mệnh · Hóa Khoa (Thiên Phủ): ngoài tam phương tứ chính (Phu Thê) · Thái Âm: ngoài tam phương tứ chính (Huynh Đệ) · Thái Dương: ngoài tam phương tứ chính (Tử Tức) · Văn Xương: ngoài tam phương tứ chính (Phu Thê) · Văn Khúc: ngoài tam phương tứ chính (Phu Thê) · Tả Phụ: ngoài tam phương tứ chính (Huynh Đệ) · Hữu Bật: ngoài tam phương tứ chính (Tử Tức) · Thiên Khôi, Thiên Việt = Thiên Khôi: ở Mệnh · Thiên Việt: ngoài tam phương tứ chính (Phúc Đức)"
+    ]
+   },
+   {
+    "id": "td_08",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Định phú quý bần tiện thập đẳng luận (cả hai giới) — Bần tiện luận",
+    "dieuKien": [
+     "sao được nhắc — Kình Dương: ngoài tam phương tứ chính (Tử Tức) · Đà La: ngoài tam phương tứ chính (Tật Ách) · Liêm Trinh: tam phương tứ chính (Quan Lộc) · Thất Sát: tam phương tứ chính (Quan Lộc) · Vũ Khúc: tam phương tứ chính (Tài Bạch) · Phá Quân: tam phương tứ chính (Tài Bạch) · Địa Không: ngoài tam phương tứ chính (Huynh Đệ) · Địa Kiếp: ngoài tam phương tứ chính (Nô Bộc) · Hóa Kỵ (Vũ Khúc): tam phương tứ chính (Tài Bạch)"
+    ]
+   },
+   {
+    "id": "td_09",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Định phú quý bần tiện thập đẳng luận (cả hai giới) — Tật yểu luận",
+    "dieuKien": [
+     "sao được nhắc — Tham Lang: ở Mệnh · Liêm Trinh: tam phương tứ chính (Quan Lộc) · Kình Dương: ngoài tam phương tứ chính (Tử Tức) · Đà La: ngoài tam phương tứ chính (Tật Ách) · Địa Không: ngoài tam phương tứ chính (Huynh Đệ) · Địa Kiếp: ngoài tam phương tứ chính (Nô Bộc) · Hỏa Tinh: ngoài tam phương tứ chính (Tật Ách) · Linh Tinh: ngoài tam phương tứ chính (Điền Trạch) · Hóa Kỵ (Vũ Khúc): tam phương tứ chính (Tài Bạch)"
+    ]
+   },
+   {
+    "id": "td_10",
+    "nhom": "G.luanNguoi",
+    "chuDe": "Định phú quý bần tiện thập đẳng luận (cả hai giới) — Tăng đạo luận",
+    "dieuKien": [
+     "sao được nhắc — Thiên Cơ: ngoài tam phương tứ chính (Huynh Đệ) · Thiên Lương: ngoài tam phương tứ chính (Điền Trạch) · Thất Sát: tam phương tứ chính (Quan Lộc) · Phá Quân: tam phương tứ chính (Tài Bạch) · Địa Không: ngoài tam phương tứ chính (Huynh Đệ) · Địa Kiếp: ngoài tam phương tứ chính (Nô Bộc) · Tử Vi: ở Mệnh"
+    ]
+   }
+  ],
+  "nam": {
+   "2027": [
+    {
+     "id": "tn_未_1",
+     "nhom": "G.namChi",
+     "chuDe": "Lưu niên 2027 (Đinh Mùi, 66 tuổi) — Thái Tuế và tiểu hạn đến cung Mùi (Quan Lộc): nhập miếu hóa cát",
+     "dieuKien": [
+      "「紫微天机天府天相天梁壬乙生人发福」 cung năm không có Tử Vi, Thiên Cơ, Thiên Phủ, Thiên Tướng, Thiên Lương · can năm sinh nhắc: Nhâm, Ất — lá số Nhâm (khớp) → không khớp",
+      "「太阴庚壬生人发福生财」 cung năm không có Thái Âm · can năm sinh nhắc: Canh, Nhâm — lá số Nhâm (khớp) → không khớp"
+     ],
+     "trangThai": "không khớp"
+    },
+    {
+     "id": "tn_未_2",
+     "nhom": "G.namChi",
+     "chuDe": "Lưu niên 2027 (Đinh Mùi, 66 tuổi) — Thái Tuế và tiểu hạn đến cung Mùi (Quan Lộc): bất nhập miếu hóa hung",
+     "dieuKien": [
+      "「太阳甲乙生人多灾晦」 cung năm không có Thái Dương · can năm sinh nhắc: Giáp, Ất — lá số Nhâm (không khớp) → không khớp",
+      "「天同丁庚生人多灾」 cung năm không có Thiên Đồng · can năm sinh nhắc: Đinh, Canh — lá số Nhâm (không khớp) → không khớp",
+      "「武曲壬癸生人生灾招官非横祸」 cung năm không có Vũ Khúc · can năm sinh nhắc: Nhâm, Quý — lá số Nhâm (khớp) → không khớp"
+     ],
+     "trangThai": "không khớp"
+    },
+    {
+     "id": "tn_未_3",
+     "nhom": "G.namChi",
+     "chuDe": "Lưu niên 2027 (Đinh Mùi, 66 tuổi) — Thái Tuế và tiểu hạn đến cung Mùi (Quan Lộc): Thái Tuế sở trị cát hung tinh",
+     "dieuKien": [
+      "danh sách cát: cung năm có Liêm Trinh",
+      "danh sách hung: cung năm không có sao nào trong danh sách"
+     ]
+    }
+   ],
+   "2050": [
+    {
+     "id": "tn_午_1",
+     "nhom": "G.namChi",
+     "chuDe": "Lưu niên 2050 (Canh Ngọ, 89 tuổi) — Thái Tuế và tiểu hạn đến cung Ngọ (Điền Trạch): nhập miếu hóa cát",
+     "dieuKien": [
+      "「紫微太阳武曲天同天梁廉贞七杀破军丁己甲癸生人进财遂心」 cung năm có Thiên Lương [cung năm thiếu: Tử Vi, Thái Dương, Vũ Khúc, Thiên Đồng, Liêm Trinh, Thất Sát, Phá Quân] · can năm sinh nhắc: Đinh, Kỷ, Giáp, Quý — lá số Nhâm (không khớp) → không khớp"
+     ],
+     "trangThai": "không khớp"
+    },
+    {
+     "id": "tn_午_2",
+     "nhom": "G.namChi",
+     "chuDe": "Lưu niên 2050 (Canh Ngọ, 89 tuổi) — Thái Tuế và tiểu hạn đến cung Ngọ (Điền Trạch): bất nhập miếu hóa hung",
+     "dieuKien": [
+      "「贪狼在丙午壬癸生人破财官灾口舌」 cung năm không có Tham Lang · can năm sinh nhắc: Nhâm, Quý — lá số Nhâm (khớp) → không khớp"
+     ],
+     "trangThai": "không khớp"
+    },
+    {
+     "id": "tn_午_3",
+     "nhom": "G.namChi",
+     "chuDe": "Lưu niên 2050 (Canh Ngọ, 89 tuổi) — Thái Tuế và tiểu hạn đến cung Ngọ (Điền Trạch): Thái Tuế sở trị cát hung tinh",
+     "dieuKien": [
+      "danh sách cát: cung năm có Thiên Lương",
+      "danh sách hung: cung năm không có sao nào trong danh sách"
+     ]
+    }
+   ]
+  },
+  "thamKhaoSao": [
+   {
+    "tenKhoi": "紫微庙丑未午旺寅申卯酉巳亥平子无陷",
+    "tenKhoiViet": "Tử Vi",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [
+     "Tử Vi"
+    ],
+    "doan": [
+     {
+      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tử Vi — câu 1/24",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tử Vi — câu 2/24",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tử Vi — câu 3/24",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_04",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tử Vi — câu 4/24",
+      "dieuKien": [
+       "câu đơn giản — không ghép được cung nào"
+      ]
+     },
+     {
+      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_05",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tử Vi — câu 5/24",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_06",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tử Vi — câu 6/24",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_07",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tử Vi — câu 7/24",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_08",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tử Vi — câu 8/24",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_09",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tử Vi — câu 9/24",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_10",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tử Vi — câu 10/24",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_11",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tử Vi — câu 11/24",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_12",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tử Vi — câu 12/24",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_13",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tử Vi — câu 13/24",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_14",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tử Vi — câu 14/24",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_15",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tử Vi — câu 15/24",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_16",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tử Vi — câu 16/24",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_17",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tử Vi — câu 17/24",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_18",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tử Vi — câu 18/24",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_19",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tử Vi — câu 19/24",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_20",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tử Vi — câu 20/24",
+      "dieuKien": [
+       "câu đơn giản — không ghép được cung nào"
+      ]
+     },
+     {
+      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_21",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tử Vi — câu 21/24",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_22",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tử Vi — câu 22/24",
+      "dieuKien": [
+       "câu đơn giản — không ghép được cung nào"
+      ]
+     },
+     {
+      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_23",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tử Vi — câu 23/24",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_24",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tử Vi — câu 24/24",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷",
+    "tenKhoiViet": "Thiên Phủ",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [
+     "Thiên Phủ"
+    ],
+    "doan": [
+     {
+      "id": "ty_天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Phủ — câu 1/7",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Phủ — câu 2/7",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Phủ — câu 3/7",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷_04",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Phủ — câu 4/7",
+      "dieuKien": [
+       "câu đơn giản — không ghép được cung nào"
+      ]
+     },
+     {
+      "id": "ty_天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷_05",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Phủ — câu 5/7",
+      "dieuKien": [
+       "câu đơn giản — không ghép được cung nào"
+      ]
+     },
+     {
+      "id": "ty_天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷_06",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Phủ — câu 6/7",
+      "dieuKien": [
+       "câu đơn giản — không ghép được cung nào"
+      ]
+     },
+     {
+      "id": "ty_天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷_07",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Phủ — câu 7/7",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "天相庙子午丑寅申地辰戌巳亥未陷卯酉",
+    "tenKhoiViet": "Thiên Tướng",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [
+     "Thiên Tướng"
+    ],
+    "doan": [
+     {
+      "id": "ty_天相庙子午丑寅申地辰戌巳亥未陷卯酉_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Tướng — câu 1/3",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_天相庙子午丑寅申地辰戌巳亥未陷卯酉_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Tướng — câu 2/3",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_天相庙子午丑寅申地辰戌巳亥未陷卯酉_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Tướng — câu 3/3",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥",
+    "tenKhoiViet": "Thiên Lương",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [
+     "Thiên Lương"
+    ],
+    "doan": [
+     {
+      "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Lương — câu 1/11",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Lương — câu 2/11",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Lương — câu 3/11",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_04",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Lương — câu 4/11",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_05",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Lương — câu 5/11",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_06",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Lương — câu 6/11",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_07",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Lương — câu 7/11",
+      "dieuKien": [
+       "câu đơn giản — không ghép được cung nào"
+      ]
+     },
+     {
+      "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_08",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Lương — câu 8/11",
+      "dieuKien": [
+       "câu đơn giản — không ghép được cung nào"
+      ]
+     },
+     {
+      "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_09",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Lương — câu 9/11",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_10",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Lương — câu 10/11",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_11",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Lương — câu 11/11",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "天同庙巳亥旺子申陷午",
+    "tenKhoiViet": "Thiên Đồng",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [
+     "Thiên Đồng"
+    ],
+    "doan": [
+     {
+      "id": "ty_天同庙巳亥旺子申陷午_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Đồng — câu 1/5",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_天同庙巳亥旺子申陷午_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Đồng — câu 2/5",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_天同庙巳亥旺子申陷午_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Đồng — câu 3/5",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_天同庙巳亥旺子申陷午_04",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Đồng — câu 4/5",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_天同庙巳亥旺子申陷午_05",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Đồng — câu 5/5",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "天机庙子午旺辰酉陷丑未",
+    "tenKhoiViet": "Thiên Cơ",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [
+     "Thiên Cơ"
+    ],
+    "doan": [
+     {
+      "id": "ty_天机庙子午旺辰酉陷丑未_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Cơ — câu 1/9",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_天机庙子午旺辰酉陷丑未_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Cơ — câu 2/9",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_天机庙子午旺辰酉陷丑未_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Cơ — câu 3/9",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_天机庙子午旺辰酉陷丑未_04",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Cơ — câu 4/9",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_天机庙子午旺辰酉陷丑未_05",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Cơ — câu 5/9",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_天机庙子午旺辰酉陷丑未_06",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Cơ — câu 6/9",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_天机庙子午旺辰酉陷丑未_07",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Cơ — câu 7/9",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_天机庙子午旺辰酉陷丑未_08",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Cơ — câu 8/9",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_天机庙子午旺辰酉陷丑未_09",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Cơ — câu 9/9",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "太阳庙卯旺寅辰巳午陷子",
+    "tenKhoiViet": "Thái Dương",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [
+     "Thái Dương"
+    ],
+    "doan": [
+     {
+      "id": "ty_太阳庙卯旺寅辰巳午陷子_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thái Dương — câu 1/6",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_太阳庙卯旺寅辰巳午陷子_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thái Dương — câu 2/6",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_太阳庙卯旺寅辰巳午陷子_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thái Dương — câu 3/6",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_太阳庙卯旺寅辰巳午陷子_04",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thái Dương — câu 4/6",
+      "dieuKien": [
+       "câu đơn giản — không ghép được cung nào"
+      ]
+     },
+     {
+      "id": "ty_太阳庙卯旺寅辰巳午陷子_05",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thái Dương — câu 5/6",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_太阳庙卯旺寅辰巳午陷子_06",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thái Dương — câu 6/6",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "太阴庙亥子丑旺寅酉戌陷卯辰巳",
+    "tenKhoiViet": "Thái Âm",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [
+     "Thái Âm"
+    ],
+    "doan": [
+     {
+      "id": "ty_太阴庙亥子丑旺寅酉戌陷卯辰巳_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thái Âm — câu 1/6",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_太阴庙亥子丑旺寅酉戌陷卯辰巳_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thái Âm — câu 2/6",
+      "dieuKien": [
+       "câu đơn giản — không ghép được cung nào"
+      ]
+     },
+     {
+      "id": "ty_太阴庙亥子丑旺寅酉戌陷卯辰巳_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thái Âm — câu 3/6",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_太阴庙亥子丑旺寅酉戌陷卯辰巳_04",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thái Âm — câu 4/6",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_太阴庙亥子丑旺寅酉戌陷卯辰巳_05",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thái Âm — câu 5/6",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_太阴庙亥子丑旺寅酉戌陷卯辰巳_06",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thái Âm — câu 6/6",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "太阳太阴拱照",
+    "tenKhoiViet": "Thái Dương, Thái Âm củng chiếu",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [
+     "Thái Dương",
+     "Thái Âm"
+    ],
+    "doan": [
+     {
+      "id": "ty_太阳太阴拱照_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 1/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_太阳太阴拱照_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 2/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_太阳太阴拱照_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 3/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_太阳太阴拱照_04",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 4/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_太阳太阴拱照_05",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 5/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_太阳太阴拱照_06",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 6/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_太阳太阴拱照_07",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 7/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_太阳太阴拱照_08",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 8/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_太阳太阴拱照_09",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 9/13",
+      "dieuKien": [
+       "câu đơn giản — engine tự ghép ở: Tử Tức, Huynh Đệ"
+      ]
+     },
+     {
+      "id": "ty_太阳太阴拱照_10",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 10/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_太阳太阴拱照_11",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 11/13",
+      "dieuKien": [
+       "câu đơn giản — engine tự ghép ở: Tử Tức, Huynh Đệ"
+      ]
+     },
+     {
+      "id": "ty_太阳太阴拱照_12",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 12/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_太阳太阴拱照_13",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 13/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "文昌庙巳酉丑地申子辰陷寅午戌",
+    "tenKhoiViet": "Văn Xương",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [
+     "Văn Xương"
+    ],
+    "doan": [
+     {
+      "id": "ty_文昌庙巳酉丑地申子辰陷寅午戌_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Văn Xương — câu 1/4",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_文昌庙巳酉丑地申子辰陷寅午戌_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Văn Xương — câu 2/4",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_文昌庙巳酉丑地申子辰陷寅午戌_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Văn Xương — câu 3/4",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_文昌庙巳酉丑地申子辰陷寅午戌_04",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Văn Xương — câu 4/4",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "文曲庙巳酉丑地申子辰陷寅午戌",
+    "tenKhoiViet": "Văn Khúc",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [
+     "Văn Khúc"
+    ],
+    "doan": [
+     {
+      "id": "ty_文曲庙巳酉丑地申子辰陷寅午戌_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Văn Khúc — câu 1/3",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_文曲庙巳酉丑地申子辰陷寅午戌_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Văn Khúc — câu 2/3",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_文曲庙巳酉丑地申子辰陷寅午戌_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Văn Khúc — câu 3/3",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "文昌文曲",
+    "tenKhoiViet": "Văn Xương, Văn Khúc",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [
+     "Văn Xương",
+     "Văn Khúc"
+    ],
+    "doan": [
+     {
+      "id": "ty_文昌文曲_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Văn Xương, Văn Khúc — câu 1/12",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_文昌文曲_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Văn Xương, Văn Khúc — câu 2/12",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_文昌文曲_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Văn Xương, Văn Khúc — câu 3/12",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_文昌文曲_04",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Văn Xương, Văn Khúc — câu 4/12",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_文昌文曲_05",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Văn Xương, Văn Khúc — câu 5/12",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_文昌文曲_06",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Văn Xương, Văn Khúc — câu 6/12",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_文昌文曲_07",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Văn Xương, Văn Khúc — câu 7/12",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_文昌文曲_08",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Văn Xương, Văn Khúc — câu 8/12",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_文昌文曲_09",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Văn Xương, Văn Khúc — câu 9/12",
+      "dieuKien": [
+       "câu đơn giản — không ghép được cung nào"
+      ]
+     },
+     {
+      "id": "ty_文昌文曲_10",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Văn Xương, Văn Khúc — câu 10/12",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_文昌文曲_11",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Văn Xương, Văn Khúc — câu 11/12",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_文昌文曲_12",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Văn Xương, Văn Khúc — câu 12/12",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "武曲庙辰戌丑未旺子午平巳亥无失陷",
+    "tenKhoiViet": "Vũ Khúc",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [
+     "Vũ Khúc"
+    ],
+    "doan": [
+     {
+      "id": "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Vũ Khúc — câu 1/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Vũ Khúc — câu 2/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Vũ Khúc — câu 3/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_04",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Vũ Khúc — câu 4/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_05",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Vũ Khúc — câu 5/13",
+      "dieuKien": [
+       "câu đơn giản — engine tự ghép ở: Tài Bạch"
+      ]
+     },
+     {
+      "id": "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_06",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Vũ Khúc — câu 6/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_07",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Vũ Khúc — câu 7/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_08",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Vũ Khúc — câu 8/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_09",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Vũ Khúc — câu 9/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_10",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Vũ Khúc — câu 10/13",
+      "dieuKien": [
+       "câu đơn giản — không ghép được cung nào"
+      ]
+     },
+     {
+      "id": "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_11",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Vũ Khúc — câu 11/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_12",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Vũ Khúc — câu 12/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_13",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Vũ Khúc — câu 13/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "贪狠庙辰戌丑未旺子午陷巳亥",
+    "tenKhoiViet": "Tham Lang",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [
+     "Tham Lang"
+    ],
+    "doan": [
+     {
+      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tham Lang — câu 1/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tham Lang — câu 2/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tham Lang — câu 3/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_04",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tham Lang — câu 4/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_05",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tham Lang — câu 5/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_06",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tham Lang — câu 6/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_07",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tham Lang — câu 7/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_08",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tham Lang — câu 8/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_09",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tham Lang — câu 9/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_10",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tham Lang — câu 10/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_11",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tham Lang — câu 11/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_12",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tham Lang — câu 12/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_13",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tham Lang — câu 13/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_14",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tham Lang — câu 14/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_15",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tham Lang — câu 15/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_16",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tham Lang — câu 16/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_17",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tham Lang — câu 17/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_18",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tham Lang — câu 18/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "廉贞庙寅申利辰戌丑未陷巳亥",
+    "tenKhoiViet": "Liêm Trinh",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [
+     "Liêm Trinh"
+    ],
+    "doan": [
+     {
+      "id": "ty_廉贞庙寅申利辰戌丑未陷巳亥_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Liêm Trinh — câu 1/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_廉贞庙寅申利辰戌丑未陷巳亥_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Liêm Trinh — câu 2/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_廉贞庙寅申利辰戌丑未陷巳亥_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Liêm Trinh — câu 3/13",
+      "dieuKien": [
+       "câu chỉ nêu một cụm sao, không kèm chi/can — không phải tổ hợp, engine không tự ghép"
+      ]
+     },
+     {
+      "id": "ty_廉贞庙寅申利辰戌丑未陷巳亥_04",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Liêm Trinh — câu 4/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_廉贞庙寅申利辰戌丑未陷巳亥_05",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Liêm Trinh — câu 5/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_廉贞庙寅申利辰戌丑未陷巳亥_06",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Liêm Trinh — câu 6/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_廉贞庙寅申利辰戌丑未陷巳亥_07",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Liêm Trinh — câu 7/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_廉贞庙寅申利辰戌丑未陷巳亥_08",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Liêm Trinh — câu 8/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_廉贞庙寅申利辰戌丑未陷巳亥_09",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Liêm Trinh — câu 9/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_廉贞庙寅申利辰戌丑未陷巳亥_10",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Liêm Trinh — câu 10/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_廉贞庙寅申利辰戌丑未陷巳亥_11",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Liêm Trinh — câu 11/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_廉贞庙寅申利辰戌丑未陷巳亥_12",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Liêm Trinh — câu 12/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_廉贞庙寅申利辰戌丑未陷巳亥_13",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Liêm Trinh — câu 13/13",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "巨门庙寅申卯酉旺子午巳亥陷辰戌",
+    "tenKhoiViet": "Cự Môn",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [
+     "Cự Môn"
+    ],
+    "doan": [
+     {
+      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cự Môn — câu 1/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cự Môn — câu 2/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cự Môn — câu 3/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_04",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cự Môn — câu 4/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_05",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cự Môn — câu 5/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_06",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cự Môn — câu 6/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_07",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cự Môn — câu 7/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_08",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cự Môn — câu 8/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_09",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cự Môn — câu 9/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_10",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cự Môn — câu 10/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_11",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cự Môn — câu 11/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_12",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cự Môn — câu 12/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_13",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cự Môn — câu 13/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_14",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cự Môn — câu 14/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_15",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cự Môn — câu 15/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_16",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cự Môn — câu 16/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_17",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cự Môn — câu 17/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_18",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cự Môn — câu 18/18",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷",
+    "tenKhoiViet": "Thất Sát",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [
+     "Thất Sát"
+    ],
+    "doan": [
+     {
+      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thất Sát — câu 1/14",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thất Sát — câu 2/14",
+      "dieuKien": [
+       "câu đơn giản — không ghép được cung nào"
+      ]
+     },
+     {
+      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thất Sát — câu 3/14",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_04",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thất Sát — câu 4/14",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_05",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thất Sát — câu 5/14",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_06",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thất Sát — câu 6/14",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_07",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thất Sát — câu 7/14",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_08",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thất Sát — câu 8/14",
+      "dieuKien": [
+       "câu đơn giản — không ghép được cung nào"
+      ]
+     },
+     {
+      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_09",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thất Sát — câu 9/14",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_10",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thất Sát — câu 10/14",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_11",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thất Sát — câu 11/14",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_12",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thất Sát — câu 12/14",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_13",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thất Sát — câu 13/14",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_14",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thất Sát — câu 14/14",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "破军庙子午旺辰戌丑未陷卯酉",
+    "tenKhoiViet": "Phá Quân",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [
+     "Phá Quân"
+    ],
+    "doan": [
+     {
+      "id": "ty_破军庙子午旺辰戌丑未陷卯酉_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Phá Quân — câu 1/6",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_破军庙子午旺辰戌丑未陷卯酉_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Phá Quân — câu 2/6",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_破军庙子午旺辰戌丑未陷卯酉_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Phá Quân — câu 3/6",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_破军庙子午旺辰戌丑未陷卯酉_04",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Phá Quân — câu 4/6",
+      "dieuKien": [
+       "câu đơn giản — không ghép được cung nào"
+      ]
+     },
+     {
+      "id": "ty_破军庙子午旺辰戌丑未陷卯酉_05",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Phá Quân — câu 5/6",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_破军庙子午旺辰戌丑未陷卯酉_06",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Phá Quân — câu 6/6",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "擎羊庙辰戌丑未陷子午卯酉",
+    "tenKhoiViet": "Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh)",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [
+     "Kình Dương",
+     "Đà La",
+     "Hỏa Tinh",
+     "Linh Tinh"
+    ],
+    "doan": [
+     {
+      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 1/20",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 2/20",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 3/20",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_04",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 4/20",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_05",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 5/20",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_06",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 6/20",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_07",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 7/20",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_08",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 8/20",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_09",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 9/20",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_10",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 10/20",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_11",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 11/20",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_12",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 12/20",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_13",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 13/20",
+      "dieuKien": [
+       "dòng độ sáng sách ghi (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_14",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 14/20",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_15",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 15/20",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_16",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 16/20",
+      "dieuKien": [
+       "câu chỉ nêu một cụm sao, không kèm chi/can — không phải tổ hợp, engine không tự ghép"
+      ]
+     },
+     {
+      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_17",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 17/20",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_18",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 18/20",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_19",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 19/20",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_20",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 20/20",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "魁钺",
+    "tenKhoiViet": "Thiên Khôi, Thiên Việt",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [
+     "Thiên Khôi",
+     "Thiên Việt"
+    ],
+    "doan": [
+     {
+      "id": "ty_魁钺_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Khôi, Thiên Việt — câu 1/6",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_魁钺_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Khôi, Thiên Việt — câu 2/6",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_魁钺_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Khôi, Thiên Việt — câu 3/6",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_魁钺_04",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Khôi, Thiên Việt — câu 4/6",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_魁钺_05",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Khôi, Thiên Việt — câu 5/6",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_魁钺_06",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Khôi, Thiên Việt — câu 6/6",
+      "dieuKien": [
+       "dòng tiêu đề mục"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "左右文昌位至台辅",
+    "tenKhoiViet": "Tả Phụ, Hữu Bật (kèm câu Văn Xương vị chí Đài Phụ)",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [
+     "Tả Phụ",
+     "Hữu Bật"
+    ],
+    "doan": [
+     {
+      "id": "ty_左右文昌位至台辅_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tả Phụ, Hữu Bật (kèm câu Văn Xương vị chí Đài Phụ) — câu 1/8",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_左右文昌位至台辅_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tả Phụ, Hữu Bật (kèm câu Văn Xương vị chí Đài Phụ) — câu 2/8",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_左右文昌位至台辅_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tả Phụ, Hữu Bật (kèm câu Văn Xương vị chí Đài Phụ) — câu 3/8",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_左右文昌位至台辅_04",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tả Phụ, Hữu Bật (kèm câu Văn Xương vị chí Đài Phụ) — câu 4/8",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_左右文昌位至台辅_05",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tả Phụ, Hữu Bật (kèm câu Văn Xương vị chí Đài Phụ) — câu 5/8",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_左右文昌位至台辅_06",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tả Phụ, Hữu Bật (kèm câu Văn Xương vị chí Đài Phụ) — câu 6/8",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_左右文昌位至台辅_07",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tả Phụ, Hữu Bật (kèm câu Văn Xương vị chí Đài Phụ) — câu 7/8",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_左右文昌位至台辅_08",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Tả Phụ, Hữu Bật (kèm câu Văn Xương vị chí Đài Phụ) — câu 8/8",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "禄存十二宫中皆入庙",
+    "tenKhoiViet": "Lộc Tồn",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [
+     "Lộc Tồn"
+    ],
+    "doan": [
+     {
+      "id": "ty_禄存十二宫中皆入庙_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Lộc Tồn — câu 1/7",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_禄存十二宫中皆入庙_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Lộc Tồn — câu 2/7",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_禄存十二宫中皆入庙_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Lộc Tồn — câu 3/7",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_禄存十二宫中皆入庙_04",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Lộc Tồn — câu 4/7",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_禄存十二宫中皆入庙_05",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Lộc Tồn — câu 5/7",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_禄存十二宫中皆入庙_06",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Lộc Tồn — câu 6/7",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_禄存十二宫中皆入庙_07",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Lộc Tồn — câu 7/7",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "天马",
+    "tenKhoiViet": "Thiên Mã",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [
+     "Thiên Mã"
+    ],
+    "doan": [
+     {
+      "id": "ty_天马_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Mã — câu 1/3",
+      "dieuKien": [
+       "câu chỉ nêu một cụm sao, không kèm chi/can — không phải tổ hợp, engine không tự ghép"
+      ]
+     },
+     {
+      "id": "ty_天马_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Mã — câu 2/3",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_天马_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thiên Mã — câu 3/3",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "科权禄",
+    "tenKhoiViet": "Hóa Khoa, Hóa Quyền, Hóa Lộc",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [
+     "Hóa Khoa (Thiên Phủ)",
+     "Hóa Quyền (Tử Vi)",
+     "Hóa Lộc (Thiên Lương)"
+    ],
+    "doan": [
+     {
+      "id": "ty_科权禄_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Hóa Khoa, Hóa Quyền, Hóa Lộc — câu 1/10",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_科权禄_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Hóa Khoa, Hóa Quyền, Hóa Lộc — câu 2/10",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_科权禄_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Hóa Khoa, Hóa Quyền, Hóa Lộc — câu 3/10",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_科权禄_04",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Hóa Khoa, Hóa Quyền, Hóa Lộc — câu 4/10",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_科权禄_05",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Hóa Khoa, Hóa Quyền, Hóa Lộc — câu 5/10",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_科权禄_06",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Hóa Khoa, Hóa Quyền, Hóa Lộc — câu 6/10",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_科权禄_07",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Hóa Khoa, Hóa Quyền, Hóa Lộc — câu 7/10",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_科权禄_08",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Hóa Khoa, Hóa Quyền, Hóa Lộc — câu 8/10",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_科权禄_09",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Hóa Khoa, Hóa Quyền, Hóa Lộc — câu 9/10",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_科权禄_10",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Hóa Khoa, Hóa Quyền, Hóa Lộc — câu 10/10",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "劫空",
+    "tenKhoiViet": "Địa Kiếp, Địa Không (mục này còn nói Thiên Thương, Thiên Sứ)",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [
+     "Địa Kiếp",
+     "Địa Không",
+     "Thiên Thương",
+     "Thiên Sứ"
+    ],
+    "doan": [
+     {
+      "id": "ty_劫空_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Địa Kiếp, Địa Không (mục này còn nói Thiên Thương, Thiên Sứ) — câu 1/6",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_劫空_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Địa Kiếp, Địa Không (mục này còn nói Thiên Thương, Thiên Sứ) — câu 2/6",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_劫空_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Địa Kiếp, Địa Không (mục này còn nói Thiên Thương, Thiên Sứ) — câu 3/6",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_劫空_04",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Địa Kiếp, Địa Không (mục này còn nói Thiên Thương, Thiên Sứ) — câu 4/6",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_劫空_05",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Địa Kiếp, Địa Không (mục này còn nói Thiên Thương, Thiên Sứ) — câu 5/6",
+      "dieuKien": [
+       "dòng tiêu đề mục"
+      ]
+     },
+     {
+      "id": "ty_劫空_06",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Địa Kiếp, Địa Không (mục này còn nói Thiên Thương, Thiên Sứ) — câu 6/6",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "命宫",
+    "tenKhoiViet": "Cung Mệnh",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [],
+    "doan": [
+     {
+      "id": "ty_命宫_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cung Mệnh — câu 1/7",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_命宫_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cung Mệnh — câu 2/7",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_命宫_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cung Mệnh — câu 3/7",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_命宫_04",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cung Mệnh — câu 4/7",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_命宫_05",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cung Mệnh — câu 5/7",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_命宫_06",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cung Mệnh — câu 6/7",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_命宫_07",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cung Mệnh — câu 7/7",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "身宫",
+    "tenKhoiViet": "Thân cung",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [],
+    "doan": [
+     {
+      "id": "ty_身宫_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thân cung — câu 1/4",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_身宫_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thân cung — câu 2/4",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_身宫_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thân cung — câu 3/4",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_身宫_04",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Thân cung — câu 4/4",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "纳音",
+    "tenKhoiViet": "Nạp âm",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [],
+    "doan": [
+     {
+      "id": "ty_纳音_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Nạp âm — câu 1/3",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_纳音_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Nạp âm — câu 2/3",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_纳音_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Nạp âm — câu 3/3",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "财帛",
+    "tenKhoiViet": "Cung Tài Bạch",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [],
+    "doan": [
+     {
+      "id": "ty_财帛_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cung Tài Bạch — câu 1/2",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_财帛_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cung Tài Bạch — câu 2/2",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "财宅",
+    "tenKhoiViet": "Cung Tài Bạch, Điền Trạch",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [],
+    "doan": [
+     {
+      "id": "ty_财宅_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cung Tài Bạch, Điền Trạch — câu 1/5",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_财宅_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cung Tài Bạch, Điền Trạch — câu 2/5",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_财宅_03",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cung Tài Bạch, Điền Trạch — câu 3/5",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_财宅_04",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cung Tài Bạch, Điền Trạch — câu 4/5",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_财宅_05",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cung Tài Bạch, Điền Trạch — câu 5/5",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   },
+   {
+    "tenKhoi": "财福",
+    "tenKhoiViet": "Cung Tài Bạch, Phúc Đức",
+    "mucViet": "Luận chư tinh đồng viên, mỗi sao giữ việc própria — phân biệt phú quý, bần tiện, yểu, thọ",
+    "neoPresent": [],
+    "doan": [
+     {
+      "id": "ty_财福_01",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cung Tài Bạch, Phúc Đức — câu 1/2",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     },
+     {
+      "id": "ty_财福_02",
+      "nhom": "G.toHop",
+      "chuDe": "Luận về Cung Tài Bạch, Phúc Đức — câu 2/2",
+      "dieuKien": [
+       "câu có điều kiện engine không kiểm (tham khảo)"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

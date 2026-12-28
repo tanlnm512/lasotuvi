@@ -1,0 +1,52 @@
+{
+  "source": "Quy ước tháng nhuận và giờ Tý muộn. Giáo trình Minh Tuệ \"Tự học Tử Vi Đẩu Số\" (tuvisaigon.vn): Bài 4: Định giờ sinh (https://tuvisaigon.vn/tu-hoc-tu-vi-bai-4-dinh-gio-sinh.html) và toàn bộ 33 trang khác đã tải, truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/ — KHÔNG trang nào nêu cách tính tháng cho người sinh tháng nhuận. Cách chia nửa tháng lấy từ iztro 2.7.1, commit 1a7f2a9e37b0eef91d4928e37aa3c768102a6f39 — https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/utils/index.ts (fixLunarMonthIndex) và https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/astro/astro.ts (tham số fixLeap) (MIT).",
+  "timKiem": "Đã tìm \"nhuận\" trong 34 trang giáo trình đã tải (bài 1–15, vòng Thái Tuế, vòng Trường Sinh, cổ thư Toàn Tập phần 1–3, 8...) và tìm trên tuvisaigon.vn: không có bài nào của giáo trình nêu quy ước tháng nhuận cho lá số Tử Vi.",
+  "cheDoMacDinh": "theo-so-thang",
+  "cheDo": {
+    "theo-so-thang": {
+      "ten": "Tháng nhuận tính theo số tháng",
+      "moTa": "Người sinh tháng nhuận tháng n được tính như sinh tháng n (không lùi, không tiến).",
+      "nguon": "Quy ước sẵn có của engine từ bản MVP (tháng nhuận vẫn dùng số tháng); giáo trình không nêu quy ước nào nên giữ nguyên. [Nguồn chữ — đợt rà soát 27/12/2026:] lichngaytot.com — \"Hướng dẫn các bước lập lá số tử vi\" (24/10/2022) (https://lichngaytot.com/tu-vi/cac-buoc-lap-la-so-tu-vi-304-217457.html; bản lưu: docs/tham-khao/raw/tu-vi-dot3/lichngaytot.com/cac-buoc-lap-la-so-tu-vi.txt, dòng 89; sha256 150e22934e0b…; truy cập 27/12/2026). Trích: 「Nếu tháng nhuận (tức 1 năm có 2 tháng âm lịch giống nhau) thì vẫn coi là 1 tháng, không phân biệt tháng trước hay tháng sau.」",
+      "iztro": {
+        "fixLeap": false
+      }
+    },
+    "nua-thang": {
+      "ten": "Chia nửa tháng nhuận",
+      "moTa": "Người sinh tháng nhuận tháng n: ngày 1–15 tính như tháng n, ngày 16 trở đi tính như tháng n + 1 (tháng 13 quay về tháng 1).",
+      "nguon": "iztro 2.7.1 — nguyên văn chú thích fixLunarMonthIndex: \"若调整闰月，则闰月的前15天按上月算，后面天数按下月算 / 比如 闰二月 时，fixLeap 为 true 时 闰二月十五(含)前 的月份按二月算，之后的按三月算\" (đây là chế độ mặc định của iztro). [Nguồn chữ — đợt rà soát 27/12/2026:] 《紫微斗数精成》第02章 排盘方法步骤 ⑥ xử lý tháng nhuận (国学典籍网) — câu cho 斗君流月 (http://ab.newdu.com/book/s199617.html; bản lưu: docs/tham-khao/raw/tu-vi-dot3/ab.newdu.com/ziwei-pai-pan-fang-fa-s199617.txt, dòng 41; sha256 2d7346718557…; truy cập 27/12/2026). Trích: 「②在推算斗君流月时，逢闰月则将闰月一分为二，上半月自初一子时起至十五日亥时止，归上月来推查吉凶；自十六日子时起，至三十日亥时止，则归下个月来推查吉凶。」",
+      "iztro": {
+        "fixLeap": true
+      }
+    },
+    "thang-sau": {
+      "ten": "Tháng nhuận tính làm tháng sau",
+      "moTa": "Người sinh tháng nhuận tháng n được tính như sinh tháng n + 1, bất kể ngày (tháng nhuận 12 → tháng 1). Cách này của 《紫微斗数精成》 nói riêng cho MỆNH BÀN.",
+      "nguon": "《紫微斗数精成》第02章 排盘方法步骤 ⑥ xử lý tháng nhuận (国学典籍网) — câu cho MỆNH BÀN (http://ab.newdu.com/book/s199617.html; bản lưu: docs/tham-khao/raw/tu-vi-dot3/ab.newdu.com/ziwei-pai-pan-fang-fa-s199617.txt, dòng 40; sha256 2d7346718557…; truy cập 27/12/2026). Trích: 「在排命盘时，凡遇闰月出生的，作下一个月来推排，例如闰一月出生作二月来推排命盘，闰一月后的二月仍算二月；闰五月出生作六月来算，六月仍算六月，其余类推。」 iztro 2.7.1 không có cách này (iztro chỉ có fixLeap = false/true).",
+      "iztro": null,
+      "ghiChu": "Thêm 27/12/2026 khi rà soát nguồn. Cùng trang 《紫微斗数精成》 với 斗君流月 thì CHIA ĐÔI tháng nhuận (= chế độ \"nua-thang\") — tức cùng một sách dùng hai cách khác nhau cho mệnh bàn và cho lưu tháng; engine cho phép chọn từng cách, không tự kết hợp."
+    }
+  },
+  "quyUocThangNhuan": "Tháng nhuận tính theo số tháng (người sinh tháng nhuận tháng n được tính như tháng n). Giáo trình không nêu quy ước tháng nhuận nên engine giữ quy ước sẵn có; khớp iztro khi tắt fixLeap.",
+  "gioTyMuon": {
+    "ranhGio": {
+      "Tý": "23:00-01:00",
+      "Sửu": "01:00-03:00",
+      "Dần": "03:00-05:00",
+      "Mão": "05:00-07:00",
+      "Thìn": "07:00-09:00",
+      "Tỵ": "09:00-11:00",
+      "Ngọ": "11:00-13:00",
+      "Mùi": "13:00-15:00",
+      "Thân": "15:00-17:00",
+      "Dậu": "17:00-19:00",
+      "Tuất": "19:00-21:00",
+      "Hợi": "21:00-23:00"
+    },
+    "khoQuyet": "Quy ước định giờ sinh can chi theo giờ hiện đại: Giờ Tí: 23:00-01:00 … Giờ Hợi: 21:00-23:00",
+    "tuoiMuon": "Sinh 23:00–23:59: tính là giờ Tý của chính ngày hôm đó (không đổi sang ngày mai). Giáo trình không nêu riêng; đây là quy ước sẵn có của engine cho Tử Vi, khớp iztro dayDivide = \"current\". (Lá số Tử Bình của engine dùng cách đổi ngày tại giờ Tý — sect = 1 — hai loại lá số dùng hai quy ước khác nhau.)",
+    "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 4: Định giờ sinh\" (https://tuvisaigon.vn/tu-hoc-tu-vi-bai-4-dinh-gio-sinh.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+    "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/utils/date.ts · normalizeDayBoundary (L13–22) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/utils/date.ts) · iztro 2.7.1 @1a7f2a9 · src/astro/config.ts · dayDivide: 'current' | 'forward' (L21, L89) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/astro/config.ts)"
+  },
+  "boSungDot3": "27/12/2026: thêm chế độ \"thang-sau\" và dẫn nguồn chữ cho 2 chế độ đã có (xem cheDo[*].nguon). Chế độ mặc định không đổi (\"theo-so-thang\"). Danh sách 3 cách kèm thí dụ: dau-quan-luu-thang.json → thangNhuan."
+}

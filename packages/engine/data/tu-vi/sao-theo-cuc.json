@@ -1,0 +1,251 @@
+{
+  "source": "14 chính tinh Tử Vi Đẩu Số. Khẩu quyết an sao + 3 ví dụ: giáo trình Minh Tuệ \"Tự học Tử Vi Đẩu Số\" Bài 7 (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-so-sao-tu-vi.html) và Bài 8 (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-8-chom-sao-thien-phu.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/Bảng đối chiếu cục (bangTraCuc): chép nguyên văn bảng chữ trong \"Cách tìm cục trong Tử vi đẩu số\" (https://tuvisaigon.vn/cach-tim-cuc-trong-tu-vi-dau-so.html), cùng ngày truy cập. Bảng/công thức máy đọc: iztro 2.7.1, commit 1a7f2a9e37b0eef91d4928e37aa3c768102a6f39 — https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/majorStar.ts và https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/location.ts (MIT).",
+  "note": "chinhTinh: Tử Vi an theo cục + ngày (công thức bản chất thuật toán, ghi trong trường congThuc); 13 sao còn lại an theo hai chòm (cách = số cung so với sao gốc, âm = nghịch). bangTraCuc: bảng tra cục theo nhóm can năm × cặp chi cung Mệnh (dùng đối chiếu chéo với cách tính nạp âm trong tu-vi.json).",
+  "chinhTinh": [
+    {
+      "ten": "Tử Vi",
+      "tenHan": "紫微",
+      "nhom": "chính tinh",
+      "anTheo": "cục",
+      "khoQuyet": "Cách 2: Tìm một số tự nhiên a (a=1,2,3,4,5) sao cho khi cộng số đó với ngày sinh thì chia hết cho số cục.\nTa có công thức sau: [Ngày sinh+a]: [Số Cục]=b (a,b là số tự nhiên, a=0,1,2,3,4,5)\nNếu ngày sinh không chia hết cho Cục thì ta công thêm a để b là số tự nhiên.\nSau khi xác định được a, b.Khởi từ cung Dần là số 1 đếm thuận đến b.ngưng lại cung nào thì chia ra 2 trường hợp:\nNếu a lẻ=1,3,5 thì lùi lại a cung an Tử Vi.\nNếu a chẵn:2,4 thì tiến lên a cung an Tử Vi.\nTrường hợp đặc biệt a=0 tức là ngày sinh chia hết cho số cục thì khỏi tiến khỏi lùi, dùng luôn cung đó làm cung an Tử Vi",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 7: AN SAO TỬ VI\" (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-so-sao-tu-vi.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §18), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/location.ts · getStartIndex (L36–86) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/location.ts)",
+      "ghiChu": "3 ví dụ lấy nguyên văn Bài 7 (ví dụ 1: \"ngày sinh là 8 / số cục 4 = 2 … đếm thuận đến 2 (cung Mão) … Tử Vi … tại Mão\"). iztro dùng cùng thuật toán: cộng offset tới khi ngày chia hết cho cục, offset chẵn thì tiến, lẻ thì lùi.",
+      "congThuc": "Tìm a nhỏ nhất (0..5) để (ngày + a) chia hết cho số cục; b = (ngày + a) / cục. Đếm THUẬN từ Dần = 1 đến b → cung G. a = 0: Tử Vi tại G; a lẻ (1,3,5): LÙI a cung; a chẵn (2,4): TIẾN a cung.",
+      "viDu": [
+        {
+          "cuc": 4,
+          "ngay": 8,
+          "a": 0,
+          "b": 2,
+          "tuVi": "Mão"
+        },
+        {
+          "cuc": 6,
+          "ngay": 17,
+          "a": 1,
+          "b": 3,
+          "tuVi": "Mão"
+        },
+        {
+          "cuc": 5,
+          "ngay": 21,
+          "a": 4,
+          "b": 5,
+          "tuVi": "Tuất"
+        }
+      ]
+    },
+    {
+      "ten": "Thiên Cơ",
+      "tenHan": "天机",
+      "nhom": "chính tinh",
+      "anTheo": "chòm sao",
+      "khoQuyet": "Sau khi an được sao Tử Vi, theo chiều NGHỊCH, ta lần lượt an các Sao của chòm Tử Vi như sau:\nTử Vi – Thiên Cơ – Cách 1 cung – Thái Dương – Vũ Khúc – Thiên Đồng – Cách 2 cung – Liêm Trinh.\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §19): 19. Bố nam bắc nhị đẩu chư tinh quyết — Tử Vi Thiên Cơ tinh nghịch hành, Cách nhất Dương Vũ Thiên Đồng tình, Hựu cách nhị vị Liêm Trinh địa, Không tam tiện thị Tử Vi tinh. / Thiên Phủ Thái Âm thuận Tham Lang, Cự Môn Thiên Tướng dữ Thiên Lương, Thất Sát không tam Phá Quân vị, Cách cung không kiến Thiên Phủ hương.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 7: AN SAO TỬ VI\" (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-so-sao-tu-vi.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §19), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/majorStar.ts · getMajorStar (L25–81) — ziweiGroup (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/majorStar.ts)",
+      "ghiChu": "",
+      "khoiTu": "Tử Vi",
+      "cach": -1
+    },
+    {
+      "ten": "Thái Dương",
+      "tenHan": "太阳",
+      "nhom": "chính tinh",
+      "anTheo": "chòm sao",
+      "khoQuyet": "Sau khi an được sao Tử Vi, theo chiều NGHỊCH, ta lần lượt an các Sao của chòm Tử Vi như sau:\nTử Vi – Thiên Cơ – Cách 1 cung – Thái Dương – Vũ Khúc – Thiên Đồng – Cách 2 cung – Liêm Trinh.\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §19): 19. Bố nam bắc nhị đẩu chư tinh quyết — Tử Vi Thiên Cơ tinh nghịch hành, Cách nhất Dương Vũ Thiên Đồng tình, Hựu cách nhị vị Liêm Trinh địa, Không tam tiện thị Tử Vi tinh. / Thiên Phủ Thái Âm thuận Tham Lang, Cự Môn Thiên Tướng dữ Thiên Lương, Thất Sát không tam Phá Quân vị, Cách cung không kiến Thiên Phủ hương.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 7: AN SAO TỬ VI\" (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-so-sao-tu-vi.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §19), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/majorStar.ts · getMajorStar (L25–81) — ziweiGroup (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/majorStar.ts)",
+      "ghiChu": "",
+      "khoiTu": "Tử Vi",
+      "cach": -3
+    },
+    {
+      "ten": "Vũ Khúc",
+      "tenHan": "武曲",
+      "nhom": "chính tinh",
+      "anTheo": "chòm sao",
+      "khoQuyet": "Sau khi an được sao Tử Vi, theo chiều NGHỊCH, ta lần lượt an các Sao của chòm Tử Vi như sau:\nTử Vi – Thiên Cơ – Cách 1 cung – Thái Dương – Vũ Khúc – Thiên Đồng – Cách 2 cung – Liêm Trinh.\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §19): 19. Bố nam bắc nhị đẩu chư tinh quyết — Tử Vi Thiên Cơ tinh nghịch hành, Cách nhất Dương Vũ Thiên Đồng tình, Hựu cách nhị vị Liêm Trinh địa, Không tam tiện thị Tử Vi tinh. / Thiên Phủ Thái Âm thuận Tham Lang, Cự Môn Thiên Tướng dữ Thiên Lương, Thất Sát không tam Phá Quân vị, Cách cung không kiến Thiên Phủ hương.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 7: AN SAO TỬ VI\" (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-so-sao-tu-vi.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §19), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/majorStar.ts · getMajorStar (L25–81) — ziweiGroup (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/majorStar.ts)",
+      "ghiChu": "",
+      "khoiTu": "Tử Vi",
+      "cach": -4
+    },
+    {
+      "ten": "Thiên Đồng",
+      "tenHan": "天同",
+      "nhom": "chính tinh",
+      "anTheo": "chòm sao",
+      "khoQuyet": "Sau khi an được sao Tử Vi, theo chiều NGHỊCH, ta lần lượt an các Sao của chòm Tử Vi như sau:\nTử Vi – Thiên Cơ – Cách 1 cung – Thái Dương – Vũ Khúc – Thiên Đồng – Cách 2 cung – Liêm Trinh.\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §19): 19. Bố nam bắc nhị đẩu chư tinh quyết — Tử Vi Thiên Cơ tinh nghịch hành, Cách nhất Dương Vũ Thiên Đồng tình, Hựu cách nhị vị Liêm Trinh địa, Không tam tiện thị Tử Vi tinh. / Thiên Phủ Thái Âm thuận Tham Lang, Cự Môn Thiên Tướng dữ Thiên Lương, Thất Sát không tam Phá Quân vị, Cách cung không kiến Thiên Phủ hương.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 7: AN SAO TỬ VI\" (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-so-sao-tu-vi.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §19), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/majorStar.ts · getMajorStar (L25–81) — ziweiGroup (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/majorStar.ts)",
+      "ghiChu": "",
+      "khoiTu": "Tử Vi",
+      "cach": -5
+    },
+    {
+      "ten": "Liêm Trinh",
+      "tenHan": "廉贞",
+      "nhom": "chính tinh",
+      "anTheo": "chòm sao",
+      "khoQuyet": "Sau khi an được sao Tử Vi, theo chiều NGHỊCH, ta lần lượt an các Sao của chòm Tử Vi như sau:\nTử Vi – Thiên Cơ – Cách 1 cung – Thái Dương – Vũ Khúc – Thiên Đồng – Cách 2 cung – Liêm Trinh.\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §19): 19. Bố nam bắc nhị đẩu chư tinh quyết — Tử Vi Thiên Cơ tinh nghịch hành, Cách nhất Dương Vũ Thiên Đồng tình, Hựu cách nhị vị Liêm Trinh địa, Không tam tiện thị Tử Vi tinh. / Thiên Phủ Thái Âm thuận Tham Lang, Cự Môn Thiên Tướng dữ Thiên Lương, Thất Sát không tam Phá Quân vị, Cách cung không kiến Thiên Phủ hương.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 7: AN SAO TỬ VI\" (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-so-sao-tu-vi.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §19), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/majorStar.ts · getMajorStar (L25–81) — ziweiGroup (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/majorStar.ts)",
+      "ghiChu": "",
+      "khoiTu": "Tử Vi",
+      "cach": -8
+    },
+    {
+      "ten": "Thiên Phủ",
+      "tenHan": "天府",
+      "nhom": "chính tinh",
+      "anTheo": "chòm sao",
+      "khoQuyet": "vị trí Sao Thiên Phủ luôn đối xứng với vị trí của sao Tử Vi qua trục DẦN – THÂN\nCụ thể:\nTử Vi tại Mùi => Thiên Phủ tại Dậu\nTử Vi tại Ngọ => Thiên Phủ tại Tuất\nTử Vi tại Tỵ => Thiên Phủ tại Hợi\nTử Vi tại Thìn => Thiên Phủ tại Tý\nTử Vi tại Mão => Thiên Phủ tại Sửu\nTử Vi tại Dần và tại Thân thì Thiên Phủ đồng cung với Tử Vi .",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 8: an chòm sao Thiên Phủ\" (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-8-chom-sao-thien-phu.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §18), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/location.ts · getStartIndex (L83): tianfuIndex = 12 − ziweiIndex (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/location.ts)",
+      "ghiChu": "",
+      "khoiTu": "Tử Vi",
+      "latGuongQua": "Dần",
+      "congThuc": "Thiên Phủ đối xứng Tử Vi qua trục Dần–Thân: chỉ số Thiên Phủ = (2 × chỉ số Dần − chỉ số Tử Vi) mod 12 (Tý = 0). Tử Vi tại Dần/Thân thì đồng cung.",
+      "bangDoiChieu": {
+        "Mùi": "Dậu",
+        "Ngọ": "Tuất",
+        "Tỵ": "Hợi",
+        "Thìn": "Tý",
+        "Mão": "Sửu",
+        "Dần": "Dần",
+        "Thân": "Thân"
+      }
+    },
+    {
+      "ten": "Thái Âm",
+      "tenHan": "太阴",
+      "nhom": "chính tinh",
+      "anTheo": "chòm sao",
+      "khoQuyet": "Sau khi tìm được vị trí sao Thiên Phủ rồi, ta an các sao khác theo chiều THUẬN, thứ tự như sau:\nThiên Phủ – Thái Âm – Tham Lang – Cự Môn – Thiên Tướng – Thiên Lương – Thất Sát – Cách 3 cung – Phá Quân.\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §19): 19. Bố nam bắc nhị đẩu chư tinh quyết — Tử Vi Thiên Cơ tinh nghịch hành, Cách nhất Dương Vũ Thiên Đồng tình, Hựu cách nhị vị Liêm Trinh địa, Không tam tiện thị Tử Vi tinh. / Thiên Phủ Thái Âm thuận Tham Lang, Cự Môn Thiên Tướng dữ Thiên Lương, Thất Sát không tam Phá Quân vị, Cách cung không kiến Thiên Phủ hương.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 8: an chòm sao Thiên Phủ\" (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-8-chom-sao-thien-phu.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §19), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/majorStar.ts · getMajorStar (L25–81) — tianfuGroup (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/majorStar.ts)",
+      "ghiChu": "",
+      "khoiTu": "Thiên Phủ",
+      "cach": 1
+    },
+    {
+      "ten": "Tham Lang",
+      "tenHan": "贪狼",
+      "nhom": "chính tinh",
+      "anTheo": "chòm sao",
+      "khoQuyet": "Sau khi tìm được vị trí sao Thiên Phủ rồi, ta an các sao khác theo chiều THUẬN, thứ tự như sau:\nThiên Phủ – Thái Âm – Tham Lang – Cự Môn – Thiên Tướng – Thiên Lương – Thất Sát – Cách 3 cung – Phá Quân.\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §19): 19. Bố nam bắc nhị đẩu chư tinh quyết — Tử Vi Thiên Cơ tinh nghịch hành, Cách nhất Dương Vũ Thiên Đồng tình, Hựu cách nhị vị Liêm Trinh địa, Không tam tiện thị Tử Vi tinh. / Thiên Phủ Thái Âm thuận Tham Lang, Cự Môn Thiên Tướng dữ Thiên Lương, Thất Sát không tam Phá Quân vị, Cách cung không kiến Thiên Phủ hương.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 8: an chòm sao Thiên Phủ\" (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-8-chom-sao-thien-phu.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §19), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/majorStar.ts · getMajorStar (L25–81) — tianfuGroup (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/majorStar.ts)",
+      "ghiChu": "",
+      "khoiTu": "Thiên Phủ",
+      "cach": 2
+    },
+    {
+      "ten": "Cự Môn",
+      "tenHan": "巨门",
+      "nhom": "chính tinh",
+      "anTheo": "chòm sao",
+      "khoQuyet": "Sau khi tìm được vị trí sao Thiên Phủ rồi, ta an các sao khác theo chiều THUẬN, thứ tự như sau:\nThiên Phủ – Thái Âm – Tham Lang – Cự Môn – Thiên Tướng – Thiên Lương – Thất Sát – Cách 3 cung – Phá Quân.\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §19): 19. Bố nam bắc nhị đẩu chư tinh quyết — Tử Vi Thiên Cơ tinh nghịch hành, Cách nhất Dương Vũ Thiên Đồng tình, Hựu cách nhị vị Liêm Trinh địa, Không tam tiện thị Tử Vi tinh. / Thiên Phủ Thái Âm thuận Tham Lang, Cự Môn Thiên Tướng dữ Thiên Lương, Thất Sát không tam Phá Quân vị, Cách cung không kiến Thiên Phủ hương.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 8: an chòm sao Thiên Phủ\" (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-8-chom-sao-thien-phu.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §19), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/majorStar.ts · getMajorStar (L25–81) — tianfuGroup (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/majorStar.ts)",
+      "ghiChu": "",
+      "khoiTu": "Thiên Phủ",
+      "cach": 3
+    },
+    {
+      "ten": "Thiên Tướng",
+      "tenHan": "天相",
+      "nhom": "chính tinh",
+      "anTheo": "chòm sao",
+      "khoQuyet": "Sau khi tìm được vị trí sao Thiên Phủ rồi, ta an các sao khác theo chiều THUẬN, thứ tự như sau:\nThiên Phủ – Thái Âm – Tham Lang – Cự Môn – Thiên Tướng – Thiên Lương – Thất Sát – Cách 3 cung – Phá Quân.\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §19): 19. Bố nam bắc nhị đẩu chư tinh quyết — Tử Vi Thiên Cơ tinh nghịch hành, Cách nhất Dương Vũ Thiên Đồng tình, Hựu cách nhị vị Liêm Trinh địa, Không tam tiện thị Tử Vi tinh. / Thiên Phủ Thái Âm thuận Tham Lang, Cự Môn Thiên Tướng dữ Thiên Lương, Thất Sát không tam Phá Quân vị, Cách cung không kiến Thiên Phủ hương.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 8: an chòm sao Thiên Phủ\" (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-8-chom-sao-thien-phu.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §19), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/majorStar.ts · getMajorStar (L25–81) — tianfuGroup (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/majorStar.ts)",
+      "ghiChu": "",
+      "khoiTu": "Thiên Phủ",
+      "cach": 4
+    },
+    {
+      "ten": "Thiên Lương",
+      "tenHan": "天梁",
+      "nhom": "chính tinh",
+      "anTheo": "chòm sao",
+      "khoQuyet": "Sau khi tìm được vị trí sao Thiên Phủ rồi, ta an các sao khác theo chiều THUẬN, thứ tự như sau:\nThiên Phủ – Thái Âm – Tham Lang – Cự Môn – Thiên Tướng – Thiên Lương – Thất Sát – Cách 3 cung – Phá Quân.\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §19): 19. Bố nam bắc nhị đẩu chư tinh quyết — Tử Vi Thiên Cơ tinh nghịch hành, Cách nhất Dương Vũ Thiên Đồng tình, Hựu cách nhị vị Liêm Trinh địa, Không tam tiện thị Tử Vi tinh. / Thiên Phủ Thái Âm thuận Tham Lang, Cự Môn Thiên Tướng dữ Thiên Lương, Thất Sát không tam Phá Quân vị, Cách cung không kiến Thiên Phủ hương.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 8: an chòm sao Thiên Phủ\" (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-8-chom-sao-thien-phu.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §19), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/majorStar.ts · getMajorStar (L25–81) — tianfuGroup (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/majorStar.ts)",
+      "ghiChu": "",
+      "khoiTu": "Thiên Phủ",
+      "cach": 5
+    },
+    {
+      "ten": "Thất Sát",
+      "tenHan": "七杀",
+      "nhom": "chính tinh",
+      "anTheo": "chòm sao",
+      "khoQuyet": "Sau khi tìm được vị trí sao Thiên Phủ rồi, ta an các sao khác theo chiều THUẬN, thứ tự như sau:\nThiên Phủ – Thái Âm – Tham Lang – Cự Môn – Thiên Tướng – Thiên Lương – Thất Sát – Cách 3 cung – Phá Quân.\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §19): 19. Bố nam bắc nhị đẩu chư tinh quyết — Tử Vi Thiên Cơ tinh nghịch hành, Cách nhất Dương Vũ Thiên Đồng tình, Hựu cách nhị vị Liêm Trinh địa, Không tam tiện thị Tử Vi tinh. / Thiên Phủ Thái Âm thuận Tham Lang, Cự Môn Thiên Tướng dữ Thiên Lương, Thất Sát không tam Phá Quân vị, Cách cung không kiến Thiên Phủ hương.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 8: an chòm sao Thiên Phủ\" (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-8-chom-sao-thien-phu.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §19), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/majorStar.ts · getMajorStar (L25–81) — tianfuGroup (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/majorStar.ts)",
+      "ghiChu": "",
+      "khoiTu": "Thiên Phủ",
+      "cach": 6
+    },
+    {
+      "ten": "Phá Quân",
+      "tenHan": "破军",
+      "nhom": "chính tinh",
+      "anTheo": "chòm sao",
+      "khoQuyet": "Sau khi tìm được vị trí sao Thiên Phủ rồi, ta an các sao khác theo chiều THUẬN, thứ tự như sau:\nThiên Phủ – Thái Âm – Tham Lang – Cự Môn – Thiên Tướng – Thiên Lương – Thất Sát – Cách 3 cung – Phá Quân.\n\nKèm quyết cổ thư (bản dịch Toàn Tập phần 1, §19): 19. Bố nam bắc nhị đẩu chư tinh quyết — Tử Vi Thiên Cơ tinh nghịch hành, Cách nhất Dương Vũ Thiên Đồng tình, Hựu cách nhị vị Liêm Trinh địa, Không tam tiện thị Tử Vi tinh. / Thiên Phủ Thái Âm thuận Tham Lang, Cự Môn Thiên Tướng dữ Thiên Lương, Thất Sát không tam Phá Quân vị, Cách cung không kiến Thiên Phủ hương.",
+      "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 8: an chòm sao Thiên Phủ\" (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-8-chom-sao-thien-phu.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §19), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+      "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/star/majorStar.ts · getMajorStar (L25–81) — tianfuGroup (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/star/majorStar.ts)",
+      "ghiChu": "",
+      "khoiTu": "Thiên Phủ",
+      "cach": 10
+    }
+  ],
+  "bangTraCuc": {
+    "congThuc": "Tra theo hàng can năm sinh và chi cung Mệnh; giá trị là số cục (2 = Thủy Nhị, 3 = Mộc Tam, 4 = Kim Tứ, 5 = Thổ Ngũ, 6 = Hỏa Lục).",
+    "ma": {
+      "Giáp Kỷ": {
+        "Tý Sửu": 2,
+        "Dần Mão": 6,
+        "Thìn Tỵ": 3,
+        "Ngọ Mùi": 5,
+        "Thân Dậu": 4,
+        "Tuất Hợi": 6
+      },
+      "Ất Canh": {
+        "Tý Sửu": 6,
+        "Dần Mão": 5,
+        "Thìn Tỵ": 4,
+        "Ngọ Mùi": 3,
+        "Thân Dậu": 2,
+        "Tuất Hợi": 5
+      },
+      "Bính Tân": {
+        "Tý Sửu": 5,
+        "Dần Mão": 3,
+        "Thìn Tỵ": 2,
+        "Ngọ Mùi": 4,
+        "Thân Dậu": 6,
+        "Tuất Hợi": 3
+      },
+      "Đinh Nhâm": {
+        "Tý Sửu": 3,
+        "Dần Mão": 4,
+        "Thìn Tỵ": 6,
+        "Ngọ Mùi": 2,
+        "Thân Dậu": 5,
+        "Tuất Hợi": 4
+      },
+      "Mậu Quý": {
+        "Tý Sửu": 4,
+        "Dần Mão": 2,
+        "Thìn Tỵ": 5,
+        "Ngọ Mùi": 6,
+        "Thân Dậu": 3,
+        "Tuất Hợi": 2
+      }
+    }
+  }
+}

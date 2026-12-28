@@ -1,0 +1,83 @@
+{
+  "source": "Các tổ hợp luận kinh điển có điều kiện — 《渊海子平》: chương luận Thương Quan (Thương quan kiến quan), chương Quan Sát (quan sát hỗn tạp), chương luận Tỷ Kiên Kiếp Tài (tỷ kiếp tranh tài), chương luận Ấn (sát Ấn tương sinh). Điều kiện ghi dạng dữ liệu (yêu cầu/hạn chế theo thập thần ở vị trí thiên can/tàng can/bất kỳ); văn bản luận là DIỄN GIẢI MỀM.",
+  "methodFlag": "METHOD-HEURISTIC",
+  "note": "Đếm trên 12 vị trí (4 thiên can + 8 tàng can). 'toiThieu'/'toiDa' là số lần xuất hiện thập thần tương ứng.",
+  "cacToHop": [
+    {
+      "id": "thuong-quan-kien-quan",
+      "ten": "Thương quan kiến quan",
+      "yeuCau": [
+        { "thapThan": "Thương Quan", "viTri": "batKy", "toiThieu": 1 },
+        { "thapThan": "Chính Quan", "viTri": "batKy", "toiThieu": 1 }
+      ],
+      "vanBan": "Trong lá số, tài năng phá cách (Thương Quan) và kỷ luật chính thống (Chính Quan) cùng hiện diện — cổ thư gọi là Thương quan kiến quan. Nghĩa là bạn có sẵn hai dòng mong muốn ngược chiều: một bên muốn làm khác, một bên muốn đi theo khuôn. Chìa khóa là chọn môi trường cho phép sáng tạo mà vẫn có khung: nghề sáng tạo trong tổ chức có kỷ luật thường phát huy hơn là làm việc hoàn toàn tự do hoặc hoàn toàn khuôn mẫu."
+    },
+    {
+      "id": "quan-sat-hon-tap",
+      "ten": "Quan sát hỗn tạp",
+      "yeuCau": [
+        { "thapThan": "Chính Quan", "viTri": "batKy", "toiThieu": 1 },
+        { "thapThan": "Thất Sát", "viTri": "batKy", "toiThieu": 1 }
+      ],
+      "vanBan": "Hai mặt quyền lực (Chính Quan dịu và Thất Sát gắt) cùng xuất hiện — cổ thư gọi là Quan sát hỗn tạp. Áp lực đến với bạn từ nhiều nguồn cùng lúc: cả khen lẫn trách, cả quy trình lẫn uy quyền. Điểm cần chú ý là đừng ôm tất cả nghĩa vụ; chọn một nguồn chính để phục tùng, phần còn lại học cách hóa giải."
+    },
+    {
+      "id": "ty-kiep-trong-tai",
+      "ten": "Tỷ kiếp đông mà tài tinh mỏng",
+      "yeuCau": [
+        { "thapThan": "Tỷ Kiên", "viTri": "batKy", "toiThieu": 2 },
+        { "thapThan": "Kiếp Tài", "viTri": "batKy", "toiThieu": 1 }
+      ],
+      "hanChe": [
+        { "thapThan": "Chính Tài", "viTri": "batKy", "toiDa": 1 },
+        { "thapThan": "Thiên Tài", "viTri": "batKy", "toiDa": 1 }
+      ],
+      "vanBan": "Anh em đồng hành (Tỷ Kiên, Kiếp Tài) chiếm ưu thế trong khi tài tinh mỏng — cổ thư cảnh báo tỷ kiếp tranh tài: nhiều người cùng giành một mối lợi. Với bạn, tiền bạc đi kèm hợp tác cần hợp đồng rõ ràng ngay từ đầu; cho vay, góp vốn theo cảm tính nên hạn chế."
+    },
+    {
+      "id": "sat-chinh-an-hoa",
+      "ten": "Sát được Chính Ấn hóa giải",
+      "yeuCau": [
+        { "thapThan": "Thất Sát", "viTri": "batKy", "toiThieu": 1 },
+        { "thapThan": "Chính Ấn", "viTri": "batKy", "toiThieu": 1 }
+      ],
+      "vanBan": "Thất Sát (áp lực) có Chính Ấn (học vấn, người che chở) đứng cạnh — cổ thư gọi sát Ấn tương sinh: sức ép chuyển hóa thành học hỏi và danh phận. Bạn thường trưởng thành nhanh nhất qua những giai đoạn bị đòi hỏi cao, miễn là có người dẫn dắt bài bản."
+    },
+    {
+      "id": "sat-thien-an-hoa",
+      "ten": "Sát được Thiên Ấn hóa giải",
+      "yeuCau": [
+        { "thapThan": "Thất Sát", "viTri": "batKy", "toiThieu": 1 },
+        { "thapThan": "Thiên Ấn", "viTri": "batKy", "toiThieu": 1 }
+      ],
+      "vanBan": "Thất Sát (áp lực) có Thiên Ấn (trực giác, kỹ năng đặc thù) đứng cạnh — sát Ấn tương sinh theo hướng riêng: áp lực được hóa bằng kỹ năng độc đáo. Bạn giải được bài khó theo cách của riêng mình, nhưng nên có người kiểm chứng phương pháp để tránh đi quá lệch."
+    },
+    {
+      "id": "thuc-than-che-sat",
+      "ten": "Thực thần chế sát",
+      "yeuCau": [
+        { "thapThan": "Thực Thần", "viTri": "batKy", "toiThieu": 1 },
+        { "thapThan": "Thất Sát", "viTri": "batKy", "toiThieu": 1 }
+      ],
+      "vanBan": "Thất Sát (áp lực) có Thực Thần đứng cạnh kìm giữ — cổ thư gọi Thực thần chế sát: áp lực không dồn thẳng vào bạn mà được chuyển thành kỷ luật làm việc và sản phẩm cụ thể. Bạn làm tốt việc đòi hỏi sự bền bỉ dưới sức ép, miễn là giữ nhịp sống để 'thần chế' không thành 'thần quá tải'."
+    },
+    {
+      "id": "tai-quan-song-my",
+      "ten": "Tài quan song mỹ",
+      "yeuCau": [
+        { "thapThan": "Chính Tài", "viTri": "batKy", "toiThieu": 1 },
+        { "thapThan": "Chính Quan", "viTri": "batKy", "toiThieu": 1 }
+      ],
+      "vanBan": "Chính Tài và Chính Quan cùng hiện diện — cổ thư gọi Tài quan song mỹ: tài lộc và danh vọng nâng đỡ lẫn nhau (tài sinh quan). Con đường danh vị của bạn thường đi kèm thu nhập ổn định; giữ chữ tín trong tiền bạc là giữ luôn sự nghiệp."
+    },
+    {
+      "id": "thuong-quan-phai-an",
+      "ten": "Thương quan phái ấn",
+      "yeuCau": [
+        { "thapThan": "Thương Quan", "viTri": "batKy", "toiThieu": 1 },
+        { "thapThan": "Chính Ấn", "viTri": "batKy", "toiThieu": 1 }
+      ],
+      "vanBan": "Thương Quan (tài năng phá cách) có Ấn tinh đi cùng — cổ thư gọi Thương quan phái ấn: sự táo bạo được văn bằng và người lớn tuổi 'ghim' lại vừa phải. Bạn được phép sáng tạo mạo hiểm mà vẫn có lối thoát an toàn; học hành càng cao, tài năng càng có chỗ trụ."
+    }
+  ]
+}

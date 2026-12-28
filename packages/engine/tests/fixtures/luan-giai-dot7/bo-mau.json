@@ -1,0 +1,13 @@
+{
+  "_ghiChu": "Bộ mẫu so sánh bản TypeScript (src/engine/luan-giai-tu-vi-dot7.ts) với bản tham chiếu Python (scripts/tu-vi-luan-dot7-oracle.py). Mỗi mẫu = ChartInput của buildLaSoTuVi + các năm lưu niên cần luận. Chạy `python3 -I packages/engine/scripts/tu-vi-luan-dot7-snapshot.py` để ghi lại file <ten>.oracle.json (không sửa tay file oracle).",
+  "mau": [
+    { "ten": "nam-1990-ngo", "input": { "calendar": "duong", "date": { "year": 1990, "month": 12, "day": 5 }, "hour": 10, "minute": 30, "gender": "nam", "tz": 7 }, "cacNam": [2027, 2028, 1996] },
+    { "ten": "nu-1985-ty", "input": { "calendar": "duong", "date": { "year": 1985, "month": 7, "day": 20 }, "hour": 4, "minute": 15, "gender": "nu", "tz": 7 }, "cacNam": [2027, 2030] },
+    { "ten": "nam-1995-gio-ngo", "input": { "calendar": "duong", "date": { "year": 1995, "month": 6, "day": 10 }, "hour": 12, "minute": 0, "gender": "nam", "tz": 7 }, "cacNam": [2026, 2040] },
+    { "ten": "nu-2000-nhuan", "input": { "calendar": "am", "date": { "year": 2009, "month": 5, "day": 15, "leap": true }, "hour": 8, "minute": 8, "gender": "nu", "tz": 7 }, "cacNam": [1983, 1984, 2029] },
+    { "ten": "nam-1962-am", "input": { "calendar": "am", "date": { "year": 1962, "month": 11, "day": 11 }, "hour": 18, "minute": 45, "gender": "nam", "tz": 7 }, "cacNam": [2027, 2050] },
+    { "ten": "nam-1975-gio-ty", "input": { "calendar": "duong", "date": { "year": 1975, "month": 3, "day": 3 }, "hour": 0, "minute": 30, "gender": "nam", "tz": 7 }, "cacNam": [2027, 2028, 2029, 2030] },
+    { "ten": "nu-1958-mui", "input": { "calendar": "duong", "date": { "year": 1958, "month": 9, "day": 21 }, "hour": 16, "minute": 20, "gender": "nu", "tz": 7 }, "cacNam": [1984, 1999] },
+    { "ten": "nam-2024-dan", "input": { "calendar": "duong", "date": { "year": 2024, "month": 5, "day": 5 }, "hour": 5, "minute": 5, "gender": "nam", "tz": 7 }, "cacNam": [2032, 2033] }
+  ]
+}

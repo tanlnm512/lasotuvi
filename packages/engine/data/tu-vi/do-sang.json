@@ -1,0 +1,438 @@
+{
+  "source": "Độ sáng sao (miếu/vượng/đắc/lợi/bình/bất/hãm) — bảng 庙/旺/得地/利益/平和/不得地/落陷 cuối 安身命例, 《紫微斗數全書》卷二 (https://zh.wikisource.org/wiki/紫微斗數全書/卷二, revid 1963110); định nghĩa các mức: Minh Tuệ bài 17 (https://tuvisaigon.vn/tu-hoc-tu-vi-bai-17-khai-niem-co-ban-ve-tinh-dieu.html). Đối chiếu iztro 2.7.1 @1a7f2a9e37b0eef91d4928e37aa3c768102a6f39 (src/data/stars.ts STARS_INFO.brightness): 232/232 ô khớp; cổ thư có thêm Lộc Tồn ở 8 chi (iztro không có). Bảng sinh bởi packages/engine/scripts/bo-sung-tu-vi-dot2.py từ docs/tham-khao/tu-vi-nguon-dot2.json",
+  "khoQuyet": "Bảng 庙/旺/得地/利益/平和/不得地/落陷 theo 12 chi (nguyên văn cắt máy, xem bangNguyenVan) — Bảng cổ thư liệt kê SAO theo 7 mức cho từng chi. `bangCoThu[chi][mức]` = chuỗi chữ Hán của các sao; `theoSao[sao][chi]` = mức của sao tại chi (đã đối chiếu iztro).",
+  "nguon": [
+    "cổ thư — \"紫微斗數全書 卷二 — bảng 庙/旺/得地/利益/平和/不得地/落陷 theo 12 chi (cuối 安身命例; Wikisource, revid 1963110)\" (https://zh.wikisource.org/wiki/紫微斗數全書/卷二), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-co-thu/",
+    "giáo trình — \"Minh Tuệ — Tự học tử vi bài 17: KHÁI NIỆM CƠ BẢN VỀ TINH DIỆU (định nghĩa các mức)\" (https://tuvisaigon.vn/tu-hoc-tu-vi-bai-17-khai-niem-co-ban-ve-tinh-dieu.html), truy cập 27/12/2026 10:39–11:00 GMT+7; bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/"
+  ],
+  "muc": {
+    "miao": {
+      "ten": "Miếu",
+      "tenHan": "庙"
+    },
+    "wang": {
+      "ten": "Vượng",
+      "tenHan": "旺"
+    },
+    "de": {
+      "ten": "Đắc",
+      "tenDayDu": "Đắc địa",
+      "tenHan": "得地"
+    },
+    "li": {
+      "ten": "Lợi",
+      "tenHan": "利益"
+    },
+    "ping": {
+      "ten": "Bình",
+      "tenDayDu": "Bình hòa",
+      "tenHan": "平和"
+    },
+    "bu": {
+      "ten": "Bất",
+      "tenDayDu": "Bất đắc địa",
+      "tenHan": "不得地"
+    },
+    "xian": {
+      "ten": "Hãm",
+      "tenDayDu": "Lạc hãm",
+      "tenHan": "落陷"
+    }
+  },
+  "theoSao": {
+    "Tử Vi": {
+      "Tý": "ping",
+      "Sửu": "miao",
+      "Dần": "wang",
+      "Mão": "wang",
+      "Thìn": "de",
+      "Tỵ": "wang",
+      "Ngọ": "miao",
+      "Mùi": "miao",
+      "Thân": "wang",
+      "Dậu": "wang",
+      "Tuất": "de",
+      "Hợi": "wang"
+    },
+    "Thiên Cơ": {
+      "Tý": "miao",
+      "Sửu": "xian",
+      "Dần": "de",
+      "Mão": "wang",
+      "Thìn": "li",
+      "Tỵ": "ping",
+      "Ngọ": "miao",
+      "Mùi": "xian",
+      "Thân": "de",
+      "Dậu": "wang",
+      "Tuất": "li",
+      "Hợi": "ping"
+    },
+    "Thái Dương": {
+      "Tý": "xian",
+      "Sửu": "bu",
+      "Dần": "wang",
+      "Mão": "miao",
+      "Thìn": "wang",
+      "Tỵ": "wang",
+      "Ngọ": "wang",
+      "Mùi": "de",
+      "Thân": "de",
+      "Dậu": "ping",
+      "Tuất": "bu",
+      "Hợi": "xian"
+    },
+    "Vũ Khúc": {
+      "Tý": "wang",
+      "Sửu": "miao",
+      "Dần": "de",
+      "Mão": "li",
+      "Thìn": "miao",
+      "Tỵ": "ping",
+      "Ngọ": "wang",
+      "Mùi": "miao",
+      "Thân": "de",
+      "Dậu": "li",
+      "Tuất": "miao",
+      "Hợi": "ping"
+    },
+    "Thiên Đồng": {
+      "Tý": "wang",
+      "Sửu": "bu",
+      "Dần": "li",
+      "Mão": "ping",
+      "Thìn": "ping",
+      "Tỵ": "miao",
+      "Ngọ": "xian",
+      "Mùi": "bu",
+      "Thân": "wang",
+      "Dậu": "ping",
+      "Tuất": "ping",
+      "Hợi": "miao"
+    },
+    "Liêm Trinh": {
+      "Tý": "ping",
+      "Sửu": "li",
+      "Dần": "miao",
+      "Mão": "ping",
+      "Thìn": "li",
+      "Tỵ": "xian",
+      "Ngọ": "ping",
+      "Mùi": "li",
+      "Thân": "miao",
+      "Dậu": "ping",
+      "Tuất": "li",
+      "Hợi": "xian"
+    },
+    "Thiên Phủ": {
+      "Tý": "miao",
+      "Sửu": "miao",
+      "Dần": "miao",
+      "Mão": "de",
+      "Thìn": "miao",
+      "Tỵ": "de",
+      "Ngọ": "wang",
+      "Mùi": "miao",
+      "Thân": "de",
+      "Dậu": "wang",
+      "Tuất": "miao",
+      "Hợi": "de"
+    },
+    "Thái Âm": {
+      "Tý": "miao",
+      "Sửu": "miao",
+      "Dần": "wang",
+      "Mão": "xian",
+      "Thìn": "xian",
+      "Tỵ": "xian",
+      "Ngọ": "bu",
+      "Mùi": "bu",
+      "Thân": "li",
+      "Dậu": "wang",
+      "Tuất": "wang",
+      "Hợi": "miao"
+    },
+    "Tham Lang": {
+      "Tý": "wang",
+      "Sửu": "miao",
+      "Dần": "ping",
+      "Mão": "li",
+      "Thìn": "miao",
+      "Tỵ": "xian",
+      "Ngọ": "wang",
+      "Mùi": "miao",
+      "Thân": "ping",
+      "Dậu": "li",
+      "Tuất": "miao",
+      "Hợi": "xian"
+    },
+    "Cự Môn": {
+      "Tý": "wang",
+      "Sửu": "bu",
+      "Dần": "miao",
+      "Mão": "miao",
+      "Thìn": "xian",
+      "Tỵ": "wang",
+      "Ngọ": "wang",
+      "Mùi": "bu",
+      "Thân": "miao",
+      "Dậu": "miao",
+      "Tuất": "xian",
+      "Hợi": "wang"
+    },
+    "Thiên Tướng": {
+      "Tý": "miao",
+      "Sửu": "miao",
+      "Dần": "miao",
+      "Mão": "xian",
+      "Thìn": "de",
+      "Tỵ": "de",
+      "Ngọ": "miao",
+      "Mùi": "de",
+      "Thân": "miao",
+      "Dậu": "xian",
+      "Tuất": "de",
+      "Hợi": "de"
+    },
+    "Thiên Lương": {
+      "Tý": "miao",
+      "Sửu": "wang",
+      "Dần": "miao",
+      "Mão": "miao",
+      "Thìn": "miao",
+      "Tỵ": "xian",
+      "Ngọ": "miao",
+      "Mùi": "wang",
+      "Thân": "xian",
+      "Dậu": "de",
+      "Tuất": "miao",
+      "Hợi": "xian"
+    },
+    "Thất Sát": {
+      "Tý": "wang",
+      "Sửu": "miao",
+      "Dần": "miao",
+      "Mão": "wang",
+      "Thìn": "miao",
+      "Tỵ": "ping",
+      "Ngọ": "wang",
+      "Mùi": "miao",
+      "Thân": "miao",
+      "Dậu": "wang",
+      "Tuất": "miao",
+      "Hợi": "ping"
+    },
+    "Phá Quân": {
+      "Tý": "miao",
+      "Sửu": "wang",
+      "Dần": "de",
+      "Mão": "xian",
+      "Thìn": "wang",
+      "Tỵ": "ping",
+      "Ngọ": "miao",
+      "Mùi": "wang",
+      "Thân": "de",
+      "Dậu": "xian",
+      "Tuất": "wang",
+      "Hợi": "ping"
+    },
+    "Văn Xương": {
+      "Tý": "de",
+      "Sửu": "miao",
+      "Dần": "xian",
+      "Mão": "li",
+      "Thìn": "de",
+      "Tỵ": "miao",
+      "Ngọ": "xian",
+      "Mùi": "li",
+      "Thân": "de",
+      "Dậu": "miao",
+      "Tuất": "xian",
+      "Hợi": "li"
+    },
+    "Văn Khúc": {
+      "Tý": "de",
+      "Sửu": "miao",
+      "Dần": "ping",
+      "Mão": "wang",
+      "Thìn": "de",
+      "Tỵ": "miao",
+      "Ngọ": "xian",
+      "Mùi": "wang",
+      "Thân": "de",
+      "Dậu": "miao",
+      "Tuất": "xian",
+      "Hợi": "wang"
+    },
+    "Hỏa Tinh": {
+      "Tý": "xian",
+      "Sửu": "de",
+      "Dần": "miao",
+      "Mão": "li",
+      "Thìn": "xian",
+      "Tỵ": "de",
+      "Ngọ": "miao",
+      "Mùi": "li",
+      "Thân": "xian",
+      "Dậu": "de",
+      "Tuất": "miao",
+      "Hợi": "li"
+    },
+    "Linh Tinh": {
+      "Tý": "xian",
+      "Sửu": "de",
+      "Dần": "miao",
+      "Mão": "li",
+      "Thìn": "xian",
+      "Tỵ": "de",
+      "Ngọ": "miao",
+      "Mùi": "li",
+      "Thân": "xian",
+      "Dậu": "de",
+      "Tuất": "miao",
+      "Hợi": "li"
+    },
+    "Kình Dương": {
+      "Tý": "xian",
+      "Sửu": "miao",
+      "Mão": "xian",
+      "Thìn": "miao",
+      "Ngọ": "xian",
+      "Mùi": "miao",
+      "Dậu": "xian",
+      "Tuất": "miao"
+    },
+    "Đà La": {
+      "Sửu": "miao",
+      "Dần": "xian",
+      "Thìn": "miao",
+      "Tỵ": "xian",
+      "Mùi": "miao",
+      "Thân": "xian",
+      "Tuất": "miao",
+      "Hợi": "xian"
+    },
+    "Lộc Tồn": {
+      "Tý": "miao",
+      "Dần": "miao",
+      "Mão": "miao",
+      "Tỵ": "miao",
+      "Ngọ": "miao",
+      "Thân": "miao",
+      "Dậu": "miao",
+      "Hợi": "miao"
+    }
+  },
+  "bangCoThu": {
+    "Tý": {
+      "miao": "机府月相梁破禄",
+      "wang": "武同贪巨杀",
+      "de": "昌曲",
+      "li": null,
+      "ping": "紫廉",
+      "bu": null,
+      "xian": "日羊火铃"
+    },
+    "Sửu": {
+      "miao": "紫武府月贪相杀昌曲羊陀",
+      "wang": "梁破",
+      "de": "火铃",
+      "li": "廉",
+      "ping": null,
+      "bu": "日同巨",
+      "xian": "机"
+    },
+    "Dần": {
+      "miao": "廉府巨相梁杀禄火铃",
+      "wang": "紫日月",
+      "de": "机武破",
+      "li": "同",
+      "ping": "贪曲",
+      "bu": null,
+      "xian": "昌陀"
+    },
+    "Mão": {
+      "miao": "日巨梁禄",
+      "wang": "紫机杀曲",
+      "de": "府",
+      "li": "武贪昌火铃",
+      "ping": "同廉",
+      "bu": null,
+      "xian": "月相破羊"
+    },
+    "Thìn": {
+      "miao": "武府贪梁杀羊陀",
+      "wang": "日破",
+      "de": "紫相昌曲",
+      "li": "机廉",
+      "ping": "同",
+      "bu": null,
+      "xian": "月巨火铃"
+    },
+    "Tỵ": {
+      "miao": "同昌曲禄",
+      "wang": "紫日巨",
+      "de": "府相火铃",
+      "li": null,
+      "ping": "机武杀破",
+      "bu": null,
+      "xian": "廉月贪梁陀"
+    },
+    "Ngọ": {
+      "miao": "紫机相梁破禄火铃",
+      "wang": "日武府贪巨杀",
+      "de": null,
+      "li": null,
+      "ping": "廉",
+      "bu": "月",
+      "xian": "同昌曲羊"
+    },
+    "Mùi": {
+      "miao": "紫武府贪杀羊陀",
+      "wang": "梁破曲",
+      "de": "日相",
+      "li": "廉昌火铃",
+      "ping": null,
+      "bu": "同月巨",
+      "xian": "机"
+    },
+    "Thân": {
+      "miao": "廉巨相杀禄",
+      "wang": "紫同",
+      "de": "机日武府破昌曲",
+      "li": "月",
+      "ping": "贪",
+      "bu": null,
+      "xian": "梁陀火铃"
+    },
+    "Dậu": {
+      "miao": "巨昌曲禄",
+      "wang": "紫机府月杀",
+      "de": "梁火铃",
+      "li": "武贪",
+      "ping": "日同廉",
+      "bu": null,
+      "xian": "相破羊"
+    },
+    "Tuất": {
+      "miao": "武府贪梁杀羊陀火铃",
+      "wang": "月破",
+      "de": "紫相",
+      "li": "机廉",
+      "ping": "同",
+      "bu": "日",
+      "xian": "巨昌曲"
+    },
+    "Hợi": {
+      "miao": "同月禄",
+      "wang": "紫巨曲",
+      "de": "府相",
+      "li": "昌火铃",
+      "ping": "机武杀破",
+      "bu": null,
+      "xian": "日廉贪梁陀"
+    }
+  },
+  "bangNguyenVan": "|   |庙       |旺       |得地     |利益     |平和     |不得地   |落陷     |\n ---+---------+---------+---------+---------+---------+---------+---------\n|   |机府月相 |武同贪巨 |昌曲     |         |紫廉     |         |日羊火铃 |\n|子 |梁破禄   |杀       |         |         |         |         |         |\n|   |         |         |         |         |         |         |         |\n ---+---------+---------+---------+---------+---------+---------+---------\n|   |紫武府月 |梁破     |火铃     |廉       |         |日同巨   |机       |\n|丑 |贪相杀昌 |         |         |         |         |         |         |\n|   |曲羊陀   |         |         |         |         |         |         |\n ---+---------+---------+---------+---------+---------+---------+---------\n|   |廉府巨相 |紫日月   |机武破   |同       |贪曲     |         |昌陀     |\n|寅 |梁杀禄火 |         |         |         |         |         |         |\n|   |铃       |         |         |         |         |         |         |\n ---+---------+---------+---------+---------+---------+---------+---------\n|   |日巨梁禄 |紫机杀曲 |府       |武贪昌火 |同廉     |         |月相破羊 |\n|卯 |         |         |         |铃       |         |         |         |\n|   |         |         |         |         |         |         |         |\n ---+---------+---------+---------+---------+---------+---------+---------\n|   |武府贪梁 |日破     |紫相昌曲 |机廉     |同       |         |月巨火铃 |\n|辰 |杀羊陀   |         |         |         |         |         |         |\n|   |         |         |         |         |         |         |         |\n ---+---------+---------+---------+---------+---------+---------+---------\n|   |同昌曲禄 |紫日巨   |府相火铃 |         |机武杀破 |         |廉月贪梁 |\n|巳 |         |         |         |         |         |         |陀       |\n|   |         |         |         |         |         |         |         |\n ---+---------+---------+---------+---------+---------+---------+---------\n|   |紫机相梁 |日武府贪 |         |         |廉       |月       |同昌曲羊 |\n|午 |破禄火铃 |巨杀     |         |         |         |         |         |\n|   |         |         |         |         |         |         |         |\n ---+---------+---------+---------+---------+---------+---------+---------\n|   |紫武府贪 |梁破曲   |日相     |廉昌火铃 |         |同月巨   |机       |\n|未 |杀羊陀   |         |         |         |         |         |         |\n|   |         |         |         |         |         |         |         |\n ---+---------+---------+---------+---------+---------+---------+---------\n|   |廉巨相杀 |紫同     |机日武府 |月       |贪       |         |梁陀火铃 |\n|申 |禄       |         |破昌曲   |         |         |         |         |\n|   |         |         |         |         |         |         |         |\n ---+---------+---------+---------+---------+---------+---------+---------\n|   |巨昌曲禄 |紫机府月 |梁火铃   |武贪     |日同廉   |         |相破羊   |\n|酉 |         |杀       |         |         |         |         |         |\n|   |         |         |         |         |         |         |         |\n ---+---------+---------+---------+---------+---------+---------+---------\n|   |武府贪梁 |月破     |紫相     |机廉     |同       |日       |巨昌曲   |\n|戌 |杀羊陀火 |         |         |         |         |         |         |\n|   |铃       |         |         |         |         |         |         |\n ---+---------+---------+---------+---------+---------+---------+---------\n|   |同月禄   |紫巨曲   |府相     |昌火铃   |机武杀破 |         |日廉贪梁 |\n|亥 |         |         |         |         |         |         |陀       |",
+  "ghiChu": "Tên mức tiếng Việt theo iztro vi-VN (Miếu/Vượng/Đắc/Lợi/Bình/Bất/Hãm) = 得地/利益/平和/不得地 của cổ thư = Đắc địa / Bình hòa của Minh Tuệ bài 17. Bảng cổ thư KHÔNG có mức cho Lộc Tồn ở Sửu, Thìn, Mùi, Tuất (4 chi mà Lộc Tồn không bao giờ an) và cho Kình/Đà ở 4 chi mỗi sao — không có ô trống nào khác. (Ghi chú của file nghiên cứu ghi nhầm 4 chi của Lộc Tồn là Tý Sửu Mão Dậu; bảng lập từ nguyên văn cho đúng tập chi của bảng Lộc Tồn bản mệnh.) So từng ô (20 sao iztro × 12 chi, chỉ tính ô mà cổ thư liệt kê sao tại chi đó): 232/232 ô khớp, 0 ô lệch; ô iztro có giá trị mà cổ thư không liệt kê: 0; ô cổ thư có mà iztro không có bảng: 8 (Lộc Tồn ở 8 chi). Bảng STARS_INFO của iztro 2.7.1 TRÙNG KHỚP HOÀN TOÀN với bảng cổ thư."
+}

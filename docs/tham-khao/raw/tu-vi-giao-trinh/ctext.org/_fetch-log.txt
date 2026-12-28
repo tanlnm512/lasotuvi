@@ -1,0 +1,2 @@
+url	file	http	bytes	sha256	last-modified	ngay_tai
+https://ctext.org/wiki.pl?if=gb&res=979714	wiki-zi-wei-dou-shu-quan-shu-979714.html	403				2026-12-27 10:47 +0700	ERROR DỪNG 403/429

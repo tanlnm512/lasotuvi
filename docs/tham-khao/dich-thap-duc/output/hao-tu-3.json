@@ -1,0 +1,362 @@
+[
+ {
+  "so": 22,
+  "label": "初九",
+  "han": "賁其趾，舍車而徒。",
+  "viet": "Trang điểm ở bàn chân — bỏ xe mà đi bộ."
+ },
+ {
+  "so": 22,
+  "label": "六二",
+  "han": "賁其須。",
+  "viet": "Trang điểm ở bộ râu."
+ },
+ {
+  "so": 22,
+  "label": "九三",
+  "han": "賁如濡如，永貞吉。",
+  "viet": "Trang điểm mà bóng loáng — giữ chính bền mãi thì cát."
+ },
+ {
+  "so": 22,
+  "label": "六四",
+  "han": "賁如皤如，白馬翰如，匪寇婚媾。",
+  "viet": "Trang điểm rồi lại trắng phau, ngựa trắng phi mau — không phải giặc mà là người đến cầu hôn."
+ },
+ {
+  "so": 22,
+  "label": "六五",
+  "han": "賁於丘園，束帛戔戔，吝，終吉。",
+  "viet": "Trang điểm ở vườn đồi — bó lụa ít ỏi — lúng túng, nhưng cuối cùng cát."
+ },
+ {
+  "so": 22,
+  "label": "上九",
+  "han": "白賁，无咎。",
+  "viet": "Trang điểm trắng phau — không có lỗi lầm."
+ },
+ {
+  "so": 23,
+  "label": "初六",
+  "han": "剝牀以足，蔑貞凶。",
+  "viet": "Giường bị bóc mòn từ phần chân — cái chính bị tiêu diệt thì hung."
+ },
+ {
+  "so": 23,
+  "label": "六二",
+  "han": "剝牀以辨，蔑貞凶。",
+  "viet": "Giường bị bóc mòn đến khung giường — cái chính bị tiêu diệt thì hung."
+ },
+ {
+  "so": 23,
+  "label": "六三",
+  "han": "剝之，无咎。",
+  "viet": "Ở trong cuộc bóc mòn ấy — không có lỗi lầm."
+ },
+ {
+  "so": 23,
+  "label": "六四",
+  "han": "剝牀以膚，凶。",
+  "viet": "Giường bị bóc mòn đến tận da thịt — hung."
+ },
+ {
+  "so": 23,
+  "label": "六五",
+  "han": "貫魚，以宮人寵，无不利。",
+  "viet": "Như xâu cá liền nhau — cung nhân hưởng ân sủng — không gì bất lợi."
+ },
+ {
+  "so": 23,
+  "label": "上九",
+  "han": "碩果不食，君子德車，小人剝廬。",
+  "viet": "Quả to còn nguyên chưa bị ăn — quân tử được cỗ xe, tiểu nhân bị bóc mất nhà."
+ },
+ {
+  "so": 24,
+  "label": "初九",
+  "han": "不遠復，无祇悔，元吉。",
+  "viet": "Lạc không xa đã quay về — không đến nỗi hối tiếc, đại cát."
+ },
+ {
+  "so": 24,
+  "label": "六二",
+  "han": "休復，吉。",
+  "viet": "Quay về một cách yên lành — cát."
+ },
+ {
+  "so": 24,
+  "label": "六三",
+  "han": "頻復，厲无咎。",
+  "viet": "Quay về nhiều lần — nguy, nhưng không có lỗi lầm."
+ },
+ {
+  "so": 24,
+  "label": "六四",
+  "han": "中行獨復。",
+  "viet": "Giữ giữa mà hành, một mình quay về."
+ },
+ {
+  "so": 24,
+  "label": "六五",
+  "han": "敦復，无悔。",
+  "viet": "Quay về một cách đôn hậu — không hối tiếc."
+ },
+ {
+  "so": 24,
+  "label": "上六",
+  "han": "迷復，凶，有災眚。用行師，終有大敗，以其國君，凶；至于十年，不克征。",
+  "viet": "Lạc lối mà không quay về — hung, có tai họa; nếu đem quân thì rốt cuộc đại bại, họa kéo đến cả vua nước, hung; đến mười năm vẫn không thể chinh phạt."
+ },
+ {
+  "so": 25,
+  "label": "初九",
+  "han": "无妄，往吉。",
+  "viet": "Không vọng — đi thì cát."
+ },
+ {
+  "so": 25,
+  "label": "六二",
+  "han": "不耕穫，不菑畬，則利有攸往。",
+  "viet": "Chưa cày đã gặt, chưa khai hoang đã thành ruộng — thì lợi có chỗ đi."
+ },
+ {
+  "so": 25,
+  "label": "六三",
+  "han": "无妄之災，或繫之牛，行人之得，邑人之災。",
+  "viet": "Tai họa ngoài ý muốn — có người trâu con bò ở đấy; người đi đường được bò, dân trong ấp chịu họa."
+ },
+ {
+  "so": 25,
+  "label": "九四",
+  "han": "可貞，无咎。",
+  "viet": "Có thể giữ chính bền — không có lỗi lầm."
+ },
+ {
+  "so": 25,
+  "label": "九五",
+  "han": "无妄之疾，勿藥有喜。",
+  "viet": "Bệnh ngoài ý muốn — không cần thuốc, tự có niềm vui."
+ },
+ {
+  "so": 25,
+  "label": "上九",
+  "han": "无妄，行有眚，无攸利。",
+  "viet": "Không vọng mà cứ hành động thì có họa — chẳng có lợi gì."
+ },
+ {
+  "so": 26,
+  "label": "初九",
+  "han": "有厲利已。",
+  "viet": "Có nguy — lợi dừng lại."
+ },
+ {
+  "so": 26,
+  "label": "九二",
+  "han": "輿說輹。",
+  "viet": "Xe tháo nan."
+ },
+ {
+  "so": 26,
+  "label": "九三",
+  "han": "良馬逐，利艱貞，吉。日閑輿衛，利有攸往。",
+  "viet": "Ngựa tốt đua nhau tiến — lợi ở chỗ giữ chính bền trong gian khó, cát; ngày ngày rèn luyện việc xe cộ và phòng vệ — lợi có chỗ đi."
+ },
+ {
+  "so": 26,
+  "label": "六四",
+  "han": "童牛之告，元吉。",
+  "viet": "Đặt thanh gỗ ngang trên sừng bò con — đại cát."
+ },
+ {
+  "so": 26,
+  "label": "六五",
+  "han": "豶豕之牙，吉。",
+  "viet": "Nanh con lợn đã thiến — cát."
+ },
+ {
+  "so": 26,
+  "label": "上九",
+  "han": "何天之衢，亨。",
+  "viet": "Đường trời thông đạt biết bao — hanh thông."
+ },
+ {
+  "so": 27,
+  "label": "初九",
+  "han": "舍爾靈龜，觀我朵頤，凶。",
+  "viet": "Bỏ con rùa thiêng của mình, trân trồ nhìn miệng nhai của ta — hung."
+ },
+ {
+  "so": 27,
+  "label": "六二",
+  "han": "顛頤，拂經，于丘頤，征凶。",
+  "viet": "Nuôi ngược, trái lẽ thường — lại cầu nuôi ở nơi cao, tiến lên thì hung."
+ },
+ {
+  "so": 27,
+  "label": "六三",
+  "han": "拂頤，貞凶，十年勿用，无攸利。",
+  "viet": "Trái đạo nuôi dưỡng — dù giữ chính bền cũng hung; mười năm chớ dùng, chẳng có lợi gì."
+ },
+ {
+  "so": 27,
+  "label": "六四",
+  "han": "顛頤吉，虎視眈眈，其欲逐逐，无咎。",
+  "viet": "Nuôi ngược mà cát — nhìn chằm chằm như hổ, lòng cầu tiếp nối không dứt — không có lỗi lầm."
+ },
+ {
+  "so": 27,
+  "label": "六五",
+  "han": "拂經，居貞吉，不可涉大川。",
+  "viet": "Trái lẽ thường — ở yên giữ chính bền thì cát, không thể vượt sông lớn."
+ },
+ {
+  "so": 27,
+  "label": "上九",
+  "han": "由頤，厲吉，利涉大川。",
+  "viet": "Mình là nguồn nuôi dưỡng — nguy mà cát, lợi vượt sông lớn."
+ },
+ {
+  "so": 28,
+  "label": "初六",
+  "han": "藉用白茅，无咎。",
+  "viet": "Lót bằng cỏ trắng mà dâng — không có lỗi lầm."
+ },
+ {
+  "so": 28,
+  "label": "九二",
+  "han": "枯楊生稊，老夫得其女妻，无不利。",
+  "viet": "Cây dương khô đâm chồi — chồng già được vợ trẻ, không gì bất lợi."
+ },
+ {
+  "so": 28,
+  "label": "九三",
+  "han": "棟橈，凶。",
+  "viet": "Xà nhà cong — hung."
+ },
+ {
+  "so": 28,
+  "label": "九四",
+  "han": "棟隆，吉。有它吝。",
+  "viet": "Xà nhà vểnh lên — cát; có điều khác thì lúng túng."
+ },
+ {
+  "so": 28,
+  "label": "九五",
+  "han": "枯楊生華，老婦得其士夫，无咎无譽。",
+  "viet": "Cây dương khô nở hoa — vợ già được chồng trẻ — không có lỗi lầm, cũng không có tiếng khen."
+ },
+ {
+  "so": 28,
+  "label": "上六",
+  "han": "過涉滅頂，凶，无咎。",
+  "viet": "Lội quá sông bị dìm mất đầu — hung, nhưng không có lỗi lầm."
+ },
+ {
+  "so": 29,
+  "label": "初六",
+  "han": "習坎，入于坎窞，凶。",
+  "viet": "Lặp hố hiểm lại rơi vào hố sâu — hung."
+ },
+ {
+  "so": 29,
+  "label": "九二",
+  "han": "坎有險，求小得。",
+  "viet": "Trong hố hiểm lại có hiểm — chỉ xin được ít."
+ },
+ {
+  "so": 29,
+  "label": "六三",
+  "han": "來之坎坎，險且枕，入于坎窞，勿用。",
+  "viet": "Đến cũng hiểm, đi cũng hiểm — nguy hiểm mà bất an, rơi vào hố sâu — chớ dùng."
+ },
+ {
+  "so": 29,
+  "label": "六四",
+  "han": "尊酒簋，貳用缶。内約自牖，終无咎。",
+  "viet": "Một vò rượu, hai bát cơm, dùng đồ đất — dâng lễ giản dị qua cửa sổ — rốt cuộc không có lỗi lầm."
+ },
+ {
+  "so": 29,
+  "label": "九五",
+  "han": "坎不盈，禔既平，无咎。",
+  "viet": "Hố chưa đầy — chỉ khi đã phẳng thì không có lỗi lầm."
+ },
+ {
+  "so": 29,
+  "label": "上六",
+  "han": "係用徽纆，寘于叢棘，三歲不得，凶。",
+  "viet": "Bị buộc bằng sợi dây to, đặt vào giữa bụi gai — ba năm không được ra, hung."
+ },
+ {
+  "so": 30,
+  "label": "初九",
+  "han": "履錯然，敬之无咎。",
+  "viet": "Bước chân rối — kính cẩn thì không có lỗi lầm."
+ },
+ {
+  "so": 30,
+  "label": "六二",
+  "han": "黃離，元吉。",
+  "viet": "Ly màu vàng — đại cát."
+ },
+ {
+  "so": 30,
+  "label": "九三",
+  "han": "日昃之離，不鼓缶而歌，則大耋之差，凶。",
+  "viet": "Ly lúc mặt trời xế — nếu không gõ chum mà hát, thì đến tuổi già chỉ còn than thở — hung."
+ },
+ {
+  "so": 30,
+  "label": "九四",
+  "han": "突如其來如，焚如，死如，棄如。",
+  "viet": "Bỗng nhiên xông đến — như bị thiêu, như chết, như bị bỏ."
+ },
+ {
+  "so": 30,
+  "label": "六五",
+  "han": "出涕沱若，戚嗟若，吉。",
+  "viet": "Nước mắt rơi như mưa, buồn rầu than thở — cát."
+ },
+ {
+  "so": 30,
+  "label": "上九",
+  "han": "王用出征，有嘉折首，獲匪其醜，无咎。",
+  "viet": "Vua đem quân xuất chinh — có công chém kẻ đầu sỏ, không bắt đám đông của chúng — không có lỗi lầm."
+ },
+ {
+  "so": 31,
+  "label": "初六",
+  "han": "咸其拇。",
+  "viet": "Cảm ở ngón chân."
+ },
+ {
+  "so": 31,
+  "label": "六二",
+  "han": "咸其腓，凶，居吉。",
+  "viet": "Cảm ở bắp chân — hung; ở yên thì cát."
+ },
+ {
+  "so": 31,
+  "label": "九三",
+  "han": "咸其股，執其隨，往吝。",
+  "viet": "Cảm ở đùi, giữ lấy cái theo người — cứ đi thì lúng túng."
+ },
+ {
+  "so": 31,
+  "label": "九四",
+  "han": "貞吉悔亡，憧憧往來，朋從爾思。",
+  "viet": "Chính bền thì cát, hối tiếc tan; lòng xao xuyến tới lui — bè bạn chỉ theo ý nghĩ của mình thôi."
+ },
+ {
+  "so": 31,
+  "label": "九五",
+  "han": "咸其脢，无悔。",
+  "viet": "Cảm ở lưng — không hối tiếc."
+ },
+ {
+  "so": 31,
+  "label": "上六",
+  "han": "咸其輔，頰，舌。",
+  "viet": "Cảm ở quai hàm, má, lưỡi."
+ }
+]

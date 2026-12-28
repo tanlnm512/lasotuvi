@@ -1,0 +1,179 @@
+{
+  "source": "Thai tức / Thai khí / Thân cung Tử Bình — ghép bởi packages/engine/scripts/bo-sung-thai-tuc.py (27/12/2026) từ docs/tham-khao/tu-binh-nguon-dot3.json (đợt 3); mọi trích dẫn là chuỗi con nguyên văn của bản thảo trong docs/tham-khao/raw/, mọi ví dụ trong nguồn được kiểm lại bằng công thức trước khi ghi. Đợt 4 (27/12/2026): thêm nguồn thứ hai từ docs/tham-khao/tu-binh-tu-vi-nguon-dot4.json (mục B1 Thai tức, B2 Thân cung) — mỗi trích dẫn được kiểm lại (nằm trong bản thảo, đúng dòng, sha256), mỗi ví dụ kiểm lại bằng công thức.",
+  "note": "Thai tức = can NGŨ HỢP + chi LỤC HỢP của TRỤ NGÀY; Thai khí (受氣) = hợp của TRỤ GIỜ — hai phép cùng loại, cổ thư 《五行精紀》 dùng cả hai với tên 入胎日/受胎日 (ngày) và 受气/胎气 (giờ). Thân cung: chỉ có ở các bài web hiện đại (4 trang Trung, không có nguồn Việt), cổ thư tứ trụ (《三命通會》《淵海子平》) chỉ có MỆNH CUNG — xem mucKiemChung. Sửa 27/12/2026 (đợt 4): can của Thân cung lấy bằng ĐÚNG khoảng cách tháng tới tháng sinh (cộng/trừ) thay vì gập về bên ngắn — 3 thí dụ của 3 nguồn khớp.",
+  "hop": {
+    "can": {
+      "Giáp": "Kỷ",
+      "Kỷ": "Giáp",
+      "Ất": "Canh",
+      "Canh": "Ất",
+      "Bính": "Tân",
+      "Tân": "Bính",
+      "Đinh": "Nhâm",
+      "Nhâm": "Đinh",
+      "Mậu": "Quý",
+      "Quý": "Mậu"
+    },
+    "chi": {
+      "Tý": "Sửu",
+      "Sửu": "Tý",
+      "Dần": "Hợi",
+      "Hợi": "Dần",
+      "Mão": "Tuất",
+      "Tuất": "Mão",
+      "Thìn": "Dậu",
+      "Dậu": "Thìn",
+      "Tỵ": "Thân",
+      "Thân": "Tỵ",
+      "Ngọ": "Mùi",
+      "Mùi": "Ngọ"
+    },
+    "nguon": "《神峰通考》 — zh.wikisource https://zh.wikisource.org/wiki/神峰通考 revid 1378606 (bản thảo: docs/tham-khao/raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt, dòng 2331; truy cập 2026-12-27). Trích: 「甲与己合，乙与庚合，丙与辛合，丁与壬合，戊与癸合」"
+  },
+  "thaiTuc": {
+    "ten": "Thai tức",
+    "tenHan": "胎息 / 受胎日 / 入胎日 / 息元",
+    "congThuc": "can = ngũ hợp của CAN NGÀY; chi = lục hợp của CHI NGÀY (「受胎之日，与所生日为天地合」; 「取日主上天干合处，地支合处是也」). Nếu can/chi hợp KHÔNG có trong tứ trụ thì chỉ là vị trí \"hư\" (「乃只虚邀为是，不可拘泥」 — nói về 起变, áp dụng tương tự).",
+    "khoQuyet": [
+      "《五行精紀》 — zh.wikisource https://zh.wikisource.org/wiki/五行精紀 revid 10494296 (bản thảo: docs/tham-khao/raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt, dòng 3590; truy cập 2026-12-27). Trích: 「假令甲子年、丙寅月、丁亥日、己酉时、胎月丁巳、入胎日壬寅、受气甲辰，馀皆倣此。又云：夫人处三才之中，禀五行之气，气聚而形成，天地交合，化生万物，欲知其气所出，且先定其生时，遁取时之支合干，得何支干。譬如辛卯年十二月辛丑、丙戌日、己亥时，用己合甲、亥合寅，即知是甲寅，纳音水为胎气」",
+      "《五行精紀》 — zh.wikisource https://zh.wikisource.org/wiki/五行精紀 revid 10494296 (bản thảo: docs/tham-khao/raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt, dòng 3600; truy cập 2026-12-27). Trích: 「神白经云：或有不足月生者，或有出月生者，如何取的，曰不然，胎月者，乃天地父母会而始合，造化之月也。物岂无始，往往不曾穷其奥旨，得其妙论，所以失也。术曰：受胎之日，与所生日为天地合，人乃方生，若受胎之月无是日，故有出月也，又术曰：胎与四柱交併即有异母。太乙降诞定经引甘氏经云：胎与生日之干合，为受胎日，于受胎月中寻其日辰，若月内无，则推后一两月寻之。」",
+      "《五行精紀》 — zh.wikisource https://zh.wikisource.org/wiki/五行精紀 revid 10494296 (bản thảo: docs/tham-khao/raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt, dòng 3598; truy cập 2026-12-27). Trích: 「大凡人胎数长，寿亦必长，胎数短，寿必短，常以受胎隔零数为寿限，遇德却于零数增之，遇杀于零数减之，如正月生，四月受胎，此举大纲，不必坚执其月，随其闰行，但于受胎月寻取受胎日，皆以本生日支干相合取之。（金书要诀）」",
+      "http://www.fushantang.com/1012/j0096.html (bản thảo: docs/tham-khao/raw/than-sat-dot3/fushantang-tu-tru-cha-pien.txt, dòng 57-59; truy cập 2026-12-27). Trích: 「推息元法\n\n以生日為主，即生日干支之合為是，例如辛巳日生人，息元便是丙申矣。」",
+      "https://www.163.com/dy/article/GOJKUD3Q0541LSJX.html (bản thảo: docs/tham-khao/raw/than-sat-dot3/163-khi-tuc-khi-bien-khi-thong.txt, dòng 369; truy cập 2026-12-27). Trích: 「【原文】起息，取日主上天干合处，地支合处是也。假如甲子日生人，天干年月时有己字，乃甲与己合。又取地支年月时有丑字，即己丑也。余皆仿此而推，此胎息之由。」",
+      "Phong Thủy Tường Minh《Luận Giải Chi Tiết Ý Nghĩa Thai Cung – Mệnh Cung – Thai Tức Trong Bát Tự》 (https://www.phongthuytuongminh.com/vi/luan-giai-chi-tiet-y-nghia-thai-cung-menh-cung-thai-tuc-trong-bat-tu.html; bản thảo: docs/tham-khao/raw/nguon-dot4/phongthuytuongminh.com/luan-giai-thai-cung-menh-cung-thai-tuc-bat-tu.txt, dòng 95; sha256 25b6b7e5b1c6; truy cập 27/12/2026). Trích: 「Điểm mấu chốt trong tính toán Thai Tức là dựa trên trụ ngày sinh của lá số Bát Tự, và do đó Thai Tức thường được xem là đại diện cho năng lượng Hậu Thiên trong khi Thai Cung được xét là đại diện cho năng lượng Tiên Thiên.」",
+      "新浪《四柱八字入门详细步骤》(周易八字起名谢咏, 2022-03-17) — 【胎息】推胎息之法，以日柱干支相合… (https://k.sina.cn/article_2650655931_9dfdccbb001010ohu.html; bản thảo: docs/tham-khao/raw/nguon-dot4/sina.cn/sizhu-bazi-rumen-9dfdccbb001010ohu.txt, dòng 51; sha256 c01882b56144; truy cập 27/12/2026). Trích: 「【胎息】★具备有逢凶化吉的功能。推胎息之法，以日柱干支相合之天干（天干五合）地支（地支六合）为是。」",
+      "算准网《生辰八字测算命理步骤》— 息元：以日柱干支为基准，取与日柱干支相合者 (https://www.suanzhun.net/bazipaipan/3063.html; bản thảo: docs/tham-khao/raw/nguon-dot4/suanzhun.net/bazipaipan-3063-shengchen-bazi-cesuan-buli.txt, dòng 46; sha256 3b2c89ea2c63; truy cập 27/12/2026). Trích: 「2．息元：以日柱干支为基准，取与日柱干支相合者（天干五合，地支六合）之干支，即为息元。」"
+    ],
+    "viDu": [
+      {
+        "nguon": "《五行精紀》「丁亥日…入胎日壬寅」",
+        "truNgay": "Đinh Hợi",
+        "thaiTuc": "Nhâm Dần",
+        "trich": "《五行精紀》 — zh.wikisource https://zh.wikisource.org/wiki/五行精紀 revid 10494296 (bản thảo: docs/tham-khao/raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt, dòng 3590; truy cập 2026-12-27). Trích: 「假令甲子年、丙寅月、丁亥日、己酉时、胎月丁巳、入胎日壬寅、受气甲辰，馀皆倣此。又云：夫人处三才之中，禀五行之气，气聚而形成，天地交合，化生万物，欲知其气所出，且先定其生时，遁取时之支合干，得何支干。譬如辛卯年十二月辛丑、丙戌日、己亥时，用己合甲、亥合寅，即知是甲寅，纳音水为胎气，胎气属水，其人形圆肥，亥时水得临官，一生荣乐。又丙戌日生在当年闰二月二十一日，辛卯受胎，丙辛合，卯戌合，胎中带凤凰支，官居众宰，此是晏相命，又累其日至十二月二十一日逢丙戌，得三百日，除四介月小，尽实二百九十六日，合上隔胎有隔，馀命倣此。」"
+      },
+      {
+        "nguon": "《五行精紀》「丙戌日生…辛卯受胎，丙辛合，卯戌合」",
+        "truNgay": "Bính Tuất",
+        "thaiTuc": "Tân Mão",
+        "trich": "《五行精紀》 — zh.wikisource https://zh.wikisource.org/wiki/五行精紀 revid 10494296 (bản thảo: docs/tham-khao/raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt, dòng 3590; truy cập 2026-12-27). Trích: 「假令甲子年、丙寅月、丁亥日、己酉时、胎月丁巳、入胎日壬寅、受气甲辰，馀皆倣此。又云：夫人处三才之中，禀五行之气，气聚而形成，天地交合，化生万物，欲知其气所出，且先定其生时，遁取时之支合干，得何支干。譬如辛卯年十二月辛丑、丙戌日、己亥时，用己合甲、亥合寅，即知是甲寅，纳音水为胎气，胎气属水，其人形圆肥，亥时水得临官，一生荣乐。又丙戌日生在当年闰二月二十一日，辛卯受胎，丙辛合，卯戌合，胎中带凤凰支，官居众宰，此是晏相命，又累其日至十二月二十一日逢丙戌，得三百日，除四介月小，尽实二百九十六日，合上隔胎有隔，馀命倣此。」"
+      },
+      {
+        "nguon": "福山堂「辛巳日生人，息元便是丙申」",
+        "truNgay": "Tân Tỵ",
+        "thaiTuc": "Bính Thân",
+        "trich": "http://www.fushantang.com/1012/j0096.html (bản thảo: docs/tham-khao/raw/than-sat-dot3/fushantang-tu-tru-cha-pien.txt, dòng 59; truy cập 2026-12-27). Trích: 「以生日為主，即生日干支之合為是，例如辛巳日生人，息元便是丙申矣。」"
+      },
+      {
+        "nguon": "网易「甲子日生人…即己丑也」",
+        "truNgay": "Giáp Tý",
+        "thaiTuc": "Kỷ Sửu",
+        "trich": "https://www.163.com/dy/article/GOJKUD3Q0541LSJX.html (bản thảo: docs/tham-khao/raw/than-sat-dot3/163-khi-tuc-khi-bien-khi-thong.txt, dòng 369; truy cập 2026-12-27). Trích: 「【原文】起息，取日主上天干合处，地支合处是也。假如甲子日生人，天干年月时有己字，乃甲与己合。又取地支年月时有丑字，即己丑也。余皆仿此而推，此胎息之由。」"
+      },
+      {
+        "nguon": "Lịch ngày TỐT (Việt)「Sinh ngày Giáp Tý, lấy ngũ hợp của can ngày Giáp là Kỷ…ta có tổ hợp can chi Kỷ Sửu là thai tức」",
+        "truNgay": "Giáp Tý",
+        "thaiTuc": "Kỷ Sửu",
+        "trich": "Lịch ngày TỐT《Thai nguyên và thai tức》(2010-03-22) — phép lấy + ví dụ Giáp Tý → Kỷ Sửu (https://lichngaytot.com/12-con-giap/thai-nguyen-va-thai-tuc-276-154377.html; bản thảo: docs/tham-khao/raw/nguon-dot4/lichngaytot.com/thai-nguyen-va-thai-tuc-276-154377.txt, dòng 40–42; sha256 b2f846c0dcbe; truy cập 27/12/2026). Trích: 「Thai tức, còn gọi là thai nguyên. Lấy can chi của trụ ngày làm chuẩn, tức là lấy can chi tương hợp với can chi ngày làm thai tức.\n\nVí dụ: Sinh ngày Giáp Tý, lấy ngũ hợp của can ngày Giáp là Kỷ (Giáp hợp Kỷ), lại lấy lục hợp của chi ngày Tý là Sửu (Tý hợp Sửu) ta có tổ hợp can chi Kỷ Sửu là thai tức.」"
+      },
+      {
+        "nguon": "转运盘「甲子日以甲取己、以子取丑，组成己丑」",
+        "truNgay": "Giáp Tý",
+        "thaiTuc": "Kỷ Sửu",
+        "trich": "转运盘命理术语《胎元胎息怎么看？》— phép + ví dụ 甲子日 → 己丑 (https://zhuanyunpan.com/bazi/concepts/tai-yuan-yu-tai-xi; bản thảo: docs/tham-khao/raw/nguon-dot4/zhuanyunpan.com/tai-yuan-yu-tai-xi.txt, dòng 35; sha256 733f002ce256; truy cập 27/12/2026). Trích: 「胎息取日干的五合对象与日支的六合对象。甲子日以甲取己、以子取丑，组成己丑；这不是判断命盘中已经发生相合或合化。」"
+      },
+      {
+        "nguon": "惠定观象「日柱甲子，甲合己、子合丑，胎息为己丑」",
+        "truNgay": "Giáp Tý",
+        "thaiTuc": "Kỷ Sửu",
+        "trich": "惠定观象 — 3 ví dụ (甲子→己丑, 丙寅→辛亥, 戊辰→癸酉) (https://www.huidinglaoshi.com/article-1425; bản thảo: docs/tham-khao/raw/nguon-dot4/huidinglaoshi.com/bazi-taixi-shi-shenme-yisi-1425.txt, dòng 25; sha256 3f84dc2abbdc; truy cập 27/12/2026). Trích: 「举三个例子核一核。日柱甲子，甲合己、子合丑，胎息为己丑。日柱丙寅，丙合辛、寅合亥，胎息为辛亥。日柱戊辰，戊合癸、辰合酉，胎息为癸酉。三步都只是查表拼接，拼出的这一柱不带任何判断。」"
+      },
+      {
+        "nguon": "惠定观象「日柱丙寅，丙合辛、寅合亥，胎息为辛亥」",
+        "truNgay": "Bính Dần",
+        "thaiTuc": "Tân Hợi",
+        "trich": "惠定观象 — 3 ví dụ (甲子→己丑, 丙寅→辛亥, 戊辰→癸酉) (https://www.huidinglaoshi.com/article-1425; bản thảo: docs/tham-khao/raw/nguon-dot4/huidinglaoshi.com/bazi-taixi-shi-shenme-yisi-1425.txt, dòng 25; sha256 3f84dc2abbdc; truy cập 27/12/2026). Trích: 「举三个例子核一核。日柱甲子，甲合己、子合丑，胎息为己丑。日柱丙寅，丙合辛、寅合亥，胎息为辛亥。日柱戊辰，戊合癸、辰合酉，胎息为癸酉。三步都只是查表拼接，拼出的这一柱不带任何判断。」"
+      },
+      {
+        "nguon": "惠定观象「日柱戊辰，戊合癸、辰合酉，胎息为癸酉」",
+        "truNgay": "Mậu Thìn",
+        "thaiTuc": "Quý Dậu",
+        "trich": "惠定观象 — 3 ví dụ (甲子→己丑, 丙寅→辛亥, 戊辰→癸酉) (https://www.huidinglaoshi.com/article-1425; bản thảo: docs/tham-khao/raw/nguon-dot4/huidinglaoshi.com/bazi-taixi-shi-shenme-yisi-1425.txt, dòng 25; sha256 3f84dc2abbdc; truy cập 27/12/2026). Trích: 「举三个例子核一核。日柱甲子，甲合己、子合丑，胎息为己丑。日柱丙寅，丙合辛、寅合亥，胎息为辛亥。日柱戊辰，戊合癸、辰合酉，胎息为癸酉。三步都只是查表拼接，拼出的这一柱不带任何判断。」"
+      }
+    ],
+    "mucKiemChung": "KIỂM-CHÉO (cổ thư 《五行精紀》卷11 + 6 nguồn web: 2 nguồn đợt 3, 4 nguồn đợt 4 — 1 Việt + 3 Trung; 9 ví dụ trong nguồn khớp công thức 9/9; bảng đối chiếu 60 ngày của Lịch ngày TỐT khớp công thức 57/60 — 3 ô Giáp Ngọ, Giáp Thìn, Giáp Dần ghi Ất thay Kỷ)",
+    "ghiChu": "《五行精紀》 gọi phép theo NGÀY là 入胎日/受胎日 (nơi thụ thai) và dùng nó để tính \"thai số\" (độ dài thai kỳ → longevity); tên \"Thai tức\" (胎息) trong cổ thư tứ trụ chỉ được NHẮC («先推胎息之由») — cách tính \"hợp của ngày\" mang tên 息元 (福山堂) / 起息 (网易). Đợt 4 (27/12/2026): nguồn Việt — Lịch ngày TỐT (phép + ví dụ + bảng đối chiếu 60 ngày), Phong Thủy Tường Minh (neo = trụ ngày: 「Điểm mấu chốt trong tính toán Thai Tức là dựa trên trụ ngày sinh của lá số Bát Tự」); nguồn Trung hiện đại — 新浪 (谢咏), 算准网 (gọi 息元), 转运盘, 惠定观象 (3 ví dụ) — tất cả đồng thuận: can ngũ hợp + chi lục hợp của TRỤ NGÀY."
+  },
+  "thaiKhi": {
+    "ten": "Thai khí (受氣)",
+    "tenHan": "受气 / 胎气 / 起变",
+    "congThuc": "can = ngũ hợp của CAN GIỜ; chi = lục hợp của CHI GIỜ (「且先定其生时，遁取时之支合干，得何支干」; 「取时上天干合处，时下地支合处」). Nạp âm của cặp được gọi là \"胎气\".",
+    "khoQuyet": [
+      "《五行精紀》 — zh.wikisource https://zh.wikisource.org/wiki/五行精紀 revid 10494296 (bản thảo: docs/tham-khao/raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt, dòng 3590; truy cập 2026-12-27). Trích: 「假令甲子年、丙寅月、丁亥日、己酉时、胎月丁巳、入胎日壬寅、受气甲辰，馀皆倣此。又云：夫人处三才之中，禀五行之气，气聚而形成，天地交合，化生万物，欲知其气所出，且先定其生时，遁取时之支合干，得何支干。譬如辛卯年十二月辛丑、丙戌日、己亥时，用己合甲、亥合寅，即知是甲寅，纳音水为胎气」",
+      "https://www.163.com/dy/article/GOJKUD3Q0541LSJX.html (bản thảo: docs/tham-khao/raw/than-sat-dot3/163-khi-tuc-khi-bien-khi-thong.txt, dòng 371; truy cập 2026-12-27). Trích: 「起变，取时上天干合处，时下地支合处。假如丙寅时，取天干丙与辛合，地支寅与亥合，即辛亥合也，如柱中天干无辛字，地支无亥字，乃只虚邀为是，不可拘泥。」"
+    ],
+    "viDu": [
+      {
+        "nguon": "《五行精紀》「己酉时…受气甲辰」",
+        "truGio": "Kỷ Dậu",
+        "thaiKhi": "Giáp Thìn",
+        "trich": "《五行精紀》 — zh.wikisource https://zh.wikisource.org/wiki/五行精紀 revid 10494296 (bản thảo: docs/tham-khao/raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt, dòng 3590; truy cập 2026-12-27). Trích: 「假令甲子年、丙寅月、丁亥日、己酉时、胎月丁巳、入胎日壬寅、受气甲辰，馀皆倣此。又云：夫人处三才之中，禀五行之气，气聚而形成，天地交合，化生万物，欲知其气所出，且先定其生时，遁取时之支合干，得何支干。譬如辛卯年十二月辛丑、丙戌日、己亥时，用己合甲、亥合寅，即知是甲寅，纳音水为胎气，胎气属水，其人形圆肥，亥时水得临官，一生荣乐。又丙戌日生在当年闰二月二十一日，辛卯受胎，丙辛合，卯戌合，胎中带凤凰支，官居众宰，此是晏相命，又累其日至十二月二十一日逢丙戌，得三百日，除四介月小，尽实二百九十六日，合上隔胎有隔，馀命倣此。」"
+      },
+      {
+        "nguon": "《五行精紀》「己亥时，用己合甲、亥合寅，即知是甲寅」",
+        "truGio": "Kỷ Hợi",
+        "thaiKhi": "Giáp Dần",
+        "trich": "《五行精紀》 — zh.wikisource https://zh.wikisource.org/wiki/五行精紀 revid 10494296 (bản thảo: docs/tham-khao/raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt, dòng 3590; truy cập 2026-12-27). Trích: 「假令甲子年、丙寅月、丁亥日、己酉时、胎月丁巳、入胎日壬寅、受气甲辰，馀皆倣此。又云：夫人处三才之中，禀五行之气，气聚而形成，天地交合，化生万物，欲知其气所出，且先定其生时，遁取时之支合干，得何支干。譬如辛卯年十二月辛丑、丙戌日、己亥时，用己合甲、亥合寅，即知是甲寅，纳音水为胎气，胎气属水，其人形圆肥，亥时水得临官，一生荣乐。又丙戌日生在当年闰二月二十一日，辛卯受胎，丙辛合，卯戌合，胎中带凤凰支，官居众宰，此是晏相命，又累其日至十二月二十一日逢丙戌，得三百日，除四介月小，尽实二百九十六日，合上隔胎有隔，馀命倣此。」"
+      },
+      {
+        "nguon": "网易「假如丙寅时，取天干丙与辛合，地支寅与亥合，即辛亥」",
+        "truGio": "Bính Dần",
+        "thaiKhi": "Tân Hợi",
+        "trich": "https://www.163.com/dy/article/GOJKUD3Q0541LSJX.html (bản thảo: docs/tham-khao/raw/than-sat-dot3/163-khi-tuc-khi-bien-khi-thong.txt, dòng 371; truy cập 2026-12-27). Trích: 「起变，取时上天干合处，时下地支合处。假如丙寅时，取天干丙与辛合，地支寅与亥合，即辛亥合也，如柱中天干无辛字，地支无亥字，乃只虚邀为是，不可拘泥。」"
+      }
+    ],
+    "mucKiemChung": "KIỂM-CHÉO (cổ thư 《五行精紀》卷11 + 1 nguồn web; 3 ví dụ trong nguồn khớp công thức 3/3)",
+    "ghiChu": "《五行精紀》: 「纳音水为胎气，胎气属水，其人形圆肥」 — lấy nạp âm của cặp hợp theo giờ làm \"thái khí\" của thai."
+  },
+  "thanCung": {
+    "ten": "Thân cung",
+    "tenHan": "身宫",
+    "congThuc": "(1) tháng 1 đặt ở cung Tý, đi THUẬN tới tháng sinh → cung tháng; (2) đặt giờ sinh lên cung tháng, đếm NGƯỢC (theo thứ tự giờ) tới giờ Dậu — chi tại Dậu là Thân cung; (3) can: từ CAN THÁNG cộng/trừ ĐÚNG khoảng cách THÁNG (Dần = 1 … Sửu = 12) giữa cung Thân cung và tháng sinh — cung ĐỨNG SAU tháng sinh thì CỘNG, ĐỨNG TRƯỚC thì TRỪ (「生月天干两头查，顺推逆推天干停」) — tương đương can tháng Ngũ Hổ Độn của cung đó (163.com: 「生年五子元遁…顺延至酉为辛干」).",
+    "khoQuyet": [
+      "https://m.sohu.com/n/486811510 (bản thảo: docs/tham-khao/raw/than-sat-dot3/sohu-thai-nguyen-menh-cung-than-cung.txt, dòng 42; truy cập 2026-12-27). Trích: 「身宫与“命宫”推排法大体相似，只是有顺推与逆推之不同。命宫的推排法是从子上起正月逆推到本生月，然后将时支落在生月上顺数至“卯”，卯所临的地支即是命宫。而身宫也是从子上起正月，顺推到本生月，再将时支落在生月逆推至“酉”，酉所临的地支即是“身宫”。口诀：身宫口诀记心中，子起正月顺查行。生月支上起生时，逆推至酉知身宫。生月天干两头查，顺逆宫支天干停。」",
+      "https://m.sohu.com/n/486811510 (bản thảo: docs/tham-khao/raw/than-sat-dot3/sohu-thai-nguyen-menh-cung-than-cung.txt, dòng 44; truy cập 2026-12-27). Trích: 「例如：某男生于甲辰月（三月）丑时，从地支子上起正月，顺数至三月，落在寅上；然后从寅上起丑时，逆数到酉，所临地支为午，午便是身宫地支。生月干支为甲辰，午在辰之后，因而从甲顺数（甲、乙、丙……）至午宫，午上坐丙，则丙为身宫天干，连起来丙午就是身宫。」",
+      "网易订阅《“胎元、命宫”与四柱命运之间福祸吉凶关系的重要性及实例题解》(2019-01-16) — 命宫/身宫 thuận nghịch (https://www.163.com/dy/article/E5M1RHDV05481Y36.html; bản thảo: docs/tham-khao/raw/nguon-dot4/163.com/taiyuan-minggong-shengong-shili-e5m1rhdv05481y36.txt, dòng 241; sha256 a1e9fcb33478; truy cập 27/12/2026). Trích: 「另有身宫一说，身宫在八字中的作用与吉凶论断，与命宫的论法基本相类似，可相互参照论断。不同的是身宫的起法与命宫的起法有所不同，命宫逆推则身宫顺推，命宫顺推身宫却逆推。卯为命宫、酉为身宫。」",
+      "网易 — 身宫起法 + thí dụ 戊戌岁甲子月申时 → 辛酉 (can theo 「生年五子元遁，戊癸起壬子…顺延至酉为辛干」) (https://www.163.com/dy/article/E5M1RHDV05481Y36.html; bản thảo: docs/tham-khao/raw/nguon-dot4/163.com/taiyuan-minggong-shengong-shili-e5m1rhdv05481y36.txt, dòng 243; sha256 a1e9fcb33478; truy cập 27/12/2026). Trích: 「身宫起法；身宫同样从子起正月，顺推至生月，把生时安于生月之支逆推至酉所临之支为身宫，例如；某男2019年在戊戌岁甲子月（十一月）申时生，从子起正月顺数至十一月落在戍支上，再从生时申安在戍上逆数至西逢酉即酉为身宫支，同样用生年五子元遁，戊癸起壬子…顺延至酉为辛干，辛酉即为本造的身宫。」",
+      "新浪 朴易天下/灵遁者《怎么解读八字命宫》(2026-09-27) —口诀 (câu 4 viết 「月建天干两头数，顺推逆推干五行」) (https://k.sina.cn/article_2934852632_aeee4c1800101wma0.html; bản thảo: docs/tham-khao/raw/nguon-dot4/sina.cn/piaoyi-bazi-minggong-aeee4c1800101wma0.txt, dòng 55; sha256 c0a062f7c1b0; truy cập 27/12/2026). Trích: 「身宫的含义及起法：身宫口决记心中，子起正月顺查行。生月支上起生时，逆推到酉知身宫。月建天干两头数，顺推逆推干五行。」",
+      "神机阁《八字胎元、命宫、身宫查法及作用》—口诀 (giống hệt sohu) (http://www.shenjige.cn/details/WOFELTxmD.html; bản thảo: docs/tham-khao/raw/nguon-dot4/shenjige.cn/bazi-taiyuan-minggong-shengong-wofeltxmd.txt, dòng 40; sha256 ac42da16ed3d; truy cập 27/12/2026). Trích: 「身宫与“命宫”推排法大体相似，只是有顺推与逆推之不同。命宫的推排法是从子上起正月逆推到本生月，然后将时支落在生月上顺数至“卯”，卯所临的地支即是命宫。而身宫也是从子上起正月，顺推到本生月，再将时支落在生月逆推至“酉”，酉所临的地支即是“身宫”。口诀：身宫口诀记心中，子起正月顺查行。生月支上起生时，逆推至酉知身宫。生月天干两头查，顺逆宫支天干停。」"
+    ],
+    "viDu": [
+      {
+        "nguon": "sohu.com「甲辰月（三月）丑时…丙午就是身宫」",
+        "truThang": "Giáp Thìn",
+        "chiGio": "Sửu",
+        "thanCung": "Bính Ngọ",
+        "trich": "sohu.com — thí dụ 甲辰月丑时 → 丙午 (https://m.sohu.com/n/486811510; bản thảo: docs/tham-khao/raw/than-sat-dot3/sohu-thai-nguyen-menh-cung-than-cung.txt, dòng 44; sha256 e5b1a9716a95; truy cập 27/12/2026). Trích: 「例如：某男生于甲辰月（三月）丑时，从地支子上起正月，顺数至三月，落在寅上；然后从寅上起丑时，逆数到酉，所临地支为午，午便是身宫地支。生月干支为甲辰，午在辰之后，因而从甲顺数（甲、乙、丙……）至午宫，午上坐丙，则丙为身宫天干，连起来丙午就是身宫。」"
+      },
+      {
+        "nguon": "网易 163.com「戊戌岁甲子月（十一月）申时…辛酉即为本造的身宫」",
+        "truThang": "Giáp Tý",
+        "chiGio": "Thân",
+        "thanCung": "Tân Dậu",
+        "trich": "网易 — 身宫起法 + thí dụ 戊戌岁甲子月申时 → 辛酉 (can theo 「生年五子元遁，戊癸起壬子…顺延至酉为辛干」) (https://www.163.com/dy/article/E5M1RHDV05481Y36.html; bản thảo: docs/tham-khao/raw/nguon-dot4/163.com/taiyuan-minggong-shengong-shili-e5m1rhdv05481y36.txt, dòng 243; sha256 a1e9fcb33478; truy cập 27/12/2026). Trích: 「身宫起法；身宫同样从子起正月，顺推至生月，把生时安于生月之支逆推至酉所临之支为身宫，例如；某男2019年在戊戌岁甲子月（十一月）申时生，从子起正月顺数至十一月落在戍支上，再从生时申安在戍上逆数至西逢酉即酉为身宫支，同样用生年五子元遁，戊癸起壬子…顺延至酉为辛干，辛酉即为本造的身宫。」"
+      },
+      {
+        "nguon": "新浪 朴易天下「坤造：壬子癸卯 壬寅 丙午…身宫：庚戌」",
+        "truThang": "Quý Mão",
+        "chiGio": "Ngọ",
+        "thanCung": "Canh Tuất",
+        "trich": "新浪 朴易天下 — 坤造 壬子 癸卯 壬寅 丙午: 胎元 甲午, 命宫 戊申, 身宫 庚戌 (lá đủ 4 trụ) (https://k.sina.cn/article_2934852632_aeee4c1800101wma0.html; bản thảo: docs/tham-khao/raw/nguon-dot4/sina.cn/piaoyi-bazi-minggong-aeee4c1800101wma0.txt, dòng 59; sha256 c0a062f7c1b0; truy cập 27/12/2026). Trích: 「坤造：壬子癸卯 壬寅 丙午。胎元：甲午 命宫：戊申 身宫：庚戌」"
+      }
+    ],
+    "mucKiemChung": "NGUỒN WEB HIỆN ĐẠI (4 trang Trung: sohu.com, 网易 163.com, 新浪 朴易天下, 神机阁 — bản sao của sohu; 3 thí dụ kiểm được khớp công thức 3/3, trong đó 1 thí dụ Thân cung ĐỨNG TRƯỚC tháng sinh) — cổ thư tứ trụ KHÔNG có phép Thân cung; nguồn tiếng Việt: KHÔNG tìm thấy",
+    "ghiChu": "METHOD-HEURISTIC (phần áp dụng): phép \"tháng thuận + giờ nghịch tới 酉\" chỉ có ở nguồn web hiện đại, không có cổ thư tứ trụ. Can của cung ĐỨNG TRƯỚC tháng sinh (đếm nghịch): trước đây là suy diễn; đợt 4 (27/12/2026) có thí dụ 163.com 「戊戌岁 甲子月 申时 → 身宫 辛酉」 (can = can tháng − 3) và 新浪 「坤造 壬子 癸卯 壬寅 丙午 → 身宫 庚戌」 (tháng 2 → cung 9: +7) → quy tắc CỘNG/TRỪ đúng khoảng cách tháng; cách gập về bên ngắn (≤ 6 cung) đã sửa. Cùng lá 新浪: 命宫 戊申 khớp phép Mệnh cung của engine. Nguồn Việt: Chơi Phong Thuỷ chỉ nói MỆNH cung (thí dụ có lỗi chữ 「Mão là Mùi」); thayungkhiem.vn chỉ nhắc tên. Cổ thư có 2口诀 Thân cung nhưng thuộc hệ THẦN SỐ TINH TÚ, cần vị trí MẶT TRĂNG: 《五行精紀》卷28 「太陰坐宮處，即身宮也」 (bảng 28 tú → 12 cung không có trong đoạn); 《星學大成》卷6 「以太陰數至酉為身宫」 — hai bản trái nhau về cách, 《星學大成》 phê cách đầu là 「淺陋」. Trong tứ trụ chỉ MỆNH CUNG có nguồn cổ thư (《三命通會》論坐命宮 — xem menh-cung.json).",
+    "coThuKhacHe": [
+      "《五行精紀》 — zh.wikisource https://zh.wikisource.org/wiki/五行精紀 revid 10494296 (bản thảo: docs/tham-khao/raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt, dòng 7219-7221; truy cập 2026-12-27). Trích: 「【起命宮例】\n\n凡起命宮，看當生太陽在何宮，以本生時加太陽順數見卯為命宮，如當生是卯時，即太陽在處，便是命宮，約法正月太陽在子，二月在亥，一月一移，依次數之。【起身宮例】凡起身宮，看當生太陰在何宮，太陰坐宮處，即身宮也。」",
+      "《星學大成 (四庫全書本)》 — zh.wikisource https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/卷06 revid 626736 (bản thảo: docs/tham-khao/raw/than-sat-dot3/07-tinh-hoc-dai-thanh-q06.wiki.txt, dòng 18-20; truy cập 2026-12-27). Trích: 「{{SK anchor|論身宫主星歌}}\n　　古人常重在陰陽　此法推來第一强日向東生為命局　月從西出作身方今人只筭在身宫　但把當年月位終理謬不知真造化　枉將心力妄推窮\n　　{{SK notes|造化身宫源流皆有自來今之論星皆以太陰坐處即為身局是為淺陋夫身宫者與命宫同即以生時從太陽數至夘則為命宫胡不以太陰數至酉為身宫既以太陰生處即為身宫則當以太陽生處為命局此法甚長余世家之學每每頼此}}」"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "source": "Quy tắc An Đại Vận cổ điển — 《渊海子平》: Dương nam / Âm nữ → THUẬN (xuôi theo tứ trụ); Âm nam / Dương nữ → NGHỊCH (ngược tứ trụ). 'Dương/Âm' là tính âm dương của CAN năm sinh. Đối chiếu trùng khớp logic trong lunar-typescript 1.8.8 (class Yun: forward = yangYearGan && man || yinYearGan && !man).",
+  "huong": {
+    "thuan": "dươngNam_âmNữ",
+    "nghich": "âmNam_dươngNữ"
+  },
+  "quyTacDoTuoiDapVan": {
+    "source": "Quy ước cổ: 3 ngày = 1 năm, 1 canh (ngày) = 4 tháng, 1 thời (2 giờ) = 10 ngày — đo khoảng cách từ lúc sinh đến tiết kế tiếp (thuận) hoặc tiết trước (nghịch). Engine dùng sect=1 của lunar-typescript (chuẩn 3 ngày = 1 năm).",
+    "note": "lunar-typescript sect=2 chia chính xác đến giây; engine giữ sect=1 cho khớp quy ước kinh điển."
+  },
+  "kichThuocMoiVan": {
+    "source": "Mỗi đại vận kéo dài 10 năm — chuẩn chung mọi trường phái Tử Bình."
+  }
+}

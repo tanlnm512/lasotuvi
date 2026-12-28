@@ -1,0 +1,477 @@
+{
+  "source": "Đại hạn: cổ thư \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1)\" mục 49 \"Định Đại Hạn\" — bản dịch đăng tại tuvisaigon.vn (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/ Âm dương năm sinh: cùng trang mục 2 và giáo trình Minh Tuệ \"Tự học tử vi đẩu số bài 3: Tìm bản mệnh\" (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-3-tim-ban-menh.html), cùng ngày truy cập. Lưu niên + cách tính năm của hạn: iztro 2.7.1, commit 1a7f2a9e37b0eef91d4928e37aa3c768102a6f39 — https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/astro/palace.ts, https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/astro/FunctionalAstrolabe.ts (MIT). Đợt 3 (27/12/2026): thêm khóa luuDaiHan — lưu đại hạn theo truyền thống Việt (5 nguồn văn bản đồng nhất; 29/29 giá trị của 6 thí dụ khớp công thức; 1 thí dụ mâu thuẫn được ghi lại) — sinh bởi packages/engine/scripts/bo-sung-tu-vi-dot3.py.",
+  "amDuong": {
+    "congThuc": "Can năm dương (Giáp, Bính, Mậu, Canh, Nhâm): dương nam hoặc dương nữ. Can năm âm (Ất, Đinh, Kỷ, Tân, Quý): âm nam hoặc âm nữ.",
+    "duongCan": [
+      "Giáp",
+      "Bính",
+      "Mậu",
+      "Canh",
+      "Nhâm"
+    ],
+    "amCan": [
+      "Ất",
+      "Đinh",
+      "Kỷ",
+      "Tân",
+      "Quý"
+    ],
+    "khoQuyet": "2. Thập Can lệ (quy ước về 10 Thiên Can) — Giáp, Bính, Mậu, Canh, Nhâm, là 5 Can thuộc Dương, người sinh vào những năm này thì là Dương Nam Dương Nữ. Ất, Đinh, Kỷ, Tân, Quý, là 5 Can thuộc Âm, người sinh vào những năm này thì là Âm Nam Âm Nữ.",
+    "viDu": "Ví dụ: Nam tuổi Giáp Dần là Dương Nam, Nữ tuổi Bính Ngọ là Dương Nữ, Nam tuổi Ất Mão là Âm Nam, Nữ tuổi Đinh Mùi là Âm Nữ.",
+    "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/astro/palace.ts · getHoroscope (L204–205): so sánh giới tính với âm dương của CHI năm (tương đương can vì 60 hoa giáp luôn đồng âm dương) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/astro/palace.ts)"
+  },
+  "daiHan": {
+    "khoiTu": "Mệnh",
+    "tuoiKhoi": "số cục của lá số",
+    "soNamMoiCung": 10,
+    "soCung": 12,
+    "chieu": {
+      "duongNamAmNu": "thuận",
+      "amNamDuongNu": "nghịch"
+    },
+    "tuoiMu": "Tuổi mụ: sinh năm nào tính 1 tuổi. Cung thứ k (k = 0..11, tính từ Mệnh theo chiều hạn) có tuổi mụ từ (số cục + 10k) đến (số cục + 10k + 9); năm dương lịch ứng: năm âm lịch sinh + tuổi mụ − 1.",
+    "khoQuyet": "49. Định Đại Hạn — Đại Hạn tựu tòng Cục số số, Nam Nữ nghịch số phân âm dương, Dương Nam Âm Nữ thuận thôi tái, Âm Nam Dương Nữ nghịch hành chân. Phàm đều lấy cung Mệnh làm chủ, giả như người Dương Nam Âm Nữ mà cung Mệnh lập tại Tý thuộc Kim Tứ Cục, liền từ cung Tý khởi 4 tuổi rồi đi thuận sang Sửu là 14 tuổi, mỗi cung chủ 10 năm lần lượt theo số Cục. Nếu như là Âm Nam Dương Nữ mà có Mệnh lập tại cung Tý, Kim Tứ Cục, thì tại cung Tý khởi 4 tuổi, đi nghịch sang Hợi là 14 tuổi, lần lượt mỗi cung 10 năm.",
+    "nguon": "Giáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §49), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+    "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/astro/palace.ts · getHoroscope (L184–233): range = [cục + 10i, cục + 10i + 9] (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/astro/palace.ts) · năm của hạn: iztro 2.7.1 @1a7f2a9 · src/astro/FunctionalAstrolabe.ts · decadalList (L453–472): yearRange = [birthYear + start − 1, birthYear + end − 1] (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/astro/FunctionalAstrolabe.ts)",
+    "ghiChu": "QNB chú (cùng trang, mục 49–50): \"Khác với TVĐS Toàn Thư khởi Đại Hạn từ các cung Phụ/Bào, ở đây TVĐS Toàn Tập khởi Đại Hạn từ cung Mệnh.\" Engine khởi từ Mệnh (như brief, cổ thư và iztro)."
+  },
+  "luuNien": {
+    "luuMenh": "Lưu Mệnh ở cung có chi bằng chi của năm lưu niên.",
+    "thuTuCung": "12 cung lưu niên sắp y như bản mệnh, đếm thuận từ Lưu Mệnh: Lưu Mệnh, Lưu Phụ Mẫu, Lưu Phúc Đức, Lưu Điền Trạch, Lưu Quan Lộc, Lưu Nô Bộc, Lưu Thiên Di, Lưu Tật Ách, Lưu Tài Bạch, Lưu Tử Tức, Lưu Phu Thê, Lưu Huynh Đệ.",
+    "ranhGioiNam": "Năm lưu niên đổi theo Tết âm lịch (không theo Lập Xuân) — trùng quy ước can chi năm của lá số.",
+    "thaiTue": "Vòng Thái Tuế của năm lưu niên: Thái Tuế ở cung chi năm, 11 sao còn lại đi thuận (bảng vòng \"Thái Tuế\" trong sao-vong-12-cung.json; cổ thư §47: \"Năm phạm vào Tuế Quân, như người sinh năm Tý, Thái Tuế tại Tý, tháng phạm vào Tuế Quân, như người sinh tháng Tý, Thái Tuế tại Tý\").",
+    "khoQuyet": "47. An sinh niên Thái Tuế thập nhị thần quyết — Thái Tuế, Thái Dương, Tang Môn khởi, Thái Âm, Quan Phù, Tử Phù hóa, Tuế Phá, Long Đức, Bạch Hổ thần, Phúc Đức, Điếu Khách, Bệnh Phù chỉ. Lấy Địa Chi năm sinh làm chủ, giả như người sinh năm Tý thì chẳng kể nam nữ đều tại Tý an Thái Tuế, sau đó đi thuận mỗi cung an một sao như trên. QNB chú: các sao “Thái Dương” và “Thái Âm” trong vòng Thái Tuế này, chính là các sao Thiếu Dương và Thiếu Âm mà chúng ta vẫn biết.",
+    "nguon": "Giáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §47), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nCâu \"Luận Thái Tuế\" (phần 8 của cùng bộ): https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-tu-vi-dau-so-toan-tap-phan4.html, cùng ngày truy cập",
+    "nguonIztro": "iztro 2.7.1 @1a7f2a9 · src/astro/FunctionalAstrolabe.ts · _getHoroscopeBySolarDate (L87, L177–185): yearlyIndex = chỉ số cung chi năm; palaceNames = getPalaceNames(yearlyIndex) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/astro/FunctionalAstrolabe.ts) · iztro 2.7.1 @1a7f2a9 · src/astro/palace.ts · getPalaceNames (L160–170) (https://github.com/SylarLong/iztro/blob/1a7f2a9e37b0eef91d4928e37aa3c768102a6f39/src/astro/palace.ts)"
+  },
+  "luuDaiHan": {
+    "ten": "Lưu đại hạn (Lưu Niên Đại Hạn)",
+    "han": null,
+    "hanGhiChu": "Các nguồn Việt (Chương 7, Anh Việt, Huyền Học Việt Nam, diễn đàn Lý Số) đều không ghi tên chữ Hán của phép này; dùng các từ \"lưu đại hạn\", \"lưu niên đại hạn\", \"đại hạn lưu niên\", \"lưu đại vận\". Từ khóa gợi ý của brief (大限行年 / 流年大限 / 大限流年 / 小限行年 / 行年宫位) chưa tìm thấy trong cổ thư Wikisource đã lưu (grep 行年 chỉ gặp \"依此判断其人行年灾患应如神\", unrelated) và chưa thấy ở nguồn tiếng Trung nào.",
+    "trangThai": "có quy tắc rõ + thí dụ kiểm được",
+    "congThuc": "function viTriLuuDaiHan(G, k, duongNam_amNu):            # G = chi cung gốc đại hạn; k = 1..10\n  X = (G + 6) mod 12                                     # cung xung chiếu của cung gốc\n  s = duongNam_amNu ? +1 : -1                             # +1: tiếp tục THUẬN; −1: tiếp tục NGHỊCH\n  if k == 1: return G                                      # năm đầu = cung gốc\n  if k == 2: return X                                      # năm 2 = cung xung chiếu\n  if k == 3: return (X - s) mod 12                         # năm 3: Dương nam/Âm nữ LÙI 1 cung; Âm nam/Dương nữ TIẾN 1 cung\n  if k == 4: return X                                      # năm 4 = trở lại cung xung chiếu\n  return (X + s * (k - 4)) mod 12                          # năm 5..10: cứ 1 năm đi 1 cung theo chiều thuận (s=+1) / nghịch (s=−1); k=10 → X±6 = G\n# Bản mã chạy được (đúng công thức trên): docs/tham-khao/raw/_cong-cu-dot3/luu_dai_han_rule.py",
+    "cachTinh": "Năm thứ nhất của đại hạn = cung gốc; năm thứ 2 = cung XUNG CHIẾU của cung gốc; năm thứ 3: dương nam / âm nữ LÙI một cung, âm nam / dương nữ TIẾN một cung; năm thứ 4 = trở lại cung xung chiếu; năm thứ 5–10 cứ mỗi năm một cung theo chiều thuận (dương nam / âm nữ) hoặc nghịch (âm nam / dương nữ), năm thứ 10 về lại cung gốc.",
+    "khoQuyet": [
+      "\"...Muốn lưu đại hạn, phải xem số ghi ở cung gốc rồi chuyển số ghi liên tiếp sang cung xung chiếu : • Dương nam, Âm nữ lùi lại 1 cung rồi trở lại cung xung chiếu ,tiến lên theo chiều thuận, mỗi cung 1 năm. • Dương nữ,Âm nam tiến lên 1 cung rồi trở lại cung xung chiếu ,lùi xuống chiều nghịch, mỗi cung là 1 năm.....\"",
+      "......Thí dụ : Dương Nam, Mộc Tam Cục, muốn xem lưu đại hạn tại nă 27 tuổi thì tính trên bản đồ 12 cung như sau : [HÌNH ẢNH: http://i223.photobucket.com/albums/dd186/kamj_kut3/1-3.jpg] (Hình ảnh) Bắt đầu từ cung gốc của đại hạn từ 23 tuổi đến 32 tuổi ,chuyển sang cung xung chiếu là 24,lùi lại 1 cung là 25,trở lại cung xung chiếu là 26,tiến lên 1 cung theo chiều thuận là 27, vậy lưu đại hạn nă 27 tuổi tại cung Hợi ____ Âm nam ,kim tứ cục,muốn xem lưu đại hạn năm 38 tuổi [HÌNH ẢNH: http://i223.photobucket.com/albums/dd186/kamj_kut3/2-3.jpg] (Hình ảnh) Bắt đầu từ cung gốc của đại hạn 34 tuổi đến 43 tuổi, chuyển sang cung xung chiếu là 35,tiến lên 1 cung là 36,trở lại cung xung chiếu là 37,lùi xuống 1 cung theo chiều nghịch là 38, vậy lưu đại hạn năm 38 tại cung dần",
+      "Khởi tính từ cung của Đại Hạn. Cung Đại Hạn báo hiệu cho 10 năm. Còn Lưu Đại Hạn thì tính từng năm: Âm Nam, Dương Nữ Lấy cung gốc đại hạn làm năm khởi tính. Lưu đại hạn năm đầu của đại hạn: chính là cung gốc đại hạn. Lưu đại hạn năm thứ 2 của đại hạn: chính là cung đối diện của cung gốc. Lưu đại hạn năm thứ 3 của đại hạn: là cung kế theo chiều thuận của cung vừa tính. Lưu đại hạn năm thứ 4 của đại hạn: trở về cung đối diện của cung gốc. Lưu đại hạn năm thứ 5 của đại hạn: là cung kế theo chiều nghịch. Cứ thế mà tính đi. Thí dụ cụ thể: Tuổi Kỷ Mùi, Thủy Nhị Cục, đại hạn 52 (52 đến 61 tuổi) tại cung Thân, Lưu đại hạn năm 52 tuổi tại Thân, năm 53 tuổi tại Dần, năm 54 tuổi tại Mão, năm 55 tuổi tại Dần, năm 56 tuổi tại Sửu, năm 57 tuổi tại Tý, v.v… Thí dụ cho Dương Nam, Âm Nữ, cũng tính như cách trên, nhưng sau khi lấy cung đối diện, chuyển sang 1 cung theo chiều nghịch, rồi mới lại đi theo chiều thuận. Như tuổi Canh Dần, 23 tuổi, Dương Nam, Thủy nhị cục, đại hạn 22 ở cung Tuất thì lưu đại hạn 22 tuổi ở Tuất, 23 tuổi ở Thìn (đối diện), 24 tuổi ở Mão, 25 tuổi lại ở Thìn, 26 tuổi ở Tị, 27 tuổi ở Ngọ, v.v…",
+      "Cung đã ghi đại hạn, gọi là cung gốc của đại hạn mười năm. Muốn xem vận hạn tường tận hơn, phải lưu đại hạn hàng năm. Muốn lưu đại hạn, phải xem số ghi ở cung gốc, rồi chuyển số ghi liên tiếp sang cung xung chiếu, đoạn: – Dương nam, âm nữ, lùi lại một cung, rồi trở lại cung xung chiếu, tiến lên theo chiều thuận, mỗi cung một năm. – Âm nam, dương nữ, tiến lên một cung, rồi trở lại cung xung chiếu, lùi xuống chiều nghịch, mỗi cung là một năm. Thí dụ: Dương nam, Mộc tam cục, muốn xem Lưu đại hạn năm 27 tuổi, phải tính cẩn thận trên bản đồ 12 cung như dưới đây. Bắt đầu từ cung gốc của đại hạn từ 23 tuổi đến 32 tuổi, chuyển sang cung xung chiếu 24, lùi lại một cung là 25, trở lại cung xung chiếu là 26, tiến lên một cung theo chiều thuận là 26. Vậy lưu đại hạn năm 27 tuổi ở cung Hợi.",
+      "Ngoài cách xem các đại vận 10 năm ra, nếu muốn xem đại vận một cách tường tận hơn thì phải xem cả lưu đại hạn của từng năm một. Nếu muốn biết xem lưu đại vận từng năm một của mỗi 10 năm đại vận thì phải khởi năm thứ nhất từ con số đầu ghi ở cung gốc đại hạn muốn xem, tính tiếp sang cung xung chiếu của cung gốc hạn là năm thứ hai, sau đó: Dương Nam - Âm Nữ: Từ năm thứ hai ở cung xung chiếu lùi lại một cung (theo chiều nghịch kim đồng hồ) là năm thứ ba, xong trở thuận lại cung xung chiếu ghi số tiếp năm thứ tư, rồi tiếp tục theo chiều thuận ghi tiếp mỗi cung một số cho các năm kế tiếp cho đến cung gốc của đại hạn sau. Xem bảng thí dụ cách tính lưu đại vận của 10 năm đại vận từ 22 đến 31 tuổi của tuổi Dương Nam / Thủy Nhị Cục bên trái dưới đây. Âm Nam - Dương Nữ: Từ số của năm thứ hai ở cung xung chiếu tiến lên một cung (theo chiều thuận kim đồng hồ) ghi số kế tiếp là năm thứ ba, xong trở lùi lại cung xung chiếu ghi số tiếp năm thứ tư, rồi tiếp tục theo chiều nghịch ghi tiếp mỗi cung một số cho các năm kế tiếp cho đến cung gốc của đại hạn sau.",
+      "III. Tiểu Vận Của Đại Vận Tiểu Vận Đại Vận được Nam Phái gọi là Lưu Niên Đại Hạn. Cách sách cơ bản của Việt Nam đa số dùng cung này để làm rõ Vận năm đó tốt hay xấu. Phái Nhất Diệp Tri Thu bên Trung Quốc cũng rất coi trọng cung này và lấy cung này làm chủ để coi vận 1 năm. ***Lưu Niên Đại Hạn của một Lá Số Tử Vi được tính như sau:*** – Lấy cung gốc đại hạn làm năm khởi tính, có phần biệt Âm Dương Nam Nữ như sau: + Dương Nữ, Âm Nam : tiến lên một cung (thêm 1 tuổi) rồi trở lại cung xung chiếu, lùi theo chiều nghịch, mỗi cung 1 tuổi… đến cung nào đủ số tuổi bạn muốn tính Lưu Đại Hạn thì ngừng lại. + Dương Nam, Âm Nữ : lùi lại một cung (thêm 1 tuổi) rồi trở lại cung xung chiếu, tiến theo chiều thuận, mỗi cung 1 tuổi…đến cung nào đủ sô tuổi bạn muốn tính Lưu Đại Hạn thì ngừng lại. Ví dụ: – Lưu đại hạn năm đầu của đại hạn: chính là cung gốc đại hạn. – Lưu đại hạn năm thứ 2 của đại hạn: chính là cung đối diện của cung gốc. – Lưu đại hạn năm thứ 3 của đại hạn: là cung kế theo chiều thuận của cung vừa tính. – Lưu đại hạn năm thứ 4 của đại hạn: trở về cung đối diện của cung gốc. – Lưu đại hạn năm thứ 5 của đại hạn: là cung kế theo chiều nghịch. Cứ thế mà tính đi.",
+      "Cái gọi là lưu đại hạn, xác định bằng cách lấy gốc đại hạn rồi bắn sang cung xung đối, lùi tiến,... Như vậy theo cách này, năm thứ 2 và thứ 4 của đại hạn là hoàn toàn như nhau (trùng với cung đối của đại hạn). Vậy có vô lý không các bác? Hay là nó còn có gì lẩn khuất ?"
+    ],
+    "bang": {
+      "congThuc": {
+        "kyHieu": "G = chi cung gốc đại hạn; X = chi cung xung chiếu của G (G + 6, mod 12); s = +1 nếu Dương nam/Âm nữ, s = −1 nếu Âm nam/Dương nữ; k = năm thứ k của đại hạn (k = 1 là năm đầu, tuổi mụ = tuổi bắt đầu + k − 1)",
+        "duongNamAmNu (s=+1)": {
+          "1": "Tý",
+          "2": "Ngọ",
+          "3": "Tỵ",
+          "4": "Ngọ",
+          "5": "Mùi",
+          "6": "Thân",
+          "7": "Dậu",
+          "8": "Tuất",
+          "9": "Hợi",
+          "10": "Tý"
+        },
+        "amNamDuongNu (s=−1)": {
+          "1": "Tý",
+          "2": "Ngọ",
+          "3": "Mùi",
+          "4": "Ngọ",
+          "5": "Tỵ",
+          "6": "Thìn",
+          "7": "Mão",
+          "8": "Dần",
+          "9": "Sửu",
+          "10": "Tý"
+        },
+        "ghiChu": "Hai dòng là vị trí TƯƠNG ĐỐI tính từ G = Tý (Tý = G, Ngọ = X). Dòng trên: k=3 lùi 1 cung (X−1), k=5..9 thuận (X+1..X+5), k=10 về G. Dòng dưới: k=3 tiến 1 cung (X+1), k=5..9 nghịch (X−1..X−5), k=10 về G."
+      },
+      "thiDuTinhTheoQuyTac": {
+        "E1": {
+          "23": "Thìn",
+          "24": "Tuất",
+          "25": "Dậu",
+          "26": "Tuất",
+          "27": "Hợi",
+          "28": "Tý",
+          "29": "Sửu",
+          "30": "Dần",
+          "31": "Mão",
+          "32": "Thìn"
+        },
+        "E2": {
+          "34": "Dậu",
+          "35": "Mão",
+          "36": "Thìn",
+          "37": "Mão",
+          "38": "Dần",
+          "39": "Sửu",
+          "40": "Tý",
+          "41": "Hợi",
+          "42": "Tuất",
+          "43": "Dậu"
+        },
+        "E5": {
+          "52": "Thân",
+          "53": "Dần",
+          "54": "Mão",
+          "55": "Dần",
+          "56": "Sửu",
+          "57": "Tý",
+          "58": "Hợi",
+          "59": "Tuất",
+          "60": "Dậu",
+          "61": "Thân"
+        },
+        "E6": {
+          "22": "Tuất",
+          "23": "Thìn",
+          "24": "Mão",
+          "25": "Thìn",
+          "26": "Tỵ",
+          "27": "Ngọ",
+          "28": "Mùi",
+          "29": "Thân",
+          "30": "Dậu",
+          "31": "Tuất"
+        },
+        "E7": {
+          "23": "Thân",
+          "24": "Dần",
+          "25": "Mão",
+          "26": "Dần",
+          "27": "Sửu",
+          "28": "Tý",
+          "29": "Hợi",
+          "30": "Tuất",
+          "31": "Dậu",
+          "32": "Thân"
+        }
+      }
+    },
+    "thiDu": [
+      {
+        "id": "E1",
+        "nguon": "Chương 7 hocvienlyso + lyso t38768 (ảnh 1-3: Mệnh ở Dần)",
+        "goc": "Thìn",
+        "duongNamAmNu": true,
+        "tuoiGoc": 23,
+        "khop": "10/10",
+        "bang": {
+          "23": "Thìn",
+          "24": "Tuất",
+          "25": "Dậu",
+          "26": "Tuất",
+          "27": "Hợi",
+          "28": "Tý",
+          "29": "Sửu",
+          "30": "Dần",
+          "31": "Mão",
+          "32": "Thìn"
+        },
+        "loaiGiaTri": "chi",
+        "trangThai": "khớp"
+      },
+      {
+        "id": "E2",
+        "nguon": "Chương 7 hocvienlyso + lyso t38768 (ảnh 2-3: Mệnh ở Tý)",
+        "goc": "Dậu",
+        "duongNamAmNu": false,
+        "tuoiGoc": 34,
+        "khop": "10/10",
+        "bang": {
+          "34": "Dậu",
+          "35": "Mão",
+          "36": "Thìn",
+          "37": "Mão",
+          "38": "Dần",
+          "39": "Sửu",
+          "40": "Tý",
+          "41": "Hợi",
+          "42": "Tuất",
+          "43": "Dậu"
+        },
+        "loaiGiaTri": "chi",
+        "trangThai": "khớp"
+      },
+      {
+        "id": "E3",
+        "nguon": "lyso t38768 (tungbachtk, Âm nam 13–22 Huynh Đệ)",
+        "goc": "Huynh Đệ",
+        "duongNamAmNu": false,
+        "tuoiGoc": 13,
+        "khop": "9/9",
+        "bang": {
+          "14": "Nô",
+          "15": "Thiên Di",
+          "16": "Nô",
+          "17": "Quan",
+          "18": "Điền",
+          "19": "Phúc",
+          "20": "Phụ Mẫu",
+          "21": "Mệnh",
+          "22": "Huynh Đệ"
+        },
+        "loaiGiaTri": "tên cung (khoảng cách theo chiều TÍN CHI từ cung gốc Huynh Đệ: Mệnh +1, Phụ Mẫu +2, Phúc +3, Điền +4, Quan +5, Nô +6, Thiên Di +7, Tật Ách +8, Tài Bạch +9)",
+        "trangThai": "khớp"
+      },
+      {
+        "id": "E4",
+        "nguon": "lyso t38768 (tungbachtk, Dương nam 13–22 Huynh Đệ)",
+        "goc": "Huynh Đệ",
+        "duongNamAmNu": true,
+        "tuoiGoc": 13,
+        "khop": "6/6",
+        "bang": {
+          "14": "Nô",
+          "15": "Quan",
+          "16": "Nô",
+          "17": "Thiên Di",
+          "18": "Tật Ách",
+          "19": "Tài Bạch"
+        },
+        "loaiGiaTri": "tên cung (khoảng cách theo chiều TÍN CHI từ cung gốc Huynh Đệ: Mệnh +1, Phụ Mẫu +2, Phúc +3, Điền +4, Quan +5, Nô +6, Thiên Di +7, Tật Ách +8, Tài Bạch +9)",
+        "trangThai": "khớp"
+      },
+      {
+        "id": "E5",
+        "nguon": "tuvi.cohoc.net Xét về đại tiểu hạn (Anh Việt): Kỷ Mùi Thủy nhị cục 52–61 tại Thân",
+        "goc": "Thân",
+        "duongNamAmNu": false,
+        "tuoiGoc": 52,
+        "khop": "10/10",
+        "bang": {
+          "52": "Thân",
+          "53": "Dần",
+          "54": "Mão",
+          "55": "Dần",
+          "56": "Sửu",
+          "57": "Tý",
+          "58": "Hợi",
+          "59": "Tuất",
+          "60": "Dậu",
+          "61": "Thân"
+        },
+        "loaiGiaTri": "chi",
+        "trangThai": "khớp"
+      },
+      {
+        "id": "E6",
+        "nguon": "tuvi.cohoc.net Xét về đại tiểu hạn (Anh Việt): Canh Dần dương nam Thủy nhị cục 22–31 tại Tuất",
+        "goc": "Tuất",
+        "duongNamAmNu": true,
+        "tuoiGoc": 22,
+        "khop": "10/10",
+        "bang": {
+          "22": "Tuất",
+          "23": "Thìn",
+          "24": "Mão",
+          "25": "Thìn",
+          "26": "Tỵ",
+          "27": "Ngọ",
+          "28": "Mùi",
+          "29": "Thân",
+          "30": "Dậu",
+          "31": "Tuất"
+        },
+        "loaiGiaTri": "chi",
+        "trangThai": "khớp"
+      },
+      {
+        "id": "E7",
+        "nguon": "sonchu.vn Chương 17: Tiểu Vận (Ất Hợi 1995, đại vận 23–32 tại Thân) — NGUỒN MÂU THUẪN",
+        "goc": "Thân",
+        "duongNamAmNu": false,
+        "tuoiGoc": 23,
+        "khop": "3/5",
+        "bang": {
+          "23": "Thân",
+          "24": "Dần",
+          "25": "Sửu",
+          "26": "Dần",
+          "27": "Mão"
+        },
+        "loaiGiaTri": "chi",
+        "trangThai": "nguồn mâu thuẫn (ví dụ lệch quy tắc)",
+        "ghiChu": "29/29 giá trị trong 6 thí dụ nhất quán (E1–E6) khớp pseudoCode; thêm 1 thí dụ E7 (sonchu Chương 17) LỆCH 2/5 — xem nguonMauThuan (chạy luu_dai_han_rule.py)"
+      }
+    ],
+    "anh": [
+      {
+        "ten": "Ảnh loạn đồ thí dụ 1 (Dương nam, Mộc tam cục, 27 tuổi) — ảnh gốc sách chèn trong bài lyso.vn (link i223.photobucket.com/…/1-3.jpg, có watermark Groupsy)",
+        "url": "http://i223.photobucket.com/albums/dd186/kamj_kut3/1-3.jpg",
+        "raw": "docs/tham-khao/raw/tu-vi-dot3/photobucket-lyso/kamj-kut3-1-3.webp",
+        "sha256": "d1337d0728e0cef683e34122c28e2397fb19c92296ddde6465ea515a7f6888c3",
+        "moTa": "Cung gốc của đại hạn từ 23 tuổi đến 32 tuổi · Dương nam / Mộc tam Cục · Mệnh 3 · 13 · 23 · 33 · 43 · 53 · 24 · 25 · 26 · 27 (ảnh 582×251, webp)",
+        "nguonTrich": "ảnh — đọc bằng mắt, có thể sai"
+      },
+      {
+        "ten": "Ảnh loạn đồ thí dụ 2 (Âm nam, Kim tứ cục, 38 tuổi) — ảnh gốc sách chèn trong bài lyso.vn (link …/2-3.jpg)",
+        "url": "http://i223.photobucket.com/albums/dd186/kamj_kut3/2-3.jpg",
+        "raw": "docs/tham-khao/raw/tu-vi-dot3/photobucket-lyso/kamj-kut3-2-3.webp",
+        "sha256": "77425f620ba7cac485c2769d0c960e4fd2a9dd82f29b35fc551ae05070470eab",
+        "moTa": "Âm nam / Kim tứ Cục · 34 · 35 · 36 · 37 · 38 · Mệnh 4 · 14 · 24 · 44 · 54 · \"Cung gốc của đại hạn từ 34 tuổi đến 43 tuổi\" (ảnh 576×261, webp)",
+        "nguonTrich": "ảnh — đọc bằng mắt, có thể sai"
+      }
+    ],
+    "nguon": [
+      {
+        "ten": "Học viện Lý số — \"Chương 7: Lưu Đại Hạn\" (Dương Lương đăng 19/8/2022, dẫn theo huyenhocvadoisong.com) — quy tắc + thí dụ 1 (văn bản NHIỄU: \"…là 26. Vậy … 27 tuổi\", ảnh mất)",
+        "url": "https://hocvienlyso.org/chuong-7-luu-dai-han.html",
+        "raw": "docs/tham-khao/raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-7-luu-dai-han.txt",
+        "dong": "142–148",
+        "sha256": "73a8d0b04a62bb192d39fb80aaeda61154c0a888f5f4f0270cec3a5dcef99fd0",
+        "revid": null
+      },
+      {
+        "ten": "Cùng trang — thí dụ 2 (văn bản NHIỄU: lặp \"trở lại cung xung chiếu là 35, tiến lên một cung là 36\")",
+        "url": "https://hocvienlyso.org/chuong-7-luu-dai-han.html",
+        "raw": "docs/tham-khao/raw/tu-vi-giao-trinh/hocvienlyso.org/chuong-7-luu-dai-han.txt",
+        "dong": "152–156",
+        "sha256": "73a8d0b04a62bb192d39fb80aaeda61154c0a888f5f4f0270cec3a5dcef99fd0",
+        "revid": null
+      },
+      {
+        "ten": "Học quán Sơn Chu — bản sao y hệt Chương 7 (đăng 18/06/2026, cùng đoạn nhiễu; ảnh vẫn trỏ sang huyenhocvadoisong.com đã chết)",
+        "url": "https://sonchu.vn/nghien-cuu/chuong-7-luu-dai-han",
+        "raw": "docs/tham-khao/raw/tu-vi-dot3/sonchu.vn/chuong-7-luu-dai-han.txt",
+        "dong": "20–34",
+        "sha256": "0445ada5d63aa9d4694d6612764b540ecccd8e99c3db072d2ddeb85308430b52",
+        "revid": null
+      },
+      {
+        "ten": "Diễn đàn Lý Số Việt Nam, chủ đề \"Xin hỏi về cách tính đại hạn và tiểu hạn\" (04/11/2012) — bài trích sách \"Tử Vi Đẩu Số Tân Biên\" (Vân Đằng Thái Thứ Lang): quy tắc, văn bản SẠCH",
+        "url": "https://lyso.vn/xem-tu-vi/xin-hoi-ve-cach-tinh-dai-han-va-tieu-han-t38768/",
+        "raw": "docs/tham-khao/raw/tu-vi-dot3/lyso.vn/xin-hoi-ve-cach-tinh-dai-han-va-tieu-han-t38768.txt",
+        "dong": "257–259",
+        "sha256": "d4446e538b21e06db8e98858308299a773be9f7e7ab016cc17f68f52b50a209b",
+        "revid": null
+      },
+      {
+        "ten": "Cùng chủ đề — bài leelollipop 22:34 04/11/2012 chép HAI THÍ DỤ của sách (văn bản sạch: \"…là 26, tiến lên 1 cung theo chiều thuận là 27\") kèm 2 ảnh loạn đồ (link photobucket, đã tải được — xem mục `anh`)",
+        "url": "https://lyso.vn/xem-tu-vi/xin-hoi-ve-cach-tinh-dai-han-va-tieu-han-t38768/",
+        "raw": "docs/tham-khao/raw/tu-vi-dot3/lyso.vn/xin-hoi-ve-cach-tinh-dai-han-va-tieu-han-t38768.txt",
+        "dong": "328–337",
+        "sha256": "d4446e538b21e06db8e98858308299a773be9f7e7ab016cc17f68f52b50a209b",
+        "revid": null
+      },
+      {
+        "ten": "Cùng chủ đề — ví dụ áp dụng của thành viên tungbachtk (âm nam, đại hạn 13–22 tại Huynh Đệ) và leelollipop (dương nam) (đoạn 1/3)",
+        "url": "https://lyso.vn/xem-tu-vi/xin-hoi-ve-cach-tinh-dai-han-va-tieu-han-t38768/",
+        "raw": "docs/tham-khao/raw/tu-vi-dot3/lyso.vn/xin-hoi-ve-cach-tinh-dai-han-va-tieu-han-t38768.txt",
+        "dong": "82",
+        "sha256": "d4446e538b21e06db8e98858308299a773be9f7e7ab016cc17f68f52b50a209b",
+        "revid": null
+      },
+      {
+        "ten": "Cùng chủ đề — ví dụ áp dụng của thành viên tungbachtk (âm nam, đại hạn 13–22 tại Huynh Đệ) và leelollipop (dương nam) (đoạn 2/3)",
+        "url": "https://lyso.vn/xem-tu-vi/xin-hoi-ve-cach-tinh-dai-han-va-tieu-han-t38768/",
+        "raw": "docs/tham-khao/raw/tu-vi-dot3/lyso.vn/xin-hoi-ve-cach-tinh-dai-han-va-tieu-han-t38768.txt",
+        "dong": "199–200",
+        "sha256": "d4446e538b21e06db8e98858308299a773be9f7e7ab016cc17f68f52b50a209b",
+        "revid": null
+      },
+      {
+        "ten": "Cùng chủ đề — ví dụ áp dụng của thành viên tungbachtk (âm nam, đại hạn 13–22 tại Huynh Đệ) và leelollipop (dương nam) (đoạn 3/3)",
+        "url": "https://lyso.vn/xem-tu-vi/xin-hoi-ve-cach-tinh-dai-han-va-tieu-han-t38768/",
+        "raw": "docs/tham-khao/raw/tu-vi-dot3/lyso.vn/xin-hoi-ve-cach-tinh-dai-han-va-tieu-han-t38768.txt",
+        "dong": "380",
+        "sha256": "d4446e538b21e06db8e98858308299a773be9f7e7ab016cc17f68f52b50a209b",
+        "revid": null
+      },
+      {
+        "ten": "Tử Vi Cổ Học (tuvi.cohoc.net) — \"Xét về đại tiểu hạn: những cách tính đại hạn; đại hạn lưu niên là gì và các lưu tinh là gì?\" (Anh Việt, theo Tạp chí Khoa Học Huyền Bí) — quy tắc RÕ + 2 thí dụ ghi tên cung",
+        "url": "https://tuvi.cohoc.net/xet-ve-dai-tieu-han-nhung-cach-tinh-dai-han-dai-han-luu-nien-la-gi-va-cac-luu-tinh-la-gi-nid-122.html",
+        "raw": "docs/tham-khao/raw/tu-vi-dot3/tuvi.cohoc.net/xet-ve-dai-tieu-han.txt",
+        "dong": "89–108",
+        "sha256": "a1a1e5ce291e161721d062648c0fa03b4bc4617cc390f91844b744d35c28e733",
+        "revid": null
+      },
+      {
+        "ten": "Huyền Học Việt Nam — \"Các bước luận đoán lá số Tử Vi kinh điển nhất\" §8.4 (bản gốc đăng tuvihiendai.vn 09/09/2022) — quy tắc RÕ; bảng thí dụ \"Dương Nam / Thủy Nhị Cục 22–31\" đã MẤT trong cả hai bản",
+        "url": "https://www.huyenhocvietnam.vn/nd/14230/cac-buoc-luan-doan-la-so-tu-vi-kinh-dien-nhat.html",
+        "raw": "docs/tham-khao/raw/tu-vi-dot3/huyenhocvietnam.vn/cac-buoc-luan-doan-la-so-tu-vi-kinh-dien-nhat.txt",
+        "dong": "224–232",
+        "sha256": "f4adc8c93a5944d42e19efcd3de361b88b0a76895b0fe7eda80d9865c3fa2bf4",
+        "revid": null
+      },
+      {
+        "ten": "Tử Vi Hiện Đại (bản gốc của bài trên) — cùng đoạn §8.4",
+        "url": "https://tuvihiendai.vn/tong-hop-cac-buoc-luan-doan-la-so-tu-vi-kinh-dien-nhat/",
+        "raw": "docs/tham-khao/raw/tu-vi-dot3/tuvihiendai.vn/tong-hop-cac-buoc-luan-doan-la-so-tu-vi-kinh-dien-nhat.txt",
+        "dong": "311–319",
+        "sha256": "45773ce89252d21433bad4cf300c3d09f98808b1596e979ffb3d2bb06e4ae0ae",
+        "revid": null
+      },
+      {
+        "ten": "Học quán Sơn Chu — \"Chương 17: Tiểu Vận\" (bản sao huyenhocvadoisong.com): \"Tiểu Vận Đại Vận được Nam Phái gọi là Lưu Niên Đại Hạn\" — quy tắc giống hệt Anh Việt; NHƯNG ví dụ Ất Hợi 1995 của bài LỆCH quy tắc (xem thiDuKiemDuoc.nguonMauThuan) (đoạn 1/2)",
+        "url": "https://sonchu.vn/nghien-cuu/chuong-17-tieu-van",
+        "raw": "docs/tham-khao/raw/tu-vi-dot3/sonchu.vn/chuong-17-tieu-van.txt",
+        "dong": "158–182",
+        "sha256": "e090e3770cb0fe8949a0bc85cb889dafd0df2fa1b983995c79ae4bc05f2ee9db",
+        "revid": null
+      },
+      {
+        "ten": "Học quán Sơn Chu — \"Chương 17: Tiểu Vận\" (bản sao huyenhocvadoisong.com): \"Tiểu Vận Đại Vận được Nam Phái gọi là Lưu Niên Đại Hạn\" — quy tắc giống hệt Anh Việt; NHƯNG ví dụ Ất Hợi 1995 của bài LỆCH quy tắc (xem thiDuKiemDuoc.nguonMauThuan) (đoạn 2/2)",
+        "url": "https://sonchu.vn/nghien-cuu/chuong-17-tieu-van",
+        "raw": "docs/tham-khao/raw/tu-vi-dot3/sonchu.vn/chuong-17-tieu-van.txt",
+        "dong": "184–194",
+        "sha256": "e090e3770cb0fe8949a0bc85cb889dafd0df2fa1b983995c79ae4bc05f2ee9db",
+        "revid": null
+      },
+      {
+        "ten": "Diễn đàn Lý Số Việt Nam — \"Bàn về lưu đại hạn, có phải là một dạng man thư rõ ràng?\" (2022): bài mở nghi vấn (năm thứ 2 và thứ 4 trùng cung) và bài trích Long Đức nói cách dùng/bỏ phép này (đoạn 1/2)",
+        "url": "https://lyso.vn/xem-tu-vi/ban-ve-luu-dai-han-co-phai-la-mot-dang-man-thu-ro-rang-t121291/",
+        "raw": "docs/tham-khao/raw/tu-vi-dot3/lyso.vn/ban-ve-luu-dai-han-man-thu-t121291.txt",
+        "dong": "84–86",
+        "sha256": "9b254a1520d96300283b99f5a713809603c3bd46824833af5b99ae2e3493f8e7",
+        "revid": null
+      },
+      {
+        "ten": "Diễn đàn Lý Số Việt Nam — \"Bàn về lưu đại hạn, có phải là một dạng man thư rõ ràng?\" (2022): bài mở nghi vấn (năm thứ 2 và thứ 4 trùng cung) và bài trích Long Đức nói cách dùng/bỏ phép này (đoạn 2/2)",
+        "url": "https://lyso.vn/xem-tu-vi/ban-ve-luu-dai-han-co-phai-la-mot-dang-man-thu-ro-rang-t121291/",
+        "raw": "docs/tham-khao/raw/tu-vi-dot3/lyso.vn/ban-ve-luu-dai-han-man-thu-t121291.txt",
+        "dong": "309",
+        "sha256": "9b254a1520d96300283b99f5a713809603c3bd46824833af5b99ae2e3493f8e7",
+        "revid": null
+      },
+      {
+        "ten": "Học viện Lý số — \"Luận tiểu hạn\" (Phong Nguyên, dẫn theo hoc-tuvi.blogspot.com) — chỉ nói cách DÙNG lưu đại hạn, không nêu cách an",
+        "url": "https://hocvienlyso.org/luan-tieu-han.html",
+        "raw": "docs/tham-khao/raw/tu-vi-giao-trinh/hocvienlyso.org/luan-tieu-han.txt",
+        "dong": "117–119",
+        "sha256": "9bfea34be37a8051a6ca3aaada0bdee8dc9f3f5d3d7bb742e4ece6eafa9f934a",
+        "revid": null
+      },
+      {
+        "ten": "Học viện Lý số — \"Giai đoạn về đại tiểu hạn\" (Theo Tạp chí Khoa Học Huyền Bí) — ghi phép lưu đại hạn nằm trong cuốn TVĐSTB (Tân Biên)",
+        "url": "https://hocvienlyso.org/giai-doan-ve-dai-tieu-han.html",
+        "raw": "docs/tham-khao/raw/tu-vi-giao-trinh/hocvienlyso.org/giai-doan-ve-dai-tieu-han.txt",
+        "dong": "81",
+        "sha256": "397b56627c59d319db9ca6fd4d885000e39accd3a3caafa07903e2f8d3188f88",
+        "revid": null
+      },
+      {
+        "ten": "Ảnh loạn đồ thí dụ 1 (Dương nam, Mộc tam cục, 27 tuổi) — ảnh gốc sách chèn trong bài lyso.vn (link i223.photobucket.com/…/1-3.jpg, có watermark Groupsy)",
+        "url": "http://i223.photobucket.com/albums/dd186/kamj_kut3/1-3.jpg",
+        "raw": "docs/tham-khao/raw/tu-vi-dot3/photobucket-lyso/kamj-kut3-1-3.webp",
+        "dong": null,
+        "sha256": "d1337d0728e0cef683e34122c28e2397fb19c92296ddde6465ea515a7f6888c3",
+        "revid": null
+      },
+      {
+        "ten": "Ảnh loạn đồ thí dụ 2 (Âm nam, Kim tứ cục, 38 tuổi) — ảnh gốc sách chèn trong bài lyso.vn (link …/2-3.jpg)",
+        "url": "http://i223.photobucket.com/albums/dd186/kamj_kut3/2-3.jpg",
+        "raw": "docs/tham-khao/raw/tu-vi-dot3/photobucket-lyso/kamj-kut3-2-3.webp",
+        "dong": null,
+        "sha256": "77425f620ba7cac485c2769d0c960e4fd2a9dd82f29b35fc551ae05070470eab",
+        "revid": null
+      }
+    ],
+    "ghiChu": "(1) Văn bản Chương 7 bị nhiễu ở đúng chỗ số tuổi: thí dụ 1 viết \"trở lại cung xung chiếu là 26, tiến lên một cung theo chiều thuận là 26. Vậy lưu đại hạn năm 27 tuổi ở cung Hợi\" — bản chép trên lyso.vn (2012) là \"…là 26, tiến lên 1 cung theo chiều thuận là 27\"; thí dụ 2 có thêm câu lặp \"trở lại cung xung chiếu là 35, tiến lên một cung là 36\" — bản lyso.vn là \"chuyển sang cung xung chiếu là 35, tiến lên 1 cung là 36, trở lại cung xung chiếu là 37, lùi xuống 1 cung theo chiều nghịch là 38\". Trang gốc huyenhocvadoisong.com: DNS không còn phân giải (curl: Could not resolve host), cdn.shortpixel.ai chuyển ngược về trang gốc; Wayback: API availability trả archived_snapshots rỗng cho 8-1-1024x429.png, còn web.archive.org trả 429 rồi timeout suốt phiên (xem raw/tu-vi-dot3/_wayback/_fetch-log.txt và raw/tu-vi-dot3/huyenhocvadoisong.com/_fetch-log.txt). Ảnh sách gốc lấy được qua link photobucket trong bài lyso.vn (2 ảnh webp 26 KB, có watermark). (2) Bốn nguồn văn bản độc lập (sách Tân Biên qua lyso; Anh Việt/cohoc; Huyền Học Việt Nam; Chương 7) cùng một phép. (3) Phép này là truyền thống Việt (Vân Đằng Thái Thứ Lang); theo bài trích Long Đức trên lyso, Tử Vi Đài Loan/Hương Kông \"gần như bên đấy họ không dùng đến Lưu Niên Đại Vận\"; có người nghi vấn vì năm 2 và năm 4 trùng một cung. (4) iztro 2.7.1 không có phép lưu đại hạn (iztro chỉ có đại hạn, lưu niên = cung Thái Tuế, tiểu hạn, lưu tháng bằng 斗君). (5) Chưa tìm thấy nguồn tiếng Trung cho phép này (WebSearch 行年/大限行年/流年大限: chỉ ra đại hạn thuận/nghịch thông thường). (6) Nguồn mâu thuẫn duy nhất: ví dụ trong sonchu.vn Chương 17 (Ất Hợi 1995: 25 = Sửu, 27 = Mão) đi theo chiều của nhóm Dương nam/Âm nữ dù Ất là can âm; bài cũng ghi \"Phái Nhất Diệp Tri Thu bên Trung Quốc cũng rất coi trọng cung này\" (chưa kiểm chứng được phía Trung Quốc).",
+    "ghiChuEngine": "Truyền thống Việt (Tử Vi Đẩu Số Tân Biên — Vân Đằng Thái Thứ Lang); iztro không có phép này; cổ thư Wikisource đã lưu không có. Xem mucTieu.luuDaiHan.ghiChu."
+  }
+}

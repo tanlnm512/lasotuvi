@@ -1,0 +1,2 @@
+url	file	http	bytes	sha256	last-modified	ngay_tai
+http://www.99986luck.com/Newsshow.asp?id=483	news-483.html	200	27365	31e43c64f1dd1567dd7c3159cd8d60b24711d49be6dbf6bcf8747fc6c8cdf10b		2026-12-27 22:32 +0700

@@ -1,0 +1,58 @@
+{
+  "source": "Ý nghĩa 10 Thập Thần — tổng hợp diễn giải từ chương luận thập thần 《渊海子平》 & 《三命通会》 (đặc tính cổ điển của từng thập thần được giảng thống nhất trong sách Tử Bình). 'moRong' là phần diễn giải thêm về mặt sáng/mặt cần lưu ý. Đây là phần DIỄN GIẢI MỀM về thiên hướng, không phải dự đoán tuyệt đối.",
+  "methodFlag": "METHOD-HEURISTIC",
+  "yNghia": {
+    "Tỷ Kiên": "Anh em bạn bè, tự lập, ý chí riêng — chủ về sự đồng hành và cạnh tranh lành mạnh.",
+    "Kiếp Tài": "Tự tin, mạo hiểm, tranh đoạt — chủ về hợp tác ràng buộc tài lộc, dễ thâu tóm hoặc bị chia xẻ.",
+    "Thực Thần": "Được hưởng, nghệ thuật, diễn đạt — chủ về phúc ăn mặc, tài năng sáng tạo, lối sống thoáng.",
+    "Thương Quan": "Thông minh xuất chúng, cá tính — chủ về tài năng nổi bật và tính ngạo, dễ đụng chạm kỷ cương.",
+    "Chính Tài": "Tài lộc bền vững — chủ về thu nhập chính đáng, làm bếp tính, tích lũy kiên nhẫn.",
+    "Thiên Tài": "Tài lộc linh hoạt — chủ về cơ hội, buôn bán, thu nhập ngoài luồng nhờ sự khéo léo.",
+    "Chính Quan": "Kỷ luật, danh vọng — chủ về sự nghiệp chính thống, trách nhiệm, được người trên tin dùng.",
+    "Thất Sát": "Quyền uy, áp lực — chủ về quyền hành theo kiểu gắt gao, khả năng ứng phó với sức ép.",
+    "Chính Ấn": "Học vấn, phù trợ — chủ về nhờ văn bằng, người bề trên che chở, nền tảng đạo đức.",
+    "Thiên Ấn": "Trực giác, tài năng phi chính thống — chủ về tư duy độc đáo, học hỏi nhanh, lối đi riêng."
+  },
+  "moRong": {
+    "Tỷ Kiên": {
+      "manh": "Tự lực cánh sinh, có sức bám dính với mục tiêu, dễ làm việc nhóm bình đẳng.",
+      "luuY": "Dễ chia sẻ lợi ích quá rộng hoặc cạnh tranh ngầm với người cùng vai vế."
+    },
+    "Kiếp Tài": {
+      "manh": "Dám mạo hiểm, mạnh dạn đầu tư, có sức thuyết phục trong kinh doanh ngắn hạn.",
+      "luuY": "Dễ khủng hoảng dòng tiền vì bạn bè, hợp tác mơ hồ; cần rõ ràng trong chia xẻ."
+    },
+    "Thực Thần": {
+      "manh": "Tài diễn đạt và sáng tạo, hưởng thụ đúng cách, quan hệ hòa nhã bền lâu.",
+      "luuY": "Dễ kiệm hành động khi quá chú trọng hưởng thụ; cần mục tiêu cụ thể để phát tài năng."
+    },
+    "Thương Quan": {
+      "manh": "Tư duy vượt khuôn, giỏi sáng tạo phá cách, nổi bật trong tranh biện và nghệ thuật.",
+      "luuY": "Dễ va chạm với quyền uy/kỷ cương, nói thẳng quá mức gây mất lòng."
+    },
+    "Chính Tài": {
+      "manh": "Quản lý tiền nong cẩn thận, làm ăn bền vững, danh phận rõ ràng.",
+      "luuY": "Dễ bảo thủ trong đầu tư, màng danh hơn màng lợi nên bỏ lỡ cơ hội lớn."
+    },
+    "Thiên Tài": {
+      "manh": "Nhanh nhạy cơ hội, giỏi xoay sở nhiều nguồn thu, rộng rãi với người.",
+      "luuY": "Dễ hứng nhỏ bỏ lớn, tài khoản dễ rời rạc; cần kỷ luật ghi chép và dừng đúng lúc."
+    },
+    "Chính Quan": {
+      "manh": "Có trách nhiệm, đi theo lộ trình rõ ràng, được tổ chức người lớn tuổi tín nhiệm.",
+      "luuY": "Dễ bị khuôn khổ trói buộc, chậm đổi mới khi môi trường thay đổi nhanh."
+    },
+    "Thất Sát": {
+      "manh": "Đề bới việc khó, quyết sách nhanh, phát huy trong môi trường cạnh tranh khốc liệt.",
+      "luuY": "Dễ chịu áp lực và va đập lớn; cần chỗ trống (thực thương hoặc ấn hóa sát) để an thân."
+    },
+    "Chính Ấn": {
+      "manh": "Ham học, có nền tảng văn hóa, hay được người lớn che chở mở đường.",
+      "luuY": "Dễ ỷ lại vào sự giúp đỡ, chậm quyết vì cân nhắc quá nhiều lý lẽ."
+    },
+    "Thiên Ấn": {
+      "manh": "Trực giác tốt, học nhanh kiểu tự thân, giỏi ngành nghề niche hoặc kỹ thuật đặc thù.",
+      "luuY": "Dễ đơn độc trong suy nghĩ, cách làm khác thường cần được kiểm chứng trước khi triển khai."
+    }
+  }
+}

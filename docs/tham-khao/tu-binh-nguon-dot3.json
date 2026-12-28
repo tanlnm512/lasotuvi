@@ -1,0 +1,2251 @@
+{
+  "nguonDanhSach": "Nghiên cứu nguồn đợt 3 — 27/12/2026 (thân cung, thai tức, thần sát còn thiếu, mỏ neo). MỌI `trich` là MẢNG các chuỗi con NGUYÊN VĂN liên tục, cắt bằng CHƯƠNG TRÌNH (ts3_build.py: hàm cut(text, mốc_đầu, mốc_cuối)) từ file raw; mỗi mục `nguon[]` ứng với một chuỗi (ten, url, revid nếu Wikisource, tapTinRaw, sha256 của file raw, dong 1-based, ngayTai, loai). Marker wikitext ({{SK notes|…}}, {{SK anchor|…}}, xuống dòng cứng) GIỮ NGUYÊN trong trich. Mọi chuỗi Hán trong tenHan/ghiChu đều qua hàm H() khẳng định có trong raw. KHÔNG suy diễn, KHÔNG điền từ trí nhớ; mục không tìm thấy ghi \"không tìm thấy\" + daThu. Nguồn mâu thuẫn → ghi hết (xem ghiChu). Đã dừng: zh.wikisource.org (API, lô nhỏ, ngủ 3–6 giây, bị 429 nhiều lần do chạy song song với một nhóm khác — lùi luỹ thừa 30/60/120 giây đều hồi); phuongdong.wordpress.com và zhuanlan.zhihu.com trả 403 (dừng); tutru.xemtuong.net 404. Cổ thư KHÔNG có trên zh.wikisource (intitle 0): 星平會海, 子平真詮, 御定子平, 命理約言, 命理探原, 百中經, 應天歌, 三車一覽 (các tên sách trong chuỗi này và trong daThu/tuKhoaDaTra là TỪ KHÓA TÌM KIẾM do người nghiên cứu gõ, KHÔNG phải trích dẫn). Công cụ: raw/_cong-cu-dot3/ts3_*.py (thư mục _cong-cu-dot3 dùng chung với nhóm Tử Vi đợt 3; script của nhóm này có tiền tố ts3_). File tải về nhưng KHÔNG dùng làm nguồn (đã quét chuỗi, 0 hit cho các sát cần tìm): fushantang-luan-minh-ly-than-sat (html Big5 bị giải sai mã → text rác), xemtuong-tu-binh-bat-tu-tru (1661 byte, ứng dụng JS), thayungkhiem-52-than-sat-tu-tru (52 sát quen thuộc), ptthanglong-ba-he-thong-than-sat-2 (thần sát chọn ngày), 06-hiep-ky-bien-phuong-thu-q04/q05, 07-tinh-hoc-dai-thanh-q04/q07/q08, 09-tinh-minh-trac-nguyen-skqs-c1/c3/c4/c5, 08-tinh-minh-tong-quat-skqs, 03-ly-hu-trung-menh-thu-skqs, 10-tu-tu-kim, 11-do-thu-trung-nghe-thuat-dien-q714 (bản nhúng <pages> ~400 byte).",
+  "mucTieu": {
+    "thanCung": {
+      "ten": "Thân cung (身宮)",
+      "ungVien": [
+        {
+          "id": "thanCung_A_nguHanhTinhKy",
+          "ten": "《五行精紀》卷28 起身宮例 (+ 起命宮例, 求太陰星約法)",
+          "trich": [
+            "【起命宮例】\n\n凡起命宮，看當生太陽在何宮，以本生時加太陽順數見卯為命宮，如當生是卯時，即太陽在處，便是命宮，約法正月太陽在子，二月在亥，一月一移，依次數之。【起身宮例】凡起身宮，看當生太陰在何宮，太陰坐宮處，即身宮也。",
+            "【求太陰星約法】\n\n欲識太陰行度時，正月之節起於危，二奎三胃四徙畢，五星六柳張居七，八月翼宿以為初，龍角季秋任遊歷，十月房宿作元辰，建子箕星細尋覓食，十二牽牛切須知，週天之度無差失。\n\n假令正月初十日生，即於初一起危宿，每宿管一日，逆數至初十日是，參星元配在申宮，即申宮便是太陰星",
+            "欲識太陰行度時，正月之節起於危，二奎三胃四徙畢，五星六柳張居七，八月翼宿以為初，龍角季秋任遊歷，十月房宿作元辰，建子箕星細尋覓食，十二牽牛切須知，週天之度無差失。"
+          ],
+          "nguon": [
+            {
+              "ten": "五行精紀",
+              "url": "https://zh.wikisource.org/wiki/五行精紀",
+              "revid": 10494296,
+              "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+              "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+              "ngayTai": "2026-12-27",
+              "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+              "trich": "【起命宮例】\n\n凡起命宮，看當生太陽在何宮，以本生時加太陽順數見卯為命宮，如當生是卯時，即太陽在處，便是命宮，約法正月太陽在子，二月在亥，一月一移，依次數之。【起身宮例】凡起身宮，看當生太陰在何宮，太陰坐宮處，即身宮也。",
+              "dong": "7219-7221"
+            },
+            {
+              "ten": "五行精紀",
+              "url": "https://zh.wikisource.org/wiki/五行精紀",
+              "revid": 10494296,
+              "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+              "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+              "ngayTai": "2026-12-27",
+              "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+              "trich": "【求太陰星約法】\n\n欲識太陰行度時，正月之節起於危，二奎三胃四徙畢，五星六柳張居七，八月翼宿以為初，龍角季秋任遊歷，十月房宿作元辰，建子箕星細尋覓食，十二牽牛切須知，週天之度無差失。\n\n假令正月初十日生，即於初一起危宿，每宿管一日，逆數至初十日是，參星元配在申宮，即申宮便是太陰星",
+              "dong": "7223-7227"
+            },
+            {
+              "ten": "五行精紀",
+              "url": "https://zh.wikisource.org/wiki/五行精紀",
+              "revid": 10494296,
+              "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+              "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+              "ngayTai": "2026-12-27",
+              "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+              "trich": "欲識太陰行度時，正月之節起於危，二奎三胃四徙畢，五星六柳張居七，八月翼宿以為初，龍角季秋任遊歷，十月房宿作元辰，建子箕星細尋覓食，十二牽牛切須知，週天之度無差失。",
+              "dong": "7225"
+            }
+          ],
+          "pseudoCode": "THÂN CUNG = cung (12 cung) nơi THÁNG (太陰) đang ở lúc sinh: \"太陰坐宮處，即身宮也\". Vị trí THÁNG tính theo NGÀY ÂM LỊCH (không dùng giờ sinh) theo口诀 「欲識太陰行度時，正月之節起於危，二奎三胃四徙畢，五星六柳張居七，八月翼宿以為初，龍角季秋任遊歷，十月房宿作元辰，建子箕星細尋覓食，十二牽牛切須知，週天之度無差失。」 (tháng 1 [tiết] khởi ở sao Nguy; tháng 2 Quy, 3 Vị, 4 Trúc-Tất; tháng 5 Tinh, 6 Liễu, 7 Trương; tháng 8 Dực; tháng 9 [cuối thu] Giác; tháng 10 Phòng; tháng 11 [kiến Tý] Ki; tháng 12 Trâu Ngưu); từ mùng 1 tháng đếm MỖI NGÀY MỘT NHÀ, đi NGƯỢC, tới ngày sinh → nhà → cung. (MỆNH CUNG cùng cột: \"以本生時加太陽順數見卯為命宮\".) Bảng 28 nhà → 12 cung không có trong đoạn (chỉ nêu 參 ↔ 申宮).",
+          "thiDu": "假令正月初十日生，即於初一起危宿，每宿管一日，逆數至初十日是，參星元配在申宮，即申宮便是太陰星 → (ngày 10 tháng 1 đếm ngược tới sao Sâm; Sâm ở cung Thân → Thân là cung của THÁNG).",
+          "trangThai": "có口诀 cổ thư (sách KHÁC 三命通會/淵海子平) nhưng là phép THẦN SÁT TINH TÚ (cần vị trí THÁNG theo lịch) — không lập được chỉ từ tháng sinh/giờ sinh"
+        },
+        {
+          "id": "thanCung_B_tinhHocDaiThanh6",
+          "ten": "《星學大成 (四庫全書本)》卷6 論身宫主星歌 + chú nhỏ của 萬民英 ({{SK notes}})",
+          "trich": [
+            "{{SK anchor|論身宫主星歌}}\n　　古人常重在陰陽　此法推來第一强日向東生為命局　月從西出作身方今人只筭在身宫　但把當年月位終理謬不知真造化　枉將心力妄推窮\n　　{{SK notes|造化身宫源流皆有自來今之論星皆以太陰坐處即為身局是為淺陋夫身宫者與命宫同即以生時從太陽數至夘則為命宫胡不以太陰數至酉為身宫既以太陰生處即為身宫則當以太陽生處為命局此法甚長余世家之學每每頼此}}"
+          ],
+          "nguon": [
+            {
+              "ten": "星學大成 (四庫全書本)/卷06",
+              "url": "https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/卷06",
+              "revid": 626736,
+              "tapTinRaw": "raw/than-sat-dot3/07-tinh-hoc-dai-thanh-q06.wiki.txt",
+              "sha256": "00181e0699c507b651ec412f40b02c338c6eac4c1e5ad263d09f30af2935fe72",
+              "ngayTai": "2026-12-27",
+              "loai": "wikitext Wikisource (MediaWiki API, đợt 3)",
+              "trich": "{{SK anchor|論身宫主星歌}}\n　　古人常重在陰陽　此法推來第一强日向東生為命局　月從西出作身方今人只筭在身宫　但把當年月位終理謬不知真造化　枉將心力妄推窮\n　　{{SK notes|造化身宫源流皆有自來今之論星皆以太陰坐處即為身局是為淺陋夫身宫者與命宫同即以生時從太陽數至夘則為命宫胡不以太陰數至酉為身宫既以太陰生處即為身宫則當以太陽生處為命局此法甚長余世家之學每每頼此}}",
+              "dong": "18-20"
+            }
+          ],
+          "pseudoCode": "THÂN CUNG tính như MỆNH CUNG (\"身宫者與命宫同\"): từ cung của THÁNG (太陰) đặt GIỜ SINH rồi đếm tới khi gặp 酉 → cung đó là Thân cung (\"以太陰數至酉為身宫\"); MỆNH CUNG: từ cung MẶT TRỜI (太陽) đặt giờ sinh đếm tới 卯 (\"以生時從太陽數至夘則為命宫\"). Cần vị trí 太陽/太陰 (thiên văn) — không đủ từ tháng/giờ. Tác giả phê cách \"以太陰坐處即為身局\" là \"是為淺陋\".",
+          "thiDu": null,
+          "trangThai": "có口诀 cổ thư — cũng là phép THẦN SÁT TINH TÚ; nêu rõ cặp đối xứng 數至卯 = Mệnh, 數至酉 = Thân"
+        },
+        {
+          "id": "thanCung_C_sohu_web",
+          "ten": "Bài web sohu.com「八字胎元、命宫、身宫查法及作用」 (văn hiện đại)",
+          "trich": [
+            "身宫与“命宫”推排法大体相似，只是有顺推与逆推之不同。命宫的推排法是从子上起正月逆推到本生月，然后将时支落在生月上顺数至“卯”，卯所临的地支即是命宫。而身宫也是从子上起正月，顺推到本生月，再将时支落在生月逆推至“酉”，酉所临的地支即是“身宫”。口诀：身宫口诀记心中，子起正月顺查行。生月支上起生时，逆推至酉知身宫。生月天干两头查，顺逆宫支天干停。",
+            "例如：某男生于甲辰月（三月）丑时，从地支子上起正月，顺数至三月，落在寅上；然后从寅上起丑时，逆数到酉，所临地支为午，午便是身宫地支。生月干支为甲辰，午在辰之后，因而从甲顺数（甲、乙、丙……）至午宫，午上坐丙，则丙为身宫天干，连起来丙午就是身宫。",
+            "口诀：若问命主何命宫，子起正月逆查行。生月支上起生时，顺查至卯知命宫。"
+          ],
+          "nguon": [
+            {
+              "ten": "sohu.com (m.sohu.com) — 「八字胎元、命宫、身宫查法及作用」 (bài web hiện đại, không ghi tác giả)",
+              "url": "https://m.sohu.com/n/486811510",
+              "revid": null,
+              "tapTinRaw": "raw/than-sat-dot3/sohu-thai-nguyen-menh-cung-than-cung.txt",
+              "sha256": "e5b1a9716a957a4591a5e003b862adafc4482c3bad9b45d2e22fa06b5e8f9644",
+              "ngayTai": "2026-12-27",
+              "loai": "trang web (curl → html → text, đợt 3)",
+              "tapTinHtml": "raw/than-sat-dot3/sohu-thai-nguyen-menh-cung-than-cung.html",
+              "sha256Html": "3a6ab30998e5c6707827a67b43b8316b3cb2f924db53a9a0caa4555cfca496bc",
+              "http": "200",
+              "trich": "身宫与“命宫”推排法大体相似，只是有顺推与逆推之不同。命宫的推排法是从子上起正月逆推到本生月，然后将时支落在生月上顺数至“卯”，卯所临的地支即是命宫。而身宫也是从子上起正月，顺推到本生月，再将时支落在生月逆推至“酉”，酉所临的地支即是“身宫”。口诀：身宫口诀记心中，子起正月顺查行。生月支上起生时，逆推至酉知身宫。生月天干两头查，顺逆宫支天干停。",
+              "dong": "42"
+            },
+            {
+              "ten": "sohu.com (m.sohu.com) — 「八字胎元、命宫、身宫查法及作用」 (bài web hiện đại, không ghi tác giả)",
+              "url": "https://m.sohu.com/n/486811510",
+              "revid": null,
+              "tapTinRaw": "raw/than-sat-dot3/sohu-thai-nguyen-menh-cung-than-cung.txt",
+              "sha256": "e5b1a9716a957a4591a5e003b862adafc4482c3bad9b45d2e22fa06b5e8f9644",
+              "ngayTai": "2026-12-27",
+              "loai": "trang web (curl → html → text, đợt 3)",
+              "tapTinHtml": "raw/than-sat-dot3/sohu-thai-nguyen-menh-cung-than-cung.html",
+              "sha256Html": "3a6ab30998e5c6707827a67b43b8316b3cb2f924db53a9a0caa4555cfca496bc",
+              "http": "200",
+              "trich": "例如：某男生于甲辰月（三月）丑时，从地支子上起正月，顺数至三月，落在寅上；然后从寅上起丑时，逆数到酉，所临地支为午，午便是身宫地支。生月干支为甲辰，午在辰之后，因而从甲顺数（甲、乙、丙……）至午宫，午上坐丙，则丙为身宫天干，连起来丙午就是身宫。",
+              "dong": "44"
+            },
+            {
+              "ten": "sohu.com (m.sohu.com) — 「八字胎元、命宫、身宫查法及作用」 (bài web hiện đại, không ghi tác giả)",
+              "url": "https://m.sohu.com/n/486811510",
+              "revid": null,
+              "tapTinRaw": "raw/than-sat-dot3/sohu-thai-nguyen-menh-cung-than-cung.txt",
+              "sha256": "e5b1a9716a957a4591a5e003b862adafc4482c3bad9b45d2e22fa06b5e8f9644",
+              "ngayTai": "2026-12-27",
+              "loai": "trang web (curl → html → text, đợt 3)",
+              "tapTinHtml": "raw/than-sat-dot3/sohu-thai-nguyen-menh-cung-than-cung.html",
+              "sha256Html": "3a6ab30998e5c6707827a67b43b8316b3cb2f924db53a9a0caa4555cfca496bc",
+              "http": "200",
+              "trich": "口诀：若问命主何命宫，子起正月逆查行。生月支上起生时，顺查至卯知命宫。",
+              "dong": "32"
+            }
+          ],
+          "pseudoCode": "THÂN CUNG theo THÁNG SINH + GIỜ SINH: (1) từ Tý đặt tháng 1, đi THUẬN tới tháng sinh → chi M; (2) từ M đặt giờ sinh, đi NGƯỢC tới giờ Dậu → chi tại Dậu = Thân cung. CAN của cung theo can THÁNG (\"生月天干两头查\"): cung nằm sau chi tháng thì đếm thuận từ can tháng, nằm trước thì đếm nghịch. (Mệnh cung đối xứng: tháng đi NGƯỢC, giờ đi THUẬN tới Mão.)",
+          "thiDu": "甲辰月 (tháng 3) giờ Sửu: từ Dần đặt Sửu, đếm NGƯỢC tới Dậu → rơi vào 午; từ 甲 đếm thuận tới 午 → 丙 → Thân cung = 丙午.",
+          "trangThai": "có口诀 + ví dụ — nhưng là NGUỒN WEB HIỆN ĐẠI; phép \"tháng+giờ, nghịch tới 酉\" KHÔNG tìm thấy trong cổ thư đã quét"
+        },
+        {
+          "id": "thanCung_D_doiChung_menhCung",
+          "ten": "ĐỐI CHỨNG (là MỆNH CUNG, không phải Thân cung): 《三命通會》論坐命宮 — bản 圖書集成 (có ví dụ)",
+          "trich": [
+            "《論坐命宮》\n\n神無廟無所歸，人無室無所棲，命無宮無所主，故有\n命宮之說，不然流年星辰為吉為凶，以何憑據。此法\n看是何月生人，生於何時，然後方定命坐何宮。先將\n所生之月從子上起，正月亥上，二月戌三、酉四、申五、\n未六、午、七、巳八、辰、九、卯十寅、十一丑十二逆行十二\n位。次將所生之時加於所生之月，順行十二位，逢卯\n即安。《命宮經》云：「天輪轉出地輪上，卯上分明是命宮」\n是也。假令甲子年三月生人，得戌時生，卻將正月加\n子，二月在亥，三月在戌為止。又將戌時加在戌上，亥\n上亥、子上子、丑上丑、寅上寅、卯上卯，逢卯便是，即命"
+          ],
+          "nguon": [
+            {
+              "ten": "欽定古今圖書集成/博物彙編/藝術典/第597卷 (星命部·三命通會三)",
+              "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第597卷",
+              "revid": 1942560,
+              "tapTinRaw": "raw/than-sat-co-thu-web/03-do-thu-trung-nghe-thuat-dien-q597.render.txt",
+              "sha256": "6f3b0c09019b8c9ba61a6e2210f51b9f4ddd7c6c864e6a4ea5701f2cb505d2d0",
+              "ngayTai": "2026-12-27",
+              "loai": "bản dựng Wikisource (action=parse → html → text, đợt 2)",
+              "ghiChu": "revid là của trang wiki; nội dung lấy qua action=parse (trang dùng thẻ <pages>); file .wiki.txt của trang chỉ là bản nhúng ~400 byte.",
+              "trich": "《論坐命宮》\n\n神無廟無所歸，人無室無所棲，命無宮無所主，故有\n命宮之說，不然流年星辰為吉為凶，以何憑據。此法\n看是何月生人，生於何時，然後方定命坐何宮。先將\n所生之月從子上起，正月亥上，二月戌三、酉四、申五、\n未六、午、七、巳八、辰、九、卯十寅、十一丑十二逆行十二\n位。次將所生之時加於所生之月，順行十二位，逢卯\n即安。《命宮經》云：「天輪轉出地輪上，卯上分明是命宮」\n是也。假令甲子年三月生人，得戌時生，卻將正月加\n子，二月在亥，三月在戌為止。又將戌時加在戌上，亥\n上亥、子上子、丑上丑、寅上寅、卯上卯，逢卯便是，即命",
+              "dong": "563-574"
+            }
+          ],
+          "pseudoCode": "(Mệnh cung) tháng 1 đặt ở Tý, đi NGƯỢC tới tháng sinh; đặt giờ sinh lên đó, đi THUẬN tới Mão → Mệnh cung; can theo Ngũ Hổ Độn từ năm (\"甲己之年起丙寅\").",
+          "thiDu": "假令甲子年三月生人，得戌時生，卻將正月加\n子，二月在亥，三月在戌為止。又將戌時加在戌上，亥\n上亥、子上子、丑上丑、寅上寅、卯上卯，逢卯便是，即命\n坐卯宮是也。仍隨甲子年起，亦如起月之法，甲己之\n年丙作首，乃丁卯宮也。 → (tháng 3, giờ Tuất → Mệnh cung ở Mão).",
+          "trangThai": "mục đối chứng: cổ thư tứ trụ chỉ có MỆNH CUNG"
+        },
+        {
+          "id": "thanCung_E_doiChung_fushantang",
+          "ten": "ĐỐI CHỨNG (MỆNH CUNG, web): 福山堂《四柱雜篇》推命宮法",
+          "trich": [
+            "推命宮法\n\n以生月之數（如過中氣，以下一個月計），加生時之數。\n\n寅1　卯2　辰3　巳4　午5　未6　申7　酉8　戌9　亥10　子11　醜12\n\n公式如下：\n\n14－『月數＋時數』 ＝命宮數\n\n（14＋12）－『月數＋時數』 ＝命宮數\n\n命宮之天干用『五虎遁月求之』"
+          ],
+          "nguon": [
+            {
+              "ten": "福山堂 fushantang.com — 四柱雜篇 (web; bản Big5, không ghi cổ thư gốc)",
+              "url": "http://www.fushantang.com/1012/j0096.html",
+              "revid": null,
+              "tapTinRaw": "raw/than-sat-dot3/fushantang-tu-tru-cha-pien.txt",
+              "sha256": "5d29eeda7fa387c608c782bb5064c9fb88768703a3ce590c57fd4108e3c2f6e5",
+              "ngayTai": "2026-12-27",
+              "loai": "trang web (curl → html → text, đợt 3)",
+              "tapTinHtml": "raw/than-sat-dot3/fushantang-tu-tru-cha-pien.html",
+              "sha256Html": "442d144968486d29e9fe1139cc151a3ea21751add84cd36eea519cb1104d681a",
+              "http": "200",
+              "trich": "推命宮法\n\n以生月之數（如過中氣，以下一個月計），加生時之數。\n\n寅1　卯2　辰3　巳4　午5　未6　申7　酉8　戌9　亥10　子11　醜12\n\n公式如下：\n\n14－『月數＋時數』 ＝命宮數\n\n（14＋12）－『月數＋時數』 ＝命宮數\n\n命宮之天干用『五虎遁月求之』",
+              "dong": "29-41"
+            }
+          ],
+          "pseudoCode": "(Mệnh cung) 命宮數 = 14 − (月數 + 時數) [寅1 … 醜12]; nếu ≤ 0 thì 26 − (月數 + 時數); can theo Ngũ Hổ Độn. KHÔNG có công thức Thân cung trong trang này.",
+          "thiDu": null,
+          "trangThai": "mục đối chứng — web hiện đại; không có Thân cung"
+        }
+      ],
+      "trangThai": "Có 2口诀 cổ thư (五行精紀: Thân cung = cung có THÁNG; 星學大成: từ THÁNG đếm giờ tới 酉) — đều thuộc hệ THẦN SÁT TINH TÚ, cần vị trí Mặt Trăng, không dựng được chỉ từ tháng/giờ. Phép TỨ TRỤ \"tháng thuận + giờ nghịch tới 酉\" chỉ tìm thấy ở bài web sohu.com (hiện đại). 三命通會/淵海子平: không có (đã ghi đợt 1–2).",
+      "ghiChu": "Chữ 身宮 trong các cổ thư đã quét (15 file đợt 1–2 + 16 file đợt 3) chỉ có 2口诀 trên và các câu thơ/phú đã ghi ở than-sat-co-thu.json chuong[thanCung]. Lưu ý của 星學大成: 萬民英 cho rằng lấy \"太陰坐處\" làm Thân cung là淺陋 — hai口诀 cổ thư MÂU THUẪN nhau về cách; không tự chọn."
+    },
+    "thaiTuc": {
+      "ten": "Thai tức (胎息)",
+      "ungVien": [
+        {
+          "id": "thaiTuc_A_nguHanhTinhKy",
+          "ten": "《五行精紀》卷11 五行胎息气象 (金书要诀 · 神白经 · 三命提要)",
+          "trich": [
+            "假令甲子年、丙寅月、丁亥日、己酉时、胎月丁巳、入胎日壬寅、受气甲辰，馀皆倣此。又云：夫人处三才之中，禀五行之气，气聚而形成，天地交合，化生万物，欲知其气所出，且先定其生时，遁取时之支合干，得何支干。譬如辛卯年十二月辛丑、丙戌日、己亥时，用己合甲、亥合寅，即知是甲寅，纳音水为胎气",
+            "神白经云：或有不足月生者，或有出月生者，如何取的，曰不然，胎月者，乃天地父母会而始合，造化之月也。物岂无始，往往不曾穷其奥旨，得其妙论，所以失也。术曰：受胎之日，与所生日为天地合，人乃方生，若受胎之月无是日，故有出月也，又术曰：胎与四柱交併即有异母。太乙降诞定经引甘氏经云：胎与生日之干合，为受胎日，于受胎月中寻其日辰，若月内无，则推后一两月寻之。",
+            "大凡人胎数长，寿亦必长，胎数短，寿必短，常以受胎隔零数为寿限，遇德却于零数增之，遇杀于零数减之，如正月生，四月受胎，此举大纲，不必坚执其月，随其闰行，但于受胎月寻取受胎日，皆以本生日支干相合取之。（金书要诀）",
+            "三命提要云：古人以胎息定寿长短，予验之在纳音，若月日时在身生旺临官上主寿，值鬼则夭折。"
+          ],
+          "nguon": [
+            {
+              "ten": "五行精紀",
+              "url": "https://zh.wikisource.org/wiki/五行精紀",
+              "revid": 10494296,
+              "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+              "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+              "ngayTai": "2026-12-27",
+              "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+              "trich": "假令甲子年、丙寅月、丁亥日、己酉时、胎月丁巳、入胎日壬寅、受气甲辰，馀皆倣此。又云：夫人处三才之中，禀五行之气，气聚而形成，天地交合，化生万物，欲知其气所出，且先定其生时，遁取时之支合干，得何支干。譬如辛卯年十二月辛丑、丙戌日、己亥时，用己合甲、亥合寅，即知是甲寅，纳音水为胎气",
+              "dong": "3590"
+            },
+            {
+              "ten": "五行精紀",
+              "url": "https://zh.wikisource.org/wiki/五行精紀",
+              "revid": 10494296,
+              "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+              "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+              "ngayTai": "2026-12-27",
+              "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+              "trich": "神白经云：或有不足月生者，或有出月生者，如何取的，曰不然，胎月者，乃天地父母会而始合，造化之月也。物岂无始，往往不曾穷其奥旨，得其妙论，所以失也。术曰：受胎之日，与所生日为天地合，人乃方生，若受胎之月无是日，故有出月也，又术曰：胎与四柱交併即有异母。太乙降诞定经引甘氏经云：胎与生日之干合，为受胎日，于受胎月中寻其日辰，若月内无，则推后一两月寻之。",
+              "dong": "3600"
+            },
+            {
+              "ten": "五行精紀",
+              "url": "https://zh.wikisource.org/wiki/五行精紀",
+              "revid": 10494296,
+              "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+              "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+              "ngayTai": "2026-12-27",
+              "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+              "trich": "大凡人胎数长，寿亦必长，胎数短，寿必短，常以受胎隔零数为寿限，遇德却于零数增之，遇杀于零数减之，如正月生，四月受胎，此举大纲，不必坚执其月，随其闰行，但于受胎月寻取受胎日，皆以本生日支干相合取之。（金书要诀）",
+              "dong": "3598"
+            },
+            {
+              "ten": "五行精紀",
+              "url": "https://zh.wikisource.org/wiki/五行精紀",
+              "revid": 10494296,
+              "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+              "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+              "ngayTai": "2026-12-27",
+              "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+              "trich": "三命提要云：古人以胎息定寿长短，予验之在纳音，若月日时在身生旺临官上主寿，值鬼则夭折。",
+              "dong": "3624"
+            }
+          ],
+          "pseudoCode": "Theo 五行精紀: (i) 胎月 (胎元) = can tháng +1, chi tháng +3 (丙寅月 → 丁巳); (ii) 入胎日/受胎日 = từ TRỤ NGÀY: can ngũ hợp với can ngày + chi lục hợp với chi ngày (丁亥日 → 壬寅; 神白经: \"胎与生日之干合，为受胎日\"); (iii) 受气/胎气 = từ TRỤ GIỜ: can hợp với can giờ + chi hợp với chi giờ (己酉時 → 甲辰; 己亥時 → 甲寅). Bảng hợp cắt từ 神峰通考: can「甲与己合，乙与庚合，丙与辛合，丁与壬合，戊与癸合」; chi「子与丑合，寅与亥合，卯与戌合，辰与酉合，巳与申合，午与未合」.",
+          "thiDu": "譬如辛卯年十二月辛丑、丙戌日、己亥时，用己合甲、亥合寅，即知是甲寅，纳音水为胎气",
+          "bangHop": {
+            "can": {
+              "Giáp": "Kỷ",
+              "Ất": "Canh",
+              "Bính": "Tân",
+              "Đinh": "Nhâm",
+              "Mậu": "Quý"
+            },
+            "chi": {
+              "Tý": "Sửu",
+              "Dần": "Hợi",
+              "Mão": "Tuất",
+              "Thìn": "Dậu",
+              "Tỵ": "Thân",
+              "Ngọ": "Mùi"
+            },
+            "ghiChu": "cặp ghi theo chiều viết trong 2 dòng 神峰通考 (甲→己 …, 子→丑 …); lấy đối xứng bằng chiều ngược. Bảng cắt bằng regex từ口诀, không gõ tay.",
+            "nguonBangHop": [
+              {
+                "ten": "神峰通考",
+                "url": "https://zh.wikisource.org/wiki/神峰通考",
+                "revid": 1378606,
+                "tapTinRaw": "raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt",
+                "sha256": "c24b81c59991bcb7a9d3c7e1b4fdd14eeb483b84347777bd2e5ac39d50f0539c",
+                "ngayTai": "2026-12-27",
+                "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+                "trich": "甲与己合，乙与庚合，丙与辛合，丁与壬合，戊与癸合",
+                "dong": "2331"
+              },
+              {
+                "ten": "神峰通考",
+                "url": "https://zh.wikisource.org/wiki/神峰通考",
+                "revid": 1378606,
+                "tapTinRaw": "raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt",
+                "sha256": "c24b81c59991bcb7a9d3c7e1b4fdd14eeb483b84347777bd2e5ac39d50f0539c",
+                "ngayTai": "2026-12-27",
+                "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+                "trich": "子与丑合，寅与亥合，卯与戌合，辰与酉合，巳与申合，午与未合",
+                "dong": "2333"
+              }
+            ]
+          },
+          "trangThai": "có công thức cổ thư — 合 NGÀY (受胎日) và hợp GIỜ (受气); chữ 胎息 ở mục này chỉ được NHẮC trong câu \"古人以胎息定寿长短\""
+        },
+        {
+          "id": "thaiTuc_B_fushantang_web",
+          "ten": "福山堂《四柱雜篇》 推息元法 / 推胎元法 (web)",
+          "trich": [
+            "推息元法\n\n以生日為主，即生日干支之合為是，例如辛巳日生人，息元便是丙申矣。",
+            "推胎元法\n\n即懷胎之月干支為何，方法是以生月之天干順行一位，地支順行三位即是；但這是懷胎十月之數，如不足十月或是過了十月而生，則要跟事實而增減之。"
+          ],
+          "nguon": [
+            {
+              "ten": "福山堂 fushantang.com — 四柱雜篇 (web; bản Big5, không ghi cổ thư gốc)",
+              "url": "http://www.fushantang.com/1012/j0096.html",
+              "revid": null,
+              "tapTinRaw": "raw/than-sat-dot3/fushantang-tu-tru-cha-pien.txt",
+              "sha256": "5d29eeda7fa387c608c782bb5064c9fb88768703a3ce590c57fd4108e3c2f6e5",
+              "ngayTai": "2026-12-27",
+              "loai": "trang web (curl → html → text, đợt 3)",
+              "tapTinHtml": "raw/than-sat-dot3/fushantang-tu-tru-cha-pien.html",
+              "sha256Html": "442d144968486d29e9fe1139cc151a3ea21751add84cd36eea519cb1104d681a",
+              "http": "200",
+              "trich": "推息元法\n\n以生日為主，即生日干支之合為是，例如辛巳日生人，息元便是丙申矣。",
+              "dong": "57-59"
+            },
+            {
+              "ten": "福山堂 fushantang.com — 四柱雜篇 (web; bản Big5, không ghi cổ thư gốc)",
+              "url": "http://www.fushantang.com/1012/j0096.html",
+              "revid": null,
+              "tapTinRaw": "raw/than-sat-dot3/fushantang-tu-tru-cha-pien.txt",
+              "sha256": "5d29eeda7fa387c608c782bb5064c9fb88768703a3ce590c57fd4108e3c2f6e5",
+              "ngayTai": "2026-12-27",
+              "loai": "trang web (curl → html → text, đợt 3)",
+              "tapTinHtml": "raw/than-sat-dot3/fushantang-tu-tru-cha-pien.html",
+              "sha256Html": "442d144968486d29e9fe1139cc151a3ea21751add84cd36eea519cb1104d681a",
+              "http": "200",
+              "trich": "推胎元法\n\n即懷胎之月干支為何，方法是以生月之天干順行一位，地支順行三位即是；但這是懷胎十月之數，如不足十月或是過了十月而生，則要跟事實而增減之。",
+              "dong": "53-55"
+            }
+          ],
+          "pseudoCode": "息元 (= thai tức) lấy từ TRỤ NGÀY: can/chi HỢP của ngày (\"即生日干支之合為是\"). 胎元: can tháng +1, chi tháng +3.",
+          "thiDu": "辛巳日生人 → 息元 丙申.",
+          "trangThai": "có công thức — NGUỒN WEB (bản Big5; không ghi xuất xứ cổ thư)"
+        },
+        {
+          "id": "thaiTuc_C_163_web",
+          "ten": "网易号「渊海探心」— 起息法、起变法、起通法 (2021-11-12; dẫn 【原文】)",
+          "trich": [
+            "【原文】起息，取日主上天干合处，地支合处是也。假如甲子日生人，天干年月时有己字，乃甲与己合。又取地支年月时有丑字，即己丑也。余皆仿此而推，此胎息之由。",
+            "起变，取时上天干合处，时下地支合处。假如丙寅时，取天干丙与辛合，地支寅与亥合，即辛亥合也，如柱中天干无辛字，地支无亥字，乃只虚邀为是，不可拘泥。"
+          ],
+          "nguon": [
+            {
+              "ten": "网易号「渊海探心」— 起息法、起变法、起通法 (2021-11-12; web hiện đại, có đoạn 【原文】)",
+              "url": "https://www.163.com/dy/article/GOJKUD3Q0541LSJX.html",
+              "revid": null,
+              "tapTinRaw": "raw/than-sat-dot3/163-khi-tuc-khi-bien-khi-thong.txt",
+              "sha256": "ff62b1c2919befdb8a96c8395b1659aeb1319d8909cd5425b014575a1fcad399",
+              "ngayTai": "2026-12-27",
+              "loai": "trang web (curl → html → text, đợt 3)",
+              "tapTinHtml": "raw/than-sat-dot3/163-khi-tuc-khi-bien-khi-thong.html",
+              "sha256Html": "d90452ebe2d48b360df6352f97e67d805b1b44dc6ddaa5076a5e873f6207fb5d",
+              "http": "200",
+              "trich": "【原文】起息，取日主上天干合处，地支合处是也。假如甲子日生人，天干年月时有己字，乃甲与己合。又取地支年月时有丑字，即己丑也。余皆仿此而推，此胎息之由。",
+              "dong": "369"
+            },
+            {
+              "ten": "网易号「渊海探心」— 起息法、起变法、起通法 (2021-11-12; web hiện đại, có đoạn 【原文】)",
+              "url": "https://www.163.com/dy/article/GOJKUD3Q0541LSJX.html",
+              "revid": null,
+              "tapTinRaw": "raw/than-sat-dot3/163-khi-tuc-khi-bien-khi-thong.txt",
+              "sha256": "ff62b1c2919befdb8a96c8395b1659aeb1319d8909cd5425b014575a1fcad399",
+              "ngayTai": "2026-12-27",
+              "loai": "trang web (curl → html → text, đợt 3)",
+              "tapTinHtml": "raw/than-sat-dot3/163-khi-tuc-khi-bien-khi-thong.html",
+              "sha256Html": "d90452ebe2d48b360df6352f97e67d805b1b44dc6ddaa5076a5e873f6207fb5d",
+              "http": "200",
+              "trich": "起变，取时上天干合处，时下地支合处。假如丙寅时，取天干丙与辛合，地支寅与亥合，即辛亥合也，如柱中天干无辛字，地支无亥字，乃只虚邀为是，不可拘泥。",
+              "dong": "371"
+            }
+          ],
+          "pseudoCode": "起息 (= 胎息): từ TRỤ NGÀY — \"取日主上天干合处，地支合处\" (甲子日 → 己丑). 起变: từ TRỤ GIỜ (丙寅時 → 辛亥).",
+          "thiDu": "甲子日生人: can năm/tháng/giờ có 己 và chi có 丑 → 己丑 = 胎息.",
+          "trangThai": "có công thức — NGUỒN WEB HIỆN ĐẠI; đoạn 【原文】 KHÔNG có trong cổ thư đã quét (0 hit cho 起息/起变/起通)"
+        },
+        {
+          "id": "thaiTuc_D_chiNhacTen",
+          "ten": "Chỉ NHẮC TÊN (không cách tính): 《淵海子平》 造微論 và 《三命通會 (四庫全書本)》卷12",
+          "trich": [
+            "先推胎息之由，次入变通之化。",
+            "先推胎息之由"
+          ],
+          "nguon": [
+            {
+              "ten": "淵海子平",
+              "url": "https://zh.wikisource.org/wiki/淵海子平",
+              "revid": 2593607,
+              "tapTinRaw": "raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt",
+              "sha256": "a4447be5d95eb073857cb8cba8f0e58a500de1c283016c76cfdedb0d1b2bb133",
+              "ngayTai": "2026-12-27",
+              "loai": "wikitext Wikisource (MediaWiki API, đợt 1)",
+              "trich": "先推胎息之由，次入变通之化。",
+              "dong": "3596"
+            },
+            {
+              "ten": "三命通會 (四庫全書本)/卷12",
+              "url": "https://zh.wikisource.org/wiki/三命通會_(四庫全書本)/卷12",
+              "revid": 761707,
+              "tapTinRaw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-12.wiki.txt",
+              "sha256": "089270bfb30b00a359ce69b282c5184c752f1cf56417db8fb42dc5946005d163",
+              "ngayTai": "2026-12-27",
+              "loai": "wikitext Wikisource (MediaWiki API, đợt 1)",
+              "trich": "先推胎息之由",
+              "dong": "465"
+            }
+          ],
+          "pseudoCode": null,
+          "thiDu": null,
+          "trangThai": "chỉ nhắc tên"
+        }
+      ],
+      "trangThai": "Có công thức CỔ THƯ (五行精紀: hợp NGÀY → 受胎日, hợp GIỜ → 受气) và 2 nguồn web (息元/起息 theo NGÀY; 起变 theo GIỜ). Hai nguồn web đồng thuận \"thai tức = can hợp + chi hợp của TRỤ NGÀY\"; 五行精紀 dùng phép hợp cho cả ngày lẫn giờ nhưng gọi tên khác (入胎日/受胎日 ↔ 受气/胎气) — KHÔNG tự chọn.",
+      "ghiChu": ""
+    },
+    "thanSatConThieu": [
+      {
+        "id": "quyMonQuan",
+        "ten": "Quỷ Môn Quan",
+        "tenHan": "鬼门关 / 鬼門關",
+        "trangThai": "có bảng rõ (12/12 chi năm → chi giờ) — nguồn tiếng Việt; cổ thư có口诀 nhưng chỉ đọc được 6 cặp",
+        "trich": [
+          "【鬼门关】\n\n子人逢酉丑居午，寅未交加申卯安，亥问凶辰戌怕巳，此神皆是鬼门关，人命生来若犯此，六月无霜也道寒。\n\n林开云：命中无生旺禄马贵人，全无好处，最忌，此主作事幽暗、遁闷，一生穷寒。",
+          "(16) Quỷ Môn Quan (鬼門關), là những người sanh năm Tý gặp giờ Dậu; năm Sửu gặp giờ Ngọ; năm Dần gặp giờ Mùi; năm Mão gặp giờ Thân; năm Thìn gặp giờ Hợi; năm Tỵ gặp giờ Tuất; năm Ngọ gặp giờ Sửu; năm Mùi gặp giờ Dần; năm Thân gặp giờ Mão; năm Dậu gặp giờ Tý; năm Tuất gặp giờ Tỵ; năm Hợi gặp giờ Thìn, không thể đi xa, suốt đời nơi nào có miếu âm cung thì chớ nên vào, đồng thời cũng không nên vào nhà hung dữ;",
+          "若夫百日關、鐵蛇\n關、雞飛關、閻王關、深水關、鬼門關、四季關、四柱關、將\n軍箭，其說見《百中經》可考，然多不驗，故不錄。",
+          "子午卯酉为黄泉路，寅申巳亥为鬼门关，命限值会，更加杀星聚到，其灾必没",
+          "| 年支起（关煞） | 百日关、断桥关、铁蛇关、四柱关、鸡飞关、千日关、鬼门关、落井关 |"
+        ],
+        "nguon": [
+          {
+            "ten": "五行精紀",
+            "url": "https://zh.wikisource.org/wiki/五行精紀",
+            "revid": 10494296,
+            "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+            "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "【鬼门关】\n\n子人逢酉丑居午，寅未交加申卯安，亥问凶辰戌怕巳，此神皆是鬼门关，人命生来若犯此，六月无霜也道寒。\n\n林开云：命中无生旺禄马贵人，全无好处，最忌，此主作事幽暗、遁闷，一生穷寒。",
+            "dong": "6060-6064"
+          },
+          {
+            "ten": "Tự điển Phật học online — mục Quan Sát (36 quan sát trẻ em)",
+            "url": "https://phatgiao.org.vn/tu-dien-phat-hoc-online/quan-sat-k5072.html",
+            "revid": null,
+            "tapTinRaw": "raw/than-sat-dot3/phatgiao-quan-sat.txt",
+            "sha256": "5abd8fc54681399cceb0c59c42ef55907c64b206a07170acf2bb81db77e13e30",
+            "ngayTai": "2026-12-27",
+            "loai": "trang web (curl → html → text, đợt 3)",
+            "tapTinHtml": "raw/than-sat-dot3/phatgiao-quan-sat.html",
+            "sha256Html": "22c5a0495949c02480ac134e739e0f572c85a9936a6b6c3054fda2e97a86cf15",
+            "http": "200",
+            "trich": "(16) Quỷ Môn Quan (鬼門關), là những người sanh năm Tý gặp giờ Dậu; năm Sửu gặp giờ Ngọ; năm Dần gặp giờ Mùi; năm Mão gặp giờ Thân; năm Thìn gặp giờ Hợi; năm Tỵ gặp giờ Tuất; năm Ngọ gặp giờ Sửu; năm Mùi gặp giờ Dần; năm Thân gặp giờ Mão; năm Dậu gặp giờ Tý; năm Tuất gặp giờ Tỵ; năm Hợi gặp giờ Thìn, không thể đi xa, suốt đời nơi nào có miếu âm cung thì chớ nên vào, đồng thời cũng không nên vào nhà hung dữ;",
+            "dong": "58"
+          },
+          {
+            "ten": "欽定古今圖書集成/博物彙編/藝術典/第612卷 (星命部·三命通會二十·論小兒)",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第612卷",
+            "revid": 1942575,
+            "tapTinRaw": "raw/than-sat-co-thu-web/03-do-thu-trung-nghe-thuat-dien-q612.render.txt",
+            "sha256": "e53d8696a632448afe5bac610514c8c89a8f806d6b1e3bbd4ce0a2f3eaea1db1",
+            "ngayTai": "2026-12-27",
+            "loai": "bản dựng Wikisource (action=parse → html → text, đợt 2)",
+            "ghiChu": "revid là của trang wiki; nội dung lấy qua action=parse (trang dùng thẻ <pages>); file .wiki.txt của trang chỉ là bản nhúng ~400 byte.",
+            "trich": "若夫百日關、鐵蛇\n關、雞飛關、閻王關、深水關、鬼門關、四季關、四柱關、將\n軍箭，其說見《百中經》可考，然多不驗，故不錄。",
+            "dong": "64-66"
+          },
+          {
+            "ten": "張果星宗",
+            "url": "https://zh.wikisource.org/wiki/張果星宗",
+            "revid": 1378614,
+            "tapTinRaw": "raw/than-sat-dot3/01-truong-qua-tinh-to.wiki.txt",
+            "sha256": "76d337da01356290cf583d657d269fc1ee78fbd21c8d2912ed3e514411dcf524",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 3)",
+            "trich": "子午卯酉为黄泉路，寅申巳亥为鬼门关，命限值会，更加杀星聚到，其灾必没",
+            "dong": "1333"
+          },
+          {
+            "ten": "传习子平 zhuxingsheng.com — 神煞查法总表与起法口诀 (web hiện đại)",
+            "url": "https://www.zhuxingsheng.com/tools/mingli/shensha-chafa.html",
+            "revid": null,
+            "tapTinRaw": "raw/than-sat-dot3/zhuxingsheng-than-sat-tra-phap.txt",
+            "sha256": "a2b3fb0a503820194464fb3a5e890ee576602f1d9b9318b3d53ae98f9f75fba4",
+            "ngayTai": "2026-12-27",
+            "loai": "trang web (curl → html → text, đợt 3)",
+            "tapTinHtml": "raw/than-sat-dot3/zhuxingsheng-than-sat-tra-phap.html",
+            "sha256Html": "18e37286345c7bc4e1f856698f89eb31f3bd81f3a69cf5ef9094c2b424c5875d",
+            "http": "200",
+            "trich": "| 年支起（关煞） | 百日关、断桥关、铁蛇关、四柱关、鸡飞关、千日关、鬼门关、落井关 |",
+            "dong": "25"
+          }
+        ],
+        "bang": {
+          "quyMonQuan_chiNam_ra_chiGio_phatgiao": {
+            "Tý": "Dậu",
+            "Sửu": "Ngọ",
+            "Dần": "Mùi",
+            "Mão": "Thân",
+            "Thìn": "Hợi",
+            "Tỵ": "Tuất",
+            "Ngọ": "Sửu",
+            "Mùi": "Dần",
+            "Thân": "Mão",
+            "Dậu": "Tý",
+            "Tuất": "Tỵ",
+            "Hợi": "Thìn"
+          },
+          "ghiChuBang": "khóa = chi NĂM, giá trị = chi GIỜ gặp quan (nguồn: phatgiao.org.vn, mục 16/36 quan sát); 12/12 chi."
+        },
+        "cachDoc": "phatgiao.org.vn: \"sanh NĂM <chi> gặp GIỜ <chi>\" → neo = chi NĂM, đích = chi GIỜ. 五行精紀 (口诀): \"子人逢酉丑居午，寅未交加申卯安，亥问凶辰戌怕巳\" — 人 = chi năm; câu thứ 3 chưa đọc duy nhất.",
+        "thiDuKiemDuoc": null,
+        "ghiChu": "Đối chiếu cơ học口诀 五行精紀 với bảng phatgiao: cách đọc A (đợt 2: Dần→Thân, Mùi→Mão, Thìn/Tuất→Tỵ) khớp 3/6 cặp được đọc; cách đọc B (\"寅未交加\" = Dần↔Mùi, \"申卯安\" = Thân↔Mão, \"戌怕巳\" + 亥→辰 theo \"亥问凶辰\") khớp 8/8 chi — hai cách đọc đều là SUY ĐỌC口诀, nguồn DUY NHẤT cho bảng 12 chi là phatgiao.org.vn (bản chữ, không phải cổ thư; thuộc loại \"quan sát trẻ em\" — cùng loại với 論小兒 của 三命通會). 五行精紀 nói thêm điều kiện: \"命中无生旺禄马贵人，全无好处，最忌\" (林开云). 張果星宗: 鬼門關 = tên 4 cung Dần-Thân-Tỵ-Hợi trong phép HÀNH HẠN — khác hệ.",
+        "lienQuan": "than-sat-vn-nghien-cuu.json khongTimThay[A5], coThuTuWeb[A5-quyMonQuan-*]"
+      },
+      {
+        "id": "kiemPhongSat",
+        "ten": "Kiếm Phong Sát",
+        "tenHan": "剑锋煞 / 劍鋒殺",
+        "trangThai": "có bảng旬 rõ (6旬 → 剑/鋒); mỏ neo = \"人\" (năm) theo bản 圖書集成; đích = CUNG",
+        "trich": [
+          "剑锋煞。甲子旬剑辰锋戌，甲午旬剑戌锋辰，甲寅旬剑午\n锋申，甲申旬剑子锋寅，甲辰旬剑申锋午，甲戌旬剑寅锋子。\n随在各宫断，如第五宫露，损子；第四宫露，损田宅。",
+          "《劍鋒殺》：　甲子旬人劍辰鋒戌，甲午旬劍戌鋒辰，甲\n寅旬劍午鋒申，甲申旬劍子鋒寅，甲辰旬劍申鋒午，\n甲戌旬劍寅鋒子，隨在各宮斷。如第七宮損妻子，第\n四宮損田宅。",
+          "剑锋煞。甲子旬剑辰锋戌，甲午旬剑戌锋辰，甲寅旬剑午锋申，甲申旬剑子锋寅，甲辰旬剑申锋午，甲戌旬剑寅锋子。随在各宫断，如第五宫露，损子；第四宫露，损田宅。",
+          "岁驾剑锋伏尸寄",
+          "剑锋：怕迭刃"
+        ],
+        "nguon": [
+          {
+            "ten": "三命通會/卷三",
+            "url": "https://zh.wikisource.org/wiki/三命通會/卷三",
+            "revid": 2184219,
+            "tapTinRaw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-3.wiki.txt",
+            "sha256": "2de8fc1bf46eb4ecc5436b6cece6d4a06e56330565f3aa6e4cfaa581f5b0488e",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 1)",
+            "trich": "剑锋煞。甲子旬剑辰锋戌，甲午旬剑戌锋辰，甲寅旬剑午\n锋申，甲申旬剑子锋寅，甲辰旬剑申锋午，甲戌旬剑寅锋子。\n随在各宫断，如第五宫露，损子；第四宫露，损田宅。",
+            "dong": "997-999"
+          },
+          {
+            "ten": "欽定古今圖書集成/博物彙編/藝術典/第601卷 (星命部·三命通會九)",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第601卷",
+            "revid": 1942564,
+            "tapTinRaw": "raw/than-sat-co-thu-web/03-do-thu-trung-nghe-thuat-dien-q601.render.txt",
+            "sha256": "91e78670f7ff4bb184d93f226b1439de0c2bf3cb01026c7bfc52aff8e6b002e1",
+            "ngayTai": "2026-12-27",
+            "loai": "bản dựng Wikisource (action=parse → html → text, đợt 2)",
+            "ghiChu": "revid là của trang wiki; nội dung lấy qua action=parse (trang dùng thẻ <pages>); file .wiki.txt của trang chỉ là bản nhúng ~400 byte.",
+            "trich": "《劍鋒殺》：　甲子旬人劍辰鋒戌，甲午旬劍戌鋒辰，甲\n寅旬劍午鋒申，甲申旬劍子鋒寅，甲辰旬劍申鋒午，\n甲戌旬劍寅鋒子，隨在各宮斷。如第七宮損妻子，第\n四宮損田宅。",
+            "dong": "118-121"
+          },
+          {
+            "ten": "历史人物网 lishirenwu.com — 三命通会·总论诸神煞 (bản chép web)",
+            "url": "https://www.lishirenwu.com/guji/sanmingtonghui/31279.html",
+            "revid": null,
+            "tapTinRaw": "raw/than-sat-dot3/lishirenwu-tam-minh-thong-hoi-31279.txt",
+            "sha256": "0e99e7fb60ad21287877fa3a79b07ca37181220da1d7c9f14b7dffcd013bcdef",
+            "ngayTai": "2026-12-27",
+            "loai": "trang web (curl → html → text, đợt 3)",
+            "tapTinHtml": "raw/than-sat-dot3/lishirenwu-tam-minh-thong-hoi-31279.html",
+            "sha256Html": "725e93e32cf460c2f298d49d73faf37df841e55f4038ce8f156bed9a535aa486",
+            "http": "200",
+            "trich": "剑锋煞。甲子旬剑辰锋戌，甲午旬剑戌锋辰，甲寅旬剑午锋申，甲申旬剑子锋寅，甲辰旬剑申锋午，甲戌旬剑寅锋子。随在各宫断，如第五宫露，损子；第四宫露，损田宅。",
+            "dong": "43"
+          },
+          {
+            "ten": "張果星宗",
+            "url": "https://zh.wikisource.org/wiki/張果星宗",
+            "revid": 1378614,
+            "tapTinRaw": "raw/than-sat-dot3/01-truong-qua-tinh-to.wiki.txt",
+            "sha256": "76d337da01356290cf583d657d269fc1ee78fbd21c8d2912ed3e514411dcf524",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 3)",
+            "trich": "岁驾剑锋伏尸寄",
+            "dong": "827"
+          },
+          {
+            "ten": "張果星宗",
+            "url": "https://zh.wikisource.org/wiki/張果星宗",
+            "revid": 1378614,
+            "tapTinRaw": "raw/than-sat-dot3/01-truong-qua-tinh-to.wiki.txt",
+            "sha256": "76d337da01356290cf583d657d269fc1ee78fbd21c8d2912ed3e514411dcf524",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 3)",
+            "trich": "剑锋：怕迭刃",
+            "dong": "950"
+          }
+        ],
+        "bang": {
+          "kiemPhongSat_theoTuan_tamMinhThongHoi": {
+            "甲子旬": {
+              "kiếm": "Thìn",
+              "phong": "Tuất"
+            },
+            "甲午旬": {
+              "kiếm": "Tuất",
+              "phong": "Thìn"
+            },
+            "甲寅旬": {
+              "kiếm": "Ngọ",
+              "phong": "Thân"
+            },
+            "甲申旬": {
+              "kiếm": "Tý",
+              "phong": "Dần"
+            },
+            "甲辰旬": {
+              "kiếm": "Thân",
+              "phong": "Ngọ"
+            },
+            "甲戌旬": {
+              "kiếm": "Dần",
+              "phong": "Tý"
+            }
+          },
+          "ghiChuBang": "khóa = TUẦN chứa trụ neo (bảng cắt từ bản 圖書集成: \"甲子旬人劍辰鋒戌…\"); 2 giá trị = chi 劍 và chi 鋒."
+        },
+        "cachDoc": "Bản 圖書集成 viết \"甲子旬人\" (người sinh trong tuần甲子) → tuần của NĂM; bản Wikisource 卷三 và bản chép web chỉ viết \"甲子旬\" (không nói trụ nào). Đích: \"隨在各宮斷\" → chi 劍/PHONG rơi vào CUNG nào (bản 圖書集成: cung thứ 7 tổn vợ con, cung thứ 4 tổn điền trạch; bản Wikisource: cung thứ 5 tổn con, cung thứ 4 tổn điền trạch) — cần hệ 12 cung.",
+        "thiDuKiemDuoc": null,
+        "ghiChu": "Hai bảng Việt của ptm (A: chi năm = chi Kiếm Phong; B: theo can ngày = vị trí Dương Nhẫn) KHÔNG khớp cách tra theo TUẦN của cả 3 bản chữ 三命通會 — không tìm thêm được bảng Việt thứ 3 nào (sitemap đã quét đợt 2). 張果星宗: 劍鋒 là tên SÁT TINH TÚ (\"岁驾剑锋伏尸寄\"; \"剑锋：怕迭刃\") — khác hệ.",
+        "lienQuan": "than-sat-co-thu.json chuong[kiemPhongSat]; than-sat-vn-nghien-cuu.json themNgoaiDanhSach.kiemPhongSat; mục moNeo kiemPhongSat bên dưới"
+      },
+      {
+        "id": "vanKhuc",
+        "ten": "Văn Khúc (tứ trụ)",
+        "tenHan": "文曲星歌 / 文曲星（祿後四位）",
+        "trangThai": "có bảng CAN NĂM → chi nhưng chỉ trong sách CHỌN NGÀY (選擇紀要); cổ thư tứ trụ chỉ có 文曲星歌 (không can/chi)",
+        "trich": [
+          "【文曲星歌】\n\n文曲天星是福神，若逢貴地最堪親，尋論納音歸去就，絕病相逢賤薄人。",
+          "從魁河魁文曲星",
+          "===歲貴<sub>陰陽</sub>ㆍ歲祿ㆍ文昌星ㆍ文曲星===",
+          "|{{*|年干。橫看。}}||甲||乙||丙||丁||戊||己||庚||辛||壬||癸",
+          "|文曲星{{*|祿後四位。}}||亥||子||寅||卯||寅||卯||巳||午||申||酉",
+          "|文昌星{{*|祿前四位。}}||巳||午||申||酉||申||酉||亥||子||寅||卯"
+        ],
+        "nguon": [
+          {
+            "ten": "五行精紀",
+            "url": "https://zh.wikisource.org/wiki/五行精紀",
+            "revid": 10494296,
+            "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+            "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "【文曲星歌】\n\n文曲天星是福神，若逢貴地最堪親，尋論納音歸去就，絕病相逢賤薄人。",
+            "dong": "4572-4574"
+          },
+          {
+            "ten": "五行精紀",
+            "url": "https://zh.wikisource.org/wiki/五行精紀",
+            "revid": 10494296,
+            "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+            "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "從魁河魁文曲星",
+            "dong": "3778"
+          },
+          {
+            "ten": "選擇紀要/上編",
+            "url": "https://zh.wikisource.org/wiki/選擇紀要/上編",
+            "revid": 2413814,
+            "tapTinRaw": "raw/than-sat-co-thu-web/05-tuyen-trach-ky-yeu-thuong-bien.wiki.txt",
+            "sha256": "dacc90e7cdc7f38bac3dd32093a4fd4ef1e90e94b696c4e5b05907fbf240f8b5",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "===歲貴<sub>陰陽</sub>ㆍ歲祿ㆍ文昌星ㆍ文曲星===",
+            "dong": "780"
+          },
+          {
+            "ten": "選擇紀要/上編",
+            "url": "https://zh.wikisource.org/wiki/選擇紀要/上編",
+            "revid": 2413814,
+            "tapTinRaw": "raw/than-sat-co-thu-web/05-tuyen-trach-ky-yeu-thuong-bien.wiki.txt",
+            "sha256": "dacc90e7cdc7f38bac3dd32093a4fd4ef1e90e94b696c4e5b05907fbf240f8b5",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "|{{*|年干。橫看。}}||甲||乙||丙||丁||戊||己||庚||辛||壬||癸",
+            "dong": "395"
+          },
+          {
+            "ten": "選擇紀要/上編",
+            "url": "https://zh.wikisource.org/wiki/選擇紀要/上編",
+            "revid": 2413814,
+            "tapTinRaw": "raw/than-sat-co-thu-web/05-tuyen-trach-ky-yeu-thuong-bien.wiki.txt",
+            "sha256": "dacc90e7cdc7f38bac3dd32093a4fd4ef1e90e94b696c4e5b05907fbf240f8b5",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "|文曲星{{*|祿後四位。}}||亥||子||寅||卯||寅||卯||巳||午||申||酉",
+            "dong": "793"
+          },
+          {
+            "ten": "選擇紀要/上編",
+            "url": "https://zh.wikisource.org/wiki/選擇紀要/上編",
+            "revid": 2413814,
+            "tapTinRaw": "raw/than-sat-co-thu-web/05-tuyen-trach-ky-yeu-thuong-bien.wiki.txt",
+            "sha256": "dacc90e7cdc7f38bac3dd32093a4fd4ef1e90e94b696c4e5b05907fbf240f8b5",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "|文昌星{{*|祿前四位。}}||巳||午||申||酉||申||酉||亥||子||寅||卯",
+            "dong": "791"
+          }
+        ],
+        "bang": {
+          "vanKhucTheoCanNam_tuyenTrachKyYeu": {
+            "Giáp": "Hợi",
+            "Ất": "Tý",
+            "Bính": "Dần",
+            "Đinh": "Mão",
+            "Mậu": "Dần",
+            "Kỷ": "Mão",
+            "Canh": "Tỵ",
+            "Tân": "Ngọ",
+            "Nhâm": "Thân",
+            "Quý": "Dậu"
+          },
+          "doiChung_vanXuongTheoCanNam_cungBang": {
+            "Giáp": "Tỵ",
+            "Ất": "Ngọ",
+            "Bính": "Thân",
+            "Đinh": "Dậu",
+            "Mậu": "Thân",
+            "Kỷ": "Dậu",
+            "Canh": "Hợi",
+            "Tân": "Tý",
+            "Nhâm": "Dần",
+            "Quý": "Mão"
+          },
+          "ghiChuBang": "khóa = CAN NĂM (bảng \"年干。橫看\" của 選擇紀要/上編 — sách TRẠCH NHẬT Nam Bingji 1867); 文曲星 = 祿後四位, 文昌星 = 祿前四位."
+        },
+        "cachDoc": "選擇紀要: theo CAN (bảng ghi \"年干\"), 文曲星 ở vị trí sau Lộc 4 chi; 五行精紀 文曲星歌: luận theo 納音 (\"尋論納音歸去就\"), không cho can/chi.",
+        "thiDuKiemDuoc": null,
+        "ghiChu": "Không tìm thấy口诀 \"文曲\" TỨ TRỤ theo can ngày trong bất kỳ cổ thư đã quét (0 hit 文曲 in 三命通會 12卷, 淵海子平, 神峰通考, 圖書集成 星命部, + đợt 3). Dòng 五行精紀 \"從魁河魁文曲星\" là tên trong một hệ sao trời khác (không phải thần sát tứ trụ). KHÔNG dùng bảng Tử Vi (an theo giờ).",
+        "lienQuan": "than-sat-vn-nghien-cuu.json khongTimThay[A1], coThuTuWeb[A1-*]"
+      },
+      {
+        "id": "thienTho",
+        "ten": "Thiên Thọ",
+        "tenHan": "天壽朝元格 / 天壽",
+        "trangThai": "chỉ nhắc tên — không phải thần sát tứ trụ",
+        "trich": [
+          "【天壽朝元格】\n\n納音居死絕之地，而有真五行與納音比合，居於生旺之位者，是也。假令乙酉人，其納音水，自敗，若得辛亥、丙申，則丙辛真水，復生於申，此類享眉壽也。如乙亥人，得癸亥、戊寅之類亦是。（玉霄寶鑑）",
+          "亥化天壽，俱吉。",
+          "金臨亥位號天壽，但管一生長富有。",
+          "土躔角宿名天寿，盖世文章冠魁首。",
+          "如四水度或金度遇孛更陽刃天鋒當道天壽無疑"
+        ],
+        "nguon": [
+          {
+            "ten": "五行精紀",
+            "url": "https://zh.wikisource.org/wiki/五行精紀",
+            "revid": 10494296,
+            "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+            "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "【天壽朝元格】\n\n納音居死絕之地，而有真五行與納音比合，居於生旺之位者，是也。假令乙酉人，其納音水，自敗，若得辛亥、丙申，則丙辛真水，復生於申，此類享眉壽也。如乙亥人，得癸亥、戊寅之類亦是。（玉霄寶鑑）",
+            "dong": "7977-7979"
+          },
+          {
+            "ten": "欽定古今圖書集成/博物彙編/藝術典/第577卷 (星命部·張果星宗十一)",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第577卷",
+            "revid": 1942540,
+            "tapTinRaw": "raw/than-sat-co-thu-web/03-do-thu-trung-nghe-thuat-dien-q577.render.txt",
+            "sha256": "6fe54e1cf1e978c93113f6c8d946153b25b12fb51218742e15cb2f020f40f2ba",
+            "ngayTai": "2026-12-27",
+            "loai": "bản dựng Wikisource (action=parse → html → text, đợt 2)",
+            "ghiChu": "revid là của trang wiki; nội dung lấy qua action=parse (trang dùng thẻ <pages>); file .wiki.txt của trang chỉ là bản nhúng ~400 byte.",
+            "trich": "亥化天壽，俱吉。",
+            "dong": "588"
+          },
+          {
+            "ten": "欽定古今圖書集成/博物彙編/藝術典/第578卷 (星命部·張果星宗十二)",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第578卷",
+            "revid": 1942541,
+            "tapTinRaw": "raw/than-sat-co-thu-web/03-do-thu-trung-nghe-thuat-dien-q578.render.txt",
+            "sha256": "0e3f70ed6e7f2ca593d2df53317cf4f07eb8933d623c347ec08d30c87bf3c26c",
+            "ngayTai": "2026-12-27",
+            "loai": "bản dựng Wikisource (action=parse → html → text, đợt 2)",
+            "ghiChu": "revid là của trang wiki; nội dung lấy qua action=parse (trang dùng thẻ <pages>); file .wiki.txt của trang chỉ là bản nhúng ~400 byte.",
+            "trich": "金臨亥位號天壽，但管一生長富有。",
+            "dong": "1254"
+          },
+          {
+            "ten": "張果星宗",
+            "url": "https://zh.wikisource.org/wiki/張果星宗",
+            "revid": 1378614,
+            "tapTinRaw": "raw/than-sat-dot3/01-truong-qua-tinh-to.wiki.txt",
+            "sha256": "76d337da01356290cf583d657d269fc1ee78fbd21c8d2912ed3e514411dcf524",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 3)",
+            "trich": "土躔角宿名天寿，盖世文章冠魁首。",
+            "dong": "1544"
+          },
+          {
+            "ten": "星學大成 (四庫全書本)/卷05",
+            "url": "https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/卷05",
+            "revid": 784375,
+            "tapTinRaw": "raw/than-sat-dot3/07-tinh-hoc-dai-thanh-q05.wiki.txt",
+            "sha256": "f2fc56b58c1d5a45357c2930f769955423503fae39754604ecb8eaeaaa8d98f1",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 3)",
+            "trich": "如四水度或金度遇孛更陽刃天鋒當道天壽無疑",
+            "dong": "125"
+          }
+        ],
+        "bang": null,
+        "cachDoc": "(1) 天壽朝元格 = CÁCH theo 納音 (納音 ở chỗ TỬ TUYỆT mà có \"真五行與納音比合\", ở chỗ sinh vượng) — 五行精紀 卷31 / 三命通會 trích 玉霄寶鑑; (2) 天壽 = tên sao của KIM TINH khi ở cung Hợi, THỔ TINH khi ở góc (角宿) — 張果星宗 (hệ ngũ tinh).",
+        "thiDuKiemDuoc": "假令乙酉人，其納音水，自敗，若得辛亥、丙申，則丙辛真水，復生於申，此類享眉壽也。",
+        "ghiChu": "Trong cổ thư đã quét chữ 天壽/天寿 chỉ có 2 nghĩa trên (đếm bằng máy: 五行精紀 1, 圖書集成 6, 張果星宗 3, 星學大成 1 — câu \"天壽無疑\". Tên \"Thiên Thọ\" trong danh sách cần chủ dự án cung cấp chữ Hán gốc; nếu là 天壽 thì KHÔNG có bảng tứ trụ."
+      },
+      {
+        "id": "thaiTinh",
+        "ten": "Thai Tinh",
+        "tenHan": "胎星 / 胎神（白虎煞）",
+        "trangThai": "chỉ nhắc tên (胎星); biến thể 胎神 = Bạch Hổ sát có luật nhưng chỉ nêu 3/5 hành",
+        "trich": [
+          "胎星元命局，財旺喜身強，時來宜進達，中末姓名香。",
+          "身宫胎元紫炁星不是疾厄與孤刑尅害爺娘身自立不然有異見雙生男女紫炁犯胎星且為僧道及孤貧",
+          "太陰所歴過之一宫謂之胎元宫以未生三日之前月在其中故也亦名生前三日宫此宫有星曜禍福尤切月在之宫謂之身宫",
+          "小兒胎星遇生星主以官禄",
+          "胎神，白虎煞也，水午金卯之類。衝局中字。如申子辰支係水命，怕午字之胎神白虎來剋竊日主，併用神主血光橫死。以五象推之，祿後一辰，若係空亡、孤寡、破碎等煞，定主出祖旺相別立。",
+          "「白虎殺」 ，即五行胎神是也。如庚申庚寅之木，見癸酉日時之類。",
+          "賦云：「五行絕處，即是胎元。生日逢之，名曰受氣。」此乃\n陽干、陰干受胎之位，非月前三位胎神也。",
+          "五行絶處即是胎元生日逢之名曰受氣"
+        ],
+        "nguon": [
+          {
+            "ten": "欽定古今圖書集成/博物彙編/藝術典/第617卷 (星命部·三命通會二十五·六庚日卯時斷)",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第617卷",
+            "revid": 1942580,
+            "tapTinRaw": "raw/than-sat-co-thu-web/03-do-thu-trung-nghe-thuat-dien-q617.render.txt",
+            "sha256": "db6edaf22b9b27d4bdab028182eeb697a9d7f4499083c84ffbad7808e46b638c",
+            "ngayTai": "2026-12-27",
+            "loai": "bản dựng Wikisource (action=parse → html → text, đợt 2)",
+            "ghiChu": "revid là của trang wiki; nội dung lấy qua action=parse (trang dùng thẻ <pages>); file .wiki.txt của trang chỉ là bản nhúng ~400 byte.",
+            "trich": "胎星元命局，財旺喜身強，時來宜進達，中末姓名香。",
+            "dong": "233"
+          },
+          {
+            "ten": "星學大成 (四庫全書本)/卷06",
+            "url": "https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/卷06",
+            "revid": 626736,
+            "tapTinRaw": "raw/than-sat-dot3/07-tinh-hoc-dai-thanh-q06.wiki.txt",
+            "sha256": "00181e0699c507b651ec412f40b02c338c6eac4c1e5ad263d09f30af2935fe72",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 3)",
+            "trich": "身宫胎元紫炁星不是疾厄與孤刑尅害爺娘身自立不然有異見雙生男女紫炁犯胎星且為僧道及孤貧",
+            "dong": "82"
+          },
+          {
+            "ten": "星學大成 (四庫全書本)/卷06",
+            "url": "https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/卷06",
+            "revid": 626736,
+            "tapTinRaw": "raw/than-sat-dot3/07-tinh-hoc-dai-thanh-q06.wiki.txt",
+            "sha256": "00181e0699c507b651ec412f40b02c338c6eac4c1e5ad263d09f30af2935fe72",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 3)",
+            "trich": "太陰所歴過之一宫謂之胎元宫以未生三日之前月在其中故也亦名生前三日宫此宫有星曜禍福尤切月在之宫謂之身宫",
+            "dong": "83"
+          },
+          {
+            "ten": "星學大成 (四庫全書本)/卷08",
+            "url": "https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/卷08",
+            "revid": 784378,
+            "tapTinRaw": "raw/than-sat-dot3/07-tinh-hoc-dai-thanh-q08.wiki.txt",
+            "sha256": "c00e27cc3a85ef47016a539af1137f07d0b2329053bd3ccca4ed0c4895af4ec2",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 3)",
+            "trich": "小兒胎星遇生星主以官禄",
+            "dong": "143"
+          },
+          {
+            "ten": "欽定古今圖書集成/博物彙編/藝術典/第622卷 (星命部·三命通會三十)",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第622卷",
+            "revid": 1942585,
+            "tapTinRaw": "raw/than-sat-co-thu-web/03-do-thu-trung-nghe-thuat-dien-q622.render.txt",
+            "sha256": "bc29ef55e388d2122011b75ba68e6819e00de5e53fe3701a8618acf14a4da8af",
+            "ngayTai": "2026-12-27",
+            "loai": "bản dựng Wikisource (action=parse → html → text, đợt 2)",
+            "ghiChu": "revid là của trang wiki; nội dung lấy qua action=parse (trang dùng thẻ <pages>); file .wiki.txt của trang chỉ là bản nhúng ~400 byte.",
+            "trich": "胎神，白虎煞也，水午金卯之類。衝局中字。如申子辰支係水命，怕午字之胎神白虎來剋竊日主，併用神主血光橫死。以五象推之，祿後一辰，若係空亡、孤寡、破碎等煞，定主出祖旺相別立。",
+            "dong": "330"
+          },
+          {
+            "ten": "欽定古今圖書集成/博物彙編/藝術典/第601卷 (星命部·三命通會九)",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第601卷",
+            "revid": 1942564,
+            "tapTinRaw": "raw/than-sat-co-thu-web/03-do-thu-trung-nghe-thuat-dien-q601.render.txt",
+            "sha256": "91e78670f7ff4bb184d93f226b1439de0c2bf3cb01026c7bfc52aff8e6b002e1",
+            "ngayTai": "2026-12-27",
+            "loai": "bản dựng Wikisource (action=parse → html → text, đợt 2)",
+            "ghiChu": "revid là của trang wiki; nội dung lấy qua action=parse (trang dùng thẻ <pages>); file .wiki.txt của trang chỉ là bản nhúng ~400 byte.",
+            "trich": "「白虎殺」 ，即五行胎神是也。如庚申庚寅之木，見癸酉日時之類。",
+            "dong": "482"
+          },
+          {
+            "ten": "欽定古今圖書集成/博物彙編/藝術典/第608卷 (星命部·三命通會十六)",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第608卷",
+            "revid": 1942571,
+            "tapTinRaw": "raw/than-sat-co-thu-web/03-do-thu-trung-nghe-thuat-dien-q608.render.txt",
+            "sha256": "d2aac261d4e9fff80e05cea8e0978a7e9c603bd084e65e97303d64ee57bafce8",
+            "ngayTai": "2026-12-27",
+            "loai": "bản dựng Wikisource (action=parse → html → text, đợt 2)",
+            "ghiChu": "revid là của trang wiki; nội dung lấy qua action=parse (trang dùng thẻ <pages>); file .wiki.txt của trang chỉ là bản nhúng ~400 byte.",
+            "trich": "賦云：「五行絕處，即是胎元。生日逢之，名曰受氣。」此乃\n陽干、陰干受胎之位，非月前三位胎神也。",
+            "dong": "264-265"
+          },
+          {
+            "ten": "三命通會 (四庫全書本)/卷11",
+            "url": "https://zh.wikisource.org/wiki/三命通會_(四庫全書本)/卷11",
+            "revid": 761705,
+            "tapTinRaw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-11.wiki.txt",
+            "sha256": "d1bd610ac7878b19cc5270ccd17ffb213cd3e219611317d0d1621bbb0a09698d",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 1)",
+            "trich": "五行絶處即是胎元生日逢之名曰受氣",
+            "dong": "578"
+          }
+        ],
+        "bang": {
+          "thaiThan_bachHoSat_phan": {
+            "Thủy (水命)": "Ngọ",
+            "Kim": "Mão",
+            "Mộc (納音 庚申·庚寅)": "Dậu"
+          },
+          "ghiChuBang": "chỉ 3 trên 5 hành được nêu trong 三命通會 (q622 \"水午金卯之類\"; q601 \"庚申庚寅之木，見癸酉\"); Hỏa/Thổ không có trong nguồn."
+        },
+        "cachDoc": "胎神 = 白虎煞 = vị trí THỤ THAI (五行絕處/受氣) của NGŨ HÀNH CỦA MỆNH (nạp âm): \"水午金卯之類\", \"庚申庚寅之木，見癸酉日時\" → chi; \"衝局中字\" (xung với chữ trong trụ) thì hung; q608 phân biệt: đây là \"陽干、陰干受胎之位\", KHÔNG phải 胎元 (月前三位).",
+        "thiDuKiemDuoc": "如申子辰支係水命，怕午字之胎神白虎來剋竊日主 (q622).",
+        "ghiChu": "胎星: 三命通會 chỉ có 1 câu thơ (\"胎星元命局\" — 六庚日卯時斷); 星學大成: 紫炁 ở \"胎元宫\" gọi là \"胎星\" (thần số tinh tú: cung THÁNG đi qua 3 ngày trước sinh). Không có口诀 \"胎星\" tứ trụ nào. Cần chủ dự án xác nhận \"Thai Tinh\" là \"胎星\" hay \"胎神\" (hoặc chữ khác)."
+      },
+      {
+        "id": "phanLong",
+        "ten": "Phiên Lồng",
+        "tenHan": null,
+        "trangThai": "không tìm thấy",
+        "trich": [
+          "「攀龍附鳳」，志氣沖霄。",
+          "得逢旺处便攀龙",
+          "指日攀龙附凤",
+          "攀鞍在驛馬後一辰"
+        ],
+        "nguon": [
+          {
+            "ten": "欽定古今圖書集成/博物彙編/藝術典/第591卷 (星命部·蘭臺妙選)",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第591卷",
+            "revid": 1942554,
+            "tapTinRaw": "raw/than-sat-co-thu-web/03-do-thu-trung-nghe-thuat-dien-q591.render.txt",
+            "sha256": "9def0b1cb2070ea9847a84e596b682ade122043d90530eee9fc2422210208b86",
+            "ngayTai": "2026-12-27",
+            "loai": "bản dựng Wikisource (action=parse → html → text, đợt 2)",
+            "ghiChu": "revid là của trang wiki; nội dung lấy qua action=parse (trang dùng thẻ <pages>); file .wiki.txt của trang chỉ là bản nhúng ~400 byte.",
+            "trich": "「攀龍附鳳」，志氣沖霄。",
+            "dong": "331"
+          },
+          {
+            "ten": "張果星宗",
+            "url": "https://zh.wikisource.org/wiki/張果星宗",
+            "revid": 1378614,
+            "tapTinRaw": "raw/than-sat-dot3/01-truong-qua-tinh-to.wiki.txt",
+            "sha256": "76d337da01356290cf583d657d269fc1ee78fbd21c8d2912ed3e514411dcf524",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 3)",
+            "trich": "得逢旺处便攀龙",
+            "dong": "1551"
+          },
+          {
+            "ten": "神峰通考",
+            "url": "https://zh.wikisource.org/wiki/神峰通考",
+            "revid": 1378606,
+            "tapTinRaw": "raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt",
+            "sha256": "c24b81c59991bcb7a9d3c7e1b4fdd14eeb483b84347777bd2e5ac39d50f0539c",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "指日攀龙附凤",
+            "dong": "3393"
+          },
+          {
+            "ten": "五行精紀",
+            "url": "https://zh.wikisource.org/wiki/五行精紀",
+            "revid": 10494296,
+            "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+            "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "攀鞍在驛馬後一辰",
+            "dong": "7215"
+          }
+        ],
+        "bang": null,
+        "cachDoc": null,
+        "thiDuKiemDuoc": null,
+        "ghiChu": "Chưa xác định được chữ Hán. Các từ khóa đã tra (tuKhoaDaTra) KHÔNG có trong bất kỳ raw nào (0 hit), riêng 攀龍 chỉ xuất hiện trong tên một CÁCH của 蘭臺妙選 (「攀龍附鳳」: 辰 hợp 酉) và một câu thơ về 水德 của 張果星宗; 神峰通考 chỉ có thành ngữ 「指日攀龙附凤」. Nghi sớm nhất (đợt 2): có thể là 攀鞍 (Dịch Mã −1 chi) — đã có nguồn. Cần chủ dự án cung cấp tên gốc.",
+        "daThu": [
+          "zh.wikisource: quét Chuỗi trong TOÀN BỘ raw có trên đĩa (thanh-sat-co-thu/, than-sat-co-thu-web/, than-sat-dot3/ — 31 file)",
+          "zh.wikisource: tìm tên trang (intitle, ns 0): 星平會海 / 子平真詮 / 御定子平 / 命理約言 / 命理探原 / 百中經 / 應天歌 / 三車一覽 → 0 kết quả (KHÔNG có trên Wikisource); 協紀辨方書·四庫本, 星學大成·四庫本, 張果星宗, 星命溯源·四庫本, 星命總括·四庫本, 滴天髓(闡微), 穷通宝鉴 CÓ — đã tải phần liên quan",
+          "zh.wikisource: tìm toàn văn (list=search) cho từng tên sát → kết quả mờ (không khớp nguyên cụm) — không dùng làm nguồn",
+          "Công cụ tìm web (tiếng Việt/Trung): chỉ lấy URL; phần tóm tắt của công cụ BỎ (do mô hình tự viết)",
+          "Web: \"phiên lồng\" thần sát tứ trụ; \"Phiên Long\"/\"Phan Long\"/\"quan lang\"; 攀笼/攀籠/翻郎 神煞 查法 → không trang nào"
+        ],
+        "tuKhoaDaTra": [
+          "攀籠",
+          "攀笼",
+          "攀龍",
+          "攀龙",
+          "翻郎",
+          "Phiên Long",
+          "Phan Long",
+          "quan lang"
+        ],
+        "lienQuan": "than-sat-co-thu.json chuong[phanAn] (攀鞍); than-sat-vn-nghien-cuu.json khongTimThay[A4]"
+      },
+      {
+        "id": "amKinh",
+        "ten": "Ám Kính",
+        "tenHan": null,
+        "trangThai": "không tìm thấy",
+        "trich": [],
+        "nguon": [],
+        "bang": null,
+        "cachDoc": null,
+        "thiDuKiemDuoc": null,
+        "ghiChu": "Chưa xác định được chữ Hán. Các từ khóa trong tuKhoaDaTra (3 chữ Hán ứng viên + 1 cụm): 0 hit trong toàn bộ raw (31 file). Tìm toàn văn Wikisource bằng cụm ứng viên có chữ 煞 chỉ ra 圖書集成 藝術典 第713/714卷 (không thuộc 星命部 — nghi phong thuỷ; bản .wiki.txt chỉ là bản nhúng ~400 byte, không tải bản dựng). Cần chủ dự án cung cấp tên gốc.",
+        "daThu": [
+          "zh.wikisource: quét Chuỗi trong TOÀN BỘ raw có trên đĩa (thanh-sat-co-thu/, than-sat-co-thu-web/, than-sat-dot3/ — 31 file)",
+          "zh.wikisource: tìm tên trang (intitle, ns 0): 星平會海 / 子平真詮 / 御定子平 / 命理約言 / 命理探原 / 百中經 / 應天歌 / 三車一覽 → 0 kết quả (KHÔNG có trên Wikisource); 協紀辨方書·四庫本, 星學大成·四庫本, 張果星宗, 星命溯源·四庫本, 星命總括·四庫本, 滴天髓(闡微), 穷通宝鉴 CÓ — đã tải phần liên quan",
+          "zh.wikisource: tìm toàn văn (list=search) cho từng tên sát → kết quả mờ (không khớp nguyên cụm) — không dùng làm nguồn",
+          "Công cụ tìm web (tiếng Việt/Trung): chỉ lấy URL; phần tóm tắt của công cụ BỎ (do mô hình tự viết)",
+          "Web: \"ám kính\" thần sát bát tự → chỉ ra \"Văn Tinh Ám Kính cách\" (Tử Vi, tuvi.cohoc.net — KHÔNG phải thần sát tứ trụ); 暗箭/暗镜 神煞 查法 → thành ngữ/phong thuỷ"
+        ],
+        "tuKhoaDaTra": [
+          "暗箭",
+          "暗鏡",
+          "暗镜",
+          "暗箭煞",
+          "ám kính",
+          "am kinh"
+        ],
+        "lienQuan": "than-sat-vn-nghien-cuu.json khongTimThay[A7]"
+      },
+      {
+        "id": "trucMa",
+        "ten": "Trục Mã",
+        "tenHan": "逐马（chỉ trong cụm 背禄逐马）",
+        "trangThai": "chỉ định nghĩa điều kiện — không có bảng, không có sát riêng tên 逐馬",
+        "trich": [
+          "==背禄逐马==\n\n背禄者，甲以辛为官为禄，甲生春夏，金绝则无官矣，故\n为背禄。逐马者，甲以己土为财为马，被乙及亥卯未劫夺，甲\n无财矣，故为逐马。余例推。如壬子、壬子、丁未、乙已，定\n取壬为官禄，壬，亥月建禄，丁生子月，癸旺是煞，壬禄已过\n为背，向者有禄，背者无禄；丁取庚为财为马，子月庚死，此\n为背禄逐马，逢煞运，行劫地，亦不发福，无根元故也。《珞\n??录子》云：“背禄逐马，守穷途而ゐ惶”，与此不同，能见\n赋中。",
+          "如六甲人生在三春九夏，天元更帶丙丁，則背祿也。逐馬者，甲逢乙或亥卯木剋，逐馬也。甲以金為官印，春金絕，夏金囚，更歲月時中帶天元丙丁，則甲背祿。",
+          "禄馬居命前為向居命後為背向禄向馬者福貴之命背禄背馬者貧賤之人也背禄逐馬守窮途而恓惶",
+          "以乙为例见甲：为劫财、逐马，剋妻。",
+          "一名孤辰，一名逐馬，主剋妻害子"
+        ],
+        "nguon": [
+          {
+            "ten": "三命通會/卷六",
+            "url": "https://zh.wikisource.org/wiki/三命通會/卷六",
+            "revid": 845352,
+            "tapTinRaw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-6.wiki.txt",
+            "sha256": "0953159907f689e5a77df81a9a6eb2b86d1c934bcbd8bac4fe1ecfa0e1a14919",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 1)",
+            "trich": "==背禄逐马==\n\n背禄者，甲以辛为官为禄，甲生春夏，金绝则无官矣，故\n为背禄。逐马者，甲以己土为财为马，被乙及亥卯未劫夺，甲\n无财矣，故为逐马。余例推。如壬子、壬子、丁未、乙已，定\n取壬为官禄，壬，亥月建禄，丁生子月，癸旺是煞，壬禄已过\n为背，向者有禄，背者无禄；丁取庚为财为马，子月庚死，此\n为背禄逐马，逢煞运，行劫地，亦不发福，无根元故也。《珞\n??录子》云：“背禄逐马，守穷途而ゐ惶”，与此不同，能见\n赋中。",
+            "dong": "665-674"
+          },
+          {
+            "ten": "珞琭子三命消息賦注",
+            "url": "https://zh.wikisource.org/wiki/珞琭子三命消息賦注",
+            "revid": 857114,
+            "tapTinRaw": "raw/than-sat-dot3/04-lac-luat-tu-tam-minh-tieu-tin-phu-chu.wiki.txt",
+            "sha256": "b808c6ba3a9969bfedcecf925db8b309a76c949e4565f8c724bfde8b9ca2e2de",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 3)",
+            "trich": "如六甲人生在三春九夏，天元更帶丙丁，則背祿也。逐馬者，甲逢乙或亥卯木剋，逐馬也。甲以金為官印，春金絕，夏金囚，更歲月時中帶天元丙丁，則甲背祿。",
+            "dong": "129"
+          },
+          {
+            "ten": "三命指迷賦 (四庫全書本)",
+            "url": "https://zh.wikisource.org/wiki/三命指迷賦_(四庫全書本)",
+            "revid": 657361,
+            "tapTinRaw": "raw/than-sat-dot3/02-tam-minh-chi-mi-phu-skqs.wiki.txt",
+            "sha256": "485fdfa84ef1b5d4c95449428fbde8679aa2dfe00fc564edd2c661a8bfed90a9",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 3)",
+            "trich": "禄馬居命前為向居命後為背向禄向馬者福貴之命背禄背馬者貧賤之人也背禄逐馬守窮途而恓惶",
+            "dong": "18"
+          },
+          {
+            "ten": "淵海子平",
+            "url": "https://zh.wikisource.org/wiki/淵海子平",
+            "revid": 2593607,
+            "tapTinRaw": "raw/than-sat-co-thu/02-uyen-hai-tu-binh.wiki.txt",
+            "sha256": "a4447be5d95eb073857cb8cba8f0e58a500de1c283016c76cfdedb0d1b2bb133",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 1)",
+            "trich": "以乙为例见甲：为劫财、逐马，剋妻。",
+            "dong": "32"
+          },
+          {
+            "ten": "欽定古今圖書集成/博物彙編/藝術典/第605卷 (星命部·三命通會十三)",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第605卷",
+            "revid": 1942568,
+            "tapTinRaw": "raw/than-sat-co-thu-web/03-do-thu-trung-nghe-thuat-dien-q605.render.txt",
+            "sha256": "0f2ce51e914151bc9c4b5c201cac074b913f50c25b1a32813f5748d7cf7a1eaa",
+            "ngayTai": "2026-12-27",
+            "loai": "bản dựng Wikisource (action=parse → html → text, đợt 2)",
+            "ghiChu": "revid là của trang wiki; nội dung lấy qua action=parse (trang dùng thẻ <pages>); file .wiki.txt của trang chỉ là bản nhúng ~400 byte.",
+            "trich": "一名孤辰，一名逐馬，主剋妻害子",
+            "dong": "223"
+          }
+        ],
+        "bang": null,
+        "cachDoc": "三命通會 卷6: 背禄 = can NGÀY lấy quan làm lộc mà sinh mùa quan TUYỆT (甲 lấy 辛 làm quan, sinh xuân hạ); 逐马 = can ngày lấy tài làm mã mà bị TỶ KIẾP cướp (甲 lấy 己 làm tài, gặp Ất/亥卯未). Ví dụ 4 trụ 壬子 壬子 丁未 乙巳 trong chương. 珞琭子註: \"甲逢乙或亥卯木剋，逐馬也 … 甲以己土為財為馬\".",
+        "thiDuKiemDuoc": "如壬子、壬子、丁未、乙已，定\n取壬为官禄，壬，亥月建禄，丁生子月，癸旺是煞，壬禄已过\n为背，向者有禄，背者无禄；丁取庚为财为马，子月庚死，此\n为背禄逐马，逢煞运，行劫地，亦不发福，无根元故也。",
+        "ghiChu": "Không tồn tại thần sát tra theo can/chi tên 逐馬 trong bất kỳ cổ thư đã quét (40 hit 逐馬/逐马 đều là cụm 背祿逐馬 hoặc nghĩa \"ngựa\" thường). 圖書集成 q605 còn gọi một tên khác: \"一名孤辰，一名逐馬\" (ngữ cảnh chưa đọc hết).",
+        "lienQuan": "than-sat-co-thu.json chuong[baiLocChucMa]; mục moNeo baiLocChucMa bên dưới"
+      },
+      {
+        "id": "hoaSat",
+        "ten": "Hỏa Sát",
+        "tenHan": "火煞（流星火煞）/ 天火杀",
+        "trangThai": "có bảng rõ (12 tháng → chi) — nguồn 星命溯源 (四庫全書本): \"流星火煞\"; phân biệt 天火煞 (điều kiện toàn lá số)",
+        "trich": [
+          "流星火煞{{SK notes|一家大煞正戌二巳三午四未五寅六夘七辰八亥九子十丑十一申十二酉順行與前大戾月宫符正月午二月未順數十二月至巳上為止}}",
+          "【天火杀】\n\n寅午戌全号天火，不见丙丁犹自可，五位都无一水神，生旺临年灾厄大。\n\n寅午戌全，而上有丙丁，五位中全不见水者，是也。有水者，非。年运至火气生旺处，当防火灾。",
+          "天火煞。此煞取寅午戌全而天干有丙丁五位中全不见水者\n是，有水则非。若年运至火气生旺处，当防火灾。",
+          "假如庚寅日主，生于丙火煞刚"
+        ],
+        "nguon": [
+          {
+            "ten": "星命溯源 (四庫全書本)/卷2",
+            "url": "https://zh.wikisource.org/wiki/星命溯源_(四庫全書本)/卷2",
+            "revid": 631311,
+            "tapTinRaw": "raw/than-sat-dot3/09-tinh-minh-trac-nguyen-skqs-c2.wiki.txt",
+            "sha256": "99964cddddfffcc1a1fde479195abae99256319db225ad5ee3980312ec0e3a6a",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 3)",
+            "trich": "流星火煞{{SK notes|一家大煞正戌二巳三午四未五寅六夘七辰八亥九子十丑十一申十二酉順行與前大戾月宫符正月午二月未順數十二月至巳上為止}}",
+            "dong": "17"
+          },
+          {
+            "ten": "五行精紀",
+            "url": "https://zh.wikisource.org/wiki/五行精紀",
+            "revid": 10494296,
+            "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+            "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "【天火杀】\n\n寅午戌全号天火，不见丙丁犹自可，五位都无一水神，生旺临年灾厄大。\n\n寅午戌全，而上有丙丁，五位中全不见水者，是也。有水者，非。年运至火气生旺处，当防火灾。",
+            "dong": "6182-6186"
+          },
+          {
+            "ten": "三命通會/卷三",
+            "url": "https://zh.wikisource.org/wiki/三命通會/卷三",
+            "revid": 2184219,
+            "tapTinRaw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-3.wiki.txt",
+            "sha256": "2de8fc1bf46eb4ecc5436b6cece6d4a06e56330565f3aa6e4cfaa581f5b0488e",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 1)",
+            "trich": "天火煞。此煞取寅午戌全而天干有丙丁五位中全不见水者\n是，有水则非。若年运至火气生旺处，当防火灾。",
+            "dong": "947-948"
+          },
+          {
+            "ten": "神峰通考",
+            "url": "https://zh.wikisource.org/wiki/神峰通考",
+            "revid": 1378606,
+            "tapTinRaw": "raw/than-sat-co-thu-web/01-than-phong-thong-khao.wiki.txt",
+            "sha256": "c24b81c59991bcb7a9d3c7e1b4fdd14eeb483b84347777bd2e5ac39d50f0539c",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "假如庚寅日主，生于丙火煞刚",
+            "dong": "4061"
+          }
+        ],
+        "bang": {
+          "hoaSat_theoThang_tinhMinhTracNguyen": {
+            "tháng 1 (Dần)": "Tuất",
+            "tháng 2 (Mão)": "Tỵ",
+            "tháng 3 (Thìn)": "Ngọ",
+            "tháng 4 (Tỵ)": "Mùi",
+            "tháng 5 (Ngọ)": "Dần",
+            "tháng 6 (Mùi)": "Mão",
+            "tháng 7 (Thân)": "Thìn",
+            "tháng 8 (Dậu)": "Hợi",
+            "tháng 9 (Tuất)": "Tý",
+            "tháng 10 (Hợi)": "Sửu",
+            "tháng 11 (Tý)": "Thân",
+            "tháng 12 (Sửu)": "Dậu"
+          },
+          "ghiChuBang": "khóa = chi THÁNG (tháng 1 = Dần …), giá trị = chi mang \"流星火煞\" (chú nhỏ 星命溯源 卷2: \"一家大煞正戌二巳…十二酉\") — ngữ cảnh là LUẬN HẠNH HẠN của hệ thần số, không nói gặp ở trụ nào."
+        },
+        "cachDoc": "流星火煞: theo THÁNG SINH → chi; (chú nhỏ còn nêu \"大戾月宫符\": tháng 1 Ngọ, tháng 2 Mùi … đếm thuận tới Tỵ). 天火煞: điều kiện trên cả lá số (寅午戌 toàn + can có 丙丁 + không Thủy). 神峰通考: \"火煞\" = Hỏa làm THẤT SÁT của ngày can (không phải sát tên riêng).",
+        "thiDuKiemDuoc": null,
+        "ghiChu": "Ngữ cảnh 星命溯源: 果老 luận hạn (限行井木…又加流星火煞) → là sát của hệ THẦN SÁT TINH TÚ dùng theo tháng, có thể dùng cho tứ trụ nếu chủ dự án chấp nhận; \"Hỏa Sát\" trong danh sách có thể là 天火煞 (đã nạp) — không tự chọn.",
+        "lienQuan": "than-sat-vn-nghien-cuu.json khongTimThay[A6]; chuong[thienHoaSat]"
+      },
+      {
+        "id": "thienQuan",
+        "ten": "Thiên Quan (天官 / 天官貴人)",
+        "tenHan": "天官貴 / 天官貴人",
+        "trangThai": "có bảng rõ (CAN → chi) — 2 nguồn cổ thư; khóa khác nhau: 五行精紀 theo can của NGƯỜI (năm), 選擇紀要 theo can NGÀY",
+        "trich": [
+          "【陰官貴】一名天官貴，又稱文星貴，就官報祿\n\n甲戀金雞乙愛猴，丁豬丙鼠己寅頭，戊尋玉兔庚壬馬，辛癸逢蛇官未休。\n\n三命鈴雲：若人遇之，主官爵崇高，聲華顯赫，天官貴以五虎六遁謂為甲用，辛為官，未上遁見辛，餘彷此，又名官貴堂，有訣在友神類。天官遁官遁甲入羊群，乙守青龍丁虎奔，丙向蛇頭庚逐亥，辛猴己狗戊牛存，壬人本向酉位上，六癸即隨入馬村，別有兩般為貴處，再將壬癸季交輪。\n\n三命鈴雲：若人遇之，主名望高貴，三命皆乘旺相之位，行年至此，亦主遷升。",
+          "==天干正官<sub>一名天官貴人。陽干陰干克，陰干陽干克，陽數八，陰數六，取克我者是。</sub>==\n甲官辛兮乙官庚。丙癸丁壬壬己亨。\n\n癸戊戊乙己甲上。庚丁辛丙自光榮。\n\n{{*|《神殺起例》曰：「隨干官星曰天官貴人。如酉中有辛，甲之官也。故甲日酉。申中有庚，乙之官也。故乙日申。子中有癸，丙之官也。故丙日子。亥中有壬，丁之官也。故丁日亥。卯中有乙，戊之官也。故戊日卯。寅中有甲，己之官也。故己日寅。午中有丁，庚之官也。故庚日午。巳中有丙，辛之官也。故辛日巳。丑ㆍ未中有己，壬之官也。故壬日丑ㆍ未。辰ㆍ戌中有戊ㆍ癸之官也。故癸日辰ㆍ戌。不取五鼠遯者，伏藏者爲貴，爲官。顯露者爲克，爲伐也。}}",
+          "《天官貴人》\n\n謂官星所居之地，出本旬遁見，如甲人以辛為官星，\n本旬遁得辛未，乙人遁得庚辰，丙人遁得癸巳之例。\n十干官星坐天乙貴人，如甲人見辛未，丙見癸巳，謂\n之貴人，頭上戴官星，更得印綬，祿貴全見，天元清秀，\n不反傷納音尤吉，有反傷衝剋不順，無氣，則天官惡\n而吉去矣。一名「官貴堂格。」"
+        ],
+        "nguon": [
+          {
+            "ten": "五行精紀",
+            "url": "https://zh.wikisource.org/wiki/五行精紀",
+            "revid": 10494296,
+            "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+            "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "【陰官貴】一名天官貴，又稱文星貴，就官報祿\n\n甲戀金雞乙愛猴，丁豬丙鼠己寅頭，戊尋玉兔庚壬馬，辛癸逢蛇官未休。\n\n三命鈴雲：若人遇之，主官爵崇高，聲華顯赫，天官貴以五虎六遁謂為甲用，辛為官，未上遁見辛，餘彷此，又名官貴堂，有訣在友神類。天官遁官遁甲入羊群，乙守青龍丁虎奔，丙向蛇頭庚逐亥，辛猴己狗戊牛存，壬人本向酉位上，六癸即隨入馬村，別有兩般為貴處，再將壬癸季交輪。\n\n三命鈴雲：若人遇之，主名望高貴，三命皆乘旺相之位，行年至此，亦主遷升。",
+            "dong": "3788-3794"
+          },
+          {
+            "ten": "選擇紀要/上編",
+            "url": "https://zh.wikisource.org/wiki/選擇紀要/上編",
+            "revid": 2413814,
+            "tapTinRaw": "raw/than-sat-co-thu-web/05-tuyen-trach-ky-yeu-thuong-bien.wiki.txt",
+            "sha256": "dacc90e7cdc7f38bac3dd32093a4fd4ef1e90e94b696c4e5b05907fbf240f8b5",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "==天干正官<sub>一名天官貴人。陽干陰干克，陰干陽干克，陽數八，陰數六，取克我者是。</sub>==\n甲官辛兮乙官庚。丙癸丁壬壬己亨。\n\n癸戊戊乙己甲上。庚丁辛丙自光榮。\n\n{{*|《神殺起例》曰：「隨干官星曰天官貴人。如酉中有辛，甲之官也。故甲日酉。申中有庚，乙之官也。故乙日申。子中有癸，丙之官也。故丙日子。亥中有壬，丁之官也。故丁日亥。卯中有乙，戊之官也。故戊日卯。寅中有甲，己之官也。故己日寅。午中有丁，庚之官也。故庚日午。巳中有丙，辛之官也。故辛日巳。丑ㆍ未中有己，壬之官也。故壬日丑ㆍ未。辰ㆍ戌中有戊ㆍ癸之官也。故癸日辰ㆍ戌。不取五鼠遯者，伏藏者爲貴，爲官。顯露者爲克，爲伐也。}}",
+            "dong": "313-318"
+          },
+          {
+            "ten": "欽定古今圖書集成/博物彙編/藝術典/第604卷 (星命部·三命通會十二)",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第604卷",
+            "revid": 1942567,
+            "tapTinRaw": "raw/than-sat-co-thu-web/03-do-thu-trung-nghe-thuat-dien-q604.render.txt",
+            "sha256": "63a00dcc2ee2b586b1e0101b436fe9edd67a7a5a06b6ec1a3e79fd32590cfc04",
+            "ngayTai": "2026-12-27",
+            "loai": "bản dựng Wikisource (action=parse → html → text, đợt 2)",
+            "ghiChu": "revid là của trang wiki; nội dung lấy qua action=parse (trang dùng thẻ <pages>); file .wiki.txt của trang chỉ là bản nhúng ~400 byte.",
+            "trich": "《天官貴人》\n\n謂官星所居之地，出本旬遁見，如甲人以辛為官星，\n本旬遁得辛未，乙人遁得庚辰，丙人遁得癸巳之例。\n十干官星坐天乙貴人，如甲人見辛未，丙見癸巳，謂\n之貴人，頭上戴官星，更得印綬，祿貴全見，天元清秀，\n不反傷納音尤吉，有反傷衝剋不順，無氣，則天官惡\n而吉去矣。一名「官貴堂格。」",
+            "dong": "260-267"
+          }
+        ],
+        "bang": {
+          "thienQuan_theoCanNam_nguHanhTinhKy": {
+            "Giáp": "Dậu",
+            "Ất": "Thân",
+            "Đinh": "Hợi",
+            "Bính": "Tý",
+            "Kỷ": "Dần",
+            "Mậu": "Mão",
+            "Canh": "Ngọ",
+            "Nhâm": "Ngọ",
+            "Tân": "Tỵ",
+            "Quý": "Tỵ"
+          },
+          "thienQuan_theoCanNgay_tuyenTrachKyYeu": {
+            "Giáp": "Dậu",
+            "Ất": "Thân",
+            "Bính": "Tý",
+            "Đinh": "Hợi",
+            "Mậu": "Mão",
+            "Kỷ": "Dần",
+            "Canh": "Ngọ",
+            "Tân": "Tỵ",
+            "Nhâm": "Sửu/Mùi",
+            "Quý": "Thìn/Tuất"
+          },
+          "ghiChuBang": "bảng 1 giải mã từ口诀 五行精紀 (con giáp → chi); bảng 2 cắt từ 《神殺起例》 của 選擇紀要 (minh văn, cặp can chi của 天干正官). So cơ học 10 can: khớp 8/10 (lệch: Nhâm: Ngọ ↔ Sửu/Mùi, Quý: Tỵ ↔ Thìn/Tuất)."
+        },
+        "cachDoc": "五行精紀 (口诀 \"甲戀金雞乙愛猴…\"): can của NGƯỜI (năm) → chi; chú thích \"以五虎六遁謂為甲用，辛為官，未上遁見辛\" (quan của can năm, tìm bằng ngũ hổ đốn). 選擇紀要 (sách chọn ngày): \"隨干官星曰天官貴人\" theo can NGÀY (chi có can là CHÍNH QUAN của can ngày). 三命通會 卷12 (q604): \"官星所居之地，出本旬遁見\" — 甲人 本旬遁得辛未, 乙人 遁得庚辰, 丙人 遁得癸巳 → kết quả là CẶP CAN CHI (không chỉ chi).",
+        "thiDuKiemDuoc": "如酉中有辛，甲之官也。故甲日酉。",
+        "ghiChu": "Đã có trong than-sat-co-thu.json chuong[thienQuan] từ 三命通會 卷5 (xem lại để tránh trùng); đợt 3 bổ sung 2 bảng cổ thư khác. Bảng chọn ngày 天官 (lichngaytot/ptm) là trạch nhật — KHÔNG dùng.",
+        "lienQuan": "chuong[thienQuan]; than-sat-vn-nghien-cuu.json thanSat.thienQuan / themNgoaiDanhSach.thienQuy"
+      },
+      {
+        "id": "thienPhu",
+        "ten": "Thiên Phú",
+        "tenHan": "天富",
+        "trangThai": "chỉ nhắc tên — không có bảng tứ trụ",
+        "trich": [
+          "滿為土瘟為四利喪門又為天富小吉",
+          "田宅宫天富星",
+          "欄駕經天富星田宅者天富所司"
+        ],
+        "nguon": [
+          {
+            "ten": "欽定協紀辨方書 (四庫全書本)/卷04",
+            "url": "https://zh.wikisource.org/wiki/欽定協紀辨方書_(四庫全書本)/卷04",
+            "revid": 787340,
+            "tapTinRaw": "raw/than-sat-dot3/06-hiep-ky-bien-phuong-thu-q04.wiki.txt",
+            "sha256": "8782423ab87161f9e60c8b2ee23609bbc1c05bd71f9e85804910d09d46bfb922",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 3)",
+            "trich": "滿為土瘟為四利喪門又為天富小吉",
+            "dong": "46"
+          },
+          {
+            "ten": "張果星宗",
+            "url": "https://zh.wikisource.org/wiki/張果星宗",
+            "revid": 1378614,
+            "tapTinRaw": "raw/than-sat-dot3/01-truong-qua-tinh-to.wiki.txt",
+            "sha256": "76d337da01356290cf583d657d269fc1ee78fbd21c8d2912ed3e514411dcf524",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 3)",
+            "trich": "田宅宫天富星",
+            "dong": "1527"
+          },
+          {
+            "ten": "星學大成 (四庫全書本)/卷06",
+            "url": "https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/卷06",
+            "revid": 626736,
+            "tapTinRaw": "raw/than-sat-dot3/07-tinh-hoc-dai-thanh-q06.wiki.txt",
+            "sha256": "00181e0699c507b651ec412f40b02c338c6eac4c1e5ad263d09f30af2935fe72",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 3)",
+            "trich": "欄駕經天富星田宅者天富所司",
+            "dong": "95"
+          }
+        ],
+        "bang": null,
+        "cachDoc": "天富 chỉ gặp: (1) 協紀辨方書 (trạch nhật: ngày 滿 mang 天富); (2) 張果星宗/星學大成: 天富 = tên sao của cung 田宅 (thần số tinh tú). Không có thần sát tứ trụ tên 天富 trong cổ thư đã quét.",
+        "thiDuKiemDuoc": null,
+        "ghiChu": "Tên \"Thiên Phú\" cần chủ dự án cung cấp chữ Hán; nếu là 天富 thì không có bảng tứ trụ (chỉ bảng chọn ngày \"Sao tốt Thiên Phú\" của lichngaytot — đã có đợt 2)."
+      },
+      {
+        "id": "thienPhuc",
+        "ten": "Thiên Phúc (天福 / 天福貴人)",
+        "tenHan": "天福贵人",
+        "trangThai": "có口诀 cổ thư (bảng đã dựng đợt 1: chuong[thienPhuc]); đợt 3 thêm 1 dị bản (圖書集成) và 1 định nghĩa khác (福星貴人 của 選擇紀要)",
+        "trich": [
+          "谓官星坐处，见禄如人，有官有禄，莫非天福。甲生人以\n辛为官，辛禄在酉，是以甲人见酉，乙人见申之例。甲用辛官，\n柱有辛酉，更得福神助之，生旺有气为佳。一名禄干福神，遇\n者主科名巍峨，官职尊崇，多掌丝纶文翰之美。",
+          "《天福貴人》\n\n謂官星坐處見祿，如人有官得祿，莫非天福，甲生人\n以辛為官，辛祿在酉，是以甲人見酉，乙人見申之例。\n甲用辛官，柱有辛酉，更得福神助之，生旺有氣為佳，\n一名祿干福神，遇者主科名巍峨，官職尊崇，多掌絲\n綸文翰之美。",
+          "{{*|《起例》曰：「日干生時干曰福星貴人。如甲日寅時爲丙寅，乙日丑時，亥時必爲丁丑，丁亥，皆本日日干食神子孫也。子孫爲寶爻，故曰福星貴人。然多見則洩氣。」}}"
+        ],
+        "nguon": [
+          {
+            "ten": "三命通會/卷五",
+            "url": "https://zh.wikisource.org/wiki/三命通會/卷五",
+            "revid": 2706483,
+            "tapTinRaw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-5.wiki.txt",
+            "sha256": "df0446bc9ff7651a91fc866de1eb4f86dec4b045b95cbbd777b1fec70e51f139",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 1)",
+            "trich": "谓官星坐处，见禄如人，有官有禄，莫非天福。甲生人以\n辛为官，辛禄在酉，是以甲人见酉，乙人见申之例。甲用辛官，\n柱有辛酉，更得福神助之，生旺有气为佳。一名禄干福神，遇\n者主科名巍峨，官职尊崇，多掌丝纶文翰之美。",
+            "dong": "151-154"
+          },
+          {
+            "ten": "欽定古今圖書集成/博物彙編/藝術典/第604卷 (星命部·三命通會十二)",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第604卷",
+            "revid": 1942567,
+            "tapTinRaw": "raw/than-sat-co-thu-web/03-do-thu-trung-nghe-thuat-dien-q604.render.txt",
+            "sha256": "63a00dcc2ee2b586b1e0101b436fe9edd67a7a5a06b6ec1a3e79fd32590cfc04",
+            "ngayTai": "2026-12-27",
+            "loai": "bản dựng Wikisource (action=parse → html → text, đợt 2)",
+            "ghiChu": "revid là của trang wiki; nội dung lấy qua action=parse (trang dùng thẻ <pages>); file .wiki.txt của trang chỉ là bản nhúng ~400 byte.",
+            "trich": "《天福貴人》\n\n謂官星坐處見祿，如人有官得祿，莫非天福，甲生人\n以辛為官，辛祿在酉，是以甲人見酉，乙人見申之例。\n甲用辛官，柱有辛酉，更得福神助之，生旺有氣為佳，\n一名祿干福神，遇者主科名巍峨，官職尊崇，多掌絲\n綸文翰之美。",
+            "dong": "250-256"
+          },
+          {
+            "ten": "選擇紀要/上編",
+            "url": "https://zh.wikisource.org/wiki/選擇紀要/上編",
+            "revid": 2413814,
+            "tapTinRaw": "raw/than-sat-co-thu-web/05-tuyen-trach-ky-yeu-thuong-bien.wiki.txt",
+            "sha256": "dacc90e7cdc7f38bac3dd32093a4fd4ef1e90e94b696c4e5b05907fbf240f8b5",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "{{*|《起例》曰：「日干生時干曰福星貴人。如甲日寅時爲丙寅，乙日丑時，亥時必爲丁丑，丁亥，皆本日日干食神子孫也。子孫爲寶爻，故曰福星貴人。然多見則洩氣。」}}",
+            "dong": "311"
+          }
+        ],
+        "bang": {
+          "thienPhuc_2CanMinhVan_tamMinhThongHoi": {
+            "Giáp": "Dậu",
+            "Ất": "Thân"
+          },
+          "ghiChuBang": "văn bản chỉ nêu thẳng 甲人見酉 (辛祿在酉), 乙人見申; 8 can còn lại đã suy từ口诀 金鼎神秘賦 ở chuong[thienPhuc].bangTra (đợt 1) — không lặp lại ở đây."
+        },
+        "cachDoc": "天福貴人 = nơi CHÍNH QUAN của can (năm) có LỘC (\"官星坐处，见禄\"; \"一名禄干福神\"). 選擇紀要: 福星貴人 = can giờ SINH can ngày (định nghĩa khác, trạch nhật).",
+        "thiDuKiemDuoc": "甲生人以\n辛为官，辛禄在酉，是以甲人见酉，乙人见申之例。",
+        "ghiChu": "Đã có trong chuong[thienPhuc] (三命通會 卷5, revid 2706483). Bảng chọn ngày \"Sao tốt Thiên Phúc\" (lichngaytot) là trạch nhật — không dùng.",
+        "lienQuan": "chuong[thienPhuc]; thanSat.thienPhuc"
+      }
+    ],
+    "moNeo": [
+      {
+        "id": "nhatHinhSat",
+        "ten": "Nhật Hình Sát",
+        "tenHan": "日刑煞",
+        "trangThai": "có口诀; bản 圖書集成 nói rõ đích = CUNG (命宮/三合/對宮); cách đếm vẫn chưa đọc duy nhất",
+        "trich": [
+          "日刑煞。以本生日上数甲子，本日干住。阳干顺数，阴干\n逆数。若在命宫，主极刑；三合，主徒配；对宫，主外死。",
+          "日刑殺：　以本生日上數甲，至本日干住，陽干順數，\n陰干逆數。若在命宮主極刑。三合主徒，配對宮主外\n死。",
+          "凡命帶日刑主嫫妻"
+        ],
+        "nguon": [
+          {
+            "ten": "三命通會/卷三",
+            "url": "https://zh.wikisource.org/wiki/三命通會/卷三",
+            "revid": 2184219,
+            "tapTinRaw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-3.wiki.txt",
+            "sha256": "2de8fc1bf46eb4ecc5436b6cece6d4a06e56330565f3aa6e4cfaa581f5b0488e",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 1)",
+            "trich": "日刑煞。以本生日上数甲子，本日干住。阳干顺数，阴干\n逆数。若在命宫，主极刑；三合，主徒配；对宫，主外死。",
+            "dong": "991-992"
+          },
+          {
+            "ten": "欽定古今圖書集成/博物彙編/藝術典/第601卷 (星命部·三命通會九)",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第601卷",
+            "revid": 1942564,
+            "tapTinRaw": "raw/than-sat-co-thu-web/03-do-thu-trung-nghe-thuat-dien-q601.render.txt",
+            "sha256": "91e78670f7ff4bb184d93f226b1439de0c2bf3cb01026c7bfc52aff8e6b002e1",
+            "ngayTai": "2026-12-27",
+            "loai": "bản dựng Wikisource (action=parse → html → text, đợt 2)",
+            "ghiChu": "revid là của trang wiki; nội dung lấy qua action=parse (trang dùng thẻ <pages>); file .wiki.txt của trang chỉ là bản nhúng ~400 byte.",
+            "trich": "日刑殺：　以本生日上數甲，至本日干住，陽干順數，\n陰干逆數。若在命宮主極刑。三合主徒，配對宮主外\n死。",
+            "dong": "113-115"
+          },
+          {
+            "ten": "五行精紀",
+            "url": "https://zh.wikisource.org/wiki/五行精紀",
+            "revid": 10494296,
+            "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+            "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "凡命帶日刑主嫫妻",
+            "dong": "7477"
+          }
+        ],
+        "cachDocUngCu": [
+          "Neo = TRỤ NGÀY (\"以本生日上数甲子，至本日干住\"): từ ngày sinh đếm 甲子,乙丑… tới can của ngày thì dừng → vị trí A; từ A đếm tiếp, dương can THUẬN, âm can NGHỊCH → vị trí B (văn bản không nói đếm bao nhiêu, không nói tới đâu thì dừng).",
+          "Đích: bản 圖書集成 (q601) và bản Wikisource đều viết \"若在命宮主極刑\" … tam hợp thì bị đồ đày, cung đối thì chết nơi xa → B phải rơi vào MỆNH CUNG / tam hợp / đối cung của hệ 12 cung — KHÔNG phải trụ nào trong tứ trụ."
+        ],
+        "ghiChu": "Hai bản chữ 三命通會 (Wikisource 卷三; 圖書集成 q601) trùng nội dung; 五行精紀 chỉ có câu \"凡命帶日刑主嫫妻\" (không cách tra). Không tìm thấy chú giải nào nói rõ số bước đếm."
+      },
+      {
+        "id": "luuHuyetSat",
+        "ten": "Lưu Huyết Sát",
+        "tenHan": "流血煞 / 流血神",
+        "trangThai": "có口诀 ở 3 bản; đích = CUNG (命宮/三合/對宮) — rõ; cách đếm \"tháng → năm\" vẫn chưa đọc duy nhất",
+        "trich": [
+          "流血煞。以本生月起，子顺数至本年住。若在命宫、三合、\n对宫、主痈疽，庶人徒配，妇人产厄。",
+          "流血殺　以本生月起子，順數至本年住。若在命宮\n三合對宮，主癰疽，庶人徒配，婦人產厄",
+          "以本生月起子，順數至本年住，若在命宮三合對宮，主癰疽，庶人刑，婦人發。"
+        ],
+        "nguon": [
+          {
+            "ten": "三命通會/卷三",
+            "url": "https://zh.wikisource.org/wiki/三命通會/卷三",
+            "revid": 2184219,
+            "tapTinRaw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-3.wiki.txt",
+            "sha256": "2de8fc1bf46eb4ecc5436b6cece6d4a06e56330565f3aa6e4cfaa581f5b0488e",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 1)",
+            "trich": "流血煞。以本生月起，子顺数至本年住。若在命宫、三合、\n对宫、主痈疽，庶人徒配，妇人产厄。",
+            "dong": "994-995"
+          },
+          {
+            "ten": "欽定古今圖書集成/博物彙編/藝術典/第601卷 (星命部·三命通會九)",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第601卷",
+            "revid": 1942564,
+            "tapTinRaw": "raw/than-sat-co-thu-web/03-do-thu-trung-nghe-thuat-dien-q601.render.txt",
+            "sha256": "91e78670f7ff4bb184d93f226b1439de0c2bf3cb01026c7bfc52aff8e6b002e1",
+            "ngayTai": "2026-12-27",
+            "loai": "bản dựng Wikisource (action=parse → html → text, đợt 2)",
+            "ghiChu": "revid là của trang wiki; nội dung lấy qua action=parse (trang dùng thẻ <pages>); file .wiki.txt của trang chỉ là bản nhúng ~400 byte.",
+            "trich": "流血殺　以本生月起子，順數至本年住。若在命宮\n三合對宮，主癰疽，庶人徒配，婦人產厄",
+            "dong": "117-118"
+          },
+          {
+            "ten": "五行精紀",
+            "url": "https://zh.wikisource.org/wiki/五行精紀",
+            "revid": 10494296,
+            "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+            "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "以本生月起子，順數至本年住，若在命宮三合對宮，主癰疽，庶人刑，婦人發。",
+            "dong": "6306"
+          }
+        ],
+        "cachDocUngCu": [
+          "Neo = THÁNG SINH và NĂM SINH (\"以本生月起子，順數至本年住\"): đặt Tý lên tháng sinh, đi thuận (mỗi tháng/năm một chi?) tới năm sinh → vị trí.",
+          "Đích (cả 3 bản): \"若在命宮、三合、對宮\" → MỆNH CUNG, tam hợp, đối cung của hệ 12 cung; không nói tới trụ."
+        ],
+        "ghiChu": "五行精紀 卷23 gọi là 流血神, dị bản nhỏ (\"庶人刑，婦人發\" so với \"庶人徒配，婦人產厄\")."
+      },
+      {
+        "id": "kiemPhongSat",
+        "ten": "Kiếm Phong Sát",
+        "tenHan": "剑锋煞",
+        "trangThai": "có bảng旬 rõ; bản 圖書集成 nói \"甲子旬人\" → neo = tuần của NĂM; đích = CUNG",
+        "trich": [
+          "剑锋煞。甲子旬剑辰锋戌，甲午旬剑戌锋辰，甲寅旬剑午\n锋申，甲申旬剑子锋寅，甲辰旬剑申锋午，甲戌旬剑寅锋子。\n随在各宫断，如第五宫露，损子；第四宫露，损田宅。",
+          "《劍鋒殺》：　甲子旬人劍辰鋒戌，甲午旬劍戌鋒辰，甲\n寅旬劍午鋒申，甲申旬劍子鋒寅，甲辰旬劍申鋒午，\n甲戌旬劍寅鋒子，隨在各宮斷。如第七宮損妻子，第\n四宮損田宅。"
+        ],
+        "nguon": [
+          {
+            "ten": "三命通會/卷三",
+            "url": "https://zh.wikisource.org/wiki/三命通會/卷三",
+            "revid": 2184219,
+            "tapTinRaw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-3.wiki.txt",
+            "sha256": "2de8fc1bf46eb4ecc5436b6cece6d4a06e56330565f3aa6e4cfaa581f5b0488e",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 1)",
+            "trich": "剑锋煞。甲子旬剑辰锋戌，甲午旬剑戌锋辰，甲寅旬剑午\n锋申，甲申旬剑子锋寅，甲辰旬剑申锋午，甲戌旬剑寅锋子。\n随在各宫断，如第五宫露，损子；第四宫露，损田宅。",
+            "dong": "997-999"
+          },
+          {
+            "ten": "欽定古今圖書集成/博物彙編/藝術典/第601卷 (星命部·三命通會九)",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第601卷",
+            "revid": 1942564,
+            "tapTinRaw": "raw/than-sat-co-thu-web/03-do-thu-trung-nghe-thuat-dien-q601.render.txt",
+            "sha256": "91e78670f7ff4bb184d93f226b1439de0c2bf3cb01026c7bfc52aff8e6b002e1",
+            "ngayTai": "2026-12-27",
+            "loai": "bản dựng Wikisource (action=parse → html → text, đợt 2)",
+            "ghiChu": "revid là của trang wiki; nội dung lấy qua action=parse (trang dùng thẻ <pages>); file .wiki.txt của trang chỉ là bản nhúng ~400 byte.",
+            "trich": "《劍鋒殺》：　甲子旬人劍辰鋒戌，甲午旬劍戌鋒辰，甲\n寅旬劍午鋒申，甲申旬劍子鋒寅，甲辰旬劍申鋒午，\n甲戌旬劍寅鋒子，隨在各宮斷。如第七宮損妻子，第\n四宮損田宅。",
+            "dong": "118-121"
+          }
+        ],
+        "cachDocUngCu": [
+          "Neo = TUẦN: bản 圖書集成 (q601) viết \"甲子旬人\" (người thuộc tuần甲子 → trụ NĂM); bản Wikisource 卷三 chỉ viết \"甲子旬\" (không nói trụ nào). Cách đọc khác vẫn khả dĩ: tuần của NGÀY (theo lệ 十惡大敗 \"以日上见之\" — không có trong đoạn này).",
+          "Đích = \"隨在各宮斷\": chi 剑/鋒 nằm ở CUNG nào (q601: cung thứ 7 tổn vợ con, cung thứ 4 tổn điền trạch; Wikisource: cung thứ 5 tổn con, cung thứ 4 tổn điền trạch) → cần hệ 12 cung."
+        ],
+        "ghiChu": "Không tìm thấy chú giải \"旬 của trụ nào\" trong bất kỳ cổ thư đã quét; bằng chứng gián tiếp duy nhất là chữ 人 trong bản 圖書集成."
+      },
+      {
+        "id": "cuongDucSat",
+        "ten": "Tân Đức Sát",
+        "tenHan": "旌德煞",
+        "trangThai": "CÓ chú giải rõ: 五行精紀 viết \"寅午戌月丙日时\" → neo = THÁNG; đích = can NGÀY/GIỜ",
+        "trich": [
+          "有旌德煞，如寅午戌、丙日进，亥卯未、甲日时，申子辰、\n壬日时，巳酉丑、庚日时。",
+          "【旌德】\n\n寅午戌月丙日时巳酉丑月庚日时申子辰月壬日时亥卯未月甲日时",
+          "【又旌德】三合见本干合\n\n寅午戌人见辛巳酉丑人见乙申子辰人见丁亥卯未人见己\n\n主生英俊，生时犯之，更在太岁三六合上，更中气后尤紧。",
+          "有旌德煞，如寅午戌丙日時，亥卯\n未甲日時，有旌鉞煞，如寅午戌寅時，亥卯未亥時之\n類。又寅午戌見辛，亥卯未見己之類，亦謂之旌德煞。"
+        ],
+        "nguon": [
+          {
+            "ten": "三命通會/卷三",
+            "url": "https://zh.wikisource.org/wiki/三命通會/卷三",
+            "revid": 2184219,
+            "tapTinRaw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-3.wiki.txt",
+            "sha256": "2de8fc1bf46eb4ecc5436b6cece6d4a06e56330565f3aa6e4cfaa581f5b0488e",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 1)",
+            "trich": "有旌德煞，如寅午戌、丙日进，亥卯未、甲日时，申子辰、\n壬日时，巳酉丑、庚日时。",
+            "dong": "488-489"
+          },
+          {
+            "ten": "五行精紀",
+            "url": "https://zh.wikisource.org/wiki/五行精紀",
+            "revid": 10494296,
+            "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+            "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "【旌德】\n\n寅午戌月丙日时巳酉丑月庚日时申子辰月壬日时亥卯未月甲日时",
+            "dong": "3890-3892"
+          },
+          {
+            "ten": "五行精紀",
+            "url": "https://zh.wikisource.org/wiki/五行精紀",
+            "revid": 10494296,
+            "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+            "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "【又旌德】三合见本干合\n\n寅午戌人见辛巳酉丑人见乙申子辰人见丁亥卯未人见己\n\n主生英俊，生时犯之，更在太岁三六合上，更中气后尤紧。",
+            "dong": "3900-3904"
+          },
+          {
+            "ten": "欽定古今圖書集成/博物彙編/藝術典/第599卷 (星命部·三命通會七)",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第599卷",
+            "revid": 1942562,
+            "tapTinRaw": "raw/than-sat-co-thu-web/03-do-thu-trung-nghe-thuat-dien-q599.render.txt",
+            "sha256": "e403e834d9d8085688afbc3883b21fbe42c1acb4d7a1f2faeb50023701620f5e",
+            "ngayTai": "2026-12-27",
+            "loai": "bản dựng Wikisource (action=parse → html → text, đợt 2)",
+            "ghiChu": "revid là của trang wiki; nội dung lấy qua action=parse (trang dùng thẻ <pages>); file .wiki.txt của trang chỉ là bản nhúng ~400 byte.",
+            "trich": "有旌德煞，如寅午戌丙日時，亥卯\n未甲日時，有旌鉞煞，如寅午戌寅時，亥卯未亥時之\n類。又寅午戌見辛，亥卯未見己之類，亦謂之旌德煞。",
+            "dong": "670-672"
+          }
+        ],
+        "cachDocUngCu": [
+          "五行精紀 (rõ nhất): nhóm chi của THÁNG (寅午戌月) → can NGÀY hoặc GIỜ (丙日時); 巳酉丑月 → 庚; 申子辰月 → 壬; 亥卯未月 → 甲.",
+          "三命通會 (cả 2 bản) chỉ viết \"寅午戌、丙日时\" — không nói 月 hay 人; bản 圖書集成 rút gọn còn 2 nhóm.",
+          "又旌德: nhóm chi của NGƯỜI (năm) → can hợp của chính can (Dần-Ngọ-Tuất thấy Tân …); \"生时犯之，更在太岁三六合上，更中气后尤紧\"."
+        ],
+        "ghiChu": "Câu 五行精紀 giải rõ mối neo mà đợt 2 để mở: THÁNG."
+      },
+      {
+        "id": "cuongVietSat",
+        "ten": "Tân Việt Sát (loại 1)",
+        "tenHan": "旌钺煞",
+        "trangThai": "CÓ chú giải rõ: 五行精紀 viết \"寅午戌人寅时\" → neo = chi NĂM; đích = chi GIỜ",
+        "trich": [
+          "有旌钺煞，如寅午戌、寅时，亥卯未、亥时，甲子辰、申\n时，巳酉丑、巳时。",
+          "【旌钺】\n\n寅午戌人寅时巳酉丑人巳时申子辰人申时亥卯未人亥时",
+          "【又旌钺】子午卯酉见金人\n\n寅卯辰人见癸酉巳午未人见癸卯申酉戌人见戊子亥子丑人见戊午\n\n乃四时专主诛戮之神，庶人主徙配，克本命主恶死。",
+          "有旌鉞煞，如寅午戌寅時，亥卯未亥時之\n類。"
+        ],
+        "nguon": [
+          {
+            "ten": "三命通會/卷三",
+            "url": "https://zh.wikisource.org/wiki/三命通會/卷三",
+            "revid": 2184219,
+            "tapTinRaw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-3.wiki.txt",
+            "sha256": "2de8fc1bf46eb4ecc5436b6cece6d4a06e56330565f3aa6e4cfaa581f5b0488e",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 1)",
+            "trich": "有旌钺煞，如寅午戌、寅时，亥卯未、亥时，甲子辰、申\n时，巳酉丑、巳时。",
+            "dong": "491-492"
+          },
+          {
+            "ten": "五行精紀",
+            "url": "https://zh.wikisource.org/wiki/五行精紀",
+            "revid": 10494296,
+            "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+            "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "【旌钺】\n\n寅午戌人寅时巳酉丑人巳时申子辰人申时亥卯未人亥时",
+            "dong": "3894-3896"
+          },
+          {
+            "ten": "五行精紀",
+            "url": "https://zh.wikisource.org/wiki/五行精紀",
+            "revid": 10494296,
+            "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+            "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "【又旌钺】子午卯酉见金人\n\n寅卯辰人见癸酉巳午未人见癸卯申酉戌人见戊子亥子丑人见戊午\n\n乃四时专主诛戮之神，庶人主徙配，克本命主恶死。",
+            "dong": "3906-3910"
+          },
+          {
+            "ten": "欽定古今圖書集成/博物彙編/藝術典/第599卷 (星命部·三命通會七)",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第599卷",
+            "revid": 1942562,
+            "tapTinRaw": "raw/than-sat-co-thu-web/03-do-thu-trung-nghe-thuat-dien-q599.render.txt",
+            "sha256": "e403e834d9d8085688afbc3883b21fbe42c1acb4d7a1f2faeb50023701620f5e",
+            "ngayTai": "2026-12-27",
+            "loai": "bản dựng Wikisource (action=parse → html → text, đợt 2)",
+            "ghiChu": "revid là của trang wiki; nội dung lấy qua action=parse (trang dùng thẻ <pages>); file .wiki.txt của trang chỉ là bản nhúng ~400 byte.",
+            "trich": "有旌鉞煞，如寅午戌寅時，亥卯未亥時之\n類。",
+            "dong": "671-672"
+          }
+        ],
+        "cachDocUngCu": [
+          "五行精紀: nhóm chi của NGƯỜI (năm) → chi GIỜ (Dần-Ngọ-Tuất → Dần; Tỵ-Dậu-Sửu → Tỵ; Thân-Tý-Thìn → Thân; Hợi-Mão-Mùi → Hợi).",
+          "三命通會 (2 bản): \"寅午戌、寅时\" — không nói 人/月.",
+          "【又旌钺】 (loại 2, đã có đợt 2): Dần-Mão-Thìn thấy Quý Dậu … (năm → cặp can chi)."
+        ],
+        "ghiChu": "五行精紀 còn dẫn 神白經: \"一神主旌德，五世不贫穷，内有旌铖杀，将相及三公\" (đoạn nằm giữa hai mục 【旌德】 và 【又旌德】)."
+      },
+      {
+        "id": "thuyNiSat",
+        "ten": "Thủy Nịch Sát",
+        "tenHan": "水溺煞 / 水溺杀",
+        "trangThai": "chỉ định nghĩa điều kiện; \"ba cặp\" là ba CẶP CAN CHI (丙子/癸未/癸丑), không nói ở trụ nào",
+        "trich": [
+          "水溺煞。此煞取丙子、癸未、癸丑上带咸池、金刃、羊刃。\n盖丙子纳音水，又子为水旺之地，未为井宿之居，丑为三河之\n分，更纳音克身，决不可免。古歌云：“动煞克身名颠坠，金\n神羊刃防同位。要知自缢最凶神，戌巳辰亥并寅未。子酉一例\n为凶煞，卯申丑未依前是。大忌空亡兼墓鬼，官符大耗仍须避。\n丙子癸未并癸丑，咸池金煞羊刃畏。五行若更来克身，一死悬\n梁一溺水。”",
+          "【水溺杀】\n\n丙子、癸未、癸丑上，带咸池、金神、羊刃是也。更纳音克身，决不可免。（丑为三可之分、未为井宿之居。）"
+        ],
+        "nguon": [
+          {
+            "ten": "三命通會/卷三",
+            "url": "https://zh.wikisource.org/wiki/三命通會/卷三",
+            "revid": 2184219,
+            "tapTinRaw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-3.wiki.txt",
+            "sha256": "2de8fc1bf46eb4ecc5436b6cece6d4a06e56330565f3aa6e4cfaa581f5b0488e",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 1)",
+            "trich": "水溺煞。此煞取丙子、癸未、癸丑上带咸池、金刃、羊刃。\n盖丙子纳音水，又子为水旺之地，未为井宿之居，丑为三河之\n分，更纳音克身，决不可免。古歌云：“动煞克身名颠坠，金\n神羊刃防同位。要知自缢最凶神，戌巳辰亥并寅未。子酉一例\n为凶煞，卯申丑未依前是。大忌空亡兼墓鬼，官符大耗仍须避。\n丙子癸未并癸丑，咸池金煞羊刃畏。五行若更来克身，一死悬\n梁一溺水。”",
+            "dong": "934-940"
+          },
+          {
+            "ten": "五行精紀",
+            "url": "https://zh.wikisource.org/wiki/五行精紀",
+            "revid": 10494296,
+            "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+            "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "【水溺杀】\n\n丙子、癸未、癸丑上，带咸池、金神、羊刃是也。更纳音克身，决不可免。（丑为三可之分、未为井宿之居。）",
+            "dong": "6170-6172"
+          }
+        ],
+        "cachDocUngCu": [
+          "三命通會: \"取丙子、癸未、癸丑上带咸池、金刃、羊刃\" + \"纳音克身\" → điều kiện trên toàn lá số; 丙子 = nạp âm Thủy, 子 = nơi Thủy vượng, 未 = ở của Tỉnh tú,丑 =Tam Hà.",
+          "五行精紀: \"丙子、癸未、癸丑上，带咸池、金神、羊刃是也。更纳音克身，决不可免\" — cùng nội dung."
+        ],
+        "ghiChu": "Không có bản/chú giải nào nói ba cặp này ở trụ nào (năm/tháng/ngày/giờ); hai bản trùng nhau nên không phân xử được."
+      },
+      {
+        "id": "bonSatNguQuy",
+        "ten": "Tứ Sát / Ngũ Quỷ",
+        "tenHan": "四煞五鬼",
+        "trangThai": "có 3 cách giải nghĩa trong chính cổ thư (mâu thuẫn): 四煞 = 命前四辰 (\"寅申巳亥四衝之刼煞\") hoặc 辰戌丑未; 五鬼 = 命前五辰 (子人見辰, 亥人見卯) 或 \"五行之鬼\"",
+        "trich": [
+          "或逢四煞五鬼六害七傷地網天羅三元九宫福臻成慶禍併危疑扶兮速速抑乃遲遲",
+          "此皆言行運所遇之神煞也命前四辰曰四煞乃寅申巳亥四衝之刼煞也命前五辰曰五鬼乃子人見辰亥人見卯也",
+          "或逢四殺、五鬼、六害、七傷、天羅、地網、三元、九宮，福臻成慶，禍併危疑。\n\n瑩和尚注雲：四殺謂辰戌醜未，王氏注雲：四殺者寅申巳亥四衝之劫者是也五鬼謂五行之鬼",
+          "四惡殺相遇而沒，<按命書四殺或以為四劫殺，或以為辰戌醜未>",
+          "王氏注雲：四殺者寅申巳亥四衝之劫者是也五鬼謂五行之鬼",
+          "(14) Ngũ Quỷ Quan (五鬼關), là những người sanh năm Tý gặp giờ Thìn; năm Sửu gặp giờ Mão; năm Dần gặp giờ Dần; năm Mão gặp giờ Sửu; năm Thìn gặp giờ Tý; năm Tỵ gặp giờ Hợi; năm Ngọ gặp giờ Tuất; năm Mùi gặp giờ Dậu; năm Thân gặp giờ Thân; năm Dậu gặp giờ Mùi; năm Tuất gặp giờ Ngọ, năm Hợi gặp giờ Tỵ, không nên đến gần đàn tràng Giải Oan Bạt Độ, nếu đến gần sẽ sanh tai tật, kỵ nhìn thấy gỗ làm quan tài, mộ địa;"
+        ],
+        "nguon": [
+          {
+            "ten": "三命通會 (四庫全書本)/卷11",
+            "url": "https://zh.wikisource.org/wiki/三命通會_(四庫全書本)/卷11",
+            "revid": 761705,
+            "tapTinRaw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-11.wiki.txt",
+            "sha256": "d1bd610ac7878b19cc5270ccd17ffb213cd3e219611317d0d1621bbb0a09698d",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 1)",
+            "trich": "或逢四煞五鬼六害七傷地網天羅三元九宫福臻成慶禍併危疑扶兮速速抑乃遲遲",
+            "dong": "239"
+          },
+          {
+            "ten": "三命通會 (四庫全書本)/卷11",
+            "url": "https://zh.wikisource.org/wiki/三命通會_(四庫全書本)/卷11",
+            "revid": 761705,
+            "tapTinRaw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-11.wiki.txt",
+            "sha256": "d1bd610ac7878b19cc5270ccd17ffb213cd3e219611317d0d1621bbb0a09698d",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 1)",
+            "trich": "此皆言行運所遇之神煞也命前四辰曰四煞乃寅申巳亥四衝之刼煞也命前五辰曰五鬼乃子人見辰亥人見卯也",
+            "dong": "240"
+          },
+          {
+            "ten": "五行精紀",
+            "url": "https://zh.wikisource.org/wiki/五行精紀",
+            "revid": 10494296,
+            "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+            "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "或逢四殺、五鬼、六害、七傷、天羅、地網、三元、九宮，福臻成慶，禍併危疑。\n\n瑩和尚注雲：四殺謂辰戌醜未，王氏注雲：四殺者寅申巳亥四衝之劫者是也五鬼謂五行之鬼",
+            "dong": "6939-6941"
+          },
+          {
+            "ten": "五行精紀",
+            "url": "https://zh.wikisource.org/wiki/五行精紀",
+            "revid": 10494296,
+            "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+            "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "四惡殺相遇而沒，<按命書四殺或以為四劫殺，或以為辰戌醜未>",
+            "dong": "1280"
+          },
+          {
+            "ten": "五行精紀",
+            "url": "https://zh.wikisource.org/wiki/五行精紀",
+            "revid": 10494296,
+            "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+            "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "王氏注雲：四殺者寅申巳亥四衝之劫者是也五鬼謂五行之鬼",
+            "dong": "6941"
+          },
+          {
+            "ten": "Tự điển Phật học online — mục Quan Sát (36 quan sát trẻ em)",
+            "url": "https://phatgiao.org.vn/tu-dien-phat-hoc-online/quan-sat-k5072.html",
+            "revid": null,
+            "tapTinRaw": "raw/than-sat-dot3/phatgiao-quan-sat.txt",
+            "sha256": "5abd8fc54681399cceb0c59c42ef55907c64b206a07170acf2bb81db77e13e30",
+            "ngayTai": "2026-12-27",
+            "loai": "trang web (curl → html → text, đợt 3)",
+            "tapTinHtml": "raw/than-sat-dot3/phatgiao-quan-sat.html",
+            "sha256Html": "22c5a0495949c02480ac134e739e0f572c85a9936a6b6c3054fda2e97a86cf15",
+            "http": "200",
+            "trich": "(14) Ngũ Quỷ Quan (五鬼關), là những người sanh năm Tý gặp giờ Thìn; năm Sửu gặp giờ Mão; năm Dần gặp giờ Dần; năm Mão gặp giờ Sửu; năm Thìn gặp giờ Tý; năm Tỵ gặp giờ Hợi; năm Ngọ gặp giờ Tuất; năm Mùi gặp giờ Dậu; năm Thân gặp giờ Thân; năm Dậu gặp giờ Mùi; năm Tuất gặp giờ Ngọ, năm Hợi gặp giờ Tỵ, không nên đến gần đàn tràng Giải Oan Bạt Độ, nếu đến gần sẽ sanh tai tật, kỵ nhìn thấy gỗ làm quan tài, mộ địa;",
+            "dong": "56"
+          }
+        ],
+        "cachDocUngCu": [
+          "四庫全書 卷11 (chú nhỏ của 繼善篇): \"命前四辰曰四煞，乃寅申巳亥四衝之刼煞也；命前五辰曰五鬼，乃子人見辰、亥人見卯也\" → neo = chi NĂM (vị trí thứ 4/thứ 5 tính cả chi năm: 子人見辰 = +4). Cũng mục đó: \"或指辰戌丑未為四煞，五行遇尅為五鬼\".",
+          "五行精紀 (瑩和尚注): 四殺 = 辰戌醜未; (王氏注): 四殺 = 寅申巳亥四衝之劫, 五鬼 = 五行之鬼 — KHÔNG cho bảng.",
+          "五行精紀 (chú dẫn \"三曆會同雲\"): 四殺 hoặc là 四劫殺, hoặc là 辰戌醜未.",
+          "Nguồn Việt đối chiếu: phatgiao.org.vn mục (14) Ngũ Quỷ Quan (五鬼關) — bảng 12 chi NĂM → chi GIỜ (xem bangNguQuy_phatgiao)."
+        ],
+        "ghiChu": "Quy tắc 命前五辰 (子→辰, 亥→卯) so với bảng Ngũ Quỷ Quan (五鬼關) của phatgiao: khớp Tý, Ngọ — 2/12 chi (các chi còn lại lệch) — hai nguồn khác hệ (quan sát trẻ em vs. chú 繼善篇); hai bảng五鬼 trong cùng quyển (đã ghi đợt 2) vẫn không phân xử được; không có bản nào nói trụ nào.",
+        "bang": {
+          "nguQuyQuan_chiNam_ra_chiGio_phatgiao": {
+            "Tý": "Thìn",
+            "Sửu": "Mão",
+            "Dần": "Dần",
+            "Mão": "Sửu",
+            "Thìn": "Tý",
+            "Tỵ": "Hợi",
+            "Ngọ": "Tuất",
+            "Mùi": "Dậu",
+            "Thân": "Thân",
+            "Dậu": "Mùi",
+            "Tuất": "Ngọ",
+            "Hợi": "Tỵ"
+          },
+          "ghiChuBang": "khóa = chi NĂM, giá trị = chi GIỜ (nguồn phatgiao.org.vn, mục 14/36 quan sát). So với quy tắc 命前五辰 của 四庫全書 (子人見辰, 亥人見卯 = vị trí thứ 5 tính cả chi năm, tức +4): khớp Tý, Ngọ — 2/12 chi."
+        }
+      },
+      {
+        "id": "baiLocChucMa",
+        "ten": "Bối Lộc Trục Mã",
+        "tenHan": "背禄逐马",
+        "trangThai": "chỉ định nghĩa điều kiện; CÓ ví dụ 4 trụ (三命通會 卷6) và 2 ví dụ khác (五行精紀) → neo = can NGÀY × THÁNG (lệnh)",
+        "trich": [
+          "==背禄逐马==\n\n背禄者，甲以辛为官为禄，甲生春夏，金绝则无官矣，故\n为背禄。逐马者，甲以己土为财为马，被乙及亥卯未劫夺，甲\n无财矣，故为逐马。余例推。如壬子、壬子、丁未、乙已，定\n取壬为官禄，壬，亥月建禄，丁生子月，癸旺是煞，壬禄已过\n为背，向者有禄，背者无禄；丁取庚为财为马，子月庚死，此\n为背禄逐马，逢煞运，行劫地，亦不发福，无根元故也。《珞\n??录子》云：“背禄逐马，守穷途而ゐ惶”，与此不同，能见\n赋中。",
+          "背祿逐馬，守窮途悽惶，祿馬同鄉，不三台而八座。",
+          "王氏注雲：舊說以甲戌人四月生，背寅祿，逐申馬，義亦非也。祿馬皆可致富貴，既有馬可逐，安得守窮途而悽惶，蓋背如陰陽之相背，逐如放逐之逐，非謂逐也。譬如癸亥人，得正月甲寅，癸祿在子，寅以背之，驛馬在巳，寅以逐之，前因刑而追去其馬，後因背而不能及祿，二者俱失，所以守窮途而悽惶。祿馬同鄉者，如甲申人丁醜月己亥日丙寅時，於帝座上會祿馬同鄉，兼甲申己亥丙寅，皆禀五行清明生氣，是命晚年位至三公壽逾七十。（珞琭子",
+          "三命指掌雲：假令丙寅人，建祿在巳，驛馬在申，五月六日生，是背祿逐馬，多主窮途。",
+          "如六甲人生在三春九夏，天元更帶丙丁，則背祿也。逐馬者，甲逢乙或亥卯木剋，逐馬也。甲以金為官印，春金絕，夏金囚，更歲月時中帶天元丙丁，則甲背祿。",
+          "禄馬居命前為向居命後為背向禄向馬者福貴之命背禄背馬者貧賤之人也背禄逐馬守窮途而恓惶"
+        ],
+        "nguon": [
+          {
+            "ten": "三命通會/卷六",
+            "url": "https://zh.wikisource.org/wiki/三命通會/卷六",
+            "revid": 845352,
+            "tapTinRaw": "raw/than-sat-co-thu/01-tam-minh-thong-hoi-quan-6.wiki.txt",
+            "sha256": "0953159907f689e5a77df81a9a6eb2b86d1c934bcbd8bac4fe1ecfa0e1a14919",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 1)",
+            "trich": "==背禄逐马==\n\n背禄者，甲以辛为官为禄，甲生春夏，金绝则无官矣，故\n为背禄。逐马者，甲以己土为财为马，被乙及亥卯未劫夺，甲\n无财矣，故为逐马。余例推。如壬子、壬子、丁未、乙已，定\n取壬为官禄，壬，亥月建禄，丁生子月，癸旺是煞，壬禄已过\n为背，向者有禄，背者无禄；丁取庚为财为马，子月庚死，此\n为背禄逐马，逢煞运，行劫地，亦不发福，无根元故也。《珞\n??录子》云：“背禄逐马，守穷途而ゐ惶”，与此不同，能见\n赋中。",
+            "dong": "665-674"
+          },
+          {
+            "ten": "五行精紀",
+            "url": "https://zh.wikisource.org/wiki/五行精紀",
+            "revid": 10494296,
+            "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+            "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "背祿逐馬，守窮途悽惶，祿馬同鄉，不三台而八座。",
+            "dong": "4696"
+          },
+          {
+            "ten": "五行精紀",
+            "url": "https://zh.wikisource.org/wiki/五行精紀",
+            "revid": 10494296,
+            "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+            "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "王氏注雲：舊說以甲戌人四月生，背寅祿，逐申馬，義亦非也。祿馬皆可致富貴，既有馬可逐，安得守窮途而悽惶，蓋背如陰陽之相背，逐如放逐之逐，非謂逐也。譬如癸亥人，得正月甲寅，癸祿在子，寅以背之，驛馬在巳，寅以逐之，前因刑而追去其馬，後因背而不能及祿，二者俱失，所以守窮途而悽惶。祿馬同鄉者，如甲申人丁醜月己亥日丙寅時，於帝座上會祿馬同鄉，兼甲申己亥丙寅，皆禀五行清明生氣，是命晚年位至三公壽逾七十。（珞琭子",
+            "dong": "4698"
+          },
+          {
+            "ten": "五行精紀",
+            "url": "https://zh.wikisource.org/wiki/五行精紀",
+            "revid": 10494296,
+            "tapTinRaw": "raw/than-sat-co-thu-web/02-ngu-hanh-tinh-ky.wiki.txt",
+            "sha256": "cfcbcf2f74f655a0ca676cdf209f599e5228df00bb8b4b84ed677d2723737738",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 2)",
+            "trich": "三命指掌雲：假令丙寅人，建祿在巳，驛馬在申，五月六日生，是背祿逐馬，多主窮途。",
+            "dong": "4700"
+          },
+          {
+            "ten": "珞琭子三命消息賦注",
+            "url": "https://zh.wikisource.org/wiki/珞琭子三命消息賦注",
+            "revid": 857114,
+            "tapTinRaw": "raw/than-sat-dot3/04-lac-luat-tu-tam-minh-tieu-tin-phu-chu.wiki.txt",
+            "sha256": "b808c6ba3a9969bfedcecf925db8b309a76c949e4565f8c724bfde8b9ca2e2de",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 3)",
+            "trich": "如六甲人生在三春九夏，天元更帶丙丁，則背祿也。逐馬者，甲逢乙或亥卯木剋，逐馬也。甲以金為官印，春金絕，夏金囚，更歲月時中帶天元丙丁，則甲背祿。",
+            "dong": "129"
+          },
+          {
+            "ten": "三命指迷賦 (四庫全書本)",
+            "url": "https://zh.wikisource.org/wiki/三命指迷賦_(四庫全書本)",
+            "revid": 657361,
+            "tapTinRaw": "raw/than-sat-dot3/02-tam-minh-chi-mi-phu-skqs.wiki.txt",
+            "sha256": "485fdfa84ef1b5d4c95449428fbde8679aa2dfe00fc564edd2c661a8bfed90a9",
+            "ngayTai": "2026-12-27",
+            "loai": "wikitext Wikisource (MediaWiki API, đợt 3)",
+            "trich": "禄馬居命前為向居命後為背向禄向馬者福貴之命背禄背馬者貧賤之人也背禄逐馬守窮途而恓惶",
+            "dong": "18"
+          }
+        ],
+        "cachDocUngCu": [
+          "三命通會 卷6: 背禄 = can ngày lấy quan làm lộc mà sinh mùa quan TUYỆT (甲 quan 辛, sinh xuân hạ); 逐马 = can ngày lấy tài làm mã mà bị TỶ KIẾP cướp (甲 tài 己, gặp Ất/亥卯未). Ví dụ 壬子 壬子 丁未 乙巳: 丁 lấy 壬 làm quan, 壬 lộc ở 亥, sinh tháng 子 (\"壬禄已过\") → 背; 丁 lấy 庚 làm tài, 庚 chết ở tháng 子 → 逐马.",
+          "五行精紀 (王氏注): 癸亥人 tháng 1 甲寅 → 癸 lộc ở 子, 寅 quay lưng; 驛馬 ở 巳, 寅 đuổi; (三命指掌): 丙寅人, lộc 巳, mã 申, \"五月六日生\" → 背祿逐馬 (không giải).",
+          "珞琭子註: 甲人 sinh xuân hạ,天元 có 丙丁 → 背祿; \"甲逢乙或亥卯木剋，逐馬也\". 三命指迷賦: \"禄馬居命前為向，居命後為背\" → 背 = lộc/mã nằm SAU chi mệnh."
+        ],
+        "ghiChu": "Không có bảng tra; mỏ neo = can NGÀY và chi THÁNG (lệnh)."
+      }
+    ]
+  },
+  "giaoTrinhTaiThem": [
+    {
+      "ten": "phatgiao-quan-sat.html",
+      "url": "https://phatgiao.org.vn/tu-dien-phat-hoc-online/quan-sat-k5072.html",
+      "raw": "raw/than-sat-dot3/phatgiao-quan-sat.html",
+      "sha256": "22c5a0495949c02480ac134e739e0f572c85a9936a6b6c3054fda2e97a86cf15",
+      "ngayTai": "2026-12-27 19:54",
+      "http": "200",
+      "loai": "trang web (curl)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "phuongdong-chuong8-than-sat.html",
+      "url": "https://phuongdong.wordpress.com/2009/12/17/ch%C6%B0%C6%A1ng-viii-th%E1%BA%A7n-sat",
+      "raw": null,
+      "sha256": null,
+      "ngayTai": "ERROR DỪNG 403/4",
+      "http": "403",
+      "loai": "trang web (curl)",
+      "trangThai": "không tải được"
+    },
+    {
+      "ten": "ptthanglong-ba-he-thong-than-sat-2.html",
+      "url": "https://phongthuythanglong.vn/ba-he-thong-than-sat-lon-phan-chia-theo-lanh-thuoc-duoc-dung-trong-lich-van-su-phan-2",
+      "raw": "raw/than-sat-dot3/ptthanglong-ba-he-thong-than-sat-2.html",
+      "sha256": "b102552e6dbac8df550cfe7262858ae79e1ac79d07205081ec3b0280f6cb782f",
+      "ngayTai": "2026-12-27 19:54",
+      "http": "200",
+      "loai": "trang web (curl)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "xemtuong-tu-binh-bat-tu-tru.html",
+      "url": "https://xemtuong.net/KHHB/tu_binh_bat_tu_tru/index.php",
+      "raw": "raw/than-sat-dot3/xemtuong-tu-binh-bat-tu-tru.html",
+      "sha256": "f5c8a5930e880d750284f97f09be5ae9b80405965aa3a8d429678dbe6e0e0c12",
+      "ngayTai": "2026-12-27 19:54",
+      "http": "200",
+      "loai": "trang web (curl)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "張果星宗",
+      "url": "https://zh.wikisource.org/wiki/張果星宗",
+      "revid": 1378614,
+      "raw": "raw/than-sat-dot3/01-truong-qua-tinh-to.wiki.txt",
+      "sha256": "76d337da01356290cf583d657d269fc1ee78fbd21c8d2912ed3e514411dcf524",
+      "ngayTai": "2026-12-27",
+      "loai": "wikitext Wikisource (MediaWiki API)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "三命指迷賦 (四庫全書本)",
+      "url": "https://zh.wikisource.org/wiki/三命指迷賦_(四庫全書本)",
+      "revid": 657361,
+      "raw": "raw/than-sat-dot3/02-tam-minh-chi-mi-phu-skqs.wiki.txt",
+      "sha256": "485fdfa84ef1b5d4c95449428fbde8679aa2dfe00fc564edd2c661a8bfed90a9",
+      "ngayTai": "2026-12-27",
+      "loai": "wikitext Wikisource (MediaWiki API)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "李虛中命書 (四庫全書本)",
+      "url": "https://zh.wikisource.org/wiki/李虛中命書_(四庫全書本)",
+      "revid": 1461779,
+      "raw": "raw/than-sat-dot3/03-ly-hu-trung-menh-thu-skqs.wiki.txt",
+      "sha256": "2a5f6a3f036c7dc2fcc8a60fd00d8d4780585d297a90328329e7dfd3c2754ef4",
+      "ngayTai": "2026-12-27",
+      "loai": "wikitext Wikisource (MediaWiki API)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "珞琭子三命消息賦注",
+      "url": "https://zh.wikisource.org/wiki/珞琭子三命消息賦注",
+      "revid": 857114,
+      "raw": "raw/than-sat-dot3/04-lac-luat-tu-tam-minh-tieu-tin-phu-chu.wiki.txt",
+      "sha256": "b808c6ba3a9969bfedcecf925db8b309a76c949e4565f8c724bfde8b9ca2e2de",
+      "ngayTai": "2026-12-27",
+      "loai": "wikitext Wikisource (MediaWiki API)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": null,
+      "url": "https://zh.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Csize%7Ccomment%7Ccontent&rvslots=main&format=json&formatversion=2&titles=%E6%98%9F%E5%91%BD%E6%BA%AF%E6%BA%90+%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29",
+      "raw": null,
+      "sha256": null,
+      "ngayTai": "2026-12-27",
+      "trangThai": "HTTP 429 (429 — thử lại sau)",
+      "ghiChu": "bản ghi log lần gọi bị 429; lần gọi lại thành công có dòng riêng"
+    },
+    {
+      "ten": "sohu-thai-nguyen-menh-cung-than-cung.html",
+      "url": "https://m.sohu.com/n/486811510",
+      "raw": "raw/than-sat-dot3/sohu-thai-nguyen-menh-cung-than-cung.html",
+      "sha256": "3a6ab30998e5c6707827a67b43b8316b3cb2f924db53a9a0caa4555cfca496bc",
+      "ngayTai": "2026-12-27 19:58",
+      "http": "200",
+      "loai": "trang web (curl)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "zhihu-than-cung-tu-tru.html",
+      "url": "https://zhuanlan.zhihu.com/p/28794094302",
+      "raw": null,
+      "sha256": null,
+      "ngayTai": "ERROR DỪNG 403/4",
+      "http": "403",
+      "loai": "trang web (curl)",
+      "trangThai": "không tải được"
+    },
+    {
+      "ten": "fushantang-tu-tru-cha-pien.html",
+      "url": "http://www.fushantang.com/1012/j0096.html",
+      "raw": "raw/than-sat-dot3/fushantang-tu-tru-cha-pien.html",
+      "sha256": "442d144968486d29e9fe1139cc151a3ea21751add84cd36eea519cb1104d681a",
+      "ngayTai": "2026-12-27 19:59",
+      "http": "200",
+      "loai": "trang web (curl)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "fushantang-luan-minh-ly-than-sat.html",
+      "url": "http://www.fushantang.com/1012/1012c/j3010.html",
+      "raw": "raw/than-sat-dot3/fushantang-luan-minh-ly-than-sat.html",
+      "sha256": "fe10b35333f8c4d8aacfeb3c5c0e2cab529cc0afefa393380ba3daced07d4bfc",
+      "ngayTai": "2026-12-27 19:59",
+      "http": "200",
+      "loai": "trang web (curl)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "星命溯源 (四庫全書本)",
+      "url": "https://zh.wikisource.org/wiki/星命溯源_(四庫全書本)",
+      "revid": 631339,
+      "raw": "raw/than-sat-dot3/05-tinh-minh-trac-nguyen-skqs.wiki.txt",
+      "sha256": "7486c2e6144870c5cb672c3510b0652ba494724c7ee9030e9dcd49aae5cddfb6",
+      "ngayTai": "2026-12-27",
+      "loai": "wikitext Wikisource (MediaWiki API)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "163-khi-tuc-khi-bien-khi-thong.html",
+      "url": "https://www.163.com/dy/article/GOJKUD3Q0541LSJX.html",
+      "raw": "raw/than-sat-dot3/163-khi-tuc-khi-bien-khi-thong.html",
+      "sha256": "d90452ebe2d48b360df6352f97e67d805b1b44dc6ddaa5076a5e873f6207fb5d",
+      "ngayTai": "2026-12-27 19:59",
+      "http": "200",
+      "loai": "trang web (curl)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "欽定協紀辨方書 (四庫全書本)/卷04",
+      "url": "https://zh.wikisource.org/wiki/欽定協紀辨方書_(四庫全書本)/卷04",
+      "revid": 787340,
+      "raw": "raw/than-sat-dot3/06-hiep-ky-bien-phuong-thu-q04.wiki.txt",
+      "sha256": "8782423ab87161f9e60c8b2ee23609bbc1c05bd71f9e85804910d09d46bfb922",
+      "ngayTai": "2026-12-27",
+      "loai": "wikitext Wikisource (MediaWiki API)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "zhuxingsheng-than-sat-tra-phap.html",
+      "url": "https://www.zhuxingsheng.com/tools/mingli/shensha-chafa.html",
+      "raw": "raw/than-sat-dot3/zhuxingsheng-than-sat-tra-phap.html",
+      "sha256": "18e37286345c7bc4e1f856698f89eb31f3bd81f3a69cf5ef9094c2b424c5875d",
+      "ngayTai": "2026-12-27 19:59",
+      "http": "200",
+      "loai": "trang web (curl)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "欽定協紀辨方書 (四庫全書本)/卷05",
+      "url": "https://zh.wikisource.org/wiki/欽定協紀辨方書_(四庫全書本)/卷05",
+      "revid": 787341,
+      "raw": "raw/than-sat-dot3/06-hiep-ky-bien-phuong-thu-q05.wiki.txt",
+      "sha256": "db24a76178c520236d8caf127c5c82a13ebf6d2bc12c82b3ad2d4ff3a49a8cd6",
+      "ngayTai": "2026-12-27",
+      "loai": "wikitext Wikisource (MediaWiki API)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "星學大成 (四庫全書本)/卷04",
+      "url": "https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/卷04",
+      "revid": 784372,
+      "raw": "raw/than-sat-dot3/07-tinh-hoc-dai-thanh-q04.wiki.txt",
+      "sha256": "3cf13cd9cc66048ac6f1dc1266ab58f35fb91655ac4372339924846721cf6508",
+      "ngayTai": "2026-12-27",
+      "loai": "wikitext Wikisource (MediaWiki API)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "lishirenwu-tam-minh-thong-hoi-31279.html",
+      "url": "https://www.lishirenwu.com/guji/sanmingtonghui/31279.html",
+      "raw": "raw/than-sat-dot3/lishirenwu-tam-minh-thong-hoi-31279.html",
+      "sha256": "725e93e32cf460c2f298d49d73faf37df841e55f4038ce8f156bed9a535aa486",
+      "ngayTai": "2026-12-27 19:59",
+      "http": "200",
+      "loai": "trang web (curl)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "星學大成 (四庫全書本)/卷05",
+      "url": "https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/卷05",
+      "revid": 784375,
+      "raw": "raw/than-sat-dot3/07-tinh-hoc-dai-thanh-q05.wiki.txt",
+      "sha256": "f2fc56b58c1d5a45357c2930f769955423503fae39754604ecb8eaeaaa8d98f1",
+      "ngayTai": "2026-12-27",
+      "loai": "wikitext Wikisource (MediaWiki API)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "星學大成 (四庫全書本)/卷06",
+      "url": "https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/卷06",
+      "revid": 626736,
+      "raw": "raw/than-sat-dot3/07-tinh-hoc-dai-thanh-q06.wiki.txt",
+      "sha256": "00181e0699c507b651ec412f40b02c338c6eac4c1e5ad263d09f30af2935fe72",
+      "ngayTai": "2026-12-27",
+      "loai": "wikitext Wikisource (MediaWiki API)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": null,
+      "url": "https://zh.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Csize%7Ccomment%7Ccontent&rvslots=main&format=json&formatversion=2&titles=%E6%98%9F%E5%AD%B8%E5%A4%A7%E6%88%90+%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29%2F%E5%8D%B707",
+      "raw": null,
+      "sha256": null,
+      "ngayTai": "2026-12-27",
+      "trangThai": "HTTP 429 (429 — thử lại sau)",
+      "ghiChu": "bản ghi log lần gọi bị 429; lần gọi lại thành công có dòng riêng"
+    },
+    {
+      "ten": null,
+      "url": "https://zh.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Csize%7Ccomment%7Ccontent&rvslots=main&format=json&formatversion=2&titles=%E6%98%9F%E5%AD%B8%E5%A4%A7%E6%88%90+%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29%2F%E5%8D%B707",
+      "raw": null,
+      "sha256": null,
+      "ngayTai": "2026-12-27",
+      "trangThai": "HTTP 429 (429 — thử lại sau)",
+      "ghiChu": "bản ghi log lần gọi bị 429; lần gọi lại thành công có dòng riêng"
+    },
+    {
+      "ten": "星學大成 (四庫全書本)/卷07",
+      "url": "https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/卷07",
+      "revid": 626738,
+      "raw": "raw/than-sat-dot3/07-tinh-hoc-dai-thanh-q07.wiki.txt",
+      "sha256": "04f77e566d921d989e9a62fbc911fe424cb8f3274f9a5bc0a80ab6730182a9e2",
+      "ngayTai": "2026-12-27",
+      "loai": "wikitext Wikisource (MediaWiki API)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "星學大成 (四庫全書本)/卷08",
+      "url": "https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/卷08",
+      "revid": 784378,
+      "raw": "raw/than-sat-dot3/07-tinh-hoc-dai-thanh-q08.wiki.txt",
+      "sha256": "c00e27cc3a85ef47016a539af1137f07d0b2329053bd3ccca4ed0c4895af4ec2",
+      "ngayTai": "2026-12-27",
+      "loai": "wikitext Wikisource (MediaWiki API)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "星命總括 (四庫全書本)",
+      "url": "https://zh.wikisource.org/wiki/星命總括_(四庫全書本)",
+      "revid": 631349,
+      "raw": "raw/than-sat-dot3/08-tinh-minh-tong-quat-skqs.wiki.txt",
+      "sha256": "17279f431428f8b17092f41f474bef7f67d69f40cdce1282d7e4bf4e3749d3ba",
+      "ngayTai": "2026-12-27",
+      "loai": "wikitext Wikisource (MediaWiki API)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "星命溯源 (四庫全書本)/卷1",
+      "url": "https://zh.wikisource.org/wiki/星命溯源_(四庫全書本)/卷1",
+      "revid": 631302,
+      "raw": "raw/than-sat-dot3/09-tinh-minh-trac-nguyen-skqs-c1.wiki.txt",
+      "sha256": "f586a3b508d0a2c8b670f0fde74a80ded35a7e9132d6a44a85dd44cb7841f1da",
+      "ngayTai": "2026-12-27",
+      "loai": "wikitext Wikisource (MediaWiki API)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "星命溯源 (四庫全書本)/卷2",
+      "url": "https://zh.wikisource.org/wiki/星命溯源_(四庫全書本)/卷2",
+      "revid": 631311,
+      "raw": "raw/than-sat-dot3/09-tinh-minh-trac-nguyen-skqs-c2.wiki.txt",
+      "sha256": "99964cddddfffcc1a1fde479195abae99256319db225ad5ee3980312ec0e3a6a",
+      "ngayTai": "2026-12-27",
+      "loai": "wikitext Wikisource (MediaWiki API)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "星命溯源 (四庫全書本)/卷3",
+      "url": "https://zh.wikisource.org/wiki/星命溯源_(四庫全書本)/卷3",
+      "revid": 631322,
+      "raw": "raw/than-sat-dot3/09-tinh-minh-trac-nguyen-skqs-c3.wiki.txt",
+      "sha256": "a3914745667b3a9940e49c13c4c30192815f8a140f6cccd10cad5f8f63e109b1",
+      "ngayTai": "2026-12-27",
+      "loai": "wikitext Wikisource (MediaWiki API)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "星命溯源 (四庫全書本)/卷4",
+      "url": "https://zh.wikisource.org/wiki/星命溯源_(四庫全書本)/卷4",
+      "revid": 784360,
+      "raw": "raw/than-sat-dot3/09-tinh-minh-trac-nguyen-skqs-c4.wiki.txt",
+      "sha256": "3239df1b5078ca70a8a7814e33e46ec71d925e76b5dd4cd6a95ba7b9574c90ab",
+      "ngayTai": "2026-12-27",
+      "loai": "wikitext Wikisource (MediaWiki API)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "星命溯源 (四庫全書本)/卷5",
+      "url": "https://zh.wikisource.org/wiki/星命溯源_(四庫全書本)/卷5",
+      "revid": 784363,
+      "raw": "raw/than-sat-dot3/09-tinh-minh-trac-nguyen-skqs-c5.wiki.txt",
+      "sha256": "252addd230c513e7cff12b682931941c2009efe7b143005af2267707e55ca830",
+      "ngayTai": "2026-12-27",
+      "loai": "wikitext Wikisource (MediaWiki API)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "字字金",
+      "url": "https://zh.wikisource.org/wiki/字字金",
+      "revid": 854557,
+      "raw": "raw/than-sat-dot3/10-tu-tu-kim.wiki.txt",
+      "sha256": "faad18f57a2dfb25339adc4f0e45839d09472fe9a3691ea9a3ca367188a86676",
+      "ngayTai": "2026-12-27",
+      "loai": "wikitext Wikisource (MediaWiki API)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "欽定古今圖書集成/博物彙編/藝術典/第714卷",
+      "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第714卷",
+      "revid": 1942677,
+      "raw": "raw/than-sat-dot3/11-do-thu-trung-nghe-thuat-dien-q714.wiki.txt",
+      "sha256": "16c9c7ba60f03bbdaeff5dba42d9a147d61ca8e72f8f70223893685878b6599e",
+      "ngayTai": "2026-12-27",
+      "loai": "wikitext Wikisource (MediaWiki API)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "thayungkhiem-52-than-sat-tu-tru.html",
+      "url": "https://thayungkhiem.vn/cac-than-sat-tu-tru",
+      "raw": "raw/than-sat-dot3/thayungkhiem-52-than-sat-tu-tru.html",
+      "sha256": "5a825705e849d22ac4ba3c7ddfd5c290c745a38f13113a6e0d440c127f1f958d",
+      "ngayTai": "2026-12-27 20:04",
+      "http": "200",
+      "loai": "trang web (curl)",
+      "trangThai": "đã tải"
+    },
+    {
+      "ten": "xemtuong-tutru-than-sat-cua-tu-tru-p10.html",
+      "url": "https://tutru.xemtuong.net/than-sat-cua-tu-tru/trang-10",
+      "raw": null,
+      "sha256": null,
+      "ngayTai": "ERROR",
+      "http": "404",
+      "loai": "trang web (curl)",
+      "trangThai": "không tải được"
+    }
+  ]
+}

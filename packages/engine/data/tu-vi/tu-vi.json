@@ -1,0 +1,113 @@
+{
+  "source": "Quy tắc an Mệnh/Thân, ngũ hành cục, an Tử Vi — giáo trình \"Tự học Tử Vi Đẩu Số\" (Minh Tuệ, hocvienlyso.org), đăng tại tuvisaigon.vn: Bài 1 An Mệnh–Thân (https://tuvisaigon.vn/bai-1-an-menh-than-trong-tu-vi-dau-so.html), Bài 5 Lập lá số (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-so-lap-la-so-tu-vi.html), Bài 6 Lập cục (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-6-lap-cuc.html), Bài 7 An sao Tử Vi (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-so-sao-tu-vi.html); cổ thư Toàn Tập phần 1 §13–§16 (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html); truy cập 23/12/2026 (bản MVP) và 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/",
+  "note": "MÂU THUẪN ĐÃ XÉT: ví dụ Bài 6 (tháng 4 giờ Ngọ → Mệnh tại Hợi, đếm thuận giờ) mâu thuẫn với công thức Bài 1 (Mệnh = tháng − giờ + 1 đếm từ Dần → Tý). Engine chọn quy tắc Bài 1 vì: (a) khớp chính xác bài thơ Thân cư cổ điển trên CẢ 12 giờ; (b) khớp ví dụ làm việc của Bài 1; (c) trùng quy tắc cổ điển Trung Hoa (命宮從生月宮起子時逆數至生時). (Bản chép 27/12/2026: ví dụ Bài 5 \"tháng 3 giờ Sửu → Mệnh Mão\" khớp công thức Bài 1; bản cổ thư §13 \"tháng Hai giờ Thìn → Mệnh Hợi\" cũng khớp.) Hai chòm 14 chính tinh đã chuyển sang sao-theo-cuc.json; phụ tinh/tạp quỹ/vòng sang các file sao-*.json.",
+  "chiThuTu": [
+    "Tý",
+    "Sửu",
+    "Dần",
+    "Mão",
+    "Thìn",
+    "Tỵ",
+    "Ngọ",
+    "Mùi",
+    "Thân",
+    "Dậu",
+    "Tuất",
+    "Hợi"
+  ],
+  "gioChiSo1": {
+    "Tý": 1,
+    "Sửu": 2,
+    "Dần": 3,
+    "Mão": 4,
+    "Thìn": 5,
+    "Tỵ": 6,
+    "Ngọ": 7,
+    "Mùi": 8,
+    "Thân": 9,
+    "Dậu": 10,
+    "Tuất": 11,
+    "Hợi": 12
+  },
+  "anMenhThan": {
+    "congThuc": "Mệnh = (tháng − giờ) + 1; Thân = (tháng + giờ) − 1; kết quả là số thứ tự ĐẾM THUẬN từ cung Dần = 1 (vòng 12). Nếu âm thì +12; nếu >12 thì −12.",
+    "viDu": [
+      {
+        "thang": 7,
+        "gio": "Thìn",
+        "menh": "Thìn",
+        "than": "Tý"
+      }
+    ],
+    "baiThoThanCu": "Tý, Ngọ an Thân tại Mệnh tuyền / Dần, Thân cư ngụ tại Quan Viên / Tuất, Thìn Tài Bạch, Sửu, Mùi Phúc / Tỵ, Hợi Phu Thê, Mão, Dậu Thiên — kiểm chứng khớp công thức trên cả 12 giờ.",
+    "thuTu12Cung": {
+      "chieu": "thuận (tăng chi Tý→Sửu→Dần...); cổ thư §14: \"nghịch hành mà bài bố\" nghĩa là đi ngược thứ tự chi của 12 cung nếu nhìn theo vòng Mệnh → Huynh Đệ",
+      "tuMenh": [
+        "Mệnh",
+        "Phụ Mẫu",
+        "Phúc Đức",
+        "Điền Trạch",
+        "Quan Lộc",
+        "Nô Bộc",
+        "Thiên Di",
+        "Tật Ách",
+        "Tài Bạch",
+        "Tử Tức",
+        "Phu Thê",
+        "Huynh Đệ"
+      ]
+    },
+    "khoQuyet": "13. An Mệnh Thân quyết — Đẩu bính kiến dần chính nguyệt khởi, Số chí sinh nguyệt khởi thời thần, Tý thời số đáo sinh thời chỉ, Nghịch hồi an mệnh thuận an thân.\n\nGiáo trình Bài 1: \"Cách 1: Đếm từ cung Dần kể là tháng 1 đếm thuận kim đồng hồ đếm tháng sinh, dừng lại cung nào cung đó coi là giờ Tý, từ cung giờ Tý đếm nghịch đến giờ sinh dừng lại cung nào an Mệnh tại cung đó.\" (Thân: \"từ cung giờ Tý đếm thuận đến giờ sinh\").",
+    "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 1: An Mệnh – Thân\" (https://tuvisaigon.vn/bai-1-an-menh-than-trong-tu-vi-dau-so.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Bài 5: Lập lá số Tử vi\" (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-so-lap-la-so-tu-vi.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §13–14), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/"
+  },
+  "nguHanhCuc": {
+    "congThuc": "Cục = Ngũ hành NẠP ÂM của can-chi CUNG MỆNH (can của cung Mệnh lấy theo Ngũ Hổ Độn từ can NĂM, quy tắc trong data/rules/ngu-ho-don.json; nạp âm trong data/rules/na-am.json).",
+    "ma": {
+      "Thủy": 2,
+      "Mộc": 3,
+      "Kim": 4,
+      "Thổ": 5,
+      "Hỏa": 6
+    },
+    "viDu": [
+      {
+        "namCanChi": "Mậu Tuất",
+        "menhCung": "Quý Hợi",
+        "naAm": "Đại Hải Thủy",
+        "cuc": "Thủy Nhị",
+        "so": 2
+      }
+    ],
+    "khoQuyet": "16. Định ngũ Cục lệ — Giáp kỷ chi niên bính dần thủ, Ất canh chi tuế mậu dần đầu, Bính tân tiện hướng canh dần khởi, Đinh nhâm nhâm dần thuận hành lưu, Duy hữu mậu quý hà phương khởi, Giáp dần chi thượng khứ tầm cầu. (… Bất luận là Nam Nữ đều từ cung Dần mà độn giáp nạp âm, đếm thuận số đến cung Mệnh mà định Ngũ hành Cục.)\n\nGiáo trình Bài 6, Phương pháp 3: \"ngũ hành của cục chính là ngũ hành nạp âm của Cung An Mệnh\"",
+    "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 6: Lập cục\" (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-bai-6-lap-cuc.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Cách tìm cục trong Tử vi đẩu số\" (https://tuvisaigon.vn/cach-tim-cuc-trong-tu-vi-dau-so.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §16), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/"
+  },
+  "anTuVi": {
+    "congThuc": "Tìm a nhỏ nhất (0..5) để (ngày + a) chia hết cho số cục; b = (ngày + a) / cục. Đếm THUẬN từ Dần = 1 đến b → cung G. a = 0: Tử Vi tại G; a lẻ (1,3,5): LÙI a cung; a chẵn (2,4): TIẾN a cung.",
+    "viDu": [
+      {
+        "cuc": 4,
+        "ngay": 8,
+        "a": 0,
+        "b": 2,
+        "tuVi": "Mão"
+      },
+      {
+        "cuc": 6,
+        "ngay": 17,
+        "a": 1,
+        "b": 3,
+        "tuVi": "Mão"
+      },
+      {
+        "cuc": 5,
+        "ngay": 21,
+        "a": 4,
+        "b": 5,
+        "tuVi": "Tuất"
+      }
+    ],
+    "ghiChuSuaLoi": "27/12/2026: sửa ví dụ 1 b = 3 → b = 2 (8 ÷ 4 = 2; Dần = 1 thì Mão = 2), khớp nguyên văn Bài 7.",
+    "khoQuyet": "Cách 2: Tìm một số tự nhiên a (a=1,2,3,4,5) sao cho khi cộng số đó với ngày sinh thì chia hết cho số cục.\nTa có công thức sau: [Ngày sinh+a]: [Số Cục]=b (a,b là số tự nhiên, a=0,1,2,3,4,5)\nNếu ngày sinh không chia hết cho Cục thì ta công thêm a để b là số tự nhiên.\nSau khi xác định được a, b.Khởi từ cung Dần là số 1 đếm thuận đến b.ngưng lại cung nào thì chia ra 2 trường hợp:\nNếu a lẻ=1,3,5 thì lùi lại a cung an Tử Vi.\nNếu a chẵn:2,4 thì tiến lên a cung an Tử Vi.\nTrường hợp đặc biệt a=0 tức là ngày sinh chia hết cho số cục thì khỏi tiến khỏi lùi, dùng luôn cung đó làm cung an Tử Vi",
+    "nguonGiaoTrinh": "Giáo trình Minh Tuệ — \"Bài 7: AN SAO TỬ VI\" (https://tuvisaigon.vn/tu-hoc-tu-vi-dau-so-sao-tu-vi.html), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/\nGiáo trình Minh Tuệ — \"Hợp tịnh Thập Bát Phi Tinh sách thiên Tử Vi Đẩu Số toàn tập (phần 1) — bản dịch cổ thư, chú giải QNB\" (https://tuvisaigon.vn/hop-tinh-thap-bat-phi-tinh-sach-thien-tu-vi-dau-toan-tap-phan-1.html, §18), truy cập 27/12/2026 00:11–00:41 GMT+7 (= 26/12/2026 17:11–17:41 UTC); bản lưu: docs/tham-khao/raw/tu-vi-giao-trinh/"
+  }
+}

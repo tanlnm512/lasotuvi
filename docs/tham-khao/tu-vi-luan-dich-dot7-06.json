@@ -1,0 +1,380 @@
+[
+ {
+  "id": "cg_01",
+  "nhom": "G.cach",
+  "ten": "论对面朝斗格",
+  "tenMuc": "论…格",
+  "loaiCach": "cg",
+  "trich": "论对面朝斗格 子午宫逢禄存是也",
+  "dich": "Cung Tý, Ngọ gặp Lộc Tồn là như vậy."
+ },
+ {
+  "id": "cg_01_t",
+  "nhom": "G.cach",
+  "ten": "论对面朝斗格",
+  "tenMuc": "论…格",
+  "loaiCach": "cg_tho",
+  "trich": "诗曰 禄有对面在迁移，子午逢之利禄宜，德合吉壤人敬重，双全富贵福稀奇。",
+  "dich": "Thơ rằng: Lộc có ở cung đối diện, nằm tại Thiên Di,\nTý Ngọ gặp điều ấy, lợi lộc xứng hợp,\nPhúc đức hợp đất lành, người đời kính trọng,\nPhú quý song toàn, phúc lạ lùng.",
+  "ghiChu": "Nguyên văn “禄有对面” nghi thiếu chữ 存 (đề nghị đọc là “禄存对面” — Lộc Tồn ở cung đối diện); “吉壤” dịch theo nghĩa “đất lành”, nghi là lỗi in của “吉曜” (cát diệu)."
+ },
+ {
+  "id": "cg_02",
+  "nhom": "G.cach",
+  "ten": "论科权禄主格",
+  "tenMuc": "论…格",
+  "loaiCach": "cg",
+  "trich": "论科权禄主格",
+  "dich": "Luận về cách chủ Khoa, Quyền, Lộc.",
+  "ghiChu": "Trích chỉ có tên cách, không có câu định nghĩa, nên dich dịch luôn tên cách để không bỏ trống."
+ },
+ {
+  "id": "cg_02_t",
+  "nhom": "G.cach",
+  "ten": "论科权禄主格",
+  "tenMuc": "论…格",
+  "loaiCach": "cg_tho",
+  "trich": "诗曰 禄权周勃命中逢，入相王朝赞圣功，迎合权星兼吉曜，巍巍富贵列三公。",
+  "dich": "Thơ rằng: Gặp Lộc, Quyền trong Mệnh như Chu Bột [Chu Bột: công thần nhà Hán],\nVào làm tướng triều đình, góp sức nghiệp thánh,\nNgoài hội sao Quyền lại thêm cát diệu,\nOai nghiêm phú quý, đứng bực Tam Công.",
+  "ghiChu": "“迎合权星” ở đây hiểu là hội hợp với sao Quyền (không phải nghĩa “nịnh bợ”)."
+ },
+ {
+  "id": "cg_03",
+  "nhom": "G.cach",
+  "ten": "论左右朝垣格",
+  "tenMuc": "论…格",
+  "loaiCach": "cg",
+  "trich": "论左右朝垣格",
+  "dich": "Luận về cách Tả Phụ, Hữu Bật về chầu triều đình.",
+  "ghiChu": "Trích chỉ có tên cách, không có câu định nghĩa, nên dich dịch luôn tên cách để không bỏ trống."
+ },
+ {
+  "id": "cg_03_t",
+  "nhom": "G.cach",
+  "ten": "论左右朝垣格",
+  "tenMuc": "论…格",
+  "loaiCach": "cg_tho",
+  "trich": "诗曰 天星左右最高明，若在三方禄位兴，武职高登应显佐，文人名誉列公卿。",
+  "dich": "Thơ rằng: Tinh tú Tả Phụ, Hữu Bật tối cao minh,\nNếu ở tam phương thì lộc vị hưng thịnh,\nĐi võ chức lên cao, ắt làm phụ tá hiển đạt,\nLà văn nhân thì danh tiếng đứng hàng công khanh."
+ },
+ {
+  "id": "cg_04",
+  "nhom": "G.cach",
+  "ten": "论兼文武格",
+  "tenMuc": "论…格",
+  "loaiCach": "cg",
+  "trich": "论兼文武格 文曲武曲在身命是也",
+  "dich": "Văn Khúc, Vũ Khúc ở Thân cung, Mệnh cung là như vậy."
+ },
+ {
+  "id": "cg_04_t",
+  "nhom": "G.cach",
+  "ten": "论兼文武格",
+  "tenMuc": "论…格",
+  "loaiCach": "cg_tho",
+  "trich": "诗曰 格名文武少人知，遇此须教百事通，更值命宫无杀破，滔滔荣显是英雄。",
+  "dich": "Thơ rằng: Cách tên Văn Vũ ít người biết,\nGặp cách này khiến trăm việc thông suốt,\nMà lại Mệnh cung không có Thất Sát, Phá Quân,\nTràn trề vinh hiển, đúng là bậc anh hùng."
+ },
+ {
+  "id": "cg_05",
+  "nhom": "G.cach",
+  "ten": "论文星朝命格",
+  "tenMuc": "论…格",
+  "loaiCach": "cg",
+  "trich": "论文星朝命格",
+  "dich": "Luận về cách Văn tinh triều kiến Mệnh.",
+  "ghiChu": "Trích chỉ có tên cách, không có câu định nghĩa, nên dich dịch luôn tên cách để không bỏ trống."
+ },
+ {
+  "id": "cg_05_t",
+  "nhom": "G.cach",
+  "ten": "论文星朝命格",
+  "tenMuc": "论…格",
+  "loaiCach": "cg_tho",
+  "trich": "诗曰 文昌文曲最荣华，值此须生富贵家，更得三方祥曜拱，却如锦上又添花。",
+  "dich": "Thơ rằng: Văn Xương, Văn Khúc tối vinh hoa,\nGặp cách này ắt sinh ra trong nhà phú quý,\nLại được cát diệu tam phương củng chiếu,\nKhác nào trên gấm lại thêm thêu hoa."
+ },
+ {
+  "id": "cg_06",
+  "nhom": "G.cach",
+  "ten": "论石中隐玉格",
+  "tenMuc": "论…格",
+  "loaiCach": "cg",
+  "trich": "论石中隐玉格 命在子午逢巨门是也",
+  "dich": "Mệnh ở Tý, Ngọ gặp Cự Môn là như vậy."
+ },
+ {
+  "id": "cg_06_t",
+  "nhom": "G.cach",
+  "ten": "论石中隐玉格",
+  "tenMuc": "论…格",
+  "loaiCach": "cg_tho",
+  "trich": "诗曰 巨门子午二宫逢，身命逢之必贵荣，更得三方科禄照，石中隐玉是丰隆。",
+  "dich": "Thơ rằng: Cự Môn gặp ở hai cung Tý, Ngọ,\nThân cung, Mệnh cung gặp nó ắt quý hiển,\nLại được Khoa, Lộc tam phương chiếu,\nNgọc ẩn trong đá, thật là thịnh vượng."
+ },
+ {
+  "id": "cg_07",
+  "nhom": "G.cach",
+  "ten": "论贪狼遇火名为火贵格",
+  "tenMuc": "论…格",
+  "loaiCach": "cg",
+  "trich": "论贪狼遇火名为火贵格 三合照身命是也",
+  "dich": "Tam hợp hội chiếu vào Thân cung, Mệnh cung là như vậy."
+ },
+ {
+  "id": "cg_07_t",
+  "nhom": "G.cach",
+  "ten": "论贪狼遇火名为火贵格",
+  "tenMuc": "论…格",
+  "loaiCach": "cg_tho",
+  "trich": "诗曰 火遇贪狼照命宫，封侯食禄是英雄，三方倘若无凶杀，到老应知福寿隆。",
+  "dich": "Thơ rằng: Hỏa gặp Tham Lang chiếu Mệnh cung,\nPhong hầu hưởng lộc là bậc anh hùng,\nTam phương nếu chẳng có hung sát,\nĐến già hẳn biết phúc thọ dồi dào."
+ },
+ {
+  "id": "ln_08_1",
+  "nhom": "G.luanNguoi",
+  "tenMuc": "论人有无商贾之命",
+  "trich": "如人命有巨日紫府守照，为人安分，有仁德耿直之心，作事无私，不行邪僻，不肯妄求，为士为官主有廉洁：如值月贪同杀忌，心多机关，贪财无厌，暮夜求利之辈。",
+  "dich": "Nếu Mệnh người có Cự Môn, Thái Dương, Tử Vi, Thiên Phủ cầm ca chiếu về,\nTính người an phận,\nCó lòng nhân đức, thẳng thắn,\nViệc làm không tư,\nChẳng làm điều tà vĩ,\nChẳng chịu cầu xin điều vô lý,\nLàm sĩ, làm quan thì chủ về liêm khiết:\nNếu gặp Thái Âm, Tham Lang, Thiên Đồng, Thất Sát, Hóa Kỵ,\nLòng nhiều mưu mẹo,\nTham tài không chán,\nLà phường mưu lợi dù đêm khuya.",
+  "ghiChu": "“杀” trong nhóm sao “月贪同杀忌” hiểu là Thất Sát (trong danh sách sao); hai vế sau nói về kẻ buôn tính toán, mưu lợi đêm khuya."
+ },
+ {
+  "id": "ln_08_2",
+  "nhom": "G.luanNguoi",
+  "tenMuc": "论人有无商贾之命",
+  "trich": "诗曰 贪月同杀会机梁，因财计利作经商，须知暮夜无眠睡，潮海营营自走忙。",
+  "dich": "Thơ rằng: Tham Lang, Thái Âm, Thiên Đồng, Thất Sát hội Thiên Cơ, Thiên Lương,\nVì tiền tài tính lợi làm nghề buôn,\nNên biết khuya đêm chẳng có giấc ngủ,\nBiển lớn bôn ba, tự mình lo buôn.",
+  "ghiChu": "“杀” trong danh sách sao hiểu là Thất Sát; “潮海” dịch theo nghĩa “biển lớn”."
+ },
+ {
+  "id": "ln_08_3",
+  "nhom": "G.luanNguoi",
+  "tenMuc": "论人有无商贾之命",
+  "trich": "又曰 经商紫府遇擎羊，武曲迁移利市场，杀破廉贞同左右，羊铃火宿远传扬。",
+  "dich": "Lại rằng: Buôn bán có Tử Vi, Thiên Phủ gặp Kình Dương,\nVũ Khúc ở cung Thiên Di, lợi trên chợ búa,\nThất Sát, Phá Quân, Liêm Trinh cùng Tả Phụ, Hữu Bật,\nKình, Linh, Hỏa — các sao ấy, tiếng tăm truyền đến xa."
+ },
+ {
+  "id": "ln_09_1",
+  "nhom": "G.luanNguoi",
+  "tenMuc": "论人命有无艺术者",
+  "trich": "寅申巳亥安命或丑未辰戌遇有贪狼武曲在命化忌、加杀，必作细巧艺术之人也。",
+  "dich": "Mệnh lập ở Dần, Thân, Tỵ, Hợi, hoặc ở Sửu, Mùi, Thìn, Tuất mà có Tham Lang, Vũ Khúc ở Mệnh, Hóa Kỵ, thêm sát tinh,\nNhất định là người có nghề nghệ thuật tinh xảo."
+ },
+ {
+  "id": "ln_09_2",
+  "nhom": "G.luanNguoi",
+  "tenMuc": "论人命有无艺术者",
+  "trich": "诗曰 闲宫贪狼何生业，不是屠人须打铁，诸般巧艺更能精，性好游畋并捕猎。",
+  "dich": "Thơ rằng: Tham Lang ở cung nhàn, mưu sinh nghề gì,\nChẳng làm thợ mổ thì ắt thợ rèn,\nTrăm nghề khéo càng tinh thạo,\nTính lại thích du lãn săn bắn, vồ bắt."
+ },
+ {
+  "id": "ln_09_3",
+  "nhom": "G.luanNguoi",
+  "tenMuc": "论人命有无艺术者",
+  "trich": "又曰 破武未宫多巧艺，巳亥安命正相宜，破军廉贞居卯酉，细巧之人定艺奇。",
+  "dich": "Lại rằng: Phá Quân, Vũ Khúc ở cung Mùi, nhiều nghề khéo,\nMệnh lập ở Tỵ, Hợi vừa đúng hợp,\nPhá Quân, Liêm Trinh ở Mão, Dậu,\nNgười tinh khéo ắt có nghề lạ."
+ },
+ {
+  "id": "ln_09_4",
+  "nhom": "G.luanNguoi",
+  "tenMuc": "论人命有无艺术者",
+  "trich": "又曰 天机天相命身中，帝令财星入墓中，天府若居迁动位，平生定是作奇工。",
+  "dich": "Lại rằng: Thiên Cơ, Thiên Tướng ở Thân cung, Mệnh cung,\nSao tài theo lệnh đế vào trong mộ khố,\nThiên Phủ nếu ở cung Thiên Di,\nCả đời nhất định làm nghề thợ lạ.",
+  "ghiChu": "Câu “帝令财星入墓中” tối nghĩa; nghi là lỗi in của “帝座财星” (sao tài của đế tọa), tạm dịch theo nghĩa đen."
+ },
+ {
+  "id": "ln_10_1",
+  "nhom": "G.luanNguoi",
+  "tenMuc": "论出家僧道之命",
+  "trich": "紫微居卯酉遇劫空者，看命无正曜又兼羊火劫空化忌者，更看父母妻子三宫有杀者方可断。及寅年申月巳日亥时四正杀凑化忌，男僧道，女尼姑。",
+  "dich": "Tử Vi ở Mão, Dậu gặp Địa Kiếp, Địa Không,\nXét Mệnh không có chính diệu, lại thêm Kình, Hỏa, Kiếp, Không, Hóa Kỵ,\nLại xem ba cung Phụ Mẫu, Phu Thê, Tử Tức có sát tinh chăng, mới có thể phán đoán.\nNày: năm Dần, tháng Thân, ngày Tỵ, giờ Hợi, tứ chính sát tinh tụ lại, Hóa Kỵ,\nNam thì làm tăng, đạo,\nNữ thì làm ni cô."
+ },
+ {
+  "id": "ln_10_2",
+  "nhom": "G.luanNguoi",
+  "tenMuc": "论出家僧道之命",
+  "trich": "诗曰 极居卯酉遇劫空，十人之命九人僧，道释岩泉皆有分，清闲幽静度平生。",
+  "dich": "Thơ rằng: Tử Vi ở Mão, Dậu gặp Địa Kiếp, Địa Không,\nMười người như thế, chín người ra tăng,\nLàm đạo, làm Phật, chốn núi đá suối vắng đều có phần,\nThanh nhàn u tĩnh qua một đời."
+ },
+ {
+  "id": "ln_10_3",
+  "nhom": "G.luanNguoi",
+  "tenMuc": "论出家僧道之命",
+  "trich": "又曰 命坐空乡定出家，文星相会实堪夸，若还文曲临身命，受荫清闲福可嘉。",
+  "dich": "Lại rằng: Mệnh ngồi đất Không, nhất định xuất gia,\nVăn tinh hội ngộ, thật đáng khen,\nNếu nữa Văn Khúc lâm Thân cung, Mệnh cung,\nĐược che chở thanh nhàn, phúc đáng khen."
+ },
+ {
+  "id": "ln_10_4",
+  "nhom": "G.luanNguoi",
+  "tenMuc": "论出家僧道之命",
+  "trich": "又曰 天机七杀破梁同，羽客僧流命所逢，更若太阳兼帝座，伶仃孤克命方终。",
+  "dich": "Lại rằng: Thiên Cơ, Thất Sát, Phá Quân, Thiên Lương, Thiên Đồng,\nLà Mệnh mà đạo sĩ, nhà sư gặp,\nLại nếu thêm Thái Dương cùng đế tọa,\nLẻ loi cô độc, mang số cô khắc trọn đời."
+ },
+ {
+  "id": "ln_11_1",
+  "nhom": "G.luanNguoi",
+  "tenMuc": "论人命内犯孤克者",
+  "trich": "如克妻克子克父母内犯一二不为僧道亦作贫贱之人，第一看父母在庙旺地有无吉凶星辰，如在陷地加杀化忌必主刑克，第二又看妻妾宫，三看子女宫庙陷之地，有无吉凶星辰，如在陷加杀化忌必鳏寡孤独论断。",
+  "dich": "Nếu khắc vợ, khắc con, khắc cha mẹ, phạm một hai điều ấy, tuy không xuất gia làm tăng, đạo, cũng là người bần tiện,\nThứ nhất, xem cung Phụ Mẫu ở đất miếu vượng có hay không cát tinh, hung tinh,\nNếu ở đất hãm, thêm sát tinh, Hóa Kỵ, tất chủ hình khắc,\nThứ hai, lại xem cung Phu Thê,\nThứ ba, xem cung Tử Tức ở đất miếu hay hãm,\nCó hay không cát tinh, hung tinh,\nNếu ở đất hãm, thêm sát tinh, Hóa Kỵ, tất đoán là người goá chồng, goá vợ, cô độc, không con."
+ },
+ {
+  "id": "ln_12_1",
+  "nhom": "G.luanNguoi",
+  "tenMuc": "论寿夭淫荡",
+  "trich": "诗曰 贪狼入庙最高强，南极星同寿命长，北斗帝星无恶杀，绵绵老耋衍祯祥。",
+  "dich": "Thơ rằng: Tham Lang nhập miếu tối cường,\nCùng sao Nam Cực, thọ mệnh dài,\nĐế tinh Bắc Đẩu không có ác sát,\nNối dài đến tuổi già, tràn đầy cát tường."
+ },
+ {
+  "id": "ln_12_2",
+  "nhom": "G.luanNguoi",
+  "tenMuc": "论寿夭淫荡",
+  "trich": "诗曰 七杀临身终是夭，贪狼入庙定为娼，前示三合相临照，也学韩君去窃香。",
+  "dich": "Thơ rằng: Thất Sát lâm Thân cung, rốt là yểu,\nTham Lang nhập miếu, nhất định là kỹ nữ,\nNhư đã chỉ trên, tam phương lâm chiếu,\nCũng học chàng Hàn [Hàn Thọ] đi trộm hương."
+ },
+ {
+  "id": "ln_12_3",
+  "nhom": "G.luanNguoi",
+  "tenMuc": "论寿夭淫荡",
+  "trich": "诗曰 身命两宫俱有杀，贪花恋酒祸犹深，平生二限来符会，得意之中却又沈。",
+  "dich": "Thơ rằng: Thân cung, Mệnh cung đều có sát tinh,\nMê hoa quyến rượu, họa càng sâu,\nCả đời khi hai hạn đến trùng hội,\nĐang đắc ý mà rồi lại chìm."
+ },
+ {
+  "id": "ln_13_1",
+  "nhom": "G.luanNguoi",
+  "tenMuc": "论定人残疾",
+  "trich": "先看命宫星落陷，加羊陀火铃劫空忌宿，又看疾厄宫星庙陷吉凶而断可也。",
+  "dich": "Trước xem cung Mệnh sao rơi đất hãm,\nThêm Kình, Đà, Hỏa, Linh, Kiếp, Không, các sao Kỵ,\nLại xem cung Tật Ách các sao miếu hãm, cát hung mà phán đoán là được."
+ },
+ {
+  "id": "ln_13_2",
+  "nhom": "G.luanNguoi",
+  "tenMuc": "论定人残疾",
+  "trich": "诗曰 命中羊陀杀守身，火铃坐照祸非轻，平生若不常年卧，也作陀腰曲背人。",
+  "dich": "Thơ rằng: Trong Mệnh Kình, Đà, sát tinh cầm ca Thân cung,\nHỏa, Linh ngồi chiếu, họa chẳng khinh,\nCả đời nếu chẳng nằm liệt quanh năm,\nCũng thành kẻ oằn lưng, còng cột sống."
+ },
+ {
+  "id": "ln_14_1",
+  "nhom": "G.luanNguoi",
+  "tenMuc": "论定人破相",
+  "trich": "诗曰 相貌之中逢杀曜，更加三合又逢刑，疾厄擎羊逢耗使，折伤肢体不和平。",
+  "dich": "Thơ rằng: Trong cung Tương Mạo gặp sát diệu,\nThêm tam phương lại gặp Thiên Hình,\nTật Ách gặp Kình Dương, lại gặp sao Hao, sao Sứ,\nTay chân bị gãy thương, chẳng được bình an.",
+  "ghiChu": "“耗使” hiểu là sao Hao và Thiên Sứ; “相貌” là cung Tương Mạo."
+ },
+ {
+  "id": "ln_15_1",
+  "nhom": "G.luanNguoi",
+  "tenMuc": "论定人聪明",
+  "trich": "诗曰 文曲天相破军星，计策偏多性更灵，更若三方昌曲会，一生巧艺有声名。",
+  "dich": "Thơ rằng: Văn Khúc, Thiên Tướng, Phá Quân,\nMưu kế nhiều, tính càng nhanh nhạy,\nMà nếu tam phương hội Văn Xương, Văn Khúc,\nMột đời nghề khéo, có danh tiếng."
+ },
+ {
+  "id": "ln_16_1",
+  "nhom": "G.luanNguoi",
+  "tenMuc": "论定人富足",
+  "trich": "诗曰 太阴入庙有光辉，财入财乡分外奇，破耗凶星皆不犯，堆金积玉富豪儿。",
+  "dich": "Thơ rằng: Thái Âm nhập miếu có quang huy,\nTài nhập đất tài, khác thường lạ lùng,\nCác hung tinh phá, hao đều chẳng phạm,\nChứa vàng chất ngọc, con nhà phú hào."
+ },
+ {
+  "id": "ln_17_1",
+  "nhom": "G.luanNguoi",
+  "tenMuc": "论定人贫贱",
+  "trich": "诗曰 命中吉曜不来临，火忌羊陀四正侵，武曲廉贞巨破会，一生暴怒又身贫。",
+  "dich": "Thơ rằng: Trong Mệnh cát diệu chẳng lâm đến,\nHỏa, Kỵ, Kình, Đà tứ chính xâm phạm,\nVũ Khúc, Liêm Trinh hội Cự, Phá,\nMột đời nóng nảy lại thân bần hàn."
+ },
+ {
+  "id": "ln_18_1",
+  "nhom": "G.luanNguoi",
+  "tenMuc": "论定人作盗贼",
+  "trich": "诗曰 命逢破耗与贪廉，七杀三方照及身，武曲更居迁动位，一生面背刺痕新。",
+  "dich": "Thơ rằng: Mệnh gặp Phá Quân, sao hao cùng Tham Lang, Liêm Trinh,\nThất Sát tam phương chiếu đến Thân cung,\nVũ Khúc lại ở cung Thiên Di,\nMột đời mặt lưng còn vết châm xăm mới.",
+  "ghiChu": "“破耗” hiểu là Phá Quân cùng sao hao; “面背刺痕” chỉ dấu châm chữ hình phạt trên mặt, lưng kẻ trộm cướp — dịch theo nghĩa."
+ },
+ {
+  "id": "ln_19_1",
+  "nhom": "G.luanNguoi",
+  "tenMuc": "论定人一身驳杂",
+  "trich": "诗曰 吉曜相扶凶曜临，百般巧艺不亨通，若逢身命遇恶曜，只做屠牛宰马人。",
+  "dich": "Thơ rằng: Cát diệu chống đỡ, hung diệu lâm đến,\nTrăm nghề khéo chẳng hanh thông,\nNếu Thân cung, Mệnh cung gặp ác diệu,\nChỉ làm kẻ mổ bò giết ngựa."
+ },
+ {
+  "id": "td_01",
+  "nhom": "G.luanNguoi",
+  "ten": "福寿论",
+  "tenMuc": "定富贵贫贱十等论",
+  "trich": "福寿论 如南人天同天梁坐命庙旺主福寿双全如北人紫微武曲破军贪狼坐命旺宫主福寿",
+  "dich": "Ví như người phương Nam có Thiên Đồng, Thiên Lương tọa Mệnh ở cung miếu vượng, chủ phúc thọ song toàn,\nVí như người phương Bắc có Tử Vi, Vũ Khúc, Phá Quân, Tham Lang tọa Mệnh ở cung vượng, chủ phúc thọ."
+ },
+ {
+  "id": "td_02",
+  "nhom": "G.luanNguoi",
+  "ten": "聪明论",
+  "tenMuc": "定富贵贫贱十等论",
+  "trich": "聪明论 如文昌文曲天相天府武曲破军三台八座左辅右弼三合拱照主人极聪明",
+  "dich": "Ví như Văn Xương, Văn Khúc, Thiên Tướng, Thiên Phủ, Vũ Khúc, Phá Quân, Tam Thai, Bát Tọa, Tả Phụ, Hữu Bật tam hợp củng chiếu, chủ người cực kỳ thông minh."
+ },
+ {
+  "id": "td_03",
+  "nhom": "G.luanNguoi",
+  "ten": "威勇论",
+  "tenMuc": "定富贵贫贱十等论",
+  "trich": "威勇论 如武曲文昌擎羊七杀坐命宫得权禄三方又得紫微天府左右拱照主人威勇",
+  "dich": "Ví như Vũ Khúc, Văn Xương, Kình Dương, Thất Sát tọa Mệnh cung, được Quyền, Lộc tam phương, lại được Tử Vi, Thiên Phủ, Tả Phụ, Hữu Bật củng chiếu, chủ người oai dũng."
+ },
+ {
+  "id": "td_04",
+  "nhom": "G.luanNguoi",
+  "ten": "文职论",
+  "tenMuc": "定富贵贫贱十等论",
+  "trich": "文职论 如文昌文曲左辅右弼天魁天钺坐命旺宫又得三方四正科权禄拱主为文官",
+  "dich": "Ví như Văn Xương, Văn Khúc, Tả Phụ, Hữu Bật, Thiên Khôi, Thiên Việt tọa Mệnh ở cung vượng, lại được tam phương tứ chính Khoa, Quyền, Lộc củng chiếu, chủ làm quan văn."
+ },
+ {
+  "id": "td_05",
+  "nhom": "G.luanNguoi",
+  "ten": "武职论",
+  "tenMuc": "定富贵贫贱十等论",
+  "trich": "武职论 如武曲七杀坐命庙旺宫又得三台八座加化权禄及天魁天钺并拱主为武职",
+  "dich": "Ví như Vũ Khúc, Thất Sát tọa Mệnh ở cung miếu vượng, lại được Tam Thai, Bát Tọa thêm Hóa Quyền, Hóa Lộc cùng Thiên Khôi, Thiên Việt đồng củng chiếu, chủ làm võ chức."
+ },
+ {
+  "id": "td_06",
+  "nhom": "G.luanNguoi",
+  "ten": "刑名论",
+  "tenMuc": "定富贵贫贱十等论",
+  "trich": "刑名论 如擎羊陀罗火铃星武曲破军带杀上吉凑合三方四正无凶不陷主刑名",
+  "dich": "Ví như Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Vũ Khúc, Phá Quân mang sát, tụ hợp, tam phương tứ chính không hung tinh, không hãm đất, chủ về hình danh.",
+  "ghiChu": "Cụm “带杀上吉凑合” tối nghĩa, nghi có lỗi in; tạm hiểu là các sao mang sát tụ hợp đủ ở tam phương tứ chính."
+ },
+ {
+  "id": "td_07",
+  "nhom": "G.luanNguoi",
+  "ten": "富贵论",
+  "tenMuc": "定富贵贫贱十等论",
+  "trich": "富贵论 如紫微天府天相禄权科太阴太阳文昌文曲左辅右弼天魁天钺守照拱冲主大富贵",
+  "dich": "Ví như Tử Vi, Thiên Phủ, Thiên Tướng, Hóa Lộc, Hóa Quyền, Hóa Khoa, Thái Âm, Thái Dương, Văn Xương, Văn Khúc, Tả Phụ, Hữu Bật, Thiên Khôi, Thiên Việt cầm ca chiếu, củng, xung, chủ đại phú quý."
+ },
+ {
+  "id": "td_08",
+  "nhom": "G.luanNguoi",
+  "ten": "贫贱论",
+  "tenMuc": "定富贵贫贱十等论",
+  "trich": "贫贱论 如擎羊陀罗廉贞七杀武曲破军天空地劫忌星三方四正守照拱冲诸凶并犯陷地主贫贱",
+  "dich": "Ví như Kình Dương, Đà La, Liêm Trinh, Thất Sát, Vũ Khúc, Phá Quân, Địa Không, Địa Kiếp, sao Hóa Kỵ, tam phương tứ chính cầm ca chiếu, củng, xung, các hung tinh cùng phạm, đất hãm, chủ bần tiện."
+ },
+ {
+  "id": "td_09",
+  "nhom": "G.luanNguoi",
+  "ten": "疾殀论",
+  "tenMuc": "定富贵贫贱十等论",
+  "trich": "疾殀论 如贪狼廉贞擎羊陀罗天空地劫火铃忌星三方守照主疾殀或疾厄相貌宫亦然",
+  "dich": "Ví như Tham Lang, Liêm Trinh, Kình Dương, Đà La, Địa Không, Địa Kiếp, Hỏa, Linh, sao Hóa Kỵ tam phương cầm ca chiếu, chủ bệnh tật yểu mệnh; hoặc ở cung Tật Ách, cung Tương Mạo cũng vậy."
+ },
+ {
+  "id": "td_10",
+  "nhom": "G.luanNguoi",
+  "ten": "僧道论",
+  "tenMuc": "定富贵贫贱十等论",
+  "trich": "僧道论 如天机天梁七杀破军天空地劫并犯帝座紫微又或耗杀加临主为僧道",
+  "dich": "Ví như Thiên Cơ, Thiên Lương, Thất Sát, Phá Quân, Địa Không, Địa Kiếp cùng phạm đế tọa Tử Vi, hoặc thêm sao hao, sát tinh gia lâm, chủ làm tăng, đạo."
+ }
+]
