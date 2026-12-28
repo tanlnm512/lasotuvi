@@ -345,11 +345,18 @@ function formatVanNam(vn: LuanGiaiVanNam, chiTietNam?: number): string {
 }
 
 /** Một đoạn luận giải Tử Vi: [nhóm] chủ đề: bản dịch tham khảo, dòng thụt lề nguồn (id đoạn + số dòng trong cổ thư);
- *  đoạn đợt 7 (nhóm G.*) in thêm nhãn khớp/không khớp/không dò và từng dòng đối chiếu điều kiện */
+ *  đoạn đợt 7 (nhóm G.*) in thêm nhãn khớp/không khớp/không dò và từng dòng đối chiếu điều kiện;
+ *  đợt 8: câu khớp của bảng luật in thêm kết luận (chữ Hán của câu), biến thể và ghi chú */
 function inDoanTuVi(L: string[], d: DoanTuVi): void {
   const dot7 = d.nhom.startsWith('G.');
   L.push(`  [${d.nhom}${d.trangThai ? `|${d.trangThai}` : ''}] ${d.chuDe}: ${d.vanBan}`);
   if (dot7) for (const dk of d.dieuKien ?? []) L.push(`    đối chiếu: ${dk}`);
+  if (d.ketLuan) L.push(`    kết luận (phần chữ Hán của câu): ${d.ketLuan}`);
+  for (const bt of d.bienThe ?? []) {
+    const dau = bt.dung === true ? '✓' : bt.dung === false ? '✗' : '·';
+    L.push(bt.ketQua.length > 0 ? `    biến thể ${dau} ${bt.moTa} — ${bt.ketQua.join(' · ')}` : `    biến thể ${dau} ${bt.moTa} (sách không cho điều kiện kiểm)`);
+  }
+  if (d.ghiChu) L.push(`    ghi chú: ${d.ghiChu}`);
   L.push(`    nguồn: ${d.id} (dòng ${d.dong})`);
 }
 
@@ -363,6 +370,19 @@ function inCachCuc(L: string[], ds: DoanTuVi[]): void {
   for (const d of khop) inDoanTuVi(L, d);
   L.push(`  ✗ không khớp (${khongKhop.length}): ${khongKhop.map((d) => `${ten(d)} (${d.id})`).join(' · ') || '—'}`);
   L.push(`  ? không dò (${khongDo.length}):`);
+  for (const d of khongDo) L.push(`      ${ten(d)} (${d.id}) — ${(d.dieuKien ?? [''])[0].replace(/^không dò: /, '')}`);
+}
+
+/** Đợt 8 — 8 cách 定杂局 của MỘT đại hạn: khớp in đủ (kèm đối chiếu), không khớp chỉ tên, không dò ghi lý do */
+function inCachHan(L: string[], ds: DoanTuVi[]): void {
+  const ten = (d: DoanTuVi): string => d.chuDe.replace(/^Đại hạn .+? — cách (.+?) \(.+$/, '$1');
+  const khop = ds.filter((d) => d.trangThai === 'khớp');
+  const khongKhop = ds.filter((d) => d.trangThai === 'không khớp' && !d.id.endsWith('_t'));
+  const khongDo = ds.filter((d) => d.trangThai === 'không dò');
+  L.push(`    ✓ định杂局 khớp (${khop.length} cách):`);
+  for (const d of khop) inDoanTuVi(L, d);
+  L.push(`    ✗ không khớp (${khongKhop.length}): ${khongKhop.map((d) => `${ten(d)} (${d.id})`).join(' · ') || '—'}`);
+  L.push(`    ? không dò (${khongDo.length}):`);
   for (const d of khongDo) L.push(`      ${ten(d)} (${d.id}) — ${(d.dieuKien ?? [''])[0].replace(/^không dò: /, '')}`);
 }
 
@@ -410,6 +430,13 @@ function formatLuanGiaiTuVi(lg: LuanGiaiTuVi): string {
   for (const h of lg.daiHan) {
     L.push(`  Hạn ${String(h.chiSo).padStart(2)}: ${h.tenCung} (${h.chiCung}) ${h.tuoiBatDau}–${h.tuoiKetThuc} tuổi = ${h.namBatDau}–${h.namKetThuc} — ${nhanSaoLuanGiai(h.sao)}`);
     for (const d of h.doan) inDoanTuVi(L, d);
+    // đợt 8: luật hạn — 论诸星同垣 khớp tại đại hạn này
+    if (h.doanDot7?.length) {
+      L.push('    luật hạn — 论诸星同垣:');
+      for (const d of h.doanDot7) inDoanTuVi(L, d);
+    }
+    // đợt 8: 8 cách 定杂局 của đại hạn — khớp in đủ, không khớp chỉ tên, không dò ghi lý do
+    if (h.cachDot7?.length) inCachHan(L, h.cachDot7);
   }
   L.push('');
   L.push('Luận lưu niên chung:');
@@ -438,11 +465,28 @@ function formatLuanGiaiTuVi(lg: LuanGiaiTuVi): string {
     for (const d of d7.thamKhao) L.push(`  • ${d.chuDe} (${d.id})`);
     L.push('');
     L.push('论诸星同垣 (卷三):');
+    const dem = d7.demLuat;
+    L.push(
+      `  bảng luật điều kiện — đã kiểm ${dem.kiem} / khớp ${dem.khop} ở cung · đã kiểm ${dem.hanKiem} / khớp ${dem.hanKhop} ở đại hạn · ` +
+        `đã kiểm ${dem.luuKiem} / khớp ${dem.luuKhop} ở lưu niên`
+    );
     inThamKhaoSao(L, d7.thamKhaoSao);
     L.push('');
     L.push('Quy ước đợt 7:');
     for (const q of lg.quyUocDot7 ?? []) L.push(`  • ${q}`);
   }
+  // đợt 8B — sách thứ hai (《紫微斗數》 bản 續道藏): luận theo giờ sinh
+  const d8 = lg.dot8Dao;
+  L.push('');
+  L.push('═════ SÁCH THỨ HAI — 《紫微斗數》續道藏本: luận theo giờ sinh ═════');
+  L.push('');
+  L.push(`Giờ sinh ${String(d8.gioSinh).padStart(2, '0')}:xx → giờ ${d8.chiGio}:`);
+  L.push('论小儿时刻应例 (luận giờ sinh của trẻ — câu khớp nhóm chi của giờ):');
+  for (const d of d8.thoiKe) inDoanTuVi(L, d);
+  L.push('命星时刻度数总论 (mệnh tinh theo phần khắc — tham khảo, không chọn theo phút):');
+  for (const d of d8.menhTinhGio) inDoanTuVi(L, d);
+  L.push('定时刻例 (tên gọi 12 giờ — tham khảo):');
+  for (const d of d8.thamKhao) inDoanTuVi(L, d);
   return L.join('\n');
 }
 

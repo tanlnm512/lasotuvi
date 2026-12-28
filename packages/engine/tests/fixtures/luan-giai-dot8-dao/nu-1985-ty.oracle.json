@@ -1,0 +1,86 @@
+{
+ "ten": "nu-1985-ty",
+ "input": {
+  "calendar": "duong",
+  "date": {
+   "year": 1985,
+   "month": 7,
+   "day": 20
+  },
+  "hour": 4,
+  "minute": 15,
+  "gender": "nu",
+  "tz": 7
+ },
+ "sha256Data": "8954c7b707939e72c30d447569ba285d0c3c1c88cc4136c13062f9bed3b87018",
+ "ketQua": {
+  "chiGio": "Dần",
+  "gioSinh": 4,
+  "thoiKe": [
+   {
+    "id": "dz_k_02",
+    "nhom": "D.thoiKe",
+    "chuDe": "Sinh giờ Dần (03:00–04:59) — luận giờ sinh của trẻ (câu nêu nhóm Dần/Thân/Tỵ/Hợi)",
+    "dieuKien": [
+     "giờ sinh 04:xx thuộc giờ Dần (03:00–04:59); câu nêu nhóm Dần/Thân/Tỵ/Hợi → khớp"
+    ],
+    "trangThai": "khớp"
+   }
+  ],
+  "menhTinhGio": [
+   {
+    "id": "dz_m_寅_1",
+    "nhom": "D.menhTinhGio",
+    "chuDe": "Sinh giờ Dần — nửa đầu giờ · Thiên Không tinh — Tổng luận mệnh tinh theo giờ và khắc · đề mục 天空星",
+    "dieuKien": [
+     "giờ sinh 04:xx thuộc giờ Dần (03:00–04:59); phần khắc nguyên văn: 上四刻 (nửa đầu giờ)",
+     "sách không định nghĩa ranh giới khắc trong giờ → in cả các phần của giờ sinh, không chọn theo phút (tham khảo)"
+    ]
+   },
+   {
+    "id": "dz_m_寅_2",
+    "nhom": "D.menhTinhGio",
+    "chuDe": "Sinh giờ Dần — giữa giờ · Thiên Không tinh — Tổng luận mệnh tinh theo giờ và khắc · đề mục 天空星",
+    "dieuKien": [
+     "giờ sinh 04:xx thuộc giờ Dần (03:00–04:59); phần khắc nguyên văn: 中四刻 (giữa giờ)",
+     "sách không định nghĩa ranh giới khắc trong giờ → in cả các phần của giờ sinh, không chọn theo phút (tham khảo)"
+    ]
+   },
+   {
+    "id": "dz_m_寅_3",
+    "nhom": "D.menhTinhGio",
+    "chuDe": "Sinh giờ Dần — cuối giờ · Thiên Không tinh — Tổng luận mệnh tinh theo giờ và khắc · đề mục 天空星",
+    "dieuKien": [
+     "giờ sinh 04:xx thuộc giờ Dần (03:00–04:59); phần khắc nguyên văn: 下四刻 (cuối giờ)",
+     "sách không định nghĩa ranh giới khắc trong giờ → in cả các phần của giờ sinh, không chọn theo phút (tham khảo)"
+    ]
+   }
+  ],
+  "thamKhao": [
+   {
+    "id": "dz_t_01",
+    "nhom": "D.thamKhao",
+    "chuDe": "Tên các giờ — câu 1/3",
+    "dieuKien": [
+     "tên gọi 12 giờ — chỉ in để tham khảo"
+    ]
+   },
+   {
+    "id": "dz_t_02",
+    "nhom": "D.thamKhao",
+    "chuDe": "Tên các giờ — câu 2/3",
+    "dieuKien": [
+     "tên gọi 12 giờ — chỉ in để tham khảo"
+    ]
+   },
+   {
+    "id": "dz_t_03",
+    "nhom": "D.thamKhao",
+    "chuDe": "Tên các giờ — câu 3/3",
+    "dieuKien": [
+     "tên gọi 12 giờ — chỉ in để tham khảo"
+    ]
+   }
+  ]
+ }
+}

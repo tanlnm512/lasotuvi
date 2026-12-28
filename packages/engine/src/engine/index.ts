@@ -81,6 +81,7 @@ export {
 export { buildBaoCaoNam, type BaoCaoNam, type ThangBaoCao, type QueNam, type LucHanh } from '../bao-cao-nam';
 export { buildLuanGiaiVanNam, VAN_NAM_LUAN } from './luan-giai-van-nam'; // kiểu LuanGiaiVanNam… đã xuất qua `export * from './types'` ở trên
 export { buildLuanGiaiTuVi, TU_VI_LUAN } from './luan-giai-tu-vi'; // kiểu LuanGiaiTuVi… đã xuất qua `export * from './types'` ở trên
+export { buildLuanDot8Dao, type DoanGocDot8Dao, type KetQuaDot8Dao } from './luan-giai-tu-vi-dot8-dao'; // đợt 8B — kiểu riêng không nằm trong types.ts nên xuất kèm
 export {
   anThanSat,
   tamHoi,

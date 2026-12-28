@@ -310,6 +310,12 @@ export interface DoanTuVi {
   dieuKien?: string[];
   /** CHỈ đoạn đợt 7 có phép đối chiếu cho kết luận (xem src/engine/luan-giai-tu-vi-dot7.ts) */
   trangThai?: TrangThaiLuanTuVi;
+  /** Đợt 8 — chỉ ở đoạn khớp của bảng luật 论诸星同垣: kết luận của các vế khớp (phần chữ Hán của câu, các vế nối bằng '|') */
+  ketLuan?: string;
+  /** Đợt 8 — biến thể của câu luật: kiểm và in kèm, không làm đổi trạng thái khớp (dung null = biến thể không có điều kiện) */
+  bienThe?: Array<{ moTa: string; dung: boolean | null; ketQua: string[] }>;
+  /** Đợt 8 — ghi chú của bảng luật (chú của sách gắn với câu) */
+  ghiChu?: string;
 }
 
 /** Một cung của lá số kèm các đoạn cổ thư tương ứng */
@@ -336,6 +342,10 @@ export interface LuanGiaiHanTuVi {
   namKetThuc: number;
   sao: SaoOLuanGiai[];
   doan: DoanTuVi[];
+  /** Đợt 8: các câu 限 của 论诸星同垣 (bảng luật hạn) khớp tại đại hạn này — rỗng nếu không có */
+  doanDot7?: DoanTuVi[];
+  /** Đợt 8: 8 cách 定杂局 (cachHanRule) đánh giá tại đại hạn này — rỗng nếu không có */
+  cachDot7?: DoanTuVi[];
 }
 
 /** Một năm lưu niên kèm các đoạn cổ thư tương ứng — theo mảng cacNam truyền vào */
@@ -366,12 +376,14 @@ export interface ThamKhaoSaoTuVi {
 export interface LuanDot7TuVi {
   /** 得地合格诀 "X安命" + 失陷破格诀 theo địa chi của cung Mệnh */
   menhChi: DoanTuVi[];
-  /** 定富/贵/贫贱/杂局 + 论…格: 31 cách dò được (kèm bài thơ minh họa) + 25 cách không dò (ghi lý do) */
+  /** 定富/贵/贫贱/杂局 + 论…格: 31 cách dò được (kèm bài thơ minh họa) + 17 cách không dò (ghi lý do) */
   cachCuc: DoanTuVi[];
   /** Câu ngũ hành ngộ bát quái, 骨髓赋 theo giới, 论人…, 十等论 — chỉ in để tham khảo */
   thamKhao: DoanTuVi[];
   /** Toàn mục 论诸星同垣 của các mục sao có trong lá số */
   thamKhaoSao: ThamKhaoSaoTuVi[];
+  /** Đợt 8 — số lần kiểm / số lần khớp của bảng luật 论诸星同垣: ở cung (kiem/khop), ở đại hạn (hanKiem/hanKhop), ở lưu niên (luuKiem/luuKhop) */
+  demLuat: { kiem: number; khop: number; hanKiem: number; hanKhop: number; luuKiem: number; luuKhop: number };
 }
 
 /** Kết quả luận giải Tử Vi — máy tra bảng data/tu-vi/luan-giai.json (xem src/engine/luan-giai-tu-vi.ts) */
@@ -393,4 +405,13 @@ export interface LuanGiaiTuVi {
   quyUocDot7?: string[];
   /** Đợt 7 — phần gắn cả lá số; phần theo cung / theo năm nằm ở cacCung[].doanDot7 và luuNien[].doanDot7 */
   dot7?: LuanDot7TuVi;
+  /** Đợt 8B — sách Tử Vi THỨ HAI (《紫微斗數》 bản 續道藏): luận theo GIỜ SINH — xem src/engine/luan-giai-tu-vi-dot8-dao.ts */
+  dot8Dao: {
+    chiGio: string;
+    gioSinh: number;
+    thoiKe: DoanTuVi[];
+    menhTinhGio: DoanTuVi[];
+    thamKhao: DoanTuVi[];
+    quyUoc: string[];
+  };
 }

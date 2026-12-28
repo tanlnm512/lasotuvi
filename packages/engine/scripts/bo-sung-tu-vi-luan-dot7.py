@@ -6,6 +6,9 @@ Nguồn: 3 bản thảo wikitext đã tải trong docs/tham-khao/raw/tu-vi-co-th
   卷三 论立命行限宫歌 → 论太岁小限星辰庙陷遇十二宫中吉凶 (lưu niên theo chi năm) · 论诸星同垣各司所宜… (tổ hợp sao)
 Tái dùng lớp BaiThao/BoDoan của bo-sung-tu-vi-luan.py: mọi trich phải là chuỗi con (bỏ khoảng trắng) của đúng bản thảo, đúng số dòng.
 
+Đợt 8 (28/12/2026): sau khi phân tích, generator gán `phanTich.luat` cho từng câu 论诸星同垣 bằng bảng luật do người lập
+(tu-vi-luan-dot7-tohop-bang.py) sau khi bộ kiểm phủ (tu-vi-luan-dot7-tohop-luat.py) xác nhận mỗi câu được gán hết từng chữ.
+
 Ra: docs/tham-khao/tu-vi-luan-co-thu-dot7.json (mặc định: cắt lại + GIỮ bản dịch/ghi chú theo id)
     docs/tham-khao/tu-vi-luan-dich-dot7-<k>.json (--batch [NHOM…]: chia đợt dịch cho flash, chỉ đoạn chưa có dịch)
     packages/engine/data/tu-vi/luan-giai-dot7.json (--sinh [--tam-thoi]; thiếu dịch thì thoát ≠0) — KHÔNG bao giờ sửa tay.
@@ -219,6 +222,8 @@ def _nạp(name, file_name):
 
 phan_tich_mod = _nạp('dot7_phan_tich', 'tu-vi-luan-dot7-phan-tich.py')
 sinh_mod = _nạp('dot7_sinh', 'tu-vi-luan-dot7-sinh.py')
+luat_mod = _nạp('dot8_luat', 'tu-vi-luan-dot7-tohop-luat.py')
+luat_bang = _nạp('dot8_bang', 'tu-vi-luan-dot7-tohop-bang.py')
 
 
 def sinh_data(ds, nguon, tam_thoi=False):
@@ -244,6 +249,9 @@ def main():
     cat_to_hop(bo, bt3)
     so_pt = phan_tich_mod.phan_tich(bo.ds)
     print(f'đã phân tích {so_pt} đoạn')
+    # đợt 8: bảng luật điều kiện do người lập (tu-vi-luan-dot7-tohop-bang.py) + bộ kiểm phủ từng chữ (tu-vi-luan-dot7-tohop-luat.py)
+    dem_luat = luat_mod.ap_dung(bo.ds, luat_bang.LUAT)
+    print('bảng luật 论诸星同垣: ' + ' · '.join(f'{k} {v}' for k, v in dem_luat.items()))
     dich_cu = {}
     if os.path.exists(F_OUT):
         dich_cu = {x['id']: x for x in json.load(open(F_OUT, encoding='utf-8'))['doan']}

@@ -1,0 +1,506 @@
+[
+ {
+  "id": "dz_k_01",
+  "nhom": "D.thoiKe",
+  "tenMuc": "論小兒時刻應例",
+  "chiGio": [
+   "Tý",
+   "Ngọ",
+   "Mão",
+   "Dậu"
+  ],
+  "trich": "子午卯酉向父生，人物小巧頂中平。",
+  "dich": "Giờ Tý, Ngọ, Mão, Dậu sinh ra hướng về phía cha\nDáng người nhỏ nhắn, nếp đỉnh đầu ở giữa, bằng."
+ },
+ {
+  "id": "dz_k_02",
+  "nhom": "D.thoiKe",
+  "tenMuc": "論小兒時刻應例",
+  "chiGio": [
+   "Dần",
+   "Thân",
+   "Tỵ",
+   "Hợi"
+  ],
+  "trich": "寅申巳亥雙頂定，半偏向父體中停。",
+  "dich": "Giờ Dần, Thân, Tỵ, Hợi thì chắc có hai nếp xoáy trên đỉnh đầu\nĐầu nghiêng nửa về phía cha, dáng người vừa phải trung bình."
+ },
+ {
+  "id": "dz_k_03",
+  "nhom": "D.thoiKe",
+  "tenMuc": "論小兒時刻應例",
+  "chiGio": [
+   "Thìn",
+   "Tuất",
+   "Sửu",
+   "Mùi"
+  ],
+  "trich": "辰戌丑未還偏頂，背生於父系肥人。",
+  "dich": "Giờ Thìn, Tuất, Sửu, Mùi thì đỉnh đầu lại nghiêng\nSinh ra quay lưng về phía cha, thường thuộc người mập."
+ },
+ {
+  "id": "dz_t_01",
+  "nhom": "D.thamKhao",
+  "tenMuc": "定時刻例",
+  "trich": "半夜子刻雞嗚丑，平旦寅時日出卯。",
+  "dich": "Nửa đêm là khắc Tý, gà gáy là giờ Sửu\nTảng sáng là giờ Dần, mặt trời mọc là giờ Mão."
+ },
+ {
+  "id": "dz_t_02",
+  "nhom": "D.thamKhao",
+  "tenMuc": "定時刻例",
+  "trich": "食時辰兮屬中己，午日中未日側眇。",
+  "dich": "Giờ ăn sáng là giờ Thìn, gần trưa thuộc giờ Tỵ\nNgọ mặt trời ở giữa trời, Mùi mặt trời nghiêng về tây."
+ },
+ {
+  "id": "dz_t_03",
+  "nhom": "D.thamKhao",
+  "tenMuc": "定時刻例",
+  "trich": "黃昏戌兮睡屬亥，晡時申兮日入酉。",
+  "dich": "Chạng vạng là giờ Tuất, giờ đi ngủ là giờ Hợi\nGiờ thẩn là giờ Thân, mặt trời lặn là giờ Dậu."
+ },
+ {
+  "id": "dz_m_子_1",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Tý"
+  ],
+  "khac": "thuong",
+  "tenSao": "天庫宮",
+  "trich": "子時上四刻，先刻母。自成計，作事進退，有成有敗，難爲六親，衣祿不足，兄弟無情。",
+  "dich": "Bốn khắc đầu giờ Tý, khắc mẹ trước. Tự mình mưu tính, việc làm tiến thoái, có thành có bại, khó nhờ lục thân, y lộc không đủ, huynh đệ vô tình."
+ },
+ {
+  "id": "dz_m_子_2",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Tý"
+  ],
+  "khac": "trung",
+  "tenSao": "天貫",
+  "trich": "子時中四刻，無剋破。作事起倒，末年稱意。命招六畜、田財，兄弟無情，少靠之命。",
+  "dich": "Bốn khắc giữa giờ Tý, không khắc phá. Việc làm trồi sụt, cuối tuổi mới vừa ý. Mệnh chiêu sáu loài súc vật, ruộng vườn, của cải, huynh đệ vô tình, là mệnh ít nương tựa."
+ },
+ {
+  "id": "dz_m_子_3",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Tý"
+  ],
+  "khac": "ha",
+  "tenSao": "天貫",
+  "trich": "子時下四刻，先剋父。兄弟不得力，子息遲招，一生勞碌，作事有頭無尾，只宜出祖過房，六親難爲，無倚之命。",
+  "dich": "Bốn khắc cuối giờ Tý, khắc cha trước. Huynh đệ chẳng ghê không giúp được, tử tức chiêu muộn, một đời lao nhọc, việc làm có đầu không đuôi, chỉ nên ra khỏi tổ, quá phòng, lục thân khó nhờ, là mệnh không có chỗ nương tựa."
+ },
+ {
+  "id": "dz_m_丑_1",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Sửu"
+  ],
+  "khac": "thuong",
+  "tenSao": "紅鸾宮",
+  "trich": "丑時上四刻，無剋破。衣祿足，祖業招，文武皆能，近貴人，於息有災殃，少六親和兄弟，須有無情疏之命。",
+  "dich": "Bốn khắc đầu giờ Sửu, không khắc phá. Y lộc đủ, chiêu tổ nghiệp, văn võ đều làm được, gần người quý, tử tức có tai ương, ít hòa thuận với lục thân với huynh đệ, có chăng cũng vô tình xa cách, là mệnh như thế."
+ },
+ {
+  "id": "dz_m_丑_2",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Sửu"
+  ],
+  "khac": "trung",
+  "tenSao": "紅鸾宮",
+  "trich": "丑時中四刻，先刻父。衣食不足，祖業難招，發達遲，爲人無力，多愁怨，好惹是非，心慈口直，事不藏機，兄弟六親冰炭，自卓自立，晚年吉也。子息難爲，須有宜遲。",
+  "dich": "Bốn khắc giữa giờ Sửu, khắc cha trước. Y thực không đủ, tổ nghiệp khó chiêu, phát đạt muộn, làm người thiếu sức, nhiều sầu oán, hay gây thị phi, lòng từ, miệng thẳng, việc chẳng giấu mưu, huynh đệ lục thân như băng với than, tự mình vươn lên tự lập, cuối đời được lành. Tử tức khó có, có chăng cũng nên muộn."
+ },
+ {
+  "id": "dz_m_丑_3",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Sửu"
+  ],
+  "khac": "ha",
+  "tenSao": "紅鸾宮",
+  "trich": "丑時下四刻，先刻母。六親不得力，兄弟亦無情，心慈性直，衣祿近貴，藝術立心身，子息稀招之命。",
+  "dich": "Bốn khắc cuối giờ Sửu, khắc mẹ trước. Lục thân chẳng được nhờ, huynh đệ cũng vô tình, lòng từ tính thẳng, y lộc gần người quý, lập tâm lập thân bằng nghề nghệ thuật, là mệnh tử tức chiêu hiếm hoi."
+ },
+ {
+  "id": "dz_m_寅_1",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Dần"
+  ],
+  "khac": "thuong",
+  "tenSao": "天空星",
+  "trich": "寅時上四刻，先剋父。六親少靠，少年勞碌，自卓立，衣食不足，多憂慮。晚年發福，祖業稀招之命。",
+  "dich": "Bốn khắc đầu giờ Dần, khắc cha trước. Lục thân ít nương tựa, tuổi trẻ lao nhọc, tự mình vươn lên, y thực không đủ, nhiều lo âu. Cuối tuổi phát phúc, là mệnh chiêu tổ nghiệp hiếm hoi."
+ },
+ {
+  "id": "dz_m_寅_2",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Dần"
+  ],
+  "khac": "trung",
+  "tenSao": "天空星",
+  "trich": "寅時中四刻，無剋破。爲人有成有敗有權柄，衣祿足、富貴，性急輕怏忠直，六親少倚，兄弟須有情，疏子息，桃花夾竹之命。",
+  "dich": "Bốn khắc giữa giờ Dần, không khắc phá. Làm người có thành có bại, có quyền bính, y lộc đủ, giàu sang, tính nóng vội nhanh nhẹn mà trung trực, lục thân ít nương, huynh đệ có chăng cũng có tình, tử tức xa cách, là mệnh đào hoa giáp trúc."
+ },
+ {
+  "id": "dz_m_寅_3",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Dần"
+  ],
+  "khac": "ha",
+  "tenSao": "天空星",
+  "trich": "寅時下四刻，先剋母。六親不得力，僧道之命。勞碌身，若出祖成家，心常不足，兄弟少倚，子息遲招，中末興家之命。",
+  "dich": "Bốn khắc cuối giờ Dần, khắc mẹ trước. Lục thân chẳng được nhờ, là mệnh tăng đạo. Thân lao nhọc, nếu ra khỏi tổ mà lập gia nghiệp, lòng thường không vừa, huynh đệ ít nương, tử tức chiêu muộn, là mệnh giữa và cuối đời hưng gia."
+ },
+ {
+  "id": "dz_m_卯_1",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Mão"
+  ],
+  "khac": "thuong",
+  "tenSao": "天壽宮",
+  "trich": "卯時上四刻，先剋父。兄弟須有無情，六親淡薄，初年奔彼進退祖業興衰，作事起倒，子息初虛後實。",
+  "dich": "Bốn khắc đầu giờ Mão, khắc cha trước. Huynh đệ có chăng cũng vô tình, lục thân nhạt nhẽo, năm đầu bôn ba phiêu bạt, tổ nghiệp tiến thoái thịnh suy, việc làm trồi sụt, tử tức trước hư sau thật."
+ },
+ {
+  "id": "dz_m_卯_2",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Mão"
+  ],
+  "khac": "trung",
+  "tenSao": "天壽宮",
+  "trich": "卯時中四刻，無剋破。命招橫財，近貴，藝術立身。兄弟少倚，六親無情、中末富足，子息有，平穩之命。",
+  "dich": "Bốn khắc giữa giờ Mão, không khắc phá. Mệnh chiêu hoành tài, gần người quý, lập thân bằng nghề nghệ thuật. Huynh đệ ít nương, lục thân vô tình, giữa và cuối đời giàu đủ, có tử tức, là mệnh bình ổn."
+ },
+ {
+  "id": "dz_m_卯_3",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Mão"
+  ],
+  "khac": "ha",
+  "tenSao": "天壽宮",
+  "trich": "卯時末四刻，先剋母。十成九敗多進退，六親無靠，兄弟少倚，初年妻室添婚姻，謀由遂意，祖業稀招之命。",
+  "dich": "Bốn khắc cuối giờ Mão, khắc mẹ trước. Mười phần chín bại, tiến thoái nhiều, lục thân không nương tựa, huynh đệ ít nương, năm đầu cưới vợ, thêm chuyện hôn nhân, mưu tính đều toại ý, là mệnh chiêu tổ nghiệp hiếm hoi."
+ },
+ {
+  "id": "dz_m_辰_1",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Thìn"
+  ],
+  "khac": "thuong",
+  "tenSao": "天印官",
+  "trich": "辰時上四刻，無剋破，一生近貴，衣祿足，和氣春風，心行公道，逢危不險，兄弟睦，子息不孤之命。",
+  "dich": "Bốn khắc đầu giờ Thìn, không khắc phá, một đời gần người quý, y lộc đủ, hòa nhã như gió xuân, lòng làm điều công đạo, gặp nguy không lâm nạn, huynh đệ hòa mục, là mệnh tử tức chẳng cô."
+ },
+ {
+  "id": "dz_m_辰_2",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Thìn"
+  ],
+  "khac": "trung",
+  "tenSao": "天印官",
+  "trich": "辰時中四刻，先剋父。衣祿辛苦，祖業希疏，進退多端，腳忙手亂，子息不孤，先敗後成家之命。",
+  "dich": "Bốn khắc giữa giờ Thìn, khắc cha trước. Y lộc gian khổ, tổ nghiệp hiếm hoi, tiến thoái muôn vàn, chân bôn tay loạn, tử tức chẳng cô, là mệnh trước bại sau thành gia."
+ },
+ {
+  "id": "dz_m_辰_3",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Thìn"
+  ],
+  "khac": "ha",
+  "tenSao": "天印官",
+  "trich": "辰時末，先刻母。兄弟無，六親少靠，幼年奔走，進退顛倒，祖業難靠，子息先虛後實，妻宮和諧之命。",
+  "dich": "Cuối giờ Thìn, khắc mẹ trước. Huynh đệ không có, lục thân ít nương, tuổi nhỏ bôn ba, tiến thoái đảo lộn, tổ nghiệp khó nương, tử tức trước hư sau thật, là mệnh cung Phu Thê hòa hợp."
+ },
+ {
+  "id": "dz_m_巳_1",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Tỵ"
+  ],
+  "khac": "thuong",
+  "tenSao": "天印官",
+  "trich": "巳時初四刻，兄弟三四，有文有武，大事化小，逢險不怕，遇難無危，到處春風，妻招美質，子息二三，初運平平，晚運亨通。祖業頗招之命。",
+  "dich": "Bốn khắc đầu giờ Tỵ, huynh đệ ba bốn người, có văn có võ, việc lớn hóa nhỏ, gặp hiểm chẳng sợ, gặp nạn không nguy, đi đâu cũng như gió xuân, lấy được vợ đẹp người nết lành, tử tức hai ba, vận đầu bình thường, vận cuối hanh thông. Là mệnh chiêu tổ nghiệp khá."
+ },
+ {
+  "id": "dz_m_巳_2",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Tỵ"
+  ],
+  "khac": "trung",
+  "tenSao": "天印官",
+  "trich": "巳時中刻，先剋母。爲人多計巧，言詞過人，有施爲，兄弟森杖，祖業興家，中末則吉，子息不孤之命。",
+  "dich": "Giữa giờ Tỵ, khắc mẹ trước. Làm người nhiều mưu kế khéo, lời nói hơn người, có thể làm nên, huynh đệ nương tựa lẫn nhau, tổ nghiệp hưng gia, giữa và cuối thì lành, là mệnh tử tức chẳng cô."
+ },
+ {
+  "id": "dz_m_巳_3",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Tỵ"
+  ],
+  "khac": "ha",
+  "tenSao": "天印官",
+  "trich": "巳時末四刻，六親不得力，兄弟無情，妻室早偕子息，桃花夾竹，一喜一憂，末後成家之命。",
+  "dich": "Bốn khắc cuối giờ Tỵ, lục thân chẳng được nhờ, huynh đệ vô tình, cưới vợ sớm, sinh con cái, đào hoa giáp trúc, một mừng một lo, là mệnh sau cùng thành gia."
+ },
+ {
+  "id": "dz_m_午_1",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Ngọ"
+  ],
+  "khac": "thuong",
+  "tenSao": "天印宮",
+  "trich": "午時上四刻，無剋破。近貴人，衣祿足，祖業自文武皆能，或藝術立身，兄弟有無情，六親冰炭，子息不孤之命。",
+  "dich": "Bốn khắc đầu giờ Ngọ, không khắc phá. Gần người quý, y lộc đủ, tổ nghiệp tự nhiên, văn võ đều làm được, hoặc lập thân bằng nghề nghệ thuật, huynh đệ có chăng vô tình, lục thân như băng với than, là mệnh tử tức chẳng cô."
+ },
+ {
+  "id": "dz_m_午_2",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Ngọ"
+  ],
+  "khac": "trung",
+  "tenSao": "天印宮",
+  "trich": "午時中四刻，先剋父。衣祿辛苦，祖業稀疏，多成多敗，腳手常忙，先難後易，兄弟不得力，六親難爲，子息初虛後實。",
+  "dich": "Bốn khắc giữa giờ Ngọ, khắc cha trước. Y lộc gian khổ, tổ nghiệp thưa thớt, nhiều thành nhiều bại, chân tay thường bôn loạn, trước khó sau dễ, huynh đệ chẳng được nhờ, lục thân khó nhờ, tử tức trước hư sau thật."
+ },
+ {
+  "id": "dz_m_午_3",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Ngọ"
+  ],
+  "khac": "ha",
+  "tenSao": "天印宮",
+  "trich": "午時末刻，先剋毋。六親兄弟俱無，靠十成九，敗進退多端，衣祿不足，自卓自立，祖業難招，子息不孤，自興家之命。",
+  "dich": "Khắc cuối giờ Ngọ, khắc mẹ trước. Lục thân, huynh đệ đều không nương tựa, mười phần chín bại, tiến thoái muôn vàn, y lộc không đủ, tự mình vươn lên tự lập, tổ nghiệp khó chiêu, tử tức chẳng cô, tự hưng gia là mệnh."
+ },
+ {
+  "id": "dz_m_未_1",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Mùi"
+  ],
+  "khac": "thuong",
+  "tenSao": "紫微殿駕",
+  "trich": "未時上四刻，無剋破。兄弟有四，外和氣到處春風，心行平直，恩中招怨，出祖成家，六親稀招，和子息不孤，祖業頗招之命。",
+  "dich": "Bốn khắc đầu giờ Mùi, không khắc phá. Huynh đệ có bốn, bề ngoài hòa nhã, đi đến đâu cũng như gió xuân, lòng làm điều ngay thẳng, ơn trong lại chuốc oán, ra khỏi tổ thành gia, lục thân chiêu hiếm hoi, tử tức hòa thuận chẳng cô, chiêu tổ nghiệp khá, là mệnh như thế."
+ },
+ {
+  "id": "dz_m_未_2",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Mùi"
+  ],
+  "khac": "trung",
+  "tenSao": "天虛",
+  "trich": "未時中刻，先剋父。衣祿足，自然和氣春風，心行公道，恩中招怨，出祖成家，六親少倚，兄弟情疏，祖業興衰之命。",
+  "dich": "Giữa giờ Mùi, khắc cha trước. Y lộc đủ, tự nhiên hòa nhã như gió xuân, lòng làm điều công đạo, ơn trong lại chuốc oán, ra khỏi tổ thành gia, lục thân ít nương, huynh đệ tình nghĩa xa cách, là mệnh tổ nghiệp thịnh suy."
+ },
+ {
+  "id": "dz_m_未_3",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Mùi"
+  ],
+  "khac": "ha",
+  "tenSao": "天虛",
+  "trich": "未時下刻，先剋母。兄弟二三，衣祿足，心慈性直，爲人有功，一喜一憂，也沈也浮，把虎頭捉虎尾，逢凶不怕，遇險無危，一生平穩之命。",
+  "dich": "Khắc cuối giờ Mùi, khắc mẹ trước. Huynh đệ hai ba, y lộc đủ, lòng từ tính thẳng, làm người có công, một mừng một lo, lúc chìm lúc nổi, nắm đầu hổ, tóm đuôi hổ, gặp hung chẳng sợ, gặp hiểm không nguy, là mệnh một đời bình ổn."
+ },
+ {
+  "id": "dz_m_申_1",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Thân"
+  ],
+  "khac": "thuong",
+  "tenSao": "天祿分宮",
+  "trich": "申時上四刻，無剋破。爲人近貴，性巧聰明，逢危不險，大事化小，一生安穩，衣祿無虧，六親和，兄弟睦，子息不孤之命。",
+  "dich": "Bốn khắc đầu giờ Thân, không khắc phá. Làm người gần người quý, tính khéo thông minh, gặp nguy không lâm nạn, việc lớn hóa nhỏ, một đời an ổn, y lộc không thiếu hụt, lục thân hòa, huynh đệ mục, là mệnh tử tức chẳng cô."
+ },
+ {
+  "id": "dz_m_申_2",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Thân"
+  ],
+  "khac": "trung",
+  "tenSao": "天祿分宮",
+  "trich": "申時中，先剋父。六親不得力，兄弟難爲，自卓自立，近官出入聰明，祖業稀招，終成家業，妻宜兩硬，子必先虛。",
+  "dich": "Giữa giờ Thân, khắc cha trước. Lục thân chẳng được nhờ, huynh đệ khó nhờ, tự mình vươn lên tự lập, gần quan lại xuất nhập thông minh, chiêu tổ nghiệp hiếm hoi, cuối cùng thành gia nghiệp, vợ nên hai bên đều số cứng, con ắt trước hư."
+ },
+ {
+  "id": "dz_m_申_3",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Thân"
+  ],
+  "khac": "ha",
+  "tenSao": "天祿分宮",
+  "trich": "申時末刻，先剋母。六親兄弟俱無靠，妻室早諧子，桃花夾竹，爲人多巧多能，一生平穩，成家春風之命。",
+  "dich": "Khắc cuối giờ Thân, khắc mẹ trước. Lục thân, huynh đệ đều không nương tựa, cưới vợ sớm, sinh con, đào hoa giáp trúc, làm người nhiều khéo nhiều tài, một đời bình ổn, là mệnh thành gia như gió xuân."
+ },
+ {
+  "id": "dz_m_酉_1",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Dậu"
+  ],
+  "khac": "thuong",
+  "tenSao": "天福分宮",
+  "trich": "酉時上四刻，無剋破。衣祿足，招祖業，性巧聰明、作事勇猛，如龍似虎，文武皆通，或富或貴，成家之命。",
+  "dich": "Bốn khắc đầu giờ Dậu, không khắc phá. Y lộc đủ, chiêu tổ nghiệp, tính khéo thông minh, việc làm dũng mãnh, như rồng như hổ, văn võ đều thông, hoặc giàu hoặc sang, là mệnh thành gia."
+ },
+ {
+  "id": "dz_m_酉_2",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Dậu"
+  ],
+  "khac": "trung",
+  "tenSao": "天福分宮",
+  "trich": "酉時中刻，先剋父。兄弟少靠，近貴人，心行正道，衣祿自然，作事有頭無尾，出祖成家，六親少和，子息不孤之命。",
+  "dich": "Giữa giờ Dậu, khắc cha trước. Huynh đệ ít nương tựa, gần người quý, lòng làm điều chính đạo, y lộc tự nhiên đến, việc làm có đầu không đuôi, ra khỏi tổ thành gia, lục thân ít hòa, là mệnh tử tức chẳng cô."
+ },
+ {
+  "id": "dz_m_酉_3",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Dậu"
+  ],
+  "khac": "ha",
+  "tenSao": "天福分宮",
+  "trich": "酉時末刻，先剋母。六親不得力，兄弟亦無情，一生多成多敗，招怨，自成家計，子息遲招，作事回進退之命。",
+  "dich": "Khắc cuối giờ Dậu, khắc mẹ trước. Lục thân chẳng được nhờ, huynh đệ cũng vô tình, một đời nhiều thành nhiều bại, chuốc oán, tự mình lập kế gia nghiệp, tử tức chiêu muộn, là mệnh việc làm quanh co tiến thoái."
+ },
+ {
+  "id": "dz_m_戌_1",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Tuất"
+  ],
+  "khac": "thuong",
+  "tenSao": "文昌分宮",
+  "trich": "戌時上四刻，先刻父。兄弟不得力，六親亦稀，子息實又虛，衣祿足，心直良善，有橫財，出祖成家，少孝順，自成家之命，損妻換績。",
+  "dich": "Bốn khắc đầu giờ Tuất, khắc cha trước. Huynh đệ chẳng được nhờ, lục thân cũng hiếm hoi, tử tức thật mà lại hư, y lộc đủ, lòng thẳng hiền lành, có hoành tài, ra khỏi tổ thành gia, ít hiếu thuận, là mệnh tự lập gia nghiệp, hao vợ, đổi sang vợ kế."
+ },
+ {
+  "id": "dz_m_戌_2",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Tuất"
+  ],
+  "khac": "trung",
+  "tenSao": "文昌分宮",
+  "trich": "戌時中刻，先剋母。爲人多計較，性巧聰明，好生怏樂，忠良出類，言詞過人，有施爲，六親稀和，兄弟須有，無祖業興家，中末則吉，子息不孤之命。",
+  "dich": "Giữa giờ Tuất, khắc mẹ trước. Làm người nhiều tính toán, tính khéo thông minh, thích vui chơi, trung lương vượt loại, lời nói hơn người, có thể làm nên, lục thân ít hòa, huynh đệ có chăng, tổ nghiệp không có, tự hưng gia, giữa và cuối thì lành, là mệnh tử tức chẳng cô."
+ },
+ {
+  "id": "dz_m_戌_3",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Tuất"
+  ],
+  "khac": "ha",
+  "tenSao": "文昌分宮",
+  "trich": "戌時末刻，無剋破。爲人不得力，計較聰明，文武皆能，出家有權，能主富貴，六親稀，兄弟有無情，祖業稀，招子息，先虛後實也。",
+  "dich": "Khắc cuối giờ Tuất, không khắc phá. Làm người chẳng đắc lực, tính toán thông minh, văn võ đều làm được, xuất gia thì có quyền, làm chủ được phú quý, lục thân hiếm hoi, huynh đệ có chăng vô tình, tổ nghiệp hiếm hoi, chiêu tử tức, trước hư sau thật."
+ },
+ {
+  "id": "dz_m_亥_1",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Hợi"
+  ],
+  "khac": "thuong",
+  "tenSao": "天貫分宮",
+  "trich": "亥時上四刻，先剋母。作事略爲能，六親少靠，兄弟無情，中未則吉，自成家之命。",
+  "dich": "Bốn khắc đầu giờ Hợi, khắc mẹ trước. Việc làm tạm làm được, lục thân ít nương, huynh đệ vô tình, giữa và cuối thì lành, là mệnh tự lập gia nghiệp."
+ },
+ {
+  "id": "dz_m_亥_2",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Hợi"
+  ],
+  "khac": "thuong",
+  "tenSao": "又天貫分宮",
+  "trich": "亥時上四刻，先剋母。作事略能爲，六親無靠，兄弟不招，出祖成家，子息遲招，末年得吉之命。",
+  "dich": "Bốn khắc đầu giờ Hợi, khắc mẹ trước. Việc làm tạm làm nên, lục thân không nương tựa, huynh đệ chẳng chiêu, ra khỏi tổ thành gia, tử tức chiêu muộn, là mệnh cuối tuổi được lành."
+ },
+ {
+  "id": "dz_m_亥_3",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Hợi"
+  ],
+  "khac": "trung",
+  "tenSao": "又天貫分宮",
+  "trich": "亥時中刻，無剋破。三十年前父母在，作事起倒，自有權柄，逢凶不怕，膽志性剛，無險無危，六親稀和，兄弟須有情，疏祖業有之命。",
+  "dich": "Giữa giờ Hợi, không khắc phá. Ba mươi năm trước cha mẹ còn, việc làm trồi sụt, tự có quyền bính, gặp hung chẳng sợ, gan dạ tính cứng, không hiểm không nguy, lục thân hiếm hòa, huynh đệ có chăng cũng có tình, tổ nghiệp thưa mà vẫn có, là mệnh như thế."
+ },
+ {
+  "id": "dz_m_亥_4",
+  "nhom": "D.menhTinhGio",
+  "tenMuc": "命星時刻度數總論",
+  "chiGio": [
+   "Hợi"
+  ],
+  "khac": "ha",
+  "tenSao": "又天貫分宮",
+  "trich": "亥時末刻，先剋父。衣祿不足，性格和柔，難爲頭夫妻，六親少靠，兄弟無情，初年一成一敗，末年方立，成家之命。",
+  "dich": "Khắc cuối giờ Hợi, khắc cha trước. Y lộc không đủ, tính nết hòa dịu, khó giữ được mối duyên vợ chồng đầu, lục thân ít nương, huynh đệ vô tình, năm đầu một thành một bại, cuối tuổi mới đứng vững, là mệnh thành gia."
+ }
+]

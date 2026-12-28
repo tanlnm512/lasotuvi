@@ -17,7 +17,7 @@
   2028,
   1996
  ],
- "sha256Data": "5facef00c9ba1b23c847d3ab678ae450779309f29092facecc474b63a6937b38",
+ "sha256Data": "8f4f6507dfdb706d1f166d17c755fa25d689fe78fe8201682709078c6d59d5cc",
  "laSoTomTat": {
   "namCanChi": "Canh Ngọ",
   "cuc": "Mộc Tam",
@@ -750,78 +750,6 @@
      "[Mệnh] giáp Thái Dương | Thái Âm quanh Mệnh: Thái Dương ở Phụ Mẫu (kề); Thái Âm ở Phụ Mẫu (kề); hai nhóm phải ở hai cung kề khác nhau → sai"
     ],
     "trangThai": "không khớp"
-   },
-   {
-    "id": "kc_tap_01",
-    "nhom": "G.cach",
-    "chuDe": "Cách cục Phong Vân tế hội (风云际会) — Định tạp cục: không dò",
-    "dieuKien": [
-     "không dò: Cách của đại hạn/tiểu hạn (限) — engine đợt 7 chưa gắn cách cục vào hạn."
-    ],
-    "trangThai": "không dò"
-   },
-   {
-    "id": "kc_tap_02",
-    "nhom": "G.cach",
-    "chuDe": "Cách cục Cẩm thượng thiêm hoa (锦上添花) — Định tạp cục: không dò",
-    "dieuKien": [
-     "không dò: Cách của đại hạn/tiểu hạn (限) — engine đợt 7 chưa gắn cách cục vào hạn."
-    ],
-    "trangThai": "không dò"
-   },
-   {
-    "id": "kc_tap_03",
-    "nhom": "G.cach",
-    "chuDe": "Cách cục Lộc suy Mã khốn (禄衰马困) — Định tạp cục: không dò",
-    "dieuKien": [
-     "không dò: Cách của đại hạn/tiểu hạn (限) — engine đợt 7 chưa gắn cách cục vào hạn."
-    ],
-    "trangThai": "không dò"
-   },
-   {
-    "id": "kc_tap_04",
-    "nhom": "G.cach",
-    "chuDe": "Cách cục Y cẩm hoàn hương (衣锦还乡) — Định tạp cục: không dò",
-    "dieuKien": [
-     "không dò: Cách của đại hạn/tiểu hạn (限) — engine đợt 7 chưa gắn cách cục vào hạn."
-    ],
-    "trangThai": "không dò"
-   },
-   {
-    "id": "kc_tap_05",
-    "nhom": "G.cach",
-    "chuDe": "Cách cục Bộ số vô y (步数无依) — Định tạp cục: không dò",
-    "dieuKien": [
-     "không dò: Cách của đại hạn/tiểu hạn (限) — engine đợt 7 chưa gắn cách cục vào hạn."
-    ],
-    "trangThai": "không dò"
-   },
-   {
-    "id": "kc_tap_06",
-    "nhom": "G.cach",
-    "chuDe": "Cách cục Thủy thượng giá tinh (水上驾星) — Định tạp cục: không dò",
-    "dieuKien": [
-     "không dò: Cách của đại hạn/tiểu hạn (限) — engine đợt 7 chưa gắn cách cục vào hạn."
-    ],
-    "trangThai": "không dò"
-   },
-   {
-    "id": "kc_tap_07",
-    "nhom": "G.cach",
-    "chuDe": "Cách cục Cát hung tương bạn (吉凶相伴) — Định tạp cục: không dò",
-    "dieuKien": [
-     "không dò: Cách của đại hạn/tiểu hạn (限) — engine đợt 7 chưa gắn cách cục vào hạn."
-    ],
-    "trangThai": "không dò"
-   },
-   {
-    "id": "kc_tap_08",
-    "nhom": "G.cach",
-    "chuDe": "Cách cục Khô mộc phùng xuân (枯木逢春) — Định tạp cục: không dò",
-    "dieuKien": [
-     "không dò: Cách của đại hạn/tiểu hạn (限) — engine đợt 7 chưa gắn cách cục vào hạn."
-    ],
-    "trangThai": "không dò"
    }
   ],
   "thamKhao": [
@@ -1892,7 +1820,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tử Vi — câu 1/24",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -1900,7 +1828,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tử Vi — câu 2/24",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -1908,7 +1836,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tử Vi — câu 3/24",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -1924,7 +1852,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tử Vi — câu 5/24",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -1932,7 +1860,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tử Vi — câu 6/24",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -1940,7 +1868,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tử Vi — câu 7/24",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -1948,7 +1876,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tử Vi — câu 8/24",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -1956,7 +1884,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tử Vi — câu 9/24",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -1964,7 +1892,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tử Vi — câu 10/24",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -1972,7 +1900,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tử Vi — câu 11/24",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -1980,7 +1908,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tử Vi — câu 12/24",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -1988,7 +1916,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tử Vi — câu 13/24",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -1996,7 +1924,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tử Vi — câu 14/24",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2004,7 +1932,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tử Vi — câu 15/24",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2012,7 +1940,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tử Vi — câu 16/24",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2020,7 +1948,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tử Vi — câu 17/24",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2028,7 +1956,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tử Vi — câu 18/24",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2036,7 +1964,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tử Vi — câu 19/24",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2052,7 +1980,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tử Vi — câu 21/24",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2068,7 +1996,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tử Vi — câu 23/24",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2076,7 +2004,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tử Vi — câu 24/24",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      }
     ]
@@ -2094,7 +2022,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Phủ — câu 1/7",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2102,7 +2030,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Phủ — câu 2/7",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2110,7 +2038,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Phủ — câu 3/7",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — khớp ở: Mệnh"
       ]
      },
      {
@@ -2142,7 +2070,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Phủ — câu 7/7",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      }
     ]
@@ -2160,7 +2088,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Tướng — câu 1/3",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2168,7 +2096,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Tướng — câu 2/3",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2176,7 +2104,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Tướng — câu 3/3",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      }
     ]
@@ -2194,7 +2122,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Lương — câu 1/11",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2202,7 +2130,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Lương — câu 2/11",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2210,7 +2138,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Lương — câu 3/11",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — khớp ở: Nô Bộc, Huynh Đệ"
       ]
      },
      {
@@ -2218,7 +2146,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Lương — câu 4/11",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2226,7 +2154,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Lương — câu 5/11",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — khớp ở: Nô Bộc"
       ]
      },
      {
@@ -2234,7 +2162,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Lương — câu 6/11",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2258,7 +2186,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Lương — câu 9/11",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2266,7 +2194,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Lương — câu 10/11",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2274,7 +2202,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Lương — câu 11/11",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      }
     ]
@@ -2292,7 +2220,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Đồng — câu 1/5",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — khớp ở: Huynh Đệ"
       ]
      },
      {
@@ -2300,7 +2228,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Đồng — câu 2/5",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2308,7 +2236,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Đồng — câu 3/5",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2316,7 +2244,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Đồng — câu 4/5",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2324,7 +2252,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Đồng — câu 5/5",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      }
     ]
@@ -2342,7 +2270,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Cơ — câu 1/9",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2350,7 +2278,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Cơ — câu 2/9",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2358,7 +2286,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Cơ — câu 3/9",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2366,7 +2294,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Cơ — câu 4/9",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2374,7 +2302,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Cơ — câu 5/9",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2382,7 +2310,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Cơ — câu 6/9",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2390,7 +2318,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Cơ — câu 7/9",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — khớp ở: Điền Trạch"
       ]
      },
      {
@@ -2398,7 +2326,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Cơ — câu 8/9",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — khớp ở: Điền Trạch"
       ]
      },
      {
@@ -2406,7 +2334,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Cơ — câu 9/9",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      }
     ]
@@ -2424,7 +2352,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Dương — câu 1/6",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "không dò — câu đòi '昼生/夜生' (sinh ban ngày hay ban đêm) — sách dùng giờ sinh để chia ngày/đêm nhưng không định nghĩa ngưỡng; engine không tự chọn"
       ]
      },
      {
@@ -2432,7 +2360,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Dương — câu 2/6",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2440,7 +2368,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Dương — câu 3/6",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2456,7 +2384,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Dương — câu 5/6",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2464,7 +2392,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Dương — câu 6/6",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      }
     ]
@@ -2482,7 +2410,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Âm — câu 1/6",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "không dò — câu đòi '昼生/夜生' (sinh ban ngày hay ban đêm) — sách dùng giờ sinh để chia ngày/đêm nhưng không định nghĩa ngưỡng; engine không tự chọn"
       ]
      },
      {
@@ -2498,7 +2426,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Âm — câu 3/6",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2506,7 +2434,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Âm — câu 4/6",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — khớp ở: Phụ Mẫu"
       ]
      },
      {
@@ -2514,7 +2442,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Âm — câu 5/6",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "không dò — phần chú đòi '夜时生' (sinh giờ đêm) — sách không định nghĩa ngưỡng ngày/đêm; engine không tự chọn"
       ]
      },
      {
@@ -2522,7 +2450,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Âm — câu 6/6",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      }
     ]
@@ -2541,7 +2469,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 1/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2549,7 +2477,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 2/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2557,7 +2485,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 3/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2565,7 +2493,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 4/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2573,7 +2501,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 5/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2581,7 +2509,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 6/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2589,7 +2517,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 7/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2597,7 +2525,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 8/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2613,7 +2541,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 10/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2629,7 +2557,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 12/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2637,7 +2565,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thái Dương, Thái Âm củng chiếu — câu 13/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "không dò — câu đòi '空亡' — sách không nói rõ là Tuần Không (旬空) hay Không Vong (截路空亡); engine không tự chọn"
       ]
      }
     ]
@@ -2655,7 +2583,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Văn Xương — câu 1/4",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2663,7 +2591,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Văn Xương — câu 2/4",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2671,7 +2599,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Văn Xương — câu 3/4",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — khớp ở: Tật Ách"
       ]
      },
      {
@@ -2679,7 +2607,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Văn Xương — câu 4/4",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      }
     ]
@@ -2697,7 +2625,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Văn Khúc — câu 1/3",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2705,7 +2633,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Văn Khúc — câu 2/3",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2713,7 +2641,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Văn Khúc — câu 3/3",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào (luật hạn)"
       ]
      }
     ]
@@ -2732,7 +2660,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Văn Xương, Văn Khúc — câu 1/12",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2740,7 +2668,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Văn Xương, Văn Khúc — câu 2/12",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2748,7 +2676,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Văn Xương, Văn Khúc — câu 3/12",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — khớp ở: Huynh Đệ"
       ]
      },
      {
@@ -2756,7 +2684,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Văn Xương, Văn Khúc — câu 4/12",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2764,7 +2692,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Văn Xương, Văn Khúc — câu 5/12",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2772,7 +2700,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Văn Xương, Văn Khúc — câu 6/12",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào (luật hạn)"
       ]
      },
      {
@@ -2780,7 +2708,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Văn Xương, Văn Khúc — câu 7/12",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào (luật hạn)"
       ]
      },
      {
@@ -2788,7 +2716,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Văn Xương, Văn Khúc — câu 8/12",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2804,7 +2732,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Văn Xương, Văn Khúc — câu 10/12",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2812,7 +2740,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Văn Xương, Văn Khúc — câu 11/12",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — khớp ở: Huynh Đệ, Điền Trạch"
       ]
      },
      {
@@ -2820,7 +2748,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Văn Xương, Văn Khúc — câu 12/12",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      }
     ]
@@ -2838,7 +2766,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Vũ Khúc — câu 1/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2846,7 +2774,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Vũ Khúc — câu 2/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2854,7 +2782,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Vũ Khúc — câu 3/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2862,7 +2790,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Vũ Khúc — câu 4/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2878,7 +2806,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Vũ Khúc — câu 6/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2886,7 +2814,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Vũ Khúc — câu 7/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2894,7 +2822,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Vũ Khúc — câu 8/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2902,7 +2830,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Vũ Khúc — câu 9/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2918,7 +2846,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Vũ Khúc — câu 11/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2926,7 +2854,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Vũ Khúc — câu 12/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2934,7 +2862,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Vũ Khúc — câu 13/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — khớp ở: Mệnh"
       ]
      }
     ]
@@ -2952,7 +2880,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tham Lang — câu 1/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2960,7 +2888,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tham Lang — câu 2/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2968,7 +2896,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tham Lang — câu 3/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2976,7 +2904,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tham Lang — câu 4/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2984,7 +2912,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tham Lang — câu 5/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -2992,7 +2920,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tham Lang — câu 6/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3000,7 +2928,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tham Lang — câu 7/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3008,7 +2936,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tham Lang — câu 8/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3016,7 +2944,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tham Lang — câu 9/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3024,7 +2952,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tham Lang — câu 10/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3032,7 +2960,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tham Lang — câu 11/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3040,7 +2968,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tham Lang — câu 12/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3048,7 +2976,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tham Lang — câu 13/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3056,7 +2984,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tham Lang — câu 14/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3064,7 +2992,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tham Lang — câu 15/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3072,7 +3000,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tham Lang — câu 16/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3080,7 +3008,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tham Lang — câu 17/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3088,7 +3016,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tham Lang — câu 18/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      }
     ]
@@ -3106,7 +3034,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Liêm Trinh — câu 1/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3114,7 +3042,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Liêm Trinh — câu 2/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3130,7 +3058,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Liêm Trinh — câu 4/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3138,7 +3066,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Liêm Trinh — câu 5/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3146,7 +3074,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Liêm Trinh — câu 6/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3154,7 +3082,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Liêm Trinh — câu 7/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3162,7 +3090,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Liêm Trinh — câu 8/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3170,7 +3098,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Liêm Trinh — câu 9/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3178,7 +3106,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Liêm Trinh — câu 10/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "không dò — phần chú nói \"流年太岁并小限坐宫，又值白虎加临\" — trong vòng Thái Tuế, Thái Tuế và Bạch Hổ cách nhau 8 cung nên không thể cùng đến một cung; sách không nói rõ; engine không tự đoán"
       ]
      },
      {
@@ -3186,7 +3114,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Liêm Trinh — câu 11/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3194,7 +3122,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Liêm Trinh — câu 12/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3202,7 +3130,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Liêm Trinh — câu 13/13",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      }
     ]
@@ -3220,7 +3148,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cự Môn — câu 1/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3228,7 +3156,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cự Môn — câu 2/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3236,7 +3164,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cự Môn — câu 3/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3244,7 +3172,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cự Môn — câu 4/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3252,7 +3180,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cự Môn — câu 5/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3260,7 +3188,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cự Môn — câu 6/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3268,7 +3196,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cự Môn — câu 7/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3276,7 +3204,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cự Môn — câu 8/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3284,7 +3212,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cự Môn — câu 9/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3292,7 +3220,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cự Môn — câu 10/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3300,7 +3228,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cự Môn — câu 11/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3308,7 +3236,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cự Môn — câu 12/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3316,7 +3244,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cự Môn — câu 13/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3324,7 +3252,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cự Môn — câu 14/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3332,7 +3260,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cự Môn — câu 15/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3340,7 +3268,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cự Môn — câu 16/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3348,7 +3276,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cự Môn — câu 17/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào (luật hạn)"
       ]
      },
      {
@@ -3356,7 +3284,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cự Môn — câu 18/18",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — khớp ở: Điền Trạch"
       ]
      }
     ]
@@ -3374,7 +3302,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thất Sát — câu 1/14",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3390,7 +3318,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thất Sát — câu 3/14",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3398,7 +3326,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thất Sát — câu 4/14",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3406,7 +3334,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thất Sát — câu 5/14",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào (luật lưu)"
       ]
      },
      {
@@ -3414,7 +3342,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thất Sát — câu 6/14",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "không dò — câu đòi \"绝地\" (đất Tuyệt của NGŨ HÀNH sao) — sách không cho ngũ hành từng sao nên không tính được vòng trường sinh của sao; engine không tự suy"
       ]
      },
      {
@@ -3422,7 +3350,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thất Sát — câu 7/14",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — khớp ở: Thiên Di"
       ]
      },
      {
@@ -3438,7 +3366,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thất Sát — câu 9/14",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào (luật lưu)"
       ]
      },
      {
@@ -3446,7 +3374,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thất Sát — câu 10/14",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "không dò — câu có chữ \"二官符\" — sách không giải thích \"二\" là gì; engine không tự đoán"
       ]
      },
      {
@@ -3454,7 +3382,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thất Sát — câu 11/14",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào (luật lưu)"
       ]
      },
      {
@@ -3462,7 +3390,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thất Sát — câu 12/14",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — khớp ở: Thiên Di"
       ]
      },
      {
@@ -3470,7 +3398,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thất Sát — câu 13/14",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3478,7 +3406,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thất Sát — câu 14/14",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      }
     ]
@@ -3496,7 +3424,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Phá Quân — câu 1/6",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3504,7 +3432,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Phá Quân — câu 2/6",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — khớp ở: Phu Thê"
       ]
      },
      {
@@ -3512,7 +3440,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Phá Quân — câu 3/6",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3528,7 +3456,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Phá Quân — câu 5/6",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3536,7 +3464,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Phá Quân — câu 6/6",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      }
     ]
@@ -3557,7 +3485,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 1/20",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3565,7 +3493,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 2/20",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3573,7 +3501,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 3/20",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — khớp ở: Mệnh"
       ]
      },
      {
@@ -3581,7 +3509,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 4/20",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — khớp ở: Điền Trạch"
       ]
      },
      {
@@ -3589,7 +3517,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 5/20",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3597,7 +3525,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 6/20",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — khớp ở: Mệnh, Điền Trạch, Phụ Mẫu, Quan Lộc"
       ]
      },
      {
@@ -3605,7 +3533,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 7/20",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào (luật lưu)"
       ]
      },
      {
@@ -3613,7 +3541,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 8/20",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào (luật lưu)"
       ]
      },
      {
@@ -3621,7 +3549,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 9/20",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3629,7 +3557,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 10/20",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào (luật lưu)"
       ]
      },
      {
@@ -3637,7 +3565,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 11/20",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3645,7 +3573,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 12/20",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào (luật lưu)"
       ]
      },
      {
@@ -3661,7 +3589,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 14/20",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3669,7 +3597,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 15/20",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "dòng độ sáng sách ghi (tham khảo)"
       ]
      },
      {
@@ -3685,7 +3613,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 17/20",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3693,7 +3621,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 18/20",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "dòng độ sáng sách ghi (tham khảo)"
       ]
      },
      {
@@ -3701,7 +3629,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 19/20",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3709,7 +3637,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Kình Dương (mục này còn nói Đà La, Hỏa Tinh, Linh Tinh) — câu 20/20",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      }
     ]
@@ -3728,7 +3656,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Khôi, Thiên Việt — câu 1/6",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3736,7 +3664,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Khôi, Thiên Việt — câu 2/6",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3744,7 +3672,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Khôi, Thiên Việt — câu 3/6",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3752,7 +3680,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Khôi, Thiên Việt — câu 4/6",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — khớp ở: Tật Ách"
       ]
      },
      {
@@ -3760,7 +3688,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Khôi, Thiên Việt — câu 5/6",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3787,7 +3715,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tả Phụ, Hữu Bật (kèm câu Văn Xương vị chí Đài Phụ) — câu 1/8",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3795,7 +3723,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tả Phụ, Hữu Bật (kèm câu Văn Xương vị chí Đài Phụ) — câu 2/8",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3803,7 +3731,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tả Phụ, Hữu Bật (kèm câu Văn Xương vị chí Đài Phụ) — câu 3/8",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3811,7 +3739,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tả Phụ, Hữu Bật (kèm câu Văn Xương vị chí Đài Phụ) — câu 4/8",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3819,7 +3747,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tả Phụ, Hữu Bật (kèm câu Văn Xương vị chí Đài Phụ) — câu 5/8",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3827,7 +3755,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tả Phụ, Hữu Bật (kèm câu Văn Xương vị chí Đài Phụ) — câu 6/8",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3835,7 +3763,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tả Phụ, Hữu Bật (kèm câu Văn Xương vị chí Đài Phụ) — câu 7/8",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3843,7 +3771,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Tả Phụ, Hữu Bật (kèm câu Văn Xương vị chí Đài Phụ) — câu 8/8",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      }
     ]
@@ -3861,7 +3789,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Lộc Tồn — câu 1/7",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3869,7 +3797,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Lộc Tồn — câu 2/7",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3877,7 +3805,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Lộc Tồn — câu 3/7",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "không dò — sách ghi cách này \"见前批注\" (xem chú trước) nhưng bản in không có chú định nghĩa; \"Lộc sáng / Lộc tối\" không tự suy"
       ]
      },
      {
@@ -3885,7 +3813,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Lộc Tồn — câu 4/7",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3893,7 +3821,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Lộc Tồn — câu 5/7",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "không dò — sách không nói sao nào là \"xung phá\" của Lộc; các chỗ khác trong sách dùng 冲破 với nhiều nhóm sao khác nhau (巨门羊陀 / 火忌 / 四杀 / 耗杀) — engine không tự chọn"
       ]
      },
      {
@@ -3901,7 +3829,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Lộc Tồn — câu 6/7",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3909,7 +3837,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Lộc Tồn — câu 7/7",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — khớp ở: Phúc Đức"
       ]
      }
     ]
@@ -3935,7 +3863,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Mã — câu 2/3",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3943,7 +3871,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thiên Mã — câu 3/3",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "không dò — câu đòi '空亡' — sách không nói rõ là Tuần Không (旬空) hay Không Vong (截路空亡); engine không tự chọn"
       ]
      }
     ]
@@ -3963,7 +3891,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Hóa Khoa, Hóa Quyền, Hóa Lộc — câu 1/10",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3971,7 +3899,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Hóa Khoa, Hóa Quyền, Hóa Lộc — câu 2/10",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3979,7 +3907,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Hóa Khoa, Hóa Quyền, Hóa Lộc — câu 3/10",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3987,7 +3915,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Hóa Khoa, Hóa Quyền, Hóa Lộc — câu 4/10",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -3995,7 +3923,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Hóa Khoa, Hóa Quyền, Hóa Lộc — câu 5/10",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -4003,7 +3931,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Hóa Khoa, Hóa Quyền, Hóa Lộc — câu 6/10",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -4011,7 +3939,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Hóa Khoa, Hóa Quyền, Hóa Lộc — câu 7/10",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — khớp ở: Phụ Mẫu"
       ]
      },
      {
@@ -4019,7 +3947,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Hóa Khoa, Hóa Quyền, Hóa Lộc — câu 8/10",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -4027,7 +3955,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Hóa Khoa, Hóa Quyền, Hóa Lộc — câu 9/10",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -4035,7 +3963,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Hóa Khoa, Hóa Quyền, Hóa Lộc — câu 10/10",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      }
     ]
@@ -4056,7 +3984,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Địa Kiếp, Địa Không (mục này còn nói Thiên Thương, Thiên Sứ) — câu 1/6",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -4064,7 +3992,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Địa Kiếp, Địa Không (mục này còn nói Thiên Thương, Thiên Sứ) — câu 2/6",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện (luật hạn) — khớp ở đại hạn: Mệnh, Phu Thê"
       ]
      },
      {
@@ -4072,7 +4000,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Địa Kiếp, Địa Không (mục này còn nói Thiên Thương, Thiên Sứ) — câu 3/6",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — khớp ở: Mệnh"
       ]
      },
      {
@@ -4080,7 +4008,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Địa Kiếp, Địa Không (mục này còn nói Thiên Thương, Thiên Sứ) — câu 4/6",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -4096,7 +4024,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Địa Kiếp, Địa Không (mục này còn nói Thiên Thương, Thiên Sứ) — câu 6/6",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      }
     ]
@@ -4112,7 +4040,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cung Mệnh — câu 1/7",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -4120,7 +4048,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cung Mệnh — câu 2/7",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -4128,7 +4056,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cung Mệnh — câu 3/7",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — khớp ở: Mệnh, Phu Thê"
       ]
      },
      {
@@ -4136,7 +4064,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cung Mệnh — câu 4/7",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện (luật hạn) — khớp ở đại hạn: Mệnh, Phu Thê, Phụ Mẫu, Phúc Đức, Điền Trạch, Quan Lộc, Nô Bộc, Thiên Di, Tật Ách, Tài Bạch, Tử Tức, Huynh Đệ"
       ]
      },
      {
@@ -4144,7 +4072,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cung Mệnh — câu 5/7",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "không dò — câu tổng quát về Mệnh \"vững\" và vận \"nâng đỡ\" — sách không định nghĩa cách đo Mệnh mạnh/yếu; chú chỉ cho ví dụ (Mệnh, hạn bình thường mà tam phương có cát tinh)"
       ]
      },
      {
@@ -4152,7 +4080,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cung Mệnh — câu 6/7",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "không dò — câu tổng quát về Mệnh \"suy\" và vận \"yếu\" — sách không định nghĩa cách đo (chú: Mệnh tọa đất hãm với Hóa Kỵ, Thái Tuế và hạn gặp ác diệu)"
       ]
      },
      {
@@ -4160,7 +4088,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cung Mệnh — câu 7/7",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "không dò — vế \"官杀重\" (Quan, Sát nặng) — sách không định nghĩa; engine không tự đoán"
       ]
      }
     ]
@@ -4176,7 +4104,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thân cung — câu 1/4",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — khớp ở: Phu Thê"
       ]
      },
      {
@@ -4184,7 +4112,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thân cung — câu 2/4",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -4192,7 +4120,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thân cung — câu 3/4",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -4200,7 +4128,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Thân cung — câu 4/4",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "không dò — vế \"命弱身强\" — sách không định nghĩa cách đo mạnh/yếu của Mệnh và Thân"
       ]
      }
     ]
@@ -4216,7 +4144,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Nạp âm — câu 1/3",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "không dò — câu đòi MỘ (khố) theo NGŨ HÀNH NẠP ÂM của năm sinh — engine chưa tính vòng 12 stage của nạp âm; sách chỉ cho ví dụ (\"水生人墓辰\")"
       ]
      },
      {
@@ -4224,7 +4152,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Nạp âm — câu 2/3",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "không dò — câu đòi đất BẠI theo ngũ hành nạp âm của năm sinh — engine chưa tính; chú của sách không rõ (\"水土长生见甲申，乃金星为水宫之主\")"
       ]
      },
      {
@@ -4232,7 +4160,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Nạp âm — câu 3/3",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "không dò — câu đòi đất TUYỆT theo ngũ hành nạp âm của năm sinh và sao Kim tại cung — engine chưa tính vòng 12 stage của nạp âm"
       ]
      }
     ]
@@ -4248,7 +4176,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cung Tài Bạch — câu 1/2",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -4256,7 +4184,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cung Tài Bạch — câu 2/2",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      }
     ]
@@ -4272,7 +4200,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cung Tài Bạch, Điền Trạch — câu 1/5",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -4280,7 +4208,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cung Tài Bạch, Điền Trạch — câu 2/5",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -4288,7 +4216,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cung Tài Bạch, Điền Trạch — câu 3/5",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -4296,7 +4224,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cung Tài Bạch, Điền Trạch — câu 4/5",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -4304,7 +4232,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cung Tài Bạch, Điền Trạch — câu 5/5",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      }
     ]
@@ -4320,7 +4248,7 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cung Tài Bạch, Phúc Đức — câu 1/2",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
      },
      {
@@ -4328,8 +4256,1847 @@
       "nhom": "G.toHop",
       "chuDe": "Luận về Cung Tài Bạch, Phúc Đức — câu 2/2",
       "dieuKien": [
-       "câu có điều kiện engine không kiểm (tham khảo)"
+       "câu có luật điều kiện — không khớp cung nào"
       ]
+     }
+    ]
+   }
+  ],
+  "toHopLuat": {
+   "Mệnh": [
+    {
+     "id": "ty_天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷_03",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Thiên Phủ, Thiên Tướng — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "tup Thiên Phủ + Thiên Tướng (ít nhất một) — tam phương tứ chính của Mệnh: Thiên Phủ — Thiên Phủ ở Mệnh; Thiên Tướng — Thiên Tướng ở Quan Lộc → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "垣千锺食禄",
+     "bienThe": [
+      {
+       "moTa": "chú: Mệnh ở Dần/Thân, 府相 ở Tài Bạch, Lộc và Quan chầu → thượng cách; cung khác thì thứ hai",
+       "dung": false,
+       "ketQua": [
+        "chi Mệnh ở Ngọ: không thuộc Dần, Thân → sai"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_13",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Vũ Khúc — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Vũ Khúc tại Mệnh: có Vũ Khúc → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "星为寡宿",
+     "bienThe": [
+      {
+       "moTa": "chú: Hỏa Tinh mềm yếu, vợ giành quyền chồng mới tránh hình khắc; hai cương cứng đối địch → hình khắc sinh ly",
+       "dung": null,
+       "ketQua": []
+      }
+     ]
+    },
+    {
+     "id": "ty_擎羊庙辰戌丑未陷子午卯酉_03",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Hỏa Tinh — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Kình Dương + Đà La + Hỏa Tinh + Linh Tinh tại Mệnh: có Hỏa Tinh (thiếu: Kình Dương, Đà La, Linh Tinh) → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "腰驼背曲之人",
+     "bienThe": []
+    },
+    {
+     "id": "ty_擎羊庙辰戌丑未陷子午卯酉_06",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Hỏa Tinh, Thiên Phủ, Hóa Quyền (Vũ Khúc), Tử Vi, Thiên Tướng — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Kình Dương + Đà La + Hỏa Tinh + Linh Tinh tại Mệnh: có Hỏa Tinh (thiếu: Kình Dương, Đà La, Linh Tinh) → đúng",
+      "cát tinh ở tam phương tứ chính của Mệnh: Thiên Phủ ở Mệnh; Hóa Quyền (Vũ Khúc) ở Mệnh; Tử Vi ở Quan Lộc; Thiên Tướng ở Quan Lộc → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "发财凶则忌",
+     "bienThe": [
+      {
+       "moTa": "vế \"凶则忌\": gặp hung thì kỵ",
+       "dung": true,
+       "ketQua": [
+        "sát tinh ở tam phương tứ chính của Mệnh: Hỏa Tinh ở Mệnh; Địa Không ở Mệnh; Linh Tinh ở Quan Lộc → đúng"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ty_劫空_03",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Địa Không — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Địa Kiếp + Địa Không tại Mệnh: có Địa Không (thiếu: Địa Kiếp) → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "生处|犹如半天折翅",
+     "bienThe": [],
+     "ghiChu": "\"生处\" (nơi sinh) đọc là cung Mệnh — cách đọc tự nhiên nhất; sách không chú"
+    },
+    {
+     "id": "ty_命宫_03",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Thiên Phủ, Hóa Quyền (Vũ Khúc), Tử Vi, Thiên Tướng — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "cát tinh ở tam phương tứ chính của Mệnh: Thiên Phủ ở Mệnh; Hóa Quyền (Vũ Khúc) ở Mệnh; Tử Vi ở Quan Lộc; Thiên Tướng ở Quan Lộc → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "松柏清秀以难凋",
+     "bienThe": [
+      {
+       "moTa": "chú: Thái Tuế và đại, tiểu hạn bất lợi thì rốt cuộc thành hung (không kiểm ở đây)",
+       "dung": null,
+       "ketQua": []
+      }
+     ],
+     "ghiChu": "theo chú: \"身命[宫]有吉星\""
+    }
+   ],
+   "Nô Bộc": [
+    {
+     "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_03",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Thiên Lương — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Thiên Lương + Thiên Đồng tại Nô Bộc: có Thiên Lương (thiếu: Thiên Đồng) → đúng",
+      "chi Nô Bộc ở Hợi: thuộc Tỵ, Hợi → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "男多浪荡女多淫",
+     "bienThe": [
+      {
+       "moTa": "chú: thêm 天刑/化忌, 四杀 tụ → đa hạ tiện",
+       "dung": true,
+       "ketQua": [
+        "tup Thiên Hình + Hóa Kỵ (ít nhất một) — tam phương tứ chính của Nô Bộc: Thiên Hình — không có trong tam phương tứ chính; Hóa Kỵ — Hóa Kỵ (Thiên Đồng) ở Huynh Đệ → đúng",
+        "tup Kình Dương + Đà La + Hỏa Tinh + Linh Tinh (ít nhất một) — tam phương tứ chính của Nô Bộc: Kình Dương — không có trong tam phương tứ chính; Đà La — Đà La ở Phụ Mẫu; Hỏa Tinh — không có trong tam phương tứ chính; Linh Tinh — không có trong tam phương tứ chính → đúng"
+       ]
+      }
+     ],
+     "ghiChu": "nguyên văn \"己亥\" = 巳亥 (lỗi chữ của bản in)"
+    },
+    {
+     "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_05",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Thiên Lương, Thái Dương, Thái Âm, Thiên Việt, Hóa Lộc (Thái Dương), Hóa Khoa (Thái Âm), Văn Xương — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Thiên Lương tại Nô Bộc: có Thiên Lương → đúng",
+      "cát tinh ở tam phương tứ chính của Nô Bộc: Thái Dương ở Phụ Mẫu; Thái Âm ở Phụ Mẫu; Thiên Việt ở Phụ Mẫu; Hóa Lộc (Thái Dương) ở Phụ Mẫu; Hóa Khoa (Thái Âm) ở Phụ Mẫu; Văn Xương ở Huynh Đệ → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "平生福寿",
+     "bienThe": [
+      {
+       "moTa": "chú: ở Ngọ thì rất tốt",
+       "dung": false,
+       "ketQua": [
+        "chi Nô Bộc ở Hợi: không thuộc Ngọ → sai"
+       ]
+      }
+     ]
+    }
+   ],
+   "Huynh Đệ": [
+    {
+     "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_03",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Thiên Đồng — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Thiên Lương + Thiên Đồng tại Huynh Đệ: có Thiên Đồng (thiếu: Thiên Lương) → đúng",
+      "chi Huynh Đệ ở Tỵ: thuộc Tỵ, Hợi → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "男多浪荡女多淫",
+     "bienThe": [
+      {
+       "moTa": "chú: thêm 天刑/化忌, 四杀 tụ → đa hạ tiện",
+       "dung": true,
+       "ketQua": [
+        "tup Thiên Hình + Hóa Kỵ (ít nhất một) — tam phương tứ chính của Huynh Đệ: Thiên Hình — không có trong tam phương tứ chính; Hóa Kỵ — Hóa Kỵ (Thiên Đồng) ở Huynh Đệ → đúng",
+        "tup Kình Dương + Đà La + Hỏa Tinh + Linh Tinh (ít nhất một) — tam phương tứ chính của Huynh Đệ: Kình Dương — Kình Dương ở Điền Trạch; Đà La — không có trong tam phương tứ chính; Hỏa Tinh — không có trong tam phương tứ chính; Linh Tinh — không có trong tam phương tứ chính → đúng"
+       ]
+      }
+     ],
+     "ghiChu": "nguyên văn \"己亥\" = 巳亥 (lỗi chữ của bản in)"
+    },
+    {
+     "id": "ty_天同庙巳亥旺子申陷午_01",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Thiên Đồng, Văn Xương, Văn Khúc, Tả Phụ, Hữu Bật, Thiên Khôi — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Thiên Đồng tại Huynh Đệ: có Thiên Đồng → đúng",
+      "cát tinh ở tam phương tứ chính của Huynh Đệ: Văn Xương ở Huynh Đệ; Văn Khúc ở Điền Trạch; Tả Phụ ở Tật Ách; Hữu Bật ở Tật Ách; Thiên Khôi ở Tật Ách → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "寿元长",
+     "bienThe": []
+    },
+    {
+     "id": "ty_文昌文曲_03",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Văn Xương — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Văn Xương + Văn Khúc tại Huynh Đệ: có Văn Xương (thiếu: Văn Khúc) → đúng",
+      "chi Huynh Đệ ở Tỵ: thuộc Tỵ, Hợi → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "临不贵即当大富",
+     "bienThe": []
+    },
+    {
+     "id": "ty_文昌文曲_11",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Văn Xương, Tả Phụ, Hữu Bật, Kình Dương — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Văn Xương + Văn Khúc tại Huynh Đệ: có Văn Xương (thiếu: Văn Khúc) → đúng",
+      "tup Tả Phụ + Hữu Bật (ít nhất một) — tam phương tứ chính của Huynh Đệ: Tả Phụ — Tả Phụ ở Tật Ách; Hữu Bật — Hữu Bật ở Tật Ách → đúng",
+      "tup Kình Dương + Đà La (ít nhất một) — tam phương tứ chính của Huynh Đệ: Kình Dương — Kình Dương ở Điền Trạch; Đà La — không có trong tam phương tứ chính → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "当生异痣",
+     "bienThe": []
+    }
+   ],
+   "Điền Trạch": [
+    {
+     "id": "ty_天机庙子午旺辰酉陷丑未_07",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Thiên Cơ, Kình Dương — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Thiên Cơ tại Điền Trạch: có Thiên Cơ → đúng",
+      "trong Kình Dương + Đà La + Hỏa Tinh + Linh Tinh + Địa Kiếp + Địa Không tại Điền Trạch: có Kình Dương (thiếu: Đà La, Hỏa Tinh, Linh Tinh, Địa Kiếp, Địa Không) → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "狗偷鼠窃",
+     "bienThe": []
+    },
+    {
+     "id": "ty_天机庙子午旺辰酉陷丑未_08",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Thiên Cơ — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Thiên Cơ tại Điền Trạch: có Thiên Cơ → đúng",
+      "chi Điền Trạch ở Dậu: thuộc Tỵ, Dậu → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "宫|好饮离宗奸狡重",
+     "bienThe": [],
+     "ghiChu": "vế \"巳宫酉逢\": 天机 ở Tỵ, hoặc gặp ở Dậu"
+    },
+    {
+     "id": "ty_文昌文曲_11",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Văn Khúc, Tả Phụ, Hữu Bật, Kình Dương — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Văn Xương + Văn Khúc tại Điền Trạch: có Văn Khúc (thiếu: Văn Xương) → đúng",
+      "tup Tả Phụ + Hữu Bật (ít nhất một) — tam phương tứ chính của Điền Trạch: Tả Phụ — Tả Phụ ở Tật Ách; Hữu Bật — Hữu Bật ở Tật Ách → đúng",
+      "tup Kình Dương + Đà La (ít nhất một) — tam phương tứ chính của Điền Trạch: Kình Dương — Kình Dương ở Điền Trạch; Đà La — không có trong tam phương tứ chính → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "当生异痣",
+     "bienThe": []
+    },
+    {
+     "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_18",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Cự Môn, Thiên Cơ — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Cự Môn + Thiên Cơ (đủ tất cả) tại Điền Trạch: có Cự Môn, Thiên Cơ → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "为破荡",
+     "bienThe": [
+      {
+       "moTa": "chú: nữ mệnh 巨机 ở Mão/Dậu: giàu nhưng dâm; ở hãm → hạ tiện",
+       "dung": false,
+       "ketQua": [
+        "giới tính: câu nói nữ mệnh — lá số nam (không khớp)",
+        "chi của tam phương tứ chính (Dậu, Sửu, Tỵ, Mão) phải thuộc Mão, Dậu (khớp)",
+        "độ sáng Cự Môn + Thiên Cơ tại Điền Trạch: Cự Môn độ sáng Miếu ∈ Hãm, Bất (sai); Thiên Cơ độ sáng Vượng ∈ Hãm, Bất (sai) → sai"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ty_擎羊庙辰戌丑未陷子午卯酉_04",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Kình Dương — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Kình Dương tại Điền Trạch: có Kình Dương → đúng",
+      "chi Điền Trạch ở Dậu: thuộc Tý, Ngọ, Mão, Dậu → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "非夭折而刑伤",
+     "bienThe": [
+      {
+       "moTa": "chú: Ngọ hung nhất, Mão thứ hai, Tý/Dậu lại thứ hai; cách \"đầu ngựa mang tên\", cát nhiều thì không luận",
+       "dung": null,
+       "ketQua": []
+      }
+     ]
+    },
+    {
+     "id": "ty_擎羊庙辰戌丑未陷子午卯酉_06",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Kình Dương, Văn Khúc, Tả Phụ, Hữu Bật, Thiên Khôi, Văn Xương — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Kình Dương + Đà La + Hỏa Tinh + Linh Tinh tại Điền Trạch: có Kình Dương (thiếu: Đà La, Hỏa Tinh, Linh Tinh) → đúng",
+      "cát tinh ở tam phương tứ chính của Điền Trạch: Văn Khúc ở Điền Trạch; Tả Phụ ở Tật Ách; Hữu Bật ở Tật Ách; Thiên Khôi ở Tật Ách; Văn Xương ở Huynh Đệ → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "发财凶则忌",
+     "bienThe": [
+      {
+       "moTa": "vế \"凶则忌\": gặp hung thì kỵ",
+       "dung": true,
+       "ketQua": [
+        "sát tinh ở tam phương tứ chính của Điền Trạch: Kình Dương ở Điền Trạch → đúng"
+       ]
+      }
+     ]
+    }
+   ],
+   "Phụ Mẫu": [
+    {
+     "id": "ty_太阴庙亥子丑旺寅酉戌陷卯辰巳_04",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Thái Âm, Đà La — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Thái Âm tại Phụ Mẫu: có Thái Âm → đúng",
+      "tup Kình Dương + Đà La (ít nhất một) — tam phương tứ chính của Phụ Mẫu: Kình Dương — không có trong tam phương tứ chính; Đà La — Đà La ở Phụ Mẫu → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "必主人离财散",
+     "bienThe": []
+    },
+    {
+     "id": "ty_擎羊庙辰戌丑未陷子午卯酉_06",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Đà La, Thái Dương, Thái Âm, Thiên Việt, Hóa Lộc (Thái Dương), Hóa Khoa (Thái Âm), Tả Phụ, Hữu Bật, Thiên Khôi — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Kình Dương + Đà La + Hỏa Tinh + Linh Tinh tại Phụ Mẫu: có Đà La (thiếu: Kình Dương, Hỏa Tinh, Linh Tinh) → đúng",
+      "cát tinh ở tam phương tứ chính của Phụ Mẫu: Thái Dương ở Phụ Mẫu; Thái Âm ở Phụ Mẫu; Thiên Việt ở Phụ Mẫu; Hóa Lộc (Thái Dương) ở Phụ Mẫu; Hóa Khoa (Thái Âm) ở Phụ Mẫu; Tả Phụ ở Tật Ách; Hữu Bật ở Tật Ách; Thiên Khôi ở Tật Ách → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "发财凶则忌",
+     "bienThe": [
+      {
+       "moTa": "vế \"凶则忌\": gặp hung thì kỵ",
+       "dung": true,
+       "ketQua": [
+        "sát tinh ở tam phương tứ chính của Phụ Mẫu: Đà La ở Phụ Mẫu → đúng"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ty_科权禄_07",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Hóa Khoa (Thái Âm), Đà La — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Hóa Khoa tại Phụ Mẫu: có Hóa Khoa (Thái Âm) → đúng",
+      "một trong: độ sáng Hóa Khoa tại Phụ Mẫu: Hóa Khoa (Thái Âm) độ sáng Bất ∈ Hãm, Bất (đúng) → đúng · tup Kình Dương + Đà La + Địa Kiếp + Địa Không (ít nhất một) — tam phương tứ chính của Phụ Mẫu: Kình Dương — không có trong tam phương tứ chính; Đà La — Đà La ở Phụ Mẫu; Địa Kiếp — không có trong tam phương tứ chính; Địa Không — không có trong tam phương tứ chính → đúng → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "名|苗而不秀",
+     "bienThe": [],
+     "ghiChu": "theo chú: \"化科陷地，或又加羊陀劫空\" → \"凶神\" = Hóa Khoa ở đất hãm HOẶC thêm 羊陀劫空"
+    }
+   ],
+   "Tật Ách": [
+    {
+     "id": "ty_文昌庙巳酉丑地申子辰陷寅午戌_03",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Tả Phụ, Văn Xương — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Tả Phụ tại Tật Ách: có Tả Phụ → đúng",
+      "tup Văn Xương (ít nhất một) — tam phương tứ chính của Tật Ách: Văn Xương — Văn Xương ở Huynh Đệ → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "位至三台",
+     "bienThe": []
+    },
+    {
+     "id": "ty_魁钺_04",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Thiên Khôi, Kình Dương — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Thiên Khôi + Thiên Việt tại Tật Ách: có Thiên Khôi (thiếu: Thiên Việt) → đúng",
+      "tup Kình Dương + Linh Tinh + Địa Kiếp + Địa Không (ít nhất một) — tam phương tứ chính của Tật Ách: Kình Dương — Kình Dương ở Điền Trạch; Linh Tinh — không có trong tam phương tứ chính; Địa Kiếp — không có trong tam phương tứ chính; Địa Không — không có trong tam phương tứ chính → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "痼疾尤多",
+     "bienThe": [],
+     "ghiChu": "theo chú của sách: \"杀乃羊铃空劫\" (parser gộp 杀凑 = 6 sát)"
+    }
+   ],
+   "Thiên Di": [
+    {
+     "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_07",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Thất Sát, Hỏa Tinh — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Thất Sát tại Thiên Di: có Thất Sát → đúng",
+      "tup Kình Dương + Đà La + Hỏa Tinh + Linh Tinh (ít nhất một) — tam phương tứ chính của Thiên Di: Kình Dương — không có trong tam phương tứ chính; Đà La — không có trong tam phương tứ chính; Hỏa Tinh — Hỏa Tinh ở Mệnh; Linh Tinh — không có trong tam phương tứ chính → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "腰陀背曲阵中亡",
+     "bienThe": [
+      {
+       "moTa": "chú: Thất Sát với Linh/Hỏa → chết nơi trận; lại có bệnh nguy",
+       "dung": null,
+       "ketQua": []
+      }
+     ]
+    },
+    {
+     "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_12",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Thất Sát — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Thất Sát tại Thiên Di: có Thất Sát → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "沉吟福不荣",
+     "bienThe": [
+      {
+       "moTa": "chú: nam có uy quyền, nữ không chỗ thi triển",
+       "dung": false,
+       "ketQua": [
+        "giới tính: câu nói nam mệnh — lá số nam (khớp)",
+        "giới tính: câu nói nữ mệnh — lá số nam (không khớp)"
+       ]
+      }
+     ]
+    }
+   ],
+   "Phu Thê": [
+    {
+     "id": "ty_破军庙子午旺辰戌丑未陷卯酉_02",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Phá Quân, Tham Lang, Lộc Tồn, Thiên Mã — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Phá Quân tại Phu Thê: có Phá Quân → đúng",
+      "tup Tham Lang (ít nhất một) — tam phương tứ chính của Phu Thê: Tham Lang — Tham Lang ở Phúc Đức → đúng",
+      "tup Lộc Tồn + Hóa Lộc (ít nhất một) — tam phương tứ chính của Phu Thê: Lộc Tồn — Lộc Tồn ở Phúc Đức; Hóa Lộc — không có trong tam phương tứ chính → đúng",
+      "tup Thiên Mã (ít nhất một) — tam phương tứ chính của Phu Thê: Thiên Mã — Thiên Mã ở Phúc Đức → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "男多浪荡女多淫",
+     "bienThe": []
+    },
+    {
+     "id": "ty_命宫_03",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Lộc Tồn, Tử Vi, Thiên Tướng — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "cát tinh ở tam phương tứ chính của Phu Thê: Lộc Tồn ở Phúc Đức; Tử Vi ở Quan Lộc; Thiên Tướng ở Quan Lộc → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "松柏清秀以难凋",
+     "bienThe": [
+      {
+       "moTa": "chú: Thái Tuế và đại, tiểu hạn bất lợi thì rốt cuộc thành hung (không kiểm ở đây)",
+       "dung": null,
+       "ketQua": []
+      }
+     ],
+     "ghiChu": "theo chú: \"身命[宫]有吉星\""
+    },
+    {
+     "id": "ty_身宫_01",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Hóa Kỵ (Thiên Đồng) — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "[vế 1 — ba nhóm giáp hung (+ Hóa Kỵ ở cung kề, theo chú): 三|凶] một trong: giáp Địa Kiếp | Địa Không quanh Phu Thê: Địa Kiếp không ở cung kề; Địa Không không ở cung kề → sai · giáp Hỏa Tinh | Linh Tinh quanh Phu Thê: Hỏa Tinh không ở cung kề; Linh Tinh không ở cung kề → sai · giáp Kình Dương | Đà La quanh Phu Thê: Kình Dương không ở cung kề; Đà La không ở cung kề → sai · kề Hóa Kỵ — hai cung kề Phu Thê: Hóa Kỵ (Thiên Đồng) ở Huynh Đệ (kề) → đúng → đúng",
+      "[vế 2 — sáu nhóm giáp cát: 六] một trong: giáp Tử Vi | Thiên Phủ quanh Phu Thê: Tử Vi không ở cung kề; Thiên Phủ không ở cung kề → sai · giáp Tả Phụ | Hữu Bật quanh Phu Thê: Tả Phụ không ở cung kề; Hữu Bật không ở cung kề → sai · giáp Văn Xương | Văn Khúc quanh Phu Thê: Văn Xương ở Huynh Đệ (kề); Văn Khúc không ở cung kề → sai · giáp Thiên Khôi / Thiên Việt | Thiên Khôi / Thiên Việt quanh Phu Thê: Thiên Khôi / Thiên Việt không ở cung kề; Thiên Khôi / Thiên Việt không ở cung kề → sai · giáp Hóa Khoa / Hóa Quyền / Hóa Lộc | Hóa Khoa / Hóa Quyền / Hóa Lộc quanh Phu Thê: Hóa Khoa / Hóa Quyền / Hóa Lộc không ở cung kề; Hóa Khoa / Hóa Quyền / Hóa Lộc không ở cung kề → sai · giáp Thái Dương | Thái Âm quanh Phu Thê: Thái Dương không ở cung kề; Thái Âm không ở cung kề → sai → sai"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "三|凶",
+     "bienThe": [
+      {
+       "moTa": "chú: sáu nhóm quý giáp, gặp cát thì rất hay",
+       "dung": true,
+       "ketQua": [
+        "cát tinh ở tam phương tứ chính của Phu Thê: Lộc Tồn ở Phúc Đức; Tử Vi ở Quan Lộc; Thiên Tướng ở Quan Lộc → đúng"
+       ]
+      }
+     ],
+     "ghiChu": "theo chú mục 命宫 (ba/sáu nhóm giáp) và chú ở đây (thêm \"夹忌\": Hóa Kỵ ở cung kề)"
+    }
+   ],
+   "Quan Lộc": [
+    {
+     "id": "ty_擎羊庙辰戌丑未陷子午卯酉_06",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Linh Tinh, Tử Vi, Thiên Tướng, Thiên Phủ, Hóa Quyền (Vũ Khúc) — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Kình Dương + Đà La + Hỏa Tinh + Linh Tinh tại Quan Lộc: có Linh Tinh (thiếu: Kình Dương, Đà La, Hỏa Tinh) → đúng",
+      "cát tinh ở tam phương tứ chính của Quan Lộc: Tử Vi ở Quan Lộc; Thiên Tướng ở Quan Lộc; Thiên Phủ ở Mệnh; Hóa Quyền (Vũ Khúc) ở Mệnh → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "发财凶则忌",
+     "bienThe": [
+      {
+       "moTa": "vế \"凶则忌\": gặp hung thì kỵ",
+       "dung": true,
+       "ketQua": [
+        "sát tinh ở tam phương tứ chính của Quan Lộc: Linh Tinh ở Quan Lộc; Hỏa Tinh ở Mệnh; Địa Không ở Mệnh; Địa Kiếp ở Phu Thê → đúng"
+       ]
+      }
+     ]
+    }
+   ],
+   "Phúc Đức": [
+    {
+     "id": "ty_禄存十二宫中皆入庙_07",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Lộc Tồn — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Lộc Tồn tại Phúc Đức: có Lộc Tồn → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "厚重多衣禄",
+     "bienThe": [
+      {
+       "moTa": "chú: nữ mệnh gả chồng, rể nhập tự thì vượng tài",
+       "dung": false,
+       "ketQua": [
+        "giới tính: câu nói nữ mệnh — lá số nam (không khớp)"
+       ]
+      }
+     ],
+     "ghiChu": "\"衣禄\" = lợi lộc; chữ 禄 là từ thường, parser nhận nhầm thành sao"
+    }
+   ]
+  },
+  "hanLuat": {
+   "Mệnh": [
+    {
+     "id": "ty_劫空_02",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Địa Không — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Địa Kiếp + Địa Không tại Mệnh: có Địa Không (thiếu: Địa Kiếp) → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "楚王丧国绿珠亡",
+     "bienThe": [],
+     "ghiChu": "\"临限\" = khi hạn đi đến cung này (mỗi cung một lần)"
+    },
+    {
+     "id": "ty_命宫_04",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Hỏa Tinh, Địa Không, Linh Tinh — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "sát tinh ở tam phương tứ chính của Mệnh: Hỏa Tinh ở Mệnh; Địa Không ở Mệnh; Linh Tinh ở Quan Lộc → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "柳绿桃红而易谢",
+     "bienThe": [
+      {
+       "moTa": "chú: sao của cung vượng thì vẫn phát; hung tinh ở đất hãm thì ắt hung",
+       "dung": null,
+       "ketQua": []
+      }
+     ],
+     "ghiChu": "\"限逢\" = khi hạn đi đến cung này"
+    }
+   ],
+   "Phu Thê": [
+    {
+     "id": "ty_劫空_02",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Địa Kiếp — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "trong Địa Kiếp + Địa Không tại Phu Thê: có Địa Kiếp (thiếu: Địa Không) → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "楚王丧国绿珠亡",
+     "bienThe": [],
+     "ghiChu": "\"临限\" = khi hạn đi đến cung này (mỗi cung một lần)"
+    },
+    {
+     "id": "ty_命宫_04",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Địa Kiếp, Linh Tinh — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "sát tinh ở tam phương tứ chính của Phu Thê: Địa Kiếp ở Phu Thê; Linh Tinh ở Quan Lộc → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "柳绿桃红而易谢",
+     "bienThe": [
+      {
+       "moTa": "chú: sao của cung vượng thì vẫn phát; hung tinh ở đất hãm thì ắt hung",
+       "dung": null,
+       "ketQua": []
+      }
+     ],
+     "ghiChu": "\"限逢\" = khi hạn đi đến cung này"
+    }
+   ],
+   "Phụ Mẫu": [
+    {
+     "id": "ty_命宫_04",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Đà La — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "sát tinh ở tam phương tứ chính của Phụ Mẫu: Đà La ở Phụ Mẫu → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "柳绿桃红而易谢",
+     "bienThe": [
+      {
+       "moTa": "chú: sao của cung vượng thì vẫn phát; hung tinh ở đất hãm thì ắt hung",
+       "dung": null,
+       "ketQua": []
+      }
+     ],
+     "ghiChu": "\"限逢\" = khi hạn đi đến cung này"
+    }
+   ],
+   "Phúc Đức": [
+    {
+     "id": "ty_命宫_04",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Địa Kiếp — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "sát tinh ở tam phương tứ chính của Phúc Đức: Địa Kiếp ở Phu Thê → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "柳绿桃红而易谢",
+     "bienThe": [
+      {
+       "moTa": "chú: sao của cung vượng thì vẫn phát; hung tinh ở đất hãm thì ắt hung",
+       "dung": null,
+       "ketQua": []
+      }
+     ],
+     "ghiChu": "\"限逢\" = khi hạn đi đến cung này"
+    }
+   ],
+   "Điền Trạch": [
+    {
+     "id": "ty_命宫_04",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Kình Dương — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "sát tinh ở tam phương tứ chính của Điền Trạch: Kình Dương ở Điền Trạch → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "柳绿桃红而易谢",
+     "bienThe": [
+      {
+       "moTa": "chú: sao của cung vượng thì vẫn phát; hung tinh ở đất hãm thì ắt hung",
+       "dung": null,
+       "ketQua": []
+      }
+     ],
+     "ghiChu": "\"限逢\" = khi hạn đi đến cung này"
+    }
+   ],
+   "Quan Lộc": [
+    {
+     "id": "ty_命宫_04",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Linh Tinh, Hỏa Tinh, Địa Không, Địa Kiếp — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "sát tinh ở tam phương tứ chính của Quan Lộc: Linh Tinh ở Quan Lộc; Hỏa Tinh ở Mệnh; Địa Không ở Mệnh; Địa Kiếp ở Phu Thê → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "柳绿桃红而易谢",
+     "bienThe": [
+      {
+       "moTa": "chú: sao của cung vượng thì vẫn phát; hung tinh ở đất hãm thì ắt hung",
+       "dung": null,
+       "ketQua": []
+      }
+     ],
+     "ghiChu": "\"限逢\" = khi hạn đi đến cung này"
+    }
+   ],
+   "Nô Bộc": [
+    {
+     "id": "ty_命宫_04",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Đà La — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "sát tinh ở tam phương tứ chính của Nô Bộc: Đà La ở Phụ Mẫu → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "柳绿桃红而易谢",
+     "bienThe": [
+      {
+       "moTa": "chú: sao của cung vượng thì vẫn phát; hung tinh ở đất hãm thì ắt hung",
+       "dung": null,
+       "ketQua": []
+      }
+     ],
+     "ghiChu": "\"限逢\" = khi hạn đi đến cung này"
+    }
+   ],
+   "Thiên Di": [
+    {
+     "id": "ty_命宫_04",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Địa Kiếp, Hỏa Tinh, Địa Không — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "sát tinh ở tam phương tứ chính của Thiên Di: Địa Kiếp ở Phu Thê; Hỏa Tinh ở Mệnh; Địa Không ở Mệnh → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "柳绿桃红而易谢",
+     "bienThe": [
+      {
+       "moTa": "chú: sao của cung vượng thì vẫn phát; hung tinh ở đất hãm thì ắt hung",
+       "dung": null,
+       "ketQua": []
+      }
+     ],
+     "ghiChu": "\"限逢\" = khi hạn đi đến cung này"
+    }
+   ],
+   "Tật Ách": [
+    {
+     "id": "ty_命宫_04",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Kình Dương, Đà La — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "sát tinh ở tam phương tứ chính của Tật Ách: Kình Dương ở Điền Trạch; Đà La ở Phụ Mẫu → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "柳绿桃红而易谢",
+     "bienThe": [
+      {
+       "moTa": "chú: sao của cung vượng thì vẫn phát; hung tinh ở đất hãm thì ắt hung",
+       "dung": null,
+       "ketQua": []
+      }
+     ],
+     "ghiChu": "\"限逢\" = khi hạn đi đến cung này"
+    }
+   ],
+   "Tài Bạch": [
+    {
+     "id": "ty_命宫_04",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Hỏa Tinh, Địa Không, Linh Tinh — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "sát tinh ở tam phương tứ chính của Tài Bạch: Hỏa Tinh ở Mệnh; Địa Không ở Mệnh; Linh Tinh ở Quan Lộc → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "柳绿桃红而易谢",
+     "bienThe": [
+      {
+       "moTa": "chú: sao của cung vượng thì vẫn phát; hung tinh ở đất hãm thì ắt hung",
+       "dung": null,
+       "ketQua": []
+      }
+     ],
+     "ghiChu": "\"限逢\" = khi hạn đi đến cung này"
+    }
+   ],
+   "Tử Tức": [
+    {
+     "id": "ty_命宫_04",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Đà La, Kình Dương — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "sát tinh ở tam phương tứ chính của Tử Tức: Đà La ở Phụ Mẫu; Kình Dương ở Điền Trạch → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "柳绿桃红而易谢",
+     "bienThe": [
+      {
+       "moTa": "chú: sao của cung vượng thì vẫn phát; hung tinh ở đất hãm thì ắt hung",
+       "dung": null,
+       "ketQua": []
+      }
+     ],
+     "ghiChu": "\"限逢\" = khi hạn đi đến cung này"
+    }
+   ],
+   "Huynh Đệ": [
+    {
+     "id": "ty_命宫_04",
+     "nhom": "G.toHop",
+     "chuDe": "Tổ hợp sao Kình Dương — 论诸星同垣 (卷三)",
+     "dieuKien": [
+      "sát tinh ở tam phương tứ chính của Huynh Đệ: Kình Dương ở Điền Trạch → đúng"
+     ],
+     "trangThai": "khớp",
+     "ketLuan": "柳绿桃红而易谢",
+     "bienThe": [
+      {
+       "moTa": "chú: sao của cung vượng thì vẫn phát; hung tinh ở đất hãm thì ắt hung",
+       "dung": null,
+       "ketQua": []
+      }
+     ],
+     "ghiChu": "\"限逢\" = khi hạn đi đến cung này"
+    }
+   ]
+  },
+  "luuLuat": {},
+  "demLuat": {
+   "kiem": 1470,
+   "khop": 30,
+   "hanKiem": 72,
+   "hanKhop": 14,
+   "luuKiem": 123,
+   "luuKhop": 0
+  },
+  "cachHan": [
+   {
+    "chiSo": 1,
+    "tenCung": "Mệnh",
+    "chiCung": "Ngọ",
+    "tuoiBatDau": 3,
+    "tuoiKetThuc": 12,
+    "namBatDau": 1992,
+    "namKetThuc": 2001,
+    "doan": [
+     {
+      "id": "kc_tap_01",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 3–12 tuổi (Mệnh, Ngọ) — cách Phong Vân tế hội (风云际会): Phong Vân tế hội — Thân cung, Mệnh tuy yếu, đại hạn và tiểu hạn gặp Lộc Mã là như vậy",
+      "dieuKien": [
+       "tup Lộc Tồn + Hóa Lộc (ít nhất một) — tam phương tứ chính của Mệnh: Lộc Tồn — không có trong tam phương tứ chính; Hóa Lộc — không có trong tam phương tứ chính → sai",
+       "tup Thiên Mã (ít nhất một) — tam phương tứ chính của Mệnh: Thiên Mã — không có trong tam phương tứ chính → sai",
+       "thêm (engine không kiểm): “身命虽弱” (Thân/Mệnh tuy yếu) là vế nhượng bộ — engine không đo mạnh/yếu. “二限” ở đây kiểm ĐẠI HẠN; tiểu hạn theo từng năm lưu."
+      ],
+      "trangThai": "không khớp"
+     },
+     {
+      "id": "kc_tap_02",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 3–12 tuổi (Mệnh, Ngọ) — cách Cẩm thượng thiêm hoa (锦上添花): Gấm thêm hoa — nghĩa là hạn vượt qua ác tinh mà đi vào đất cát là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 限破恶星而行吉地 (vượt qua ác tinh mà đi vào đất lành) không có tiêu chuẩn cơ học — engine không tự định nghĩa “đất lành”."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_03",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 3–12 tuổi (Mệnh, Ngọ) — cách Lộc suy Mã khốn (禄衰马困): Lộc suy, Mã khốn — hạn gặp Thất Sát, Lộc [Lộc Tồn hoặc Hóa Lộc], Thiên Mã rơi vào Không Vong là như vậy",
+      "dieuKien": [
+       "không dò: Dùng Không Vong (禄马空亡) — engine không tính Không Vong."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_04",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 3–12 tuổi (Mệnh, Ngọ) — cách Y cẩm hoàn hương (衣锦还乡): Áo gấm về quê — tuổi trẻ không toại ý, sau bốn mươi đi vận mộ là như vậy",
+      "dieuKien": [
+       "hạn 3–12 tuổi có năm sau 40 tuổi: không (kết thúc 12 ≤ 40) → sai",
+       "vòng Trường Sinh tại Mệnh: Tử (câu nêu Mộ) → sai",
+       "thêm (engine không kiểm): “少年不遂” (tuổi trẻ không toại nguyện) là phần mô tả — engine không đo."
+      ],
+      "trangThai": "không khớp"
+     },
+     {
+      "id": "kc_tap_05",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 3–12 tuổi (Mệnh, Ngọ) — cách Bộ số vô y (步数无依): Bộ số vô y — hạn trước nối hạn sau, liền mãi không phân biệt là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 前限接后限连绵不分 không có tiêu chuẩn cơ học."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_06",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 3–12 tuổi (Mệnh, Ngọ) — cách Thủy thượng giá tinh (水上驾星): Thủy thượng giá tinh — một năm tốt, một năm không tốt là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 一年好一年不好 không có tiêu chuẩn cơ học."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_07",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 3–12 tuổi (Mệnh, Ngọ) — cách Cát hung tương bạn (吉凶相伴): Cát hung tương bạn — Mệnh có chính tinh, hạn trước thì phát, hạn suy thì không phát là như vậy",
+      "dieuKien": [
+       "không dò: “限前则发限衰不发” — sách không định nghĩa hạn “tiền” / hạn “suy”."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_08",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 3–12 tuổi (Mệnh, Ngọ) — cách Khô mộc phùng xuân (枯木逢春): Cây khô gặp xuân — nghĩa là Mệnh suy mà hạn tốt là như vậy",
+      "dieuKien": [
+       "không dò: “命衰限好” — sách không định nghĩa Mệnh suy, hạn tốt."
+      ],
+      "trangThai": "không dò"
+     }
+    ]
+   },
+   {
+    "chiSo": 2,
+    "tenCung": "Phụ Mẫu",
+    "chiCung": "Mùi",
+    "tuoiBatDau": 13,
+    "tuoiKetThuc": 22,
+    "namBatDau": 2002,
+    "namKetThuc": 2011,
+    "doan": [
+     {
+      "id": "kc_tap_01",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 13–22 tuổi (Phụ Mẫu, Mùi) — cách Phong Vân tế hội (风云际会): Phong Vân tế hội — Thân cung, Mệnh tuy yếu, đại hạn và tiểu hạn gặp Lộc Mã là như vậy",
+      "dieuKien": [
+       "tup Lộc Tồn + Hóa Lộc (ít nhất một) — tam phương tứ chính của Phụ Mẫu: Lộc Tồn — không có trong tam phương tứ chính; Hóa Lộc — Hóa Lộc (Thái Dương) ở Phụ Mẫu → đúng",
+       "tup Thiên Mã (ít nhất một) — tam phương tứ chính của Phụ Mẫu: Thiên Mã — không có trong tam phương tứ chính → sai",
+       "thêm (engine không kiểm): “身命虽弱” (Thân/Mệnh tuy yếu) là vế nhượng bộ — engine không đo mạnh/yếu. “二限” ở đây kiểm ĐẠI HẠN; tiểu hạn theo từng năm lưu."
+      ],
+      "trangThai": "không khớp"
+     },
+     {
+      "id": "kc_tap_02",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 13–22 tuổi (Phụ Mẫu, Mùi) — cách Cẩm thượng thiêm hoa (锦上添花): Gấm thêm hoa — nghĩa là hạn vượt qua ác tinh mà đi vào đất cát là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 限破恶星而行吉地 (vượt qua ác tinh mà đi vào đất lành) không có tiêu chuẩn cơ học — engine không tự định nghĩa “đất lành”."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_03",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 13–22 tuổi (Phụ Mẫu, Mùi) — cách Lộc suy Mã khốn (禄衰马困): Lộc suy, Mã khốn — hạn gặp Thất Sát, Lộc [Lộc Tồn hoặc Hóa Lộc], Thiên Mã rơi vào Không Vong là như vậy",
+      "dieuKien": [
+       "không dò: Dùng Không Vong (禄马空亡) — engine không tính Không Vong."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_04",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 13–22 tuổi (Phụ Mẫu, Mùi) — cách Y cẩm hoàn hương (衣锦还乡): Áo gấm về quê — tuổi trẻ không toại ý, sau bốn mươi đi vận mộ là như vậy",
+      "dieuKien": [
+       "hạn 13–22 tuổi có năm sau 40 tuổi: không (kết thúc 22 ≤ 40) → sai",
+       "vòng Trường Sinh tại Phụ Mẫu: Mộ ∈ Mộ → đúng",
+       "thêm (engine không kiểm): “少年不遂” (tuổi trẻ không toại nguyện) là phần mô tả — engine không đo."
+      ],
+      "trangThai": "không khớp"
+     },
+     {
+      "id": "kc_tap_05",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 13–22 tuổi (Phụ Mẫu, Mùi) — cách Bộ số vô y (步数无依): Bộ số vô y — hạn trước nối hạn sau, liền mãi không phân biệt là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 前限接后限连绵不分 không có tiêu chuẩn cơ học."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_06",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 13–22 tuổi (Phụ Mẫu, Mùi) — cách Thủy thượng giá tinh (水上驾星): Thủy thượng giá tinh — một năm tốt, một năm không tốt là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 一年好一年不好 không có tiêu chuẩn cơ học."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_07",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 13–22 tuổi (Phụ Mẫu, Mùi) — cách Cát hung tương bạn (吉凶相伴): Cát hung tương bạn — Mệnh có chính tinh, hạn trước thì phát, hạn suy thì không phát là như vậy",
+      "dieuKien": [
+       "không dò: “限前则发限衰不发” — sách không định nghĩa hạn “tiền” / hạn “suy”."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_08",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 13–22 tuổi (Phụ Mẫu, Mùi) — cách Khô mộc phùng xuân (枯木逢春): Cây khô gặp xuân — nghĩa là Mệnh suy mà hạn tốt là như vậy",
+      "dieuKien": [
+       "không dò: “命衰限好” — sách không định nghĩa Mệnh suy, hạn tốt."
+      ],
+      "trangThai": "không dò"
+     }
+    ]
+   },
+   {
+    "chiSo": 3,
+    "tenCung": "Phúc Đức",
+    "chiCung": "Thân",
+    "tuoiBatDau": 23,
+    "tuoiKetThuc": 32,
+    "namBatDau": 2012,
+    "namKetThuc": 2021,
+    "doan": [
+     {
+      "id": "kc_tap_01",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 23–32 tuổi (Phúc Đức, Thân) — cách Phong Vân tế hội (风云际会): Phong Vân tế hội — Thân cung, Mệnh tuy yếu, đại hạn và tiểu hạn gặp Lộc Mã là như vậy",
+      "dieuKien": [
+       "tup Lộc Tồn + Hóa Lộc (ít nhất một) — tam phương tứ chính của Phúc Đức: Lộc Tồn — Lộc Tồn ở Phúc Đức; Hóa Lộc — không có trong tam phương tứ chính → đúng",
+       "tup Thiên Mã (ít nhất một) — tam phương tứ chính của Phúc Đức: Thiên Mã — Thiên Mã ở Phúc Đức → đúng",
+       "thêm (engine không kiểm): “身命虽弱” (Thân/Mệnh tuy yếu) là vế nhượng bộ — engine không đo mạnh/yếu. “二限” ở đây kiểm ĐẠI HẠN; tiểu hạn theo từng năm lưu."
+      ],
+      "trangThai": "khớp"
+     },
+     {
+      "id": "kc_tap_02",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 23–32 tuổi (Phúc Đức, Thân) — cách Cẩm thượng thiêm hoa (锦上添花): Gấm thêm hoa — nghĩa là hạn vượt qua ác tinh mà đi vào đất cát là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 限破恶星而行吉地 (vượt qua ác tinh mà đi vào đất lành) không có tiêu chuẩn cơ học — engine không tự định nghĩa “đất lành”."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_03",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 23–32 tuổi (Phúc Đức, Thân) — cách Lộc suy Mã khốn (禄衰马困): Lộc suy, Mã khốn — hạn gặp Thất Sát, Lộc [Lộc Tồn hoặc Hóa Lộc], Thiên Mã rơi vào Không Vong là như vậy",
+      "dieuKien": [
+       "không dò: Dùng Không Vong (禄马空亡) — engine không tính Không Vong."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_04",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 23–32 tuổi (Phúc Đức, Thân) — cách Y cẩm hoàn hương (衣锦还乡): Áo gấm về quê — tuổi trẻ không toại ý, sau bốn mươi đi vận mộ là như vậy",
+      "dieuKien": [
+       "hạn 23–32 tuổi có năm sau 40 tuổi: không (kết thúc 32 ≤ 40) → sai",
+       "vòng Trường Sinh tại Phúc Đức: Tuyệt (câu nêu Mộ) → sai",
+       "thêm (engine không kiểm): “少年不遂” (tuổi trẻ không toại nguyện) là phần mô tả — engine không đo."
+      ],
+      "trangThai": "không khớp"
+     },
+     {
+      "id": "kc_tap_05",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 23–32 tuổi (Phúc Đức, Thân) — cách Bộ số vô y (步数无依): Bộ số vô y — hạn trước nối hạn sau, liền mãi không phân biệt là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 前限接后限连绵不分 không có tiêu chuẩn cơ học."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_06",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 23–32 tuổi (Phúc Đức, Thân) — cách Thủy thượng giá tinh (水上驾星): Thủy thượng giá tinh — một năm tốt, một năm không tốt là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 一年好一年不好 không có tiêu chuẩn cơ học."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_07",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 23–32 tuổi (Phúc Đức, Thân) — cách Cát hung tương bạn (吉凶相伴): Cát hung tương bạn — Mệnh có chính tinh, hạn trước thì phát, hạn suy thì không phát là như vậy",
+      "dieuKien": [
+       "không dò: “限前则发限衰不发” — sách không định nghĩa hạn “tiền” / hạn “suy”."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_08",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 23–32 tuổi (Phúc Đức, Thân) — cách Khô mộc phùng xuân (枯木逢春): Cây khô gặp xuân — nghĩa là Mệnh suy mà hạn tốt là như vậy",
+      "dieuKien": [
+       "không dò: “命衰限好” — sách không định nghĩa Mệnh suy, hạn tốt."
+      ],
+      "trangThai": "không dò"
+     }
+    ]
+   },
+   {
+    "chiSo": 4,
+    "tenCung": "Điền Trạch",
+    "chiCung": "Dậu",
+    "tuoiBatDau": 33,
+    "tuoiKetThuc": 42,
+    "namBatDau": 2022,
+    "namKetThuc": 2031,
+    "doan": [
+     {
+      "id": "kc_tap_01",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 33–42 tuổi (Điền Trạch, Dậu) — cách Phong Vân tế hội (风云际会): Phong Vân tế hội — Thân cung, Mệnh tuy yếu, đại hạn và tiểu hạn gặp Lộc Mã là như vậy",
+      "dieuKien": [
+       "tup Lộc Tồn + Hóa Lộc (ít nhất một) — tam phương tứ chính của Điền Trạch: Lộc Tồn — không có trong tam phương tứ chính; Hóa Lộc — không có trong tam phương tứ chính → sai",
+       "tup Thiên Mã (ít nhất một) — tam phương tứ chính của Điền Trạch: Thiên Mã — không có trong tam phương tứ chính → sai",
+       "thêm (engine không kiểm): “身命虽弱” (Thân/Mệnh tuy yếu) là vế nhượng bộ — engine không đo mạnh/yếu. “二限” ở đây kiểm ĐẠI HẠN; tiểu hạn theo từng năm lưu."
+      ],
+      "trangThai": "không khớp"
+     },
+     {
+      "id": "kc_tap_02",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 33–42 tuổi (Điền Trạch, Dậu) — cách Cẩm thượng thiêm hoa (锦上添花): Gấm thêm hoa — nghĩa là hạn vượt qua ác tinh mà đi vào đất cát là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 限破恶星而行吉地 (vượt qua ác tinh mà đi vào đất lành) không có tiêu chuẩn cơ học — engine không tự định nghĩa “đất lành”."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_03",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 33–42 tuổi (Điền Trạch, Dậu) — cách Lộc suy Mã khốn (禄衰马困): Lộc suy, Mã khốn — hạn gặp Thất Sát, Lộc [Lộc Tồn hoặc Hóa Lộc], Thiên Mã rơi vào Không Vong là như vậy",
+      "dieuKien": [
+       "không dò: Dùng Không Vong (禄马空亡) — engine không tính Không Vong."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_04",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 33–42 tuổi (Điền Trạch, Dậu) — cách Y cẩm hoàn hương (衣锦还乡): Áo gấm về quê — tuổi trẻ không toại ý, sau bốn mươi đi vận mộ là như vậy",
+      "dieuKien": [
+       "hạn 33–42 tuổi có năm sau 40 tuổi: có (42 > 40) → đúng",
+       "vòng Trường Sinh tại Điền Trạch: Thai (câu nêu Mộ) → sai",
+       "thêm (engine không kiểm): “少年不遂” (tuổi trẻ không toại nguyện) là phần mô tả — engine không đo."
+      ],
+      "trangThai": "không khớp"
+     },
+     {
+      "id": "kc_tap_05",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 33–42 tuổi (Điền Trạch, Dậu) — cách Bộ số vô y (步数无依): Bộ số vô y — hạn trước nối hạn sau, liền mãi không phân biệt là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 前限接后限连绵不分 không có tiêu chuẩn cơ học."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_06",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 33–42 tuổi (Điền Trạch, Dậu) — cách Thủy thượng giá tinh (水上驾星): Thủy thượng giá tinh — một năm tốt, một năm không tốt là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 一年好一年不好 không có tiêu chuẩn cơ học."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_07",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 33–42 tuổi (Điền Trạch, Dậu) — cách Cát hung tương bạn (吉凶相伴): Cát hung tương bạn — Mệnh có chính tinh, hạn trước thì phát, hạn suy thì không phát là như vậy",
+      "dieuKien": [
+       "không dò: “限前则发限衰不发” — sách không định nghĩa hạn “tiền” / hạn “suy”."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_08",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 33–42 tuổi (Điền Trạch, Dậu) — cách Khô mộc phùng xuân (枯木逢春): Cây khô gặp xuân — nghĩa là Mệnh suy mà hạn tốt là như vậy",
+      "dieuKien": [
+       "không dò: “命衰限好” — sách không định nghĩa Mệnh suy, hạn tốt."
+      ],
+      "trangThai": "không dò"
+     }
+    ]
+   },
+   {
+    "chiSo": 5,
+    "tenCung": "Quan Lộc",
+    "chiCung": "Tuất",
+    "tuoiBatDau": 43,
+    "tuoiKetThuc": 52,
+    "namBatDau": 2032,
+    "namKetThuc": 2041,
+    "doan": [
+     {
+      "id": "kc_tap_01",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 43–52 tuổi (Quan Lộc, Tuất) — cách Phong Vân tế hội (风云际会): Phong Vân tế hội — Thân cung, Mệnh tuy yếu, đại hạn và tiểu hạn gặp Lộc Mã là như vậy",
+      "dieuKien": [
+       "tup Lộc Tồn + Hóa Lộc (ít nhất một) — tam phương tứ chính của Quan Lộc: Lộc Tồn — không có trong tam phương tứ chính; Hóa Lộc — không có trong tam phương tứ chính → sai",
+       "tup Thiên Mã (ít nhất một) — tam phương tứ chính của Quan Lộc: Thiên Mã — không có trong tam phương tứ chính → sai",
+       "thêm (engine không kiểm): “身命虽弱” (Thân/Mệnh tuy yếu) là vế nhượng bộ — engine không đo mạnh/yếu. “二限” ở đây kiểm ĐẠI HẠN; tiểu hạn theo từng năm lưu."
+      ],
+      "trangThai": "không khớp"
+     },
+     {
+      "id": "kc_tap_02",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 43–52 tuổi (Quan Lộc, Tuất) — cách Cẩm thượng thiêm hoa (锦上添花): Gấm thêm hoa — nghĩa là hạn vượt qua ác tinh mà đi vào đất cát là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 限破恶星而行吉地 (vượt qua ác tinh mà đi vào đất lành) không có tiêu chuẩn cơ học — engine không tự định nghĩa “đất lành”."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_03",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 43–52 tuổi (Quan Lộc, Tuất) — cách Lộc suy Mã khốn (禄衰马困): Lộc suy, Mã khốn — hạn gặp Thất Sát, Lộc [Lộc Tồn hoặc Hóa Lộc], Thiên Mã rơi vào Không Vong là như vậy",
+      "dieuKien": [
+       "không dò: Dùng Không Vong (禄马空亡) — engine không tính Không Vong."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_04",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 43–52 tuổi (Quan Lộc, Tuất) — cách Y cẩm hoàn hương (衣锦还乡): Áo gấm về quê — tuổi trẻ không toại ý, sau bốn mươi đi vận mộ là như vậy",
+      "dieuKien": [
+       "hạn 43–52 tuổi có năm sau 40 tuổi: có (52 > 40) → đúng",
+       "vòng Trường Sinh tại Quan Lộc: Dưỡng (câu nêu Mộ) → sai",
+       "thêm (engine không kiểm): “少年不遂” (tuổi trẻ không toại nguyện) là phần mô tả — engine không đo."
+      ],
+      "trangThai": "không khớp"
+     },
+     {
+      "id": "kc_tap_05",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 43–52 tuổi (Quan Lộc, Tuất) — cách Bộ số vô y (步数无依): Bộ số vô y — hạn trước nối hạn sau, liền mãi không phân biệt là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 前限接后限连绵不分 không có tiêu chuẩn cơ học."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_06",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 43–52 tuổi (Quan Lộc, Tuất) — cách Thủy thượng giá tinh (水上驾星): Thủy thượng giá tinh — một năm tốt, một năm không tốt là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 一年好一年不好 không có tiêu chuẩn cơ học."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_07",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 43–52 tuổi (Quan Lộc, Tuất) — cách Cát hung tương bạn (吉凶相伴): Cát hung tương bạn — Mệnh có chính tinh, hạn trước thì phát, hạn suy thì không phát là như vậy",
+      "dieuKien": [
+       "không dò: “限前则发限衰不发” — sách không định nghĩa hạn “tiền” / hạn “suy”."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_08",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 43–52 tuổi (Quan Lộc, Tuất) — cách Khô mộc phùng xuân (枯木逢春): Cây khô gặp xuân — nghĩa là Mệnh suy mà hạn tốt là như vậy",
+      "dieuKien": [
+       "không dò: “命衰限好” — sách không định nghĩa Mệnh suy, hạn tốt."
+      ],
+      "trangThai": "không dò"
+     }
+    ]
+   },
+   {
+    "chiSo": 6,
+    "tenCung": "Nô Bộc",
+    "chiCung": "Hợi",
+    "tuoiBatDau": 53,
+    "tuoiKetThuc": 62,
+    "namBatDau": 2042,
+    "namKetThuc": 2051,
+    "doan": [
+     {
+      "id": "kc_tap_01",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 53–62 tuổi (Nô Bộc, Hợi) — cách Phong Vân tế hội (风云际会): Phong Vân tế hội — Thân cung, Mệnh tuy yếu, đại hạn và tiểu hạn gặp Lộc Mã là như vậy",
+      "dieuKien": [
+       "tup Lộc Tồn + Hóa Lộc (ít nhất một) — tam phương tứ chính của Nô Bộc: Lộc Tồn — không có trong tam phương tứ chính; Hóa Lộc — Hóa Lộc (Thái Dương) ở Phụ Mẫu → đúng",
+       "tup Thiên Mã (ít nhất một) — tam phương tứ chính của Nô Bộc: Thiên Mã — không có trong tam phương tứ chính → sai",
+       "thêm (engine không kiểm): “身命虽弱” (Thân/Mệnh tuy yếu) là vế nhượng bộ — engine không đo mạnh/yếu. “二限” ở đây kiểm ĐẠI HẠN; tiểu hạn theo từng năm lưu."
+      ],
+      "trangThai": "không khớp"
+     },
+     {
+      "id": "kc_tap_02",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 53–62 tuổi (Nô Bộc, Hợi) — cách Cẩm thượng thiêm hoa (锦上添花): Gấm thêm hoa — nghĩa là hạn vượt qua ác tinh mà đi vào đất cát là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 限破恶星而行吉地 (vượt qua ác tinh mà đi vào đất lành) không có tiêu chuẩn cơ học — engine không tự định nghĩa “đất lành”."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_03",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 53–62 tuổi (Nô Bộc, Hợi) — cách Lộc suy Mã khốn (禄衰马困): Lộc suy, Mã khốn — hạn gặp Thất Sát, Lộc [Lộc Tồn hoặc Hóa Lộc], Thiên Mã rơi vào Không Vong là như vậy",
+      "dieuKien": [
+       "không dò: Dùng Không Vong (禄马空亡) — engine không tính Không Vong."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_04",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 53–62 tuổi (Nô Bộc, Hợi) — cách Y cẩm hoàn hương (衣锦还乡): Áo gấm về quê — tuổi trẻ không toại ý, sau bốn mươi đi vận mộ là như vậy",
+      "dieuKien": [
+       "hạn 53–62 tuổi có năm sau 40 tuổi: có (62 > 40) → đúng",
+       "vòng Trường Sinh tại Nô Bộc: Trường Sinh (câu nêu Mộ) → sai",
+       "thêm (engine không kiểm): “少年不遂” (tuổi trẻ không toại nguyện) là phần mô tả — engine không đo."
+      ],
+      "trangThai": "không khớp"
+     },
+     {
+      "id": "kc_tap_05",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 53–62 tuổi (Nô Bộc, Hợi) — cách Bộ số vô y (步数无依): Bộ số vô y — hạn trước nối hạn sau, liền mãi không phân biệt là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 前限接后限连绵不分 không có tiêu chuẩn cơ học."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_06",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 53–62 tuổi (Nô Bộc, Hợi) — cách Thủy thượng giá tinh (水上驾星): Thủy thượng giá tinh — một năm tốt, một năm không tốt là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 一年好一年不好 không có tiêu chuẩn cơ học."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_07",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 53–62 tuổi (Nô Bộc, Hợi) — cách Cát hung tương bạn (吉凶相伴): Cát hung tương bạn — Mệnh có chính tinh, hạn trước thì phát, hạn suy thì không phát là như vậy",
+      "dieuKien": [
+       "không dò: “限前则发限衰不发” — sách không định nghĩa hạn “tiền” / hạn “suy”."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_08",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 53–62 tuổi (Nô Bộc, Hợi) — cách Khô mộc phùng xuân (枯木逢春): Cây khô gặp xuân — nghĩa là Mệnh suy mà hạn tốt là như vậy",
+      "dieuKien": [
+       "không dò: “命衰限好” — sách không định nghĩa Mệnh suy, hạn tốt."
+      ],
+      "trangThai": "không dò"
+     }
+    ]
+   },
+   {
+    "chiSo": 7,
+    "tenCung": "Thiên Di",
+    "chiCung": "Tý",
+    "tuoiBatDau": 63,
+    "tuoiKetThuc": 72,
+    "namBatDau": 2052,
+    "namKetThuc": 2061,
+    "doan": [
+     {
+      "id": "kc_tap_01",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 63–72 tuổi (Thiên Di, Tý) — cách Phong Vân tế hội (风云际会): Phong Vân tế hội — Thân cung, Mệnh tuy yếu, đại hạn và tiểu hạn gặp Lộc Mã là như vậy",
+      "dieuKien": [
+       "tup Lộc Tồn + Hóa Lộc (ít nhất một) — tam phương tứ chính của Thiên Di: Lộc Tồn — Lộc Tồn ở Phúc Đức; Hóa Lộc — không có trong tam phương tứ chính → đúng",
+       "tup Thiên Mã (ít nhất một) — tam phương tứ chính của Thiên Di: Thiên Mã — Thiên Mã ở Phúc Đức → đúng",
+       "thêm (engine không kiểm): “身命虽弱” (Thân/Mệnh tuy yếu) là vế nhượng bộ — engine không đo mạnh/yếu. “二限” ở đây kiểm ĐẠI HẠN; tiểu hạn theo từng năm lưu."
+      ],
+      "trangThai": "khớp"
+     },
+     {
+      "id": "kc_tap_02",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 63–72 tuổi (Thiên Di, Tý) — cách Cẩm thượng thiêm hoa (锦上添花): Gấm thêm hoa — nghĩa là hạn vượt qua ác tinh mà đi vào đất cát là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 限破恶星而行吉地 (vượt qua ác tinh mà đi vào đất lành) không có tiêu chuẩn cơ học — engine không tự định nghĩa “đất lành”."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_03",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 63–72 tuổi (Thiên Di, Tý) — cách Lộc suy Mã khốn (禄衰马困): Lộc suy, Mã khốn — hạn gặp Thất Sát, Lộc [Lộc Tồn hoặc Hóa Lộc], Thiên Mã rơi vào Không Vong là như vậy",
+      "dieuKien": [
+       "không dò: Dùng Không Vong (禄马空亡) — engine không tính Không Vong."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_04",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 63–72 tuổi (Thiên Di, Tý) — cách Y cẩm hoàn hương (衣锦还乡): Áo gấm về quê — tuổi trẻ không toại ý, sau bốn mươi đi vận mộ là như vậy",
+      "dieuKien": [
+       "hạn 63–72 tuổi có năm sau 40 tuổi: có (72 > 40) → đúng",
+       "vòng Trường Sinh tại Thiên Di: Mộc Dục (câu nêu Mộ) → sai",
+       "thêm (engine không kiểm): “少年不遂” (tuổi trẻ không toại nguyện) là phần mô tả — engine không đo."
+      ],
+      "trangThai": "không khớp"
+     },
+     {
+      "id": "kc_tap_05",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 63–72 tuổi (Thiên Di, Tý) — cách Bộ số vô y (步数无依): Bộ số vô y — hạn trước nối hạn sau, liền mãi không phân biệt là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 前限接后限连绵不分 không có tiêu chuẩn cơ học."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_06",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 63–72 tuổi (Thiên Di, Tý) — cách Thủy thượng giá tinh (水上驾星): Thủy thượng giá tinh — một năm tốt, một năm không tốt là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 一年好一年不好 không có tiêu chuẩn cơ học."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_07",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 63–72 tuổi (Thiên Di, Tý) — cách Cát hung tương bạn (吉凶相伴): Cát hung tương bạn — Mệnh có chính tinh, hạn trước thì phát, hạn suy thì không phát là như vậy",
+      "dieuKien": [
+       "không dò: “限前则发限衰不发” — sách không định nghĩa hạn “tiền” / hạn “suy”."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_08",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 63–72 tuổi (Thiên Di, Tý) — cách Khô mộc phùng xuân (枯木逢春): Cây khô gặp xuân — nghĩa là Mệnh suy mà hạn tốt là như vậy",
+      "dieuKien": [
+       "không dò: “命衰限好” — sách không định nghĩa Mệnh suy, hạn tốt."
+      ],
+      "trangThai": "không dò"
+     }
+    ]
+   },
+   {
+    "chiSo": 8,
+    "tenCung": "Tật Ách",
+    "chiCung": "Sửu",
+    "tuoiBatDau": 73,
+    "tuoiKetThuc": 82,
+    "namBatDau": 2062,
+    "namKetThuc": 2071,
+    "doan": [
+     {
+      "id": "kc_tap_01",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 73–82 tuổi (Tật Ách, Sửu) — cách Phong Vân tế hội (风云际会): Phong Vân tế hội — Thân cung, Mệnh tuy yếu, đại hạn và tiểu hạn gặp Lộc Mã là như vậy",
+      "dieuKien": [
+       "tup Lộc Tồn + Hóa Lộc (ít nhất một) — tam phương tứ chính của Tật Ách: Lộc Tồn — không có trong tam phương tứ chính; Hóa Lộc — Hóa Lộc (Thái Dương) ở Phụ Mẫu → đúng",
+       "tup Thiên Mã (ít nhất một) — tam phương tứ chính của Tật Ách: Thiên Mã — không có trong tam phương tứ chính → sai",
+       "thêm (engine không kiểm): “身命虽弱” (Thân/Mệnh tuy yếu) là vế nhượng bộ — engine không đo mạnh/yếu. “二限” ở đây kiểm ĐẠI HẠN; tiểu hạn theo từng năm lưu."
+      ],
+      "trangThai": "không khớp"
+     },
+     {
+      "id": "kc_tap_02",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 73–82 tuổi (Tật Ách, Sửu) — cách Cẩm thượng thiêm hoa (锦上添花): Gấm thêm hoa — nghĩa là hạn vượt qua ác tinh mà đi vào đất cát là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 限破恶星而行吉地 (vượt qua ác tinh mà đi vào đất lành) không có tiêu chuẩn cơ học — engine không tự định nghĩa “đất lành”."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_03",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 73–82 tuổi (Tật Ách, Sửu) — cách Lộc suy Mã khốn (禄衰马困): Lộc suy, Mã khốn — hạn gặp Thất Sát, Lộc [Lộc Tồn hoặc Hóa Lộc], Thiên Mã rơi vào Không Vong là như vậy",
+      "dieuKien": [
+       "không dò: Dùng Không Vong (禄马空亡) — engine không tính Không Vong."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_04",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 73–82 tuổi (Tật Ách, Sửu) — cách Y cẩm hoàn hương (衣锦还乡): Áo gấm về quê — tuổi trẻ không toại ý, sau bốn mươi đi vận mộ là như vậy",
+      "dieuKien": [
+       "hạn 73–82 tuổi có năm sau 40 tuổi: có (82 > 40) → đúng",
+       "vòng Trường Sinh tại Tật Ách: Quan Đới (câu nêu Mộ) → sai",
+       "thêm (engine không kiểm): “少年不遂” (tuổi trẻ không toại nguyện) là phần mô tả — engine không đo."
+      ],
+      "trangThai": "không khớp"
+     },
+     {
+      "id": "kc_tap_05",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 73–82 tuổi (Tật Ách, Sửu) — cách Bộ số vô y (步数无依): Bộ số vô y — hạn trước nối hạn sau, liền mãi không phân biệt là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 前限接后限连绵不分 không có tiêu chuẩn cơ học."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_06",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 73–82 tuổi (Tật Ách, Sửu) — cách Thủy thượng giá tinh (水上驾星): Thủy thượng giá tinh — một năm tốt, một năm không tốt là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 一年好一年不好 không có tiêu chuẩn cơ học."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_07",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 73–82 tuổi (Tật Ách, Sửu) — cách Cát hung tương bạn (吉凶相伴): Cát hung tương bạn — Mệnh có chính tinh, hạn trước thì phát, hạn suy thì không phát là như vậy",
+      "dieuKien": [
+       "không dò: “限前则发限衰不发” — sách không định nghĩa hạn “tiền” / hạn “suy”."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_08",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 73–82 tuổi (Tật Ách, Sửu) — cách Khô mộc phùng xuân (枯木逢春): Cây khô gặp xuân — nghĩa là Mệnh suy mà hạn tốt là như vậy",
+      "dieuKien": [
+       "không dò: “命衰限好” — sách không định nghĩa Mệnh suy, hạn tốt."
+      ],
+      "trangThai": "không dò"
+     }
+    ]
+   },
+   {
+    "chiSo": 9,
+    "tenCung": "Tài Bạch",
+    "chiCung": "Dần",
+    "tuoiBatDau": 83,
+    "tuoiKetThuc": 92,
+    "namBatDau": 2072,
+    "namKetThuc": 2081,
+    "doan": [
+     {
+      "id": "kc_tap_01",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 83–92 tuổi (Tài Bạch, Dần) — cách Phong Vân tế hội (风云际会): Phong Vân tế hội — Thân cung, Mệnh tuy yếu, đại hạn và tiểu hạn gặp Lộc Mã là như vậy",
+      "dieuKien": [
+       "tup Lộc Tồn + Hóa Lộc (ít nhất một) — tam phương tứ chính của Tài Bạch: Lộc Tồn — Lộc Tồn ở Phúc Đức; Hóa Lộc — không có trong tam phương tứ chính → đúng",
+       "tup Thiên Mã (ít nhất một) — tam phương tứ chính của Tài Bạch: Thiên Mã — Thiên Mã ở Phúc Đức → đúng",
+       "thêm (engine không kiểm): “身命虽弱” (Thân/Mệnh tuy yếu) là vế nhượng bộ — engine không đo mạnh/yếu. “二限” ở đây kiểm ĐẠI HẠN; tiểu hạn theo từng năm lưu."
+      ],
+      "trangThai": "khớp"
+     },
+     {
+      "id": "kc_tap_02",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 83–92 tuổi (Tài Bạch, Dần) — cách Cẩm thượng thiêm hoa (锦上添花): Gấm thêm hoa — nghĩa là hạn vượt qua ác tinh mà đi vào đất cát là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 限破恶星而行吉地 (vượt qua ác tinh mà đi vào đất lành) không có tiêu chuẩn cơ học — engine không tự định nghĩa “đất lành”."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_03",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 83–92 tuổi (Tài Bạch, Dần) — cách Lộc suy Mã khốn (禄衰马困): Lộc suy, Mã khốn — hạn gặp Thất Sát, Lộc [Lộc Tồn hoặc Hóa Lộc], Thiên Mã rơi vào Không Vong là như vậy",
+      "dieuKien": [
+       "không dò: Dùng Không Vong (禄马空亡) — engine không tính Không Vong."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_04",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 83–92 tuổi (Tài Bạch, Dần) — cách Y cẩm hoàn hương (衣锦还乡): Áo gấm về quê — tuổi trẻ không toại ý, sau bốn mươi đi vận mộ là như vậy",
+      "dieuKien": [
+       "hạn 83–92 tuổi có năm sau 40 tuổi: có (92 > 40) → đúng",
+       "vòng Trường Sinh tại Tài Bạch: Lâm Quan (câu nêu Mộ) → sai",
+       "thêm (engine không kiểm): “少年不遂” (tuổi trẻ không toại nguyện) là phần mô tả — engine không đo."
+      ],
+      "trangThai": "không khớp"
+     },
+     {
+      "id": "kc_tap_05",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 83–92 tuổi (Tài Bạch, Dần) — cách Bộ số vô y (步数无依): Bộ số vô y — hạn trước nối hạn sau, liền mãi không phân biệt là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 前限接后限连绵不分 không có tiêu chuẩn cơ học."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_06",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 83–92 tuổi (Tài Bạch, Dần) — cách Thủy thượng giá tinh (水上驾星): Thủy thượng giá tinh — một năm tốt, một năm không tốt là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 一年好一年不好 không có tiêu chuẩn cơ học."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_07",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 83–92 tuổi (Tài Bạch, Dần) — cách Cát hung tương bạn (吉凶相伴): Cát hung tương bạn — Mệnh có chính tinh, hạn trước thì phát, hạn suy thì không phát là như vậy",
+      "dieuKien": [
+       "không dò: “限前则发限衰不发” — sách không định nghĩa hạn “tiền” / hạn “suy”."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_08",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 83–92 tuổi (Tài Bạch, Dần) — cách Khô mộc phùng xuân (枯木逢春): Cây khô gặp xuân — nghĩa là Mệnh suy mà hạn tốt là như vậy",
+      "dieuKien": [
+       "không dò: “命衰限好” — sách không định nghĩa Mệnh suy, hạn tốt."
+      ],
+      "trangThai": "không dò"
+     }
+    ]
+   },
+   {
+    "chiSo": 10,
+    "tenCung": "Tử Tức",
+    "chiCung": "Mão",
+    "tuoiBatDau": 93,
+    "tuoiKetThuc": 102,
+    "namBatDau": 2082,
+    "namKetThuc": 2091,
+    "doan": [
+     {
+      "id": "kc_tap_01",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 93–102 tuổi (Tử Tức, Mão) — cách Phong Vân tế hội (风云际会): Phong Vân tế hội — Thân cung, Mệnh tuy yếu, đại hạn và tiểu hạn gặp Lộc Mã là như vậy",
+      "dieuKien": [
+       "tup Lộc Tồn + Hóa Lộc (ít nhất một) — tam phương tứ chính của Tử Tức: Lộc Tồn — không có trong tam phương tứ chính; Hóa Lộc — Hóa Lộc (Thái Dương) ở Phụ Mẫu → đúng",
+       "tup Thiên Mã (ít nhất một) — tam phương tứ chính của Tử Tức: Thiên Mã — không có trong tam phương tứ chính → sai",
+       "thêm (engine không kiểm): “身命虽弱” (Thân/Mệnh tuy yếu) là vế nhượng bộ — engine không đo mạnh/yếu. “二限” ở đây kiểm ĐẠI HẠN; tiểu hạn theo từng năm lưu."
+      ],
+      "trangThai": "không khớp"
+     },
+     {
+      "id": "kc_tap_02",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 93–102 tuổi (Tử Tức, Mão) — cách Cẩm thượng thiêm hoa (锦上添花): Gấm thêm hoa — nghĩa là hạn vượt qua ác tinh mà đi vào đất cát là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 限破恶星而行吉地 (vượt qua ác tinh mà đi vào đất lành) không có tiêu chuẩn cơ học — engine không tự định nghĩa “đất lành”."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_03",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 93–102 tuổi (Tử Tức, Mão) — cách Lộc suy Mã khốn (禄衰马困): Lộc suy, Mã khốn — hạn gặp Thất Sát, Lộc [Lộc Tồn hoặc Hóa Lộc], Thiên Mã rơi vào Không Vong là như vậy",
+      "dieuKien": [
+       "không dò: Dùng Không Vong (禄马空亡) — engine không tính Không Vong."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_04",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 93–102 tuổi (Tử Tức, Mão) — cách Y cẩm hoàn hương (衣锦还乡): Áo gấm về quê — tuổi trẻ không toại ý, sau bốn mươi đi vận mộ là như vậy",
+      "dieuKien": [
+       "hạn 93–102 tuổi có năm sau 40 tuổi: có (102 > 40) → đúng",
+       "vòng Trường Sinh tại Tử Tức: Đế Vượng (câu nêu Mộ) → sai",
+       "thêm (engine không kiểm): “少年不遂” (tuổi trẻ không toại nguyện) là phần mô tả — engine không đo."
+      ],
+      "trangThai": "không khớp"
+     },
+     {
+      "id": "kc_tap_05",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 93–102 tuổi (Tử Tức, Mão) — cách Bộ số vô y (步数无依): Bộ số vô y — hạn trước nối hạn sau, liền mãi không phân biệt là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 前限接后限连绵不分 không có tiêu chuẩn cơ học."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_06",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 93–102 tuổi (Tử Tức, Mão) — cách Thủy thượng giá tinh (水上驾星): Thủy thượng giá tinh — một năm tốt, một năm không tốt là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 一年好一年不好 không có tiêu chuẩn cơ học."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_07",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 93–102 tuổi (Tử Tức, Mão) — cách Cát hung tương bạn (吉凶相伴): Cát hung tương bạn — Mệnh có chính tinh, hạn trước thì phát, hạn suy thì không phát là như vậy",
+      "dieuKien": [
+       "không dò: “限前则发限衰不发” — sách không định nghĩa hạn “tiền” / hạn “suy”."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_08",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 93–102 tuổi (Tử Tức, Mão) — cách Khô mộc phùng xuân (枯木逢春): Cây khô gặp xuân — nghĩa là Mệnh suy mà hạn tốt là như vậy",
+      "dieuKien": [
+       "không dò: “命衰限好” — sách không định nghĩa Mệnh suy, hạn tốt."
+      ],
+      "trangThai": "không dò"
+     }
+    ]
+   },
+   {
+    "chiSo": 11,
+    "tenCung": "Phu Thê",
+    "chiCung": "Thìn",
+    "tuoiBatDau": 103,
+    "tuoiKetThuc": 112,
+    "namBatDau": 2092,
+    "namKetThuc": 2101,
+    "doan": [
+     {
+      "id": "kc_tap_01",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 103–112 tuổi (Phu Thê, Thìn) — cách Phong Vân tế hội (风云际会): Phong Vân tế hội — Thân cung, Mệnh tuy yếu, đại hạn và tiểu hạn gặp Lộc Mã là như vậy",
+      "dieuKien": [
+       "tup Lộc Tồn + Hóa Lộc (ít nhất một) — tam phương tứ chính của Phu Thê: Lộc Tồn — Lộc Tồn ở Phúc Đức; Hóa Lộc — không có trong tam phương tứ chính → đúng",
+       "tup Thiên Mã (ít nhất một) — tam phương tứ chính của Phu Thê: Thiên Mã — Thiên Mã ở Phúc Đức → đúng",
+       "thêm (engine không kiểm): “身命虽弱” (Thân/Mệnh tuy yếu) là vế nhượng bộ — engine không đo mạnh/yếu. “二限” ở đây kiểm ĐẠI HẠN; tiểu hạn theo từng năm lưu."
+      ],
+      "trangThai": "khớp"
+     },
+     {
+      "id": "kc_tap_02",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 103–112 tuổi (Phu Thê, Thìn) — cách Cẩm thượng thiêm hoa (锦上添花): Gấm thêm hoa — nghĩa là hạn vượt qua ác tinh mà đi vào đất cát là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 限破恶星而行吉地 (vượt qua ác tinh mà đi vào đất lành) không có tiêu chuẩn cơ học — engine không tự định nghĩa “đất lành”."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_03",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 103–112 tuổi (Phu Thê, Thìn) — cách Lộc suy Mã khốn (禄衰马困): Lộc suy, Mã khốn — hạn gặp Thất Sát, Lộc [Lộc Tồn hoặc Hóa Lộc], Thiên Mã rơi vào Không Vong là như vậy",
+      "dieuKien": [
+       "không dò: Dùng Không Vong (禄马空亡) — engine không tính Không Vong."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_04",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 103–112 tuổi (Phu Thê, Thìn) — cách Y cẩm hoàn hương (衣锦还乡): Áo gấm về quê — tuổi trẻ không toại ý, sau bốn mươi đi vận mộ là như vậy",
+      "dieuKien": [
+       "hạn 103–112 tuổi có năm sau 40 tuổi: có (112 > 40) → đúng",
+       "vòng Trường Sinh tại Phu Thê: Suy (câu nêu Mộ) → sai",
+       "thêm (engine không kiểm): “少年不遂” (tuổi trẻ không toại nguyện) là phần mô tả — engine không đo."
+      ],
+      "trangThai": "không khớp"
+     },
+     {
+      "id": "kc_tap_05",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 103–112 tuổi (Phu Thê, Thìn) — cách Bộ số vô y (步数无依): Bộ số vô y — hạn trước nối hạn sau, liền mãi không phân biệt là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 前限接后限连绵不分 không có tiêu chuẩn cơ học."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_06",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 103–112 tuổi (Phu Thê, Thìn) — cách Thủy thượng giá tinh (水上驾星): Thủy thượng giá tinh — một năm tốt, một năm không tốt là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 一年好一年不好 không có tiêu chuẩn cơ học."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_07",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 103–112 tuổi (Phu Thê, Thìn) — cách Cát hung tương bạn (吉凶相伴): Cát hung tương bạn — Mệnh có chính tinh, hạn trước thì phát, hạn suy thì không phát là như vậy",
+      "dieuKien": [
+       "không dò: “限前则发限衰不发” — sách không định nghĩa hạn “tiền” / hạn “suy”."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_08",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 103–112 tuổi (Phu Thê, Thìn) — cách Khô mộc phùng xuân (枯木逢春): Cây khô gặp xuân — nghĩa là Mệnh suy mà hạn tốt là như vậy",
+      "dieuKien": [
+       "không dò: “命衰限好” — sách không định nghĩa Mệnh suy, hạn tốt."
+      ],
+      "trangThai": "không dò"
+     }
+    ]
+   },
+   {
+    "chiSo": 12,
+    "tenCung": "Huynh Đệ",
+    "chiCung": "Tỵ",
+    "tuoiBatDau": 113,
+    "tuoiKetThuc": 122,
+    "namBatDau": 2102,
+    "namKetThuc": 2111,
+    "doan": [
+     {
+      "id": "kc_tap_01",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 113–122 tuổi (Huynh Đệ, Tỵ) — cách Phong Vân tế hội (风云际会): Phong Vân tế hội — Thân cung, Mệnh tuy yếu, đại hạn và tiểu hạn gặp Lộc Mã là như vậy",
+      "dieuKien": [
+       "tup Lộc Tồn + Hóa Lộc (ít nhất một) — tam phương tứ chính của Huynh Đệ: Lộc Tồn — không có trong tam phương tứ chính; Hóa Lộc — không có trong tam phương tứ chính → sai",
+       "tup Thiên Mã (ít nhất một) — tam phương tứ chính của Huynh Đệ: Thiên Mã — không có trong tam phương tứ chính → sai",
+       "thêm (engine không kiểm): “身命虽弱” (Thân/Mệnh tuy yếu) là vế nhượng bộ — engine không đo mạnh/yếu. “二限” ở đây kiểm ĐẠI HẠN; tiểu hạn theo từng năm lưu."
+      ],
+      "trangThai": "không khớp"
+     },
+     {
+      "id": "kc_tap_02",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 113–122 tuổi (Huynh Đệ, Tỵ) — cách Cẩm thượng thiêm hoa (锦上添花): Gấm thêm hoa — nghĩa là hạn vượt qua ác tinh mà đi vào đất cát là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 限破恶星而行吉地 (vượt qua ác tinh mà đi vào đất lành) không có tiêu chuẩn cơ học — engine không tự định nghĩa “đất lành”."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_03",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 113–122 tuổi (Huynh Đệ, Tỵ) — cách Lộc suy Mã khốn (禄衰马困): Lộc suy, Mã khốn — hạn gặp Thất Sát, Lộc [Lộc Tồn hoặc Hóa Lộc], Thiên Mã rơi vào Không Vong là như vậy",
+      "dieuKien": [
+       "không dò: Dùng Không Vong (禄马空亡) — engine không tính Không Vong."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_04",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 113–122 tuổi (Huynh Đệ, Tỵ) — cách Y cẩm hoàn hương (衣锦还乡): Áo gấm về quê — tuổi trẻ không toại ý, sau bốn mươi đi vận mộ là như vậy",
+      "dieuKien": [
+       "hạn 113–122 tuổi có năm sau 40 tuổi: có (122 > 40) → đúng",
+       "vòng Trường Sinh tại Huynh Đệ: Bệnh (câu nêu Mộ) → sai",
+       "thêm (engine không kiểm): “少年不遂” (tuổi trẻ không toại nguyện) là phần mô tả — engine không đo."
+      ],
+      "trangThai": "không khớp"
+     },
+     {
+      "id": "kc_tap_05",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 113–122 tuổi (Huynh Đệ, Tỵ) — cách Bộ số vô y (步数无依): Bộ số vô y — hạn trước nối hạn sau, liền mãi không phân biệt là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 前限接后限连绵不分 không có tiêu chuẩn cơ học."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_06",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 113–122 tuổi (Huynh Đệ, Tỵ) — cách Thủy thượng giá tinh (水上驾星): Thủy thượng giá tinh — một năm tốt, một năm không tốt là như vậy",
+      "dieuKien": [
+       "không dò: Định nghĩa 一年好一年不好 không có tiêu chuẩn cơ học."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_07",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 113–122 tuổi (Huynh Đệ, Tỵ) — cách Cát hung tương bạn (吉凶相伴): Cát hung tương bạn — Mệnh có chính tinh, hạn trước thì phát, hạn suy thì không phát là như vậy",
+      "dieuKien": [
+       "không dò: “限前则发限衰不发” — sách không định nghĩa hạn “tiền” / hạn “suy”."
+      ],
+      "trangThai": "không dò"
+     },
+     {
+      "id": "kc_tap_08",
+      "nhom": "G.cach",
+      "chuDe": "Đại hạn 113–122 tuổi (Huynh Đệ, Tỵ) — cách Khô mộc phùng xuân (枯木逢春): Cây khô gặp xuân — nghĩa là Mệnh suy mà hạn tốt là như vậy",
+      "dieuKien": [
+       "không dò: “命衰限好” — sách không định nghĩa Mệnh suy, hạn tốt."
+      ],
+      "trangThai": "không dò"
      }
     ]
    }

@@ -1,13 +1,245 @@
 {
-  "_ghiChu": "Bộ mẫu so sánh bản TypeScript (src/engine/luan-giai-tu-vi-dot7.ts) với bản tham chiếu Python (scripts/tu-vi-luan-dot7-oracle.py). Mỗi mẫu = ChartInput của buildLaSoTuVi + các năm lưu niên cần luận. Chạy `python3 -I packages/engine/scripts/tu-vi-luan-dot7-snapshot.py` để ghi lại file <ten>.oracle.json (không sửa tay file oracle).",
-  "mau": [
-    { "ten": "nam-1990-ngo", "input": { "calendar": "duong", "date": { "year": 1990, "month": 12, "day": 5 }, "hour": 10, "minute": 30, "gender": "nam", "tz": 7 }, "cacNam": [2027, 2028, 1996] },
-    { "ten": "nu-1985-ty", "input": { "calendar": "duong", "date": { "year": 1985, "month": 7, "day": 20 }, "hour": 4, "minute": 15, "gender": "nu", "tz": 7 }, "cacNam": [2027, 2030] },
-    { "ten": "nam-1995-gio-ngo", "input": { "calendar": "duong", "date": { "year": 1995, "month": 6, "day": 10 }, "hour": 12, "minute": 0, "gender": "nam", "tz": 7 }, "cacNam": [2026, 2040] },
-    { "ten": "nu-2000-nhuan", "input": { "calendar": "am", "date": { "year": 2009, "month": 5, "day": 15, "leap": true }, "hour": 8, "minute": 8, "gender": "nu", "tz": 7 }, "cacNam": [1983, 1984, 2029] },
-    { "ten": "nam-1962-am", "input": { "calendar": "am", "date": { "year": 1962, "month": 11, "day": 11 }, "hour": 18, "minute": 45, "gender": "nam", "tz": 7 }, "cacNam": [2027, 2050] },
-    { "ten": "nam-1975-gio-ty", "input": { "calendar": "duong", "date": { "year": 1975, "month": 3, "day": 3 }, "hour": 0, "minute": 30, "gender": "nam", "tz": 7 }, "cacNam": [2027, 2028, 2029, 2030] },
-    { "ten": "nu-1958-mui", "input": { "calendar": "duong", "date": { "year": 1958, "month": 9, "day": 21 }, "hour": 16, "minute": 20, "gender": "nu", "tz": 7 }, "cacNam": [1984, 1999] },
-    { "ten": "nam-2024-dan", "input": { "calendar": "duong", "date": { "year": 2024, "month": 5, "day": 5 }, "hour": 5, "minute": 5, "gender": "nam", "tz": 7 }, "cacNam": [2032, 2033] }
-  ]
+ "_ghiChu": "Bộ mẫu so sánh bản TypeScript (src/engine/luan-giai-tu-vi-dot7.ts) với bản tham chiếu Python (scripts/tu-vi-luan-dot7-oracle.py). Mỗi mẫu = ChartInput của buildLaSoTuVi + các năm lưu niên cần luận. Chạy `python3 -I packages/engine/scripts/tu-vi-luan-dot7-snapshot.py` để ghi lại file <ten>.oracle.json (không sửa tay file oracle).",
+ "mau": [
+  {
+   "ten": "nam-1990-ngo",
+   "input": {
+    "calendar": "duong",
+    "date": {
+     "year": 1990,
+     "month": 12,
+     "day": 5
+    },
+    "hour": 10,
+    "minute": 30,
+    "gender": "nam",
+    "tz": 7
+   },
+   "cacNam": [
+    2027,
+    2028,
+    1996
+   ]
+  },
+  {
+   "ten": "nu-1985-ty",
+   "input": {
+    "calendar": "duong",
+    "date": {
+     "year": 1985,
+     "month": 7,
+     "day": 20
+    },
+    "hour": 4,
+    "minute": 15,
+    "gender": "nu",
+    "tz": 7
+   },
+   "cacNam": [
+    2027,
+    2030
+   ]
+  },
+  {
+   "ten": "nam-1995-gio-ngo",
+   "input": {
+    "calendar": "duong",
+    "date": {
+     "year": 1995,
+     "month": 6,
+     "day": 10
+    },
+    "hour": 12,
+    "minute": 0,
+    "gender": "nam",
+    "tz": 7
+   },
+   "cacNam": [
+    2026,
+    2040
+   ]
+  },
+  {
+   "ten": "nu-2000-nhuan",
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 2009,
+     "month": 5,
+     "day": 15,
+     "leap": true
+    },
+    "hour": 8,
+    "minute": 8,
+    "gender": "nu",
+    "tz": 7
+   },
+   "cacNam": [
+    1983,
+    1984,
+    2029
+   ]
+  },
+  {
+   "ten": "nam-1962-am",
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1962,
+     "month": 11,
+     "day": 11
+    },
+    "hour": 18,
+    "minute": 45,
+    "gender": "nam",
+    "tz": 7
+   },
+   "cacNam": [
+    2027,
+    2050
+   ]
+  },
+  {
+   "ten": "nam-1975-gio-ty",
+   "input": {
+    "calendar": "duong",
+    "date": {
+     "year": 1975,
+     "month": 3,
+     "day": 3
+    },
+    "hour": 0,
+    "minute": 30,
+    "gender": "nam",
+    "tz": 7
+   },
+   "cacNam": [
+    2027,
+    2028,
+    2029,
+    2030
+   ]
+  },
+  {
+   "ten": "nu-1958-mui",
+   "input": {
+    "calendar": "duong",
+    "date": {
+     "year": 1958,
+     "month": 9,
+     "day": 21
+    },
+    "hour": 16,
+    "minute": 20,
+    "gender": "nu",
+    "tz": 7
+   },
+   "cacNam": [
+    1984,
+    1999
+   ]
+  },
+  {
+   "ten": "nam-2024-dan",
+   "input": {
+    "calendar": "duong",
+    "date": {
+     "year": 2024,
+     "month": 5,
+     "day": 5
+    },
+    "hour": 5,
+    "minute": 5,
+    "gender": "nam",
+    "tz": 7
+   },
+   "cacNam": [
+    2032,
+    2033
+   ]
+  },
+  {
+   "ten": "nu-1993-ty-le",
+   "input": {
+    "calendar": "duong",
+    "date": {
+     "year": 1993,
+     "month": 2,
+     "day": 5
+    },
+    "hour": 15,
+    "minute": 30,
+    "gender": "nu",
+    "tz": 7
+   },
+   "cacNam": [
+    1985,
+    2027,
+    2073
+   ],
+   "ghiChuMau": "đợt 8: Mệnh Ngọ, Thiên Di Tý có Lộc Tồn (→ luật \"cung đích danh\" của bảng luật); 1985 = năm trước năm sinh (không có đại hạn/tiểu hạn); 2073 = năm đại hạn tại cung có Lưu Kình"
+  },
+  {
+   "ten": "nam-1990-11-ty",
+   "input": {
+    "calendar": "duong",
+    "date": {
+     "year": 1990,
+     "month": 11,
+     "day": 5
+    },
+    "hour": 0,
+    "minute": 30,
+    "gender": "nam",
+    "tz": 7
+   },
+   "cacNam": [
+    1989,
+    1991,
+    2030
+   ],
+   "ghiChuMau": "đợt 8: Mệnh Tuất chỉ có Phá Quân (đơn thủ), Hóa Kỵ ở cung kề Mệnh/Thân (→ kề); 1991 = lưu hóa Kỵ đến cung Mệnh/Thân"
+  },
+  {
+   "ten": "nam-1990-11-ty2",
+   "input": {
+    "calendar": "duong",
+    "date": {
+     "year": 1990,
+     "month": 11,
+     "day": 5
+    },
+    "hour": 9,
+    "minute": 30,
+    "gender": "nam",
+    "tz": 7
+   },
+   "cacNam": [
+    1991,
+    2040
+   ],
+   "ghiChuMau": "đợt 8: Mệnh Tỵ (Tử Vi, Thất Sát) — Thất Sát ở Mệnh/Thân; Kiếp-Không giáp Mệnh; 2040 = hạn và Lưu Kình cùng đến một cung"
+  },
+  {
+   "ten": "nu-1993-menh-thin",
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1993,
+     "month": 3,
+     "day": 10
+    },
+    "hour": 0,
+    "minute": 30,
+    "gender": "nu",
+    "tz": 7
+   },
+   "cacNam": [
+    1985,
+    2033,
+    2053
+   ],
+   "ghiChuMau": "đợt 8: Quý Dậu — Khôi ở Mão (Huynh Đệ), Việt ở Tỵ (Phụ Mẫu) giáp Mệnh ở Thìn → 魁钺夹命 (phép giáp nhóm đối xứng); giờ Tý → Thân trùng Mệnh; 2033 (Quý) Lưu Kình về Mão = cung có Kình"
+  }
+ ]
 }

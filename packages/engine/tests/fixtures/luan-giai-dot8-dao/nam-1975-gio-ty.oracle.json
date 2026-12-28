@@ -1,0 +1,86 @@
+{
+ "ten": "nam-1975-gio-ty",
+ "input": {
+  "calendar": "duong",
+  "date": {
+   "year": 1975,
+   "month": 3,
+   "day": 3
+  },
+  "hour": 0,
+  "minute": 30,
+  "gender": "nam",
+  "tz": 7
+ },
+ "sha256Data": "8954c7b707939e72c30d447569ba285d0c3c1c88cc4136c13062f9bed3b87018",
+ "ketQua": {
+  "chiGio": "Tý",
+  "gioSinh": 0,
+  "thoiKe": [
+   {
+    "id": "dz_k_01",
+    "nhom": "D.thoiKe",
+    "chuDe": "Sinh giờ Tý (23:00–00:59) — luận giờ sinh của trẻ (câu nêu nhóm Tý/Ngọ/Mão/Dậu)",
+    "dieuKien": [
+     "giờ sinh 00:xx thuộc giờ Tý (23:00–00:59); câu nêu nhóm Tý/Ngọ/Mão/Dậu → khớp"
+    ],
+    "trangThai": "khớp"
+   }
+  ],
+  "menhTinhGio": [
+   {
+    "id": "dz_m_子_1",
+    "nhom": "D.menhTinhGio",
+    "chuDe": "Sinh giờ Tý — nửa đầu giờ · Thiên Khố cung — Tổng luận mệnh tinh theo giờ và khắc · đề mục 天庫宮",
+    "dieuKien": [
+     "giờ sinh 00:xx thuộc giờ Tý (23:00–00:59); phần khắc nguyên văn: 上四刻 (nửa đầu giờ)",
+     "sách không định nghĩa ranh giới khắc trong giờ → in cả các phần của giờ sinh, không chọn theo phút (tham khảo)"
+    ]
+   },
+   {
+    "id": "dz_m_子_2",
+    "nhom": "D.menhTinhGio",
+    "chuDe": "Sinh giờ Tý — giữa giờ · Thiên Quán — Tổng luận mệnh tinh theo giờ và khắc · đề mục 天貫",
+    "dieuKien": [
+     "giờ sinh 00:xx thuộc giờ Tý (23:00–00:59); phần khắc nguyên văn: 中四刻 (giữa giờ)",
+     "sách không định nghĩa ranh giới khắc trong giờ → in cả các phần của giờ sinh, không chọn theo phút (tham khảo)"
+    ]
+   },
+   {
+    "id": "dz_m_子_3",
+    "nhom": "D.menhTinhGio",
+    "chuDe": "Sinh giờ Tý — cuối giờ · Thiên Quán — Tổng luận mệnh tinh theo giờ và khắc · đề mục 天貫",
+    "dieuKien": [
+     "giờ sinh 00:xx thuộc giờ Tý (23:00–00:59); phần khắc nguyên văn: 下四刻 (cuối giờ)",
+     "sách không định nghĩa ranh giới khắc trong giờ → in cả các phần của giờ sinh, không chọn theo phút (tham khảo)"
+    ]
+   }
+  ],
+  "thamKhao": [
+   {
+    "id": "dz_t_01",
+    "nhom": "D.thamKhao",
+    "chuDe": "Tên các giờ — câu 1/3",
+    "dieuKien": [
+     "tên gọi 12 giờ — chỉ in để tham khảo"
+    ]
+   },
+   {
+    "id": "dz_t_02",
+    "nhom": "D.thamKhao",
+    "chuDe": "Tên các giờ — câu 2/3",
+    "dieuKien": [
+     "tên gọi 12 giờ — chỉ in để tham khảo"
+    ]
+   },
+   {
+    "id": "dz_t_03",
+    "nhom": "D.thamKhao",
+    "chuDe": "Tên các giờ — câu 3/3",
+    "dieuKien": [
+     "tên gọi 12 giờ — chỉ in để tham khảo"
+    ]
+   }
+  ]
+ }
+}

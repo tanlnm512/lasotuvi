@@ -18,11 +18,15 @@ import type {
   SaoOLuanGiai,
 } from './types';
 import { CAN, CHI } from './rules';
-import type { CungTuVi, LaSoTuVi } from '../tu-vi/types';
+import type { CungTuVi, LaSoTuVi, LuuNienTuViKetQua } from '../tu-vi/types';
+import { luuNienTuVi } from '../tu-vi/luu-nien';
 import tuViLuanJson from '../../data/tu-vi/luan-giai.json';
 import { buildLuanDot7 } from './luan-giai-tu-vi-dot7';
 import type { DoanGocDot7 } from './luan-giai-tu-vi-dot7';
 import tuViLuanDot7Json from '../../data/tu-vi/luan-giai-dot7.json';
+import { buildLuanDot8Dao } from './luan-giai-tu-vi-dot8-dao';
+import type { DoanGocDot8Dao } from './luan-giai-tu-vi-dot8-dao';
+import tuViLuanDot8DaoJson from '../../data/tu-vi/luan-giai-dot8-dao.json';
 
 // ==================== DỮ LIỆU (data/tu-vi/luan-giai.json — engine chỉ đọc) ====================
 
@@ -95,6 +99,17 @@ interface DoanLuanDot7Data {
   dong: number;
 }
 const DOT7_DATA = tuViLuanDot7Json as unknown as { quyUoc: string[]; doan: Record<string, DoanLuanDot7Data> };
+
+/** Đoạn đợt 8B trong data/tu-vi/luan-giai-dot8-dao.json — chỉ lấy các trường dựng DoanTuVi; phép luận giờ sinh nằm ở luan-giai-tu-vi-dot8-dao.ts */
+interface DoanLuanDot8DaoData {
+  nhom: string;
+  trich: string;
+  dich: string;
+  nguonTrich: string;
+  dong: number;
+  ghiChu?: string;
+}
+const DOT8DAO_DATA = tuViLuanDot8DaoJson as unknown as { quyUoc: string[]; doan: Record<string, DoanLuanDot8DaoData> };
 
 // ==================== BẢNG TRA CƠ SỞ ====================
 
@@ -297,6 +312,28 @@ function lapDoanDot7(g: DoanGocDot7): DoanTuVi {
     dong: d.dong,
     ...(g.dieuKien !== undefined ? { dieuKien: g.dieuKien } : {}),
     ...(g.trangThai !== undefined ? { trangThai: g.trangThai } : {}),
+    // đợt 8 — chỉ ở đoạn khớp của bảng luật 论诸星同垣: kết luận, biến thể và ghi chú của bảng luật
+    ...(g.ketLuan !== undefined ? { ketLuan: g.ketLuan } : {}),
+    ...(g.bienThe !== undefined ? { bienThe: g.bienThe } : {}),
+    ...(g.ghiChu !== undefined ? { ghiChu: g.ghiChu } : {}),
+  };
+}
+
+/** Đoạn đợt 8B trả về cho UI: chủ đề + điều kiện lấy từ kết quả luan-giai-tu-vi-dot8-dao.ts, vanBan/trich/nguon/ghiChu tra theo id trong data đợt 8B */
+function lapDoanDot8Dao(g: DoanGocDot8Dao): DoanTuVi {
+  const d = DOT8DAO_DATA.doan[g.id];
+  if (!d) throw new Error(`Không tìm thấy đoạn id "${g.id}" trong data đợt 8B (luan-giai-dot8-dao.json)`);
+  return {
+    id: g.id,
+    nhom: d.nhom,
+    chuDe: g.chuDe,
+    vanBan: d.dich,
+    trich: d.trich,
+    nguon: d.nguonTrich,
+    dong: d.dong,
+    ...(g.dieuKien !== undefined ? { dieuKien: g.dieuKien } : {}),
+    ...(g.trangThai !== undefined ? { trangThai: g.trangThai } : {}),
+    ...(d.ghiChu !== undefined ? { ghiChu: d.ghiChu } : {}),
   };
 }
 
@@ -553,7 +590,10 @@ export function buildLuanGiaiTuVi(lsv: LaSoTuVi, cacNam: number[] = []): LuanGia
   // các năm lưu niên: tăng dần, bỏ trùng — dùng cho cả lưu niên đợt 6 và luận theo chi năm của đợt 7
   const cacNamXep = [...new Set(cacNam)].sort((a, b) => a - b);
   // đợt 7 (data/tu-vi/luan-giai-dot7.json): Mệnh theo chi, sao ở chi, tổ hợp 论诸星同垣, cách cục, lưu niên theo chi, tham khảo
-  const dot7 = buildLuanDot7(lsv, cacNamXep);
+  // đợt 8 — ngữ cảnh năm lưu cho luật lưu: mọi năm đã xếp đều dựng lưu niên
+  // (năm trước năm sinh có thể thiếu đại hạn/tiểu hạn — luuNienTuVi trả null và engine vẫn chạy được)
+  const luuTheoNam = Object.fromEntries(cacNamXep.map((n) => [String(n), luuNienTuVi(lsv, n)])) as Record<string, LuuNienTuViKetQua>;
+  const dot7 = buildLuanDot7(lsv, cacNamXep, luuTheoNam);
 
   // B) đối chiếu tên sao 《全書》 ↔ engine (mục l_an_khong)
   const doiChieuTenSao: DoanTuVi[] = [];
@@ -602,7 +642,8 @@ export function buildLuanGiaiTuVi(lsv: LaSoTuVi, cacNam: number[] = []): LuanGia
       sao: saoCua(cung),
       doan,
       // đợt 7: câu "sao ở chi" (得地/失陷论) áp được rồi câu 论诸星同垣 ghép được tại cung
-      doanDot7: [...(dot7.saoOChi[cung.tenCung] ?? []), ...(dot7.toHop[cung.tenCung] ?? [])].map(lapDoanDot7),
+      // đợt 8: thêm các câu khớp theo bảng luật điều kiện (luật cung) — chỉ đoạn khớp
+      doanDot7: [...(dot7.saoOChi[cung.tenCung] ?? []), ...(dot7.toHop[cung.tenCung] ?? []), ...(dot7.toHopLuat[cung.tenCung] ?? [])].map(lapDoanDot7),
     };
   });
 
@@ -619,6 +660,9 @@ export function buildLuanGiaiTuVi(lsv: LaSoTuVi, cacNam: number[] = []): LuanGia
       namKetThuc: han.namKetThuc,
       sao: cung ? saoCua(cung) : [],
       doan: cung ? doanHanCuaCung(cung, han) : [],
+      // đợt 8: các câu 限 của 论诸星同垣 (bảng luật hạn) khớp tại đại hạn này + 8 cách 定杂局 của đại hạn
+      doanDot7: (dot7.hanLuat[han.tenCung] ?? []).map(lapDoanDot7),
+      cachDot7: (dot7.cachHan.find((h) => h.chiSo === han.chiSo)?.doan ?? []).map(lapDoanDot7),
     };
   });
 
@@ -645,7 +689,8 @@ export function buildLuanGiaiTuVi(lsv: LaSoTuVi, cacNam: number[] = []): LuanGia
       sao: saoCua(cung),
       doan: doanNamCuaCung(cung, nam, canChi, tuoi, chiNamSinh),
       // đợt 7: 3 khối 论太岁小限星辰庙陷遇十二宫中吉凶 của chi Thái Tuế năm ấy
-      doanDot7: (dot7.nam[String(nam)] ?? []).map(lapDoanDot7),
+      // đợt 8: thêm mọi đoạn khớp của bảng luật lưu năm ấy (theo thứ tự tenCung của object luuLuat)
+      doanDot7: [...(dot7.nam[String(nam)] ?? []), ...Object.values(dot7.luuLuat[String(nam)] ?? {}).flat()].map(lapDoanDot7),
     });
   }
 
@@ -661,7 +706,7 @@ export function buildLuanGiaiTuVi(lsv: LaSoTuVi, cacNam: number[] = []): LuanGia
     .filter(coDoan)
     .map((id) => lapDoan(id, tenCuaDoan(id)));
 
-  // đợt 7 — phần gắn cả lá số
+  // đợt 7 — phần gắn cả lá số (đợt 8 thêm đếm của bảng luật 论诸星同垣)
   const dot7DayDu: LuanDot7TuVi = {
     menhChi: dot7.menhChi.map(lapDoanDot7),
     cachCuc: dot7.cachCuc.map(lapDoanDot7),
@@ -673,7 +718,11 @@ export function buildLuanGiaiTuVi(lsv: LaSoTuVi, cacNam: number[] = []): LuanGia
       neoPresent: m.neoPresent,
       doan: m.doan.map(lapDoanDot7),
     })),
+    demLuat: dot7.demLuat,
   };
+
+  // đợt 8B — sách thứ hai (《紫微斗數》 bản 續道藏): luận theo giờ sinh, chuyển từng đoạn qua DoanTuVi
+  const dot8Dao = buildLuanDot8Dao(lsv);
 
   return {
     quyUoc: TU_VI_LUAN.quyUoc,
@@ -685,5 +734,13 @@ export function buildLuanGiaiTuVi(lsv: LaSoTuVi, cacNam: number[] = []): LuanGia
     luanNienChung,
     quyUocDot7: DOT7_DATA.quyUoc,
     dot7: dot7DayDu,
+    dot8Dao: {
+      chiGio: dot8Dao.chiGio,
+      gioSinh: dot8Dao.gioSinh,
+      thoiKe: dot8Dao.thoiKe.map(lapDoanDot8Dao),
+      menhTinhGio: dot8Dao.menhTinhGio.map(lapDoanDot8Dao),
+      thamKhao: dot8Dao.thamKhao.map(lapDoanDot8Dao),
+      quyUoc: DOT8DAO_DATA.quyUoc,
+    },
   };
 }

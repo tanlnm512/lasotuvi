@@ -2,9 +2,9 @@
 
 > **Đọc file này để HIỂU hệ thống** (có gì, ở đâu, vì sao vậy). Muốn biết **làm việc thế nào** thì đọc `PLAYBOOK.md`.
 > Người mới (hoặc một phiên làm việc mới) chỉ cần hai file này + `SOURCES.md` khi cần nguồn; không phải đọc lại code.
-> Chốt ngày 28/12/2026 (sau đợt 7). Con số đếm (test, file, kích thước) là của thời điểm đó — cách đếm lại ghi ở từng mục.
+> Chốt ngày 28/12/2026 (sau đợt 8). Con số đếm (test, file, kích thước) là của thời điểm đó — cách đếm lại ghi ở từng mục.
 > Tài liệu này có thể lỗi thời. Sau khi đổi code/data chạy `python3 -I packages/engine/scripts/kiem-tai-lieu.py` — kiểm mọi đường dẫn, cờ lệnh, route, tên hàm ghi ở đây còn tồn tại (Phụ lục B).
-> Tính đến 28/12/2026: engine ≈ 8.450 dòng TS (40 file), 46 file data JSON (26 + 14 + 6), 27 file test / 484 test, 24 script Python + 4 script TS.
+> Tính đến 28/12/2026 (sau đợt 8): engine ≈ 9.480 dòng TS (41 file), 47 file data JSON (26 + 15 + 6), 28 file test / 521 test, 20 script Python ở `scripts/` (+ 12 trong `scripts/tu-vi-luan-kiem-tra/`) + 4 script TS.
 
 ---
 
@@ -17,8 +17,8 @@
    file nghiên cứu (`docs/tham-khao/*.json`) hoặc generator, rồi chạy lại script.
 4. **Phương pháp có tham số/trường phái phải dán nhãn** `METHOD-HEURISTIC` (trường `methodFlag` hoặc `loai: 'heuristic'`), câu văn phải chứa chữ "heuristic".
 5. **Thuật ngữ do user chốt: 吉 → "cát", 凶 → "hung"**, không dùng "tốt/xấu" (có test khóa). Bản dịch cổ thư luôn là **"dịch tham khảo"**, không phải bản dịch xuất bản.
-6. **Engine không tự viết lời luận.** Với luận giải (đợt 5–7), engine chỉ tra đúng đoạn cổ thư cho đúng sao/cung/năm rồi điền tên vào mẫu chủ đề; khi sách không cho định nghĩa kiểm được thì **không dò và ghi lý do**, không suy diễn.
-7. **Bốn lớp kiểm phải xanh trước khi coi là xong**: `npm run typecheck` (0 lỗi) · `npx vitest run --root packages/engine` (484/484) · `npm run verify` (16/16) · `python3 -I packages/engine/scripts/ra-soat-nguon.py` (LỖI 0).
+6. **Engine không tự viết lời luận.** Với luận giải (đợt 5–8), engine chỉ tra đúng đoạn cổ thư cho đúng sao/cung/năm rồi điền tên vào mẫu chủ đề; khi sách không cho định nghĩa kiểm được thì **không dò và ghi lý do**, không suy diễn. Bảng luật điều kiện đợt 8 (225 câu 论诸星同垣) do NGƯỜI LẬP đọc từng câu + chú của sách mà viết, máy chỉ thi hành và **in từng dòng điều kiện** để người đọc đối chiếu lại.
+7. **Bốn lớp kiểm phải xanh trước khi coi là xong**: `npm run typecheck` (0 lỗi) · `npx vitest run --root packages/engine` (521/521) · `npm run verify` (16/16) · `python3 -I packages/engine/scripts/ra-soat-nguon.py` (LỖI 0).
 8. **Mobile tạm hoãn** theo lệnh của user (`apps/mobile/` chỉ là placeholder) — không tự khởi động.
 9. Chia việc: phần khối lượng lớn (dịch, code theo hợp đồng) giao cho sub-agent **GLM-5.3-Flash** (`flash-worker` / `flash-analyst`), **phiên chính (GLM-5.4) phải tự kiểm lại** trước khi báo xong (cách kiểm: `PLAYBOOK.md` P9).
 
@@ -56,7 +56,7 @@ Repo là **npm workspaces**; từ 28/12/2026 dùng git — remote `https://githu
 |---|---|---|
 | `index.ts` | 1 | Barrel: `export * from './engine'` |
 | `engine/index.ts` | 269 | `buildChart(input: ChartInput): Chart` — lập lá Tử Bình: tứ trụ (qua `lunar-typescript`), Mệnh cung, Thai tức/khí, Thân cung, vận may, tự sự, luận giải, thần sát, vượng tướng, đại vận; đồng thời là barrel xuất mọi thứ của engine |
-| `engine/types.ts` | 396 | Mọi kiểu công khai: `ChartInput`, `Pillar`, `Chart`, `DaVanEntry`, `LuanGiaiDoan`, `DoanVanNam`, `LuanGiaiVanNam`, `DoanTuVi`, `LuanGiaiTuVi`, `LuanDot7TuVi`, `TrangThaiLuanTuVi`… |
+| `engine/types.ts` | 417 | Mọi kiểu công khai: `ChartInput`, `Pillar`, `Chart`, `DaVanEntry`, `LuanGiaiDoan`, `DoanVanNam`, `LuanGiaiVanNam`, `DoanTuVi`, `LuanGiaiTuVi`, `LuanDot7TuVi`, `TrangThaiLuanTuVi`… |
 | `engine/loai-la-so.ts` | 70 | `CAC_LOAI_LA_SO` (`tu-binh` \| `tu-vi`), `lapLaSo(input)` phân loại → trả `Chart` hoặc `LaSoTuVi` (BE dùng) |
 | `engine/rules.ts` | 121 | Nạp các JSON bảng Tử Bình thành hằng: `CAN`, `CHI`, `TIET_KHI_RULES`, `BANG_TAM_HOP`, `BANG_LUC_HOP`, `BANG_LUC_XUNG`, `BANG_LUC_HAI`, `BANG_NGU_HOP_CAN`, `TUONG_TAC_CHI_RULES`, `Y_NGHIA_*`, `DAI_VAN_RULES`… |
 | `engine/can-chi.ts` | 87 | `tangCanCuaChi`, `naAm`, `canNguHanh`, `canThang` (can của một cung theo khoảng cách THÁNG), `canIndex/chiIndex`, `canAmDuong`, `hanhSinhRa/hanhKhac` |
@@ -64,8 +64,9 @@ Repo là **npm workspaces**; từ 28/12/2026 dùng git — remote `https://githu
 | `engine/than-cuong-nhuoc.ts` · `dung-than.ts` · `vuong-tuong.ts` | nhỏ | Thân cường/nhược (điểm), Dụng thần (METHOD-HEURISTIC), Vượng tướng hưu tù tử |
 | `engine/luan-giai.ts` | 523 | Luận giải Tử Bình từ bảng ý nghĩa + tương tác: `buildLuanGiai(chart)`, `buildTuSu(chart)`, `demThapThan`, `phatHienToHop`, `tuongTacGiuaCacChi`, `tuongTacCacCan` |
 | `engine/luan-giai-van-nam.ts` | 1488 | **Đợt 5** — máy thực thi 32 quy tắc luận đại vận/lưu niên (`buildLuanGiaiVanNam(chart)`, `VAN_NAM_LUAN`) |
-| `engine/luan-giai-tu-vi.ts` | 689 | **Đợt 6** — tra 550 đoạn 《紫微斗數全書》 (`buildLuanGiaiTuVi(lsv, cacNam)`, `TU_VI_LUAN`); từ đợt 7 còn GHÉP thêm kết quả đợt 7 vào kết quả trả về |
-| `engine/luan-giai-tu-vi-dot7.ts` | 868 | **Đợt 7** — phép đối chiếu 539 đoạn phần còn lại (`buildLuanDot7(lsv, cacNam)`), là bản port 1:1 của oracle Python |
+| `engine/luan-giai-tu-vi.ts` | 746 | **Đợt 6** — tra 550 đoạn 《紫微斗數全書》 (`buildLuanGiaiTuVi(lsv, cacNam)`, `TU_VI_LUAN`); từ đợt 7 GHÉP thêm kết quả đợt 7; đợt 8 nối luật theo cung / luật hạn + 8 cách của hạn vào đại hạn / luật lưu vào lưu niên (dựng ngữ cảnh `luuNienTuVi` cho từng năm) và gắn sách thứ hai (`dot8Dao`) |
+| `engine/luan-giai-tu-vi-dot7.ts` | 1614 | **Đợt 7 + 8** — phép đối chiếu 539 đoạn phần còn lại (`buildLuanDot7(lsv, cacNam, luuTheoNam)`), là bản port 1:1 của oracle Python: mục cũ (đợt 7) + mục H (đánh giá bảng luật điều kiện: `dg`, `danhGiaLuat`, `toHopLuat`) + mục I (`dgHan`, `cachHan`) |
+| `engine/luan-giai-tu-vi-dot8-dao.ts` | 157 | **Đợt 8B** — sách thứ hai 《紫微斗數》續道藏本, phần theo GIỜ SINH (`buildLuanDot8Dao(lsv)`), port 1:1 của `tu-vi-luan-dot8-dao-oracle.py` |
 | `than-sat.ts` | 396 | **Máy thực thi** bảng thần sát (không chứa giá trị): `anThanSat(chart)`, `tamHoi`, `cauGiaoViTri`, `nguyenThanViTri`, `thapAchDaiBaiDanh`, `thaiTueLuuNien` |
 | `bao-cao-nam.ts` | 462 | `buildBaoCaoNam(chart, nam)` — 12 tháng, quẻ Mai Hoa (heuristic), vòng 12 Thái Tuế, `thoanHan` |
 | `kinh-dich.ts` | 283 | `tuLieuQue(so)`, `queTheoSo`, `thoanTruyenCua`, `vanNgonCua`, `truyenDocLap`, hằng `BAT_QUAI`, `QUE_64`, `TEN_TRUYEN_DOC_LAP`, `NGUON_KINH_DICH` |
@@ -87,10 +88,12 @@ Repo là **npm workspaces**; từ 28/12/2026 dùng git — remote `https://githu
 |---|---|---|---|
 | Đợt 5 — luận đại vận + lưu niên (Tử Bình) | `data/rules/van-nam-luan.json`: `quyUoc` (9), `theoTuoi`, `coThu` (73 đoạn: `ten, nguon, trich, dich`), `quyTac` (32: 26 `data` + 6 `heuristic`; mỗi quy tắc `id, nhom, ten, loai, tone, coThu, chuDe, params, khoa`) | `engine/luan-giai-van-nam.ts` | Quan hệ vận/năm ↔ tứ trụ gốc (xung, hợp, tam hội, tam hợp, lục hại, lục hình, thiên khắc, tam hội Kình Đà…), nhãn `tone`, đoạn dẫn cổ thư |
 | Đợt 6 — luận giải Tử Vi | `data/tu-vi/luan-giai.json`: `quyUoc`, `nguon`, `anhXaSao` (39 khoá Hán → tên engine), `anhXaHoa`, `anhXaCung`, `anhXaChi`, `mauChuDe`, `doan` (550) | `engine/luan-giai-tu-vi.ts` | Văn Mệnh 35 sao (`M.van`), câu theo nhóm địa chi 95 (`M.chi`), "sao ở cung" 255 + 8 câu chung (`C`, `C.chung`), hỏi–đáp 57 (`H`), sao trong hạn / nam mệnh / nữ mệnh / Mệnh (`M.han` 33, `M.nam` 25, `M.nu` 22, `M.menh` 3, `M.menh_han` 1), bài hạn chung + kỵ + cách cát (`L`, `L.anSao`, `L.kyCat`); `quyUoc` 13 câu, `mauChuDe` 12 khoá |
-| Đợt 7 — bổ sung Tử Vi | `data/tu-vi/luan-giai-dot7.json`: `quyUoc` (9), `nguon`, `anhXaSao/Hoa/Chi/Can`, `quaiChi`, `mauChuDe`, `khoiViet`, `khoiNeo`, `cachRule` (56), `doan` (539, mỗi đoạn có `phanTich`) | `engine/luan-giai-tu-vi-dot7.ts` | Mệnh theo chi, sao ở chi, lưu niên theo chi Thái Tuế, cách cục (31 dò + 25 không dò), câu 论诸星同垣 tự ghép, tham khảo |
+| Đợt 7 — bổ sung Tử Vi | `data/tu-vi/luan-giai-dot7.json`: `quyUoc` (nay 14), `nguon`, `anhXaSao/Hoa/Chi/Can`, `quaiChi`, `mauChuDe`, `khoiViet`, `khoiNeo`, `cachRule` (nay 48), `doan` (539, mỗi đoạn có `phanTich`) | `engine/luan-giai-tu-vi-dot7.ts` | Mệnh theo chi, sao ở chi, lưu niên theo chi Thái Tuế, cách cục (31 dò + 17 không dò), câu 论诸星同垣 tự ghép (21 câu), tham khảo |
+| Đợt 8 — bảng luật điều kiện + cách của hạn | cùng file `luan-giai-dot7.json`, thêm trong mỗi câu 论诸星同垣: `phanTich.luat` {`cung`, `nguCanh`, `dk`, `bt`, `vong`, `kl`, `ghiChu` hoặc `nd`}; gốc file: `loaiSao` (7 danh mục), `loaiSaoViet`, `vongViet`, `cachHanRule` (8), `mauChuDe.cachHan` | `engine/luan-giai-tu-vi-dot7.ts` (mục H, I) | 225 câu có luật (212 luận cung / 6 luật hạn / 7 luật lưu) đánh giá thành đoạn **khớp** kèm từng dòng điều kiện, kết luận, biến thể; 17 câu không dò (lý do); 8 cách 定杂局 của từng đại hạn (2 dò / 6 không dò) |
+| Đợt 8B — sách thứ hai | `data/tu-vi/luan-giai-dot8-dao.json`: `quyUoc` (5), `nguon.dz`, `anhXaChi`, `phanKhacViet`, `mauChuDe`, `doan` (43: `D.thoiKe` 3, `D.menhTinhGio` 37, `D.thamKhao` 3) | `engine/luan-giai-tu-vi-dot8-dao.ts` | 《紫微斗數》續道藏本, chỉ phần theo giờ sinh: 1 câu luận giờ sinh của trẻ (khớp theo nhóm chi giờ), các đoạn mệnh tinh theo giờ + khắc (tham khảo — sách không định nghĩa ranh giới khắc), 3 câu tên 12 giờ |
 
-Kết quả `buildLuanGiaiTuVi(lsv, cacNam)` (đợt 6 + 7 gộp): `quyUoc`, `doiChieuTenSao`, `cacCung[12]{…, doan[], doanDot7[]}`, `daiHan[12]`, `luanHanChung`, `luuNien[]{nam, canChi, tuoi, tenCung, chiCung, sao, doan, doanDot7}`, `luanNienChung`, `quyUocDot7`, `dot7{menhChi, cachCuc (63 = 31 cách + 7 thơ + 25 không dò), thamKhao (118 nam / 51 nữ), thamKhaoSao (31 mục)}`.
-Mỗi đoạn là `DoanTuVi{id, nhom, chuDe, vanBan, trich, nguon, dong, dieuKien?, trangThai?}` — `vanBan` = bản dịch tham khảo, `trich` = nguyên văn, `dieuKien` = từng dòng đối chiếu cơ học, `trangThai` ∈ `khớp` \| `không khớp` \| `không dò` (chỉ đợt 7).
+Kết quả `buildLuanGiaiTuVi(lsv, cacNam)` (đợt 6 + 7 + 8 gộp): `quyUoc`, `doiChieuTenSao`, `cacCung[12]{…, doan[], doanDot7[]}` (đợt 8: `doanDot7` thêm câu khớp của bảng luật tại cung), `daiHan[12]{…, doanDot7 (luật hạn), cachDot7 (8 cách của hạn)}`, `luanHanChung`, `luuNien[]{nam, canChi, tuoi, tenCung, chiCung, sao, doan, doanDot7}` (đợt 8: thêm luật lưu của năm), `luanNienChung`, `quyUocDot7`, `dot7{menhChi, cachCuc (55 = 31 cách + 7 thơ + 17 không dò), thamKhao (118 nam / 51 nữ), thamKhaoSao (31 mục), demLuat}`, `dot8Dao{chiGio, gioSinh, thoiKe, menhTinhGio, thamKhao, quyUoc}`.
+Mỗi đoạn là `DoanTuVi{id, nhom, chuDe, vanBan, trich, nguon, dong, dieuKien?, trangThai?, ketLuan?, bienThe?, ghiChu?}` — `vanBan` = bản dịch tham khảo, `trich` = nguyên văn, `dieuKien` = từng dòng đối chiếu cơ học, `trangThai` ∈ `khớp` \| `không khớp` \| `không dò` (đợt 7–8), `ketLuan` = phần kết luận của câu (chữ Hán), `bienThe` = biến thể của bảng luật (`dung` true / false / null khi sách không cho điều kiện).
 
 ### 1.5 Data của engine — `packages/engine/data/`
 
@@ -110,7 +113,7 @@ Quy ước chung: khóa ngoài cùng luôn có `source` (+ `note`); các bảng 
 | `van-nam-luan.json` | xem §1.4 | `scripts/bo-sung-van-nam-luan.py` (đợt 5) |
 | `bao-cao-nam.json` | `diem`, `nguong`, `quanHeChiDiem`, `lucNguHanh`, `phongDien` | Tham số báo cáo năm (tài liệu thuật toán của user) |
 
-**`tu-vi/` (14 file)**: `tu-vi` (an Mệnh/Thân, cục, an Tử Vi) · `sao-theo-cuc` (14 chính tinh + `bangTraCuc`) · `sao-phu-tinh` (14 phụ tinh) · `sao-tap-quy` (tạp quỹ, gồm `Lưu Niên Văn Tinh`, 2 sao tùy chọn Triệt Lộ/Không Vong) · `sao-vong-12-cung` (4 vòng) · `tu-hoa` (tứ hóa theo can năm) · `dai-han-luu-nien` (đại hạn, lưu đại hạn) · `thang-nhuan` (3 chế độ) · `menh-than-chu` · `do-sang` (bảng 庙旺 của 《全書》) · `tieu-han-luu-dieu` (tiểu hạn, lưu diệu, lưu tinh Việt) · `dau-quan-luu-thang` (Đấu quân, lưu tháng, lưu ngày/giờ) · `luan-giai` (đợt 6) · `luan-giai-dot7` (đợt 7).
+**`tu-vi/` (15 file)**: `tu-vi` (an Mệnh/Thân, cục, an Tử Vi) · `sao-theo-cuc` (14 chính tinh + `bangTraCuc`) · `sao-phu-tinh` (14 phụ tinh) · `sao-tap-quy` (tạp quỹ, gồm `Lưu Niên Văn Tinh`, 2 sao tùy chọn Triệt Lộ/Không Vong) · `sao-vong-12-cung` (4 vòng) · `tu-hoa` (tứ hóa theo can năm) · `dai-han-luu-nien` (đại hạn, lưu đại hạn) · `thang-nhuan` (3 chế độ) · `menh-than-chu` · `do-sang` (bảng 庙旺 của 《全書》) · `tieu-han-luu-dieu` (tiểu hạn, lưu diệu, lưu tinh Việt) · `dau-quan-luu-thang` (Đấu quân, lưu tháng, lưu ngày/giờ) · `luan-giai` (đợt 6) · `luan-giai-dot7` (đợt 7 + 8) · `luan-giai-dot8-dao` (đợt 8B — sách thứ hai, hệ 十八飛星, chỉ phần theo giờ sinh). Test `tu-vi-full.test.ts` khóa danh sách 15 file này.
 Mỗi mục sao trong các file `sao-*.json` đều có `khoQuyet` (khẩu quyết) + `nguonGiaoTrinh` và/hoặc `nguonIztro`; 124 sao mặc định + 2 sao tùy chọn. Nguồn: giáo trình Minh Tuệ (tuvisaigon.vn), cổ thư 《紫微斗數全書》《Toàn Tập》, đối chiếu `iztro` 2.7.1 (mã nguồn lưu ở `docs/tham-khao/raw/iztro/`).
 
 **`kinh-dich/` (6 file)**: `bat-quai`, `que-64` (thứ tự Văn Vương + `daiY` nghĩa rút gọn), `que-tu` (quẻ từ + đại tượng), `hao-tu` (386 hào từ + tiểu tượng), `thap-duc` (Thập Dực: `nguonTrang`, `thoanTruyen`, `vanNgon`, `truyenDocLap`, `dibanThoanVanNgon`), `mai-hoa-map` (bảng mã quẻ Mai Hoa). Chữ Hán của `que-tu`, `hao-tu`, `thap-duc` do `scripts/lay-thap-duc.ts` sinh từ wikitext Wikisource — **không sửa tay**.
@@ -129,9 +132,13 @@ Python luôn chạy với `python3 -I`. Mọi script đều **idempotent** (ch�
 | `bo-sung-tu-vi-luan.py` | **Đợt 6**: cắt 550 đoạn 《全書》; mặc định = cắt lại giữ bản dịch theo id, `--batch` = chia file dịch cho flash, `--sinh` = sinh `data/tu-vi/luan-giai.json` | Đổi luận Tử Vi đợt 6 |
 | `bo-sung-tu-vi-luan-dot7.py` | **Đợt 7**: cắt 539 đoạn phần còn lại; `--batch [NHOM…]`, `--sinh [--tam-thoi]`; nạp parser + bảng cách | Đổi luận Tử Vi đợt 7 |
 | `tu-vi-luan-dot7-phan-tich.py` | Parser đợt 7: tách câu luật thành khoá sao / can / chi / `token` cụm sao (trường `phanTich`) | Đổi cách hiểu câu luật |
-| `tu-vi-luan-dot7-sinh.py` | Bảng cách cục (31 dò / 25 không dò) + mẫu chủ đề + quy ước → sinh data | Đổi cách cục |
-| `tu-vi-luan-dot7-oracle.py` | **Bản tham chiếu Python** của phép đối chiếu đợt 7 (đặc tả cho bản TS). `oracle.py <la-so.json> --nam 2027,2028 [--out f] [--xem MỤC]` | Khi cần xem/dò phép đối chiếu |
-| `tu-vi-luan-dot7-snapshot.py` | Ghi đáp án oracle của 8 lá mẫu vào `tests/fixtures/luan-giai-dot7/*.oracle.json` (kèm sha256 của data) | Sau khi đổi data hoặc oracle |
+| `tu-vi-luan-dot7-sinh.py` | Bảng cách cục (31 dò / 17 không dò) + bảng cách của hạn `CACH_HAN` / `KHONG_DO_HAN` (2 dò / 6 không dò) + danh mục loại sao `LOAI_SAO` + mẫu chủ đề + quy ước → sinh data | Đổi cách cục / cách của hạn / danh mục loại sao |
+| `tu-vi-luan-dot7-tohop-bang.py` | **Đợt 8** — BẢNG LUẬT ĐIỀU KIỆN tay của 225 câu 论诸星同垣 (31 khoối, mỗi dòng kèm chú `# <câu Hán>`); chạy không cờ = kiểm phủ từng ký tự (`31 khoối OK · 0 khoối lỗi`) | Đổi một luật điều kiện |
+| `tu-vi-luan-dot7-tohop-luat.py` | Khung diễn điều kiện của bảng luật (helpers `R`, `RV`, `V`, `BT`, `ND`, `T`, `GIAP`, `LOAI`, `TAI`…), `kiem_phu` (mọi khoá của câu phải được luật dùng), `ap_dung(ds, LUAT)` → ghi `phanTich.luat`; được `bo-sung-tu-vi-luan-dot7.py` nạp | Đổi loại điều kiện / ngữ nghĩa |
+| `tu-vi-luan-dot7-oracle.py` | **Bản tham chiếu Python** của phép đối chiếu đợt 7 + 8 (đặc tả cho bản TS; mục H = bảng luật, mục I = cách của hạn). `oracle.py <la-so.json> --nam 2027,2028 [--out f] [--xem MỤC] [--luu-nien-file F…]` (luật lưu cần file lưu niên JSON của từng năm) | Khi cần xem/dò phép đối chiếu |
+| `tu-vi-luan-dot7-snapshot.py` | Ghi đáp án oracle của 12 lá mẫu vào `tests/fixtures/luan-giai-dot7/*.oracle.json` (kèm sha256 của data; tự chạy CLI lấy lá + lưu niên từng năm) | Sau khi đổi data hoặc oracle |
+| `bo-sung-tu-vi-luan-dot8-dao.py` | **Đợt 8B** — cắt 43 đoạn sách thứ hai (giữ bản dịch theo id); `--batch` chia lô dịch, `--gop-dich`, `--sinh [--tam-thoi]` → `data/tu-vi/luan-giai-dot8-dao.json` | Đổi phần sách thứ hai theo giờ sinh |
+| `tu-vi-luan-dot8-dao-oracle.py` · `tu-vi-luan-dot8-dao-snapshot.py` | **Đợt 8B** — bản tham chiếu (đọc lá JSON, in giờ sinh / chi giờ / 3 nhóm đoạn) và ghi đáp án của 12 lá mẫu vào `tests/fixtures/luan-giai-dot8-dao/` | Sau khi đổi data hoặc oracle 8B |
 | `tu-vi-luan-kiem-tra/` | Bộ kiểm của đợt 6/7: gộp bản dịch flash (`tu-vi-luan-gop-dich*.py`), chuẩn hóa tên sao đầy đủ (`-day-du-ten-dot7.py`), bảng sửa tay (`-sua-dich-dot7.py`), kiểm 吉→cát/凶→hung (`tu-vi-kiem-cat-hung*.py`), quét tên viết tắt (`kiem-viet-tat-dot7.py`), tóm tắt yêu cầu dịch (`tom-tat-dich-dot7.md`) | Trong quy trình dịch (PLAYBOOK P1) |
 | `lay-thap-duc.ts` | Lấy/đối chiếu chữ Hán Kinh Dịch từ Wikisource: không cờ = chỉ đối chiếu (lệch → thoát 2); `--lay` tải trang thiếu; `--dong-bo [--nhap-dich]` ghi chữ Hán / nạp bản dịch từ `docs/tham-khao/dich-thap-duc/output/`; `--xuat-nhap-dich` sinh đầu vào dịch | Đổi Kinh Dịch |
 | `verify-vectors.ts` | Kiểm chứng độc lập tứ trụ (JDN + Độn, không dùng logic `lunar-typescript`) trên `tests/vectors.json` | `npm run verify` |
@@ -139,9 +146,9 @@ Python luôn chạy với `python3 -I`. Mọi script đều **idempotent** (ch�
 | `kiem-tai-lieu.py` | **CHỈ ĐỌC**: kiểm mọi đường dẫn / cờ lệnh / `npm run` / route / tên hàm ghi trong `HANDBOOK.md`, `PLAYBOOK.md`, `AGENTS.md` còn tồn tại; tham chiếu chéo `P<n>`/`§n` trỏ mục có thật. Thoát ≠ 0 nếu có LỖI | Vào phiên mới; sau khi đổi code/data |
 | `ra-soat-nguon.py` | Rà toàn bộ dẫn nguồn: so từng trích với bản thảo, số dòng, sha256, iztro, Kinh Dịch, URL (cache `docs/tham-khao/ra-soat-nguon-url.json`) → `docs/tham-khao/thong-ke-nguon.md`. Cờ `--kiem-url` (kiểm URL còn sống), `--khong-url`, `--khong-kinh-dich`. Thoát ≠ 0 nếu có LỖI | Trước khi báo xong bất kỳ việc nào đụng đến data |
 
-Các mục kiểm của `ra-soat-nguon.py` (thứ tự trong file, cũng là thứ tự dòng trong bảng thống kê): A1 cổ thư thần sát · A2 cổ thư web · B nguồn Việt thần sát · C data thần sát · D Tử Vi khẩu quyết · E nghiên cứu các đợt · F iztro · G Kinh Dịch · H URL · H2 sha256 · **J luận vận/năm (đợt 5)** · **K luận Tử Vi (đợt 6)** · **K2 luận Tử Vi đợt 7**.
+Các mục kiểm của `ra-soat-nguon.py` (thứ tự trong file, cũng là thứ tự dòng trong bảng thống kê): A1 cổ thư thần sát · A2 cổ thư web · B nguồn Việt thần sát · C data thần sát · D Tử Vi khẩu quyết · E nghiên cứu các đợt · F iztro · G Kinh Dịch · H URL · H2 sha256 · **J luận vận/năm (đợt 5)** · **K luận Tử Vi (đợt 6)** · **K2 luận Tử Vi đợt 7** · **K3 luận Tử Vi đợt 8** (bảng luật: chạy lại `ap_dung` trên data và so với `phanTich.luat` đã lưu; từng câu có luật / không dò; tên sao / chi / can / cung của luật; điều kiện cần ngữ cảnh năm lưu chỉ ở luật lưu; danh mục loại sao; đủ 8 cách của hạn và tách khỏi cách cục; có lá mẫu khớp phép giáp đối xứng; sách thứ hai: trích đúng dòng, sha256, revid, bản dịch, data = file nghiên cứu, đáp án oracle còn khớp data).
 
-### 1.7 Tests — `packages/engine/tests/` (27 file, 484 test)
+### 1.7 Tests — `packages/engine/tests/` (28 file, 521 test)
 
 Chạy: `npx vitest run --root packages/engine [file…]` (toàn bộ ≈ 80 giây; chậm nhất là `tu-vi-dot3` ≈ 80 s và `tu-vi-dot2` ≈ 30 s vì đối chiếu iztro hàng nghìn lá). Vitest KHÔNG kiểm kiểu → luôn chạy thêm `npm run typecheck`.
 
@@ -154,7 +161,8 @@ Chạy: `npx vitest run --root packages/engine [file…]` (toàn bộ ≈ 80 gi�
 | `luan-giai-van-nam.test` (12) · **`luan-giai-van-nam.kiem.test`** (16) | 28 | Đợt 5: test theo hợp đồng · test độc lập của phiên chính |
 | `tu-vi` (16), `tu-vi-full` (33), `tu-vi-dot2` (18), `tu-vi-dot3` (16), `tu-vi-dot4` (4), `tu-vi-luu-dai-han` (7) | 94 | Tử Vi: an sao, **đối chiếu iztro 2.7.1** (352 + 304 lá tất định, seed 20261226; 10.944 ô lưu tháng), tháng nhuận, Triệt Lộ/Không Vong, lưu đại hạn; `tu-vi-full` còn khóa danh sách file data và số sao mặc định (124) |
 | `luan-giai-tu-vi.test` (19) · **`.kiem.test`** (26) | 45 | Đợt 6 |
-| **`luan-giai-tu-vi-dot7.kiem.test`** (29) | 29 | Đợt 7: bản TS **trùng khớp tuyệt đối** với đáp án oracle của 8 lá (kèm sha256 data), thứ tự key, tính chất độc lập, tích hợp `buildLuanGiaiTuVi` |
+| **`luan-giai-tu-vi-dot7.kiem.test`** (49) | 49 | Đợt 7 + 8: bản TS **trùng khớp tuyệt đối** với đáp án oracle của 12 lá (kèm sha256 data), thứ tự key, tính chất độc lập, tích hợp `buildLuanGiaiTuVi`; đợt 8 thêm 12 test độc lập (263 = 21 + 225 + 17; danh mục loại sao; `demLuat` suy từ bảng luật; 2 cách của hạn tự tính từ lá số; luật hạn / luật lưu / cung Thân / phép giáp hai chiều tự tính lại; tích hợp đại hạn / lưu niên / cung) |
+| **`luan-giai-tu-vi-dot8-dao.kiem.test`** (17) | 17 | Đợt 8B: bản TS trùng khớp tuyệt đối với oracle của 12 lá (kèm sha256 data); bảng 24 giờ → địa chi giờ, mỗi giờ đúng 1 câu luận giờ sinh, 3 đoạn mệnh tinh (giờ Hợi 4), 3 câu tham khảo, thuần, tích hợp `dot8Dao` |
 
 Quy ước đặt tên: `X.test.ts` = test theo hợp đồng/luận giải; **`X.kiem.test.ts` = test phiên chính viết ĐỘC LẬP** với bộ fixture riêng (`tests/vectors.json`, `tests/fixtures/`), không lấy kỳ vọng từ tác giả của đoạn code được kiểm.
 
@@ -170,7 +178,7 @@ Quy ước đặt tên: `X.test.ts` = test theo hợp đồng/luận giải; **`
 | `POST /api/bao-cao-nam` | `{input, nam}` | `{chart, baoCao}` |
 | `POST /api/van-nam` | `{input}` (luôn Tử Bình) | `{vanNam}` — 8 đại vận + 80 năm |
 | `POST /api/tu-vi/luu-nien` | `{input, nam, tuyChinh?, them?{ngayAm, thangAm, nhuan?, gio?}}` | `{luuNien, luuNgay?}` |
-| `POST /api/tu-vi/luan-giai` | `{input, tuyChinh?, nam?}` (thiếu `nam` → năm hiện tại) | `{luanGiaiTuVi}` (≈ 640 KB kèm đợt 7) |
+| `POST /api/tu-vi/luan-giai` | `{input, tuyChinh?, nam?}` (thiếu `nam` → năm hiện tại) | `{luanGiaiTuVi}` (≈ 0,8 MB kèm đợt 7–8: 539 đoạn + câu khớp của bảng luật + 8 cách của hạn + sách thứ hai) |
 | `GET /api/kinh-dich/danh-muc` | — | `{que, truyen, nguonTrang}` |
 | `GET /api/kinh-dich/que?so=N` | — | `tuLieuQue(so)` |
 | `GET /api/kinh-dich/truyen?id=…` | — | `{id, ten, chuong}` |
@@ -190,10 +198,10 @@ BE chỉ là lớp bọc mỏng: mọi tính toán ở engine; **BE không tự 
 | `--luu-nien <năm>` | lưu niên (12 cung lưu, 2 vòng, tiểu hạn, lưu đại hạn, lưu diệu, lưu tứ hóa, Đấu quân + 12 lưu tháng) | `luuNien` |
 | `--luu-ngay <ngày/tháng âm> [--luu-gio <0-23>] [--luu-nhuan]` | lưu ngày / lưu giờ (cùng `--luu-nien`; thiếu giờ → chỉ lưu ngày) | `luuNgay` |
 | `--luu-thang <kieu>` | cách tính lưu tháng | trong `luuNien` |
-| `--luan-giai [--luan-giai-nam <năm>]` | luận giải Tử Vi (đợt 6 + 7; thiếu năm → năm hiện tại; tự bật `--tu-vi`) | `luanGiaiTuVi` (gốc `{laSo, luanGiaiTuVi}`) |
+| `--luan-giai [--luan-giai-nam <năm>]` | luận giải Tử Vi (đợt 6 + 7 + 8 + sách thứ hai; thiếu năm → năm hiện tại; tự bật `--tu-vi`) | `luanGiaiTuVi` (gốc `{laSo, luanGiaiTuVi}`) |
 
 **Web — `apps/web/src/`** (Vite + React + TS; chỉ import *type* từ engine, mọi tính toán qua BE; dev server lắng nghe `[::1]:5173` → mở `http://localhost:5173`).
-`App.tsx` giữ state: `the` (tab `la-so` | `kinh-dich`), `chart`, `danhMuc`, `baoCao`, `vanNam`, `luanGiaiTuVi` (+ cờ lỗi/đang tải). `api.ts` = 9 hàm gọi BE (`layDanhMucLaSo`, `layLaSo`, `layBaoCaoNam`, `layVanNam`, `layLuuNienTuVi`, `layLuanGiaiTuVi`, `layDanhMucKinhDich`, `layTuLieuQue`, `layTruyenDocLap`). Components: `InputForm` (biểu mẫu, chọn loại lá số) · `TuTru` · `ThanSat` (nhãn mức `capDo` ở `NHAN_CAP`) · `VanMay` · `TuSu` · `LuanGiai` · `VanNamView` · `BaoCaoNamView` · `TuViChart` (bảng 12 cung + tùy chọn + lưu niên) · `TuViLuanGiaiView` (luận giải đợt 6 + 7) · `KinhDichView`. CSS một file `styles.css` (tiền tố class: `vn-` chung, `tvl-` luận giải Tử Vi, `tv-` lá Tử Vi, `bc-` báo cáo năm).
+`App.tsx` giữ state: `the` (tab `la-so` | `kinh-dich`), `chart`, `danhMuc`, `baoCao`, `vanNam`, `luanGiaiTuVi` (+ cờ lỗi/đang tải). `api.ts` = 9 hàm gọi BE (`layDanhMucLaSo`, `layLaSo`, `layBaoCaoNam`, `layVanNam`, `layLuuNienTuVi`, `layLuanGiaiTuVi`, `layDanhMucKinhDich`, `layTuLieuQue`, `layTruyenDocLap`). Components: `InputForm` (biểu mẫu, chọn loại lá số) · `TuTru` · `ThanSat` (nhãn mức `capDo` ở `NHAN_CAP`) · `VanMay` · `TuSu` · `LuanGiai` · `VanNamView` · `BaoCaoNamView` · `TuViChart` (bảng 12 cung + tùy chọn + lưu niên) · `TuViLuanGiaiView` (luận giải đợt 6 + 7 + 8: kết luận / biến thể / ghi chú của câu khớp, luật theo cung, luật hạn + 8 cách của hạn, sách thứ hai) · `KinhDichView`. CSS một file `styles.css` (tiền tố class: `vn-` chung, `tvl-` luận giải Tử Vi, `tv-` lá Tử Vi, `bc-` báo cáo năm).
 
 ## 2. Mô hình dữ liệu chính
 
@@ -240,13 +248,13 @@ Tên sao Tử Vi của engine là tiếng Việt đầy đủ ("Vũ Khúc", "Thi
 | Lớp | Công cụ | Chứng minh điều gì | KHÔNG chứng minh |
 |---|---|---|---|
 | 1. Test & kiểu | `npx vitest run --root packages/engine`, `npm run typecheck` | Hành vi theo hợp đồng; kiểu dữ liệu; **khóa số lượng** (sát, sao, file data, cát/hung) để mọi thay đổi data là thay đổi có chủ ý | Rằng hợp đồng/nguồn đọc đúng |
-| 2. Kiểm độc lập | `npm run verify` (tứ trụ bằng JDN + Độn trên 16 fixture); `am-lich.test` (âm lịch VN mốc +7 của Hồ Ngọc Đức); test đối chiếu `iztro` 2.7.1 (656 lá tất định + 10.944 ô lưu tháng); `luan-giai-tu-vi-dot7.kiem.test` (TS = oracle Python trên 8 lá) | Hai phép tính độc lập đồng thuận → mức **KIỂM-CHÉO-ĐỘC-LẬP** / **KIỂM-CHÉO-THƯ-VIỆN** | Rằng hai bên cùng đọc đúng sách (lỗi hiểu có thể lặp ở cả hai) |
-| 3. Audit nguồn | `python3 -I packages/engine/scripts/ra-soat-nguon.py` → `docs/tham-khao/thong-ke-nguon.md` | Mỗi trích dẫn có mặt trong đúng bản thảo đã tải (4 mức khớp), đúng số dòng, sha256, URL, bản dịch không còn chữ Hán ngoài ngoặc, cát/hung theo vế, bảng cách cục, đáp án oracle còn khớp data | Độ đúng của bản dịch; việc *gán* bảng vào quy tắc đúng hay không |
-| 4. Kiểm tay của phiên chính | Đọc đối chiếu nguyên văn từng bản dịch (đợt 5: 17 chỗ sửa/75 đoạn; đợt 6: 53/550; đợt 7: 61/539); đọc toàn bộ code do flash viết; **đọc kết quả THẬT** trên lá mẫu qua CLI/web/API và so với nguyên văn | Quán tính "test xanh" không che được lỗi hiểu sách (đợt 7: nhờ đọc kết quả CLI mới thấy câu thơ được tự ghép dù chú của sách kèm điều kiện) | — |
+| 2. Kiểm độc lập | `npm run verify` (tứ trụ bằng JDN + Độn trên 16 fixture); `am-lich.test` (âm lịch VN mốc +7 của Hồ Ngọc Đức); test đối chiếu `iztro` 2.7.1 (656 lá tất định + 10.944 ô lưu tháng); `luan-giai-tu-vi-dot7.kiem.test` + `luan-giai-tu-vi-dot8-dao.kiem.test` (TS = oracle Python trên 12 lá) | Hai phép tính độc lập đồng thuận → mức **KIỂM-CHÉO-ĐỘC-LẬP** / **KIỂM-CHÉO-THƯ-VIỆN** | Rằng hai bên cùng đọc đúng sách (lỗi hiểu có thể lặp ở cả hai) |
+| 3. Audit nguồn | `python3 -I packages/engine/scripts/ra-soat-nguon.py` → `docs/tham-khao/thong-ke-nguon.md` | Mỗi trích dẫn có mặt trong đúng bản thảo đã tải (4 mức khớp), đúng số dòng, sha256, URL, bản dịch không còn chữ Hán ngoài ngoặc, cát/hung theo vế, bảng cách cục, **bảng luật điều kiện = data, điều kiện lưu chỉ ở luật lưu, đủ 8 cách của hạn**, đáp án oracle còn khớp data | Độ đúng của bản dịch; việc *gán* bảng vào quy tắc đúng hay không |
+| 4. Kiểm tay của phiên chính | Đọc đối chiếu nguyên văn từng bản dịch (đợt 5: 17 chỗ sửa/75 đoạn; đợt 6: 53/550; đợt 7: 61/539; đợt 8B: 8 chỗ/43 đoạn); đọc toàn bộ code do flash viết; **đọc kết quả THẬT** trên lá mẫu qua CLI/web/API và so với nguyên văn; với bảng luật: đọc lại từng nhánh của oracle và **tự tính lại từ lá số** | Quán tính "test xanh" không che được lỗi hiểu sách (đợt 7: nhờ đọc kết quả CLI mới thấy câu thơ được tự ghép dù chú của sách kèm điều kiện; đợt 8: bản TS = oracle mà cả hai sai phép giáp nhóm đối xứng — chỉ lộ khi người đọc tự tính lại) | — |
 
 Mức kiểm chứng của một dữ kiện (định nghĩa ở `SOURCES.md` bảng đầu): **KIỂM-CHÉO-ĐỘC-LẬP** · **KIỂM-CHÉO-THƯ-VIỆN** · **METHOD-HEURISTIC** · **DỊCH-THAM-KHẢO** (`methodFlag: "DICH-THAM-KHAO"` trong data luận giải). Thần sát dùng 6 mức `capDo` (cổ thư khớp nguồn Việt / cổ thư có chỗ lệch / chỉ cổ thư / nguồn hiện đại ≥2…).
 
-Trạng thái khóa tại 28/12/2026 (đổi thì phải cập nhật test + SOURCES.md + README): 484 test/27 file · verify 16/16 · audit LỖI 0 (96 chỗ "cần soát tay" đã đọc, đều là trích ghép từ câu hoặc thơ tách dòng khác số vế) · thần sát 88 (39 cát/9 trung/40 hung) · Tử Vi 124 sao mặc định + 2 sao tùy chọn, 14 file data · luận vận/năm 75 đoạn/32 quy tắc (26 data + 6 heuristic) · luận Tử Vi đợt 6: 550 đoạn · đợt 7: 539 đoạn, cách cục 31 dò + 25 không dò.
+Trạng thái khóa tại 28/12/2026 sau đợt 8 (đổi thì phải cập nhật test + SOURCES.md + README): 521 test/28 file · verify 16/16 · audit LỖI 0 (96 chỗ "cần soát tay" đã đọc, đều là trích ghép từ câu hoặc thơ tách dòng khác số vế) · thần sát 88 (39 cát/9 trung/40 hung) · Tử Vi 124 sao mặc định + 2 sao tùy chọn, 15 file data · luận vận/năm 75 đoạn/32 quy tắc (26 data + 6 heuristic) · luận Tử Vi đợt 6: 550 đoạn · đợt 7: 539 đoạn, cách cục 31 dò + 17 không dò · đợt 8: 263 câu 论诸星同垣 = 21 đơn giản + 225 có luật (212 cung / 6 hạn / 7 lưu) + 17 không dò, 7 danh mục loại sao, cách của hạn 2 dò / 6 không dò, 12 lá mẫu oracle (mỗi lá 26–45 câu luật khớp; 122/225 câu khớp ở ≥ 1 lá) · đợt 8B: 43 đoạn sách thứ hai.
 
 ## 5. Lịch sử các đợt (mỗi đợt đã thêm gì — để biết hỏi "cái này nằm ở đâu")
 
@@ -260,6 +268,7 @@ Trạng thái khóa tại 28/12/2026 (đổi thì phải cập nhật test + SOU
 | Đợt 5 | 28/12 | Luận giải đại vận + từng lưu niên (Tử Bình) từ 《三命通會》《五行精紀》《淵海子平》《神峰通考》 | `van-nam-luan.json`, `luan-giai-van-nam.ts`, API `/api/van-nam`, CLI `--van-nam`, web `VanNamView`; SOURCES §2.5 |
 | Đợt 6 | 28/12 | Luận giải Tử Vi theo 《紫微斗數全書》 (550 đoạn) | `luan-giai.json`, `luan-giai-tu-vi.ts`, API `/api/tu-vi/luan-giai`, CLI `--luan-giai`, web `TuViLuanGiaiView`; SOURCES §2.6 |
 | Đợt 7 | 28/12 | Bổ sung phần còn lại của 《全書》 (539 đoạn): Mệnh theo chi, sao ở chi, lưu niên theo chi, cách cục, 论诸星同垣, phú/luận người/thập đẳng luận; thêm lớp **parser câu luật** và **oracle Python** | `luan-giai-dot7.json`, `luan-giai-tu-vi-dot7.ts`, `bo-sung-tu-vi-luan-dot7.py` + `tu-vi-luan-dot7-*.py`, audit K2; SOURCES §2.7 |
+| Đợt 8 + 8B | 28/12 | Độ sâu luận Tử Vi: **bảng luật điều kiện tay** cho 225 câu 论诸星同垣 (khung kiểm phủ từng ký tự; luật cung / luật hạn / luật lưu), 8 cách 定杂局 gắn vào đại hạn, **sách Tử Vi thứ hai** 《紫微斗數》續道藏本 (chỉ phần theo giờ sinh — 43 đoạn); sửa 3 lỗi oracle (tam phương tứ chính, cung Thân, giáp nhóm đối xứng) | `tu-vi-luan-dot7-tohop-bang.py`, `tu-vi-luan-dot7-tohop-luat.py`, oracle mục H/I, `luan-giai-dot8-dao.json`, `luan-giai-tu-vi-dot8-dao.ts`, `bo-sung-tu-vi-luan-dot8-dao.py`, audit K3; SOURCES §2.8 |
 
 Sự cố đã xử lý (để không lặp): 27–28/12 thư mục memory của dự án từng bị chuyển vào Thùng rác (bản ghi chú đầy đủ 28 KB nằm ở `~/.Trash/draft-16f018d9-…/memory/tu-binh-project-location.md`; nội dung cần thiết đã đưa vào HANDBOOK/PLAYBOOK này).
 
@@ -276,9 +285,13 @@ Sự cố đã xử lý (để không lặp): 27–28/12 thư mục memory của
 - **"Thiên Quan" là 3 bảng trùng tên**: 天官貴 《五行精紀》 (`thienQuan`, can năm) · 天官貴人 《淵海子平》 (`thienQuanQuyNhan`, can ngày) · 天官 của Tử Vi (`sao-tap-quy.json`).
 - **Khi có cổ thư thì engine theo cổ thư**; chỗ lệch giữa nguồn Việt và cổ thư, hoặc dị bản giữa các cổ thư, đều ghi trong `bienThe`/`ghiChu`, không âm thầm chọn một bên.
 - **Sinh 23:00–23:59 (giờ Tý muộn) tính theo ngày kế tiếp** (quy ước Tử Bình).
-- **Cách cục đợt 7** (đọc lại nguyên văn sau khi có oracle): cách ghi "身命" chỉ cần Mệnh **hoặc** Thân; 两重华盖 = Lộc Tồn hoặc Hóa Lộc tọa Mệnh gặp cả Địa Kiếp và Địa Không; 科权禄主格 theo câu thơ cần cả Hóa Lộc và Hóa Quyền; 陷 = chỉ độ sáng Hãm; điều kiện độ sáng chỉ xét sao có mặt ở cung; 25 cách không dò được thì **không dò, ghi lý do** (sách chỉ ghi "见前批注" mà bản Wikisource không có chú ấy; dùng Không Vong mà engine chưa tính; định nghĩa mâu thuẫn; cách của hạn).
+- **Cách cục đợt 7** (đọc lại nguyên văn sau khi có oracle): cách ghi "身命" chỉ cần Mệnh **hoặc** Thân; 两重华盖 = Lộc Tồn hoặc Hóa Lộc tọa Mệnh gặp cả Địa Kiếp và Địa Không; 科权禄主格 theo câu thơ cần cả Hóa Lộc và Hóa Quyền; 陷 = chỉ độ sáng Hãm; điều kiện độ sáng chỉ xét sao có mặt ở cung; cách không dò được thì **không dò, ghi lý do** (sách chỉ ghi "见前批注" mà bản Wikisource không có chú ấy; dùng Không Vong mà engine chưa tính; định nghĩa mâu thuẫn) — nay 17 cách của lá số (đợt 7: 25; 8 cách 定杂局 là cách của hạn, chuyển sang đại hạn ở đợt 8).
 - **Câu 论诸星同垣 chỉ tự ghép khi**: câu 7 chữ chỉ gồm tên sao + động từ + kết luận, **phần chú của sách không nêu điều kiện nào khác** (vd "命在寅申方论", "夜生人合局" → không ghép), và có từ hai cụm sao (hoặc một cụm kèm địa chi/can). Cụm viết tắt (昌曲, 左右, 羊陀…) = "một trong"; cụm đầu neo ở cung, các cụm sau phải có trong cung hoặc tam phương tứ chính.
-- **Tam phương tứ chính** = cung đó + hai cung tam hợp (chi ±4) + cung đối (chi +6). "Giáp" (夹) = nằm ở hai cung kề, **mỗi bên một**.
+- **Tam phương tứ chính** = cung đó + hai cung tam hợp (chi ±4) + cung đối (chi +6). "Giáp" (夹) = nằm ở hai cung kề, **mỗi bên một**, thử cả hai chiều; nhóm đối xứng (魁钺 | 魁钺, 科权禄 | 科权禄) = hai sao KHÁC NHAU của cùng nhóm ở hai bên (đợt 8 sửa: trước đó cả hai nhóm cùng lấy sao đầu tiên tìm được nên không bao giờ khớp).
+- **Bảng luật điều kiện đợt 8** (đọc §2.8 SOURCES trước khi sửa): luật do NGƯỜI LẬP viết trong `tu-vi-luan-dot7-tohop-bang.py`, không do parser; `dk` = điều kiện bắt buộc (chú sách nói 方论 / 合格 / 合局 / 俱到), `bt` = biến thể chỉ in không chặn (chú chỉ nói mức độ), `vong` = câu nhiều vế (vế nào khớp thì lấy kết luận vế ấy). Câu ghi "mọi cung" nhưng chú của sách buộc ở Mệnh/Thân thì chuyển về Mệnh / Thân Mệnh và ghi `ghiChu` "theo chú: …" (22 câu). Luật ghi cung "Thân" được đánh giá ở cung có cờ `cuThan` (Thân cung giữ tên cung gốc). 17 câu không dò: sách không định nghĩa (sinh ngày/đêm, Không Vong, Mệnh mạnh/yếu, vòng Trường Sinh nạp âm, "二官符"…) — ghi lý do từng câu, không tự chọn ngưỡng. Điều kiện độ sáng chỉ xét sao có mặt ở cung (sao cùng tam phương tứ chính không xét).
+- **8 cách 定杂局 là cách của ĐẠI HẠN**: đánh giá tại từng đại hạn trong `cachHan`; 2 cách có định nghĩa cơ học (风云际会 = tam phương tứ chính của cung hạn có Lộc Tồn hoặc Hóa Lộc **và** có Thiên Mã; 衣锦还乡 = hạn kết thúc sau 40 tuổi **và** vòng Trường Sinh của cung hạn là Mộ), 6 cách không dò. Phần sách nói thêm không đo được ("身命虽弱") in ở dòng "thêm (engine không kiểm)".
+- **Sách Tử Vi thứ hai chỉ lấy phần theo giờ sinh**: 《紫微斗數》續道藏本 dùng hệ sao 十八飛星 với phép an riêng — không trộn vào hệ 14 chính tinh của engine; ranh giới khắc trong giờ sách không định nghĩa nên không chọn theo phút, không gắn nhãn khớp.
+- **Quy ước cát/hung áp cho cả văn xuôi**: flash dịch 吉 là "lành" (đợt 8B sửa 5 chỗ) — máy kiểm theo vế (`ra-soat-nguon.py`) rồi vẫn phải đọc.
 
 ## 7. Cạm bẫy đã gặp (mỗi dòng là một lần bị thật)
 
@@ -306,6 +319,9 @@ Sự cố đã xử lý (để không lặp): 27–28/12 thư mục memory của
 - Bảng tìm được ở đợt sau có thể lộ lỗi code: chạy cả ví dụ mà quy tắc phải đi theo HƯỚNG NGƯỢC với ví dụ cũ (Thân cung) trước khi kết luận "khớp".
 - Test độc lập phải suy từ nguyên văn/đặc tả, không chép từ một lần chạy của oracle (đợt 7 sửa kỳ vọng của chính mình 3 lần vì chép kết quả cũ).
 - Snapshot/oracle chỉ chứng minh "TS = oracle"; sau khi xanh vẫn phải đọc kết quả thật (CLI/web) đối chiếu nguyên văn.
+- **Port đúng oracle thì hai bản cùng sai** (28/12, đợt 8: phép giáp nhóm đối xứng sai ở oracle, bản TS port y hệt, test xanh) → sau khi xanh phải **đọc lại oracle** và viết test độc lập TỰ TÍNH lại từ lá số; test đó phải có lá mẫu kích hoạt nhánh (thêm `nu-1993-menh-thin` cho 魁钺夹命).
+- Thêm file data mới → test khóa danh sách file (`tu-vi-full.test.ts`) đỏ; flash báo đúng nhưng không được sửa test đó — phiên chính cập nhật có chủ ý (28/12).
+- Test độc lập của chính phiên chính cũng sai giả định (28/12, đợt 8: 4/12 test mới đỏ ở lần chạy đầu — đếm nhầm 2 câu lưu không dò vào số luật lưu, so danh sách sort một bên, số năm ngữ cảnh khác `cacNam`, giả định mọi cung đều có đoạn đợt 7) → sửa TEST, không nới engine; mỗi lần sửa phải hiểu vì sao.
 
 **Môi trường**
 - BE không tự nạp lại code; BE cũ vẫn trả JSON **thiếu field mới** → dễ tưởng là lỗi code. Khởi động lại bằng `npm run be` ở ROOT (script `be` chỉ tồn tại ở root).
@@ -320,9 +336,11 @@ Sự cố đã xử lý (để không lặp): 27–28/12 thư mục memory của
 
 | Việc | Vì sao chưa làm | Bắt đầu từ đâu |
 |---|---|---|
-| 25 cách cục đợt 7 chưa dò được | Sách không cho định nghĩa kiểm được: 11 cách chỉ ghi "见前批注", 3 cách dùng Không Vong, 1 cách (日月反背) là khái niệm vị trí chưa rõ, 2 cách định nghĩa mâu thuẫn | Nếu tính được Không Vong → thêm điều kiện vào `tu-vi-luan-dot7-sinh.py` + oracle + snapshot (PLAYBOOK P7) |
-| 8 cách của hạn (定杂局) chưa gắn vào đại hạn | Cần định nghĩa "hạn" theo đúng sách + oracle riêng cho hạn | `kc_tap_01..08` trong bảng cách; mô hình hạn ở `luan-giai-tu-vi.ts` (`doanHanCuaCung`) |
-| Câu 论诸星同垣 có điều kiện (độ sáng/giới/hạn) hoặc có chú kèm điều kiện chưa tự ghép | Cần parser điều kiện mới (247/268 câu) | `tu-vi-luan-dot7-phan-tich.py` (`phan_tich_to_hop`) |
+| 17 cách cục đợt 7 chưa dò được | Sách không cho định nghĩa kiểm được: 11 cách chỉ ghi "见前批注", 3 cách dùng Không Vong, 1 cách (日月反背) là khái niệm vị trí chưa rõ, 2 cách định nghĩa mâu thuẫn | Nếu tính được Không Vong → thêm điều kiện vào `tu-vi-luan-dot7-sinh.py` + oracle + snapshot (PLAYBOOK P7) |
+| 6/8 cách 定杂局 của đại hạn không dò | Định nghĩa không có tiêu chuẩn cơ học (限破恶星而行吉地, 前限接后限连绵不分, 一年好一年不好, 限前则发限衰不发, 命衰限好); 1 cách dùng Không Vong | `CACH_HAN` / `KHONG_DO_HAN` trong `tu-vi-luan-dot7-sinh.py` |
+| 17 câu 论诸星同垣 không dò (lý do từng câu trong `phanTich.luat.nd`) | Sách không định nghĩa: 3 câu sinh ngày/đêm, 2 câu Không Vong, 3 câu vòng Trường Sinh theo nạp âm, 1 câu Thái Tuế + Bạch Hổ cùng cung (không thể), 1 câu 绝地 theo ngũ hành sao, "二官符", 明禄暗禄, 冲破 của Lộc, Mệnh mạnh/yếu, 官杀重… | Từng câu: đọc lại nguyên văn; nếu chọn được định nghĩa có nguồn → thêm luật trong `tu-vi-luan-dot7-tohop-bang.py` (PLAYBOOK P7) |
+| 103/225 câu luật chưa khớp lá mẫu nào; độ sáng chỉ xét sao ở cung | Cần lá có cấu hình đặc thù (can năm sinh, cung đích danh, lưu diệu…) để kiểm; `doSang` chưa có biến `vi: tup` | Thêm lá mẫu vào `tests/fixtures/luan-giai-dot7/bo-mau.json` khi cần; mở rộng `doSang` trong khung luật + oracle + TS |
+| Sách thứ hai 《紫微斗數》續道藏本 — phần còn lại | Cần lá số 十八飛星 (18 sao, phép an riêng trong 卷一) — có dựng hay không là quyết định của user | `docs/tham-khao/raw/tu-vi-co-thu/zi-wei-dou-shu.wiki.txt` (revid 11135824); bắt đầu từ `bo-sung-tu-vi-luan-dot8-dao.py` |
 | Câu 斗君 lưu niên | Sách không cho phép tính vị trí Đấu quân ngày mùng 1 tháng Giêng theo năm | — |
 | Thân cung Tử Bình chỉ có nguồn web hiện đại | Chưa tìm được cổ thư | SOURCES.md §5 |
 | Thần sát chưa nạp (Kiếm Phong Sát theo tuần, Lưu Tinh Hỏa Sát chỉ 1 nguồn; Phiên Lồng, Ám Kính, Trục Mã, Thiên Thọ, Thai Tinh, Thiên Phú) | Đã tra, chưa có nguồn thứ hai/bảng tứ trụ | SOURCES.md §5 mục 5 và 7 (có ghi những gì đã tra để không lặp) |
@@ -333,7 +351,7 @@ Sự cố đã xử lý (để không lặp): 27–28/12 thư mục memory của
 
 | Từ | Nghĩa |
 |---|---|
-| **đợt N** | Một đợt phát triển (batch) có tên file hậu tố `dotN`/`-dot7` (đợt 5, 6, 7) hoặc `dot2/3/4` (nguồn Tử Vi, thần sát) |
+| **đợt N** | Một đợt phát triển (batch) có tên file hậu tố `dotN`/`-dot7` (đợt 5, 6, 7, 8) hoặc `dot2/3/4` (nguồn Tử Vi, thần sát) |
 | **raw** | Thư mục bản thảo đã tải `docs/tham-khao/raw/` — bằng chứng nguồn, là dữ liệu không tin cậy (không chạy code từ đó) |
 | **file nghiên cứu** | JSON ở `docs/tham-khao/` do người lập bảng điền tiếng Việt + trích cắt máy; **nơi sửa tay duy nhất** |
 | **data** | JSON trong `packages/engine/data/` do generator sinh; engine import tĩnh |
@@ -341,10 +359,11 @@ Sự cố đã xử lý (để không lặp): 27–28/12 thư mục memory của
 | **lô dịch** | File `*-dich-dotN-MM.json` chia nhỏ cho flash dịch (≈2600 chữ Hán/lô) |
 | **gộp / SUA** | Bước gộp bản dịch vào file nghiên cứu (`tu-vi-luan-gop-dich*.py`); **SUA** = bảng sửa tay sau khi phiên chính đọc đối chiếu (`tu-vi-luan-sua-dich*.py`) |
 | **flash** | Sub-agent GLM-5.3-Flash (`flash-worker` sửa được file, `flash-analyst` chỉ đọc); **phiên chính** = GLM-5.4 tự kiểm |
-| **oracle** | Bản tham chiếu Python của một phép đối chiếu (`tu-vi-luan-dot7-oracle.py`) — đặc tả cho bản TS |
+| **oracle** | Bản tham chiếu Python của một phép đối chiếu (`tu-vi-luan-dot7-oracle.py`, `tu-vi-luan-dot8-dao-oracle.py`) — đặc tả cho bản TS |
+| **bảng luật** | Bảng điều kiện do người lập cho các câu có điều kiện (`tu-vi-luan-dot7-tohop-bang.py` → `phanTich.luat`); khác parser: người đọc câu, máy chỉ kiểm phủ và thi hành |
 | **snapshot / đáp án oracle** | Kết quả oracle ghi sẵn ở `tests/fixtures/…/*.oracle.json` để test so với TS (kèm sha256 của data) |
 | **`.kiem.test.ts`** | Test phiên chính viết độc lập với tác giả code |
-| **K / K2 / J** | Các mục kiểm của `ra-soat-nguon.py` (K = luận Tử Vi đợt 6, K2 = đợt 7, J = luận vận/năm đợt 5) |
+| **K / K2 / K3 / J** | Các mục kiểm của `ra-soat-nguon.py` (K = luận Tử Vi đợt 6, K2 = đợt 7, K3 = đợt 8 + sách thứ hai, J = luận vận/năm đợt 5) |
 | **cát / hung** | 吉 / 凶 — quy ước bắt buộc |
 | **tam phương tứ chính** | Cung đó + hai cung tam hợp + cung đối |
 | **dấu câu gốc** | 「…」 trong nguyên văn; bản dịch giữ nghĩa, không giữ ký tự |

@@ -46,24 +46,24 @@ DO_SANG = {'庙': ['Miếu'], '旺': ['Vượng'], '地': ['Đắc'], '得地': 
 TU = {
     '同宫': 'trong2', '同度': 'trong2', '同守': 'trong2', '同临': 'trong2', '同位': 'trong2', '同乡': 'trong2', '同垣': 'trong2', '同': 'trong2',
     '并': 'trong2', '俱': 'trong2', '双': 'trong2',
-    '会合': 'trong2', '会': 'tup', '相逢': 'tup', '相遇': 'tup', '逢': 'tup', '遇': 'tup', '遭': 'tup', '重逢': 'tup', '迭': 'tup', '凑': 'tup', '合': 'tup',
+    '会合': 'trong2', '会': 'tup', '相逢': 'tup', '相遇': 'tup', '逢': 'tup', '遇': 'tup', '遭': 'tup', '重逢': 'tup', '重返': 'tup', '迭': 'tup', '凑': 'tup', '合': 'tup',
     '拱照': 'tup', '拱': 'tup', '照': 'tup', '朝': 'tup', '守照': 'tup', '冲': 'tup', '对': 'tup',
     '夹拱': 'giap', '夹': 'giap',
-    '居': None, '守': None, '坐': None, '又': None, '星': None, '之': None,
+    '居': None, '守': None, '坐': None, '又': None, '星': None, '之': None, '缠': None,
     '长生': 'vong', '临': None, '于': None, '安': None, '立': None, '在': None, '位': None, '独': None, '单': None, '来': None, '加': None, '兼': None,
     '无': 'khong', '不': 'khong', '非': 'khong', '莫': 'khong',
-    '庙': 'doSang', '旺': 'doSang', '陷': 'doSang', '入庙': 'doSang', '庙旺': 'doSang', '旺地': 'doSang', '旺宫': 'doSang', '陷宫': 'doSang', '陷地': 'doSang',
+    '庙': 'doSang', '旺': 'doSang', '陷': 'doSang', '入庙': 'doSang', '庙旺': 'doSang', '旺地': 'doSang', '旺宫': 'doSang', '陷宫': 'doSang', '陷地': 'doSang', '弱地': 'doSang',
     '女命': 'gioiTinh', '女人': 'gioiTinh', '女': 'gioiTinh', '男': 'gioiTinh',
     '命': 'cung', '身': 'cung', '迁移': 'cung', '迁': 'cung', '财宅': 'cung', '财帛': 'cung', '财福': 'cung', '财官': 'cung', '官禄': 'cung', '福德': 'cung',
-    '疾厄': 'cung', '妻宫': 'cung', '奴仆': 'cung', '财': 'cung', '官': 'cung', '福': 'cung',
+    '疾厄': 'cung', '妻宫': 'cung', '奴仆': 'cung', '财': 'cung', '官': 'cung', '福': 'cung', '幅': 'cung', '幅德': 'cung',   # '幅' = 福 lỗi chữ bản in
     '限': 'nguCanh', '岁': 'nguCanh', '流年': 'nguCanh',
-    '吉曜': 'loaiSao', '吉星': 'loaiSao', '凶曜': 'loaiSao', '恶曜': 'loaiSao', '正曜': 'loaiSao', '吉': 'loaiSao',
+    '吉曜': 'loaiSao', '吉星': 'loaiSao', '凶曜': 'loaiSao', '恶曜': 'loaiSao', '正曜': 'loaiSao', '吉': 'loaiSao', '凶': 'loaiSao',
 }
 CUNG_CUA_TU = {'迁': ['Thiên Di'], '迁移': ['Thiên Di'], '财宅': ['Tài Bạch', 'Điền Trạch'], '财帛': ['Tài Bạch'], '财福': ['Tài Bạch', 'Phúc Đức'], '财官': ['Tài Bạch', 'Quan Lộc'],
                '官禄': ['Quan Lộc'], '福德': ['Phúc Đức'], '疾厄': ['Tật Ách'], '妻宫': ['Phu Thê'], '奴仆': ['Nô Bộc'], '命': ['Mệnh'], '身': ['Thân'],
-               '财': ['Tài Bạch'], '官': ['Quan Lộc'], '福': ['Phúc Đức']}
+               '财': ['Tài Bạch'], '官': ['Quan Lộc'], '福': ['Phúc Đức'], '幅': ['Phúc Đức'], '幅德': ['Phúc Đức']}
 CUNG_GHEP = {
-    'Mệnh': ['Mệnh'], 'Thân': ['Thân'], 'Thân Mệnh': ['Mệnh', 'Thân'], 'Mệnh Tài': ['Mệnh', 'Tài Bạch'], 'Thiên Di': ['Thiên Di'], 'Tài Bạch': ['Tài Bạch'], 'Tài Điền': ['Tài Bạch', 'Điền Trạch'],
+    'Mệnh': ['Mệnh'], 'Thân': ['Thân'], 'Thân Mệnh': ['Mệnh', 'Thân'], 'Mệnh Di': ['Mệnh', 'Thiên Di'], 'Mệnh Tài': ['Mệnh', 'Tài Bạch'], 'Thân Mệnh Tật': ['Mệnh', 'Thân', 'Tật Ách'], 'Thiên Di': ['Thiên Di'], 'Tài Bạch': ['Tài Bạch'], 'Tài Điền': ['Tài Bạch', 'Điền Trạch'],
     'Tài Phúc': ['Tài Bạch', 'Phúc Đức'], 'Tài Quan': ['Tài Bạch', 'Quan Lộc'], 'Quan Lộc': ['Quan Lộc'], 'Phúc Đức': ['Phúc Đức'],
     'Tật Ách': ['Tật Ách'], 'Phu Thê': ['Phu Thê'], 'Nô Bộc': ['Nô Bộc'], 'Điền Trạch': ['Điền Trạch'],
 }
@@ -100,12 +100,18 @@ def _gop(kq, an=None, chu=False):
 
 
 # ─── hàm dựng predicate (k = loại; oracle Python và bản TS cùng diễn theo `k`) ───
-def T(khoa, vi='trong', tat_ca=False, an=None, chu=False):
-    """Nhóm sao (một trong; tat_ca=True = đủ tất cả) ở: cung đang xét (trong) / tam phương tứ chính (tup) / cung đối (doi)."""
+_VI = {'trong': 'trong', 'tup': 'tup', 'doi': 'doi', 'ke': 'ke'}
+
+
+def T(khoa, vi='trong', tat_ca=False, an=None, chu=False, toiThieu=None):
+    """Nhóm sao (một trong; tat_ca=True = đủ tất cả; toiThieu=n = ít nhất n sao) ở: cung đang xét (trong) / tam phương tứ chính (tup) /
+    cung đối (doi) / một trong hai cung kề (ke)."""
     ds = [ten_engine(k) for k in _ds(khoa)]
-    kq = {'k': {'trong': 'trong', 'tup': 'tup', 'doi': 'doi'}[vi], 'sao': [t for x in ds for t in x], '_k': _ds(khoa)}
+    kq = {'k': _VI[vi], 'sao': [t for x in ds for t in x], '_k': _ds(khoa)}
     if tat_ca:
         kq['tatCa'] = True
+    if toiThieu:
+        kq['toiThieu'] = toiThieu
     return _gop(kq, an, chu)
 
 
@@ -114,12 +120,15 @@ def TT(*khoa, vi='trong', an=None, chu=False):
     return T(list(khoa), vi=vi, tat_ca=True, an=an, chu=chu)
 
 
-def TAT_CA(*ds_dk):
-    return {'k': 'tatCa', 'ds': list(ds_dk)}
+def TAT_CA(*ds_dk, nhan=None):
+    return {'k': 'tatCa', 'ds': list(ds_dk), **({'nhan': list(nhan)} if nhan else {})}
 
 
-def BAT_KY(*ds_dk):
-    return {'k': 'batKy', 'ds': list(ds_dk)}
+def BAT_KY(*ds_dk, nhan=None):
+    kq = {'k': 'batKy', 'ds': list(ds_dk)}
+    if nhan:
+        kq['nhan'] = list(nhan)
+    return kq
 
 
 def K(*ds_dk):
@@ -160,15 +169,17 @@ def DONTHU(khoa):
     return {'k': 'donThu', 'sao': ten_engine(khoa), '_k': _ds(khoa)}
 
 
-def MOT_NHOM(khoa, an=None):
-    """ĐÚNG MỘT sao của nhóm có mặt ở cung (vd 'đơn thủ': chỉ Tả hoặc Hữu)."""
-    return _gop({'k': 'motNhom', 'sao': ten_engine(khoa), '_k': _ds(khoa)}, an)
+def MOT_NHOM(khoa, an=None, vi='trong'):
+    """ĐÚNG MỘT sao của nhóm có mặt (vd 'đơn thủ': chỉ Tả hoặc Hữu) — ở cung đang xét (trong) hoặc tam phương tứ chính (tup)."""
+    assert vi in ('trong', 'tup')
+    return _gop({'k': 'motNhom', 'sao': ten_engine(khoa), '_k': _ds(khoa), **({'vi': vi} if vi != 'trong' else {})}, an)
 
 
-def LOAI(loai, vi='trong', an=None):
-    """Loại sao: cat (cát tinh theo chú sách) · sat4 (Kình Đà Hỏa Linh) · sat6 (+ Kiếp Không) · hoaKy · hoaCat (Lộc Quyền Khoa) · chinhTinh (14 chính tinh)."""
-    assert loai in ('cat', 'sat4', 'sat6', 'hoaKy', 'hoaCat', 'chinhTinh') and vi in ('trong', 'tup')
-    return _gop({'k': 'loaiSao', 'loai': loai, 'vi': vi}, an)
+def LOAI(loai, vi='trong', an=None, chu=False):
+    """Loại sao: cat (cát tinh theo chú sách) · sat4 (Kình Đà Hỏa Linh) · sat6 (+ Kiếp Không) · hoaKy (Hóa Kỵ) · hung (sat6 + Hóa Kỵ) ·
+    hoaCat (Lộc Quyền Khoa) · chinhTinh (14 chính tinh)."""
+    assert loai in ('cat', 'sat4', 'sat6', 'hoaKy', 'hung', 'hoaCat', 'chinhTinh') and vi in ('trong', 'tup')
+    return _gop({'k': 'loaiSao', 'loai': loai, 'vi': vi}, an, chu)
 
 
 def VONG(vong, ten, an=None):
@@ -181,12 +192,20 @@ def CHIVI(vi, chuoi_han, an=None, chu=False):
     return _gop({'k': 'chiVi', 'vi': vi, 'chi': [CHI_VI[CHI_HAN.index(c)] for c in chuoi_han]}, an, chu)
 
 
-def TAI(cung, khoa, an=None):
-    """Nhóm sao ở một cung nêu đích danh (tính từ cung đang xét)."""
-    return _gop({'k': 'taiCung', 'cung': cung, 'sao': ten_engine(khoa), '_k': _ds(khoa)}, an)
+def TAI(cung, khoa, an=None, chi=None, vi=None):
+    """Nhóm sao ở một cung ĐÍCH DANH của lá số (Mệnh, Thân, Thiên Di… — tuyệt đối, không tính từ cung đang xét);
+    chi = địa chi bắt buộc của cung ấy; vi = vị trí bắt buộc của cung ấy so với cung đang xét (tup = trong tam phương tứ chính, doi = cung đối)."""
+    kq = {'k': 'taiCung', 'cung': cung, 'sao': ten_engine(khoa), '_k': _ds(khoa)}
+    if chi:
+        kq['chi'] = [CHI_VI[CHI_HAN.index(c)] for c in chi.replace('戍', '戌')]
+    if vi:
+        assert vi in ('tup', 'doi')
+        kq['vi'] = vi
+    return _gop(kq, an)
 
 
 def TAI_LOAI(cung, loai):
+    """Loại sao ở một cung đích danh của lá số."""
     return {'k': 'taiLoai', 'cung': cung, 'loai': loai}
 
 
@@ -312,11 +331,14 @@ def kiem_phu(luat, cau):
         yeu = TU[t]
         if yeu is None:
             continue
+        la = [dk for x in ds_dk for dk in _mo_rong(x)]
         if yeu == 'trong2':
-            ok = sum(1 for dk in ds_dk if dk['k'] == 'trong') >= 2 or any(dk['k'] in ('trong', 'tup', 'doi') and dk.get('tatCa') for dk in ds_dk) \
-                or any(dk['k'] in ('donThu', 'motNhom', 'giap') for dk in ds_dk)
+            # "X 同 Y": luật phải ghép ≥ 2 điều kiện (hoặc một điều kiện "đủ tất cả" / đơn thủ / giáp)
+            ok = (len(la) >= 2 or any(dk.get('tatCa') or dk.get('toiThieu', 0) >= 2 for dk in la) or any(dk['k'] in ('donThu', 'motNhom', 'giap') for dk in la)
+                  # "X 同宫" = X cùng cung [tên trong câu]: luật nêu đích danh cung và chỉ có điều kiện cùng cung
+                  or (luat.get('cung') not in (None, ['MỌI']) and bool(la) and all(dk['k'] in ('trong', 'donThu', 'motNhom') for dk in la)))
         elif yeu == 'tup':
-            ok = any(k in loai_dk for k in ('tup', 'doi', 'loaiSao', 'khong', 'chiVi', 'luuVong', 'luuDieu', 'luuHoa'))
+            ok = any(k in loai_dk for k in ('tup', 'doi', 'loaiSao', 'khong', 'chiVi', 'luuVong', 'luuDieu', 'luuHoa')) or any(dk.get('vi') == 'tup' for dk in la)
         elif yeu == 'giap':
             ok = 'giap' in loai_dk
         elif yeu == 'khong':
@@ -326,11 +348,11 @@ def kiem_phu(luat, cau):
         elif yeu == 'gioiTinh':
             ok = 'gioiTinh' in loai_dk or 'gioiTinh' in loai_bt
         elif yeu == 'loaiSao':
-            ok = 'loaiSao' in loai_dk or 'loaiSao' in loai_bt
+            ok = {'loaiSao', 'taiLoai'} & set(loai_dk + loai_bt) != set()
         elif yeu == 'cung':
-            cua_tu = {c for t2 in cac_tu if TU[t2] == 'cung' for c in CUNG_CUA_TU[t2]}
-            # '命身'/'身命' = Mệnh HOẶC Thân: chỉ cần luật chứa MỘT trong các cung của từng từ
-            ok = bool(luat.get('cung')) and (cua_tu <= set(luat['cung']) or all(set(CUNG_CUA_TU[t2]) & set(luat['cung']) for t2 in cac_tu if TU[t2] == 'cung'))
+            # '命身'/'身命' = Mệnh HOẶC Thân: với MỖI từ, luật phải xét ở một trong các cung của từ, hoặc có predicate đích danh cung ấy (taiCung/taiLoai)
+            abs_ = {dk['cung'] for dk in la if dk['k'] in ('taiCung', 'taiLoai')}
+            ok = bool(luat.get('cung')) and all(set(CUNG_CUA_TU[t2]) & (set(luat['cung']) | abs_) for t2 in dict.fromkeys(cac_tu) if TU[t2] == 'cung')
         elif yeu == 'nguCanh':
             ok = luat.get('nguCanh') in ('han', 'luu')
         elif yeu == 'vong':
@@ -346,11 +368,12 @@ def kiem_phu(luat, cau):
     da_nhac = {t for x in ds_dk + [y for xx in bt for y in xx['dk']] for dk in _mo_rong(x) for t in _ten(dk)}
     da_nhac_k = {t for x in ds_dk + [y for xx in bt for y in xx['dk']] for dk in _mo_rong(x) for t in dk.get('_k', [])}
     bo = ''.join(luat.get('bo', []))
+    theo_chu = dict(luat.get('theoChu', []))          # token mà CHÚ CỦA SÁCH định nghĩa khác parser (vd '杀凑' → 羊铃空劫)
     for a, b, loai, chu, khoa in tokens:
         if chu in bo or (loai == 'chi' and any(c in bo for c in chu)) or (loai == 'can' and any(c in bo for c in chu)):
             continue
         if loai == 'sao':
-            thieu = [t for k in khoa for t in (pt.NHOM.get(k) or pt.MOT_CHU.get(k) or [k]) for t in ten_engine(t) if t not in da_nhac]
+            thieu = [t for k in khoa for t in (theo_chu.get(chu) or pt.NHOM.get(k) or pt.MOT_CHU.get(k) or [k]) for t in ten_engine(t) if t not in da_nhac]
         else:
             key = 'chi' if loai == 'chi' else 'can'
             da_nhac_x = {y for x in ds_dk + [y for xx in bt for y in xx['dk']] for dk in _mo_rong(x) for y in dk.get(key, [])}
@@ -397,12 +420,17 @@ def ap_dung(ds, LUAT):
             luat.setdefault('nguCanh', None)
             luat.setdefault('dk', [])
             luat.setdefault('bt', [])
+            if luat.get('vong'):                       # câu nhiều vế, mỗi vế một kết luận: mọi predicate cùng tham gia kiểm phủ
+                assert not luat['dk'], 'luật có vong thì không có dk riêng'
+                luat['dk'] = [y for v in luat['vong'] for y in v['dk']]
             kiem_phu(luat, x['phanTich']['cau'].replace('戍', '戌'))
             x['phanTich']['luat'] = {
                 'cung': luat['cung'], 'nguCanh': ngu, 'dk': [_goi_dk(y) for y in luat['dk']],
                 'bt': [{'moTa': y['moTa'], 'dk': [_goi_dk(z) for z in y['dk']]} for y in luat['bt']],
-                'kl': '|'.join(luat['kl']),
+                'kl': '|'.join(k for k in luat['kl'] if k not in luat.get('klThem', [])),
             }
+            if luat.get('vong'):
+                x['phanTich']['luat']['vong'] = [{'kl': v['kl'], 'dk': [_goi_dk(y) for y in v['dk']], **({'nhan': v['nhan']} if v.get('nhan') else {})} for v in luat['vong']]
             if luat.get('ghiChu'):
                 x['phanTich']['luat']['ghiChu'] = luat['ghiChu']
             dem['coLuat'] += 1

@@ -29,7 +29,8 @@ function TheTrangThai({ tt }: { tt: TrangThaiLuanTuVi }): ReactElement {
   return <span className={`vn-the ${lop}`}>{tt}</span>;
 }
 
-/** Một đoạn luận giải: chủ đề + bản dịch tham khảo; nhóm C kèm đối chiếu vế điều kiện, mở ra thấy nguyên văn Hán */
+/** Một đoạn luận giải: chủ đề + bản dịch tham khảo; nhóm C kèm đối chiếu vế điều kiện, mở ra thấy nguyên văn Hán;
+ *  đợt 8: câu khớp của bảng luật hiển thị thêm kết luận (chữ Hán của câu), biến thể (✓/✗/·) và ghi chú */
 function DoanLuan({ d }: { d: DoanTuVi }): ReactElement {
   return (
     <div className="vn-doan">
@@ -49,6 +50,19 @@ function DoanLuan({ d }: { d: DoanTuVi }): ReactElement {
           </ul>
         </div>
       )}
+      {d.ketLuan && <p className="tvl-ket-luan">Kết luận (phần chữ Hán của câu): {d.ketLuan}</p>}
+      {d.bienThe && d.bienThe.length > 0 && (
+        <ul className="tvl-bien-the">
+          {d.bienThe.map((bt, i) => (
+            <li key={i} className={bt.dung === true ? 'tvl-bien-the--dung' : bt.dung === false ? 'tvl-bien-the--sai' : 'tvl-bien-the--khong'}>
+              <span className="tvl-bien-the-dau">{bt.dung === true ? '✓' : bt.dung === false ? '✗' : '·'}</span>
+              {bt.moTa}
+              {bt.ketQua.length > 0 && <span className="tvl-bien-the-kq"> — {bt.ketQua.join(' · ')}</span>}
+            </li>
+          ))}
+        </ul>
+      )}
+      {d.ghiChu && <p className="tvl-ghi-chu">ghi chú: {d.ghiChu}</p>}
       <details className="vn-nguon">
         <summary>Nguyên văn</summary>
         <blockquote>
@@ -88,10 +102,19 @@ function CungKhoc({ cung }: { cung: LuanGiaiCungTuVi }): ReactElement {
           ))}
           {cung.doanDot7 && cung.doanDot7.length > 0 && (
             <>
-              <div className="tvl-tieu-muc">Sao ở chi · tổ hợp sao (bổ sung)</div>
-              {cung.doanDot7.map((d) => (
+              {/* đợt 8 — tách hai nhóm: câu "đơn giản" tự ghép và câu khớp theo bảng luật điều kiện (đoạn có ketLuan) */}
+              <div className="tvl-tieu-muc">Sao ở chi · tổ hợp sao đơn giản (bổ sung)</div>
+              {cung.doanDot7.filter((d) => !d.ketLuan).map((d) => (
                 <DoanLuan key={d.id} d={d} />
               ))}
+              {cung.doanDot7.some((d) => d.ketLuan) && (
+                <>
+                  <div className="tvl-tieu-muc">Luận theo bảng luật điều kiện (đợt 8)</div>
+                  {cung.doanDot7.filter((d) => d.ketLuan).map((d) => (
+                    <DoanLuan key={d.id} d={d} />
+                  ))}
+                </>
+              )}
             </>
           )}
         </div>
@@ -100,7 +123,13 @@ function CungKhoc({ cung }: { cung: LuanGiaiCungTuVi }): ReactElement {
   );
 }
 
-/** Một đại hạn — hạn chứa năm hiện tại mở sẵn và tô vàng */
+/** Tên ngắn của một cách 定杂局: lấy "cách {tenViet} (chữ Hán)" từ chủ đề — dùng cho danh sách 8 cách của đại hạn */
+function tenCachHan(chuDe: string): string {
+  const m = / — cách (.+?) \((.+?)\):/.exec(chuDe);
+  return m ? `${m[1]} (${m[2]})` : chuDe;
+}
+
+/** Một đại hạn — hạn chứa năm hiện tại mở sẵn và tô vàng; đợt 8 kèm luật hạn và 8 cách 定杂局 của hạn */
 function HanKhoc({ han, namHienTai }: { han: LuanGiaiHanTuVi; namHienTai: number }): ReactElement {
   const chuaHienTai = namHienTai >= han.namBatDau && namHienTai <= han.namKetThuc;
   return (
@@ -127,6 +156,30 @@ function HanKhoc({ han, namHienTai }: { han: LuanGiaiHanTuVi; namHienTai: number
         {han.doan.map((d, i) => (
           <DoanLuan key={i} d={d} />
         ))}
+        {han.doanDot7 && han.doanDot7.length > 0 && (
+          <>
+            <div className="tvl-tieu-muc">Luật hạn — 论诸星同垣</div>
+            {han.doanDot7.map((d) => (
+              <DoanLuan key={d.id} d={d} />
+            ))}
+          </>
+        )}
+        {han.cachDot7 && han.cachDot7.length > 0 && (
+          <>
+            <div className="tvl-tieu-muc">Định tạp cục của hạn</div>
+            {han.cachDot7.map((d) => (
+              <details key={d.id} className="tvl-cung tvl-cach" open={d.trangThai === 'khớp'}>
+                <summary>
+                  <strong>{tenCachHan(d.chuDe)}</strong>
+                  {d.trangThai && <TheTrangThai tt={d.trangThai} />}
+                </summary>
+                <div className="tvl-cung-than">
+                  <DoanLuan d={d} />
+                </div>
+              </details>
+            ))}
+          </>
+        )}
       </div>
     </details>
   );
@@ -218,15 +271,16 @@ function MucThamKhaoSao({ m }: { m: ThamKhaoSaoTuVi }): ReactElement {
   );
 }
 
-/** Phần đợt 7 gắn cả lá số: cách cục chia 3 nhóm kết quả, mục tham khảo và mục luận theo sao */
-function KhoiDot7({ dot7 }: { dot7: LuanDot7TuVi }): ReactElement {
+/** Phần đợt 7 gắn cả lá số: cách cục chia 3 nhóm kết quả, mục tham khảo, mục luận theo sao (kèm đếm bảng luật đợt 8)
+ *  và mục sách thứ hai — luận theo giờ sinh (đợt 8B, 《紫微斗數》 bản Đạo Tạng) */
+function KhoiDot7({ dot7, dot8Dao }: { dot7: LuanDot7TuVi; dot8Dao: LuanGiaiTuVi['dot8Dao'] }): ReactElement {
   const cachCucGom = gomCachCuc(dot7.cachCuc);
   return (
     <>
       <h3>Cách cục</h3>
       <p className="muted">
-        Engine dò 31 cách có định nghĩa diễn được (kèm bài thơ minh họa); 25 cách khác sách không
-        cho định nghĩa kiểm được nên không dò, ghi lý do.
+        Engine dò 31 cách có định nghĩa diễn được (kèm bài thơ minh họa); 17 cách khác sách không
+        cho định nghĩa kiểm được nên không dò, ghi lý do; 8 cách định杂局 xem ở từng đại hạn.
       </p>
       {NHOM_CACH_CUC.map((nhom) => {
         // Đoạn không có kết quả đối chiếu (trangThai thiếu) tính như "không dò"
@@ -264,8 +318,31 @@ function KhoiDot7({ dot7 }: { dot7: LuanDot7TuVi }): ReactElement {
 
       <details className="tvl-muc">
         <summary>Luận theo sao — 论诸星同垣 ({dot7.thamKhaoSao.length} mục, chỉ in để tham khảo)</summary>
+        <p className="muted">
+          Bảng luật điều kiện (đợt 8): đã kiểm {dot7.demLuat.kiem} / khớp {dot7.demLuat.khop} ở cung ·
+          đã kiểm {dot7.demLuat.hanKiem} / khớp {dot7.demLuat.hanKhop} ở đại hạn · đã kiểm{' '}
+          {dot7.demLuat.luuKiem} / khớp {dot7.demLuat.luuKhop} ở lưu niên.
+        </p>
         {dot7.thamKhaoSao.map((m) => (
           <MucThamKhaoSao key={m.tenKhoi} m={m} />
+        ))}
+      </details>
+
+      <details className="tvl-muc">
+        <summary>
+          Luận theo giờ sinh — 《紫微斗數》 bản Đạo Tạng (sách thứ hai) · giờ {dot8Dao.chiGio} ({dot8Dao.gioSinh}h)
+        </summary>
+        <div className="tvl-tieu-muc">论小儿时刻应例 — luận giờ sinh của trẻ (câu khớp nhóm chi của giờ)</div>
+        {dot8Dao.thoiKe.map((d) => (
+          <DoanLuan key={d.id} d={d} />
+        ))}
+        <div className="tvl-tieu-muc">命星时刻度数总论 — mệnh tinh theo phần khắc (tham khảo, không chọn theo phút)</div>
+        {dot8Dao.menhTinhGio.map((d) => (
+          <DoanLuan key={d.id} d={d} />
+        ))}
+        <div className="tvl-tieu-muc">定时刻例 — tên gọi 12 giờ (tham khảo)</div>
+        {dot8Dao.thamKhao.map((d) => (
+          <DoanLuan key={d.id} d={d} />
         ))}
       </details>
     </>
@@ -411,7 +488,7 @@ export function TuViLuanGiaiView({
         <NamKhoc key={n.nam} nam={n} />
       ))}
 
-      {luanGiai.dot7 && <KhoiDot7 dot7={luanGiai.dot7} />}
+      {luanGiai.dot7 && <KhoiDot7 dot7={luanGiai.dot7} dot8Dao={luanGiai.dot8Dao} />}
     </section>
   );
 }

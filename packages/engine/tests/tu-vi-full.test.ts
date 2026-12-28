@@ -511,7 +511,7 @@ describe('Tử Vi toàn tập — data', () => {
   it('mọi file data có source (URL); mọi sao có khoQuyet hoặc null kèm ghi chú "chỉ có iztro"; nguồn iztro ghi commit', () => {
     const thuMucData = fileURLToPath(new URL('../data/tu-vi/', import.meta.url));
     const cacFile = ['dai-han-luu-nien.json', 'sao-phu-tinh.json', 'sao-tap-quy.json', 'sao-theo-cuc.json', 'sao-vong-12-cung.json', 'thang-nhuan.json', 'tu-hoa.json', 'tu-vi.json',
-      'menh-than-chu.json', 'do-sang.json', 'tieu-han-luu-dieu.json', 'dau-quan-luu-thang.json', 'luan-giai.json', 'luan-giai-dot7.json'];
+      'menh-than-chu.json', 'do-sang.json', 'tieu-han-luu-dieu.json', 'dau-quan-luu-thang.json', 'luan-giai.json', 'luan-giai-dot7.json', 'luan-giai-dot8-dao.json'];
     expect(readdirSync(thuMucData).filter((f) => f.endsWith('.json')).sort()).toEqual([...cacFile].sort());
     for (const f of cacFile) {
       const src = docJson(join(thuMucData, f)).source;

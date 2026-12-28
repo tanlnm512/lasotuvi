@@ -1239,6 +1239,16 @@ h3 {
 .tvl-cach > summary strong { margin-right: 6px; }
 .tvl-the-nhom { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0 0 6px; }
 
+/* Đợt 8 — kết luận, biến thể và ghi chú của câu khớp theo bảng luật điều kiện */
+.tvl-ket-luan { margin: 4px 0 0; font-size: 0.84rem; }
+.tvl-bien-the { margin: 4px 0 0; padding-left: 18px; font-size: 0.82rem; color: var(--ink-nhat); }
+.tvl-bien-the-dau { display: inline-block; width: 18px; font-weight: 700; }
+.tvl-bien-the--dung .tvl-bien-the-dau { color: #2e7d32; }
+.tvl-bien-the--sai .tvl-bien-the-dau { color: #b3261e; }
+.tvl-bien-the--khong .tvl-bien-the-dau { color: #8a8175; }
+.tvl-bien-the-kq { color: var(--ink-nhat); }
+.tvl-ghi-chu { margin: 4px 0 0; font-size: 0.78rem; font-style: italic; color: var(--ink-nhat); }
+
 /* Luận giải Tử Vi: thơ dịch mỗi câu một dòng → giữ xuống dòng của bản dịch */
 .tvl-van-ban {
   white-space: pre-line;

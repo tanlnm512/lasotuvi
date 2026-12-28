@@ -114,7 +114,27 @@ KHONG_DO = {
     'kc_ban_02': 'Dùng Không Vong (禄坐空亡) — engine không tính Không Vong.',
     'kc_ban_03': 'Dùng Không Vong (马落空亡) — engine không tính Không Vong.',
     'kc_ban_04': '日月反背 là khái niệm vị trí chưa được định nghĩa trong data — không diễn được.',
-    **{f'kc_tap_{i:02d}': 'Cách của đại hạn/tiểu hạn (限) — engine đợt 7 chưa gắn cách cục vào hạn.' for i in range(1, 9)},
+}
+
+# ═════════════ ĐỢT 8 — 定雜局 (卷一 864–871): 8 cách của ĐẠI HẠN, đánh giá tại từng đại hạn (xem cach_han của oracle) ═════════════
+# Điều kiện dùng đúng dạng predicate của bảng luật đợt 8 (tu-vi-luan-dot7-tohop-luat.py); thêm một loại riêng của hạn:
+#   {'k': 'hanSauTuoi', 'tuoi': 40} — hạn có năm SAU tuổi ấy (tuoiKetThuc > 40); 'vong' = vòng Trường Sinh của cung hạn.
+CACH_HAN = {
+    'kc_tap_01': {'tenViet': 'Phong Vân tế hội',
+                  'dk': [{'k': 'tup', 'sao': list(_L)}, {'k': 'tup', 'sao': ['Thiên Mã']}],   # 二限逢禄马: Lộc Tồn hoặc Hóa Lộc, và Thiên Mã trong tam phương tứ chính của cung hạn
+                  'them': '“身命虽弱” (Thân/Mệnh tuy yếu) là vế nhượng bộ — engine không đo mạnh/yếu. “二限” ở đây kiểm ĐẠI HẠN; tiểu hạn theo từng năm lưu.'},
+    'kc_tap_04': {'tenViet': 'Y cẩm hoàn hương',
+                  'dk': [{'k': 'hanSauTuoi', 'tuoi': 40}, {'k': 'vong', 'vong': 'truongSinh', 'ten': ['Mộ']}],   # 四十后行墓运
+                  'them': '“少年不遂” (tuổi trẻ không toại nguyện) là phần mô tả — engine không đo.'},
+}
+# cách của hạn sách KHÔNG cho tiêu chuẩn cơ học — lý do ghi rõ (engine không tự định nghĩa)
+KHONG_DO_HAN = {
+    'kc_tap_02': 'Định nghĩa 限破恶星而行吉地 (vượt qua ác tinh mà đi vào đất lành) không có tiêu chuẩn cơ học — engine không tự định nghĩa “đất lành”.',
+    'kc_tap_03': 'Dùng Không Vong (禄马空亡) — engine không tính Không Vong.',
+    'kc_tap_05': 'Định nghĩa 前限接后限连绵不分 không có tiêu chuẩn cơ học.',
+    'kc_tap_06': 'Định nghĩa 一年好一年不好 không có tiêu chuẩn cơ học.',
+    'kc_tap_07': '“限前则发限衰不发” — sách không định nghĩa hạn “tiền” / hạn “suy”.',
+    'kc_tap_08': '“命衰限好” — sách không định nghĩa Mệnh suy, hạn tốt.',
 }
 
 
@@ -123,6 +143,8 @@ def bang_cach(ds):
     ids = {x['id'] for x in ds if x['id'].startswith(('kc_', 'cg_')) and not x['id'].endswith('_t')}
     kq = {}
     for id_ in sorted(ids):
+        if id_.startswith('kc_tap_'):          # 定杂局 = cách của đại hạn → xem bang_cach_han
+            continue
         if id_ in CACH:
             r = dict(CACH[id_])
             r['id'] = id_
@@ -130,7 +152,22 @@ def bang_cach(ds):
         else:
             assert id_ in KHONG_DO, f'cách {id_} chưa có trong CACH lẫn KHONG_DO'
             kq[id_] = {'id': id_, 'khongDo': KHONG_DO[id_]}
-    assert set(CACH) | set(KHONG_DO) == ids, (set(CACH) | set(KHONG_DO) ^ ids)
+    assert set(CACH) | set(KHONG_DO) == ids - {i for i in ids if i.startswith('kc_tap_')}, (set(CACH) | set(KHONG_DO) ^ ids)
+    return kq
+
+
+def bang_cach_han(ds):
+    """Đợt 8 — 8 cách 定杂局 theo từng đại hạn: {id: rule} (có dk = dò được; khongDo = lý do)."""
+    ids = sorted(x['id'] for x in ds if x['id'].startswith('kc_tap_'))
+    kq = {}
+    for id_ in ids:
+        if id_ in CACH_HAN:
+            kq[id_] = {'id': id_, **CACH_HAN[id_]}
+        else:
+            assert id_ in KHONG_DO_HAN, f'cách hạn {id_} chưa có trong CACH_HAN lẫn KHONG_DO_HAN'
+            kq[id_] = {'id': id_, 'khongDo': KHONG_DO_HAN[id_]}
+    assert set(CACH_HAN) | set(KHONG_DO_HAN) == set(ids), (set(CACH_HAN) | set(KHONG_DO_HAN) ^ set(ids))
+    assert [i[-2:] for i in ids] == [f'{n:02d}' for n in range(1, 9)], ids
     return kq
 
 
@@ -148,6 +185,7 @@ MAU_CHU_DE_DOT7 = {
     'cachCuc': 'Cách cục {tenViet} ({ten}) — {muc}: {dinhNghiaViet}',
     'thamKhao': '{muc} ({gioi}) — {tenViet}',
     'toHop': 'Tổ hợp sao {sao} — 论诸星同垣 (卷三)',
+    'cachHan': 'Đại hạn {tuoiBatDau}–{tuoiKetThuc} tuổi ({cung}, {chi}) — cách {tenViet} ({ten}): {dinhNghiaViet}',
     'thamKhaoSao': 'Luận về {khoi} — 论诸星同垣 (卷三, tham khảo toàn mục)',
 }
 
@@ -159,10 +197,15 @@ QUY_UOC_DOT7 = [
         'Mệnh: lấy câu "X安命" của 得地合格诀 và 失陷破格诀 theo địa chi của cung Mệnh. Mỗi vế: vị trí từng sao được nhắc (ở Mệnh / tam phương tứ chính của Mệnh kèm tên cung / ngoài tam phương tứ chính kèm tên cung / không có trong lá số); can năm sinh được nhắc so với can năm sinh của lá số. Chỉ đối chiếu để người đọc tự luận, không gắn nhãn khớp/không khớp.',
         'Sao ở chi (得地富贵论/失陷贫贱论): với mỗi cung, một vế được ÁP khi vế nêu đúng địa chi của cung VÀ trong các sao được nhắc có ít nhất một sao đang ở cung ấy; chỉ in các vế áp được, và nếu cung chỉ có một phần số sao của vế thì ghi rõ các sao còn thiếu. Vế kế thừa chi/sao của vế trước (câu thơ nén chữ) được đánh dấu.',
         'Lưu niên: Thái Tuế của năm đến cung nào thì lấy 3 khối của chi ấy trong 论太岁小限…: khối 1 (nhập miếu hóa cát), khối 2 (bất nhập miếu hóa hung), khối 3 (danh sách sao cát/hung của năm). Mỗi vế KHỚP khi cung năm có ít nhất một sao được nhắc VÀ can năm sinh của lá số thuộc danh sách can (vế không nêu sao thì chỉ cần can; không nêu can thì chỉ cần sao); thiếu sao nào thì ghi rõ. Khối 3: báo sao của danh sách cát và danh sách hung đang ở cung năm.',
-        'Cách cục: 31 cách có định nghĩa diễn được thành điều kiện cơ học (sao ở cung — một trong hay cả nhóm; sao giáp hai bên = nằm ở hai cung kề, mỗi bên một; tam phương tứ chính; cung đối; địa chi; độ sáng; Thân cung) được dò trên lá số, kết quả khớp/không khớp kèm diễn giải từng điều kiện. Cách ghi ở Mệnh, Thân (身命) chỉ cần MỘT trong hai cung thoả. Điều kiện độ sáng chỉ xét các sao trong danh sách có mặt ở cung. 25 cách khác sách không cho định nghĩa kiểm được ("见前批注" không có trong bản Wikisource, dùng Không Vong mà engine không tính, cách của hạn) nên KHÔNG dò và ghi lý do. Tam phương tứ chính = cung đó + hai cung tam hợp + cung đối.',
-        '论诸星同垣: 268 câu. Engine chỉ TỰ GHÉP các câu "đơn giản" (chỉ gồm tên sao + động từ + kết luận, không có độ sáng/giới/hạn/cung/động từ vị trí như 夹冲拱朝…, VÀ phần chú của sách không nêu điều kiện nào khác — Mệnh/Thân ở cung nào, nam nữ, sinh ngày đêm, hạn, độ sáng…) có từ hai cụm sao trở lên (hoặc một cụm kèm địa chi hoặc can năm sinh): cụm đầu câu (một trong các sao của cụm) phải ở cung đang xét, mỗi cụm còn lại phải có ít nhất một sao trong cung đó hoặc tam phương tứ chính; chi và can năm sinh nhắc tới (nếu có) phải khớp. Cụm tắt như 昌曲/左右/羊陀 = "một trong hai"; tên viết đủ như 文昌文曲 = mỗi sao một cụm. Toàn bộ câu của mục sao có trong lá số in ra để tham khảo, không kết luận.',
+        'Cách cục: 31 cách có định nghĩa diễn được thành điều kiện cơ học (sao ở cung — một trong hay cả nhóm; sao giáp hai bên = nằm ở hai cung kề, mỗi bên một; tam phương tứ chính; cung đối; địa chi; độ sáng; Thân cung) được dò trên lá số, kết quả khớp/không khớp kèm diễn giải từng điều kiện. Cách ghi ở Mệnh, Thân (身命) chỉ cần MỘT trong hai cung thoả. Điều kiện độ sáng chỉ xét các sao trong danh sách có mặt ở cung. 17 cách khác sách không cho định nghĩa kiểm được ("见前批注" không có trong bản Wikisource, dùng Không Vong mà engine không tính) nên KHÔNG dò và ghi lý do; 8 cách 定杂局 là cách của ĐẠI HẠN, từ đợt 8 đánh giá tại từng đại hạn (xem dưới). Tam phương tứ chính = cung đó + hai cung tam hợp + cung đối.',
+        '论诸星同垣: 263 câu có phân tích dạng câu. 21 câu "đơn giản" (chỉ gồm tên sao + động từ + kết luận, không có độ sáng/giới/hạn/cung/động từ vị trí như 夹冲拱朝…, VÀ phần chú của sách không nêu điều kiện nào khác) có từ hai cụm sao trở lên (hoặc một cụm kèm địa chi hoặc can năm sinh) được TỰ GHÉP như đợt 7: cụm đầu câu (một trong các sao của cụm) phải ở cung đang xét, mỗi cụm còn lại phải có ít nhất một sao trong cung đó hoặc tam phương tứ chính; chi và can năm sinh nhắc tới (nếu có) phải khớp. Cụm tắt như 昌曲/左右/羊陀 = "một trong hai"; tên viết đủ như 文昌文曲 = mỗi sao một cụm. Toàn bộ câu của mục sao có trong lá số in ra để tham khảo (câu có luật thì ghi nơi khớp).',
     '斗数骨髓赋 / 女命骨髓赋 (theo giới), 论人…, 十等论, câu ngũ hành: chỉ in ra để tham khảo, kèm đối chiếu "sao được nhắc có ở Mệnh/tam phương tứ chính hay không"; câu ngũ hành đối chiếu ngũ hành của CỤC với địa chi Mệnh theo hướng bát quái (坎 Tý, 离 Ngọ, 震 Mão, 巽 Tỵ–Hợi, 艮 Sửu–Mùi, 兑 Dậu). Engine không lấy câu nào từ các mục này để kết luận.',
-    'Đại hạn: 《全書》 các phần này không có bài riêng cho hạn (trừ 定杂局 — chưa gắn vào hạn) nên đợt 7 không thêm đoạn cho đại hạn.',
+    'Đợt 8 — BẢNG LUẬT ĐIỀU KIỆN của 论诸星同垣: 225 câu có điều kiện được diễn thành LUẬT do người lập (đọc từng câu 7 chữ và phần chú của sách — ghi trong phanTich.luat của từng đoạn), còn chương trình KIỂM PHỦ từng chữ của câu: mỗi chữ phải là token sao/can/chi được một điều kiện nhắc tới, phần kết luận được liệt kê tường minh, hoặc từ điều kiện buộc luật phải có đúng loại điều kiện — không câu nào bỏ sót điều kiện mà không ai biết. 17 câu KHÔNG DÒ vì sách không cho định nghĩa kiểm được (sinh ngày hay đêm, 空亡 không rõ là Tuần Không hay Không Vong, 绝地 theo ngũ hành của sao, "见前批注" mà bản in không có chú, chú mâu thuẫn, mộ/bại/tuyệt theo nạp âm mà engine chưa tính) — lý do ghi trong data. Câu nêu tên cung thì luật chỉ xét ở cung ấy (Mệnh/Thân/Thiên Di/Tài Bạch…), câu không nêu thì mọi cung. Khi khớp, engine in từng điều kiện kèm diễn giải và các biến thể ✓/✗.',
+    'Ngữ nghĩa điều kiện của bảng luật: trong = sao ở cung đang xét (một trong nhóm; "đủ tất cả" = mọi sao; "ít nhất n" = đủ n sao); tup = trong tam phương tứ chính của cung đang xét (gồm cả cung); đối = ở cung đối; kề = ở một trong hai cung kề; giáp = hai nhóm sao nằm ở hai cung kề, mỗi bên một nhóm; đơn thủ = sao là chính tinh duy nhất ở cung; đúng một = đúng MỘT sao của nhóm có mặt; loại sao = xem danh mục dưới; KHÔNG = mọi điều kiện con đều sai; đủ = mọi điều kiện con đúng; một trong = ít nhất một điều kiện con đúng; can/chi năm sinh = can hoặc chi năm sinh của lá số thuộc danh sách câu nêu; giới tính = giới của lá số; chi vị trí = địa chi của cung đối / một trong hai cung kề / tam phương tứ chính thuộc danh sách; vòng = sao vòng 12 cung (Trường Sinh, Bác Sĩ, Thái Tuế, Tướng Tinh) tại cung; cung đích danh = sao hoặc loại sao ở một cung nêu đích danh của lá số (kèm ràng buộc chi và vị trí so với cung đang xét); vòng Thái Tuế lưu = sao vòng Thái Tuế của năm lưu đến cung; lưu diệu = Lưu Kình/Lưu Đà… của năm lưu ở cung; lưu hóa = sao ở cung mang lưu hóa của năm; lưu cung = cung đang xét là lưu cung nêu tên; hạn tại cung / tiểu hạn tại cung = đại hạn / tiểu hạn của năm lưu đang ở cung. "Hóa Lộc/Quyền/Khoa/Kỵ" = sao đang mang hóa ấy. Độ sáng chỉ xét các sao trong danh sách có mặt ở cung.',
+    'Điều kiện bắt buộc so với biến thể: chú của sách nói "方论 / 合格 / 合局 / 入格 / 俱到 / 是也" → điều kiện BẮT BUỘC; chú chỉ mô tả mức độ ("加杀平常", "吉多则美"…) → BIẾN THỂ: engine kiểm và in kèm ✓/✗ nhưng không làm đổi trạng thái khớp. Câu nhiều vế (vd "三夹命凶六夹吉") tách thành các vế: vế nào khớp thì áp kết luận vế ấy.',
+    'Danh mục loại sao lấy từ chính 《全書》 (卷三): cát tinh = 15 sao của "六夹" trong mục 命宫 — 紫府 (Tử Vi, Thiên Phủ), 左右 (Tả Phụ, Hữu Bật), 昌曲 (Văn Xương, Văn Khúc), 魁钺 (Thiên Khôi, Thiên Việt), 科权禄 (Hóa Khoa, Hóa Quyền, Hóa Lộc), 日月 (Thái Dương, Thái Âm) — cộng Thiên Tướng ("三方合紫微，天相，天府吉") và Lộc Tồn ("得禄存吉"); tứ sát = Kình Dương, Đà La, Hỏa Tinh, Linh Tinh ("四杀羊陀火铃也"); sát tinh = tứ sát + Địa Kiếp, Địa Không ("杀乃羊铃空劫", "凶杀即羊陀空劫"); hung tinh = sát tinh + Hóa Kỵ; hóa cát = Hóa Lộc, Hóa Quyền, Hóa Khoa; chính tinh = 14 chính tinh. Engine viết cát/hung (吉 → cát, 凶 → hung).',
+    'Luật hạn và luật lưu: câu có chữ 限 (hạn) được đánh giá riêng tại MỖI đại hạn (mỗi cung của lá số là một đại hạn 10 năm) và gắn vào đại hạn ấy, không gắn vào luận cung; câu có chữ 岁/流年 (lưu niên) được đánh giá theo từng năm lưu có ngữ cảnh (vòng Thái Tuế, lưu diệu, lưu hóa, lưu cung, đại hạn và tiểu hạn của năm) tại đúng cung của câu.',
+    'Đại hạn (đợt 8): (1) các câu có chữ 限 của 论诸星同垣 được đánh giá tại từng đại hạn; (2) 8 cách 定杂局 (卷一) được đánh giá tại TỪNG đại hạn — 2 cách có định nghĩa cơ học: Phong Vân tế hội (二限逢禄马: Lộc Tồn hoặc Hóa Lộc và Thiên Mã ở tam phương tứ chính của cung hạn), Y cẩm hoàn hương (四十后行墓运: hạn có năm sau 40 tuổi và vòng Trường Sinh của cung hạn là Mộ); 6 cách còn lại sách không cho tiêu chuẩn cơ học (破恶星行吉地, 禄马空亡 cần Không Vong, 连绵不分, 一年好一年不好, 限前限衰, 命衰限好) nên KHÔNG dò và ghi lý do. Các vế mô tả (身命虽弱, 少年不遂) engine không đo.',
 ]
 
 
@@ -195,7 +238,8 @@ def sinh(ds, nguon, tam_thoi=False):
         'methodFlag': 'DICH-THAM-KHAO',
         'provisional': tam_thoi,
         'note': 'Đợt 7 bổ sung từ các phần chưa dùng của 《全書》. Mỗi đoạn có phanTich = kết quả phân tích câu luật bằng chương trình (khoá sao / can / chi / phần còn lại). '
-                'Engine (src/engine/luan-giai-tu-vi-dot7.ts) chỉ tra theo chi, đối chiếu sự có mặt của sao đã phân tích. File nghiên cứu: docs/tham-khao/tu-vi-luan-co-thu-dot7.json.',
+                'Đợt 8: câu 论诸星同垣 có điều kiện mang phanTich.luat = bảng luật do người lập, đã qua bộ kiểm phủ từng chữ (scripts/tu-vi-luan-dot7-tohop-luat.py). '
+                'Engine (src/engine/luan-giai-tu-vi-dot7.ts) chỉ tra theo chi, đối chiếu sự có mặt của sao đã phân tích và đánh giá bảng luật. File nghiên cứu: docs/tham-khao/tu-vi-luan-co-thu-dot7.json.',
         'quyUoc': QUY_UOC_DOT7,
         'nguon': {k: {'ten': v.ten, 'raw': v.raw, 'url': v.url, 'revid': v.revid, 'sha256': v.sha} for k, v in nguon.items()},
         'anhXaSao': dot6['anhXaSao'],
@@ -208,12 +252,35 @@ def sinh(ds, nguon, tam_thoi=False):
         'khoiNeo': KHOI_NEO,
         'anhXaCan': ANH_XA_CAN,
         'cachRule': bang_cach(ds),
+        'cachHanRule': bang_cach_han(ds),
         'doan': doan,
+        'loaiSao': {k: list(v) for k, v in LOAI_SAO.items()},
+        'loaiSaoViet': LOAI_SAO_VIET,
+        'vongViet': VONG_VIET,
     }
     return out
 
 
 TRUY_CAP = '28/12/2026'
+
+# ═════════════ ĐỢT 8 — danh mục LOẠI SAO dùng trong bảng luật 论诸星同垣 (tên engine; 'Hóa X' = sao đang mang hóa X) ═════════════
+# Căn cứ lấy từ chính 《全書》 (dòng bản thảo 卷三): "六夹是紫府左右昌曲魁钺科权禄日月是也" (631) + "三方合紫微，天相，天府吉" (583)
+# + "得禄存吉" (649) → cát tinh; "四杀羊陀火铃也" (302) → tứ sát; "杀乃羊铃空劫" (573), "凶杀即羊陀空劫" → sát tinh.
+_CAT = ['Tử Vi', 'Thiên Phủ', 'Thiên Tướng', 'Thái Dương', 'Thái Âm', 'Tả Phụ', 'Hữu Bật', 'Văn Xương', 'Văn Khúc',
+        'Thiên Khôi', 'Thiên Việt', 'Lộc Tồn', 'Hóa Lộc', 'Hóa Quyền', 'Hóa Khoa']
+_SAT4 = ['Kình Dương', 'Đà La', 'Hỏa Tinh', 'Linh Tinh']
+_SAT6 = _SAT4 + ['Địa Kiếp', 'Địa Không']
+LOAI_SAO = {
+    'cat': _CAT,                 # cát tinh
+    'sat4': _SAT4,               # tứ sát
+    'sat6': _SAT6,               # sát tinh
+    'hoaKy': ['Hóa Kỵ'],         # Hóa Kỵ
+    'hung': _SAT6 + ['Hóa Kỵ'],  # hung tinh
+    'hoaCat': ['Hóa Lộc', 'Hóa Quyền', 'Hóa Khoa'],  # hóa cát
+    'chinhTinh': [],             # 14 chính tinh — theo nhom 'chính tinh' của lá số
+}
+LOAI_SAO_VIET = {'cat': 'cát tinh', 'sat4': 'tứ sát', 'sat6': 'sát tinh', 'hoaKy': 'Hóa Kỵ', 'hung': 'hung tinh', 'hoaCat': 'hóa cát', 'chinhTinh': 'chính tinh'}
+VONG_VIET = {'truongSinh': 'Trường Sinh', 'bacSi': 'Bác Sĩ', 'thaiTue': 'Thái Tuế', 'tuongTinh': 'Tướng Tinh'}
 
 # sao NEO của mỗi mục 论诸星同垣: mục hiện trong "tham khảo theo sao" khi lá số có ít nhất một sao neo ([] = luôn hiện: mục về cung)
 KHOI_NEO = {

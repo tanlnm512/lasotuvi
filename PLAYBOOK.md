@@ -2,7 +2,7 @@
 
 > **Đọc file này để LÀM VIỆC** (từng bước, theo tình huống). Muốn **hiểu** hệ thống (có gì, ở đâu, vì sao) đọc `HANDBOOK.md`; muốn biết **nguồn** của một bảng đọc `SOURCES.md`.
 > Mọi lệnh chạy ở gốc repo `/Users/tanle/Projects/tu-binh` trừ khi ghi khác. Python luôn gọi `python3 -I <đường dẫn>`. Repo dùng git từ 28/12/2026 (remote `https://github.com/tanlnm512/lasotuvi.git`, nhánh `main`; lịch sử trước ngày khởi tạo nằm ở `SOURCES.md` và `HANDBOOK.md` §5). Vẫn chép file không sinh lại được sang `/tmp/` trước khi chạy script ghi dữ liệu; commit khi các lớp kiểm xanh xong.
-> Chốt 28/12/2026 (sau đợt 7). Con số "phải ra" ở P0 là của thời điểm đó.
+> Chốt 28/12/2026 (sau đợt 8). Con số "phải ra" ở P0 là của thời điểm đó.
 
 | Tôi muốn… | Đọc |
 |---|---|
@@ -13,7 +13,7 @@
 | Thêm một thần sát / đổi bảng thần sát | P4 |
 | Thêm sao, đổi cách an sao, lưu tháng, tháng nhuận (Tử Vi) | P5 |
 | Lấy / đối chiếu chữ Hán Kinh Dịch, nạp bản dịch | P6 |
-| Thêm một phép đối chiếu mới vào engine; đổi cách cục đợt 7 | P7 |
+| Thêm một phép đối chiếu mới vào engine; đổi cách cục đợt 7; đổi/thêm một luật điều kiện đợt 8 | P7 |
 | Thêm endpoint API, cờ CLI, mục web | P8 |
 | Giao việc cho flash rồi kiểm lại | P9 |
 | Báo "xong" một đợt | P10 |
@@ -32,7 +32,7 @@
    npm run typecheck                                                # kết thúc sạch, 0 lỗi
    npm run verify                                                   # 16/16 fixtures pass
    python3 -I packages/engine/scripts/ra-soat-nguon.py | tail -4     # LỖI 0 (đồng thời ghi lại docs/tham-khao/thong-ke-nguon.md)
-   npx vitest run --root packages/engine                            # 484 passed · 27 file (≈ 80 giây)
+   npx vitest run --root packages/engine                            # 521 passed · 28 file (≈ 80 giây)
    python3 -I packages/engine/scripts/kiem-tai-lieu.py               # KIỂM TÀI LIỆU: 0 LỖI (handbook/playbook còn đúng với code)
    ```
 
@@ -43,13 +43,14 @@
 
 ---
 
-## P1. Thêm luận giải từ một phần cổ thư chưa dùng (Tử Vi) — quy trình đợt 6/7
+## P1. Thêm luận giải từ một phần cổ thư chưa dùng (Tử Vi) — quy trình đợt 6/7/8B
 
 Chuỗi bắt buộc, không bỏ bước: **cắt máy → chia lô → flash dịch → gộp + kiểm máy → phiên chính đọc từng câu → oracle Python → port TS + test → sinh data → audit → CLI/API/web → đọc kết quả thật**.
 
 **Điều kiện trước**
 - Bản thảo đã nằm trong `docs/tham-khao/raw/<sách>/`: `<trang>.wiki.txt` (wikitext), `<trang>.api.json` (phản hồi API), `_fetch-log.txt` (mỗi dòng có `revid=…` và `wiki=<tên file .wiki.txt>` — lớp `BaiThao` đọc revid ở đây). Chưa có → tải (P11, mục "Tải bản thảo Wikisource").
-- Đã kiểm mục đó **chưa** dùng: `grep -c "<tiêu đề Hán>" docs/tham-khao/tu-vi-luan-co-thu-dot6.json docs/tham-khao/tu-vi-luan-co-thu-dot7.json`.
+- Đã kiểm mục đó **chưa** dùng: `grep -c "<tiêu đề Hán>" docs/tham-khao/tu-vi-luan-co-thu-dot6.json docs/tham-khao/tu-vi-luan-co-thu-dot7.json docs/tham-khao/tu-vi-luan-co-thu-dot8dao.json`.
+- Khảo sát nguồn Tử Vi công cộng đã xong (28/12/2026): zh.wikisource chỉ có 《紫微斗數全書》 (dùng hết) và 《紫微斗數》續道藏本 (đã dùng phần theo giờ sinh ở đợt 8B) — xem `SOURCES.md` §2.8 trước khi đi tìm sách khác.
 - Nếu đụng generator của đợt cũ: chép dự phòng `cp docs/tham-khao/tu-vi-luan-co-thu-dot7.json /tmp/` — generator chạy **không cờ vẫn ghi lại** file nghiên cứu này.
 
 | # | Bước | Làm gì | Xong khi |
@@ -64,7 +65,7 @@ Chuỗi bắt buộc, không bỏ bước: **cắt máy → chia lô → flash d
 | 8 | Phép đối chiếu | Thiết kế luật bằng oracle Python (P7); chạy trên ≥ 3 lá thật và **đọc** kết quả | Luật chốt, ghi vào `quyUoc` của data |
 | 9 | Sinh data | Cùng lệnh với `--sinh` (thiếu dịch → thoát ≠ 0; `--tam-thoi` chỉ để xem cấu trúc, không để lại) | `packages/engine/data/tu-vi/…json` có `source`, `methodFlag`, `quyUoc` |
 | 10 | Engine | Port TS (flash) + snapshot + `.kiem.test.ts` (phiên chính) + nối vào `buildLuanGiaiTuVi` | Test mới xanh; `npm run typecheck` 0 lỗi |
-| 11 | Audit | Thêm mục kiểm vào `ra-soat-nguon.py` (mẫu: mục K2): trích/dòng/sha, data = nghiên cứu, dịch không chữ Hán ngoài ngoặc, cát/hung theo vế, tham số mẫu ⊆ danh sách hợp lệ, snapshot còn khớp sha256 | LỖI 0 |
+| 11 | Audit | Thêm mục kiểm vào `ra-soat-nguon.py` (mẫu: mục K2 cho một bộ đoạn mới, K3 cho bảng luật + sách thứ hai): trích/dòng/sha, data = nghiên cứu, dịch không chữ Hán ngoài ngoặc, cát/hung theo vế, tham số mẫu ⊆ danh sách hợp lệ, snapshot còn khớp sha256 | LỖI 0 |
 | 12 | Mặt ngoài | CLI + API + web (P8) | Đọc kết quả THẬT trên ≥ 1 lá mẫu; mỗi câu "khớp" so lại nguyên văn |
 | 13 | Chốt | P10 | — |
 
@@ -73,6 +74,8 @@ Cảnh báo riêng của quy trình này
 - Bước 6 ghi vào file nghiên cứu → chỉ chạy khi định ghi thật. Bản đợt 7 có cờ chặn `--ghi-de`; bản đợt 6 (`tu-vi-luan-gop-dich.py`) **không có cờ chặn** — cẩn thận hơn.
 - Lô dịch phải dịch xong HẾT trước khi `--sinh`; không "để trống dịch rồi điền sau".
 - Tên sao trong bản dịch phải là tên đầy đủ của engine ("Cự Môn", không "Cự") — bước chuẩn hóa chỉ xử lý chuỗi không mơ hồ; phần còn lại phiên chính đọc.
+- Generator đợt 8B `bo-sung-tu-vi-luan-dot8-dao.py` cũng **không cờ vẫn ghi lại** file nghiên cứu; `--gop-dich` ghi luôn (chưa có cờ chặn) — chỉ chạy khi định ghi thật. Sửa bản dịch 8B: hiệu đính thẳng `dich`/`ghiChu` theo id trong file nghiên cứu (không có bảng SUA riêng) rồi `--sinh`.
+- Thêm file data mới thì test khóa danh sách file (`tu-vi-full.test.ts`, `cacFile`) đỏ — cập nhật tên file trong test **có chủ ý**, đồng thời sửa số "file data" ở HANDBOOK §1.5.
 
 ---
 
@@ -97,6 +100,8 @@ Nguyên tắc: **sửa ở nơi sinh ra bản dịch, rồi sinh lại data**. K
 |---|---|---|
 | Luận Tử Vi đợt 7 | Thêm một dòng vào bảng `SUA` của `packages/engine/scripts/tu-vi-luan-kiem-tra/tu-vi-luan-sua-dich-dot7.py`: `id: [(chuỗi cũ, chuỗi mới, lý do)]` (sửa nhiều đoạn cùng loại: `SUA_THEO_DIEU_KIEN`) | script này → `bo-sung-tu-vi-luan-dot7.py --sinh` → `tu-vi-luan-dot7-snapshot.py` → test `.kiem` |
 | Luận Tử Vi đợt 6 | Bảng `SUA` của `tu-vi-luan-sua-dich.py` | script này → `bo-sung-tu-vi-luan.py --sinh` → test |
+| Luận Tử Vi đợt 8B (sách thứ hai) | `dich` / `ghiChu` của đúng id trong `docs/tham-khao/tu-vi-luan-co-thu-dot8dao.json` (hiệu đính tay; lưu ý 吉 → "cát", 凶 → "hung" kể cả văn xuôi) | `bo-sung-tu-vi-luan-dot8-dao.py --sinh` → `tu-vi-luan-dot8-dao-snapshot.py` → `luan-giai-tu-vi-dot8-dao.kiem.test.ts` |
+| Luật điều kiện đợt 8 / cách của hạn | Dòng luật trong `packages/engine/scripts/tu-vi-luan-dot7-tohop-bang.py` (hoặc `CACH_HAN` / `KHONG_DO_HAN` trong `tu-vi-luan-dot7-sinh.py`) + nhánh tương ứng trong oracle nếu cần loại điều kiện mới | `tu-vi-luan-dot7-tohop-bang.py` (kiểm phủ) → `bo-sung-tu-vi-luan-dot7.py --sinh` → sửa cùng luật trong `tu-vi-luan-dot7-oracle.py` và bản TS → `tu-vi-luan-dot7-snapshot.py` → test |
 | Luận vận/năm đợt 5 | `dich` trong `docs/tham-khao/tu-binh-van-nam-co-thu-dot5.json` hoặc `vanBan` của khoá trong `tu-binh-van-nam-quy-tac-dot5.json` (file nghiên cứu là nơi điền tay) | `bo-sung-van-nam-luan.py` |
 | Thần sát | Chỗ lệch giữa nguồn Việt và cổ thư **không sửa cho khớp**: ghi vào `bienThe` qua generator | `sinh-than-sat.py` |
 | Kinh Dịch (bản dịch) | `docs/tham-khao/dich-thap-duc/output/*.json` — thay chuỗi nguyên văn, đừng dump lại cả file (định dạng lộn xộn) | `npx tsx packages/engine/scripts/lay-thap-duc.ts --dong-bo --nhap-dich` |
@@ -166,17 +171,21 @@ Dùng khi engine phải **quyết định** (đoạn nào khớp lá số), khô
    npx tsx packages/engine/src/cli/index.ts --solar "1990-12-05 10:30" --gender nam --tu-vi --json > /tmp/la-so.json
    python3 -I packages/engine/scripts/tu-vi-luan-dot7-oracle.py /tmp/la-so.json --nam 2027,2028 --out /tmp/oracle.json
    python3 -I packages/engine/scripts/tu-vi-luan-dot7-oracle.py /tmp/la-so.json --nam 2027,2028 --xem cachCuc   # menhChi · saoOChi · toHop · nam · cachCuc · thamKhao · thamKhaoSao
+   python3 -I packages/engine/scripts/tu-vi-luan-dot7-oracle.py /tmp/la-so.json --nam 2027 --xem toHopLuat --luu-nien-file /tmp/luu-2027.json   # đợt 8: bảng luật (thêm --xem hanLuat · luuLuat · cachHan); luật lưu cần file lưu niên JSON của từng năm
    ```
 
-   Mỗi dòng `dieuKien` in ra phải so được với nguyên văn câu luật. Thấy sai nghĩa → sửa oracle (+ bảng luật/parser), chạy lại. Ở đợt 7, bước đọc này lộ 5 luật diễn sai ngữ nghĩa TRƯỚC khi có dòng TypeScript nào.
+   Mỗi dòng `dieuKien` in ra phải so được với nguyên văn câu luật. Thấy sai nghĩa → sửa oracle (+ bảng luật/parser), chạy lại. Ở đợt 7, bước đọc này lộ 5 luật diễn sai ngữ nghĩa TRƯỚC khi có dòng TypeScript nào; ở đợt 8, đọc lại oracle lúc test đã xanh mới lộ phép giáp nhóm đối xứng sai (câu 魁钺夹命 không bao giờ khớp).
 3. Bổ sung **lá mẫu biên** vào `packages/engine/tests/fixtures/luan-giai-dot7/bo-mau.json` (mỗi mẫu: `ten`, `input` = ChartInput, `cacNam`): một lá kích hoạt nhánh mới, một lá không kích hoạt, các biên (Thân trùng Mệnh, tháng nhuận, năm nhuận, giờ Tý muộn, sinh âm lịch…).
 4. Ghi đáp án: `python3 -I packages/engine/scripts/tu-vi-luan-dot7-snapshot.py` → `<ten>.oracle.json` (kèm `sha256Data`). **Không sửa tay file oracle.**
 5. Giao flash port TypeScript 1:1 theo hợp đồng (kiểu xuất, thứ tự khoá, chuỗi `dieuKien`, nhãn) — hợp đồng viết ra file brief (P9).
-6. Phiên chính viết `tests/….kiem.test.ts`: (a) so khớp tuyệt đối bản TS ↔ từng file oracle (JSON chuẩn hóa), (b) `sha256Data` của fixture = sha256 của file data hiện tại, (c) **tính chất suy từ nguyên văn** (vd đoạn "Mệnh ở chi X" và "sao ở chi X" cùng xuất hiện; cách không dò có `trangThai: 'không dò'` và lý do; số cách khớp + không khớp + không dò = 63). Không chép kỳ vọng từ một lần chạy oracle.
+6. Phiên chính viết `tests/….kiem.test.ts`: (a) so khớp tuyệt đối bản TS ↔ từng file oracle (JSON chuẩn hóa), (b) `sha256Data` của fixture = sha256 của file data hiện tại, (c) **tính chất suy từ nguyên văn** (vd đoạn "Mệnh ở chi X" và "sao ở chi X" cùng xuất hiện; cách không dò có `trangThai: 'không dò'` và lý do; số cách khớp + không khớp + không dò = 55; đợt 8: 263 câu = 21 + 225 + 17, phép giáp / tam phương tứ chính **tự tính lại từ `lsv.cung12`** bằng helper viết trong test). Không chép kỳ vọng từ một lần chạy oracle.
 7. Đổi oracle/data trong lúc flash đang port → nhắn worker đọc lại.
-8. Test xanh xong vẫn phải đọc kết quả THẬT qua CLI (`--luan-giai`) và web — snapshot chỉ chứng minh "TS = oracle", không chứng minh oracle đọc đúng sách.
+8. Test xanh xong vẫn phải đọc kết quả THẬT qua CLI (`--luan-giai`) và web — snapshot chỉ chứng minh "TS = oracle", không chứng minh oracle đọc đúng sách. Rồi **đọc lại oracle** từng nhánh; thấy giả định nào chưa được lá mẫu kích hoạt thì thêm lá mẫu (đợt 8: `nu-1993-menh-thin` cho 魁钺夹命).
+9. File lưu niên để oracle tính luật lưu: `npx tsx packages/engine/src/cli/index.ts --solar "1990-12-05 10:30" --gender nam --tu-vi --luu-nien 2027 --json > /tmp/luu-2027.json` rồi `--luu-nien-file /tmp/luu-2027.json` (một cờ cho mỗi năm). `tu-vi-luan-dot7-snapshot.py` tự làm bước này cho mọi lá mẫu.
 
-Đổi một cách cục đợt 7 (vd tính được Không Vong → dò thêm 3 cách): sửa điều kiện trong `tu-vi-luan-dot7-sinh.py` → `bo-sung-tu-vi-luan-dot7.py --sinh` → sửa cùng luật trong oracle → các bước 3–8. Đổi parser (`phan_tich`) → `--sinh` rồi **đọc lại** mọi đoạn có `phanTich` thay đổi.
+Đổi một cách cục đợt 7 (vd tính được Không Vong → dò thêm 3 cách) hoặc một cách của hạn (`CACH_HAN`): sửa điều kiện trong `tu-vi-luan-dot7-sinh.py` → `bo-sung-tu-vi-luan-dot7.py --sinh` → sửa cùng luật trong oracle → các bước 3–9. Đổi parser (`phan_tich`) → `--sinh` rồi **đọc lại** mọi đoạn có `phanTich` thay đổi.
+
+Đổi / thêm một LUẬT ĐIỀU KIỆN đợt 8 (một câu 论诸星同垣): viết lại dòng của câu trong `tu-vi-luan-dot7-tohop-bang.py` (đọc câu 7 chữ + chú của sách; `dk` = bắt buộc, `bt` = biến thể, `RV` = nhiều vế, `ND` = không dò kèm lý do) → chạy `python3 -I packages/engine/scripts/tu-vi-luan-dot7-tohop-bang.py` (phải `31 khoối OK · 0 khoối lỗi` — kiểm phủ từng ký tự của câu) → `bo-sung-tu-vi-luan-dot7.py --sinh` → nếu cần loại điều kiện mới: thêm nhánh trong `tu-vi-luan-dot7-tohop-luat.py` (validator) + `dg()` của oracle + `dg()` của bản TS, cùng một dòng mô tả → `tu-vi-luan-dot7-snapshot.py` → thêm test độc lập tự tính → audit K3 (mục "bảng luật" chạy lại `ap_dung` nên data cũ hơn bảng luật sẽ bị báo).
 
 ---
 
@@ -211,7 +220,8 @@ Lệnh của user: flash làm phần khối lượng lớn, **phiên chính (GLM
 1. Đã nhận đủ kết quả? Flash báo "xong" mà chưa có thông báo hoàn tất → không đoán kết quả.
 2. **Kiểm máy**: script kiểm (gộp dịch, cát/hung, viết tắt) · `npm run typecheck` (vitest không kiểm kiểu) · test · audit LỖI 0 · id/sha khớp.
 3. **Đọc toàn bộ** thứ flash viết: từng câu dịch đối chiếu nguyên văn; từng nhánh code đối chiếu hợp đồng.
-4. Tìm thấy một lỗi → **quét ngay cùng loại** (lỗi lặp theo worker). Đã gặp: chèn thừa chữ "Giáp" trước danh sách can; 孝服 → "mặc phục" (đúng: tang phục); 灾晦 → "tai ương" (đúng: tai uế); 忌宿 → "các hung tú" (đúng: sao Hóa Kỵ); 巨破 → Thất Sát (đúng: Cự Môn + Phá Quân); tên sao viết tắt.
+4. Tìm thấy một lỗi → **quét ngay cùng loại** (lỗi lặp theo worker). Đã gặp: chèn thừa chữ "Giáp" trước danh sách can; 孝服 → "mặc phục" (đúng: tang phục); 灾晦 → "tai ương" (đúng: tai uế); 忌宿 → "các hung tú" (đúng: sao Hóa Kỵ); 巨破 → Thất Sát (đúng: Cự Môn + Phá Quân); tên sao viết tắt; 吉 trong văn xuôi dịch là "lành" (đúng: cát — đợt 8B, 5 chỗ).
+   Code theo hợp đồng: flash port **đúng oracle**, kể cả chỗ oracle sai (đợt 8: phép giáp nhóm đối xứng) — bước 6 (đọc kết quả thật + tự tính lại) không được bỏ vì test đã xanh. Flash không được sửa test ngoài danh sách; test đỏ do file mới của phiên chính (khóa danh sách file data) thì phiên chính sửa.
 5. Sửa bằng cách để lại dấu vết (bảng `SUA`, P3), không sửa thẳng kết quả của flash.
 6. Đọc kết quả thật (CLI/web).
 7. Báo user: đã giao gì cho flash, phiên chính kiểm thế nào, sửa bao nhiêu chỗ.
@@ -228,7 +238,7 @@ Không báo xong khi còn một dòng chưa đánh dấu.
 - [ ] `npx vitest run --root packages/engine` — tất cả pass (đọc dòng `Tests  N passed`; không tin exit code đi qua `| tail`)
 - [ ] `npm run verify` — 16/16
 - [ ] `python3 -I packages/engine/scripts/ra-soat-nguon.py` — LỖI 0; đọc các dòng "cần soát" mới phát sinh
-- [ ] Data mới: có `source` (URL), nhãn `methodFlag` đúng, sinh bằng generator (chạy lại ra cùng sha256)
+- [ ] Data mới: có `source` (URL), nhãn `methodFlag` đúng, sinh bằng generator (chạy lại ra cùng sha256); thêm file data thì test khóa danh sách file đã cập nhật
 - [ ] Trích dẫn mới đã đọc đối chiếu tay với nguyên văn; bản dịch mới đã đọc tay
 - [ ] Kết quả THẬT đã đọc: CLI (chữ và `--json`) + API (`curl`) + web (trình duyệt)
 - [ ] BE đã khởi động lại sau khi sửa engine (`/health` + một request thật có field mới)
@@ -247,7 +257,9 @@ Không báo xong khi còn một dòng chưa đánh dấu.
 | API trả JSON **thiếu field mới** | BE cũ vẫn chạy (không có watch) | Dừng tác vụ nền đang chạy BE, `pkill -f "tsx src/index.ts"`, rồi `npm run be` ở ROOT bằng lệnh chạy nền. Thông báo "exit code 143" của BE cũ là do mình tắt — bình thường |
 | `curl 127.0.0.1:5173` trả 000 | Vite chỉ lắng nghe `[::1]` | Dùng `http://localhost:5173` |
 | Web mất kết quả sau khi sửa file / đổi tab | Vite reload toàn trang; đổi tab làm mất state cục bộ của component | Nhập lại biểu mẫu / bấm lại nút |
-| Test báo **snapshot lỗi thời** hoặc sha256 không khớp | Data hoặc oracle đổi mà chưa ghi lại đáp án | `python3 -I packages/engine/scripts/tu-vi-luan-dot7-snapshot.py`; đọc kết quả mới rồi mới chạy test |
+| Test báo **snapshot lỗi thời** hoặc sha256 không khớp | Data hoặc oracle đổi mà chưa ghi lại đáp án | `python3 -I packages/engine/scripts/tu-vi-luan-dot7-snapshot.py` (hoặc `tu-vi-luan-dot8-dao-snapshot.py`); đọc kết quả mới rồi mới chạy test |
+| `tu-vi-full.test.ts` báo danh sách file `data/tu-vi` lệch | Đã thêm file data mới | Thêm tên file vào `cacFile` của test (cập nhật có chủ ý) + số "file data" ở HANDBOOK §1.5, P5 |
+| Oracle in dòng luật lưu "không có ngữ cảnh năm → không kiểm" | Chạy oracle thiếu `--luu-nien-file` cho năm cần xét | Tạo file lưu niên JSON của từng năm rồi truyền cờ (P7 bước 9) |
 | Audit báo "KHÔNG khớp" cho một trích dẫn đúng | Bản thảo mới chưa vào `Kho(...)` của `ra-soat-nguon.py`; hoặc bản Wikisource có markup (`'''`, `-{}-`, `{{另\|A\|B}}`, `{{*\|…}}`) | Thêm thư mục vào mọi `Kho`/glob (KHO_CT, KHO_TV, kho_e…); so sau khi bỏ markup + khoảng trắng |
 | Audit báo "số dòng SAI" oan | Đếm dòng bằng `splitlines()` (tách theo ký tự sang trang `\f` của pdftotext) | Luôn `split('\n')` |
 | `npm run typecheck` báo TS7053 khi index JSON bằng chuỗi | Kiểu hẹp của JSON import | Cast một lần `as Record<string, Kiểu>` (hoặc `as unknown as Interface`) |
@@ -277,7 +289,8 @@ Không báo xong khi còn một dòng chưa đánh dấu.
 npm run typecheck
 npm run verify
 npx vitest run --root packages/engine                                   # toàn bộ (≈ 80 giây)
-npx vitest run --root packages/engine tests/luan-giai-tu-vi-dot7.kiem.test.ts   # một file
+npx vitest run --root packages/engine tests/luan-giai-tu-vi-dot7.kiem.test.ts   # một file (luận Tử Vi đợt 7 + 8)
+npx vitest run --root packages/engine tests/luan-giai-tu-vi-dot8-dao.kiem.test.ts  # sách thứ hai theo giờ sinh
 python3 -I packages/engine/scripts/ra-soat-nguon.py                      # audit nguồn → docs/tham-khao/thong-ke-nguon.md
 npx tsx packages/engine/scripts/lay-thap-duc.ts                          # đối chiếu chữ Hán Kinh Dịch (lệch → thoát 2)
 python3 -I packages/engine/scripts/kiem-tai-lieu.py                       # kiểm tài liệu còn đúng với code (0 LỖI)
@@ -291,9 +304,14 @@ npx tsx packages/engine/src/cli/index.ts --solar "1990-12-05 10:30" --gender nam
 npx tsx packages/engine/src/cli/index.ts --lunar "2023-02-04 10:30" --leap --gender nam --tu-vi --thang-nhuan thang-sau
 npx tsx packages/engine/src/cli/index.ts --solar "1990-05-15 14:30" --gender nam --que 14 --truyen tu-quai
 
-# ── oracle + đáp án (đợt 7) ────────────────────────────────────────────
+# ── oracle + đáp án (đợt 7 + 8) ────────────────────────────────────────
 python3 -I packages/engine/scripts/tu-vi-luan-dot7-oracle.py /tmp/la-so.json --nam 2027,2028 --xem cachCuc
 python3 -I packages/engine/scripts/tu-vi-luan-dot7-snapshot.py
+python3 -I packages/engine/scripts/tu-vi-luan-dot7-tohop-bang.py            # kiểm phủ bảng luật điều kiện tay (31 khoối OK · 0 lỗi)
+
+# ── oracle + đáp án (đợt 8B — sách thứ hai) ─────────────────────────────
+python3 -I packages/engine/scripts/tu-vi-luan-dot8-dao-oracle.py /tmp/la-so.json
+python3 -I packages/engine/scripts/tu-vi-luan-dot8-dao-snapshot.py
 
 # ── sinh lại data (chỉ khi định ghi thật) ──────────────────────────────
 python3 -I packages/engine/scripts/sinh-than-sat.py
@@ -301,6 +319,7 @@ python3 -I packages/engine/scripts/bo-sung-tu-vi-dot2.py        # (dot3, dot4, b
 python3 -I packages/engine/scripts/bo-sung-van-nam-luan.py
 python3 -I packages/engine/scripts/bo-sung-tu-vi-luan.py --sinh
 python3 -I packages/engine/scripts/bo-sung-tu-vi-luan-dot7.py --sinh
+python3 -I packages/engine/scripts/bo-sung-tu-vi-luan-dot8-dao.py --sinh           # đợt 8B (không cờ vẫn ghi lại file nghiên cứu!)
 python3 -I packages/engine/scripts/tu-vi-luan-kiem-tra/tu-vi-luan-gop-dich-dot7.py --ghi-de      # gộp dịch (ghi file nghiên cứu!)
 
 # ── BE / API ───────────────────────────────────────────────────────────
@@ -319,5 +338,5 @@ Tham số nhập (`ChartInput`): `calendar` `duong`|`am` · `date{year, month, d
 ## P13. Hết việc — tìm việc làm tiếp
 
 1. Hỏi user. Không tự mở việc.
-2. Danh sách việc đã biết nằm ở `HANDBOOK.md` §8 (25 cách cục không dò, 8 cách của hạn, câu 论诸星同垣 có điều kiện, thần sát chưa nạp, cổ thư Tử Vi ngoài 《全書》, mobile). Mỗi dòng ghi vì sao chưa làm và bắt đầu từ mục nào của PLAYBOOK.
+2. Danh sách việc đã biết nằm ở `HANDBOOK.md` §8 (17 cách cục không dò, 6/8 cách định杂局 của hạn không dò, 17 câu 论诸星同垣 không dò, 103/225 câu luật chưa khớp lá mẫu nào + độ sáng không xét sao ở tam phương tứ chính, phần còn lại của sách thứ hai cần lá số 十八飛星 — chờ user quyết, thần sát chưa nạp, mobile). Mỗi dòng ghi vì sao chưa làm và bắt đầu từ mục nào của PLAYBOOK.
 3. Trước khi khai báo "nguồn không có": grep lại toàn bộ bản thảo trong `docs/tham-khao/raw/` và đọc `SOURCES.md` §5 (ghi sẵn những gì đã tra để không lặp).
