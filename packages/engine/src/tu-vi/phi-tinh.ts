@@ -213,7 +213,7 @@ export function buildLaSoPhiTinh(lsv: LaSoTuVi): LaSoPhiTinh {
   const ngay = Number(bo[0]);
   const thang = Math.abs(Number(bo[1]));
   const nhuan = String(lsv.input.ngayAm).includes(' (tháng nhuận)');
-  const kq = lap(lsv.namCanChi, thang, ngay, lsv.input.hour, lsv.input.gender);
+  const kq = lap(lsv.namCanChi, thang, ngay, lsv.gioChuanHoa ?? lsv.input.hour, lsv.input.gender); // đợt 13 — giờ chuẩn hóa +7
   kq.nhuan = nhuan;
   return kq;
 }

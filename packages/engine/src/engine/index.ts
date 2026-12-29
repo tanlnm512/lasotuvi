@@ -246,7 +246,8 @@ export function buildChart(input: ChartInput): Chart {
 
   // Cảnh báo gần tiết khí (thư viện tính tiết khí theo khung UTC+8)
   const canhBao: string[] = [];
-  const nowMs = Date.UTC(t.y, t.m - 1, t.d, t.h, t.min);
+  // đợt 13 — quy nowMs sang khung +8 để cùng khung với mốc tiết khí (trước đây lệch 1h)
+  const nowMs = Date.UTC(t.y, t.m - 1, t.d, t.h, t.min) + 3600_000;
   for (const [tenHan, s] of Object.entries(lunar.getJieQiTable())) {
     const ten = tietKhiToViet(tenHan);
     const jieMs = Date.UTC(s.getYear(), s.getMonth() - 1, s.getDay(), s.getHour(), s.getMinute());

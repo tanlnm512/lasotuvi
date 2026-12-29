@@ -206,6 +206,9 @@ export interface ThongTinThangNhuan {
 export interface LaSoTuVi {
   loai: 'tu-vi';
   input: ChartInput & { ngayDuong: string; ngayAm: string };
+  /** Đợt 13 — giờ ĐÃ chuẩn hóa về +7 (0–23; input.hour là giờ THÔ theo tz): mọi tính "theo giờ sinh"
+   *  ngoài khung an sao (luận giờ sinh dot8, dot7 chiGioSinh/ngayDem, phi-tinh) phải dùng trường này */
+  gioChuanHoa: number;
   namCanChi: string;
   menhCung: { chi: string; can: string };
   thanCung: { chi: string; can: string };

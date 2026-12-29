@@ -3,6 +3,30 @@ import type { ChuongTruyen, IdTruyenDocLap, Que, TuLieuQue } from '@tu-binh/engi
 import { layDanhMucKinhDich, layTuLieuQue, layTruyenDocLap, type DanhMucKinhDich } from '../api';
 import { Hex } from './BaoCaoNamView';
 
+/** Cache module-level (mẫu CACHE_VAN_THANG của VanNamView) — toggle tab mount/unmount nhiều lần thì
+ *  danh-mục + truyện chỉ fetch 1 lần, lần sau dùng lại (tư liệu quẻ theo `so` vẫn nạp riêng từng lần xem) */
+let CACHE_DANH_MUC: DanhMucKinhDich | undefined;
+type KetQuaTruyen = Awaited<ReturnType<typeof layTruyenDocLap>>;
+const CACHE_TRUYEN = new Map<IdTruyenDocLap, KetQuaTruyen>();
+
+/** Danh mục từ cache nếu đã có (lỗi fetch không cache — lần sau thử lại) */
+function napDanhMucKinhDich(): Promise<DanhMucKinhDich> {
+  return Promise.resolve(CACHE_DANH_MUC ?? layDanhMucKinhDich()).then((d) => {
+    CACHE_DANH_MUC = d;
+    return d;
+  });
+}
+
+/** Truyện từ cache nếu đã có, chưa thì fetch và lưu */
+function napTruyenDocLap(id: IdTruyenDocLap): Promise<KetQuaTruyen> {
+  const daCo = CACHE_TRUYEN.get(id);
+  if (daCo) return Promise.resolve(daCo);
+  return layTruyenDocLap(id).then((kq) => {
+    CACHE_TRUYEN.set(id, kq);
+    return kq;
+  });
+}
+
 /**
  * Trang tra cứu Kinh Dịch: 64 quẻ (quẻ từ, đại tượng, hào từ + tiểu tượng, thoán, văn ngôn)
  * và 5 truyện độc lập của Thập Dực. Chữ Hán là nguyên văn Wikisource; tiếng Việt là bản dịch THAM KHẢO.
@@ -17,10 +41,10 @@ export function KinhDichView({ so, onDoiSo }: { so: number; onDoiSo: (so: number
   const [loiTruyen, setLoiTruyen] = useState('');
 
   useEffect(() => {
-    layDanhMucKinhDich()
+    napDanhMucKinhDich()
       .then(setDanhMuc)
       .catch((e: Error) => setLoi(e.message));
-    layTruyenDocLap(idTruyen)
+    napTruyenDocLap(idTruyen)
       .then(setTruyen)
       .catch((e: Error) => setLoiTruyen(e.message));
     // chỉ chạy lúc mở trang; đổi truyện xử lý ở xemTruyen()
@@ -45,7 +69,7 @@ export function KinhDichView({ so, onDoiSo }: { so: number; onDoiSo: (so: number
   function xemTruyen(id: IdTruyenDocLap) {
     setIdTruyen(id);
     setLoiTruyen('');
-    layTruyenDocLap(id)
+    napTruyenDocLap(id)
       .then(setTruyen)
       .catch((e: Error) => setLoiTruyen(e.message));
   }

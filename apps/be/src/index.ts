@@ -57,6 +57,17 @@ function namAmSinh(chart: Chart): number {
   return Number(nam);
 }
 
+/** Cổng kiểm input Tử Bình ở mọi route nhận LaSoInput — đúng miền giá trị CLI chặn; sai miền (vd tz=99 dịch
+ *  Date.UTC lệch −92h) → 400 với thông điệp rõ thay vì lá số SAI im lặng */
+function kiemLaSoInput(input: LaSoInput): void {
+  const { tz, hour, minute, date } = input ?? ({} as LaSoInput);
+  if (!Number.isInteger(tz) || tz < -12 || tz > 14) throw new Error('input.tz phải là số nguyên từ -12 đến 14');
+  if (!Number.isInteger(hour) || hour < 0 || hour > 23) throw new Error('input.hour phải là số nguyên từ 0 đến 23');
+  if (!Number.isInteger(minute) || minute < 0 || minute > 59) throw new Error('input.minute phải là số nguyên từ 0 đến 59');
+  const nam = date?.year;
+  if (!Number.isInteger(nam) || nam < 1) throw new Error('input.date.year phải là số nguyên ≥ 1');
+}
+
 const server = createServer(async (req, res) => {
   // CORS mở cho web/mobile gọi ở máy local
   res.setHeader('Access-Control-Allow-Origin', '*');
@@ -84,6 +95,7 @@ const server = createServer(async (req, res) => {
     try {
       const body = await readBody(req);
       const input = JSON.parse(body) as LaSoInput;
+      kiemLaSoInput(input);
       const chart = lapLaSo(input);
       sendJson(res, 200, chart);
     } catch (e) {
@@ -100,6 +112,8 @@ const server = createServer(async (req, res) => {
     try {
       const body = await readBody(req);
       const { input, nam } = JSON.parse(body) as { input: LaSoInput; nam: number };
+      kiemLaSoInput(input);
+      if (!Number.isInteger(nam) || nam < 1900 || nam > 2100) throw new Error('nam phải là số nguyên từ 1900 đến 2100');
       const chart = lapLaSo({ ...input, loai: 'tu-binh' }) as Chart;
       const baoCao = buildBaoCaoNam(chart, nam);
       sendJson(res, 200, { chart, baoCao });
@@ -114,6 +128,7 @@ const server = createServer(async (req, res) => {
     try {
       const body = await readBody(req);
       const input = JSON.parse(body) as LaSoInput;
+      kiemLaSoInput(input);
       const chart = lapLaSo({ ...input, loai: 'tu-binh' }) as Chart;
       sendJson(res, 200, { vanNam: buildLuanGiaiVanNam(chart) });
     } catch (e) {
@@ -127,6 +142,7 @@ const server = createServer(async (req, res) => {
     try {
       const body = await readBody(req);
       const { input, nam } = JSON.parse(body) as { input: LaSoInput; nam: number };
+      kiemLaSoInput(input);
       if (!Number.isInteger(nam) || nam < 1900 || nam > 2100) throw new Error('nam phải là số nguyên từ 1900 đến 2100');
       const chart = buildChart(input);
       sendJson(res, 200, { vanThang: buildLuanVanThang(chart, nam) });
@@ -142,6 +158,7 @@ const server = createServer(async (req, res) => {
       const body = await readBody(req);
       const { nam, input } = JSON.parse(body) as { nam: number; input?: LaSoInput };
       if (!Number.isInteger(nam) || nam < 1900 || nam > 2100) throw new Error('nam phải là số nguyên từ 1900 đến 2100');
+      if (input !== undefined) kiemLaSoInput(input);
       if (input === undefined) {
         sendJson(res, 200, { phongThuy: phongThuyNam(nam) });
         return;
@@ -165,6 +182,7 @@ const server = createServer(async (req, res) => {
       const body = await readBody(req);
       // them: { ngayAm 1..30, thangAm 1..12, nhuan? (ngày thuộc tháng nhuận của năm xem), gio? 0..23 } → lưu nhật / lưu thời (流日/流时) của ngày giờ đó
       const { input, nam, tuyChinh, them } = JSON.parse(body) as { input: LaSoInput; nam: number; tuyChinh?: TuyChinhTuVi; them?: { ngayAm: number; thangAm: number; nhuan?: boolean; gio?: number } };
+      kiemLaSoInput(input);
       const lsv = buildLaSoTuVi(input, tuyChinh);
       const luuNien = luuNienTuVi(lsv, nam, tuyChinh); // tuyChinh.luuThang: cách tính lưu tháng
       // đợt 10 — luận 12 lưu tháng (cùng cách tính tuyChinh.luuThang); năm xem trước năm sinh không đủ 12 tháng → bỏ khóa, đúng hành vi cũ
@@ -178,6 +196,7 @@ const server = createServer(async (req, res) => {
       if (them) {
         const { ngayAm, thangAm, nhuan, gio } = them;
         if (typeof ngayAm !== 'number' || typeof thangAm !== 'number') throw new Error('them cần ngayAm (1..30) và thangAm (1..12)');
+        if (gio !== undefined && (!Number.isInteger(gio) || gio < 0 || gio > 23)) throw new Error('them.gio phải là số nguyên từ 0 đến 23');
         const thangHieuDung = thangLuuCuaNgay(nam, thangAm, ngayAm, nhuan === true); // tháng nhuận của năm xem chia đôi từ ngày 16
         const thangXem = luuNien.luuThang[thangHieuDung - 1];
         if (!thangXem) throw new Error(`Không tính được lưu tháng ${thangAm} của năm ${nam} (năm xem trước năm sinh nên chưa có tiểu hạn)`);
@@ -199,6 +218,7 @@ const server = createServer(async (req, res) => {
     try {
       const body = await readBody(req);
       const { input, tuyChinh } = JSON.parse(body) as { input: LaSoInput; tuyChinh?: TuyChinhTuVi };
+      kiemLaSoInput(input);
       sendJson(res, 200, { phiTinh: buildLaSoPhiTinh(buildLaSoTuVi(input, tuyChinh)) });
     } catch (e) {
       sendJson(res, 400, { error: (e as Error).message });
@@ -212,6 +232,7 @@ const server = createServer(async (req, res) => {
       const body = await readBody(req);
       // body: { input: LaSoInput (trường `loai` nếu gửi kèm sẽ bị bỏ qua — endpoint này luôn lập lá Tử Vi), tuyChinh?: TuyChinhTuVi, nam?: number (lưu niên; thiếu → năm hiện tại) }
       const { input, tuyChinh, nam } = JSON.parse(body) as { input: LaSoInput; tuyChinh?: TuyChinhTuVi; nam?: number };
+      kiemLaSoInput(input);
       const lsv = buildLaSoTuVi(input, tuyChinh);
       const cacNam = nam ? [nam] : [new Date().getFullYear()]; // không truyền nam → luận năm hiện tại
       sendJson(res, 200, { luanGiaiTuVi: buildLuanGiaiTuVi(lsv, cacNam) });
@@ -249,7 +270,7 @@ const server = createServer(async (req, res) => {
   // Một truyện độc lập của Thập Dực: Hệ Từ thượng/hạ, Tự Quái, Thuyết Quái, Tạp Quái
   if (req.method === 'GET' && duongDan(req.url) === '/api/kinh-dich/truyen') {
     const id = thamSo(req.url).get('id') ?? '';
-    if (!(id in TEN_TRUYEN_DOC_LAP)) {
+    if (!Object.prototype.hasOwnProperty.call(TEN_TRUYEN_DOC_LAP, id)) {
       sendJson(res, 400, { error: `Tham số "id" phải là một trong: ${Object.keys(TEN_TRUYEN_DOC_LAP).join(', ')}` });
       return;
     }

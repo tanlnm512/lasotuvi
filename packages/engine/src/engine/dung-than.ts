@@ -25,6 +25,16 @@ function hanhNaoKhac(h: string): string {
   throw new Error(`Không tìm thấy hành khắc ${h}`);
 }
 
+/** Hành SINH ra h (ấn của h) — suy ra ngược chiều từ bảng tương sinh data/rules/can-chi.json.
+ *  Đợt 13: nhánh 'nhuoc' từng nhầm dùng hanhSinhRa(hanhCan) (hành nhật can sinh ra — TIẾT TẢ)
+ *  thay vì hành sinh ra nhật can (ẤN) — ngược khungQuyTac.nhuoc của dung-than.json. */
+function hanhSinhChoCan(h: string): string {
+  for (const [nguon, dich] of Object.entries(CAN_CHI.nguHanhTuongSinh)) {
+    if (dich === h) return nguon;
+  }
+  throw new Error(`Không tìm thấy hành sinh ${h}`);
+}
+
 /**
  * Chọn Dụng Thần theo trường phái Phù Dực (data/rules/dung-than.json):
  * - Thân cường: hành khắc nhật can (quan sát) hoặc hành nhật can sinh ra (tiết tả),
@@ -50,7 +60,7 @@ export function chonDungThan(
     ungVien = [hanhQuanSat, hanhSinhCan];
     moTa = 'Thân cường — dụng thần tiết tả hoặc khắc chế (phù dực)';
   } else if (verdict === 'nhuoc') {
-    ungVien = [hanhSinhRa(hanhCan), hanhCan];
+    ungVien = [hanhSinhChoCan(hanhCan), hanhCan]; // đợt 13 — Ấn (hành sinh ra nhật can), trước đây nhầm tiết tả
     moTa = 'Thân nhược — dụng thần sinh phù hoặc trợ lực (phù dực)';
   } else {
     ungVien = Object.keys(matDo);

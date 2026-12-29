@@ -77,6 +77,9 @@ function usage(): string {
 
 function parseArgs(argv: string[]): Args {
   const args: Args = { leap: false, gender: 'nam', tz: 7, json: false, luan: false, tuVi: false, vanNam: false, luanGiai: false };
+  // --luu-gio/--luu-nhuan có thể đứng TRƯỚC --luu-ngay: giữ tạm, kiểm quan hệ & ghép vào luuNgay ở khối quan hệ cờ sau vòng parse
+  let luuGioTruoc: number | undefined;
+  let luuNhuanTruoc = false;
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === '--solar' || a === '--lunar') {
@@ -119,7 +122,7 @@ function parseArgs(argv: string[]): Args {
       args.luanGiaiNam = v;
     } else if (a === '--baocao') {
       const v = Number(argv[++i]);
-      if (!Number.isFinite(v) || v < 1900 || v > 2100) throw new Error(`--baocao cần năm (1900-2100)\n${usage()}`);
+      if (!Number.isInteger(v) || v < 1900 || v > 2100) throw new Error(`--baocao cần năm (1900-2100)\n${usage()}`);
       args.baocao = v;
     } else if (a === '--que') {
       const v = Number(argv[++i]);
@@ -128,7 +131,7 @@ function parseArgs(argv: string[]): Args {
     } else if (a === '--truyen') {
       // nhận dạng kebab-case (he-tu-thuong) hoặc camelCase (heTuThuong)
       const v = (argv[++i] ?? '').replace(/-([a-z])/g, (_m, c: string) => c.toUpperCase()) as IdTruyenDocLap;
-      if (!(v in TEN_TRUYEN_DOC_LAP)) throw new Error(`--truyen chỉ nhận: ${Object.keys(TEN_TRUYEN_DOC_LAP).join('|')}\n${usage()}`);
+      if (!Object.prototype.hasOwnProperty.call(TEN_TRUYEN_DOC_LAP, v)) throw new Error(`--truyen chỉ nhận: ${Object.keys(TEN_TRUYEN_DOC_LAP).join('|')}\n${usage()}`);
       args.truyen = v;
     } else if (a === '--tu-vi') {
       args.tuVi = true;
@@ -156,12 +159,12 @@ function parseArgs(argv: string[]): Args {
     } else if (a === '--luu-gio') {
       const v = Number(argv[++i]);
       if (!Number.isInteger(v) || v < 0 || v > 23) throw new Error(`--luu-gio cần giờ 0-23\n${usage()}`);
-      if (!args.luuNgay) throw new Error(`--luu-gio chỉ dùng cùng --luu-ngay\n${usage()}`);
-      args.luuNgay.gio = v;
+      if (args.luuNgay) args.luuNgay.gio = v;
+      else luuGioTruoc = v;
     } else if (a === '--luu-nhuan') {
       // ngày cần xem thuộc THÁNG NHUẬN của năm lưu niên: chia đôi từ ngày 16 (《紫微斗数精成》)
-      if (!args.luuNgay) throw new Error(`--luu-nhuan chỉ dùng cùng --luu-ngay\n${usage()}`);
-      args.luuNgay.nhuan = true;
+      if (args.luuNgay) args.luuNgay.nhuan = true;
+      else luuNhuanTruoc = true;
     } else {
       throw new Error(`Tham số không nhận diện: ${a}\n${usage()}`);
     }
@@ -176,6 +179,15 @@ function parseArgs(argv: string[]): Args {
   if (args.thangNhuan && !args.tuVi) throw new Error(`--thang-nhuan chỉ dùng cùng --tu-vi\n${usage()}`);
   if (args.trietLo && !args.tuVi) throw new Error(`--triet-lo chỉ dùng cùng --tu-vi\n${usage()}`);
   if (args.luuThang && !args.tuVi) throw new Error(`--luu-thang chỉ dùng cùng --tu-vi\n${usage()}`);
+  // --luu-gio/--luu-nhuan chỉ dùng cùng --luu-ngay: kiểm SAU vòng parse để cờ thứ tự nào cũng nhận
+  if (luuGioTruoc !== undefined) {
+    if (!args.luuNgay) throw new Error(`--luu-gio chỉ dùng cùng --luu-ngay\n${usage()}`);
+    args.luuNgay.gio = luuGioTruoc;
+  }
+  if (luuNhuanTruoc) {
+    if (!args.luuNgay) throw new Error(`--luu-nhuan chỉ dùng cùng --luu-ngay\n${usage()}`);
+    args.luuNgay.nhuan = true;
+  }
   if (args.luuNgay && !args.luuNien) throw new Error(`--luu-ngay chỉ dùng cùng --luu-nien\n${usage()}`);
   if (!args.solar && !args.lunar) throw new Error(`Thiếu --solar hoặc --lunar\n${usage()}`);
   if (args.solar && args.lunar) throw new Error(`Chỉ được dùng một trong --solar/--lunar\n${usage()}`);

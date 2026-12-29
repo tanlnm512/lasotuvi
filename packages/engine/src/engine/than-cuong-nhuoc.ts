@@ -1,5 +1,5 @@
 import type { ThanCuongNhuoc } from './types';
-import { CUONG_NHUOC_RULES } from './rules';
+import { CAN_CHI, CUONG_NHUOC_RULES } from './rules';
 import { canNguHanh, hanhSinhRa } from './can-chi';
 import { trangThaiVuongTuong } from './vuong-tuong';
 import { tangCanCuaChi } from './can-chi';
@@ -23,9 +23,15 @@ export function danhGiaThanCuongNhuoc(
   const vt = trangThaiVuongTuong(chiThang, canNguHanh(nhatCan));
   const diemLenh = (p.diemTrangThaiLenh as Record<string, number>)[vt.trangThai] ?? 0;
 
-  // 2) Đắc địa: tàng can trợ (cùng hành hoặc sinh ra nhật can)
+  // 2) Đắc địa: tàng can trợ (cùng hành nhật can, hoặc hành SINH RA nhật can — ấn).
+  //    Đợt 13: trước đây dùng hanhSinhRa(hanhCan) (hành nhật can sinh ra — tiết tả) — ngược spec khungQuyTac.dacDia.
   const hanhCan = canNguHanh(nhatCan);
-  const hanhSinhCan = hanhSinhRa(hanhCan);
+  const hanhSinhChoCan = (() => {
+    for (const [nguon, dich] of Object.entries(CAN_CHI.nguHanhTuongSinh)) {
+      if (dich === hanhCan) return nguon;
+    }
+    throw new Error(`Không tìm thấy hành sinh ${hanhCan}`);
+  })();
   const chiTro: string[] = [];
   let diemDia = 0;
   const diemHoTro = p.diemHoTro as Record<string, number>;
@@ -34,7 +40,7 @@ export function danhGiaThanCuongNhuoc(
     tangCanCuaChi(chi).forEach((tc, i) => {
       const h = canNguHanh(tc);
       const trongSo = i === 0 ? diemHoTro.chinhKhi : diemHoTro.phuKhi;
-      if (h === hanhCan || h === hanhSinhCan) diemChi += trongSo;
+      if (h === hanhCan || h === hanhSinhChoCan) diemChi += trongSo;
     });
     diemChi = Math.min(1, diemChi);
     if (diemChi > 0) chiTro.push(chi);

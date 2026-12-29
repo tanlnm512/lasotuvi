@@ -1,5 +1,5 @@
 {
- "source": "太乙金井局陰陽玄妙論 — 12 đồ bảng hình 18 飛星 theo 12 chi GIỜ sinh (骨肉三局賦 công bố \"所有諸星條款，時辰刻數，鬧時於後\") của 《紫微斗數》續道藏本 (https://zh.wikisource.org/wiki/紫微斗數 pageid 254072 revid 11135824; bản lưu raw/tu-vi-co-thu/zi-wei-dou-shu.wiki.txt, mục dòng 1483–1623: bảng đã bị làm phẳng thành dòng chữ), đối chiếu từng bảng với 《紫微斗數》涵芬樓影印本 (Kanripo KR5h0055, https://raw.githubusercontent.com/kanripo/KR5h0055/master/KR5h0055_000.txt; bản lưu raw/nguon-dot9/raw.githubusercontent.com/KR5h0055_000.txt, mục dòng 1168–1274). Đợt 12, 29/12/2026 — BẢNG HÌNH THAM KHẢO HIỂN THỊ: không nối API/web, không tính.",
+ "source": "太乙金井局陰陽玄妙論 — bảng hình 18 飛星 của 《紫微斗數》續道藏本 (骨肉三局賦 công bố \"所有諸星條款，時辰刻數，鬧時於後\"): BỘ 1 — 12 đồ theo 12 chi GIỜ sinh (dòng 1483–1623) và BỘ 2 — 12 đồ theo 12 chi TRẦN không chữ 時 (dòng 1627–1743); bảng đã bị làm phẳng thành dòng chữ. Đối chiếu từng bảng với 《紫微斗數》涵芬樓影印本 (Kanripo KR5h0055, https://raw.githubusercontent.com/kanripo/KR5h0055/master/KR5h0055_000.txt; bản lưu raw/nguon-dot9/raw.githubusercontent.com/KR5h0055_000.txt, bộ 1 dòng 1168–1274, bộ 2 dòng 1291–1342); bản cắt 《紫微斗數》續道藏本 https://zh.wikisource.org/wiki/紫微斗數 pageid 254072 revid 11135824 (bản lưu raw/tu-vi-co-thu/zi-wei-dou-shu.wiki.txt). Đợt 12 + 12b, 29/12/2026 — BẢNG HÌNH THAM KHẢO HIỂN THỊ: không nối API/web, không tính.",
  "methodFlag": "CUT-MAY-FROM-RAW",
  "nguon": {
   "daoTang": {
@@ -56,7 +56,55 @@
     1603,
     1609,
     1611,
-    1613
+    1613,
+    1657,
+    1667,
+    1677,
+    1687,
+    1697,
+    1707,
+    1717,
+    1727,
+    1737,
+    1627,
+    1637,
+    1647,
+    1659,
+    1661,
+    1663,
+    1669,
+    1671,
+    1673,
+    1679,
+    1681,
+    1683,
+    1689,
+    1691,
+    1693,
+    1699,
+    1701,
+    1703,
+    1709,
+    1711,
+    1713,
+    1719,
+    1721,
+    1723,
+    1729,
+    1731,
+    1733,
+    1739,
+    1741,
+    1743,
+    1629,
+    1631,
+    1633,
+    1639,
+    1641,
+    1643,
+    1649,
+    1651,
+    1653
    ],
    "sha256": "223de663bfa45e5421a07f5af8b718d1c725e9ceda1f84e3480e100104e9cf78"
   },
@@ -113,17 +161,67 @@
     1270,
     1272,
     1273,
-    1274
+    1274,
+    1304,
+    1308,
+    1312,
+    1316,
+    1321,
+    1325,
+    1329,
+    1335,
+    1339,
+    1291,
+    1295,
+    1300,
+    1305,
+    1306,
+    1307,
+    1310,
+    1311,
+    1313,
+    1314,
+    1315,
+    1317,
+    1318,
+    1319,
+    1322,
+    1323,
+    1324,
+    1326,
+    1327,
+    1328,
+    1332,
+    1333,
+    1334,
+    1336,
+    1337,
+    1338,
+    1340,
+    1341,
+    1342,
+    1292,
+    1293,
+    1294,
+    1296,
+    1297,
+    1299,
+    1301,
+    1302,
+    1303
    ],
    "sha256": "3a65b8b3871bf7097e1b067fde5f9f120b64d0228b9781b1125406ce9361821f"
   }
  },
  "quyUoc": [
-  "12 đồ = 12 bảng theo 12 chi GIỜ sinh ( 卯辰巳午未申時陽 — 酉戌亥子丑寅時陰, theo thứ tự sách); id kt_<chi Hán>, trường chi là tên Việt chuẩn của repo.",
+  "BỘ 1 — 12 đồ theo 12 chi GIỜ sinh ( 卯辰巳午未申時陽 — 酉戌亥子丑寅時陰, theo thứ tự sách); id kt_<chi Hán>, trường chi là tên Việt chuẩn của repo.",
   "Bảng hình đã bị bản chép làm phẳng thành dòng chữ (đồ 卯 dồn thành 1 dòng kèm chú ngũ hành 木土水金火 sau mỗi sao): cutter giữ NGUYÊN các dòng làm phẳng, KHÔNG dựng lại lưới ô, KHÔNG suy ra cung nào chứa sao nào, KHÔNG dịch (không có trường dich) — chỉ hiển thị tham khảo, không tính.",
   "Đối chiếu hai bản (chuẩn hoá 禄→祿, 阴隂→陰, 峕→時, bỏ ngoặc chú KR): 10/12 bảng trùng chữ; lệch đã biết: 未 ô 9 wikisource chép 綠 (KR chép 祿), 子 ô 3 wikisource chép 猩 (KR để ô chữ hỏng □). Nhãn bảng KR chép 峕 thay 時, đồ 酉 chép 酉音 (音 = lỗi của 時), đồ 卯 chép 卯㬍 thay 卯傳, nhãn đồ 戌 rụng chữ chi (\"峕(隂)\") — giữ nguyên từng bản, không hiệu đính.",
-  "Cùng mục còn có MỘT BỘ BẢNG THỨ HAI 12 đồ theo chi trần không chữ 時 (酉屬陰…申陽, dòng 1627–1743 wikisource / 1291–1342 KR, cùng xoay vòng 18 sao, bản KR mỗi hàng xếp 8+8+2) — đợt 12 chỉ cắt 12 đồ theo chi GIỜ của 骨肉三局賦, bộ thứ hai CHƯA cắt.",
-  "Mỗi đồ đúng 18 ô (7+7+4; đồ 卯 36 ký tự = 18 sao × sao + chú): chữ lạ trong bảng (祥/得/猩/纖/綠…) là của bản chép — giữ nguyên ký tự, không sửa."
+  "Mỗi đồ bộ 1 đúng 18 ô (7+7+4; đồ 卯 36 ký tự = 18 sao × sao + chú): chữ lạ trong bảng (祥/得/猩/纖/綠…) là của bản chép — giữ nguyên ký tự, không sửa.",
+  "BỘ 2 (đợt 12b) — cùng mục còn có 12 đồ theo CHI TRẦN không chữ 時: 酉屬陰 戌陰 亥陰 子陰 丑陰 寅陰 卯陽 辰陽 巳陽 午陽 未陽 申陽 (dòng 1627–1743 wikisource / 1291–1342 KR, theo thứ tự sách) — đã cắt thành khóa \"theoChiTran\": 12 mục id kt2_<chi>, trường chiTran là tên Việt chuẩn, data xếp theo THỨ TỰ CHI TRẦN 子→亥; dòng nhãn KR chép có ngoặc (子(隂)…, 酉(屬/隂)).",
+  "Bộ 2: nội dung DT mỗi bảng 7+7+4 ô riêng 丑 chỉ 15 ô (7+7+1) — hai bản đều chép 15; KR mỗi hàng 8+8+2 riêng 丑 8+7; DT dòng 1741 (đồ 申) chép dính \"貫刑\" thành một ô; 亥 chép 紅 hai lần thiếu 姚, 申 chép 刑 hai lần thiếu 哭 — cả hai bản đều như nhau, giữ nguyên không hiệu đính. Mọi đoạn trong biên bộ 2 (DT 1627–1743, KR 1291–1342) đều được cắt hoặc đưa vào \"boQua\" kèm lý do (dòng trống, dòng pb của bản in).",
+  "Đối chiếu hai bản bộ 2 (cùng chuẩn hoá như bộ 1): 11/12 bảng trùng chữ; lệch đã biết: 卯 ô 15–18 wikisource chép 毛虛貫刑 (KR chép 異毛虛貫) — giữ nguyên từng bản, không hiệu đính.",
+  "Trùng nội dung bộ 1 sau chuẩn hoá (bỏ chú ngũ hành, bỏ khoảng trắng, quy 禄→祿): 6/12 — 戌=丑, 未=丑, 子=午, 寅=申, 辰=戌, 巳=亥 (bộ 2 = bộ 1); 6 đồ còn lại (酉 亥 丑 卯 午 申) không trùng bảng nào của bộ 1. Đồ trùng vẫn cắt riêng, ghiChu kèm \"trùng nội dung bộ 1 sau chuẩn hóa\"."
  ],
  "do": [
   {
@@ -269,5 +367,539 @@
    "ghiChu": "bảng hình — tham khảo, không tính"
   }
  ],
- "bangNguyenVan": "DT 1501: 古者，玄理名爲紫微，獨據一家之妙。遂爲三局之奇，究星辰善惡之源，熟求阃奧，定宮外尊卑之位，細察存亡，夫太極肇分，三才已備，貧而夭者，曷知其本。富而魚者，曷知其義。命有興衰，情有粹駁，災祥交至。蓋窮上古之文，福祿並照，共在紫微之位。所有諸星條款，時辰刻數，鬧時於後。卯傳屬陽\nDT 1503: 紫木文木福土祿木印土壽土杖木庫土姚水貴土紅金異土毛水虛水貴土刑火刃金哭金\nKR 1223: 卯㬍(屬/陽)¶\nKR 1224: 紫(木)文(木)福(土)禄(木)印(土)壽(土)杖(木)¶\nKR 1225: 庫(土)姚(水)貴(土)紅(金)異(土)毛(水)虛(水)¶\nKR 1226: 貴(土)刑(火)刃(金)哭(金)¶\nDT 1507: 辰時陽\nDT 1509: 文　福　祥　印　壽　杖　庫\nDT 1511: 姚　紫　紅　異　毛　虛　貫\nDT 1513: 刑　刃　哭　貴\nKR 1227: 辰峕陽¶\nKR 1228: 文　福　祥　印　壽　杖　庫¶\nKR 1229: 姚　紫　紅　異　毛　虛　貫¶\nKR 1230: 刑　刃　哭　貴¶\nDT 1517: 巳時陽\nDT 1519: 文　福　祿　印　壽　杖　庫\nDT 1521: 姚　紫　異　毛　虛　貫　刑\nDT 1523: 刃　哭　貴　紅\nKR 1231: 巳峕陽¶\nKR 1233: 文　福　禄　印　壽　杖　庫¶\nKR 1234: 姚　紫　異　毛　虛　貫　刑¶\nKR 1235: 刃　哭　貴　紅¶\nDT 1527: 午時陽\nDT 1529: 祿　印　壽　杖　庫　姚　紫\nDT 1531: 文　福　毛　虛　貫　刑　刃\nDT 1533: 哭　貴　紅　異\nKR 1236: 午峕(陽)¶\nKR 1237: 禄　印　壽　杖　庫　姚　紫¶\nKR 1238: 文　福　毛　虛　貫　刑　刃¶\nKR 1239: 哭　貴　紅　異¶\nDT 1537: 未時陽\nDT 1539: 印　壽　杖　庫　紅　紫　文\nDT 1541: 福　綠　虛　貫　刑　刃　哭\nDT 1543: 貴　紅　異　毛\nKR 1240: 未峕(陽)¶\nKR 1241: 印　壽　杖　庫　紅　紫　文¶\nKR 1242: 福　禄　虛　貫　刑　刃　哭¶\nKR 1244: 貴　紅　異　毛¶\nDT 1547: 申時陽\nDT 1549: 壽　杖　庫　姚　紫　文　福\nDT 1551: 祿　印　貫　刑　刃　哭　貴\nDT 1553: 紅　異　毛　虛\nKR 1245: 申峕(陽)¶\nKR 1246: 壽　杖　庫　姚　紫　文　福¶\nKR 1247: 禄　印　貫　刑　刃　哭　貴¶\nKR 1248: 紅　異　毛　虛¶\nDT 1557: 酉時屬陰\nDT 1559: 杖　庫　姚　紫　文　得　祿\nDT 1561: 印　壽　刑　刃　哭　貴　紅\nDT 1563: 異　毛　虛　貫\nKR 1249: 酉音(屬/隂)¶\nKR 1250: 杖　庫　姚　紫　文　得　禄¶\nKR 1251: 印　壽　刑　刃　哭　貴　紅¶\nKR 1252: 異　毛　虛　貫¶\nDT 1567: 戌時陰\nDT 1569: 庫　姚　紫　文　福　祿　印\nDT 1571: 壽　杖　刃　哭　貴　紅　異\nDT 1573: 毛　虛　貫　刑\nKR 1253: 峕(隂)¶\nKR 1255: 庫　姚　紫　文　福　禄　印¶\nKR 1256: 壽　杖　刃　哭　貴　紅　異¶\nKR 1257: 毛　虛　貫　刑¶\nDT 1577: 亥時陰\nDT 1579: 姚　紫　文　福　祿　印　壽\nDT 1581: 杖　庫　哭　貴　紅　異　毛\nDT 1583: 虛　貫　刑　刃\nKR 1258: 亥峕(阴)¶\nKR 1259: 姚　紫　文　福　禄　印　壽¶\nKR 1260: 杖　庫　哭　貴　紅　異　毛¶\nKR 1261: 虛　貫　刑　刃¶\nDT 1587: 子時陰\nDT 1589: 紫　文　猩　祿　印　壽　杖\nDT 1591: 庫　姚　貴　纖　異　毛　虛\nDT 1593: 貫　刑　刃　哭\nKR 1262: 子峕(阴)¶\nKR 1263: 紫　文　□　禄　印　壽　杖¶\nKR 1264: 庫　姚　貴　纖　異　毛　虛¶\nKR 1266: 貫　刑　刃　哭¶\nDT 1597: 丑時陰\nDT 1599: 文　福　祿　印　壽　杖　庫\nDT 1601: 姚　紫　紅　異　毛　虛　貫\nDT 1603: 刑　刃　哭　貴\nKR 1267: 丑峕(隂)¶\nKR 1268: 文　福　禄　印　壽　杖　庫¶\nKR 1269: 姚　紫　紅　異　毛　虛　貫¶\nKR 1270: 刑　刃　哭　貴¶\nDT 1607: 寅時陰\nDT 1609: 福　祿　印　壽　杖　庫　姚\nDT 1611: 紫　文　異　毛　虛　貫　刑\nDT 1613: 刃　哭　貴　紅\nKR 1271: 寅峕(隂)¶\nKR 1272: 福　禄　印　壽　杖　庫　姚¶\nKR 1273: 紫　文　異　毛　虛　貫　刑¶\nKR 1274: 刃　哭　貴　紅¶"
+ "theoChiTran": [
+  {
+   "id": "kt2_子",
+   "chiTran": "Tý",
+   "dong": [
+    1657,
+    1659,
+    1661,
+    1663
+   ],
+   "chuHan": "子陰\n祿　印　壽　杖　庫　姚　紫\n文　福　毛　虛　貫　刑　刃\n哭　貴　紅　異",
+   "ghiChu": "bảng hình theo chi trần — tham khảo, không tính — trùng nội dung bộ 1 sau chuẩn hóa"
+  },
+  {
+   "id": "kt2_丑",
+   "chiTran": "Sửu",
+   "dong": [
+    1667,
+    1669,
+    1671,
+    1673
+   ],
+   "chuHan": "丑陰\n印　壽　杖　庫　姚　紫　文\n福　祿　虛　貫　刑　刃　哭\n貴",
+   "ghiChu": "bảng hình theo chi trần — tham khảo, không tính"
+  },
+  {
+   "id": "kt2_寅",
+   "chiTran": "Dần",
+   "dong": [
+    1677,
+    1679,
+    1681,
+    1683
+   ],
+   "chuHan": "寅陰\n壽　杖　庫　姚　紫　文　福\n祿　印　貫　刑　刃　哭　貴\n紅　異　毛　虛",
+   "ghiChu": "bảng hình theo chi trần — tham khảo, không tính — trùng nội dung bộ 1 sau chuẩn hóa"
+  },
+  {
+   "id": "kt2_卯",
+   "chiTran": "Mão",
+   "dong": [
+    1687,
+    1689,
+    1691,
+    1693
+   ],
+   "chuHan": "卯陽\n杖　庫　姚　紫　文　福　祿\n印　壽　刑　刃　哭　貴　紅\n毛　虛　貫　刑",
+   "ghiChu": "bảng hình theo chi trần — tham khảo, không tính"
+  },
+  {
+   "id": "kt2_辰",
+   "chiTran": "Thìn",
+   "dong": [
+    1697,
+    1699,
+    1701,
+    1703
+   ],
+   "chuHan": "辰陽\n庫　姚　紫　文　福　祿　印\n壽　杖　刃　哭　貴　紅　異\n毛　虛　貫　刑",
+   "ghiChu": "bảng hình theo chi trần — tham khảo, không tính — trùng nội dung bộ 1 sau chuẩn hóa"
+  },
+  {
+   "id": "kt2_巳",
+   "chiTran": "Tỵ",
+   "dong": [
+    1707,
+    1709,
+    1711,
+    1713
+   ],
+   "chuHan": "巳陽\n姚　紫　文　福　祿　印　壽\n杖　庫　哭　貴　紅　異　毛\n虛　貫　刑　刃",
+   "ghiChu": "bảng hình theo chi trần — tham khảo, không tính — trùng nội dung bộ 1 sau chuẩn hóa"
+  },
+  {
+   "id": "kt2_午",
+   "chiTran": "Ngọ",
+   "dong": [
+    1717,
+    1719,
+    1721,
+    1723
+   ],
+   "chuHan": "午陽\n紫　文　福　祿　印　壽　杖\n庫　姚　貴　紅　異　毛　虛\n貫　刑　刃　哭",
+   "ghiChu": "bảng hình theo chi trần — tham khảo, không tính"
+  },
+  {
+   "id": "kt2_未",
+   "chiTran": "Mùi",
+   "dong": [
+    1727,
+    1729,
+    1731,
+    1733
+   ],
+   "chuHan": "未陽\n文　福　祿　印　壽　杖　庫\n姚　紫　紅　異　毛　虛　貫\n刑　刃　哭　貴",
+   "ghiChu": "bảng hình theo chi trần — tham khảo, không tính — trùng nội dung bộ 1 sau chuẩn hóa"
+  },
+  {
+   "id": "kt2_申",
+   "chiTran": "Thân",
+   "dong": [
+    1737,
+    1739,
+    1741,
+    1743
+   ],
+   "chuHan": "申陽\n福　祿　印　壽　杖　庫　姚\n紫　文　異　毛　虛　貫刑\n刃　刑　貴　紅",
+   "ghiChu": "bảng hình theo chi trần — tham khảo, không tính"
+  },
+  {
+   "id": "kt2_酉",
+   "chiTran": "Dậu",
+   "dong": [
+    1627,
+    1629,
+    1631,
+    1633
+   ],
+   "chuHan": "酉屬陰\n紫　文　福　祿　印　壽　杖\n庫　姚　貴　紅　異　毛　虛\n貫　刑　刃　哭",
+   "ghiChu": "bảng hình theo chi trần — tham khảo, không tính"
+  },
+  {
+   "id": "kt2_戌",
+   "chiTran": "Tuất",
+   "dong": [
+    1637,
+    1639,
+    1641,
+    1643
+   ],
+   "chuHan": "戌陰\n文　福　祿　印　壽　杖　庫\n姚　紫　紅　異　毛　虛　貫\n刑　刃　哭　貴",
+   "ghiChu": "bảng hình theo chi trần — tham khảo, không tính — trùng nội dung bộ 1 sau chuẩn hóa"
+  },
+  {
+   "id": "kt2_亥",
+   "chiTran": "Hợi",
+   "dong": [
+    1647,
+    1649,
+    1651,
+    1653
+   ],
+   "chuHan": "亥陰\n福　祿　印　壽　杖　庫　紅\n紫　文　異　毛　虛　貫　刑\n刃　哭　貴　紅",
+   "ghiChu": "bảng hình theo chi trần — tham khảo, không tính"
+  }
+ ],
+ "boQua": [
+  {
+   "ban": "DT",
+   "dong": [
+    1628
+   ],
+   "lyDo": "dòng trống sau dòng nhãn đồ"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1630
+   ],
+   "lyDo": "dòng trống giữa các hàng ô của bảng"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1632
+   ],
+   "lyDo": "dòng trống giữa các hàng ô của bảng"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1634,
+    1635,
+    1636
+   ],
+   "lyDo": "dòng trống ngăn cách với đồ kế tiếp trong biên"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1638
+   ],
+   "lyDo": "dòng trống sau dòng nhãn đồ"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1640
+   ],
+   "lyDo": "dòng trống giữa các hàng ô của bảng"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1642
+   ],
+   "lyDo": "dòng trống giữa các hàng ô của bảng"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1644,
+    1645,
+    1646
+   ],
+   "lyDo": "dòng trống ngăn cách với đồ kế tiếp trong biên"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1648
+   ],
+   "lyDo": "dòng trống sau dòng nhãn đồ"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1650
+   ],
+   "lyDo": "dòng trống giữa các hàng ô của bảng"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1652
+   ],
+   "lyDo": "dòng trống giữa các hàng ô của bảng"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1654,
+    1655,
+    1656
+   ],
+   "lyDo": "dòng trống ngăn cách với đồ kế tiếp trong biên"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1658
+   ],
+   "lyDo": "dòng trống sau dòng nhãn đồ"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1660
+   ],
+   "lyDo": "dòng trống giữa các hàng ô của bảng"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1662
+   ],
+   "lyDo": "dòng trống giữa các hàng ô của bảng"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1664,
+    1665,
+    1666
+   ],
+   "lyDo": "dòng trống ngăn cách với đồ kế tiếp trong biên"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1668
+   ],
+   "lyDo": "dòng trống sau dòng nhãn đồ"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1670
+   ],
+   "lyDo": "dòng trống giữa các hàng ô của bảng"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1672
+   ],
+   "lyDo": "dòng trống giữa các hàng ô của bảng"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1674,
+    1675,
+    1676
+   ],
+   "lyDo": "dòng trống ngăn cách với đồ kế tiếp trong biên"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1678
+   ],
+   "lyDo": "dòng trống sau dòng nhãn đồ"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1680
+   ],
+   "lyDo": "dòng trống giữa các hàng ô của bảng"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1682
+   ],
+   "lyDo": "dòng trống giữa các hàng ô của bảng"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1684,
+    1685,
+    1686
+   ],
+   "lyDo": "dòng trống ngăn cách với đồ kế tiếp trong biên"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1688
+   ],
+   "lyDo": "dòng trống sau dòng nhãn đồ"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1690
+   ],
+   "lyDo": "dòng trống giữa các hàng ô của bảng"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1692
+   ],
+   "lyDo": "dòng trống giữa các hàng ô của bảng"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1694,
+    1695,
+    1696
+   ],
+   "lyDo": "dòng trống ngăn cách với đồ kế tiếp trong biên"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1698
+   ],
+   "lyDo": "dòng trống sau dòng nhãn đồ"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1700
+   ],
+   "lyDo": "dòng trống giữa các hàng ô của bảng"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1702
+   ],
+   "lyDo": "dòng trống giữa các hàng ô của bảng"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1704,
+    1705,
+    1706
+   ],
+   "lyDo": "dòng trống ngăn cách với đồ kế tiếp trong biên"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1708
+   ],
+   "lyDo": "dòng trống sau dòng nhãn đồ"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1710
+   ],
+   "lyDo": "dòng trống giữa các hàng ô của bảng"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1712
+   ],
+   "lyDo": "dòng trống giữa các hàng ô của bảng"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1714,
+    1715,
+    1716
+   ],
+   "lyDo": "dòng trống ngăn cách với đồ kế tiếp trong biên"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1718
+   ],
+   "lyDo": "dòng trống sau dòng nhãn đồ"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1720
+   ],
+   "lyDo": "dòng trống giữa các hàng ô của bảng"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1722
+   ],
+   "lyDo": "dòng trống giữa các hàng ô của bảng"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1724,
+    1725,
+    1726
+   ],
+   "lyDo": "dòng trống ngăn cách với đồ kế tiếp trong biên"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1728
+   ],
+   "lyDo": "dòng trống sau dòng nhãn đồ"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1730
+   ],
+   "lyDo": "dòng trống giữa các hàng ô của bảng"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1732
+   ],
+   "lyDo": "dòng trống giữa các hàng ô của bảng"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1734,
+    1735,
+    1736
+   ],
+   "lyDo": "dòng trống ngăn cách với đồ kế tiếp trong biên"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1738
+   ],
+   "lyDo": "dòng trống sau dòng nhãn đồ"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1740
+   ],
+   "lyDo": "dòng trống giữa các hàng ô của bảng"
+  },
+  {
+   "ban": "DT",
+   "dong": [
+    1742
+   ],
+   "lyDo": "dòng trống giữa các hàng ô của bảng"
+  },
+  {
+   "ban": "KR",
+   "dong": [
+    1298
+   ],
+   "lyDo": "dòng đánh dấu trang <pb:…> của bản in — không phải nội dung bảng"
+  },
+  {
+   "ban": "KR",
+   "dong": [
+    1309
+   ],
+   "lyDo": "dòng đánh dấu trang <pb:…> của bản in — không phải nội dung bảng"
+  },
+  {
+   "ban": "KR",
+   "dong": [
+    1320
+   ],
+   "lyDo": "dòng đánh dấu trang <pb:…> của bản in — không phải nội dung bảng"
+  },
+  {
+   "ban": "KR",
+   "dong": [
+    1330
+   ],
+   "lyDo": "dòng trống trong bản in"
+  },
+  {
+   "ban": "KR",
+   "dong": [
+    1331
+   ],
+   "lyDo": "dòng đánh dấu trang <pb:…> của bản in — không phải nội dung bảng"
+  }
+ ],
+ "bangNguyenVan": "DT 1501: 古者，玄理名爲紫微，獨據一家之妙。遂爲三局之奇，究星辰善惡之源，熟求阃奧，定宮外尊卑之位，細察存亡，夫太極肇分，三才已備，貧而夭者，曷知其本。富而魚者，曷知其義。命有興衰，情有粹駁，災祥交至。蓋窮上古之文，福祿並照，共在紫微之位。所有諸星條款，時辰刻數，鬧時於後。卯傳屬陽\nDT 1503: 紫木文木福土祿木印土壽土杖木庫土姚水貴土紅金異土毛水虛水貴土刑火刃金哭金\nKR 1223: 卯㬍(屬/陽)¶\nKR 1224: 紫(木)文(木)福(土)禄(木)印(土)壽(土)杖(木)¶\nKR 1225: 庫(土)姚(水)貴(土)紅(金)異(土)毛(水)虛(水)¶\nKR 1226: 貴(土)刑(火)刃(金)哭(金)¶\nDT 1507: 辰時陽\nDT 1509: 文　福　祥　印　壽　杖　庫\nDT 1511: 姚　紫　紅　異　毛　虛　貫\nDT 1513: 刑　刃　哭　貴\nKR 1227: 辰峕陽¶\nKR 1228: 文　福　祥　印　壽　杖　庫¶\nKR 1229: 姚　紫　紅　異　毛　虛　貫¶\nKR 1230: 刑　刃　哭　貴¶\nDT 1517: 巳時陽\nDT 1519: 文　福　祿　印　壽　杖　庫\nDT 1521: 姚　紫　異　毛　虛　貫　刑\nDT 1523: 刃　哭　貴　紅\nKR 1231: 巳峕陽¶\nKR 1233: 文　福　禄　印　壽　杖　庫¶\nKR 1234: 姚　紫　異　毛　虛　貫　刑¶\nKR 1235: 刃　哭　貴　紅¶\nDT 1527: 午時陽\nDT 1529: 祿　印　壽　杖　庫　姚　紫\nDT 1531: 文　福　毛　虛　貫　刑　刃\nDT 1533: 哭　貴　紅　異\nKR 1236: 午峕(陽)¶\nKR 1237: 禄　印　壽　杖　庫　姚　紫¶\nKR 1238: 文　福　毛　虛　貫　刑　刃¶\nKR 1239: 哭　貴　紅　異¶\nDT 1537: 未時陽\nDT 1539: 印　壽　杖　庫　紅　紫　文\nDT 1541: 福　綠　虛　貫　刑　刃　哭\nDT 1543: 貴　紅　異　毛\nKR 1240: 未峕(陽)¶\nKR 1241: 印　壽　杖　庫　紅　紫　文¶\nKR 1242: 福　禄　虛　貫　刑　刃　哭¶\nKR 1244: 貴　紅　異　毛¶\nDT 1547: 申時陽\nDT 1549: 壽　杖　庫　姚　紫　文　福\nDT 1551: 祿　印　貫　刑　刃　哭　貴\nDT 1553: 紅　異　毛　虛\nKR 1245: 申峕(陽)¶\nKR 1246: 壽　杖　庫　姚　紫　文　福¶\nKR 1247: 禄　印　貫　刑　刃　哭　貴¶\nKR 1248: 紅　異　毛　虛¶\nDT 1557: 酉時屬陰\nDT 1559: 杖　庫　姚　紫　文　得　祿\nDT 1561: 印　壽　刑　刃　哭　貴　紅\nDT 1563: 異　毛　虛　貫\nKR 1249: 酉音(屬/隂)¶\nKR 1250: 杖　庫　姚　紫　文　得　禄¶\nKR 1251: 印　壽　刑　刃　哭　貴　紅¶\nKR 1252: 異　毛　虛　貫¶\nDT 1567: 戌時陰\nDT 1569: 庫　姚　紫　文　福　祿　印\nDT 1571: 壽　杖　刃　哭　貴　紅　異\nDT 1573: 毛　虛　貫　刑\nKR 1253: 峕(隂)¶\nKR 1255: 庫　姚　紫　文　福　禄　印¶\nKR 1256: 壽　杖　刃　哭　貴　紅　異¶\nKR 1257: 毛　虛　貫　刑¶\nDT 1577: 亥時陰\nDT 1579: 姚　紫　文　福　祿　印　壽\nDT 1581: 杖　庫　哭　貴　紅　異　毛\nDT 1583: 虛　貫　刑　刃\nKR 1258: 亥峕(阴)¶\nKR 1259: 姚　紫　文　福　禄　印　壽¶\nKR 1260: 杖　庫　哭　貴　紅　異　毛¶\nKR 1261: 虛　貫　刑　刃¶\nDT 1587: 子時陰\nDT 1589: 紫　文　猩　祿　印　壽　杖\nDT 1591: 庫　姚　貴　纖　異　毛　虛\nDT 1593: 貫　刑　刃　哭\nKR 1262: 子峕(阴)¶\nKR 1263: 紫　文　□　禄　印　壽　杖¶\nKR 1264: 庫　姚　貴　纖　異　毛　虛¶\nKR 1266: 貫　刑　刃　哭¶\nDT 1597: 丑時陰\nDT 1599: 文　福　祿　印　壽　杖　庫\nDT 1601: 姚　紫　紅　異　毛　虛　貫\nDT 1603: 刑　刃　哭　貴\nKR 1267: 丑峕(隂)¶\nKR 1268: 文　福　禄　印　壽　杖　庫¶\nKR 1269: 姚　紫　紅　異　毛　虛　貫¶\nKR 1270: 刑　刃　哭　貴¶\nDT 1607: 寅時陰\nDT 1609: 福　祿　印　壽　杖　庫　姚\nDT 1611: 紫　文　異　毛　虛　貫　刑\nDT 1613: 刃　哭　貴　紅\nKR 1271: 寅峕(隂)¶\nKR 1272: 福　禄　印　壽　杖　庫　姚¶\nKR 1273: 紫　文　異　毛　虛　貫　刑¶\nKR 1274: 刃　哭　貴　紅¶\nDT 1657: 子陰\nDT 1659: 祿　印　壽　杖　庫　姚　紫\nDT 1661: 文　福　毛　虛　貫　刑　刃\nDT 1663: 哭　貴　紅　異\nKR 1304: 子(隂)¶\nKR 1305: 禄　印　壽　杖　庫　姚　紫　文¶\nKR 1306: 福　毛　虛　貫　刑　刃　哭　貴¶\nKR 1307: 紅　異¶\nDT 1667: 丑陰\nDT 1669: 印　壽　杖　庫　姚　紫　文\nDT 1671: 福　祿　虛　貫　刑　刃　哭\nDT 1673: 貴\nKR 1308: 丑(隂)¶\nKR 1310: 印　壽　杖　庫　姚　紫　文　福¶\nKR 1311: 禄　虛　貫　刑　刃　哭　貴¶\nDT 1677: 寅陰\nDT 1679: 壽　杖　庫　姚　紫　文　福\nDT 1681: 祿　印　貫　刑　刃　哭　貴\nDT 1683: 紅　異　毛　虛\nKR 1312: 寅(隂)¶\nKR 1313: 壽　杖　庫　姚　紫　文　福　禄¶\nKR 1314: 印　貫　刑　刃　哭　貴　紅　異¶\nKR 1315: 毛　虛¶\nDT 1687: 卯陽\nDT 1689: 杖　庫　姚　紫　文　福　祿\nDT 1691: 印　壽　刑　刃　哭　貴　紅\nDT 1693: 毛　虛　貫　刑\nKR 1316: 卯(陽)¶\nKR 1317: 杖　庫　姚　紫　文　福　禄　印¶\nKR 1318: 壽　刑　刃　哭　貴　紅　異　毛¶\nKR 1319: 虛　貫¶\nDT 1697: 辰陽\nDT 1699: 庫　姚　紫　文　福　祿　印\nDT 1701: 壽　杖　刃　哭　貴　紅　異\nDT 1703: 毛　虛　貫　刑\nKR 1321: 辰(陽)¶\nKR 1322: 庫　姚　紫　文　福　禄　印　壽¶\nKR 1323: 杖　刃　哭　貴　紅　異　毛　虛¶\nKR 1324: 貫　刑¶\nDT 1707: 巳陽\nDT 1709: 姚　紫　文　福　祿　印　壽\nDT 1711: 杖　庫　哭　貴　紅　異　毛\nDT 1713: 虛　貫　刑　刃\nKR 1325: 巳(陽)¶\nKR 1326: 姚　紫　文　福　禄　印　壽　杖¶\nKR 1327: 庫　哭　貴　紅　異　毛　虛　貫¶\nKR 1328: 刑　刃¶\nDT 1717: 午陽\nDT 1719: 紫　文　福　祿　印　壽　杖\nDT 1721: 庫　姚　貴　紅　異　毛　虛\nDT 1723: 貫　刑　刃　哭\nKR 1329: 午(陽)¶\nKR 1332: 紫　文　福　禄　印　壽　杖　庫¶\nKR 1333: 姚　貴　紅　異　毛　虛　貫　刑¶\nKR 1334: 刃　哭¶\nDT 1727: 未陽\nDT 1729: 文　福　祿　印　壽　杖　庫\nDT 1731: 姚　紫　紅　異　毛　虛　貫\nDT 1733: 刑　刃　哭　貴\nKR 1335: 未(陽)¶\nKR 1336: 文　福　禄　印　壽　杖　庫　姚¶\nKR 1337: 紫　紅　異　毛　虛　貫　刑　刃¶\nKR 1338: 哭　貴¶\nDT 1737: 申陽\nDT 1739: 福　祿　印　壽　杖　庫　姚\nDT 1741: 紫　文　異　毛　虛　貫刑\nDT 1743: 刃　刑　貴　紅\nKR 1339: 申(陽)¶\nKR 1340: 福　禄　印　壽　杖　庫　姚　紫¶\nKR 1341: 文　異　毛　虛　貫　刑　刃　刑¶\nKR 1342: 貴　紅¶\nDT 1627: 酉屬陰\nDT 1629: 紫　文　福　祿　印　壽　杖\nDT 1631: 庫　姚　貴　紅　異　毛　虛\nDT 1633: 貫　刑　刃　哭\nKR 1291: 酉(屬/隂)¶\nKR 1292: 紫　文　福　禄　印　壽　杖　庫¶\nKR 1293: 姚　貴　紅　異　毛　虛　貫　刑¶\nKR 1294: 刃　哭¶\nDT 1637: 戌陰\nDT 1639: 文　福　祿　印　壽　杖　庫\nDT 1641: 姚　紫　紅　異　毛　虛　貫\nDT 1643: 刑　刃　哭　貴\nKR 1295: 戌(隂)¶\nKR 1296: 文　福　禄　印　壽　杖　庫　姚¶\nKR 1297: 紫　紅　異　毛　虛　貫　刑　刃¶\nKR 1299: 哭　貴¶\nDT 1647: 亥陰\nDT 1649: 福　祿　印　壽　杖　庫　紅\nDT 1651: 紫　文　異　毛　虛　貫　刑\nDT 1653: 刃　哭　貴　紅\nKR 1300: 亥(隂)¶\nKR 1301: 福　禄印　壽　杖　庫　紅　紫¶\nKR 1302: 文　異毛　虛　貫　刑　刃　哭¶\nKR 1303: 貴　紅¶"
 }

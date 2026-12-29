@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { Chart, LaSoInput, LaSoTuVi, LoaiLaSoInfo, LuanGiaiTuVi, LuanGiaiVanNam, TuyChinhTuVi } from '@tu-binh/engine';
 import {
   layBaoCaoNam,
@@ -51,6 +51,7 @@ export default function App() {
   const [ptn, setPtn] = useState<PhongThuyNamKetQua | null>(null);
   const [loiPtn, setLoiPtn] = useState<string | null>(null);
   const [dangTaiPtn, setDangTaiPtn] = useState(false);
+  const maYeuCau = useRef(0); // bỏ kết quả của yêu cầu cũ khi người dùng thao tác nhanh (mẫu TuViChart) — tăng trước mỗi chuỗi fetch, .then/await phải kiểm ma === maYeuCau.current trước set state
 
   useEffect(() => {
     layDanhMucLaSo()
@@ -61,6 +62,7 @@ export default function App() {
   }, []);
 
   async function submit(f: FormState) {
+    const ma = ++maYeuCau.current;
     setLoading(true);
     setLoi(null);
     setChart(null);
@@ -76,6 +78,7 @@ export default function App() {
     try {
       const input = chuanHoaInput(f);
       const laSo = await layLaSo(input);
+      if (ma !== maYeuCau.current) return; // đã có yêu cầu mới hơn
       setChart(laSo);
       // Luận giải đại vận & lưu niên — chỉ với lá số Tử Bình; nạp nền, không chặn việc hiện lá số
       if (laSo.loai === 'tu-binh') {
@@ -89,62 +92,86 @@ export default function App() {
           loai: 'tu-binh',
         };
         layVanNam(inputTuBinh)
-          .then(setVanNam)
-          .catch((e) => setLoiVanNam((e as Error).message));
+          .then((kq) => {
+            if (ma === maYeuCau.current) setVanNam(kq);
+          })
+          .catch((e) => {
+            if (ma === maYeuCau.current) setLoiVanNam((e as Error).message);
+          });
       }
       // Luận giải Tử Vi Đẩu Số — chỉ với lá số Tử Vi; nạp nền, không chặn việc hiện lá số
       if (laSo.loai === 'tu-vi') {
         layLuanGiaiTuVi({ ...input, loai: 'tu-vi' })
           .then((kq) => {
+            if (ma !== maYeuCau.current) return;
             setLuanGiaiTuVi(kq.luanGiaiTuVi);
             setGiaoKhoa(kq.giaoKhoa ?? null);
           })
-          .catch((e) => setLoiLuanGiaiTuVi((e as Error).message));
+          .catch((e) => {
+            if (ma !== maYeuCau.current) return;
+            setLoiLuanGiaiTuVi((e as Error).message);
+          });
       }
     } catch (e) {
+      if (ma !== maYeuCau.current) return;
       setLoi((e as Error).message);
     } finally {
-      setLoading(false);
+      if (ma === maYeuCau.current) setLoading(false);
     }
   }
 
   /** Đổi tùy chọn của lá số Tử Vi (vd bật Triệt Lộ + Không Vong) → lập lại lá số qua BE */
   async function doiTuyChinhTuVi(tc: TuyChinhTuVi) {
     if (!chart || chart.loai !== 'tu-vi') return;
+    const ma = ++maYeuCau.current;
     setLoading(true);
     setLoi(null);
     try {
-      setChart(await layLaSo({ ...chart.input, tuyChinh: tc }));
+      const laSoMoi = await layLaSo({ ...chart.input, tuyChinh: tc });
+      if (ma !== maYeuCau.current) return; // đã có yêu cầu mới hơn
+      setChart(laSoMoi);
       // Lập lại luận giải Tử Vi với tùy chọn mới (nạp nền, dùng lại input + tuyChinh mới)
       setLuanGiaiTuVi(null);
       setLoiLuanGiaiTuVi(null);
       setGiaoKhoa(null);
       layLuanGiaiTuVi(chart.input, tc)
         .then((kq) => {
+          if (ma !== maYeuCau.current) return;
           setLuanGiaiTuVi(kq.luanGiaiTuVi);
           setGiaoKhoa(kq.giaoKhoa ?? null);
         })
-        .catch((e) => setLoiLuanGiaiTuVi((e as Error).message));
+        .catch((e) => {
+          if (ma !== maYeuCau.current) return;
+          setLoiLuanGiaiTuVi((e as Error).message);
+        });
     } catch (e) {
+      if (ma !== maYeuCau.current) return;
       setLoi((e as Error).message);
     } finally {
-      setLoading(false);
+      if (ma === maYeuCau.current) setLoading(false);
     }
   }
 
   /** Luận lưu niên Tử Vi cho một năm khác (ô nhập trong khối "Lưu niên" của luận giải Tử Vi) */
   function xemNamLuanGiaiTuVi(nam: number) {
     if (!chart || chart.loai !== 'tu-vi') return;
+    const ma = ++maYeuCau.current;
     const tuyChinh = (chart.input as LaSoTuVi['input'] & { tuyChinh?: TuyChinhTuVi }).tuyChinh;
     setDangTaiLuanGiaiTuVi(true);
     setLoiLuanGiaiTuVi(null);
     layLuanGiaiTuVi(chart.input, tuyChinh, nam)
       .then((kq) => {
+        if (ma !== maYeuCau.current) return;
         setLuanGiaiTuVi(kq.luanGiaiTuVi);
         setGiaoKhoa(kq.giaoKhoa ?? null);
       })
-      .catch((e) => setLoiLuanGiaiTuVi((e as Error).message))
-      .finally(() => setDangTaiLuanGiaiTuVi(false));
+      .catch((e) => {
+        if (ma !== maYeuCau.current) return;
+        setLoiLuanGiaiTuVi((e as Error).message);
+      })
+      .finally(() => {
+        if (ma === maYeuCau.current) setDangTaiLuanGiaiTuVi(false);
+      });
   }
 
   async function lapBaoCao() {
@@ -164,12 +191,19 @@ export default function App() {
   /** Nạp bảng hướng năm cho `nam` — chỉ chạy khi đã có lá số (BE nhận input để thêm khối cá nhân) */
   function taiPhongThuy(nam: number) {
     if (!chart) return;
+    const ma = ++maYeuCau.current;
     setDangTaiPtn(true);
     setLoiPtn(null);
     layPhongThuyNam(chart.input, nam)
-      .then(setPtn)
-      .catch((e) => setLoiPtn((e as Error).message))
-      .finally(() => setDangTaiPtn(false));
+      .then((kq) => {
+        if (ma === maYeuCau.current) setPtn(kq);
+      })
+      .catch((e) => {
+        if (ma === maYeuCau.current) setLoiPtn((e as Error).message);
+      })
+      .finally(() => {
+        if (ma === maYeuCau.current) setDangTaiPtn(false);
+      });
   }
 
   /** Người dùng mở/gập khối phong thủy năm — mở lần đầu mới gọi API */

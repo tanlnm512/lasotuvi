@@ -1213,12 +1213,19 @@ export function buildLuanGiaiVanNam(chart: Chart): LuanGiaiVanNam {
         const cachCuu: string[] = [];
         let cuuChe: string | null = null;
         let cuuHop: string | null = null;
-        for (const x of [chart.tuTru.nien.can, chart.tuTru.nguyet.can, chart.tuTru.thoi.can, canVan]) {
+        // đợt 13 — tách nguồn cứu: 3 trụ gốc trước, can đại vận sau (nhãn phải nói đúng dữ kiện)
+        let cuuCheNguonVan = false;
+        for (const x of [chart.tuTru.nien.can, chart.tuTru.nguyet.can, chart.tuTru.thoi.can]) {
           if (x === nhatCan) continue;
           if (!cuuChe && hanhKhac(canNguHanh(x)) === hanhNhatCan) cuuChe = x;
           if (!cuuHop && quanHeCan(x, canNam) === 'nguHop') cuuHop = x;
         }
-        if (cuuChe) cachCuu.push(`trụ gốc có can ${cuuChe} khắc chế nhật can`);
+        if (!cuuChe && canVan !== nhatCan && hanhKhac(canNguHanh(canVan)) === hanhNhatCan) {
+          cuuChe = canVan;
+          cuuCheNguonVan = true;
+        }
+        if (!cuuHop && quanHeCan(canVan, canNam) === 'nguHop') cuuHop = canVan;
+        if (cuuChe) cachCuu.push(cuuCheNguonVan ? `đại vận có can ${cuuChe} khắc chế nhật can` : `trụ gốc có can ${cuuChe} khắc chế nhật can`);
         if (cuuHop) cachCuu.push(`có can ${cuuHop} hợp với can năm`);
         const amDuongNhat = canAmDuong(nhatCan);
         doanNam.push(

@@ -20,15 +20,17 @@ describe('Thân Cường/Nhược — phương pháp heuristic có cấu hình �
     }
   });
 
-  it('fixture-chinh (Canh sinh mùa Hạ, trạng thái tử) phải thân nhược', () => {
+  it('fixture-chinh (Canh sinh mùa Hạ, trạng thái tử): 4/4 chi có Thổ ấn + tỷ can → CÂN BẰNG, dụng thần bổ Mộc', () => {
+    // Đợt 13 sửa lỗi than-cuong-nhuoc đắc địa (đếm nhầm Thủy tiết tả làm trợ) + dung-than nhược
+    // (dùng tiết tả thay Ấn): Canh Kim tử (đắc lệnh 0) NHƯNG Ngọ/Tỵ/Mùi tàng Kỷ + Thìn tàng Mậu
+    // = Thổ ấn sinh Kim ở cả 4 chi (đắc địa 0.8) + Canh/Tân tỷ can (0.67) → điểm 0.44 = cân bằng.
     const fx = (vectors.fixtures as Fixture[]).find((f) => f.id === 'fixture-chinh')!;
     const c = chartOf(fx);
-    // Nhật can Canh (Kim) mùa Hạ: Kim tử → đắc lệnh 0; đắc thế có Canh/Tân trợ nhưng không đủ
     expect(c.vuongTuong.trangThai).toBe('tử');
-    expect(c.thanCuongNhuoc.verdict).toBe('nhuoc');
-    expect(c.dungThan.verdict).toBe('nhuoc');
-    // dụng thần nhược phải thuộc nhóm sinh phù/tỷ kiếp (Kim hoặc Thủy sinh Kim)
-    expect(['Kim', 'Thủy']).toContain(c.dungThan.dungThan);
+    expect(c.thanCuongNhuoc.verdict).toBe('can_bang');
+    expect(c.dungThan.verdict).toBe('can_bang');
+    // dụng thần cân bằng = bổ hành khiếm (mật độ thấp nhất) — Mộc
+    expect(c.dungThan.dungThan).toBe('Mộc');
   });
 
   it('quy tắc dụng thần khai báo METHOD-HEURISTIC để không bị hiểu nhầm là bảng kinh điển', () => {

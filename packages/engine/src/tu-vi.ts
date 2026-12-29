@@ -175,6 +175,7 @@ export function buildLaSoTuVi(input: ChartInput, tuyChinh: TuyChinhTuVi = {}): L
 
   return {
     loai: 'tu-vi',
+    gioChuanHoa: t.h, // đợt 13 — giờ đã chuẩn hóa +7 (input.hour là giờ thô theo tz)
     input: { ...input, ngayDuong: solar.toYmdHms(), ngayAm: amThangStr },
     namCanChi,
     menhCung: { chi: menhChi, can: menhCan },

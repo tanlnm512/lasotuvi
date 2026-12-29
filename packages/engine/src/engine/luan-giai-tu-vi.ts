@@ -471,7 +471,7 @@ function doiChieuDieuKien(d: DoanLuanTuVi, cung: CungTuVi): string[] {
   }
 
   // 3) độ sáng: câu có nói 庙/旺/陷… thì báo mức độ sáng (từ lá số) của từng sao của đoạn đang ở cung
-  const veDoSang = [...new Set(t.match(/入庙旺|庙旺|不得地|得地|利益|和平|[入落坐守居]?庙|陷[地宫]?|旺/g) ?? [])];
+  const veDoSang = [...new Set(t.match(/入庙旺|庙旺|不得地|得地|利益|和平|平和|[入落坐守居]?庙|陷[地宫]?|旺/g) ?? [])]; // đợt 13 — thêm 平和 (3 câu nhóm C ghi 平和 bị sót vế độ sáng)
   if (veDoSang.length) {
     for (const khoa of d.sao) {
       for (const ten of TU_VI_LUAN.anhXaSao[khoa] ?? []) {

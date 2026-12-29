@@ -334,6 +334,12 @@ Sự cố đã xử lý (để không lặp): 27–28/12 thư mục memory của
 - **Sort toàn bộ theo id làm xáo thứ tự đoạn cũ**: 43 đoạn đợt 8B bị sắp lại theo mã Unicode thay vì thứ tự sách (kết quả từng nhóm không đổi nhưng file thì khác). Thêm đoạn mới vào data có thứ tự phải GIỮ thứ tự gốc của đoạn cũ, chỉ sắp theo số cho đoạn mới.
 - Quy tắc kiểm chính tả "chi 子 = Tý" viết bằng `\bTí\b` trong JS khớp nhầm "Tính" (biên từ của JS chỉ tính ASCII) — dùng `(?<![\p{L}])…(?![\p{L}])` với cờ `u`.
 
+**Đợt 13 — audit src (29/12/2026, 22 finding → đã xử lý)**
+- **2 P1 dụng thần cùng chiều sinh SAI**: `dung-than.ts` nhánh thân nhược + `than-cuong-nhuoc.ts` đắc địa dùng `hanhSinhRa(hanhCan)` (hành NHẬT CAN sinh ra — tiết tả) thay vì hành SINH RA nhật can (Ấn) — ngược chính khungQuyTac của data. Bài học: biến tên `hanhSinhCan` dễ hiểu ngược chiều — thêm hàm suy ngược `hanhSinhChoCan` có tên tường minh; test fixture từng neo kết quả lỗi (bình luận "Thủy sinh Kim" sai bản thân nó) — khi sửa lỗi logic phải soi lại cả test neo.
+- **Giờ THÔ vs giờ chuẩn hóa +7**: `lsv.input.hour` là giờ thô theo tz; mọi tính "theo giờ sinh" ngoài khung an sao (dot8, dot7 chiGioSinh/ngayDem, phi-tinh) phải dùng `lsv.gioChuanHoa` (đợt 13 thêm vào LaSoTuVi). tz=7 hai bên trùng nên lỗi chỉ lộ khi tz≠7.
+- **Thiết kế (không đổi)**: giờ trụ Tử Bình đánh giá trên khung +7 sau khi dịch từ tz — chỉ đúng mặc định tz=7; tz≠7 là giới hạn đã ghi (đối tượng muốn giờ địa phương nơi sinh cần phần mở rộng sau). Cảnh báo tiết khí so trên khung +8 (đã quy đổi nowMs +1h).
+- **Audit phải có `bangChung` trace** (đầu vào → kỳ vọng → thực tế) — 3 agent audit đợt 13 báo 22 finding, phiên chính triage: P1×2 + P2×3 + P3×9 sửa; báo cáo sai có chứng minh phản bác bị bỏ.
+
 **Dữ liệu & trích dẫn**
 - Số dòng bản thảo phải đếm bằng `split('\n')`, **không dùng `splitlines()`** (ký tự sang trang `\f` của pdftotext làm báo "số dòng SAI" oan).
 - Bản Wikisource xuống dòng giữa chừng, in đậm `'''…'''`, dùng `-{}-`, `{{另|A|B}}`, `{{*|…}}` → so chuỗi sau khi bỏ khoảng trắng và markup; đếm dòng bằng offset gốc.

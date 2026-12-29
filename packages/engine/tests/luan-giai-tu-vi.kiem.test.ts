@@ -147,10 +147,12 @@ describe('Các cung khác — kỳ vọng suy tay', () => {
     expect(c.laMenh).toBe(false);
     expect(ids(c.doan)).toEqual(['c_Tật Ách_左辅', 'c_Tật Ách_右弼', 'c_Tật Ách_chung_1']);
     const dk = c.doan[0].dieuKien!;
-    expect(dk).toHaveLength(3);
-    expect(dk.every((x) => x.endsWith('→ không áp'))).toBe(true);
-    expect(dk.map((x) => x.match(/「([^…]*)…」/)![1])).toEqual(['见羊陀', '见火铃', '见空劫']);
+    // đợt 13: regex độ sáng thêm 平和 → câu 左辅独守平和 có thêm vế độ sáng (trước đây bị sót)
+    expect(dk).toHaveLength(4);
+    expect(dk.slice(0, 3).every((x) => x.endsWith('→ không áp'))).toBe(true);
+    expect(dk.slice(0, 3).map((x) => x.match(/「([^…]*)…」/)![1])).toEqual(['见羊陀', '见火铃', '见空劫']);
     expect(dk[2]).toContain('Địa Không + Địa Kiếp');
+    expect(dk[3]).toContain('vế độ sáng 「平和」');
     expect(c.doan[0].chuDe).toContain('cung Tật Ách (Sửu)');
   });
 

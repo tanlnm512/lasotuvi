@@ -134,7 +134,7 @@ describe('Luận giải chi tiết — cấu trúc và nội dung', () => {
     const c = chartOf(fx);
     const muc = c.luanGiai.find((d) => d.chuDe.includes('Thân cường/nhược'));
     expect(muc).toBeDefined();
-    expect(muc!.vanBan).toContain('NHƯỢC');
+    expect(muc!.vanBan).toContain('CÂN BẰNG'); // đợt 13: đắc địa đếm đúng Ấn Thổ ở 4 chi → cân bằng (trước đây neo lỗi nhược)
     expect(muc!.vanBan).toContain(c.dungThan.dungThan);
     expect(muc!.vanBan).toContain('định hướng');
   });

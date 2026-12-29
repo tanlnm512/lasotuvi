@@ -121,7 +121,7 @@ export function chiGioCuaGio(gio: number): string {
 // ==================== chay() của oracle — mọi hàm thuần theo giờ sinh của lá số ====================
 
 export function buildLuanDot8Dao(lsv: LaSoTuVi): KetQuaDot8Dao {
-  const gio = lsv.input.hour;
+  const gio = lsv.gioChuanHoa ?? lsv.input.hour; // đợt 13 — giờ chuẩn hóa +7 (trước đây dùng giờ THÔ, lệch khi tz ≠ 7)
   if (!Number.isInteger(gio) || gio < 0 || gio > 23) throw new Error(`giờ sinh phải là số nguyên 0–23 (nhận ${gio})`);
   const chi = chiGioCuaGio(gio);
   const kq: KetQuaDot8Dao = { chiGio: chi, gioSinh: gio, thoiKe: [], menhTinhGio: [], thamKhao: [], sach2: [] };

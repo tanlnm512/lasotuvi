@@ -110,6 +110,26 @@ export function tuongTacGiuaCacChi(chi4: string[]): LuanGiaiDoan[] {
       });
     }
   }
+  // đợt 13 — cặp hình NẰM TRONG bộ ba hình (Dần–Tỵ, Tỵ–Thân, Thân–Dần, Sửu–Tuất, Tuất–Mùi, Mùi–Sửu):
+  // trước đây chỉ nêu tự hình + hình vô lễ, các cặp này không bao giờ được nêu dù note data cam kết đủ.
+  const boBaHinh = (TUONG_TAC_CHI_RULES.lucHinh as { boBaHinh?: Array<{ bo: string[]; ten: string }> }).boBaHinh ?? [];
+  const daBaoHinh = new Set(doan.map((d) => d.chuDe));
+  for (const bo of boBaHinh) {
+    if (bo.bo.length !== 3) continue;
+    for (const [a, b] of cacCap) {
+      if (bo.bo.includes(a) && bo.bo.includes(b)) {
+        const chuDe = `Hình ${a} — ${b} (bộ ${bo.bo.join(' ')} — ${bo.ten})`;
+        if (daBaoHinh.has(chuDe)) continue;
+        daBaoHinh.add(chuDe);
+        doan.push({
+          chuDe,
+          vanBan: `${a} và ${b} cùng nằm trong bộ ba hình vô ân ${bo.bo.join(' — ')} (${bo.ten}) theo bảng tương tác địa chi.`,
+          ruleId: 'tuong-tac-chi/lucHinh',
+          loai: 'data',
+        });
+      }
+    }
+  }
 
   return doan;
 }

@@ -1136,7 +1136,7 @@ function dg(b: BoDem, d: DkLuat, goc: CungTuVi, ctx: LuuNienTuViKetQua | null): 
     return [dung, `chi năm sinh nhắc: ${chi.join(', ')} — lá số ${chiSinh} (${dung ? 'khớp' : 'không khớp'})`, []];
   }
   if (k === 'chiGioSinh') {
-    const chiGio = chiGioCuaGio(b.lsv.input.hour); // cùng cách an Văn Xương/Văn Khúc: 23:00–00:59 = Tý …
+    const chiGio = chiGioCuaGio(b.lsv.gioChuanHoa ?? b.lsv.input.hour); // cùng cách an Văn Xương/Văn Khúc: 23:00–00:59 = Tý …
     const chi = d.chi ?? [];
     const dung = chi.includes(chiGio);
     return [dung, `chi giờ sinh nhắc: ${chi.join(', ')} — lá số ${chiGio} (${dung ? 'khớp' : 'không khớp'})`, []];
@@ -1242,12 +1242,12 @@ function dg(b: BoDem, d: DkLuat, goc: CungTuVi, ctx: LuuNienTuViKetQua | null): 
     ];
   }
   if (k === 'ngayDem') {
-    const laNgay = ngayHayDem(b.lsv.input.hour) === 'ngay';
+    const laNgay = ngayHayDem(b.lsv.gioChuanHoa ?? b.lsv.input.hour) === 'ngay';
     const loai = d.loai as string;
     const dung = loai === 'ngay' === laNgay;
     return [
       dung,
-      `sinh ban ${laNgay ? 'ngày' : 'đêm'}: giờ ${chiGioCuaGio(b.lsv.input.hour)} (${laNgay ? 'Mão–Thân' : 'Dậu–Dần'}); câu đòi ${loai === 'ngay' ? '昼生 (sinh ban ngày)' : '夜生 (sinh ban đêm)'} (${dung ? 'khớp' : 'không khớp'})`,
+      `sinh ban ${laNgay ? 'ngày' : 'đêm'}: giờ ${chiGioCuaGio(b.lsv.gioChuanHoa ?? b.lsv.input.hour)} (${laNgay ? 'Mão–Thân' : 'Dậu–Dần'}); câu đòi ${loai === 'ngay' ? '昼生 (sinh ban ngày)' : '夜生 (sinh ban đêm)'} (${dung ? 'khớp' : 'không khớp'})`,
       [],
     ];
   }
