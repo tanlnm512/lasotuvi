@@ -514,7 +514,9 @@ describe('Tử Vi toàn tập — data', () => {
       'menh-than-chu.json', 'do-sang.json', 'tieu-han-luu-dieu.json', 'dau-quan-luu-thang.json', 'luan-giai.json', 'luan-giai-dot7.json', 'luan-giai-dot8-dao.json',
       // đợt 9: vòng 12 giai đoạn theo ngũ hành nạp âm + ngũ hành từng sao (generator nap-am-truong-sinh.py, tu-vi-ngu-hanh-sao.py — cắt máy từ bản thảo đã lưu)
       'nap-am-truong-sinh.json', 'ngu-hanh-sao.json',
-      'thap-bat-phi-tinh.json'];   // đợt 9: lá số 十八飛星 (generator tu-vi-thap-bat-phi-tinh.py — cắt máy từ 續道藏本 + bản in)
+      'thap-bat-phi-tinh.json',   // đợt 9: lá số 十八飛星 (generator tu-vi-thap-bat-phi-tinh.py — cắt máy từ 續道藏本 + bản in)
+      'giao-khoa.json',   // đợt 11: giáo khoa bổ ngữ cảnh từng cung (generator bo-sung-giao-khoa-dot11.py — cắt máy giáo trình + 卷二)
+      'luan-han-quan-3.json'];   // đợt 11: luận hạn 《全書》卷三 — THAM KHẢO, không đánh giá (cutter tu-vi-dot11-luan-han.py)
     expect(readdirSync(thuMucData).filter((f) => f.endsWith('.json')).sort()).toEqual([...cacFile].sort());
     for (const f of cacFile) {
       const src = docJson(join(thuMucData, f)).source;

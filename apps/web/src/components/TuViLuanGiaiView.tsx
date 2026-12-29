@@ -11,6 +11,7 @@ import type {
   ThamKhaoSaoTuVi,
   TrangThaiLuanTuVi,
 } from '@tu-binh/engine';
+import type { GiaoKhoaTuVi } from '../api';
 
 /** Chip của một sao trong luận giải: tên + độ sáng + hóa (độ sáng/hóa chỉ hiện khi bảng cổ thư có) */
 function ChipSao({ s }: { s: SaoOLuanGiai }): ReactElement {
@@ -82,8 +83,62 @@ function SaoDong({ sao }: { sao: SaoOLuanGiai[] }): ReactElement | null {
   return <span className="tvl-sao">{sao.map((s) => s.ten).join(' · ')}</span>;
 }
 
-/** Một cung trong "Mười hai cung" — Mệnh và Thân mở sẵn */
-function CungKhoc({ cung }: { cung: LuanGiaiCungTuVi }): ReactElement {
+/** Khối giáo khoa của một cung (đợt 11) — <details> MẶC ĐỊNH ĐÓNG, chỉ hiện khi BE trả `giaoKhoa` cho cung này:
+ *  bên trong danh sách ý nghĩa + nguyên tắc hai (+ dịch tham khảo nếu có); thiếu mọi dữ liệu thì ẩn cả khối */
+function GiaoKhoaCungKhoc({
+  tenCung,
+  chi,
+  giaoKhoa,
+}: {
+  tenCung: string;
+  chi: string;
+  giaoKhoa?: GiaoKhoaTuVi | null;
+}): ReactElement | null {
+  // Khóa của record do BE đặt: dò tên cung trước, thiếu thì dò theo chi — không có dữ liệu nào thì ẩn
+  const g = giaoKhoa?.[tenCung] ?? giaoKhoa?.[chi] ?? null;
+  const yNghia = Array.isArray(g?.yNghia) ? g.yNghia : [];
+  const nguyenTacHai = Array.isArray(g?.nguyenTacHai) ? g.nguyenTacHai : [];
+  const dich = Array.isArray(g?.dich) ? g.dich : [];
+  if (yNghia.length === 0 && nguyenTacHai.length === 0 && dich.length === 0) return null;
+  return (
+    <details className="tvl-muc tvl-giao-khoa">
+      <summary>Ý nghĩa cung {tenCung} — giáo khoa</summary>
+      {yNghia.length > 0 && (
+        <>
+          <div className="tvl-tieu-muc">Ý nghĩa ({yNghia.length})</div>
+          <ul className="tvl-dieu-kien">
+            {yNghia.map((y, i) => (
+              <li key={i}>{y}</li>
+            ))}
+          </ul>
+        </>
+      )}
+      {nguyenTacHai.length > 0 && (
+        <>
+          <div className="tvl-tieu-muc">Nguyên tắc hai ({nguyenTacHai.length})</div>
+          <ul className="tvl-dieu-kien">
+            {nguyenTacHai.map((n, i) => (
+              <li key={i}>{n}</li>
+            ))}
+          </ul>
+        </>
+      )}
+      {dich.length > 0 && (
+        <>
+          <div className="tvl-tieu-muc">Dịch tham khảo ({dich.length})</div>
+          <ul className="tvl-dieu-kien">
+            {dich.map((d, i) => (
+              <li key={i}>{d}</li>
+            ))}
+          </ul>
+        </>
+      )}
+    </details>
+  );
+}
+
+/** Một cung trong "Mười hai cung" — Mệnh và Thân mở sẵn; đợt 11: khối giáo khoa trước phần luận của mỗi cung */
+function CungKhoc({ cung, giaoKhoa }: { cung: LuanGiaiCungTuVi; giaoKhoa?: GiaoKhoaTuVi | null }): ReactElement {
   const moSan = cung.laMenh || cung.laThan;
   return (
     <details className="tvl-cung" open={moSan}>
@@ -95,6 +150,7 @@ function CungKhoc({ cung }: { cung: LuanGiaiCungTuVi }): ReactElement {
         {cung.laThan && <span className="vn-chip">Thân</span>}
         <SaoDong sao={cung.sao} />
       </summary>
+      <GiaoKhoaCungKhoc tenCung={cung.tenCung} chi={cung.chi} giaoKhoa={giaoKhoa} />
       {(cung.doan.length > 0 || (cung.doanDot7?.length ?? 0) > 0) && (
         <div className="tvl-cung-than">
           {cung.doan.map((d, i) => (
@@ -399,6 +455,7 @@ export function TuViLuanGiaiView({
   namHienTai,
   dangTai = false,
   onXemNam,
+  giaoKhoa,
 }: {
   luanGiai: LuanGiaiTuVi | null;
   loi: string | null;
@@ -408,6 +465,8 @@ export function TuViLuanGiaiView({
   dangTai?: boolean;
   /** Nạp luận giải cho một năm lưu niên — App giữ việc gọi API */
   onXemNam?: (nam: number) => void;
+  /** Giáo khoa theo tên cung (đợt 11) — BE chưa có khóa `giaoKhoa` thì undefined, khối giáo khoa tự ẩn */
+  giaoKhoa?: GiaoKhoaTuVi | null;
 }): ReactElement | null {
   const [namNhap, setNamNhap] = useState(namHienTai);
   if (loi) {
@@ -484,7 +543,7 @@ export function TuViLuanGiaiView({
 
       <h3>Mười hai cung</h3>
       {luanGiai.cacCung.map((c) => (
-        <CungKhoc key={`${c.tenCung}-${c.chi}`} cung={c} />
+        <CungKhoc key={`${c.tenCung}-${c.chi}`} cung={c} giaoKhoa={giaoKhoa} />
       ))}
 
       <h3>Đại hạn</h3>

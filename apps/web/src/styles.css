@@ -1259,6 +1259,17 @@ h3 {
 .vn-van-thang details { margin: 6px 0; }
 .vn-van-thang details > summary { font-size: 0.86rem; }
 
+/* Đợt 11 — hai cột tốt/xấu của vận tháng + câu khuyến nghị (.vn-) */
+.vn-hai-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px 14px;
+  margin: 8px 0 4px;
+}
+.vn-hai-cot-mot { min-width: 0; }
+@media (max-width: 720px) { .vn-hai-cot { grid-template-columns: 1fr; } }
+.vn-khuyen-nghi { margin: 4px 0 0; font-size: 0.76rem; font-style: italic; color: var(--ink-nhat); }
+
 /* Đợt 10 — khối "Luận lưu tháng" trên lá số Tử Vi (dùng lại .tvl-muc, không thêm kiểu riêng) */
 
 /* ---- Phong thủy năm — hướng năm (.ptn-) ---- */

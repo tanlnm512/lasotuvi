@@ -416,4 +416,6 @@ export interface LuanGiaiTuVi {
     sach2: DoanTuVi[];
     quyUoc: string[];
   };
+  /** Đợt 11 — giáo khoa bổ ngữ cảnh (data/tu-vi/giao-khoa.json): ý nghĩa + nguyên tắc từng cung, KHÔNG tham gia tính */
+  giaoKhoa?: Record<string, { yNghia: string[]; nguyenTacHai?: string[]; dich?: string[]; [k: string]: unknown }>;
 }

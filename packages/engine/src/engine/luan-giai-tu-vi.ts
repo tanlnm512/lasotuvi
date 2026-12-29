@@ -20,6 +20,7 @@ import type {
 import { CAN, CHI } from './rules';
 import type { CungTuVi, LaSoTuVi, LuuNienTuViKetQua } from '../tu-vi/types';
 import { luuNienTuVi } from '../tu-vi/luu-nien';
+import { GIAO_KHOA } from '../tu-vi/giao-khoa'; // đợt 11 — giáo khoa bổ ngữ cảnh (hiển thị, không tính)
 import tuViLuanJson from '../../data/tu-vi/luan-giai.json';
 import { buildLuanDot7 } from './luan-giai-tu-vi-dot7';
 import type { DoanGocDot7 } from './luan-giai-tu-vi-dot7';
@@ -743,5 +744,7 @@ export function buildLuanGiaiTuVi(lsv: LaSoTuVi, cacNam: number[] = []): LuanGia
       sach2: dot8Dao.sach2.map(lapDoanDot8Dao),
       quyUoc: DOT8DAO_DATA.quyUoc,
     },
+    // đợt 11 — giáo khoa bổ ngữ cảnh từng cung (xemtuong-style: dạy trước, luận sau); dữ liệu tĩnh từ data
+    giaoKhoa: GIAO_KHOA,
   };
 }

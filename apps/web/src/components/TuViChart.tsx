@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react';
 import type { CheDoThangNhuan, KieuLuuThang, LaSoTuVi, LuuNienTuViKetQua, NhomSao, SaoTatCa, TuyChinhTuVi } from '@tu-binh/engine';
-import { layLuuNienTuVi, type KetQuaLuuNgay, type LuuThangLuanMuc, type ThemLuuNgay } from '../api';
+import { layLuuNienTuVi, type KetQuaLuuNgay, type LuanHanThamKhaoMuc, type LuuThangLuanMuc, type ThemLuuNgay } from '../api';
 
 /**
  * Lá số Tử Vi bố trí 4×4 kiểu truyền thống: 12 cung quanh rìa,
@@ -60,6 +60,8 @@ export function TuViChart({ lsv, onDoiTuyChinh }: { lsv: LaSoTuVi; onDoiTuyChinh
   const [nhuanChon, setNhuanChon] = useState(false); // ngày cần xem thuộc tháng nhuận của năm lưu niên
   const [luuNgay, setLuuNgay] = useState<KetQuaLuuNgay | null>(null);
   const [luuThangLuan, setLuuThangLuan] = useState<LuuThangLuanMuc[] | null>(null);
+  // Luận hạn tham khảo (đợt 11 — 《全書》卷三): BE chưa có khóa `luanHanThamKhao` thì null → khối tự ẩn
+  const [luanHanThamKhao, setLuanHanThamKhao] = useState<LuanHanThamKhaoMuc[] | null>(null);
   const [dangTai, setDangTai] = useState(false);
   const [loi, setLoi] = useState('');
   const maYeuCau = useRef(0); // bỏ kết quả của yêu cầu cũ khi người dùng đổi số nhanh
@@ -92,11 +94,13 @@ export function TuViChart({ lsv, onDoiTuyChinh }: { lsv: LaSoTuVi; onDoiTuyChinh
       setLuuNien(kq.luuNien);
       setLuuNgay(kq.luuNgay ?? null);
       setLuuThangLuan(kq.luuThangLuan ?? null);
+      setLuanHanThamKhao(kq.luanHanThamKhao ?? null);
     } catch (e) {
       if (ma !== maYeuCau.current) return;
       setLuuNien(null);
       setLuuNgay(null);
       setLuuThangLuan(null);
+      setLuanHanThamKhao(null);
       setLoi((e as Error).message);
     } finally {
       if (ma === maYeuCau.current) setDangTai(false);
@@ -258,6 +262,29 @@ export function TuViChart({ lsv, onDoiTuyChinh }: { lsv: LaSoTuVi; onDoiTuyChinh
             </details>
           )}
         </div>
+      )}
+
+      {luanHanThamKhao && luanHanThamKhao.length > 0 && (
+        <details className="tvl-muc tv-luan-han-tham-khao">
+          <summary>Luận hạn — tham khảo (《全書》卷三) ({luanHanThamKhao.length} đoạn)</summary>
+          {luanHanThamKhao.map((m, i) => (
+            <div key={m.id ?? `lh-${i}`} className="vn-doan">
+              <div className="tvl-dau">
+                {/* đợt 11 — chỉ tô màu cát/hung; đoạn TRUNG không tô màu */}
+                {m.tone === 'cat' && <span className="vn-the vn-the--cat">cát</span>}
+                {m.tone === 'hung' && <span className="vn-the vn-the--hung">hung</span>}
+                {m.tone !== 'cat' && m.tone !== 'hung' && <span className="muted">trung</span>}
+                {m.chuong && <span className="tvl-sao">{m.chuong}</span>}
+              </div>
+              {m.dich && <p>{m.dich}</p>}
+              {m.chuHan && (
+                <p lang="zh" className="tvl-sao">
+                  {m.chuHan}
+                </p>
+              )}
+            </div>
+          ))}
+        </details>
       )}
 
       <div className="tv-grid">

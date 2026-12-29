@@ -9,6 +9,7 @@ import {
   layVanNam,
   type KetQuaBaoCaoNam,
   type PhongThuyNamKetQua,
+  type GiaoKhoaTuVi,
 } from './api';
 import { BaoCaoNamView } from './components/BaoCaoNamView';
 import { InputForm, chuanHoaInput, type FormState } from './components/InputForm';
@@ -42,6 +43,8 @@ export default function App() {
   const [luanGiaiTuVi, setLuanGiaiTuVi] = useState<LuanGiaiTuVi | null>(null);
   const [loiLuanGiaiTuVi, setLoiLuanGiaiTuVi] = useState<string | null>(null);
   const [dangTaiLuanGiaiTuVi, setDangTaiLuanGiaiTuVi] = useState(false);
+  // Giáo khoa theo tên cung (đợt 11) — BE chưa có khóa `giaoKhoa` trong response thì null, khối giáo khoa tự ẩn
+  const [giaoKhoa, setGiaoKhoa] = useState<GiaoKhoaTuVi | null>(null);
   // Phong thủy năm (年神方位) — chỉ nạp khi người dùng mở khối trong tab Lập lá số
   const [ptnMo, setPtnMo] = useState(false);
   const [ptnNam, setPtnNam] = useState<number>(NAM_HIEN_TAI);
@@ -66,6 +69,7 @@ export default function App() {
     setLoiVanNam(null);
     setLuanGiaiTuVi(null);
     setLoiLuanGiaiTuVi(null);
+    setGiaoKhoa(null);
     setPtnMo(false);
     setPtn(null);
     setLoiPtn(null);
@@ -91,7 +95,10 @@ export default function App() {
       // Luận giải Tử Vi Đẩu Số — chỉ với lá số Tử Vi; nạp nền, không chặn việc hiện lá số
       if (laSo.loai === 'tu-vi') {
         layLuanGiaiTuVi({ ...input, loai: 'tu-vi' })
-          .then(setLuanGiaiTuVi)
+          .then((kq) => {
+            setLuanGiaiTuVi(kq.luanGiaiTuVi);
+            setGiaoKhoa(kq.giaoKhoa ?? null);
+          })
           .catch((e) => setLoiLuanGiaiTuVi((e as Error).message));
       }
     } catch (e) {
@@ -111,8 +118,12 @@ export default function App() {
       // Lập lại luận giải Tử Vi với tùy chọn mới (nạp nền, dùng lại input + tuyChinh mới)
       setLuanGiaiTuVi(null);
       setLoiLuanGiaiTuVi(null);
+      setGiaoKhoa(null);
       layLuanGiaiTuVi(chart.input, tc)
-        .then(setLuanGiaiTuVi)
+        .then((kq) => {
+          setLuanGiaiTuVi(kq.luanGiaiTuVi);
+          setGiaoKhoa(kq.giaoKhoa ?? null);
+        })
         .catch((e) => setLoiLuanGiaiTuVi((e as Error).message));
     } catch (e) {
       setLoi((e as Error).message);
@@ -128,7 +139,10 @@ export default function App() {
     setDangTaiLuanGiaiTuVi(true);
     setLoiLuanGiaiTuVi(null);
     layLuanGiaiTuVi(chart.input, tuyChinh, nam)
-      .then(setLuanGiaiTuVi)
+      .then((kq) => {
+        setLuanGiaiTuVi(kq.luanGiaiTuVi);
+        setGiaoKhoa(kq.giaoKhoa ?? null);
+      })
       .catch((e) => setLoiLuanGiaiTuVi((e as Error).message))
       .finally(() => setDangTaiLuanGiaiTuVi(false));
   }
@@ -227,6 +241,7 @@ export default function App() {
             namHienTai={NAM_HIEN_TAI}
             dangTai={dangTaiLuanGiaiTuVi}
             onXemNam={xemNamLuanGiaiTuVi}
+            giaoKhoa={giaoKhoa}
           />
         </>
       ) : chart ? (

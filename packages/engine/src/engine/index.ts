@@ -63,6 +63,9 @@ export {
   type Vong,
 } from '../tu-vi';
 export { buildLaSoPhiTinh, type LaSoPhiTinh, type CungPhiTinh } from '../tu-vi/phi-tinh'; // đợt 9b — lá số 十八飛星 (Thập Bát Phi Tinh)
+export { khuyenNghiCuaDoan, type ToneKhuyenNghi } from '../tu-vi/khuyen-nghi';
+export { GIAO_KHOA, XEP_HANG_SAO, giaoKhoaCung, type GiaoKhoaCung } from '../tu-vi/giao-khoa'; // đợt 11 — giáo khoa bổ ngữ cảnh
+export { LUAN_HAN_QUAN_3, luanHanThamKhao, type DoanLuanHan } from '../tu-vi/luan-han-quan-3'; // đợt 11 — luận hạn 《全書》卷三 (tham khảo) // đợt 11 — bảng mẫu câu khuyến nghị theo tone + nhóm chủ đề (mẫu do người lập bảng đặt, xem ghi chú METHOD-HEURISTIC trong module)
 export {
   dauQuanCuaNam,
   anLuuTinhViet,

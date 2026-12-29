@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { ReactElement } from 'react';
-import { VAN_NAM_LUAN } from '@tu-binh/engine';
+import { VAN_NAM_LUAN, khuyenNghiCuaDoan } from '@tu-binh/engine';
 import type {
   ChartInput,
   DoanVanNam,
@@ -9,7 +9,7 @@ import type {
   LuanGiaiVanNam,
   NhanQuanHe,
 } from '@tu-binh/engine';
-import { layVanThang, type VanThangKetQua } from '../api';
+import { layVanThang, type DoanVanThang, type VanThangKetQua } from '../api';
 
 /** Một mục cổ thư của van-nam-luan.json — tra theo id trong DoanVanNam.coThu */
 interface MucCoThu {
@@ -28,6 +28,59 @@ const NHAN_TONE: Record<string, string> = { cat: 'cát', hung: 'hung', trung: 't
 /** Khoá cache vận tháng của một (lá số, năm) — mở lại cùng năm không gọi API lần nữa */
 const khoaVanThang = (input: ChartInput, nam: number): string => `${JSON.stringify(input)}|${nam}`;
 const CACHE_VAN_THANG = new Map<string, VanThangKetQua>();
+
+/** Một đoạn vận tháng kèm khuyến nghị (đợt 11): dưới cùng in 1–2 câu từ bảng mẫu engine — chữ nhỏ, mờ, tiền tố "Khuyến nghị:" */
+function DoanVanThangKemKhuyenNghi({ d }: { d: DoanVanThang }): ReactElement {
+  const khuyenNghi = khuyenNghiCuaDoan(d.tone, d.chuDe).slice(0, 2);
+  return (
+    <div className="vn-doan">
+      <h4>{d.chuDe}</h4>
+      <p>{d.vanBan}</p>
+      <span className={`vn-the vn-the--${d.tone}`}>{NHAN_TONE[d.tone] ?? d.tone}</span>{' '}
+      <span className="vn-nguon-lead">
+        {d.ruleId} · {d.loai === 'heuristic' ? 'diễn giải heuristic' : 'quy tắc cổ thư'}
+      </span>
+      {khuyenNghi.length > 0 && <p className="vn-khuyen-nghi">Khuyến nghị: {khuyenNghi.join(' ')}</p>}
+    </div>
+  );
+}
+
+/** Hai cột tốt/xấu của một tháng (đợt 11): cát cột trái, hung cột phải (grid 2 cột), đoạn tone trung xếp dưới chung */
+function HaiCotVanThang({ doan }: { doan: DoanVanThang[] }): ReactElement {
+  const cat = doan.filter((d) => d.tone === 'cat');
+  const hung = doan.filter((d) => d.tone === 'hung');
+  const trung = doan.filter((d) => d.tone === 'trung');
+  return (
+    <>
+      <div className="vn-hai-cot">
+        <div className="vn-hai-cot-mot">
+          <div className="tvl-tieu-muc">Vận tốt (cát) — {cat.length} đoạn</div>
+          {cat.length === 0 ? (
+            <p className="muted">Không có đoạn cát.</p>
+          ) : (
+            cat.map((d, i) => <DoanVanThangKemKhuyenNghi key={i} d={d} />)
+          )}
+        </div>
+        <div className="vn-hai-cot-mot">
+          <div className="tvl-tieu-muc">Vận xấu (hung) — {hung.length} đoạn</div>
+          {hung.length === 0 ? (
+            <p className="muted">Không có đoạn hung.</p>
+          ) : (
+            hung.map((d, i) => <DoanVanThangKemKhuyenNghi key={i} d={d} />)
+          )}
+        </div>
+      </div>
+      {trung.length > 0 && (
+        <>
+          <div className="tvl-tieu-muc">Trung tính — {trung.length} đoạn</div>
+          {trung.map((d, i) => (
+            <DoanVanThangKemKhuyenNghi key={i} d={d} />
+          ))}
+        </>
+      )}
+    </>
+  );
+}
 
 /** Khối "Vận tháng của năm X": mở ra mới gọi API một lần (cache), 12 hàng tháng theo ranh giới TIẾT, mỗi hàng expandable */
 function VanThangNam({ input, nam }: { input: ChartInput; nam: number }): ReactElement | null {
@@ -76,16 +129,7 @@ function VanThangNam({ input, nam }: { input: ChartInput; nam: number }): ReactE
           {t.doan.length === 0 ? (
             <p className="muted">Không có đoạn luận cho tháng này.</p>
           ) : (
-            t.doan.map((d, i) => (
-              <div key={i} className="vn-doan">
-                <h4>{d.chuDe}</h4>
-                <p>{d.vanBan}</p>
-                <span className={`vn-the vn-the--${d.tone}`}>{NHAN_TONE[d.tone] ?? d.tone}</span>{' '}
-                <span className="vn-nguon-lead">
-                  {d.ruleId} · {d.loai === 'heuristic' ? 'diễn giải heuristic' : 'quy tắc cổ thư'}
-                </span>
-              </div>
-            ))
+            <HaiCotVanThang doan={t.doan} />
           )}
         </details>
       ))}

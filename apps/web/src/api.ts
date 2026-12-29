@@ -95,8 +95,8 @@ export interface KetQuaLuuNgay {
   cachTinh: string;
 }
 
-/** Lưu niên Tử Vi của một năm: 12 cung lưu niên + vòng Thái Tuế, vòng Tướng Tinh (+ lưu ngày/giờ nếu có `them`; đợt 10 thêm `luuThangLuan`) */
-export async function layLuuNienTuVi(input: ChartInput, nam: number, tuyChinh?: TuyChinhTuVi, them?: ThemLuuNgay): Promise<{ luuNien: LuuNienTuViKetQua; luuNgay?: KetQuaLuuNgay; luuThangLuan?: LuuThangLuanMuc[] }> {
+/** Lưu niên Tử Vi của một năm: 12 cung lưu niên + vòng Thái Tuế, vòng Tướng Tinh (+ lưu ngày/giờ nếu có `them`; đợt 10 thêm `luuThangLuan`; đợt 11 thêm `luanHanThamKhao`) */
+export async function layLuuNienTuVi(input: ChartInput, nam: number, tuyChinh?: TuyChinhTuVi, them?: ThemLuuNgay): Promise<{ luuNien: LuuNienTuViKetQua; luuNgay?: KetQuaLuuNgay; luuThangLuan?: LuuThangLuanMuc[]; luanHanThamKhao?: LuanHanThamKhaoMuc[] }> {
   const res = await fetch('/api/tu-vi/luu-nien', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -104,7 +104,19 @@ export async function layLuuNienTuVi(input: ChartInput, nam: number, tuyChinh?: 
   });
   const data = await res.json();
   if (!res.ok) throw new Error((data as { error?: string }).error ?? `Lỗi máy chủ (${res.status})`);
-  return data as { luuNien: LuuNienTuViKetQua; luuNgay?: KetQuaLuuNgay; luuThangLuan?: LuuThangLuanMuc[] };
+  // Phòng hộ đợt 11: BE có thể đặt `luanHanThamKhao` ở gốc response hoặc trong luuNien — đọc cả hai chỗ, thiếu thì undefined
+  const raw = data as {
+    luuNien: LuuNienTuViKetQua & { luanHanThamKhao?: LuanHanThamKhaoMuc[] };
+    luuNgay?: KetQuaLuuNgay;
+    luuThangLuan?: LuuThangLuanMuc[];
+    luanHanThamKhao?: LuanHanThamKhaoMuc[];
+  };
+  return {
+    luuNien: raw.luuNien,
+    luuNgay: raw.luuNgay,
+    luuThangLuan: raw.luuThangLuan,
+    luanHanThamKhao: raw.luanHanThamKhao ?? raw.luuNien?.luanHanThamKhao,
+  };
 }
 
 // ---- Đợt 10 — vận tháng, phong thủy năm, luận lưu tháng (kiểu local: engine chưa expose qua @tu-binh/engine) ----
@@ -144,6 +156,25 @@ export async function layVanThang(input: ChartInput, nam: number): Promise<VanTh
   const data = await res.json();
   if (!res.ok) throw new Error((data as { error?: string }).error ?? `Lỗi máy chủ (${res.status})`);
   return (data as { vanThang: VanThangKetQua }).vanThang;
+}
+
+/** Giáo khoa một cung (đợt 11): ý nghĩa + nguyên tắc hai + dịch tham khảo — khóa tra là tên cung */
+export interface GiaoKhoaCung {
+  yNghia: string[];
+  nguyenTacHai?: string[];
+  dich?: string[];
+}
+
+/** Record giáo khoa theo tên cung — BE chưa có khóa `giaoKhoa` trong response thì undefined → UI ẩn khối */
+export type GiaoKhoaTuVi = Record<string, GiaoKhoaCung | undefined>;
+
+/** Một đoạn luận hạn tham khảo (《全書》卷三, đợt 11) — tone chỉ tô màu cát/hung, trung không tô */
+export interface LuanHanThamKhaoMuc {
+  id: string;
+  chuong: string;
+  chuHan: string;
+  dich: string;
+  tone: 'cat' | 'hung' | 'trung';
 }
 
 /** Kết quả POST /api/phong-thuy-nam (đợt 10 W5 — 年神方位; có `caNhan` khi BE nhận `input` lá số) */
@@ -202,8 +233,8 @@ export interface LuuThangLuanMuc {
   thamKhao?: Array<{ id: string; chuDe: string; vanBan: string }>;
 }
 
-/** Luận giải Tử Vi Đẩu Số theo 《紫微斗數全書》: đối chiếu tên sao, 12 cung, đại hạn + lưu niên của `nam` (mặc định năm hiện tại ở BE) */
-export async function layLuanGiaiTuVi(input: LaSoInput, tuyChinh?: TuyChinhTuVi, nam?: number): Promise<LuanGiaiTuVi> {
+/** Luận giải Tử Vi Đẩu Số theo 《紫微斗數全書》: đối chiếu tên sao, 12 cung, đại hạn + lưu niên của `nam` (mặc định năm hiện tại ở BE); đợt 11 kèm `giaoKhoa` nếu BE đã có */
+export async function layLuanGiaiTuVi(input: LaSoInput, tuyChinh?: TuyChinhTuVi, nam?: number): Promise<{ luanGiaiTuVi: LuanGiaiTuVi; giaoKhoa?: GiaoKhoaTuVi }> {
   const res = await fetch('/api/tu-vi/luan-giai', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -211,7 +242,9 @@ export async function layLuanGiaiTuVi(input: LaSoInput, tuyChinh?: TuyChinhTuVi,
   });
   const data = await res.json();
   if (!res.ok) throw new Error((data as { error?: string }).error ?? `Lỗi máy chủ (${res.status})`);
-  return (data as { luanGiaiTuVi: LuanGiaiTuVi }).luanGiaiTuVi;
+  // Phòng hộ đợt 11: BE có thể đặt `giaoKhoa` ở gốc response hoặc trong luanGiaiTuVi — đọc cả hai chỗ, thiếu thì undefined
+  const raw = data as { luanGiaiTuVi: LuanGiaiTuVi & { giaoKhoa?: GiaoKhoaTuVi }; giaoKhoa?: GiaoKhoaTuVi };
+  return { luanGiaiTuVi: raw.luanGiaiTuVi, giaoKhoa: raw.giaoKhoa ?? raw.luanGiaiTuVi?.giaoKhoa };
 }
 
 export interface DanhMucKinhDich {

@@ -22,6 +22,8 @@ kiểm số dòng ghi, kiểm dẫn chiếu iztro (file + số dòng), đối ch
 **`docs/tham-khao/thong-ke-nguon.md`** (bảng theo nhóm, theo mức kiểm chứng, theo trang cổ thư, theo site Việt, danh sách chỗ cần soát, danh sách URL không trả 200).
 Con số dưới đây là bản chép ngày 28/12/2026 (sau đợt 5 + 6 + 7 + 8) — số mới nhất luôn ở file được sinh.
 
+> **Lưu ý bảo mật về `raw/` (rà soát 28/12/2026, quét toàn bộ lịch sử git)**: các trang HTML công khai đã tải về có thể chứa **nhận diện công khai của CHỦ TRANG gốc** (Google API key dạng `AIza…`, OAuth client ID `…apps.googleusercontent.com`, reCAPTCHA site key, Facebook/Zalo App ID) — hiện diện ở 6 trang `lichngaytot.com` + `kaigold.vn` tải đợt 3–4 (khóa browser-side, ai mở trang gốc cũng thấy; **không phải bí mật của dự án** — mã nguồn/data của dự án và lịch sử git đều không có khóa riêng, service account hay file `.env`). Giữ NGUYÊN VĂN theo nguyên tắc bằng chứng `raw/` (2/6 file có sha256 neo trong `tu-binh-tu-vi-nguon-dot4.json`).
+
 | Nhóm kiểm | Kết quả |
 |---|---|
 | Cổ thư thần sát — 63 chương Wikisource (`than-sat-co-thu.json`) | 110/110 đoạn khớp bản thảo (108 nguyên vẹn, 2 ghép từ câu có mặt đủ: 60 và 24 câu); 327 câu口诀 |
@@ -415,6 +417,15 @@ Mục tiêu đợt 9 theo yêu cầu: (1) các câu luật / cách cục "không
 - **年紫白入中**: 協紀 không có quy tắc này; lấy từ nguồn hiện đại đối chéo khớp (zh.wikipedia [九宮飛星圖](https://zh.wikipedia.org/wiki/九宮飛星圖) revid 94009983 trích 星曆考原 "上元甲子中宮起一白，中元甲子起四綠，下元甲子起七赤" + www.163.com) — **METHOD-HEURISTIC**. Công thức: Giáp Tý 1864 = Nhất Bạch nhập trung, mỗi năm lùi 1 sao; vào trung rồi 順飛 theo Lạc thư.
 - **Mệnh quẻ (Bát Trạch, cá nhân theo lá)**: bảng + công thức 福山堂 (fushantang.com j0168, nam (100−yy)÷9, nữ (yy−4)÷9, dư 5 nam寄坤 nữ寄艮; Đông tứ mệnh 1·3·4·9) + nguồn chéo yixiansheng.com — **METHOD-HEURISTIC**. Phát hiện: **bảng nguồn sai 14/14 năm 2000–2013** (lặp hàng cũ) — data cắt nguyên + `canhBao`, engine dùng công thức và gắn cảnh báo; bảng khớp công thức 76/76 năm 1924–1999.
 - API `POST /api/phong-thuy-nam`, CLI `--phong-thuy`, web `PhongThuyNamView`.
+
+### 2.11 Đợt 11 (28/12/2026) — lớp trình bày luận giải (học từ xemtuong.net)
+
+**Bằng chứng học cách trình bày**: `raw/nguon-dot11-xemtuong/` — 5 trang render (Cloudflare chặn curl; lưu bằng trình duyệt, log `_log-tai.txt`): 3 bài viết lý thuyết + kết quả luận giải trọn đời (284k chữ) + ghi chép diễn đàn Tử Vi (VĐTT/Tàng Sơn/Tử Vân). Bốn lớp áp dụng, NỘI DUNG vẫn đi qua nguồn đã lưu:
+1. **Giáo khoa bổ ngữ cảnh** (`data/tu-vi/giao-khoa.json`, generator `bo-sung-giao-khoa-dot11.py`): ý nghĩa 12 cung + Thân cắt nguyên văn giáo trình Minh Tuệ (`raw/tu-vi-giao-trinh/tuvisaigon.vn/y-nghia-12-cung…txt` — 37 câu, 37/37 khớp nguyên văn) + nguyên tắc Hán từ 全書 卷二 (chương cung + 安身命例 cho Thân) + cách xếp hạng sao (7 mức 庙旺… ở cuối 安身命例 — cùng nguồn do-sang.json). Hiển thị TRƯỚC phần luận mỗi cung trên web, `<details>` đóng; không tham gia tính.
+2. **Luận hạn 《全書》卷三 — THAM KHẢO** (`data/tu-vi/luan-han-quan-3.json`, cutter `tu-vi-dot11-luan-han.py`): 6 chương/90 đoạn (论大限十年祸福何如 2 · 论二限太岁吉凶 1 · 论行限分南北斗 3 · 论流年太岁吉凶星杀 1 · 论大小限星辰过十二宫遇十二支所忌诀 9 · 论立命行限宫歌 74), dich tham khảo, tone suy máy từ chữ 吉/凶/祸/福 trong đoạn (quy tắc ghi trong `quyUoc`). Hiển thị trong khối lưu niên; KHÔNG gắn điều kiện lá số.
+3. **Khuyến nghị hành động** (`src/tu-vi/khuyen-nghi.ts`): bảng mẫu cố định theo tone + nhóm chủ đề — METHOD-HEURISTIC (mẫu do người lập bảng đặt, KHÔNG trích cổ thư).
+4. **Web 2 cột Vận tốt/xấu + khuyến nghị** dưới từng đoạn vận tháng (VanNamView).
+API: `/api/tu-vi/luan-giai` thêm `giaoKhoa` (13 khóa); `/api/tu-vi/luu-nien` thêm `luanHanThamKhao` (90 đoạn).
 
 ## 3. Kiểm chứng độc lập — `packages/engine/scripts/verify-vectors.ts` + `packages/engine/tests/vectors.json`
 

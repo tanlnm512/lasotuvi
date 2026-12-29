@@ -1,0 +1,349 @@
+{
+ "source": "Lớp giáo khoa Tử Vi — ý nghĩa 12 cung + Thân (bổ ngữ cảnh, KHÔNG tham gia tính toán). Ý nghĩa từng cung cắt nguyên văn từ giáo trình tuvisaigon.vn \"Ý nghĩa 12 cung nhân bàn mà người học tử vi cần phải biết\" (Minh Tuệ, https://tuvisaigon.vn/y-nghia-12-cung-nhan-ban-ma-nguoi-hoc-tu-vi-can-phai-biet.html; raw/tu-vi-giao-trinh/tuvisaigon.vn/…y-nghia-12-cung….txt). Nguyên tắc Hán từng cung (`nguyenTacHai` + `dich`) cắt từ 《紫微斗數全書》 卷二 (https://zh.wikisource.org/wiki/紫微斗數全書/卷二 revid 1963110; raw/nguon-dot9/zh.wikisource.org/zi-wei-dou-shu-quan-shu-juan-2.wiki.txt): dòng 斗君 kết mỗi chương cung ===一 命宫 / ===十二父母 / ===十一福德 / ===十田宅 / ===九官禄 / ===八奴仆 / ===七迁移 / ===六疾厄 / ===五财帛 / ===四子女 / ===三妻妾 / ===二兄弟===; cung Thân không có chương riêng → cắt两句 安身命例 (dòng 7–8, quy tắc an Mệnh/Thân). `xepHangSao`: bảng 庙/旺/得地/利益/平和/不得地/落陷 cuối 安身命例 của 卷二 (dòng 517) + 《紫微斗數全書》 卷一 諸星問答論 (https://zh.wikisource.org/wiki/紫微斗數全書/卷一 revid 13706661; raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-1.wiki.txt). Đợt 11, 28/12/2026.",
+ "methodFlag": "CUT-MAY-FROM-RAW",
+ "quyUoc": [
+  "giáo khoa chỉ BỔ NGỮ CẢNH (hiển thị trước phần luận); không tham gia tính toán"
+ ],
+ "nguon": {
+  "giaoTrinh": {
+   "ten": "Ý nghĩa 12 cung nhân bàn mà người học tử vi cần phải biết (tuvisaigon.vn, Minh Tuệ)",
+   "file": "docs/tham-khao/raw/tu-vi-giao-trinh/tuvisaigon.vn/y-nghia-12-cung-nhan-ban-ma-nguoi-hoc-tu-vi-can-phai-biet.txt",
+   "url": "https://tuvisaigon.vn/y-nghia-12-cung-nhan-ban-ma-nguoi-hoc-tu-vi-can-phai-biet.html",
+   "dòng": {
+    "Mệnh": 19,
+    "Phụ Mẫu": 63,
+    "Phúc Đức": 59,
+    "Điền Trạch": 55,
+    "Quan Lộc": 51,
+    "Nô Bộc": 47,
+    "Thiên Di": 43,
+    "Tật Ách": 39,
+    "Tài Bạch": 35,
+    "Tử Tức": 31,
+    "Phu Thê": 27,
+    "Huynh Đệ": 23,
+    "Thân": 67
+   },
+   "sha256": "9f0b1aa3ca6762c072fceeebe34ebe770796619b3c918b62071067202c282b86"
+  },
+  "toanThuJuan2": {
+   "ten": "《紫微斗數全書》 卷二 — chương 12 cung (dòng 斗君) + 安身命例",
+   "file": "docs/tham-khao/raw/nguon-dot9/zh.wikisource.org/zi-wei-dou-shu-quan-shu-juan-2.wiki.txt",
+   "url": "https://zh.wikisource.org/wiki/紫微斗數全書/卷二",
+   "revid": "1963110",
+   "chương": {
+    "Mệnh": "一 命宫",
+    "Huynh Đệ": "二兄弟",
+    "Phu Thê": "三妻妾",
+    "Tử Tức": "四子女",
+    "Tài Bạch": "五财帛",
+    "Tật Ách": "六疾厄",
+    "Thiên Di": "七迁移",
+    "Nô Bộc": "八奴仆",
+    "Quan Lộc": "九官禄",
+    "Điền Trạch": "十田宅",
+    "Phúc Đức": "十一福德",
+    "Phụ Mẫu": "十二父母"
+   },
+   "dòng": {
+    "Mệnh": [
+     1317,
+     1318
+    ],
+    "Phụ Mẫu": [
+     1658
+    ],
+    "Phúc Đức": [
+     1622,
+     1623
+    ],
+    "Điền Trạch": [
+     1593
+    ],
+    "Quan Lộc": [
+     1547
+    ],
+    "Nô Bộc": [
+     1517
+    ],
+    "Thiên Di": [
+     1490
+    ],
+    "Tật Ách": [
+     1463
+    ],
+    "Tài Bạch": [
+     1437
+    ],
+    "Tử Tức": [
+     1405
+    ],
+    "Phu Thê": [
+     1369
+    ],
+    "Huynh Đệ": [
+     1343
+    ],
+    "Thân": [
+     7,
+     8
+    ]
+   },
+   "sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72"
+  },
+  "toanThuJuan1": {
+   "ten": "《紫微斗數全書》 卷一 諸星問答論 (đối chiếu cho xepHangSao)",
+   "file": "docs/tham-khao/raw/tu-vi-co-thu/zi-wei-dou-shu-quan-shu-juan-1.wiki.txt",
+   "url": "https://zh.wikisource.org/wiki/紫微斗數全書/卷一",
+   "revid": "13706661",
+   "dòng": [
+    219,
+    262,
+    217,
+    251,
+    342,
+    342
+   ],
+   "sha256": "619818cc77128ed58e44e4a73d638cdaea59be6b5aa1b0a6ab7fc8192f50520e"
+  }
+ },
+ "theoCung": {
+  "Mệnh": {
+   "yNghia": [
+    "Là bản mệnh của con người, xem cung này để biết sang – hèn, thọ- yểu của một đời người từ khi sinh ra đến lúc về với cát bụi.",
+    "Đây là cung đại biểu nhất, mạnh nhất, chi phối toàn bộ cuộc đời.",
+    "Và bản thân nó cũng bị chi phối bởi tất cả các cung còn lại"
+   ],
+   "nguyenTacHai": [
+    "斗君，正月初一日管事，遇吉断吉，遇凶断凶，如太岁二限美，",
+    "若斗君正月初一日值在某宫过度，逢凶杀也主其年有得失灾病官非，依月限断之。"
+   ],
+   "dich": [
+    "Đẩu quân nắm việc từ ngày mùng Một tháng Giêng: gặp cát đoán cát, gặp hung đoán hung, cùng xem với Thái tuế và hai hạn đẹp thế nào.",
+    "Nếu Đẩu quân ngày mùng Một tháng Giêng ngang qua cung nào, gặp hung sát cũng chủ năm ấy có được – mất, bệnh tật, quan phi — cứ theo tháng hạn mà đoán."
+   ],
+   "chương": "一 命宫"
+  },
+  "Phụ Mẫu": {
+   "yNghia": [
+    "Thể hiện tình trạng mối quan hệ của cha mẹ đối với đương số, dù chính thức hay không chính thức.",
+    "Ngoài ra còn thể hiện một chút về cái sự thọ – yểu, sang – hèn, hình dang – tính tình của cha mẹ đương số."
+   ],
+   "nguyenTacHai": [
+    "斗君过度逢吉父母吉利无灾伤，得安逸内外有喜。遇凶则父母不利。"
+   ],
+   "dich": [
+    "Đẩu quân đi ngang qua gặp cát sao thì cha mẹ lành, không có tai họa thương tổn, được nhàn hạ, trong ngoài có điều vui. Gặp hung thì cha mẹ bất lợi."
+   ],
+   "chương": "十二父母"
+  },
+  "Phúc Đức": {
+   "yNghia": [
+    "Thể hiện mối quan hệ của đương số với dòng tộc, tổ tiên, đặc biết thể hiện tình trạng âm phần (mồ mả) của cha ông tổ tiên.",
+    "Cung này là một cung rất đặc biệt, nó có tác dụng mạnh và rộng khắp, chi phối tất cả các cung trong lá số.",
+    "Bất luận là xem vấn đề gì đều phải xem xét cung Phúc Đức."
+   ],
+   "nguyenTacHai": [
+    "斗君遇吉其年安静，逢杀不宁。",
+    "岁君大小限过，逢吉则享福，逢凶则劳力辛苦。"
+   ],
+   "dich": [
+    "Đẩu quân gặp cát thì năm ấy yên ổn, gặp sát thì không yên.",
+    "Tuế quân cùng đại hạn, tiểu hạn đi qua: gặp cát thì hưởng phúc, gặp hung thì nhọc nhằn khổ sở."
+   ],
+   "chương": "十一福德"
+  },
+  "Điền Trạch": {
+   "yNghia": [
+    "Thể hiện tính trạng nhà cửa, đất đai ruộng vườn của đương số, nó có quan hệ mật thiết với cung Tài Bạch trong luận đoán.",
+    "Ngoài ra nó còn thể hiện quá trình tạo dựng điền sản cơ nghiệp, bất động sản trong suốt cuộc đời của đương số.",
+    "Luận đoán cung Điền Trạch không thể tách rời trong khi luận Hạn."
+   ],
+   "nguyenTacHai": [
+    "斗君过度遇吉星其年田产倍进，逢凶杀忌耗退败。"
+   ],
+   "dich": [
+    "Đẩu quân đi ngang qua gặp cát sao thì năm ấy ruộng đất nhà cửa tăng gấp; gặp hung sát, Hóa Kỵ, Hao thì suy bại."
+   ],
+   "chương": "十田宅"
+  },
+  "Quan Lộc": {
+   "yNghia": [
+    "Thể hiện tình trạng công danh, công việc, sự nghiệp, diễn biến thăng trầm trên đường hành sự của một đời người.",
+    "Nó là cung nằm trong quan hệ tam hợp chiếu với cung Mệnh nên đóng vai trò rất quan trọng trong giải đoán."
+   ],
+   "nguyenTacHai": [
+    "斗君遇吉其年月财官旺，逢凶忌财官不显达，有劳禄奔波。"
+   ],
+   "dich": [
+    "Đẩu quân gặp cát thì năm, tháng ấy tài quan thịnh vượng; gặp hung, Hóa Kỵ thì tài quan không hiển đạt, chỉ có nhọc nhằn bôn ba."
+   ],
+   "chương": "九官禄"
+  },
+  "Nô Bộc": {
+   "yNghia": [
+    "Thể hiện mối quan hệ của tất cả các mối quan hệ giao tiếp với đương số trừ lục thân.",
+    "Nói chung, nó thể hiện tính trạng mối quan hệ xấu tốt của các mối quan hệ xã hội với đương số."
+   ],
+   "nguyenTacHai": [
+    "斗君过度逢吉星则奴仆归顺。逢凶忌耗杀或恨主而走，或凶奴仆而招是非。"
+   ],
+   "dich": [
+    "Đẩu quân đi ngang qua gặp cát sao thì người dưới quyền quy thuận; gặp hung Kỵ Hao sát thì hoặc kẻ hận chủ bỏ đi, hoặc tôi tớ ác gây ra điều phiền phức."
+   ],
+   "chương": "八奴仆"
+  },
+  "Thiên Di": {
+   "yNghia": [
+    "Thể hiện sự đi lại, xuất ngoại của đương số.",
+    "Nhưng đặc biệt vì nó có chính chiếu với cung Mệnh, cho nên nó có ảnh hưởng trực tiếp với cung mệnh, nó thể hiện cái môi trường hoạt động của đương số."
+   ],
+   "nguyenTacHai": [
+    "斗君过度遇吉动中吉，遇凶杀动中有口舌。"
+   ],
+   "dich": [
+    "Đẩu quân đi ngang qua: gặp cát thì trong sự di chuyển có cát; gặp hung sát thì trong sự di chuyển có miệng tiếng."
+   ],
+   "chương": "七迁移"
+  },
+  "Tật Ách": {
+   "yNghia": [
+    "Thể hiện sự an nguy một đời người, sức khỏe, tai nạn, hung hiểm, tai ách, mất mát, đau thương…",
+    "Nói chung, là tất cả những vận hạn tốt xấu.",
+    "Cung này rất có quan hệ mật thiết với việc luận đoán vận Hạn.",
+    "Khi luận đoán vận hạn cần phải kết hợp chặt chẽ với cung Tật Ách để phán đoán."
+   ],
+   "nguyenTacHai": [
+    "斗君遇吉身心安宁其年无灾。遇凶杀本生人有畏忌其年多灾。"
+   ],
+   "dich": [
+    "Đẩu quân gặp cát thì thân tâm an lành, năm ấy không bệnh; gặp hung sát thì bản thân hay lo sợ, năm ấy nhiều tai ương."
+   ],
+   "chương": "六疾厄"
+  },
+  "Tài Bạch": {
+   "yNghia": [
+    "Thể hiện tình trạng về tài sản của đương số, cũng như cách thức tạo dựng tài sản của đương số và diễn biến tình trạng tài sản của đương số.",
+    "Cung Tài và Điền luôn song hành trong giải đoán, nên chú ý điều này.",
+    "Cung Tài là cung Tam Hợp với Mệnh cung, nên rất quan hệ trong quá trình luận đoán, cần được xem xét kỹ."
+   ],
+   "nguyenTacHai": [
+    "斗君遇吉其月发财。遇凶恶空劫耗忌星其月损财，招口舌官非为财而逃。"
+   ],
+   "dich": [
+    "Đẩu quân gặp cát thì tháng ấy phát tài; gặp hung ác, Không Kiếp, Hao, Kỵ thì tháng ấy hao tài, mang miệng tiếng quan phi vì tiền mà bỏ trốn."
+   ],
+   "chương": "五财帛"
+  },
+  "Tử Tức": {
+   "yNghia": [
+    "Thể hiện tình trạng về mối quan hệ giữa đương số và Con,kể cả chính thức hay không cùng huyết thống (con nuôi,con dị bào, con “lạc lòng”…)",
+    "ngoài ra còn thể hiện về tình trạng sinh nở nuôi dạy con cái,số con,và một đôi chút tương lai hình dáng,tính cách, cuộc đời của con cái trong đó."
+   ],
+   "nguyenTacHai": [
+    "斗君在子女宫过度，逢吉子女昌盛，逢凶刑克或子破家。"
+   ],
+   "dich": [
+    "Đẩu quân ngang qua cung Tử Tức: gặp cát thì con cái thịnh vượng; gặp hung thì hình khắc hoặc con phá tán gia."
+   ],
+   "chương": "四子女"
+  },
+  "Phu Thê": {
+   "yNghia": [
+    "Thể hiện tình trạng quan hệ vợ chồng của đương số, quan hệ chính thức hay không chính thức.",
+    "Đây cũng là nói đến mối quan hệ của người phối ngẫu, nhưng cũng là nơi thể hiện mối quan hệ nam nữ, thể hiện tình cảm nam nữ, thể hiện một phần dục vọng, ham muốn, tính trạng hôn nhân (sinh hoạt phòng the ) và một phần bóng dáng, tính tình cũng như cuộc đời của người phối ngẫu."
+   ],
+   "nguyenTacHai": [
+    "斗君过度在妻宫逢吉星妻妾美无灾克，逢恶星妻妾有灾厄，又看人本命妻宫若克妻者的主其年刑伤妻妾，若不克者可断其年有灾。"
+   ],
+   "dich": [
+    "Đẩu quân ngang qua cung Thê (Phu Thê): gặp cát sao thì vợ chồng đẹp mà không có tai họa xung khắc; gặp ác sao thì vợ chồng có tai ương; lại xem cung thê của lá số gốc — nếu có khắc vợ thì chủ năm ấy hình thương vợ (chồng), nếu không khắc thì có thể đoán năm ấy chỉ có tai ương."
+   ],
+   "chương": "三妻妾"
+  },
+  "Huynh Đệ": {
+   "yNghia": [
+    "Thể hiện tình trạng mối quan hệ giữa đương số và anh chị em trong gia đình, kể cả không cùng huyết thống (cùng cha khác mẹ, anh chị em nuôi, kết nghĩa . . .)",
+    "và đôi khi trên một phương diện nào đó, nó thể hiện một chút về hình dáng, tính tình, cuộc sống của người huynh đệ ấy.",
+    "Tức là chỉ xem xét trên khía cạnh mối quan hệ tốt-xấu hòa hợp hay không, có trợ giúp được cho nhau hay không."
+   ],
+   "nguyenTacHai": [
+    "斗君逢在兄弟宫过度，逢吉星兄弟一年和睦，逢凶杀有刑者不见刑主有兄弟争斗。"
+   ],
+   "dich": [
+    "Đẩu quân ngang qua cung Huynh Đệ: gặp cát sao thì anh em một năm hòa thuận; gặp hung sát có hình (xung khắc) thì không thấy chủ hình mà có anh em tranh đấu."
+   ],
+   "chương": "二兄弟"
+  },
+  "Thân": {
+   "yNghia": [
+    "Đây là một cung đặc biệt, nó không đóng cố định, tùy theo giờ sinh mà di chuyển trên sáu cung: Mênh – Phúc – Quan – Di – Tài – Phu Thê.",
+    "Cung Thân có phần quan trọng không kém cung Mệnh.",
+    "Nếu coi Mệnh là Thể, thì cung Thân là Dụng.",
+    "Khi con người mới sinh ra, khí Tiên Thiên còn mạnh thì cái chi phối của cung Thân chưa đáng kể, đến khi ta lớn dần lên, khí Tiên Thiên dần yếu đi, khí Hậu Thiên lớn mạnh lên thì cái sự chi phối cung thân này càng mạnh mẽ.",
+    "Tuy nhiên, cái lý vẫn không tách rời cung mệnh.",
+    "Dù trước hay sau cái tuổi 30 thì vẫn phải xem xét kỹ lưỡng cả hai cung Mệnh và Thân, chỉ khác là sự cân nhắc, gia giảm của người luận đoán mà thôi."
+   ],
+   "nguyenTacHai": [
+    "大抵人命俱从寅上起正月，顺数至本生月止，又自人生月起子时逆至本生时安命，顺至本生时安身。",
+    "假如正月生子时就在寅宫安身命，丑时逆转丑安命，顺去卯安身，寅时逆转子安命，顺至辰安身，"
+   ],
+   "dich": [
+    "Nói chung mệnh đều lấy cung Dần khởi tháng Giêng, đếm thuận đến tháng sinh dừng; lại từ tháng sinh khởi Tý đếm ngược đến giờ sinh để an Mệnh, đếm thuận đến giờ sinh để an Thân.",
+    "Ví dụ sinh tháng Giêng giờ Tý thì an cả Mệnh lẫn Thân ở cung Dần; giờ Sửu quay ngược an Mệnh ở Sửu, đếm thuận an Thân ở Mão; giờ Dần quay ngược an Mệnh ở Tý, đếm thuận an Thân ở Thìn."
+   ],
+   "chương": "(không có chương cung riêng — cắt từ 安身命例: quy tắc an Mệnh/Thân theo tháng–giờ sinh)"
+  }
+ },
+ "xepHangSao": {
+  "moTa": [
+   "|   |庙       |旺       |得地     |利益     |平和     |不得地   |落陷     |",
+   "俱看在廟旺之鄉否，有何吉凶之守照。如廟旺化吉甚妙，陷又化凶甚凶。",
+   "其在廟旺有力，陷地無力。",
+   "答曰：紫微屬土，乃中天之尊星為帝座，主掌造化樞機，人生主宰。",
+   "答曰：天機屬木，南斗第三益算之善星也。",
+   "乃斗中之上將，實成敗之孤辰。",
+   "乃數中之惡曜，實非善星也。"
+  ],
+  "dich": [
+   "Bảng xếp hạng sao theo cung (chi): các cột là 7 mức sáng 庙 (Miếu), 旺 (Vượng), 得地 (Đắc Địa), 利益 (Lợi Ích), 平和 (Bình Hòa), 不得地 (Bất Đắc Địa), 落陷 (Lạc Hãm) — 4 mức chính Miếu / Vượng / Đắc / Hãm của engine ứng với 庙 / 旺 / 得地 / 落陷.",
+   "Cùng xem xem có ở xứ Miếu/Vượng hay không, có cát hung nào giữ chiếu: ở Miếu/Vượng mà hóa cát thì rất đẹp, ở Hãm lại hóa hung thì rất xấu.",
+   "Sao ở Miếu/Vượng thì có lực, ở Hãm thì vô lực — đây là lý do phải xét mức sáng khi đánh giá sao.",
+   "Chính tinh thủ cung như Tử Vi: là tôn tinh giữa trời, làm Đế tọa, nắm máy Tạo Hóa, là chủ tể của cuộc đời (hạng chính tinh chủ cung).",
+   "Cát tinh: Thiên Cơ là \"thiện tinh\" (sao lành) thứ ba của Nam Đấu — sách gọi các sao cát bằng 善星/福星.",
+   "Sát tinh như Thất Sát: là thượng tướng trong Đấu, thật là cô thần của thành – bại.",
+   "Thất Sát là ác diệu trong số học, thật không phải sao lành — sách gọi nhóm sát bằng 惡曜/殺星."
+  ],
+  "tríchTu": [
+   {
+    "nguon": "toanThuJuan2",
+    "dòng": 517
+   },
+   {
+    "nguon": "toanThuJuan1",
+    "dòng": 219
+   },
+   {
+    "nguon": "toanThuJuan1",
+    "dòng": 262
+   },
+   {
+    "nguon": "toanThuJuan1",
+    "dòng": 217
+   },
+   {
+    "nguon": "toanThuJuan1",
+    "dòng": 251
+   },
+   {
+    "nguon": "toanThuJuan1",
+    "dòng": 342
+   },
+   {
+    "nguon": "toanThuJuan1",
+    "dòng": 342
+   }
+  ],
+  "ghiChu": "Giáo trình tuvisaigon.vn (nguồn chính của theoCung) không chép độ sáng/xếp hạng sao; bảng 7 mức của 《全書》 卷二 安身命例 (dòng 517) khớp data/tu-vi/do-sang.json (Miếu/Vượng/Đắc/Lợi/Bình/Bất/Hãm); 4 mức chính Miếu/Vượng/Đắc/Hãm = 庙/旺/得地/落陷. 諸星問答論 (卷一): sao ở 廟旺 có lực, 陷 vô lực (dòng 262); vai trò sao — chính tinh chủ cung (紫微 帝座·主宰, dòng 217), cát tinh (天機 善星, dòng 251), sát tinh (七殺 上將·惡曜·非善星, dòng 342). Giáo khoa chỉ bổ ngữ cảnh."
+ }
+}

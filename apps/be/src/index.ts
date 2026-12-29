@@ -12,6 +12,7 @@ import {
   phongThuyNamCaNhan,
   luuNienTuVi,
   luanLuuThangTuVi,
+  luanHanThamKhao,
   luuNhatLuuThoi,
   thangLuuCuaNgay,
   LUU_NHAT_LUU_THOI,
@@ -186,7 +187,7 @@ const server = createServer(async (req, res) => {
           ...(gio === undefined ? { cachTinh: LUU_NHAT_LUU_THOI.luuNhat.cachTinh } : { luuThoi: kq.luuThoi, cachTinh: kq.cachTinh }),
         };
       }
-      sendJson(res, 200, { luuNien, ...(luuThangLuan ? { luuThangLuan } : {}), ...(luuNgay ? { luuNgay } : {}) });
+      sendJson(res, 200, { luuNien, ...(luuThangLuan ? { luuThangLuan } : {}), luanHanThamKhao: luanHanThamKhao(), ...(luuNgay ? { luuNgay } : {}) }); // đợt 11 — luận hạn 《全書》卷三 (tham khảo)
     } catch (e) {
       sendJson(res, 400, { error: (e as Error).message });
     }
