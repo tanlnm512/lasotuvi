@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Nền tròn màu chủ đạo --do, viền vàng --vang (styles.css :root) -->
+  <circle cx="64" cy="64" r="60" fill="#a63d2f" />
+  <circle cx="64" cy="64" r="52" fill="none" stroke="#c9973f" stroke-width="4" />
+  <!-- Ngôi sao ngũ giác màu --vang -->
+  <polygon
+    fill="#c9973f"
+    points="64,26 72.9,53.0 101.3,53.1 78.3,69.9 86.9,96.9 64,80.2 41.1,96.9 49.7,69.9 26.7,53.1 55.1,53.0"
+  />
+</svg>
