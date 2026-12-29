@@ -436,6 +436,17 @@ API: `/api/tu-vi/luan-giai` thêm `giaoKhoa` (13 khóa); `/api/tu-vi/luu-nien` t
 - **3 dị bản ghi nguồn**: 身宫 (十八飛星 đại hạn — cả DT lẫn Kanripo chép 「從申宫逆數」, đọc 「身宫」 là tu từ bản hợp校本 hiện đại → bienThe, không đổi logic); 丙戊 (kc_quy_10 — lỗi in wikisource); 限吉 (kc_tap_07 — 捷览 「命有正星，限吉则发」 thay 「限前」).
 - **Hunt nguồn** (`/tmp/tu-binh-briefs/dot12-hunt-nguon.json`): 10 nguồn đã mở + đánh giá đầy đủ/1 phần/không cho 4 nhóm giới hạn.
 
+### 2.13 Đợt 13 (29/12/2026) — audit src 3 luồng song song + vá 22 finding
+
+3 agent audit chỉ-đọc (engine Tử Bình / modules Tử Vi / BE+CLI+web) với chuẩn "mỗi lỗi phải có bangChung trace (đầu vào → kỳ vọng → thực tế)" — 22 finding (P1×2, P2×8, P3×12); kết quả lưu `/tmp/tu-binh-briefs/dot13-audit-*.json` (engine-binh đã chép trạng thái đã-sửa vào SOURCE này). Đã vá + xác nhận:
+
+- **2 P1 dụng thần**: `dung-than.ts` nhánh thân nhược + `than-cuong-nhuoc.ts` đắc địa dùng `hanhSinhRa(hanhCan)` (hành nhật can sinh ra — TIẾT TẢ) thay vì hành SINH RA nhật can (ẤN) — ngược `khungQuyTac` của chính data. Sửa theo spec; 2 test neo kỳ vọng cũ cập nhật (fixture-chinh: Canh Kim tử mùa Hạ nhưng 4/4 chi có Thổ ấn → **cân bằng**, dụng thần bổ Mộc — bàn tay kiểm điểm 0.8 đắc địa + 0.67 tỷ can).
+- **P2 giờ THÔ vs +7**: `lsv.input.hour` là giờ thô theo tz — dot8-dao/dot7 (chiGioSinh + ngayDem)/phi-tinh từng dùng giờ thô → lệch 1 giờ chi khi tz ≠ 7 (xác nhận chạy thật: input 23h tz 8 → lá Hợi nhưng luận giờ sinh trả Tý). Thêm `LaSoTuVi.gioChuanHoa` — 3 module đọc trường này; tz=7 không đổi kết quả.
+- **P2 BE/web**: `in`-prototype bypass route truyện (BE + CLI) → hasOwnProperty; BE nhận tz/hour ngoài miền → lá sai im lặng → hàm `kiemLaSoInput()` ở cổng mọi route LaSoInput; App.tsx fetch nền thiếu guard phiên (đối chứng TuViChart có) → `maYeuCau` ref.
+- **P3**: /api/bao-cao-nam thiếu kiểm nam · them.gio 0..23 · --baocao isInteger · --luu-gio thứ tự cờ · cache Kinh Dịch · regex 平和 · nhãn tuế-quân tách nguồn trụ gốc/đại vận · cặp hình bộ ba trong tương tác chi · cảnh báo tiết khí lệch khung +7/+8 (quy đổi nowMs).
+- **Quyết thiết kế (ghi, không đổi)**: giờ trụ Tử Bình đánh giá trên khung +7 — chỉ đúng mặc định tz=7 (HANDBOOK §7).
+- Bộ bảng 2 太乙金井局 xem §2.12b (commit e8546e2).
+
 ## 3. Kiểm chứng độc lập — `packages/engine/scripts/verify-vectors.ts` + `packages/engine/tests/vectors.json`
 
 Cột trụ được xác nhận bằng **hai phép tính độc lập đồng thuận** trên 16 fixtures:
