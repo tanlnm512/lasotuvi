@@ -11,8 +11,8 @@ Mọi con số do chương trình đếm từ file data và file nghiên cứu h
 | B nguồn Việt thần sát | trích: 202 · trích theo câu: 64 · trích nguyên vẹn: 138 · nguồn: 202 · file raw dùng: 138 |
 | C data thần sát | 「…」: 128 · sát: 88 · nguồn Việt dẫn: 153 |
 | D Tử Vi | file trong kho: 182 · đoạn nguyên vẹn (sau khi bỏ nhãn nguồn): 170 · đoạn theo câu: 13 · đoạn nguyên vẹn: 387 · đoạn chú thích / lời diễn giải của người lập bảng: 19 · đoạn bỏ dấu câu: 7 · đoạn phủ 99%: 3 · đoạn TRÍCH DẪN LỆCH bản thảo (soát tay): 1 · đoạn phủ 98%: 1 · đoạn phủ 97%: 2 · mục: 153 · mục có khẩu quyết: 157 |
-| F iztro | file có dẫn iztro: 8 · dẫn chiếu: 131 · file không dẫn iztro: 12 |
-| H URL | URL khác nhau: 471 |
+| F iztro | file có dẫn iztro: 8 · dẫn chiếu: 131 · file không dẫn iztro: 14 |
+| H URL | URL khác nhau: 474 |
 | H2 sha256 | khớp: 4960 · file bản thảo đã kiểm: 244 |
 | E tu-vi-nguon-dot2.json | trích: 85 · trích nguyên vẹn: 85 |
 | E tu-vi-nguon-dot3.json | trích: 74 · trích nguyên vẹn: 72 · trích ảnh — không so máy được: 2 |
@@ -21,9 +21,9 @@ Mọi con số do chương trình đếm từ file data và file nghiên cứu h
 | E tu-binh-nguon-dot4b.json | trích: 45 · trích nguyên vẹn: 45 |
 | J luận vận/năm | nghiên cứu trích nguyên vẹn: 74 · số dòng khớp: 75 · nghiên cứu dịch có: 75 · nghiên cứu trích nguyên vẹn (ngắn): 1 · data trích nguyên vẹn: 72 · data trích nguyên vẹn (ngắn): 1 · data quy tắc: 32 · data khoá: 110 · data khoá trong: 0 |
 | K luận Tử Vi | nghiên cứu trích nguyên vẹn: 547 · số dòng khớp: 550 · nghiên cứu dịch có: 550 · nghiên cứu trích nguyên vẹn (ngắn): 3 · theo nhóm: 0 · nhóm C: 255 · nhóm C.chung: 8 · nhóm H: 57 · nhóm L: 7 · nhóm L.anSao: 1 · nhóm L.kyCat: 8 · nhóm M.chi: 95 · nhóm M.han: 33 · nhóm M.menh: 3 · nhóm M.menh_han: 1 · nhóm M.nam: 25 · nhóm M.nu: 22 · nhóm M.van: 35 · data trích nguyên vẹn: 547 · data trích nguyên vẹn (ngắn): 3 · ánh xạ hóa khớp: 4 · bản dịch có, không chữ Hán: 550 · tiêu đề tiếng Việt khớp: 75 · data chính thức: 1 |
-| K2 luận Tử Vi đợt 7 | nghiên cứu trích nguyên vẹn: 497 · số dòng khớp: 539 · nghiên cứu dịch có: 539 · vế 吉/凶: 131 · cát/hung theo vế khớp: 10 · nghiên cứu trích nguyên vẹn (ngắn): 41 · cát/hung theo vế số vế lệch — đọc tay: 3 · nghiên cứu trích ngắn: 1 · theo nhóm: 0 · nhóm G.cach: 63 · nhóm G.luanNguoi: 33 · nhóm G.menhChiDat: 12 · nhóm G.menhChiDot: 9 · nhóm G.menhSaoChi: 16 · nhóm G.namChi: 36 · nhóm G.thamKhao: 102 · nhóm G.toHop: 268 · file dịch theo lô: 6 · data trích nguyên vẹn: 497 · data trích nguyên vẹn (ngắn): 41 · data trích ngắn: 1 · cách cục dò được: 45 · cách cục không dò: 3 · data chính thức: 1 · quy ước: 14 · đáp án oracle hiện tại: 12 · script generator/oracle: 5 |
-| K3 luận Tử Vi đợt 8 | bảng luật coLuat: 228 · bảng luật khongDo: 14 · bảng luật donGian: 21 · bảng luật han: 6 · bảng luật luu: 8 · bảng luật khớp data: 539 · câu có luật cung: 214 · câu không dò: 14 · câu có luật han: 6 · câu có luật luu: 8 · loại sao cat: 15 · loại sao sat4: 4 · loại sao sat6: 6 · loại sao hoaKy: 1 · loại sao hung: 7 · loại sao hoaCat: 3 · loại sao chinhTinh: 0 · loại sao catPhu: 9 · cách cục dò được: 45 · cách của hạn dò được: 3 · cách của hạn không dò: 5 · đáp án oracle: 12 · Đạo Tạng trích nguyên vẹn: 43 · Đạo Tạng số dòng khớp: 43 · Đạo Tạng dịch có: 43 · Đạo Tạng ghi chú: 14 · vế 吉/凶: 7 · cát/hung theo vế số vế lệch — đọc tay: 4 · cát/hung theo vế khớp: 3 · Đạo Tạng nhóm D.menhTinhGio: 37 · Đạo Tạng nhóm D.thamKhao: 3 · Đạo Tạng nhóm D.thoiKe: 3 · data Đạo Tạng trích nguyên vẹn: 952 · data Đạo Tạng trích ngắn: 275 · data Đạo Tạng trích nguyên vẹn (ngắn): 150 · data dot8dao đoạn: 1377 · data dot8dao đoạn dz9_ đợt 9: 1334 · data dot8dao đoạn dz9_ có ghiChu: 258 · đáp án oracle dot8dao hiện tại: 12 · script generator/oracle: 5 |
-| K4 luận Tử Vi đợt 9 | nghiên cứu tu-vi-cach-cuc-nguon-dot9 nguyên vẹn: 177 · nghiên cứu tu-vi-cach-cuc-nguon-dot9 file raw dùng: 15 · nghiên cứu tu-vi-nguon-dot9-r2 nguyên vẹn: 54 · nghiên cứu tu-vi-nguon-dot9-r2 file raw dùng: 25 · data nap-am-truong-sinh.json methodFlag CUT-MAY-FROM-RAW: 1 · data nap-am-truong-sinh.json bản thảo đã kiểm sha256: 2 · data nap-am-truong-sinh.json dòng nguyên văn khớp: 11 · data ngu-hanh-sao.json methodFlag CUT-MAY-FROM-RAW: 1 · data ngu-hanh-sao.json bản thảo đã kiểm sha256: 3 · data ngu-hanh-sao.json dòng nguyên văn khớp: 59 · data ngu-hanh-sao.json sao: 25 · data ngu-hanh-sao.json sao nhiều hành: 5 · data nap-am-truong-sinh.json hành: 5 · data thap-bat-phi-tinh.json methodFlag CUT-MAY-FROM-RAW: 1 · data thap-bat-phi-tinh.json bản thảo đã kiểm sha256: 2 · data thap-bat-phi-tinh.json câu 例 hai bản khớp: 131 · data thap-bat-phi-tinh.json 18飛星: 1 · data thap-bat-phi-tinh.json sao: 23 · data thap-bat-phi-tinh.json cung: 12 · oracle 十八飛星 thí dụ sách khớp: 1 · oracle 十八飛星 đáp án fixtures: 20 · đáp án oracle phủ hiện tại: 1 · lá mẫu phủ câu luật: 228 · lá mẫu phủ cách: 48 · lá mẫu phủ đáp án oracle: 276 · data dot7 câu có luật được lá mẫu phủ: 228 · data dot7 cách có điều kiện được lá mẫu phủ: 48 · script generator/oracle đợt 9: 6 |
+| K2 luận Tử Vi đợt 7 | nghiên cứu trích nguyên vẹn: 497 · số dòng khớp: 539 · nghiên cứu dịch có: 539 · vế 吉/凶: 131 · cát/hung theo vế khớp: 10 · nghiên cứu trích nguyên vẹn (ngắn): 41 · cát/hung theo vế số vế lệch — đọc tay: 3 · nghiên cứu trích ngắn: 1 · theo nhóm: 0 · nhóm G.cach: 63 · nhóm G.luanNguoi: 33 · nhóm G.menhChiDat: 12 · nhóm G.menhChiDot: 9 · nhóm G.menhSaoChi: 16 · nhóm G.namChi: 36 · nhóm G.thamKhao: 102 · nhóm G.toHop: 268 · file dịch theo lô: 6 · data trích nguyên vẹn: 497 · data trích nguyên vẹn (ngắn): 41 · data trích ngắn: 1 · cách cục dò được: 46 · cách cục không dò: 2 · data chính thức: 1 · quy ước: 14 · đáp án oracle hiện tại: 12 · script generator/oracle: 5 |
+| K3 luận Tử Vi đợt 8 | bảng luật coLuat: 228 · bảng luật khongDo: 14 · bảng luật donGian: 21 · bảng luật han: 6 · bảng luật luu: 8 · bảng luật khớp data: 539 · câu có luật cung: 214 · câu không dò: 14 · câu có luật han: 6 · câu có luật luu: 8 · loại sao cat: 15 · loại sao sat4: 4 · loại sao sat6: 6 · loại sao hoaKy: 1 · loại sao hung: 7 · loại sao hoaCat: 3 · loại sao chinhTinh: 0 · loại sao catPhu: 9 · cách cục dò được: 46 · cách của hạn dò được: 3 · cách của hạn không dò: 5 · đáp án oracle: 12 · Đạo Tạng trích nguyên vẹn: 43 · Đạo Tạng số dòng khớp: 43 · Đạo Tạng dịch có: 43 · Đạo Tạng ghi chú: 14 · vế 吉/凶: 7 · cát/hung theo vế số vế lệch — đọc tay: 4 · cát/hung theo vế khớp: 3 · Đạo Tạng nhóm D.menhTinhGio: 37 · Đạo Tạng nhóm D.thamKhao: 3 · Đạo Tạng nhóm D.thoiKe: 3 · data Đạo Tạng trích nguyên vẹn: 952 · data Đạo Tạng trích ngắn: 275 · data Đạo Tạng trích nguyên vẹn (ngắn): 150 · data dot8dao đoạn: 1377 · data dot8dao đoạn dz9_ đợt 9: 1334 · data dot8dao đoạn dz9_ có ghiChu: 258 · đáp án oracle dot8dao hiện tại: 12 · script generator/oracle: 5 |
+| K4 luận Tử Vi đợt 9 | nghiên cứu tu-vi-cach-cuc-nguon-dot9 nguyên vẹn: 182 · nghiên cứu tu-vi-cach-cuc-nguon-dot9 file raw dùng: 17 · nghiên cứu tu-vi-nguon-dot9-r2 nguyên vẹn: 54 · nghiên cứu tu-vi-nguon-dot9-r2 file raw dùng: 25 · data nap-am-truong-sinh.json methodFlag CUT-MAY-FROM-RAW: 1 · data nap-am-truong-sinh.json bản thảo đã kiểm sha256: 2 · data nap-am-truong-sinh.json dòng nguyên văn khớp: 11 · data ngu-hanh-sao.json methodFlag CUT-MAY-FROM-RAW: 1 · data ngu-hanh-sao.json bản thảo đã kiểm sha256: 3 · data ngu-hanh-sao.json dòng nguyên văn khớp: 59 · data ngu-hanh-sao.json sao: 25 · data ngu-hanh-sao.json sao nhiều hành: 5 · data nap-am-truong-sinh.json hành: 5 · data thap-bat-phi-tinh.json methodFlag CUT-MAY-FROM-RAW: 1 · data thap-bat-phi-tinh.json bản thảo đã kiểm sha256: 2 · data thap-bat-phi-tinh.json câu 例 hai bản khớp: 131 · data thap-bat-phi-tinh.json 18飛星: 1 · data thap-bat-phi-tinh.json sao: 23 · data thap-bat-phi-tinh.json cung: 12 · oracle 十八飛星 thí dụ sách khớp: 1 · oracle 十八飛星 đáp án fixtures: 20 · đáp án oracle phủ hiện tại: 1 · lá mẫu phủ câu luật: 228 · lá mẫu phủ cách: 49 · lá mẫu phủ đáp án oracle: 277 · data dot7 câu có luật được lá mẫu phủ: 228 · data dot7 cách có điều kiện được lá mẫu phủ: 49 · script generator/oracle đợt 9: 6 |
 | K5 đợt 10 phong thủy + vận tháng | data van-thang-luan methodFlag METHOD-HEURISTIC ở các quy tắc mượn nguy: 1 · data van-thang-luan nguon sha256 kiểm: 7 · data van-thang-luan coThu trích đúng dòng: 25 · data van-thang-luan quyTac: 9 · data phong-thuy-nam methodFlag CUT-MAY-FROM-RAW: 1 · data phong-thuy-nam nguon sha256 kiểm: 9 · data phong-thuy-nam trích đúng dòng: 52 · data phong-thuy-nam mệnh quẻ năm: 90 · script generator đợt 10: 2 |
 | G Kinh Dịch | `lay-thap-duc.ts`: exit 0 |
 
@@ -105,6 +105,7 @@ Tổng 202 nguồn trên 13 site · 138 trang đã tải làm bằng chứng · 
 - `luan-giai-dot7.json`: methodFlag, provisional, quyUoc, nguon, anhXaSao, anhXaHoa, anhXaChi, anhXaCung, quaiChi, mauChuDe, khoiViet, khoiNeo, anhXaCan, cachRule, cachHanRule, doan, lo.
 - `luan-giai-dot8-dao.json`: methodFlag, provisional, quyUoc, nguon, anhXaChi, phanKhacViet, mauChuDe, doan.
 - `luan-giai.json`: methodFlag, provisional, quyUoc, nguon, anhXaSao, anhXaHoa, anhXaCung, anhXaChi, mauChuDe, doan.
+- `luan-han-quan-3-danh-gia.json`: ngayLap, methodFlag, ghiChu, quyUoc, nguon, danhGia, ghiChuBoQuo, boQua.
 - `luan-han-quan-3.json`: ngayLap, methodFlag, ghiChu, quyUoc, nguon, doan.
 - `menh-than-chu.json`: khoQuyet, nguon, menhChu, thanChu, cachLay, thanChuIztro, ghiChu.
 - `nap-am-truong-sinh.json`: methodFlag, khoQuyet, nguon, giaiDoan, theoNguHanh, bangNguyenVan, bienThe.
@@ -113,6 +114,7 @@ Tổng 202 nguồn trên 13 site · 138 trang đã tải làm bằng chứng · 
 - `sao-tap-quy.json`: 50 mục — 50 có khẩu quyết, 50 có nguồn văn bản, 40 có dẫn iztro.
 - `sao-theo-cuc.json`: 14 mục — 14 có khẩu quyết, 14 có nguồn văn bản, 14 có dẫn iztro.
 - `sao-vong-12-cung.json`: 48 mục — 48 có khẩu quyết, 48 có nguồn văn bản, 48 có dẫn iztro.
+- `thai-vat-kim-tinh.json`: methodFlag, nguon, quyUoc, do, bangNguyenVan.
 - `thang-nhuan.json`: timKiem, cheDoMacDinh, cheDo, quyUocThangNhuan, gioTyMuon, boSungDot3.
 - `thap-bat-phi-tinh.json`: 23 mục — 0 có khẩu quyết, 0 có nguồn văn bản, 0 có dẫn iztro.
 - `tieu-han-luu-dieu.json`: tieuHan, luuDieu, luuTinhViet.
@@ -228,8 +230,8 @@ Không có.
 
 ## 8. URL được dẫn (data + nghiên cứu + SOURCES.md)
 
-Tổng 471 URL khác nhau trên 71 host. Trạng thái lấy từ lần kiểm trước (`--kiem-url`; cache `docs/tham-khao/ra-soat-nguon-url.json`): 
-200: 358 · 0: 7 · 200 (trang chặn): 1 · 400: 1 · 403: 3 · 404: 12 · 429: 75 · 521: 1 · ?: 13.
+Tổng 474 URL khác nhau trên 74 host. Trạng thái lấy từ lần kiểm trước (`--kiem-url`; cache `docs/tham-khao/ra-soat-nguon-url.json`): 
+200: 358 · 0: 7 · 200 (trang chặn): 1 · 400: 1 · 403: 3 · 404: 12 · 429: 75 · 521: 1 · ?: 16.
 
 | Host | Số URL | Các URL (số đứng trước = mã HTTP; `0` = không kết nối được; `?` = chưa kiểm) |
 |---|---|---|
@@ -285,10 +287,13 @@ Tổng 471 URL khác nhau trên 71 host. Trạng thái lấy từ lần kiểm t
 | mt.sohu.com | 1 | 200 https://mt.sohu.com/20160423/n445822908.shtml |
 | phongthuythanglong.vn | 1 | 200 <https://phongthuythanglong.vn/ba-he-thong-than-sat-lon-phan-chia-theo-lanh-thuoc-duoc-dung-trong-lich-van-su-phan-2> |
 | phuongdong.wordpress.com | 1 | 403 https://phuongdong.wordpress.com/2009/12/17/ch%C6%B0%C6%A1ng-viii-th%E1%BA%A7n-sat |
+| raw.githubusercontent.com | 1 | ? https://raw.githubusercontent.com/kanripo/KR5h0055/master/KR5h0055_000.txt |
 | shixingji.club | 1 | ? https://shixingji.club/public/ziweidoushujielan |
 | tutru.xemtuong.net | 1 | 404 https://tutru.xemtuong.net/than-sat-cua-tu-tru/trang-10 |
 | tuvinamphai.com.vn | 1 | 200 https://tuvinamphai.com.vn/bai-viet/vong-thai-tue-tren-la-so-tu-vi |
 | 108s.tw | 1 | 200 https://www.108s.tw/article/info/101 |
+| aizhanxing.com | 1 | ? https://www.aizhanxing.com/wiki/eastern/cetian-methods.html |
+| asklingshu.com | 1 | ? https://www.asklingshu.com/classics/books/zw_daozang_xudaozang/zw_daozang_xudaozang__w001__u004 |
 | chinazwds.com | 1 | 200 https://www.chinazwds.com/Home/ArticleDetails/820d3cf630984f1ebe2a3d8be8c6ec93 |
 | hokming.com | 1 | 200 https://www.hokming.com/zi-wei-1.htm |
 | huidinglaoshi.com | 1 | 200 https://www.huidinglaoshi.com/article-1425 |
@@ -329,6 +334,7 @@ Tổng 471 URL khác nhau trên 71 host. Trạng thái lấy từ lần kiểm t
 | 403 | https://ly.yishihui.net/bazi/33348.htm | nghiên cứu/tu-binh-tu-vi-nguon-dot4.json | chống bot (403) — bản thảo đã tải trước đó |
 | 404 | https://lyso.vn/xem-tu-vi/dinh-tieu-nhi-quan-sat-dang-tinh-quyet-t81674 | nghiên cứu/tu-binh-tu-vi-nguon-dot4.json | đã chết (404) |
 | 403 | https://phuongdong.wordpress.com/2009/12/17/ch%C6%B0%C6%A1ng-viii-th%E1%BA%A7n-sat | nghiên cứu/tu-binh-nguon-dot3.json | chống bot (403) — bản thảo đã tải trước đó |
+| ? | https://raw.githubusercontent.com/kanripo/KR5h0055/master/KR5h0055_000.txt | data/tu-vi |  |
 | ? | https://shixingji.club/public/ziweidoushujielan | data/tu-vi |  |
 | 404 | https://tutru.xemtuong.net/than-sat-cua-tu-tru/trang-10 | nghiên cứu/tu-binh-nguon-dot3.json | đã chết (404) |
 | 200 (trang chặn) | https://tuvi.cohoc.net/xet-ve-dai-tieu-han-nhung-cach-tinh-dai-han-dai-han-luu-nien-la-gi-va-cac-luu-tinh-la-gi-nid-122.html | data/tu-vi, nghiên cứu/tu-vi-nguon-dot3.json | trang trả 200 nhưng đẩy sang trang chặn/404 mềm — nội dung chỉ còn ở bản thảo đã tải trước đó |
@@ -336,6 +342,8 @@ Tổng 471 URL khác nhau trên 71 host. Trạng thái lấy từ lần kiểm t
 | 0 | https://web.archive.org/web/2/https://hocvienlyso.org/wp-content/uploads/2017/10/an-luu-nien-van-tinh.png | nghiên cứu/tu-vi-nguon-dot3.json | timeout |
 | 429 | https://web.archive.org/web/2/https://www.huyenhocvadoisong.com/wp-content/uploads/2019/11/8-1-1024x429.png | nghiên cứu/tu-vi-nguon-dot3.json | bị giới hạn tạm khi kiểm lại (429) — không phải chết; bản thảo đã tải trước đó có ghi revid/sha256 |
 | ? | https://www.163.com/dy/article/EAA8FJNR05486IN8.html | data/phong-thuy |  |
+| ? | https://www.aizhanxing.com/wiki/eastern/cetian-methods.html | data/tu-vi |  |
+| ? | https://www.asklingshu.com/classics/books/zw_daozang_xudaozang/zw_daozang_xudaozang__w001__u004 | data/tu-vi |  |
 | 0 | https://www.huyenhocvadoisong.com/ | nghiên cứu/tu-vi-nguon-dot3.json | không kết nối được (<urlopen error [Errno 8] nodename nor servname provided, or ) |
 | 0 | https://www.huyenhocvadoisong.com/wp-content/uploads/2019/11/8-1-1024x429.png | nghiên cứu/tu-vi-nguon-dot3.json | không kết nối được (<urlopen error [Errno 8] nodename nor servname provided, or ) |
 | ? | https://www.yixiansheng.com/article/5280.html | data/phong-thuy |  |

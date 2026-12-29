@@ -1,0 +1,273 @@
+{
+ "source": "太乙金井局陰陽玄妙論 — 12 đồ bảng hình 18 飛星 theo 12 chi GIỜ sinh (骨肉三局賦 công bố \"所有諸星條款，時辰刻數，鬧時於後\") của 《紫微斗數》續道藏本 (https://zh.wikisource.org/wiki/紫微斗數 pageid 254072 revid 11135824; bản lưu raw/tu-vi-co-thu/zi-wei-dou-shu.wiki.txt, mục dòng 1483–1623: bảng đã bị làm phẳng thành dòng chữ), đối chiếu từng bảng với 《紫微斗數》涵芬樓影印本 (Kanripo KR5h0055, https://raw.githubusercontent.com/kanripo/KR5h0055/master/KR5h0055_000.txt; bản lưu raw/nguon-dot9/raw.githubusercontent.com/KR5h0055_000.txt, mục dòng 1168–1274). Đợt 12, 29/12/2026 — BẢNG HÌNH THAM KHẢO HIỂN THỊ: không nối API/web, không tính.",
+ "methodFlag": "CUT-MAY-FROM-RAW",
+ "nguon": {
+  "daoTang": {
+   "ten": "《紫微斗數》續道藏本 — 太乙金井局陰陽玄妙論 (wikisource, bản cắt)",
+   "raw": "raw/tu-vi-co-thu/zi-wei-dou-shu.wiki.txt",
+   "url": "https://zh.wikisource.org/wiki/紫微斗數",
+   "pageid": "254072",
+   "revid": "11135824",
+   "dòng": [
+    1483,
+    1499,
+    1501,
+    1507,
+    1517,
+    1527,
+    1537,
+    1547,
+    1557,
+    1567,
+    1577,
+    1587,
+    1597,
+    1607,
+    1503,
+    1509,
+    1511,
+    1513,
+    1519,
+    1521,
+    1523,
+    1529,
+    1531,
+    1533,
+    1539,
+    1541,
+    1543,
+    1549,
+    1551,
+    1553,
+    1559,
+    1561,
+    1563,
+    1569,
+    1571,
+    1573,
+    1579,
+    1581,
+    1583,
+    1589,
+    1591,
+    1593,
+    1599,
+    1601,
+    1603,
+    1609,
+    1611,
+    1613
+   ],
+   "sha256": "223de663bfa45e5421a07f5af8b718d1c725e9ceda1f84e3480e100104e9cf78"
+  },
+  "kanripo": {
+   "ten": "《紫微斗數》涵芬樓影印本 (Kanripo KR5h0055, 正統道藏 — bản đối chiếu)",
+   "raw": "raw/nguon-dot9/raw.githubusercontent.com/KR5h0055_000.txt",
+   "url": "https://raw.githubusercontent.com/kanripo/KR5h0055/master/KR5h0055_000.txt",
+   "dòng": [
+    1168,
+    1223,
+    1227,
+    1231,
+    1236,
+    1240,
+    1245,
+    1249,
+    1253,
+    1258,
+    1262,
+    1267,
+    1271,
+    1224,
+    1225,
+    1226,
+    1228,
+    1229,
+    1230,
+    1233,
+    1234,
+    1235,
+    1237,
+    1238,
+    1239,
+    1241,
+    1242,
+    1244,
+    1246,
+    1247,
+    1248,
+    1250,
+    1251,
+    1252,
+    1255,
+    1256,
+    1257,
+    1259,
+    1260,
+    1261,
+    1263,
+    1264,
+    1266,
+    1268,
+    1269,
+    1270,
+    1272,
+    1273,
+    1274
+   ],
+   "sha256": "3a65b8b3871bf7097e1b067fde5f9f120b64d0228b9781b1125406ce9361821f"
+  }
+ },
+ "quyUoc": [
+  "12 đồ = 12 bảng theo 12 chi GIỜ sinh ( 卯辰巳午未申時陽 — 酉戌亥子丑寅時陰, theo thứ tự sách); id kt_<chi Hán>, trường chi là tên Việt chuẩn của repo.",
+  "Bảng hình đã bị bản chép làm phẳng thành dòng chữ (đồ 卯 dồn thành 1 dòng kèm chú ngũ hành 木土水金火 sau mỗi sao): cutter giữ NGUYÊN các dòng làm phẳng, KHÔNG dựng lại lưới ô, KHÔNG suy ra cung nào chứa sao nào, KHÔNG dịch (không có trường dich) — chỉ hiển thị tham khảo, không tính.",
+  "Đối chiếu hai bản (chuẩn hoá 禄→祿, 阴隂→陰, 峕→時, bỏ ngoặc chú KR): 10/12 bảng trùng chữ; lệch đã biết: 未 ô 9 wikisource chép 綠 (KR chép 祿), 子 ô 3 wikisource chép 猩 (KR để ô chữ hỏng □). Nhãn bảng KR chép 峕 thay 時, đồ 酉 chép 酉音 (音 = lỗi của 時), đồ 卯 chép 卯㬍 thay 卯傳, nhãn đồ 戌 rụng chữ chi (\"峕(隂)\") — giữ nguyên từng bản, không hiệu đính.",
+  "Cùng mục còn có MỘT BỘ BẢNG THỨ HAI 12 đồ theo chi trần không chữ 時 (酉屬陰…申陽, dòng 1627–1743 wikisource / 1291–1342 KR, cùng xoay vòng 18 sao, bản KR mỗi hàng xếp 8+8+2) — đợt 12 chỉ cắt 12 đồ theo chi GIỜ của 骨肉三局賦, bộ thứ hai CHƯA cắt.",
+  "Mỗi đồ đúng 18 ô (7+7+4; đồ 卯 36 ký tự = 18 sao × sao + chú): chữ lạ trong bảng (祥/得/猩/纖/綠…) là của bản chép — giữ nguyên ký tự, không sửa."
+ ],
+ "do": [
+  {
+   "id": "kt_卯",
+   "chi": "Mão",
+   "dong": [
+    1501,
+    1503
+   ],
+   "chuHan": "卯傳屬陽\n紫木文木福土祿木印土壽土杖木庫土姚水貴土紅金異土毛水虛水貴土刑火刃金哭金",
+   "ghiChu": "bảng hình — tham khảo, không tính"
+  },
+  {
+   "id": "kt_辰",
+   "chi": "Thìn",
+   "dong": [
+    1507,
+    1509,
+    1511,
+    1513
+   ],
+   "chuHan": "辰時陽\n文　福　祥　印　壽　杖　庫\n姚　紫　紅　異　毛　虛　貫\n刑　刃　哭　貴",
+   "ghiChu": "bảng hình — tham khảo, không tính"
+  },
+  {
+   "id": "kt_巳",
+   "chi": "Tỵ",
+   "dong": [
+    1517,
+    1519,
+    1521,
+    1523
+   ],
+   "chuHan": "巳時陽\n文　福　祿　印　壽　杖　庫\n姚　紫　異　毛　虛　貫　刑\n刃　哭　貴　紅",
+   "ghiChu": "bảng hình — tham khảo, không tính"
+  },
+  {
+   "id": "kt_午",
+   "chi": "Ngọ",
+   "dong": [
+    1527,
+    1529,
+    1531,
+    1533
+   ],
+   "chuHan": "午時陽\n祿　印　壽　杖　庫　姚　紫\n文　福　毛　虛　貫　刑　刃\n哭　貴　紅　異",
+   "ghiChu": "bảng hình — tham khảo, không tính"
+  },
+  {
+   "id": "kt_未",
+   "chi": "Mùi",
+   "dong": [
+    1537,
+    1539,
+    1541,
+    1543
+   ],
+   "chuHan": "未時陽\n印　壽　杖　庫　紅　紫　文\n福　綠　虛　貫　刑　刃　哭\n貴　紅　異　毛",
+   "ghiChu": "bảng hình — tham khảo, không tính"
+  },
+  {
+   "id": "kt_申",
+   "chi": "Thân",
+   "dong": [
+    1547,
+    1549,
+    1551,
+    1553
+   ],
+   "chuHan": "申時陽\n壽　杖　庫　姚　紫　文　福\n祿　印　貫　刑　刃　哭　貴\n紅　異　毛　虛",
+   "ghiChu": "bảng hình — tham khảo, không tính"
+  },
+  {
+   "id": "kt_酉",
+   "chi": "Dậu",
+   "dong": [
+    1557,
+    1559,
+    1561,
+    1563
+   ],
+   "chuHan": "酉時屬陰\n杖　庫　姚　紫　文　得　祿\n印　壽　刑　刃　哭　貴　紅\n異　毛　虛　貫",
+   "ghiChu": "bảng hình — tham khảo, không tính"
+  },
+  {
+   "id": "kt_戌",
+   "chi": "Tuất",
+   "dong": [
+    1567,
+    1569,
+    1571,
+    1573
+   ],
+   "chuHan": "戌時陰\n庫　姚　紫　文　福　祿　印\n壽　杖　刃　哭　貴　紅　異\n毛　虛　貫　刑",
+   "ghiChu": "bảng hình — tham khảo, không tính"
+  },
+  {
+   "id": "kt_亥",
+   "chi": "Hợi",
+   "dong": [
+    1577,
+    1579,
+    1581,
+    1583
+   ],
+   "chuHan": "亥時陰\n姚　紫　文　福　祿　印　壽\n杖　庫　哭　貴　紅　異　毛\n虛　貫　刑　刃",
+   "ghiChu": "bảng hình — tham khảo, không tính"
+  },
+  {
+   "id": "kt_子",
+   "chi": "Tý",
+   "dong": [
+    1587,
+    1589,
+    1591,
+    1593
+   ],
+   "chuHan": "子時陰\n紫　文　猩　祿　印　壽　杖\n庫　姚　貴　纖　異　毛　虛\n貫　刑　刃　哭",
+   "ghiChu": "bảng hình — tham khảo, không tính"
+  },
+  {
+   "id": "kt_丑",
+   "chi": "Sửu",
+   "dong": [
+    1597,
+    1599,
+    1601,
+    1603
+   ],
+   "chuHan": "丑時陰\n文　福　祿　印　壽　杖　庫\n姚　紫　紅　異　毛　虛　貫\n刑　刃　哭　貴",
+   "ghiChu": "bảng hình — tham khảo, không tính"
+  },
+  {
+   "id": "kt_寅",
+   "chi": "Dần",
+   "dong": [
+    1607,
+    1609,
+    1611,
+    1613
+   ],
+   "chuHan": "寅時陰\n福　祿　印　壽　杖　庫　姚\n紫　文　異　毛　虛　貫　刑\n刃　哭　貴　紅",
+   "ghiChu": "bảng hình — tham khảo, không tính"
+  }
+ ],
+ "bangNguyenVan": "DT 1501: 古者，玄理名爲紫微，獨據一家之妙。遂爲三局之奇，究星辰善惡之源，熟求阃奧，定宮外尊卑之位，細察存亡，夫太極肇分，三才已備，貧而夭者，曷知其本。富而魚者，曷知其義。命有興衰，情有粹駁，災祥交至。蓋窮上古之文，福祿並照，共在紫微之位。所有諸星條款，時辰刻數，鬧時於後。卯傳屬陽\nDT 1503: 紫木文木福土祿木印土壽土杖木庫土姚水貴土紅金異土毛水虛水貴土刑火刃金哭金\nKR 1223: 卯㬍(屬/陽)¶\nKR 1224: 紫(木)文(木)福(土)禄(木)印(土)壽(土)杖(木)¶\nKR 1225: 庫(土)姚(水)貴(土)紅(金)異(土)毛(水)虛(水)¶\nKR 1226: 貴(土)刑(火)刃(金)哭(金)¶\nDT 1507: 辰時陽\nDT 1509: 文　福　祥　印　壽　杖　庫\nDT 1511: 姚　紫　紅　異　毛　虛　貫\nDT 1513: 刑　刃　哭　貴\nKR 1227: 辰峕陽¶\nKR 1228: 文　福　祥　印　壽　杖　庫¶\nKR 1229: 姚　紫　紅　異　毛　虛　貫¶\nKR 1230: 刑　刃　哭　貴¶\nDT 1517: 巳時陽\nDT 1519: 文　福　祿　印　壽　杖　庫\nDT 1521: 姚　紫　異　毛　虛　貫　刑\nDT 1523: 刃　哭　貴　紅\nKR 1231: 巳峕陽¶\nKR 1233: 文　福　禄　印　壽　杖　庫¶\nKR 1234: 姚　紫　異　毛　虛　貫　刑¶\nKR 1235: 刃　哭　貴　紅¶\nDT 1527: 午時陽\nDT 1529: 祿　印　壽　杖　庫　姚　紫\nDT 1531: 文　福　毛　虛　貫　刑　刃\nDT 1533: 哭　貴　紅　異\nKR 1236: 午峕(陽)¶\nKR 1237: 禄　印　壽　杖　庫　姚　紫¶\nKR 1238: 文　福　毛　虛　貫　刑　刃¶\nKR 1239: 哭　貴　紅　異¶\nDT 1537: 未時陽\nDT 1539: 印　壽　杖　庫　紅　紫　文\nDT 1541: 福　綠　虛　貫　刑　刃　哭\nDT 1543: 貴　紅　異　毛\nKR 1240: 未峕(陽)¶\nKR 1241: 印　壽　杖　庫　紅　紫　文¶\nKR 1242: 福　禄　虛　貫　刑　刃　哭¶\nKR 1244: 貴　紅　異　毛¶\nDT 1547: 申時陽\nDT 1549: 壽　杖　庫　姚　紫　文　福\nDT 1551: 祿　印　貫　刑　刃　哭　貴\nDT 1553: 紅　異　毛　虛\nKR 1245: 申峕(陽)¶\nKR 1246: 壽　杖　庫　姚　紫　文　福¶\nKR 1247: 禄　印　貫　刑　刃　哭　貴¶\nKR 1248: 紅　異　毛　虛¶\nDT 1557: 酉時屬陰\nDT 1559: 杖　庫　姚　紫　文　得　祿\nDT 1561: 印　壽　刑　刃　哭　貴　紅\nDT 1563: 異　毛　虛　貫\nKR 1249: 酉音(屬/隂)¶\nKR 1250: 杖　庫　姚　紫　文　得　禄¶\nKR 1251: 印　壽　刑　刃　哭　貴　紅¶\nKR 1252: 異　毛　虛　貫¶\nDT 1567: 戌時陰\nDT 1569: 庫　姚　紫　文　福　祿　印\nDT 1571: 壽　杖　刃　哭　貴　紅　異\nDT 1573: 毛　虛　貫　刑\nKR 1253: 峕(隂)¶\nKR 1255: 庫　姚　紫　文　福　禄　印¶\nKR 1256: 壽　杖　刃　哭　貴　紅　異¶\nKR 1257: 毛　虛　貫　刑¶\nDT 1577: 亥時陰\nDT 1579: 姚　紫　文　福　祿　印　壽\nDT 1581: 杖　庫　哭　貴　紅　異　毛\nDT 1583: 虛　貫　刑　刃\nKR 1258: 亥峕(阴)¶\nKR 1259: 姚　紫　文　福　禄　印　壽¶\nKR 1260: 杖　庫　哭　貴　紅　異　毛¶\nKR 1261: 虛　貫　刑　刃¶\nDT 1587: 子時陰\nDT 1589: 紫　文　猩　祿　印　壽　杖\nDT 1591: 庫　姚　貴　纖　異　毛　虛\nDT 1593: 貫　刑　刃　哭\nKR 1262: 子峕(阴)¶\nKR 1263: 紫　文　□　禄　印　壽　杖¶\nKR 1264: 庫　姚　貴　纖　異　毛　虛¶\nKR 1266: 貫　刑　刃　哭¶\nDT 1597: 丑時陰\nDT 1599: 文　福　祿　印　壽　杖　庫\nDT 1601: 姚　紫　紅　異　毛　虛　貫\nDT 1603: 刑　刃　哭　貴\nKR 1267: 丑峕(隂)¶\nKR 1268: 文　福　禄　印　壽　杖　庫¶\nKR 1269: 姚　紫　紅　異　毛　虛　貫¶\nKR 1270: 刑　刃　哭　貴¶\nDT 1607: 寅時陰\nDT 1609: 福　祿　印　壽　杖　庫　姚\nDT 1611: 紫　文　異　毛　虛　貫　刑\nDT 1613: 刃　哭　貴　紅\nKR 1271: 寅峕(隂)¶\nKR 1272: 福　禄　印　壽　杖　庫　姚¶\nKR 1273: 紫　文　異　毛　虛　貫　刑¶\nKR 1274: 刃　哭　貴　紅¶"
+}

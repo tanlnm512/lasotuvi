@@ -1,0 +1,469 @@
+{
+ "ngayLap": "2026-12-29",
+ "methodFlag": "MAP-TU-BAN-THAO",
+ "ghiChu": "Đợt 12 W1 — bảng ánh xạ ĐẠI HẠN cho 2 chương có cấu trúc mỗi câu gắn một cung của data/tu-vi/luan-han-quan-3.json (论立命行限宫歌 74 đoạn · 论大小限星辰过十二宫遇十二支所忌诀 9 đoạn), đọc NGUYÊN VĂN dòng 130–295 bản thảo đã lưu đợt 9 (generator scripts/bo-sung-luan-han-danh-gia.py). 36 đoạn ánh xạ (mỗi dòng kèm `chung` — chữ nguyên văn làm bằng chứng) / 47 boQua có lý do; dùng bởi src/tu-vi/luan-han-quan-3-danh-gia.ts qua luanHanDaiHan(lsv): 行限宫歌 ghép theo cung hành hạn (8 đoạn có 生人 kèm ghiChu điều kiện can/chi năm sinh), 所忌诀 ghép theo chi NĂM SINH của lá. 7 đoạn của 4 chương văn xuôi còn lại giữ tham khảo như đợt 11, không thuộc bảng.",
+ "quyUoc": [
+  "Bảng chỉ máy hóa 2 chương có cấu trúc mỗi câu gắn một cung; 7 đoạn của 4 chương văn xuôi còn lại (论大限十年祸福何如 / 论二限太岁吉凶 / 论行限分南北斗 / 论流年太岁吉凶星杀) giữ vai trò THAM KHẢO như đợt 11.",
+  "cungHien ánh xạ theo ĐỀ CÂU NGUYÊN VĂN (dòng 130–295): 行限宫歌 nói theo CHI cung (đề 「子年太岁并小限到子宫…」 → \"子宫\"), KHÔNG phải tên 12 cung 命宫/兄弟宫 — ánh xạ theo đúng thứ tự đề câu ghi trong bản thảo (子,丑,寅,…,亥).",
+  "Chỉ ánh xạ đoạn nêu tường minh cung hành hạn trong CHÍNH ĐOẠN: mẫu 「到X宫」, 「在X宫…守命/守命限/守岁限」, 「在X守命」, 「在X」 (X = chi, sao trực cung) — trường `chung` ghi đúng chữ nguyên văn làm bằng chứng. KHÔNG suy thêm điều kiện khác, KHÔNG gán mù.",
+  "Đoạn không nêu cung tường minh → boQua (id + lý do): 2 đoạn đầu chương 行限宫歌 (thơ ngũ hành–bát quái; đề mục chung 「遇十二宫」), 12 nhan đề 「X年太岁所值吉凶星」 (chỉ nêu NĂM chi) và 28 đoạn liệt kê sao không nêu cung trong chính đoạn.",
+  "chiNeu (chỉ chương 所忌诀) = chi KIÊNG duy nhất bản thảo nêu tường minh ở chú (vd 「及忌寅年冲」 → \"寅\"); nêu nhiều chi (寅申, 酉戌…) hoặc thơ–chú mâu thuẫn (đoạn 006: thơ 猪鸡 vs chú 酉戌) → bỏ chiNeu, ghi lý do trong ghiChuBoQuo. Chương 行限宫歌 không đặt chiNeu (đề đã nêu chi trùng cungHien).",
+  "vaiTro = \"daiHan\": HAI ngữ nghĩa theo chương — (1) 行限宫歌: cungHien là cung hành hạn, engine ghép khi đại hạn của lá đi đúng chi ấy (đại hạn ở Dần → các đoạn 「到寅宫」); (2) 所忌诀: cungHien là CHI NĂM SINH nêu ở đề câu (「人生子命」 = người sinh Tý), engine chỉ ghép cho lá đúng chi năm sinh và cảnh báo khi đại hạn đi vào chiNeu (chiNeu thiếu → ghép mọi đại hạn). 5 đoạn 诀 nêu nhiều chi sinh/kiêng (丑午, 寅卯, 龙蛇, 戌亥, 猪犬+辰戍) vào boQua vì không suy được một cặp cung/chi duy nhất.",
+  "Mỗi đoạn 行限宫歌 có chữ 生人 trong thân câu (8 đoạn) kèm ghiChu cố định nhắc điều kiện can/chi năm sinh — engine chỉ ghép theo cung hành hạn, điều kiện can/chi sinh đọc ở thân câu, không trình bày như kết luận áp cho mọi người."
+ ],
+ "source": "Luận hạn 《紫微斗數全書》卷三 — ánh xạ ĐẠI HẠN: https://zh.wikisource.org/wiki/紫微斗數全書/卷三, revid 2268626 (bản thảo: raw/nguon-dot9/zh.wikisource.org/zi-wei-dou-shu-quan-shu-juan-3.wiki.txt dòng 130–295; đoạn: packages/engine/data/tu-vi/luan-han-quan-3.json; generator scripts/bo-sung-luan-han-danh-gia.py — đợt 12, 29/12/2026).",
+ "nguon": {
+  "banThao": {
+   "ten": "《紫微斗數全書》卷三",
+   "url": "https://zh.wikisource.org/wiki/紫微斗數全書/卷三",
+   "pageid": "342318",
+   "revid": "2268626",
+   "raw": "raw/nguon-dot9/zh.wikisource.org/zi-wei-dou-shu-quan-shu-juan-3.wiki.txt",
+   "sha256": "ed327a68253a89a6e8b2962932a16f75546826ffcdd2e9e4ac419ad0f389b03b",
+   "dòng": {
+    "论大小限星辰过十二宫遇十二支所忌诀": [
+     130,
+     143
+    ],
+    "论立命行限宫歌": [
+     143,
+     295
+    ]
+   }
+  },
+  "doan": {
+   "file": "packages/engine/data/tu-vi/luan-han-quan-3.json",
+   "sha256": "cfacc62d4b578d9957dfece8774c52edaf884aed9eee86f13ca7b0a2e803bea2"
+  }
+ },
+ "danhGia": [
+  {
+   "idDoan": "lh_nhi-cung-ky_001",
+   "cungHien": "子宫",
+   "vaiTro": "daiHan",
+   "chung": "人生子命"
+  },
+  {
+   "idDoan": "lh_nhi-cung-ky_005",
+   "cungHien": "申宫",
+   "vaiTro": "daiHan",
+   "chung": "申人铃火",
+   "chiNeu": "寅",
+   "ghiChu": "cungHien theo đề câu 「申人铃火灾殃重」 (người sinh năm Thân); chiNeu lấy từ chú 「及忌寅年冲」 — vàng thơ kiêng chính là sao Hỏa-Linh"
+  },
+  {
+   "idDoan": "lh_nhi-cung-ky_006",
+   "cungHien": "未宫",
+   "vaiTro": "daiHan",
+   "chung": "未遇猪鸡"
+  },
+  {
+   "idDoan": "lh_nhi-cung-ky_008",
+   "cungHien": "酉宫",
+   "vaiTro": "daiHan",
+   "chung": "酉人陀刃",
+   "chiNeu": "卯",
+   "ghiChu": "cungHien theo đề câu 「酉人陀刃亦非亲」 (người sinh năm Dậu); chiNeu lấy từ chú 「忌行卯宫限，及卯年岁君相冲」 — vàng thơ kiêng chính là sao Đà-La/Kình Dương"
+  },
+  {
+   "idDoan": "lh_cung-ca_003",
+   "cungHien": "子宫",
+   "vaiTro": "daiHan",
+   "chung": "到子宫入庙化吉"
+  },
+  {
+   "idDoan": "lh_cung-ca_004",
+   "cungHien": "子宫",
+   "vaiTro": "daiHan",
+   "chung": "在子宫守岁限",
+   "ghiChu": "câu nêu điều kiện can/chi năm sinh (đọc thân câu trước khi kết luận) — không phải kết luận áp cho mọi người"
+  },
+  {
+   "idDoan": "lh_cung-ca_005",
+   "cungHien": "子宫",
+   "vaiTro": "daiHan",
+   "chung": "到子宫不入庙化凶"
+  },
+  {
+   "idDoan": "lh_cung-ca_006",
+   "cungHien": "子宫",
+   "vaiTro": "daiHan",
+   "chung": "在子宫守命及岁限",
+   "ghiChu": "câu nêu điều kiện can/chi năm sinh (đọc thân câu trước khi kết luận) — không phải kết luận áp cho mọi người"
+  },
+  {
+   "idDoan": "lh_cung-ca_009",
+   "cungHien": "丑宫",
+   "vaiTro": "daiHan",
+   "chung": "到丑宫入庙化吉"
+  },
+  {
+   "idDoan": "lh_cung-ca_010",
+   "cungHien": "丑宫",
+   "vaiTro": "daiHan",
+   "chung": "在丑守命",
+   "ghiChu": "câu nêu điều kiện can/chi năm sinh (đọc thân câu trước khi kết luận) — không phải kết luận áp cho mọi người"
+  },
+  {
+   "idDoan": "lh_cung-ca_011",
+   "cungHien": "丑宫",
+   "vaiTro": "daiHan",
+   "chung": "到丑宫不入庙化凶"
+  },
+  {
+   "idDoan": "lh_cung-ca_012",
+   "cungHien": "丑宫",
+   "vaiTro": "daiHan",
+   "chung": "在丑宫守命",
+   "ghiChu": "câu nêu điều kiện can/chi năm sinh (đọc thân câu trước khi kết luận) — không phải kết luận áp cho mọi người"
+  },
+  {
+   "idDoan": "lh_cung-ca_015",
+   "cungHien": "寅宫",
+   "vaiTro": "daiHan",
+   "chung": "到寅宫入庙化吉"
+  },
+  {
+   "idDoan": "lh_cung-ca_017",
+   "cungHien": "寅宫",
+   "vaiTro": "daiHan",
+   "chung": "到寅宫不入庙化凶"
+  },
+  {
+   "idDoan": "lh_cung-ca_018",
+   "cungHien": "寅宫",
+   "vaiTro": "daiHan",
+   "chung": "破军在寅",
+   "ghiChu": "câu nêu điều kiện can/chi năm sinh (đọc thân câu trước khi kết luận) — không phải kết luận áp cho mọi người"
+  },
+  {
+   "idDoan": "lh_cung-ca_021",
+   "cungHien": "卯宫",
+   "vaiTro": "daiHan",
+   "chung": "到卯宫入庙化吉"
+  },
+  {
+   "idDoan": "lh_cung-ca_023",
+   "cungHien": "卯宫",
+   "vaiTro": "daiHan",
+   "chung": "到卯宫不入庙化凶"
+  },
+  {
+   "idDoan": "lh_cung-ca_027",
+   "cungHien": "辰宫",
+   "vaiTro": "daiHan",
+   "chung": "到辰宫入庙化吉"
+  },
+  {
+   "idDoan": "lh_cung-ca_028",
+   "cungHien": "辰宫",
+   "vaiTro": "daiHan",
+   "chung": "在辰宫守命限",
+   "ghiChu": "câu nêu điều kiện can/chi năm sinh (đọc thân câu trước khi kết luận) — không phải kết luận áp cho mọi người"
+  },
+  {
+   "idDoan": "lh_cung-ca_029",
+   "cungHien": "辰宫",
+   "vaiTro": "daiHan",
+   "chung": "到辰宫不入庙化凶"
+  },
+  {
+   "idDoan": "lh_cung-ca_030",
+   "cungHien": "辰宫",
+   "vaiTro": "daiHan",
+   "chung": "武曲在辰",
+   "ghiChu": "câu nêu điều kiện can/chi năm sinh (đọc thân câu trước khi kết luận) — không phải kết luận áp cho mọi người"
+  },
+  {
+   "idDoan": "lh_cung-ca_033",
+   "cungHien": "巳宫",
+   "vaiTro": "daiHan",
+   "chung": "到巳宫入庙化吉"
+  },
+  {
+   "idDoan": "lh_cung-ca_035",
+   "cungHien": "巳宫",
+   "vaiTro": "daiHan",
+   "chung": "到巳宫不入庙化凶"
+  },
+  {
+   "idDoan": "lh_cung-ca_039",
+   "cungHien": "午宫",
+   "vaiTro": "daiHan",
+   "chung": "到午宫入庙化吉"
+  },
+  {
+   "idDoan": "lh_cung-ca_041",
+   "cungHien": "午宫",
+   "vaiTro": "daiHan",
+   "chung": "到午宫不入庙化凶"
+  },
+  {
+   "idDoan": "lh_cung-ca_045",
+   "cungHien": "未宫",
+   "vaiTro": "daiHan",
+   "chung": "到未宫入庙化吉"
+  },
+  {
+   "idDoan": "lh_cung-ca_047",
+   "cungHien": "未宫",
+   "vaiTro": "daiHan",
+   "chung": "到未宫不入庙化凶"
+  },
+  {
+   "idDoan": "lh_cung-ca_051",
+   "cungHien": "申宫",
+   "vaiTro": "daiHan",
+   "chung": "到申宫入庙化吉"
+  },
+  {
+   "idDoan": "lh_cung-ca_053",
+   "cungHien": "申宫",
+   "vaiTro": "daiHan",
+   "chung": "到申宫不入庙化凶"
+  },
+  {
+   "idDoan": "lh_cung-ca_057",
+   "cungHien": "酉宫",
+   "vaiTro": "daiHan",
+   "chung": "到酉宫入庙化吉"
+  },
+  {
+   "idDoan": "lh_cung-ca_058",
+   "cungHien": "酉宫",
+   "vaiTro": "daiHan",
+   "chung": "酉宫守命",
+   "ghiChu": "câu nêu điều kiện can/chi năm sinh (đọc thân câu trước khi kết luận) — không phải kết luận áp cho mọi người"
+  },
+  {
+   "idDoan": "lh_cung-ca_059",
+   "cungHien": "酉宫",
+   "vaiTro": "daiHan",
+   "chung": "到酉宫不入庙化凶"
+  },
+  {
+   "idDoan": "lh_cung-ca_063",
+   "cungHien": "戌宫",
+   "vaiTro": "daiHan",
+   "chung": "到戌宫入庙化吉"
+  },
+  {
+   "idDoan": "lh_cung-ca_065",
+   "cungHien": "戌宫",
+   "vaiTro": "daiHan",
+   "chung": "到戌宫不入庙化凶"
+  },
+  {
+   "idDoan": "lh_cung-ca_069",
+   "cungHien": "亥宫",
+   "vaiTro": "daiHan",
+   "chung": "到亥宫入庙化吉"
+  },
+  {
+   "idDoan": "lh_cung-ca_071",
+   "cungHien": "亥宫",
+   "vaiTro": "daiHan",
+   "chung": "到亥宫不入庙化凶"
+  }
+ ],
+ "ghiChuBoQuo": [
+  {
+   "idDoan": "lh_nhi-cung-ky_001",
+   "lyDo": "vàng thơ kiêng hai chi 寅申 (Dần, Thân) và chú kiêng thêm 子午相冲 — không suy được MỘT chi kiêng duy nhất, không chọn thay bản thảo"
+  },
+  {
+   "idDoan": "lh_nhi-cung-ky_006",
+   "lyDo": "vàng thơ nêu 猪鸡 (Hợi, Dậu) mà chú nêu 酉戌 (Dậu, Tuất) — thơ và chú mâu thuẫn, không suy được MỘT chi kiêng duy nhất, không chọn thay bản thảo"
+  }
+ ],
+ "boQua": [
+  {
+   "idDoan": "lh_nhi-cung-ky_002",
+   "lyDo": "Vàng thơ nêu HAI chi sinh (「丑午生人」 — Sửu, Ngọ) và chi kiêng cũng là hai chi ấy (丑午) — không suy được MỘT cung và MỘT chi duy nhất để ánh xạ."
+  },
+  {
+   "idDoan": "lh_nhi-cung-ky_003",
+   "lyDo": "Vàng thơ nêu HAI chi sinh (「寅卯之人」 — Dần, Mão) kiêng HAI chi (巳亥), chú còn kiêng 卯酉寅申相冲 — không một cặp cung/chi duy nhất."
+  },
+  {
+   "idDoan": "lh_nhi-cung-ky_004",
+   "lyDo": "「龙蛇」 là HAI chi sinh ghi bằng tên con giáp (Thìn, Tỵ), mỗi chi kiêng chính chi mình, người Thìn chú kiêng thêm 戌 (地网) — không một cặp cung/chi duy nhất."
+  },
+  {
+   "idDoan": "lh_nhi-cung-ky_007",
+   "lyDo": "Vàng thơ nêu HAI chi sinh (「戌亥」 — Tuất, Hợi) kiêng chủ yếu sao 羊陀; chú kiêng thêm 戍宫 (地网) và 辰宫 (天罗) cho người sinh Tuất — hai cung kiêng, không một cặp duy nhất."
+  },
+  {
+   "idDoan": "lh_nhi-cung-ky_009",
+   "lyDo": "Vàng thơ nêu BA chi sinh (「猪犬」 = Hợi, Tuất bằng tên con giáp, và 「辰戍」), kiêng 蛇 (Tỵ bằng tên con giáp) và 网罗 — chi không tường minh theo chữ Hán và không một cặp cung/chi duy nhất."
+  },
+  {
+   "idDoan": "lh_cung-ca_001",
+   "lyDo": "Thơ 论立命宫歌 luận NGŨ HÀNH Mệnh gặp hướng bát quái (坎/离/艮宫/兑/震巽) — một đoạn gồm nhiều hướng khác nhau và ghi theo QUẾ, không phải đề 「hành hạn đến X cung」 theo chi; ánh xạ theo chi là suy đoán."
+  },
+  {
+   "idDoan": "lh_cung-ca_002",
+   "lyDo": "Đề mục chung 「论太岁小限星辰庙陷遇十二宫中吉凶」 — nêu cả MƯỜI HAI cung, không nêu một cung hành hạn riêng."
+  },
+  {
+   "idDoan": "lh_cung-ca_007",
+   "lyDo": "Đề chỉ nêu NĂM chi (「子年太岁所值吉凶星」 — 太岁 của năm), không ghi cung hành hạn 「到X宫/在X宫」; không suy thêm theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_008",
+   "lyDo": "Đoạn liệt kê sao của năm (nội dung nhan đề lh_cung-ca_007 「子年太岁所值吉凶星」), trong chính đoạn không nêu cung chi nào — không suy theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_013",
+   "lyDo": "Đề chỉ nêu NĂM chi (「丑年太岁所值吉凶星」 — 太岁 của năm), không ghi cung hành hạn 「到X宫/在X宫」; không suy thêm theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_014",
+   "lyDo": "Đoạn liệt kê sao của năm (nội dung nhan đề lh_cung-ca_013 「丑年太岁所值吉凶星」), trong chính đoạn không nêu cung chi nào — không suy theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_016",
+   "lyDo": "Đoạn liệt kê sao của năm (nội dung nhan đề lh_cung-ca_015 「寅年太岁并小限到寅宫入庙化吉」), trong chính đoạn không nêu cung chi nào — không suy theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_019",
+   "lyDo": "Đề chỉ nêu NĂM chi (「寅年太岁所值吉凶星」 — 太岁 của năm), không ghi cung hành hạn 「到X宫/在X宫」; không suy thêm theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_020",
+   "lyDo": "Đoạn liệt kê sao của năm (nội dung nhan đề lh_cung-ca_019 「寅年太岁所值吉凶星」), trong chính đoạn không nêu cung chi nào — không suy theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_022",
+   "lyDo": "Đoạn ghi 「紫微天机太阳天相天府天同武曲在命」 — 在命 (tại cung Mệnh) mà KHÔNG ghi chi cung nào; không suy được chi tường minh theo đề câu."
+  },
+  {
+   "idDoan": "lh_cung-ca_024",
+   "lyDo": "Đoạn liệt kê sao của năm (nội dung nhan đề lh_cung-ca_023 「卯年太岁并小限到卯宫不入庙化凶」), trong chính đoạn không nêu cung chi nào — không suy theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_025",
+   "lyDo": "Đề chỉ nêu NĂM chi (「卯年太岁所值吉凶星」 — 太岁 của năm), không ghi cung hành hạn 「到X宫/在X宫」; không suy thêm theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_026",
+   "lyDo": "Đoạn liệt kê sao của năm (nội dung nhan đề lh_cung-ca_025 「卯年太岁所值吉凶星」), trong chính đoạn không nêu cung chi nào — không suy theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_031",
+   "lyDo": "Đề chỉ nêu NĂM chi (「辰年太岁所值吉凶星」 — 太岁 của năm), không ghi cung hành hạn 「到X宫/在X宫」; không suy thêm theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_032",
+   "lyDo": "Đoạn liệt kê sao của năm (nội dung nhan đề lh_cung-ca_031 「辰年太岁所值吉凶星」), trong chính đoạn không nêu cung chi nào — không suy theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_034",
+   "lyDo": "Đoạn liệt kê sao của năm (nội dung nhan đề lh_cung-ca_033 「巳年太岁并小限到巳宫入庙化吉」), trong chính đoạn không nêu cung chi nào — không suy theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_036",
+   "lyDo": "Đoạn liệt kê sao của năm (nội dung nhan đề lh_cung-ca_035 「巳年太岁并小限到巳宫不入庙化凶」), trong chính đoạn không nêu cung chi nào — không suy theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_037",
+   "lyDo": "Đề chỉ nêu NĂM chi (「巳年太岁所值吉凶星」 — 太岁 của năm), không ghi cung hành hạn 「到X宫/在X宫」; không suy thêm theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_038",
+   "lyDo": "Đoạn liệt kê sao của năm (nội dung nhan đề lh_cung-ca_037 「巳年太岁所值吉凶星」), trong chính đoạn không nêu cung chi nào — không suy theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_040",
+   "lyDo": "Đoạn liệt kê sao của năm (nội dung nhan đề lh_cung-ca_039 「午年太岁并小限到午宫入庙化吉」), trong chính đoạn không nêu cung chi nào — không suy theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_042",
+   "lyDo": "Đoạn ghi 「贪狼在丙午」 — 丙午 là CAN-CHI (Bính Ngọ), không phải dạng cung tường minh 「到X宫/在X宫/在X守命」 của các câu cùng chương; không đoán."
+  },
+  {
+   "idDoan": "lh_cung-ca_043",
+   "lyDo": "Đề chỉ nêu NĂM chi (「午年太岁所值吉凶星」 — 太岁 của năm), không ghi cung hành hạn 「到X宫/在X宫」; không suy thêm theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_044",
+   "lyDo": "Đoạn liệt kê sao của năm (nội dung nhan đề lh_cung-ca_043 「午年太岁所值吉凶星」), trong chính đoạn không nêu cung chi nào — không suy theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_046",
+   "lyDo": "Đoạn liệt kê sao của năm (nội dung nhan đề lh_cung-ca_045 「未年太岁并小限到未宫入庙化吉」), trong chính đoạn không nêu cung chi nào — không suy theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_048",
+   "lyDo": "Đoạn liệt kê sao của năm (nội dung nhan đề lh_cung-ca_047 「未年太岁并小限到未宫不入庙化凶」), trong chính đoạn không nêu cung chi nào — không suy theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_049",
+   "lyDo": "Đề chỉ nêu NĂM chi (「未年太岁所值吉凶星」 — 太岁 của năm), không ghi cung hành hạn 「到X宫/在X宫」; không suy thêm theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_050",
+   "lyDo": "Đoạn liệt kê sao của năm (nội dung nhan đề lh_cung-ca_049 「未年太岁所值吉凶星」), trong chính đoạn không nêu cung chi nào — không suy theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_052",
+   "lyDo": "Đoạn liệt kê sao của năm (nội dung nhan đề lh_cung-ca_051 「申年太岁并小限到申宫入庙化吉」), trong chính đoạn không nêu cung chi nào — không suy theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_054",
+   "lyDo": "Đoạn liệt kê sao của năm (nội dung nhan đề lh_cung-ca_053 「申年太岁并小限到申宫不入庙化凶」), trong chính đoạn không nêu cung chi nào — không suy theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_055",
+   "lyDo": "Đề chỉ nêu NĂM chi (「申年太岁所值吉凶星」 — 太岁 của năm), không ghi cung hành hạn 「到X宫/在X宫」; không suy thêm theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_056",
+   "lyDo": "Đoạn liệt kê sao của năm (nội dung nhan đề lh_cung-ca_055 「申年太岁所值吉凶星」), trong chính đoạn không nêu cung chi nào — không suy theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_060",
+   "lyDo": "Đoạn liệt kê sao của năm (nội dung nhan đề lh_cung-ca_059 「酉年太岁并小限到酉宫不入庙化凶」), trong chính đoạn không nêu cung chi nào — không suy theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_061",
+   "lyDo": "Đề chỉ nêu NĂM chi (「酉年太岁所值吉凶星」 — 太岁 của năm), không ghi cung hành hạn 「到X宫/在X宫」; không suy thêm theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_062",
+   "lyDo": "Đoạn liệt kê sao của năm (nội dung nhan đề lh_cung-ca_061 「酉年太岁所值吉凶星」), trong chính đoạn không nêu cung chi nào — không suy theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_064",
+   "lyDo": "Đoạn liệt kê sao của năm (nội dung nhan đề lh_cung-ca_063 「戌年太岁并小限到戌宫入庙化吉」), trong chính đoạn không nêu cung chi nào — không suy theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_066",
+   "lyDo": "Đoạn liệt kê sao của năm (nội dung nhan đề lh_cung-ca_065 「戌年太岁并小限到戌宫不入庙化凶」), trong chính đoạn không nêu cung chi nào — không suy theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_067",
+   "lyDo": "Đề chỉ nêu NĂM chi (「戌年太岁所值吉凶星」 — 太岁 của năm), không ghi cung hành hạn 「到X宫/在X宫」; không suy thêm theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_068",
+   "lyDo": "Đoạn liệt kê sao của năm (nội dung nhan đề lh_cung-ca_067 「戌年太岁所值吉凶星」), trong chính đoạn không nêu cung chi nào — không suy theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_070",
+   "lyDo": "Đoạn liệt kê sao của năm (nội dung nhan đề lh_cung-ca_069 「亥年太岁并小限到亥宫入庙化吉」), trong chính đoạn không nêu cung chi nào — không suy theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_072",
+   "lyDo": "Đoạn liệt kê sao của năm (nội dung nhan đề lh_cung-ca_071 「亥年太岁并小限到亥宫不入庙化凶」), trong chính đoạn không nêu cung chi nào — không suy theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_073",
+   "lyDo": "Đề chỉ nêu NĂM chi (「亥年太岁所值吉凶星」 — 太岁 của năm), không ghi cung hành hạn 「到X宫/在X宫」; không suy thêm theo hợp đồng."
+  },
+  {
+   "idDoan": "lh_cung-ca_074",
+   "lyDo": "Đoạn liệt kê sao của năm (nội dung nhan đề lh_cung-ca_073 「亥年太岁所值吉凶星」), trong chính đoạn không nêu cung chi nào — không suy theo hợp đồng."
+  }
+ ]
+}

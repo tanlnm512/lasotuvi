@@ -1,0 +1,80 @@
+{
+  "nhom1": [
+    {
+      "url": "https://www.aizhanxing.com/wiki/eastern/cetian-methods.html",
+      "tieuDe": "策天的时间层与版本：本命、限运和辅星（爱占星知识库，引公开校对本即 Scribd《十八飞星策天紫微斗数（附地星会源）精校本》）",
+      "trich": "大限：阳男、阴女 命宫起，地支顺行，十年一宫；阴男、阳女 身宫起，地支逆行，十年一宫。……同段未规定适用于所有传本的首限岁数，因此不由「十年一宫」自动补出一个首岁。",
+      "danhGia": "1 phần",
+      "lyDo": "Đây là trang chuyên môn tốt nhất tìm được: trình bày quy tắc khởi đại hạn hệ 18 sao theo bản collated (续道藏 + 明经阁同治本 + 陈岳琦合并本) — cung khởi (命宫/身宫), hướng, 10 năm/cung — VÀ khẳng định rõ KHÔNG truyền bản nào chép tuổi khởi hạn. Giá trị thêm: đọc 「身宫起」 cho 阴男阳女 thay vì 「从申宫」 của bản wikisource (giải nghi vấn 申宫 trong raw repo). Phần TUỔI khởi hạn vẫn không máy hóa được — vì không nguồn nào có."
+    },
+    {
+      "url": "https://www.asklingshu.com/classics/books/zw_daozang_xudaozang/zw_daozang_xudaozang__w001__u004",
+      "tieuDe": "《万历续道藏·紫微斗数》照胆经十八飞星安星与大小限起例（问灵枢，chữ + 白话导读）",
+      "trich": "起大限例：阳男阴女，从命宫顺数，十年行一宫；阴男阳女，从申宫逆数，十年行一宫。（导读：「申宫」疑为「命宫」或「身宫」之音讹）",
+      "danhGia": "không",
+      "lyDo": "Là bản chép cùng văn bản 续道藏 repo đã có (revid 11135824) — không có tuổi khởi hạn. Chỉ bổ sung: 白话导读 cũng nghi 「申宫」 là biến âm của 命宫/身宫, tức hai nguồn độc lập cùng đọc là bất thường ở câu này."
+    }
+  ],
+  "nhom2": [
+    {
+      "url": "https://www.shidianguji.com/book/SDZJ0170/chapter/1jvzootg40y05",
+      "tieuDe": "《新锓希夷陈先生紫微斗数全书》卷之二·斗数骨髓赋注解（明万历刻本书林葆和堂葉梓行，识典古籍 SDZJ0170）",
+      "trich": "馬頭𢃄劔，非殀折，則主刑傷。〔注〕擎羊在午守命，卯次之，酉又次之，為羊刄落䧟是也。寅、申巳、亥四宫陀羅守命亦然，如辰、戍丑未不忌。",
+      "danhGia": "đầy đủ",
+      "lyDo": "Bản in Minh độc lập với 捷览 (không chép theo) nhưng chú TRÙNG chữ: cách HÙNG có đủ điều kiện máy hóa — sao 擎羊, cung 午守命 (卯/酉 kém hơn, 辰戌丑未 không忌), kèm mở rộng 陀罗 ở 寅申巳亥. Không có điều kiện can năm. Tách được dị bản hung khỏi dị bản cát."
+    },
+    {
+      "url": "https://www.shidianguji.com/book/SDZJ0170/chapter/1jvzop58rvdbm",
+      "tieuDe": "《新锓希夷陈先生紫微斗数全书》卷之五·天同诗诀（明万历刻本，识典古籍 SDZJ0170）",
+      "trich": "同貪羊陀居午位，丙戊鎮禦邊疆。〔注〕為馬頭帶箭冨且貴。",
+      "danhGia": "đầy đủ",
+      "lyDo": "Dị bản CÁT có đủ điều kiện máy hóa từ bản in Minh: sao 天同+貪狼+擎羊+陀羅 cùng cung 午, can năm 丙戊, kết cát. Đồng thời chứng minh bản in đọc 丙戍→丙戊: wikisource 卷三 chép 「丙戌」 của repo (dòng 358) lệch với bản in Minh (丙戊) — hợp logic 禄存在巳→擎羊在午 với 丙戊. Tên ghi là 帶箭 (không phải 劍)."
+    },
+    {
+      "url": "https://www.shidianguji.com/zh/book/SDZJ0170/chapter/1jvzoopnqo0t6",
+      "tieuDe": "《新锓希夷陈先生紫微斗数全书》卷之一·太微赋（明万历刻本，识典古籍 SDZJ0170）",
+      "trich": "禄文拱命，貴而且賢；日月夾財，不權則富；馬頭帶箭，鎮衛邊疆；刑囚夾印，刑杖惟司。",
+      "danhGia": "1 phần",
+      "lyDo": "Bản in Minh đọc 箭 (không phải 劍) ở câu 太微赋 — bằng chứng tên 「帶箭」 có trong cổ bản; NHƯNG chương này không kèm chú 「假如午宫安命…丙戊生人」 như bản 捷览卷五/福山堂, nên bản này không đưa thêm điều kiện."
+    }
+  ],
+  "nhom3": [
+    {
+      "url": "https://shixingji.club/public/ziweidoushujielan",
+      "tieuDe": "《紫微斗数捷览》（明万历九年刻本，心一堂点校）卷三·〇定杂局（拾星集）",
+      "trich": "〇定杂局 吉凶相半 命有正星，限吉则发，限衰不发是也。枯木逢春 谓命衰限好是也。步数无依 前限接后限，连绵不分是也。水上驾屋 一年好，一年不好是也。……锦上添花 谓限皆恶星而行吉地不断是也。",
+      "danhGia": "1 phần",
+      "lyDo": "Dị bản cổ (đã kiểm online, khớp raw repo) cho 2/5 cách chưa máy hóa: (1) kc_tap_07 — tên 吉凶相半, đọc 「命有正星，限吉则发」 → khả năng 「限前」 của 全书 là lỗi in của 「限吉」, nhưng 限吉/限衰 vẫn không định nghĩa cơ học; (2) kc_tap_02 — 「限皆恶星」 (mọi sao đều ác) thay 「限破恶星」 + thêm 「不断」, nhưng 吉地 vẫn không định nghĩa. Ba cách còn lại (05/06/08) chép y hệt 全书 — không thêm tiêu chí."
+    },
+    {
+      "url": "https://m.guwendao.net/guwen/bookv_e80beb4e9891.aspx",
+      "tieuDe": "《紫微斗数》卷一·定杂局第十九（古文岛/guwendao，bản chép 托名陈希夷 theo hệ 全书）",
+      "trich": "锦上添花 谓限破恶星而行吉地是也。……步数无依 前限接后限连绵不分是也。水上驾星 一年好一年不好是也。吉凶相伴 命有主星限前则发限衰不发是也。枯木逢春 谓命衰限好是也。",
+      "danhGia": "không",
+      "lyDo": "Chữ khớp 100% bản zh.wikisource repo đã dùng (kể cả 「限前」 và 「水上驾星」) — giá trị duy nhất: chứng minh văn bản tối nghĩa này ổn định giữa các bản chép điện tử, không phải lỗi của wikisource; không có định nghĩa thêm để máy hóa."
+    }
+  ],
+  "nhom4": [
+    {
+      "url": "https://zh.wikisource.org/wiki/紫微斗數",
+      "tieuDe": "维基文库《紫微斗數》（續道藏本）卷之二·太乙金井局陰陽玄妙論 + 骨肉三局賦 + 12 đồ giờ",
+      "trich": "太乙金井局陰陽玄妙論：夫人者，禀天地之氣，受陰陽之精……骨肉三局賦：卯傳屬陽 紫木文木福土祿木印土壽土杖木庫土姚水貴土紅金異土毛水虛水貴土刑火刃金哭金 辰時陽 文 福 祥 印 壽 杖 庫 姚 紫 紅 異 毛 虛 貫 刑 刃 哭 貴……",
+      "danhGia": "đầy đủ",
+      "lyDo": "Trả lời trực tiếp câu hỏi của hợp đồng: CÓ — toàn bộ phần 太乙金井局 có dạng CHỮ trên wikisource (đã mở live hôm nay): cả 論, 賦 và cả 12 đồ giờ được làm phẳng thành 3 dòng 7/7/4; đồ 卯 kèm ngũ hành từng sao (紫木文木…). Lưu ý dị chữ so với bản in NLC: 臧福臧算 (in: 減福減筭), 祥 ở đồ 辰 (in cũng có 祥). Đủ để đối chiếu chữ với ảnh NLC, không cần transcribe."
+    },
+    {
+      "url": "https://github.com/kanripo/KR5h0055",
+      "tieuDe": "Kanripo KR5h0055《紫微鬥數》（續道藏·涵芬樓本，DZ1485）— file text có đánh dấu trang pb",
+      "trich": "骨肉三局賦……卯㬍(屬/陽) 紫(木)文(木)福(土)禄(木)印(土)壽(土)杖(木) 庫(土)姚(水)貴(土)紅(金)異(土)毛(水)虛(水) 貴(土)刑(火)刃(金)哭(金) 辰峕陽 文 福 祥 印 壽 杖 庫 姚 紫 紅 異 毛 虛 貫 刑 刃 哭 貴……",
+      "danhGia": "đầy đủ",
+      "lyDo": "Bản chữ thứ hai độc lập (raw: raw.githubusercontent.com/kanripo/KR5h0055/master/KR5h0055_000.txt, đã tải và đọc): có 太乙金井局, 骨肉三局賦, 12 đồ 7/7/4, đánh dấu trang HFL (pb:KR5h0055_HFL_000-056b…) để đối chiếu trang in. Có vài chữ lạ riêng (đồ 酉 chép 「得」 nơi đáng là 福, chỗ trống □ ở đồ 子) — cần soi ảnh NLC khi đụng độ, đúng như README-anh-NLC đã ghi."
+    },
+    {
+      "url": "https://www.asklingshu.com/classics/books/zw_daozang_xudaozang/zw_daozang_xudaozang__w002__u002",
+      "tieuDe": "问灵枢《万历续道藏·紫微斗数》§27 骨肉三局赋（十二时星表与上中下三局断）— chữ ghép trang in + 白话导读",
+      "trich": "「十二时辰分百刻轮星法」……分别从「卯传属阳」与「酉属阴」两套序列（各按九阳星「紫文福禄印寿杖库姚」与九阴星「贵红异毛虚贯刑刃哭」逐时轮移）列出十二时辰十八星分布图阵。",
+      "danhGia": "1 phần",
+      "lyDo": "Trang duy nhất tìm được giải thích CẤU TRÚC hai bộ đồ: bộ 一 chạy 卯→寅 (đồ dương), bộ hai chạy 酉→申 (đồ âm), mỗi bộ là vòng xoay theo giờ của 9 dương sao / 9 âm sao — khớp quan sát README-anh-NLC (đồ thứ hai sau đoạn 陰升陽降). Không giải ký hiệu nhỏ ở góc mỗi đồ và không nêu cách đọc 3 cột 7/7/4."
+    }
+  ]
+}

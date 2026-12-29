@@ -253,6 +253,9 @@ Không báo xong khi còn một dòng chưa đánh dấu.
 
 ---
 
+
+- **Quét bí mật** (bắt buộc trước commit, đợt 12): `python3 -I packages/engine/scripts/quet-bi-mat.py` — quét cây làm việc + TOÀN LỊCH SỬ git với 4 mẫu (Google API key AIza, OAuth client ID, private key/service account, token/mật khẩu). Hit trong `raw/` = bên thứ ba, giữ nguyên; hit ở chỗ khác → thoát 1, bỏ khỏi commit.
+
 ## P11. Sự cố — triệu chứng → nguyên nhân → xử lý
 
 | Triệu chứng | Nguyên nhân | Xử lý |

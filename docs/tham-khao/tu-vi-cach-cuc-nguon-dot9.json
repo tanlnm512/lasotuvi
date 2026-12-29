@@ -1,5 +1,5 @@
 {
- "_ghiChu": "Nghiên cứu đợt 9 (R1) — định nghĩa 17 cách cục + nghĩa 空亡; mọi trich là chuỗi con nguyên văn (sau khi bỏ khoảng trắng) của file raw tương ứng, ở đúng số dòng; chữ Hán trong trich do _cong-cu/build.py cắt bằng chương trình. cap: co-thu = cổ thư (捷览, 全書); hien-dai = trang/sách hiện đại. Mục «cach» = 17 cách theo hợp đồng; «khongVong» = việc 2 (nghĩa 空亡); «khongTimThay» = chỗ chưa đủ/không thống nhất/trang bị chặn; «_danhMucNguon» = danh mục trang đã dùng. Ghi chú: 《捷览》 là bản điểm hiệu hiện đại của một bản 明刊本 đăng trên web (chưa đối chiếu ảnh); các dòng «校记» (①②…) của 捷览 là của ban điểm hiệu nên xếp hien-dai.",
+ "_ghiChu": "Nghiên cứu đợt 9 (R1) — định nghĩa 17 cách cục + nghĩa 空亡; mọi trich là chuỗi con nguyên văn (sau khi bỏ khoảng trắng) của file raw tương ứng, ở đúng số dòng; chữ Hán trong trich do _cong-cu/build.py cắt bằng chương trình. cap: co-thu = cổ thư (捷览, 全書); hien-dai = trang/sách hiện đại. Mục «cach» = 17 cách theo hợp đồng; «khongVong» = việc 2 (nghĩa 空亡); «khongTimThay» = chỗ chưa đủ/không thống nhất/trang bị chặn; «_danhMucNguon» = danh mục trang đã dùng. Ghi chú: 《捷览》 là bản điểm hiệu hiện đại của một bản 明刊本 đăng trên web (chưa đối chiếu ảnh); các dòng «校记» (①②…) của 捷览 là của ban điểm hiệu nên xếp hien-dai. ĐỢT 12 (29/12/2026): kc_quy_10 (马头带剑) máy hóa dị bản CÁT theo 《新锓希夷陈先生紫微斗数全书》万历刻本 tải ở raw/nguon-dot12/shidianguji.com (SDZJ0170) — bỏ khỏi «khongTimThay», phần đọc «mâu thuẫn» cũ giữ lại trong mục cach làm lịch sử biến thể.",
  "cach": [
   {
    "id": "kc_ban_01",
@@ -349,8 +349,48 @@
    "id": "kc_quy_10",
    "tenHan": "马头带剑",
    "nguyenVanSach": "马头带剑 谓马有刃是也不是居午格。",
-   "dinhNghia": "Sách (bản zh.wikisource): «谓马有刃是也不是居午格» — câu bị coi là lúng túng. 《捷览》 (明刊本) chép «谓马前有刃是也，不是刃居午» và校记: «《文本斗数全书》作[谓马有刃是也，不是居午格]» → «居午» nói về 刃 (擎羊) ở 午, và mục định贵局 KHẲNG ĐỊNH cách này KHÔNG phải «刃居午». «刃» = 擎羊/羊刃 (các bản đều dùng 羊刃, 擎羊). «居午» = cung 午 (墨谷: «蓋午爲馬，擎羊爲箭» — 午 là cung ngựa). CÁC NGUỒN KHÁC NHAU: (1) 《捷览》 注 太微赋 «马头带剑，非夭折则主刑伤»: «羊刃在午守命，卯次之，酉又次之，为羊落陷地» = cách HÙNG; (2) chú 《太微赋》 «马头带箭，镇卫边疆»: «午宫安命, 天同贪狼 (bản 福山堂: 天同太阴 hoặc 贪狼) + 擎羊, 丙戊年生人» = cách CÁT; (3) 墨谷 tách hai tên: 馬頭帶箭 (cát: 天同太阴/贪狼 ở 午 + 擎羊, 丙戊) và 馬頭帶劍 (hung: «命在午, 擎羊单守»); (4) iztro: 擎羊 với 天同太阴 ở 午 (mượn sao cũng tính), «马» là cung 午. KHÔNG có định nghĩa duy nhất; đọc cổ nhất «马前有刃» chưa nguồn nào diễn thành cung xác định → xem thêm khongTimThay.",
+   "dinhNghia": "ĐỢT 12 (29/12/2026) máy hóa DỊ BẢN CÁT: 《新锓希夷陈先生紫微斗数全书》万历刻本 (识典古籍 SDZJ0170) 卷五 诗诀·天同 chép «同贪羊陀居午位，丙戊镇御边疆» — bản khắc này viết đúng «丙戊» (bản Wikisource 卷三 chép 丙戌 là lỗi in, nghiên cứu đợt 9 đã ghi chú ở data 卷三) → máy hóa: Mệnh ở 午 có «同贪» (đọc theo chú: 天同太阴 HOẶC 贪狼 — 天同 và 贪狼 không bao giờ cùng cung; 天同 ở 午 thì luôn đi với 太阴) + «羊陀» (một trong 擎羊/陀罗; can 丙|戊 thì 擎羊 an đúng ở 午 vì 禄存在 巳, còn 陀罗 luôn ở cung trước 禄存 nên không bao giờ ở 午) + can năm sinh 丙|戊 = 富貴 (镇御边疆). Cùng đọc với câu thơ 卷三 «天同贪羊陀居午位丙戌镇御边疆» (chú: 为马头带箭富且贵 — bảng luật đợt 9 đã diễn theo chú hiện đại, kèm chungMinh khongDongCung 天同/贪狼) và chú 太微赋 (mục 6–7 dưới). DỊ BẢN HUNG: 骨髓赋 «马头带剑，非夭折则主刑伤» (mục 2 dưới; bản 识典古籍 không có chú điều kiện trong layer tải được) — chưa máy hóa, ghi biến thể (bt) trong data. [LỊCH SỬ BIẾN THỂ trước đợt 12] Sách (bản zh.wikisource): «谓马有刃是也不是居午格» — câu bị coi là lúng túng. 《捷览》 (明刊本) chép «谓马前有刃是也，不是刃居午» và校记: «《文本斗数全书》作[谓马有刃是也，不是居午格]» → «居午» nói về 刃 (擎羊) ở 午, và mục 定贵局 KHẲNG ĐỊNH cách này KHÔNG phải «刃居午». «刃» = 擎羊/羊刃 (các bản đều dùng 羊刃, 擎羊). «居午» = cung 午 (墨谷: «蓋午爲馬，擎羊爲箭» — 午 là cung ngựa). CÁC NGUỒN KHÁC NHAU: (1) 《捷览》 注 太微赋 «马头带剑，非夭折则主刑伤»: «羊刃在午守命，卯次之，酉又次之，为羊落陷地» = cách HÙNG; (2) chú 《太微赋》 «马头带箭，镇卫边疆»: «午宫安命, 天同贪狼 (bản 福山堂: 天同太阴 hoặc 贪狼) + 擎羊, 丙戊年生人» = cách CÁT; (3) 墨谷 tách hai tên: 馬頭帶箭 (cát: 天同太阴/贪狼 ở 午 + 擎羊, 丙戊) và 馬頭帶劍 (hung: «命在午, 擎羊单守»); (4) iztro: 擎羊 với 天同太阴 ở 午 (mượn sao cũng tính), «马» là cung 午.",
    "nguon": [
+    {
+     "trich": "同贪羊陀居午位，丙戊镇御边疆。",
+     "file": "raw/nguon-dot12/shidianguji.com/thien-dong-thi-ke.render.txt",
+     "dong": 303,
+     "url": "https://www.shidianguji.com/book/SDZJ0170/chapter/1jvzop58rvdbm",
+     "cap": "co-thu",
+     "ghiChu": "《新锓希夷陈先生紫微斗数全书》万历刻本 (识典古籍 SDZJ0170) 卷五 诗诀·天同 — ĐỢT 12: dị bản CÁT CÓ ĐIỂU KIỆN, viết đúng «丙戊»; câu thứ hai của bài thơ 天同 (sau «天同会吉寿元长», trước «同月陷宫加杀重»)"
+    },
+    {
+     "trich": "马头带剑，非夭折，则主刑伤。",
+     "file": "raw/nguon-dot12/shidianguji.com/gu-sui-fu-chu.render.txt",
+     "dong": 181,
+     "url": "https://www.shidianguji.com/book/SDZJ0170/chapter/1jvzootg40y05",
+     "cap": "co-thu",
+     "ghiChu": "《新锓希夷陈先生紫微斗数全书》万历刻本 (识典古籍 SDZJ0170) 卷二 斗数骨髓赋 — ĐỢT 12: dị bản HUNG; layer tải được KHÔNG có chú điều kiện → chưa máy hóa, ghi biến thể (bt)"
+    },
+    {
+     "trich": "馬頭帶劍，鎮衛邊疆。",
+     "file": "raw/nguon-dot9/zh.wikisource.org/zi-wei-dou-shu-quan-shu-juan-1.wiki.txt",
+     "dong": 34,
+     "url": "https://zh.wikisource.org/wiki/紫微斗數全書/卷一",
+     "cap": "co-thu",
+     "ghiChu": "《全書》卷一 太微赋 — ĐỢT 12: dị bản CÁT KHÔNG điều kiện (bản Wikisource; file trùng sha256 với bản đợt 6 raw/tu-vi-co-thu)"
+    },
+    {
+     "trich": "马头带剑非夭折则主刑伤。",
+     "file": "raw/nguon-dot9/zh.wikisource.org/zi-wei-dou-shu-quan-shu-juan-1.wiki.txt",
+     "dong": 584,
+     "url": "https://zh.wikisource.org/wiki/紫微斗數全書/卷一",
+     "cap": "co-thu",
+     "ghiChu": "《全書》卷一 斗数骨髓赋 — ĐỢT 12: dị bản HUNG (cùng dòng với «命里逢空不飘流即主疾苦»)"
+    },
+    {
+     "trich": "马头带剑 谓马有刃是也不是居午格。",
+     "file": "raw/nguon-dot9/zh.wikisource.org/zi-wei-dou-shu-quan-shu-juan-1.wiki.txt",
+     "dong": 830,
+     "url": "https://zh.wikisource.org/wiki/紫微斗數全書/卷一",
+     "cap": "co-thu",
+     "ghiChu": "《全書》卷一 定贵局 — nguyên văn mục 定贵局 của bản Wikisource («不是居午格» — chú chê); trùng nguyên văn trích trong data 卷一 (kc_quy_10)"
+    },
     {
      "trich": "谓马前有刃是也，不是刃居午。④",
      "file": "raw/nguon-dot9/shixingji.club/ziweidoushujielan.txt",
@@ -1560,20 +1600,6 @@
   ]
  },
  "khongTimThay": [
-  {
-   "id": "kc_quy_10",
-   "ghiChu": "CÓ nguồn cơ học nhưng KHÔNG THỐNG NHẤT (đã ghi đủ ở «cach»): định贵局 «马头带剑» cổ nhất (全書/捷览) chỉ nói «马(前)有刃» và «不是刃居午»; các bản hiện đại cho 2–3 cấu hình khác nhau (擎羊 đơn thủ ở 午 = hung; 天同太阴/贪狼 + 擎羊 ở 午, năm 丙戊 = cát). Chưa chọn được định nghĩa duy nhất để máy kiểm.",
-   "daTra": [
-    "truy vấn: 紫微斗数 \"禄马佩印\" \"禄马配印\" \"马头带剑\" \"马头带箭\" 格局 擎羊 天相",
-    "https://www.shenjige.cn/details/tZ9EC5c3P.html (đã lưu: shenjige.cn/geju-yanjiu-heji.txt)",
-    "http://www.fushantang.com/4000/03/q1019.html (đã lưu) · http://www.fushantang.com/4000/03/q1011.html (đã lưu)",
-    "https://iztro.com/learn/pattern (đã lưu) · https://shixingji.club/public/ziweidoushujielan (đã lưu)",
-    "https://zhuanlan.zhihu.com/p/1891162642434995262 《太微赋》注解 — HTTP 403, không tải được",
-    "https://zhuanlan.zhihu.com/p/619714594 (chỉ thấy trong kết quả tìm kiếm, không tải vì site trả 403)",
-    "https://www.ziweicn.com/ziweigeju/3098.html · https://www.shenjige.cn/details/tZ9EC5c3P.html (kết quả tìm kiếm; trang ziweicn 3098 không tải)",
-    "王亭之《谈紫微斗数》 (PDF trên ks3-cn-beijing.ksyun.com — không tải)"
-   ]
-  },
   {
    "id": "kc_ban_04",
    "ghiChu": "«巨暗» = 巨门 đã chắc (có trích). Phần «日月反背» CÓ định nghĩa cơ học nhưng phạm vi cung LỆCH NHAU giữa các bản: 太阳 戌–丑 (捷览 卷五) / 申–子 (chú 骨髓赋 捷览) / 酉–丑 (福山堂); 太阴 卯–未 / 寅–午 / 卯–未. Chưa chọn được; ghi nhận để phiên chính quyết.",

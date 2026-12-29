@@ -427,6 +427,15 @@ Mục tiêu đợt 9 theo yêu cầu: (1) các câu luật / cách cục "không
 4. **Web 2 cột Vận tốt/xấu + khuyến nghị** dưới từng đoạn vận tháng (VanNamView).
 API: `/api/tu-vi/luan-giai` thêm `giaoKhoa` (13 khóa); `/api/tu-vi/luu-nien` thêm `luanHanThamKhao` (90 đoạn).
 
+### 2.12 Đợt 12 (29/12/2026) — quét bí mật + máy hóa luận hạn 卷三 + đóng 3 "không dò"
+
+- **Quét bí mật tự động** (`quet-bi-mat.py`, PLAYBOOK P10 + AGENTS): cây làm việc + TOÀN lịch sử git, 4 mẫu; hit `raw/` = bên thứ ba giữ nguyên (xem §0), hit khác → thoát 1.
+- **Máy hóa luận hạn 卷三 theo ĐẠI HẠN** (`luan-han-quan-3-danh-gia.json` + `luan-han-quan-3-danh-gia.ts`): 36 đoạn ánh xạ tường minh (行限宫歌 32 theo cung hành hạn + 所忌诀 4 theo CHI NĂM SINH người, hạn đi vào chi bị kiêng — bản thảo 「人生子命忌寅申」), 47 đoạn mơ hồ boQua có lý do; API `luan-giai` khóa `luanHanDaiHan`; `chiCungDaiHan` tiếng Việt; 8 câu có điều kiện 生人 gắn ghi chú cảnh báo đối chiếu.
+- **马头带剑 (kc_quy_10) máy hóa** — hết "không dò": dị bản CÁT 《新锓希夷陈先生紫微斗数全书》万历刻本 (识典古籍 SDZJ0170, raw/nguon-dot12/, render trình duyệt) 「同贪羊陀居午位，丙戊镇御边疆」 (đồng thời chứng minh wikisource 「丙戌」 là lỗi in của 丙戊) — dk: Mệnh ở 午 có (天同+Thái Âm HOẶC Tham Lang) + Kình/Đà, can năm 丙/戊 (cấu trúc an sao: 天同/贪狼 không đồng cung; 丙戊 thì 禄在巳 → 擎羊 đúng ở 午). Lá mẫu phủ thật: âm 1998-10-09 09:58 nữ (nhánh Tham Lang) + âm 1986-01-01 16:00 nam (nhánh Thiên Đồng-Thái Âm). Dị bản HUNG 「马头带剑非夭折则主刑伤」 (太微赋/骨髓赋 — 卷一 có cả 3 đọc: cát/hung/chê 格) + chú 《捷览》「羊刃在午守命，卯次之，酉又次之」 — ghi `bt` tham khảo chưa máy hóa. **Cách không dò còn 2** (kc_phu_01/04 — cấu hình bất khả thi).
+- **太乙金井局**: cắt máy 12/12 đồ từ text (`thai-vat-kim-tinh.json` + module, cutter `tu-vi-dot12-kim-tinh.py`) — wikisource làm phẳng đối chiếu Kanripo KR5h0055 (10/12 trùng, 2 lệch đã biết); THAM KHẢO không tính. Bộ bảng thứ hai (theo chi trần, DT 1627–1743) chưa cắt — ghi line-range trong `quyUoc`.
+- **3 dị bản ghi nguồn**: 身宫 (十八飛星 đại hạn — cả DT lẫn Kanripo chép 「從申宫逆數」, đọc 「身宫」 là tu từ bản hợp校本 hiện đại → bienThe, không đổi logic); 丙戊 (kc_quy_10 — lỗi in wikisource); 限吉 (kc_tap_07 — 捷览 「命有正星，限吉则发」 thay 「限前」).
+- **Hunt nguồn** (`/tmp/tu-binh-briefs/dot12-hunt-nguon.json`): 10 nguồn đã mở + đánh giá đầy đủ/1 phần/không cho 4 nhóm giới hạn.
+
 ## 3. Kiểm chứng độc lập — `packages/engine/scripts/verify-vectors.ts` + `packages/engine/tests/vectors.json`
 
 Cột trụ được xác nhận bằng **hai phép tính độc lập đồng thuận** trên 16 fixtures:

@@ -1,6 +1,6 @@
 {
  "_ghiChu": "Đợt 9 — đáp án bản tham chiếu Python cho các lá mẫu phủ câu luật (phu-luat.json) và cách cục (phu-cach.json). sha256 = hash của chuỗi JSON chuẩn hoá (key sắp xếp) các mục toHopLuat · hanLuat · luuLuat · demLuat · cachCuc · cachHan; test luan-giai-tu-vi-dot9-cau-truc tính lại bằng bản TS và so. Ghi bởi scripts/tu-vi-luan-dot7-phu-snapshot.py — không sửa tay.",
- "sha256Data": "46ed046d5adaf8fce84c5c96ffde0aa4595bf43db83967950d282889d814cb9b",
+ "sha256Data": "33323b9952609b57ea68007518c76d3b27acda2ccb682791033e59a6dd88c63b",
  "cacMuc": [
   "toHopLuat",
   "hanLuat",
@@ -25,7 +25,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_01",
@@ -69,7 +69,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_03",
@@ -132,7 +132,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_05",
@@ -171,7 +171,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_10",
@@ -202,7 +202,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_天机庙子午旺辰酉陷丑未_02",
@@ -241,7 +241,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_左右文昌位至台辅_04",
@@ -280,7 +280,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_命宫_03",
@@ -335,7 +335,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_身宫_02",
@@ -367,7 +367,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_天同庙巳亥旺子申陷午_01",
@@ -398,7 +398,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_06",
@@ -497,7 +497,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_天机庙子午旺辰酉陷丑未_07",
@@ -528,7 +528,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_09",
@@ -568,7 +568,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_18",
@@ -608,7 +608,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_禄存十二宫中皆入庙_04",
@@ -651,7 +651,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_文曲庙巳酉丑地申子辰陷寅午戌_02",
@@ -682,7 +682,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_02",
@@ -721,7 +721,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_08",
@@ -753,7 +753,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_13",
@@ -789,7 +789,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_科权禄_07",
@@ -821,7 +821,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_文昌文曲_05",
@@ -854,7 +854,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_文昌文曲_10",
@@ -889,7 +889,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_09",
@@ -921,7 +921,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_19",
@@ -953,7 +953,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_魁钺_04",
@@ -998,7 +998,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_廉贞庙寅申利辰戌丑未陷巳亥_09",
@@ -1036,7 +1036,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_14",
@@ -1073,7 +1073,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_04",
@@ -1105,7 +1105,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_07",
@@ -1142,7 +1142,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_12",
@@ -1181,7 +1181,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_01",
@@ -1220,7 +1220,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_20",
@@ -1260,7 +1260,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_劫空_06",
@@ -1292,7 +1292,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_左右文昌位至台辅_06",
@@ -1323,7 +1323,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_禄存十二宫中皆入庙_07",
@@ -1362,7 +1362,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_科权禄_03",
@@ -1408,7 +1408,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_科权禄_06",
@@ -1453,7 +1453,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_身宫_01",
@@ -1493,7 +1493,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_财帛_02",
@@ -1524,7 +1524,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_劫空_04",
@@ -1555,7 +1555,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_纳音_01",
@@ -1601,7 +1601,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_财福_02",
@@ -1631,7 +1631,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_财宅_02",
@@ -1662,7 +1662,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_文昌文曲_06",
@@ -1704,7 +1704,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_命宫_04",
@@ -1939,7 +1939,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_17",
@@ -1970,7 +1970,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "ty_劫空_02",
@@ -2013,7 +2013,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "8760527634ccc7ab7f7b46e643e45707188e982dae0b8d386ac81ba08baedc54",
+   "sha256": "3074880cf228b337c9c4f4cd94c44abee0d8fce14290552629468835045ccb1d",
    "khớp": [
     {
      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_11",
@@ -2052,7 +2052,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "8760527634ccc7ab7f7b46e643e45707188e982dae0b8d386ac81ba08baedc54",
+   "sha256": "3074880cf228b337c9c4f4cd94c44abee0d8fce14290552629468835045ccb1d",
    "khớp": [
     {
      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_04",
@@ -2089,7 +2089,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "8760527634ccc7ab7f7b46e643e45707188e982dae0b8d386ac81ba08baedc54",
+   "sha256": "3074880cf228b337c9c4f4cd94c44abee0d8fce14290552629468835045ccb1d",
    "khớp": [
     {
      "id": "ty_天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷_03",
@@ -2127,7 +2127,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "8760527634ccc7ab7f7b46e643e45707188e982dae0b8d386ac81ba08baedc54",
+   "sha256": "3074880cf228b337c9c4f4cd94c44abee0d8fce14290552629468835045ccb1d",
    "khớp": [
     {
      "id": "ty_廉贞庙寅申利辰戌丑未陷巳亥_13",
@@ -2168,7 +2168,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "8760527634ccc7ab7f7b46e643e45707188e982dae0b8d386ac81ba08baedc54",
+   "sha256": "3074880cf228b337c9c4f4cd94c44abee0d8fce14290552629468835045ccb1d",
    "khớp": [
     {
      "id": "ty_魁钺_01",
@@ -2198,7 +2198,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "8760527634ccc7ab7f7b46e643e45707188e982dae0b8d386ac81ba08baedc54",
+   "sha256": "3074880cf228b337c9c4f4cd94c44abee0d8fce14290552629468835045ccb1d",
    "khớp": [
     {
      "id": "ty_劫空_03",
@@ -2229,7 +2229,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "8760527634ccc7ab7f7b46e643e45707188e982dae0b8d386ac81ba08baedc54",
+   "sha256": "3074880cf228b337c9c4f4cd94c44abee0d8fce14290552629468835045ccb1d",
    "khớp": [
     {
      "id": "ty_命宫_01",
@@ -2281,7 +2281,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "8760527634ccc7ab7f7b46e643e45707188e982dae0b8d386ac81ba08baedc54",
+   "sha256": "3074880cf228b337c9c4f4cd94c44abee0d8fce14290552629468835045ccb1d",
    "khớp": [
     {
      "id": "ty_天机庙子午旺辰酉陷丑未_09",
@@ -2322,7 +2322,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "8760527634ccc7ab7f7b46e643e45707188e982dae0b8d386ac81ba08baedc54",
+   "sha256": "3074880cf228b337c9c4f4cd94c44abee0d8fce14290552629468835045ccb1d",
    "khớp": [
     {
      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_12",
@@ -2354,7 +2354,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "8760527634ccc7ab7f7b46e643e45707188e982dae0b8d386ac81ba08baedc54",
+   "sha256": "3074880cf228b337c9c4f4cd94c44abee0d8fce14290552629468835045ccb1d",
    "khớp": [
     {
      "id": "ty_科权禄_08",
@@ -2386,7 +2386,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "8760527634ccc7ab7f7b46e643e45707188e982dae0b8d386ac81ba08baedc54",
+   "sha256": "3074880cf228b337c9c4f4cd94c44abee0d8fce14290552629468835045ccb1d",
    "khớp": [
     {
      "id": "ty_天机庙子午旺辰酉陷丑未_08",
@@ -2418,7 +2418,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "8760527634ccc7ab7f7b46e643e45707188e982dae0b8d386ac81ba08baedc54",
+   "sha256": "3074880cf228b337c9c4f4cd94c44abee0d8fce14290552629468835045ccb1d",
    "khớp": [
     {
      "id": "ty_科权禄_01",
@@ -2463,7 +2463,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "8760527634ccc7ab7f7b46e643e45707188e982dae0b8d386ac81ba08baedc54",
+   "sha256": "3074880cf228b337c9c4f4cd94c44abee0d8fce14290552629468835045ccb1d",
    "khớp": [
     {
      "id": "ty_文昌庙巳酉丑地申子辰陷寅午戌_02",
@@ -2500,7 +2500,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "8760527634ccc7ab7f7b46e643e45707188e982dae0b8d386ac81ba08baedc54",
+   "sha256": "3074880cf228b337c9c4f4cd94c44abee0d8fce14290552629468835045ccb1d",
    "khớp": [
     {
      "id": "ty_文昌庙巳酉丑地申子辰陷寅午戌_03",
@@ -2531,7 +2531,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "8760527634ccc7ab7f7b46e643e45707188e982dae0b8d386ac81ba08baedc54",
+   "sha256": "3074880cf228b337c9c4f4cd94c44abee0d8fce14290552629468835045ccb1d",
    "khớp": [
     {
      "id": "ty_文昌文曲_03",
@@ -2562,7 +2562,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "8760527634ccc7ab7f7b46e643e45707188e982dae0b8d386ac81ba08baedc54",
+   "sha256": "3074880cf228b337c9c4f4cd94c44abee0d8fce14290552629468835045ccb1d",
    "khớp": [
     {
      "id": "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_07",
@@ -2596,7 +2596,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "8760527634ccc7ab7f7b46e643e45707188e982dae0b8d386ac81ba08baedc54",
+   "sha256": "3074880cf228b337c9c4f4cd94c44abee0d8fce14290552629468835045ccb1d",
    "khớp": [
     {
      "id": "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_12",
@@ -2628,7 +2628,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "8760527634ccc7ab7f7b46e643e45707188e982dae0b8d386ac81ba08baedc54",
+   "sha256": "3074880cf228b337c9c4f4cd94c44abee0d8fce14290552629468835045ccb1d",
    "khớp": [
     {
      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_12",
@@ -2668,7 +2668,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "8760527634ccc7ab7f7b46e643e45707188e982dae0b8d386ac81ba08baedc54",
+   "sha256": "3074880cf228b337c9c4f4cd94c44abee0d8fce14290552629468835045ccb1d",
    "khớp": [
     {
      "id": "ty_天马_02",
@@ -2700,7 +2700,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "9adca4b7fa797a1458fef5cad7cd45f74ae92bba8571111740a368331ff977d8",
+   "sha256": "d6dfecaadbf86860dddf33b1841d886fe0f0656c8b02459064c469dddccb5ba7",
    "khớp": [
     {
      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_09",
@@ -2740,7 +2740,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "9adca4b7fa797a1458fef5cad7cd45f74ae92bba8571111740a368331ff977d8",
+   "sha256": "d6dfecaadbf86860dddf33b1841d886fe0f0656c8b02459064c469dddccb5ba7",
    "khớp": [
     {
      "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_06",
@@ -2778,7 +2778,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "9adca4b7fa797a1458fef5cad7cd45f74ae92bba8571111740a368331ff977d8",
+   "sha256": "d6dfecaadbf86860dddf33b1841d886fe0f0656c8b02459064c469dddccb5ba7",
    "khớp": [
     {
      "id": "ty_禄存十二宫中皆入庙_05",
@@ -2810,7 +2810,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "9adca4b7fa797a1458fef5cad7cd45f74ae92bba8571111740a368331ff977d8",
+   "sha256": "d6dfecaadbf86860dddf33b1841d886fe0f0656c8b02459064c469dddccb5ba7",
    "khớp": [
     {
      "id": "ty_太阳太阴拱照_06",
@@ -2844,7 +2844,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "9adca4b7fa797a1458fef5cad7cd45f74ae92bba8571111740a368331ff977d8",
+   "sha256": "d6dfecaadbf86860dddf33b1841d886fe0f0656c8b02459064c469dddccb5ba7",
    "khớp": [
     {
      "id": "ty_太阳太阴拱照_13",
@@ -2876,7 +2876,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "9adca4b7fa797a1458fef5cad7cd45f74ae92bba8571111740a368331ff977d8",
+   "sha256": "d6dfecaadbf86860dddf33b1841d886fe0f0656c8b02459064c469dddccb5ba7",
    "khớp": [
     {
      "id": "ty_文昌文曲_11",
@@ -2921,7 +2921,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "9adca4b7fa797a1458fef5cad7cd45f74ae92bba8571111740a368331ff977d8",
+   "sha256": "d6dfecaadbf86860dddf33b1841d886fe0f0656c8b02459064c469dddccb5ba7",
    "khớp": [
     {
      "id": "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_11",
@@ -2953,7 +2953,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "9adca4b7fa797a1458fef5cad7cd45f74ae92bba8571111740a368331ff977d8",
+   "sha256": "d6dfecaadbf86860dddf33b1841d886fe0f0656c8b02459064c469dddccb5ba7",
    "khớp": [
     {
      "id": "ty_文昌文曲_08",
@@ -2994,7 +2994,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "9adca4b7fa797a1458fef5cad7cd45f74ae92bba8571111740a368331ff977d8",
+   "sha256": "d6dfecaadbf86860dddf33b1841d886fe0f0656c8b02459064c469dddccb5ba7",
    "khớp": [
     {
      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_06",
@@ -3032,7 +3032,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "9adca4b7fa797a1458fef5cad7cd45f74ae92bba8571111740a368331ff977d8",
+   "sha256": "d6dfecaadbf86860dddf33b1841d886fe0f0656c8b02459064c469dddccb5ba7",
    "khớp": [
     {
      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_17",
@@ -3062,7 +3062,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "9adca4b7fa797a1458fef5cad7cd45f74ae92bba8571111740a368331ff977d8",
+   "sha256": "d6dfecaadbf86860dddf33b1841d886fe0f0656c8b02459064c469dddccb5ba7",
    "khớp": [
     {
      "id": "ty_廉贞庙寅申利辰戌丑未陷巳亥_07",
@@ -3095,7 +3095,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "9adca4b7fa797a1458fef5cad7cd45f74ae92bba8571111740a368331ff977d8",
+   "sha256": "d6dfecaadbf86860dddf33b1841d886fe0f0656c8b02459064c469dddccb5ba7",
    "khớp": [
     {
      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_04",
@@ -3135,7 +3135,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "11eb5448bf34471ba6c6113211e933b44971186e478d8f22d8fdb156e9a67a2a",
+   "sha256": "4f41a30115fd172a64486280d80d256a6ed66b340f56684da90b642bcbdb11b9",
    "khớp": [
     {
      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_02",
@@ -3173,7 +3173,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "11eb5448bf34471ba6c6113211e933b44971186e478d8f22d8fdb156e9a67a2a",
+   "sha256": "4f41a30115fd172a64486280d80d256a6ed66b340f56684da90b642bcbdb11b9",
    "khớp": [
     {
      "id": "ty_文昌文曲_04",
@@ -3213,7 +3213,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "11eb5448bf34471ba6c6113211e933b44971186e478d8f22d8fdb156e9a67a2a",
+   "sha256": "4f41a30115fd172a64486280d80d256a6ed66b340f56684da90b642bcbdb11b9",
    "khớp": [
     {
      "id": "ty_左右文昌位至台辅_05",
@@ -3266,7 +3266,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "11eb5448bf34471ba6c6113211e933b44971186e478d8f22d8fdb156e9a67a2a",
+   "sha256": "4f41a30115fd172a64486280d80d256a6ed66b340f56684da90b642bcbdb11b9",
    "khớp": [
     {
      "id": "ty_财宅_01",
@@ -3306,7 +3306,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "11eb5448bf34471ba6c6113211e933b44971186e478d8f22d8fdb156e9a67a2a",
+   "sha256": "4f41a30115fd172a64486280d80d256a6ed66b340f56684da90b642bcbdb11b9",
    "khớp": [
     {
      "id": "ty_廉贞庙寅申利辰戌丑未陷巳亥_11",
@@ -3337,7 +3337,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "11eb5448bf34471ba6c6113211e933b44971186e478d8f22d8fdb156e9a67a2a",
+   "sha256": "4f41a30115fd172a64486280d80d256a6ed66b340f56684da90b642bcbdb11b9",
    "khớp": [
     {
      "id": "ty_天马_03",
@@ -3369,7 +3369,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "11eb5448bf34471ba6c6113211e933b44971186e478d8f22d8fdb156e9a67a2a",
+   "sha256": "4f41a30115fd172a64486280d80d256a6ed66b340f56684da90b642bcbdb11b9",
    "khớp": [
     {
      "id": "ty_文昌庙巳酉丑地申子辰陷寅午戌_01",
@@ -3409,7 +3409,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "11eb5448bf34471ba6c6113211e933b44971186e478d8f22d8fdb156e9a67a2a",
+   "sha256": "4f41a30115fd172a64486280d80d256a6ed66b340f56684da90b642bcbdb11b9",
    "khớp": [
     {
      "id": "ty_文昌庙巳酉丑地申子辰陷寅午戌_04",
@@ -3447,7 +3447,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "11eb5448bf34471ba6c6113211e933b44971186e478d8f22d8fdb156e9a67a2a",
+   "sha256": "4f41a30115fd172a64486280d80d256a6ed66b340f56684da90b642bcbdb11b9",
    "khớp": [
     {
      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_03",
@@ -3479,7 +3479,7 @@
    "cacNam": [
     2003
    ],
-   "sha256": "9bd3c407d587d85ba4f8eddb0d7bb3147e3e92c20d4082d667908d613bbcfd7f",
+   "sha256": "143a0cda77c02b7409331a79daadf0ad032e834174538da605749e9ca128962c",
    "khớp": [
     {
      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_10",
@@ -3511,7 +3511,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "953c50fc3bbe192da4312228bcb0c075343677f1f9aa54640762e5ea5a991178",
+   "sha256": "f6b90dd796e147029456f8f9b79c2c5e8c538445ca7a8ebb2e5e2615cf45a1f7",
    "khớp": [
     {
      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_17",
@@ -3542,7 +3542,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "953c50fc3bbe192da4312228bcb0c075343677f1f9aa54640762e5ea5a991178",
+   "sha256": "f6b90dd796e147029456f8f9b79c2c5e8c538445ca7a8ebb2e5e2615cf45a1f7",
    "khớp": [
     {
      "id": "ty_太阳太阴拱照_07",
@@ -3582,7 +3582,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "953c50fc3bbe192da4312228bcb0c075343677f1f9aa54640762e5ea5a991178",
+   "sha256": "f6b90dd796e147029456f8f9b79c2c5e8c538445ca7a8ebb2e5e2615cf45a1f7",
    "khớp": [
     {
      "id": "ty_文昌文曲_02",
@@ -3616,7 +3616,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "953c50fc3bbe192da4312228bcb0c075343677f1f9aa54640762e5ea5a991178",
+   "sha256": "f6b90dd796e147029456f8f9b79c2c5e8c538445ca7a8ebb2e5e2615cf45a1f7",
    "khớp": [
     {
      "id": "ty_太阴庙亥子丑旺寅酉戌陷卯辰巳_04",
@@ -3647,7 +3647,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "953c50fc3bbe192da4312228bcb0c075343677f1f9aa54640762e5ea5a991178",
+   "sha256": "f6b90dd796e147029456f8f9b79c2c5e8c538445ca7a8ebb2e5e2615cf45a1f7",
    "khớp": [
     {
      "id": "ty_太阳庙卯旺寅辰巳午陷子_01",
@@ -3680,7 +3680,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "953c50fc3bbe192da4312228bcb0c075343677f1f9aa54640762e5ea5a991178",
+   "sha256": "f6b90dd796e147029456f8f9b79c2c5e8c538445ca7a8ebb2e5e2615cf45a1f7",
    "khớp": [
     {
      "id": "ty_太阳太阴拱照_10",
@@ -3712,7 +3712,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "953c50fc3bbe192da4312228bcb0c075343677f1f9aa54640762e5ea5a991178",
+   "sha256": "f6b90dd796e147029456f8f9b79c2c5e8c538445ca7a8ebb2e5e2615cf45a1f7",
    "khớp": [
     {
      "id": "ty_廉贞庙寅申利辰戌丑未陷巳亥_01",
@@ -3752,7 +3752,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "953c50fc3bbe192da4312228bcb0c075343677f1f9aa54640762e5ea5a991178",
+   "sha256": "f6b90dd796e147029456f8f9b79c2c5e8c538445ca7a8ebb2e5e2615cf45a1f7",
    "khớp": [
     {
      "id": "ty_廉贞庙寅申利辰戌丑未陷巳亥_04",
@@ -3793,7 +3793,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "953c50fc3bbe192da4312228bcb0c075343677f1f9aa54640762e5ea5a991178",
+   "sha256": "f6b90dd796e147029456f8f9b79c2c5e8c538445ca7a8ebb2e5e2615cf45a1f7",
    "khớp": [
     {
      "id": "ty_廉贞庙寅申利辰戌丑未陷巳亥_05",
@@ -3833,7 +3833,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "953c50fc3bbe192da4312228bcb0c075343677f1f9aa54640762e5ea5a991178",
+   "sha256": "f6b90dd796e147029456f8f9b79c2c5e8c538445ca7a8ebb2e5e2615cf45a1f7",
    "khớp": [
     {
      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_03",
@@ -3872,7 +3872,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "953c50fc3bbe192da4312228bcb0c075343677f1f9aa54640762e5ea5a991178",
+   "sha256": "f6b90dd796e147029456f8f9b79c2c5e8c538445ca7a8ebb2e5e2615cf45a1f7",
    "khớp": [
     {
      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_13",
@@ -3902,7 +3902,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "953c50fc3bbe192da4312228bcb0c075343677f1f9aa54640762e5ea5a991178",
+   "sha256": "f6b90dd796e147029456f8f9b79c2c5e8c538445ca7a8ebb2e5e2615cf45a1f7",
    "khớp": [
     {
      "id": "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_06",
@@ -3933,7 +3933,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "953c50fc3bbe192da4312228bcb0c075343677f1f9aa54640762e5ea5a991178",
+   "sha256": "f6b90dd796e147029456f8f9b79c2c5e8c538445ca7a8ebb2e5e2615cf45a1f7",
    "khớp": [
     {
      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_13",
@@ -3964,7 +3964,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "953c50fc3bbe192da4312228bcb0c075343677f1f9aa54640762e5ea5a991178",
+   "sha256": "f6b90dd796e147029456f8f9b79c2c5e8c538445ca7a8ebb2e5e2615cf45a1f7",
    "khớp": [
     {
      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_15",
@@ -3996,7 +3996,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "953c50fc3bbe192da4312228bcb0c075343677f1f9aa54640762e5ea5a991178",
+   "sha256": "f6b90dd796e147029456f8f9b79c2c5e8c538445ca7a8ebb2e5e2615cf45a1f7",
    "khớp": [
     {
      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_16",
@@ -4031,7 +4031,7 @@
    "cacNam": [
     1991
    ],
-   "sha256": "c9f9c86d1e81112d32744e846d302332d3b4fbdd35b035890cc442225eba4b46",
+   "sha256": "92e791312ebbf0cdacbb3df816c57fe7466665f9901cb9b29c4f061c1b4d5fb3",
    "khớp": [
     {
      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_05",
@@ -4071,7 +4071,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "3e50d82b6a98c6ea76ad3dc1ddc518790e1b01ce0f236e21aab96fac70dd7f80",
+   "sha256": "f80f88b83abfcdebabb85ede2d099752430a87dcd30a2553683a2a3eba1ec7e2",
    "khớp": [
     {
      "id": "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_03",
@@ -4103,7 +4103,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "3e50d82b6a98c6ea76ad3dc1ddc518790e1b01ce0f236e21aab96fac70dd7f80",
+   "sha256": "f80f88b83abfcdebabb85ede2d099752430a87dcd30a2553683a2a3eba1ec7e2",
    "khớp": [
     {
      "id": "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_09",
@@ -4134,7 +4134,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "3e50d82b6a98c6ea76ad3dc1ddc518790e1b01ce0f236e21aab96fac70dd7f80",
+   "sha256": "f80f88b83abfcdebabb85ede2d099752430a87dcd30a2553683a2a3eba1ec7e2",
    "khớp": [
     {
      "id": "ty_破军庙子午旺辰戌丑未陷卯酉_02",
@@ -4167,7 +4167,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "3e50d82b6a98c6ea76ad3dc1ddc518790e1b01ce0f236e21aab96fac70dd7f80",
+   "sha256": "f80f88b83abfcdebabb85ede2d099752430a87dcd30a2553683a2a3eba1ec7e2",
    "khớp": [
     {
      "id": "ty_财宅_04",
@@ -4204,7 +4204,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "3e50d82b6a98c6ea76ad3dc1ddc518790e1b01ce0f236e21aab96fac70dd7f80",
+   "sha256": "f80f88b83abfcdebabb85ede2d099752430a87dcd30a2553683a2a3eba1ec7e2",
    "khớp": [
     {
      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_15",
@@ -4242,7 +4242,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "3e50d82b6a98c6ea76ad3dc1ddc518790e1b01ce0f236e21aab96fac70dd7f80",
+   "sha256": "f80f88b83abfcdebabb85ede2d099752430a87dcd30a2553683a2a3eba1ec7e2",
    "khớp": [
     {
      "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_02",
@@ -4275,7 +4275,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "3e50d82b6a98c6ea76ad3dc1ddc518790e1b01ce0f236e21aab96fac70dd7f80",
+   "sha256": "f80f88b83abfcdebabb85ede2d099752430a87dcd30a2553683a2a3eba1ec7e2",
    "khớp": [
     {
      "id": "ty_太阳庙卯旺寅辰巳午陷子_02",
@@ -4314,7 +4314,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "3e50d82b6a98c6ea76ad3dc1ddc518790e1b01ce0f236e21aab96fac70dd7f80",
+   "sha256": "f80f88b83abfcdebabb85ede2d099752430a87dcd30a2553683a2a3eba1ec7e2",
    "khớp": [
     {
      "id": "ty_魁钺_02",
@@ -4353,7 +4353,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "3e50d82b6a98c6ea76ad3dc1ddc518790e1b01ce0f236e21aab96fac70dd7f80",
+   "sha256": "f80f88b83abfcdebabb85ede2d099752430a87dcd30a2553683a2a3eba1ec7e2",
    "khớp": [
     {
      "id": "ty_魁钺_05",
@@ -4384,7 +4384,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "3e50d82b6a98c6ea76ad3dc1ddc518790e1b01ce0f236e21aab96fac70dd7f80",
+   "sha256": "f80f88b83abfcdebabb85ede2d099752430a87dcd30a2553683a2a3eba1ec7e2",
    "khớp": [
     {
      "id": "ty_左右文昌位至台辅_03",
@@ -4415,7 +4415,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "3e50d82b6a98c6ea76ad3dc1ddc518790e1b01ce0f236e21aab96fac70dd7f80",
+   "sha256": "f80f88b83abfcdebabb85ede2d099752430a87dcd30a2553683a2a3eba1ec7e2",
    "khớp": [
     {
      "id": "ty_命宫_02",
@@ -4445,7 +4445,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "3e50d82b6a98c6ea76ad3dc1ddc518790e1b01ce0f236e21aab96fac70dd7f80",
+   "sha256": "f80f88b83abfcdebabb85ede2d099752430a87dcd30a2553683a2a3eba1ec7e2",
    "khớp": [
     {
      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_02",
@@ -4483,7 +4483,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "3e50d82b6a98c6ea76ad3dc1ddc518790e1b01ce0f236e21aab96fac70dd7f80",
+   "sha256": "f80f88b83abfcdebabb85ede2d099752430a87dcd30a2553683a2a3eba1ec7e2",
    "khớp": [
     {
      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_11",
@@ -4513,7 +4513,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "68e7dfb4c1e52a4ee36ce9c3dde5e062f3e82ee33a1302433cfb82a99cb47694",
+   "sha256": "4c7b3b0801be9c49dab8fbe959f475ca036255ad73e4827050554eb6e711275a",
    "khớp": [
     {
      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_18",
@@ -4546,7 +4546,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "68e7dfb4c1e52a4ee36ce9c3dde5e062f3e82ee33a1302433cfb82a99cb47694",
+   "sha256": "4c7b3b0801be9c49dab8fbe959f475ca036255ad73e4827050554eb6e711275a",
    "khớp": [
     {
      "id": "ty_天机庙子午旺辰酉陷丑未_01",
@@ -4584,7 +4584,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "68e7dfb4c1e52a4ee36ce9c3dde5e062f3e82ee33a1302433cfb82a99cb47694",
+   "sha256": "4c7b3b0801be9c49dab8fbe959f475ca036255ad73e4827050554eb6e711275a",
    "khớp": [
     {
      "id": "ty_身宫_03",
@@ -4616,7 +4616,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "68e7dfb4c1e52a4ee36ce9c3dde5e062f3e82ee33a1302433cfb82a99cb47694",
+   "sha256": "4c7b3b0801be9c49dab8fbe959f475ca036255ad73e4827050554eb6e711275a",
    "khớp": [
     {
      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_02",
@@ -4647,7 +4647,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "68e7dfb4c1e52a4ee36ce9c3dde5e062f3e82ee33a1302433cfb82a99cb47694",
+   "sha256": "4c7b3b0801be9c49dab8fbe959f475ca036255ad73e4827050554eb6e711275a",
    "khớp": [
     {
      "id": "ty_廉贞庙寅申利辰戌丑未陷巳亥_02",
@@ -4687,7 +4687,7 @@
    "cacNam": [
     2046
    ],
-   "sha256": "eda580f1ef8f3b2c24c30c7dabe956e5e11b4ed74afd1d6dc70dc8e73e3a3968",
+   "sha256": "fdbafcbb0e2a19f6773583dc6d01e23f973088fdb3670a8e3edb8eb507af51d9",
    "khớp": [
     {
      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_12",
@@ -4727,7 +4727,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "6ab584f5fd1eb3b672839805954eac3c4de2260110758d322b38f89d38b6e622",
+   "sha256": "6b2347221c597ae45807615ea71c162fcb7ff6f75826a69966c84bf03d79efbc",
    "khớp": [
     {
      "id": "ty_太阳太阴拱照_08",
@@ -4766,7 +4766,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "6ab584f5fd1eb3b672839805954eac3c4de2260110758d322b38f89d38b6e622",
+   "sha256": "6b2347221c597ae45807615ea71c162fcb7ff6f75826a69966c84bf03d79efbc",
    "khớp": [
     {
      "id": "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_04",
@@ -4804,7 +4804,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "279e9c328ecea47cd5ba392cb077aeff1071e7d71828f2d3a3873cec885f6c41",
+   "sha256": "1c629b085fa84d2e8424d6233900361198af06b1b32ce7211b726c3e412db207",
    "khớp": [
     {
      "id": "ty_科权禄_02",
@@ -4836,7 +4836,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "917804951d04fd3a296cef4634488bd16e116ef8d71a235837bfc773d46dbb98",
+   "sha256": "93ca25036e768a76125d8357319f18a0a72fd89e429260327b5891ec48db3a05",
    "khớp": [
     {
      "id": "ty_天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷_02",
@@ -4869,7 +4869,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "917804951d04fd3a296cef4634488bd16e116ef8d71a235837bfc773d46dbb98",
+   "sha256": "93ca25036e768a76125d8357319f18a0a72fd89e429260327b5891ec48db3a05",
    "khớp": [
     {
      "id": "ty_太阳庙卯旺寅辰巳午陷子_05",
@@ -4900,7 +4900,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "917804951d04fd3a296cef4634488bd16e116ef8d71a235837bfc773d46dbb98",
+   "sha256": "93ca25036e768a76125d8357319f18a0a72fd89e429260327b5891ec48db3a05",
    "khớp": [
     {
      "id": "ty_太阳太阴拱照_02",
@@ -4934,7 +4934,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "917804951d04fd3a296cef4634488bd16e116ef8d71a235837bfc773d46dbb98",
+   "sha256": "93ca25036e768a76125d8357319f18a0a72fd89e429260327b5891ec48db3a05",
    "khớp": [
     {
      "id": "ty_破军庙子午旺辰戌丑未陷卯酉_03",
@@ -4965,7 +4965,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "e1d9208500055a59325046d8eae5ce60b0b6f1e723b6981097880dde446d38dd",
+   "sha256": "40509f2f9e7b57d67feaef9cddedbc29903b63f64855a3d2deafc789691eca23",
    "khớp": [
     {
      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_05",
@@ -5006,7 +5006,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "e1d9208500055a59325046d8eae5ce60b0b6f1e723b6981097880dde446d38dd",
+   "sha256": "40509f2f9e7b57d67feaef9cddedbc29903b63f64855a3d2deafc789691eca23",
    "khớp": [
     {
      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_07",
@@ -5044,7 +5044,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "e1d9208500055a59325046d8eae5ce60b0b6f1e723b6981097880dde446d38dd",
+   "sha256": "40509f2f9e7b57d67feaef9cddedbc29903b63f64855a3d2deafc789691eca23",
    "khớp": [
     {
      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_08",
@@ -5084,7 +5084,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "e1d9208500055a59325046d8eae5ce60b0b6f1e723b6981097880dde446d38dd",
+   "sha256": "40509f2f9e7b57d67feaef9cddedbc29903b63f64855a3d2deafc789691eca23",
    "khớp": [
     {
      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_18",
@@ -5132,7 +5132,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "e1d9208500055a59325046d8eae5ce60b0b6f1e723b6981097880dde446d38dd",
+   "sha256": "40509f2f9e7b57d67feaef9cddedbc29903b63f64855a3d2deafc789691eca23",
    "khớp": [
     {
      "id": "ty_纳音_03",
@@ -5164,7 +5164,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "5b12fa1d31d05304a839336c9b1d86e1caf9eb0758bdbc44a7fe7f648c4e5321",
+   "sha256": "0a23b3783a7f223bfa653677df6133defbf60c555648e1c21471c5ff4b0f506f",
    "khớp": [
     {
      "id": "ty_禄存十二宫中皆入庙_01",
@@ -5203,7 +5203,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "5b12fa1d31d05304a839336c9b1d86e1caf9eb0758bdbc44a7fe7f648c4e5321",
+   "sha256": "0a23b3783a7f223bfa653677df6133defbf60c555648e1c21471c5ff4b0f506f",
    "khớp": [
     {
      "id": "ty_财宅_05",
@@ -5233,7 +5233,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "5b12fa1d31d05304a839336c9b1d86e1caf9eb0758bdbc44a7fe7f648c4e5321",
+   "sha256": "0a23b3783a7f223bfa653677df6133defbf60c555648e1c21471c5ff4b0f506f",
    "khớp": [
     {
      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_07",
@@ -5267,7 +5267,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "7789ca8354c45406e6371d99a0698a9c5161b7ea1d60f3fcffac4e5dd97242c2",
+   "sha256": "72168fdff57530322c049f73bb4318d48216813f7477c71ec01273e7c1ee0d79",
    "khớp": [
     {
      "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_09",
@@ -5300,7 +5300,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "7789ca8354c45406e6371d99a0698a9c5161b7ea1d60f3fcffac4e5dd97242c2",
+   "sha256": "72168fdff57530322c049f73bb4318d48216813f7477c71ec01273e7c1ee0d79",
    "khớp": [
     {
      "id": "ty_天同庙巳亥旺子申陷午_02",
@@ -5340,7 +5340,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "25572747308af3b6f1c77b7b75087d5c76140743efd206af962113174a25fcd0",
+   "sha256": "c4dedc7188d8392919e666ad16a2d6487a6310db29d9e88ef0a9b6da555ad981",
    "khớp": [
     {
      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_19",
@@ -5370,7 +5370,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "25572747308af3b6f1c77b7b75087d5c76140743efd206af962113174a25fcd0",
+   "sha256": "c4dedc7188d8392919e666ad16a2d6487a6310db29d9e88ef0a9b6da555ad981",
    "khớp": [
     {
      "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_11",
@@ -5409,7 +5409,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "25572747308af3b6f1c77b7b75087d5c76140743efd206af962113174a25fcd0",
+   "sha256": "c4dedc7188d8392919e666ad16a2d6487a6310db29d9e88ef0a9b6da555ad981",
    "khớp": [
     {
      "id": "ty_廉贞庙寅申利辰戌丑未陷巳亥_06",
@@ -5442,7 +5442,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "736d4d5479e50eaac985d439af63f8b4240bbca98c118bf058183ac880c58e24",
+   "sha256": "9236e1bc728477e036603ade4ec2cd2728e32a7816983449fa90bb93463b9e0f",
    "khớp": [
     {
      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_03",
@@ -5480,7 +5480,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "736d4d5479e50eaac985d439af63f8b4240bbca98c118bf058183ac880c58e24",
+   "sha256": "9236e1bc728477e036603ade4ec2cd2728e32a7816983449fa90bb93463b9e0f",
    "khớp": [
     {
      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_05",
@@ -5518,7 +5518,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "736d4d5479e50eaac985d439af63f8b4240bbca98c118bf058183ac880c58e24",
+   "sha256": "9236e1bc728477e036603ade4ec2cd2728e32a7816983449fa90bb93463b9e0f",
    "khớp": [
     {
      "id": "ty_天相庙子午丑寅申地辰戌巳亥未陷卯酉_01",
@@ -5556,7 +5556,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "736d4d5479e50eaac985d439af63f8b4240bbca98c118bf058183ac880c58e24",
+   "sha256": "9236e1bc728477e036603ade4ec2cd2728e32a7816983449fa90bb93463b9e0f",
    "khớp": [
     {
      "id": "ty_文昌文曲_12",
@@ -5588,7 +5588,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "736d4d5479e50eaac985d439af63f8b4240bbca98c118bf058183ac880c58e24",
+   "sha256": "9236e1bc728477e036603ade4ec2cd2728e32a7816983449fa90bb93463b9e0f",
    "khớp": [
     {
      "id": "ty_文昌文曲_07",
@@ -5659,7 +5659,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "1b6ad863973f530e9c7d456e6d231f5d72308570d233a4506190d91a5b52100b",
+   "sha256": "8dc89afe3294de9da034e37cc6838ebb9241b441417ba9b1f7481819afd40bbb",
    "khớp": [
     {
      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_03",
@@ -5691,7 +5691,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "1b6ad863973f530e9c7d456e6d231f5d72308570d233a4506190d91a5b52100b",
+   "sha256": "8dc89afe3294de9da034e37cc6838ebb9241b441417ba9b1f7481819afd40bbb",
    "khớp": [
     {
      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_16",
@@ -5730,7 +5730,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "6b4cfa790b45431cafc1f56ce6c98271397b2621ef8d37c0b18ba84694128d3f",
+   "sha256": "b77538d2678591cdca512e4034fe71dfc853ca719f98a2d041639844d7b300fe",
    "khớp": [
     {
      "id": "ty_天相庙子午丑寅申地辰戌巳亥未陷卯酉_03",
@@ -5777,7 +5777,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "6b4cfa790b45431cafc1f56ce6c98271397b2621ef8d37c0b18ba84694128d3f",
+   "sha256": "b77538d2678591cdca512e4034fe71dfc853ca719f98a2d041639844d7b300fe",
    "khớp": [
     {
      "id": "ty_左右文昌位至台辅_08",
@@ -5824,7 +5824,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "6b4cfa790b45431cafc1f56ce6c98271397b2621ef8d37c0b18ba84694128d3f",
+   "sha256": "b77538d2678591cdca512e4034fe71dfc853ca719f98a2d041639844d7b300fe",
    "khớp": [
     {
      "id": "ty_天同庙巳亥旺子申陷午_05",
@@ -5877,7 +5877,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "6b4cfa790b45431cafc1f56ce6c98271397b2621ef8d37c0b18ba84694128d3f",
+   "sha256": "b77538d2678591cdca512e4034fe71dfc853ca719f98a2d041639844d7b300fe",
    "khớp": [
     {
      "id": "ty_纳音_02",
@@ -5930,7 +5930,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "e3c1150fdc0feb443f77d10000bed32b54ff672923f32217077ee1c5a5b432cb",
+   "sha256": "a82a44de7a82462412377f804ab5f43249bb6c210fc82b1e81934e0e733dbdc5",
    "khớp": [
     {
      "id": "ty_魁钺_03",
@@ -5964,7 +5964,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "e3c1150fdc0feb443f77d10000bed32b54ff672923f32217077ee1c5a5b432cb",
+   "sha256": "a82a44de7a82462412377f804ab5f43249bb6c210fc82b1e81934e0e733dbdc5",
    "khớp": [
     {
      "id": "ty_劫空_01",
@@ -6002,7 +6002,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "aea0f86b6e06b071a2e07f34d9ed599914007cc5956ac6a0511018d34ffff848",
+   "sha256": "48e392aa5d08479416a4b517a276a5d5f054282fb96e6a9273f4d835f1099499",
    "khớp": [
     {
      "id": "ty_天机庙子午旺辰酉陷丑未_05",
@@ -6058,7 +6058,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "aea0f86b6e06b071a2e07f34d9ed599914007cc5956ac6a0511018d34ffff848",
+   "sha256": "48e392aa5d08479416a4b517a276a5d5f054282fb96e6a9273f4d835f1099499",
    "khớp": [
     {
      "id": "ty_太阴庙亥子丑旺寅酉戌陷卯辰巳_06",
@@ -6100,7 +6100,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a6b8e563dee1c23e14e96a332b6ded162caf4dd12003fbc0a686dcefeb038825",
+   "sha256": "ae1b8a4cdb0771e5b79642bd593d84844ca6ae8902064d23575195a8480087e8",
    "khớp": [
     {
      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_04",
@@ -6140,7 +6140,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "c1167733a41bcabca7d392e448e1b6d4239c98904a633b1fbae0b256c2e0ed53",
+   "sha256": "7b7c282e0c35a22ba1e419b038a272bf88910220b0e084db64e6bd505f608620",
    "khớp": [
     {
      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_08",
@@ -6199,7 +6199,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "b0d3a194611453cc6c67aa29216ae4a224ff5739b1089b35e742d260fc32711f",
+   "sha256": "45e2fd92e302a9ccc54e5783d5821296f2cf5a20fb7d73c5ac020b945a34bef0",
    "khớp": [
     {
      "id": "ty_武曲庙辰戌丑未旺子午平巳亥无失陷_01",
@@ -6239,7 +6239,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "b0d3a194611453cc6c67aa29216ae4a224ff5739b1089b35e742d260fc32711f",
+   "sha256": "45e2fd92e302a9ccc54e5783d5821296f2cf5a20fb7d73c5ac020b945a34bef0",
    "khớp": [
     {
      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_01",
@@ -6277,7 +6277,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "b0d3a194611453cc6c67aa29216ae4a224ff5739b1089b35e742d260fc32711f",
+   "sha256": "45e2fd92e302a9ccc54e5783d5821296f2cf5a20fb7d73c5ac020b945a34bef0",
    "khớp": [
     {
      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_15",
@@ -6311,7 +6311,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "0933274f68fbd0bd777772a22df57b22e19659cd875ab8e4df1baba5b7b53287",
+   "sha256": "c18a7b28ee1bc645cd965080f1811c7caa20f5f11ff659554a34360396be4cf9",
    "khớp": [
     {
      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_01",
@@ -6349,7 +6349,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "41295c0d52d5c925762eec951dc3841ef7df1410c1dd91e851af82b5d00c0c1e",
+   "sha256": "56b2aa4a85c963fdd7f14aba75f9c9c288ecc4814d9392b84c89e9d37eb2cc60",
    "khớp": [
     {
      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_14",
@@ -6381,7 +6381,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a36b46df7656af9c09d7ba33ccbfabc6658b3564a938c7e3eaf84923a31c32f5",
+   "sha256": "5b26905a6867e662f2f996c158e4c4284abbd17e03f5a7c48cb8f74f8b0be67f",
    "khớp": [
     {
      "id": "ty_太阳庙卯旺寅辰巳午陷子_06",
@@ -6429,7 +6429,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a36b46df7656af9c09d7ba33ccbfabc6658b3564a938c7e3eaf84923a31c32f5",
+   "sha256": "5b26905a6867e662f2f996c158e4c4284abbd17e03f5a7c48cb8f74f8b0be67f",
    "khớp": [
     {
      "id": "ty_太阳太阴拱照_01",
@@ -6464,7 +6464,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a36b46df7656af9c09d7ba33ccbfabc6658b3564a938c7e3eaf84923a31c32f5",
+   "sha256": "5b26905a6867e662f2f996c158e4c4284abbd17e03f5a7c48cb8f74f8b0be67f",
    "khớp": [
     {
      "id": "ty_太阳太阴拱照_05",
@@ -6514,7 +6514,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a36b46df7656af9c09d7ba33ccbfabc6658b3564a938c7e3eaf84923a31c32f5",
+   "sha256": "5b26905a6867e662f2f996c158e4c4284abbd17e03f5a7c48cb8f74f8b0be67f",
    "khớp": [
     {
      "id": "ty_文昌文曲_01",
@@ -6552,7 +6552,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a36b46df7656af9c09d7ba33ccbfabc6658b3564a938c7e3eaf84923a31c32f5",
+   "sha256": "5b26905a6867e662f2f996c158e4c4284abbd17e03f5a7c48cb8f74f8b0be67f",
    "khớp": [
     {
      "id": "ty_左右文昌位至台辅_02",
@@ -6590,7 +6590,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "87f8d16fd367241c6bc1e9f6556118e0cc01af23629d2f74edbebec1b0b5e6a6",
+   "sha256": "3ee42253c11cd3ab9966514fef733e0af4e0332146151a2e01340ddfdc31ca1e",
    "khớp": [
     {
      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_05",
@@ -6630,7 +6630,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "0d74a07b675eb1afb2863c2a94b6dcd042ed1b79856f15d913a47c42042f73a1",
+   "sha256": "68be7cdc4f4937dc199a9a870143e88da66d3dcb31d3f10d3c2dc7d1919a3e95",
    "khớp": [
     {
      "id": "ty_科权禄_05",
@@ -6685,7 +6685,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a69590b6c13b65f7b067a0f1af0d74f61183a50ba5d9ad7e5db0dd992e006f5e",
+   "sha256": "23a2fa371ceaa42d802125285204bf0c15bbc6267e6361fcd1297433f3a6ee61",
    "khớp": [
     {
      "id": "ty_天相庙子午丑寅申地辰戌巳亥未陷卯酉_02",
@@ -6724,7 +6724,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a69590b6c13b65f7b067a0f1af0d74f61183a50ba5d9ad7e5db0dd992e006f5e",
+   "sha256": "23a2fa371ceaa42d802125285204bf0c15bbc6267e6361fcd1297433f3a6ee61",
    "khớp": [
     {
      "id": "ty_财帛_01",
@@ -6756,7 +6756,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "9873512c2fbdbbc04a18a24d53668585f4cf20adf2dff1079d182ecdfa3077ad",
+   "sha256": "2ac7b252c3b7e92fecdf72afbdc6572f775317815e789675eaa164d93a024e92",
    "khớp": [
     {
      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_06",
@@ -6797,7 +6797,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "9873512c2fbdbbc04a18a24d53668585f4cf20adf2dff1079d182ecdfa3077ad",
+   "sha256": "2ac7b252c3b7e92fecdf72afbdc6572f775317815e789675eaa164d93a024e92",
    "khớp": [
     {
      "id": "ty_科权禄_09",
@@ -6828,7 +6828,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "9873512c2fbdbbc04a18a24d53668585f4cf20adf2dff1079d182ecdfa3077ad",
+   "sha256": "2ac7b252c3b7e92fecdf72afbdc6572f775317815e789675eaa164d93a024e92",
    "khớp": [
     {
      "id": "ty_财福_01",
@@ -6859,7 +6859,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "95617da8b3f74e5bed4336f535333457b746f3991d10dc885e9cc59728ac6b08",
+   "sha256": "493b3485f988a4ecd987619d9c02d0851d1a5d0141a6c2c604d713b2bf7c27e3",
    "khớp": [
     {
      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_07",
@@ -6900,7 +6900,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "95617da8b3f74e5bed4336f535333457b746f3991d10dc885e9cc59728ac6b08",
+   "sha256": "493b3485f988a4ecd987619d9c02d0851d1a5d0141a6c2c604d713b2bf7c27e3",
    "khớp": [
     {
      "id": "ty_财宅_03",
@@ -6932,7 +6932,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "95617da8b3f74e5bed4336f535333457b746f3991d10dc885e9cc59728ac6b08",
+   "sha256": "493b3485f988a4ecd987619d9c02d0851d1a5d0141a6c2c604d713b2bf7c27e3",
    "khớp": [
     {
      "id": "ty_廉贞庙寅申利辰戌丑未陷巳亥_12",
@@ -6964,7 +6964,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "785c6e7a57a841286206316259d8e3f2a6c2b3af906c4ca92b9a52c27c23137f",
+   "sha256": "84578005e9667d36c22bc7645e3989a7e72060813c866b7f55399e2725b36d23",
    "khớp": [
     {
      "id": "ty_天机庙子午旺辰酉陷丑未_03",
@@ -7004,7 +7004,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "785c6e7a57a841286206316259d8e3f2a6c2b3af906c4ca92b9a52c27c23137f",
+   "sha256": "84578005e9667d36c22bc7645e3989a7e72060813c866b7f55399e2725b36d23",
    "khớp": [
     {
      "id": "ty_天同庙巳亥旺子申陷午_03",
@@ -7037,7 +7037,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "785c6e7a57a841286206316259d8e3f2a6c2b3af906c4ca92b9a52c27c23137f",
+   "sha256": "84578005e9667d36c22bc7645e3989a7e72060813c866b7f55399e2725b36d23",
    "khớp": [
     {
      "id": "ty_太阳庙卯旺寅辰巳午陷子_03",
@@ -7069,7 +7069,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "ada77b5791577afa7f5b9dcf96c84e7e7d67db75f11a8fab5f0819aba2f40ad5",
+   "sha256": "8c3648fd1433310b404f56a0ee23971f3e171bee0e24bf2c218d03cc874bcb34",
    "khớp": [
     {
      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_10",
@@ -7110,7 +7110,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "ada77b5791577afa7f5b9dcf96c84e7e7d67db75f11a8fab5f0819aba2f40ad5",
+   "sha256": "8c3648fd1433310b404f56a0ee23971f3e171bee0e24bf2c218d03cc874bcb34",
    "khớp": [
     {
      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_14",
@@ -7143,7 +7143,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "e0d389c90956b4f185ed73d87875e22530a0386de8a15d06cb8423966e1bdeb9",
+   "sha256": "7ff774ccb9e5966e4897bcad98359a5adef833f0824172776af70ad3516fd6af",
    "khớp": [
     {
      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_24",
@@ -7183,7 +7183,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "1203db615ecbde1b9275532c996071efe2983acd4e21551ffbb6b8cb000e83f9",
+   "sha256": "cdcd2938dc250036bb89eff72486ceb95757c6f5423c84bed37d743a32879287",
    "khớp": [
     {
      "id": "ty_破军庙子午旺辰戌丑未陷卯酉_05",
@@ -7224,7 +7224,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "592c785b321c954f607e3e9f9bf478a4c689821a24009b2d37745e4375f6fd01",
+   "sha256": "322b1eaf68ba89c1ab90670a2dc7defe8b26b665315b5908c7e68da1083dd6b1",
    "khớp": [
     {
      "id": "ty_破军庙子午旺辰戌丑未陷卯酉_06",
@@ -7263,7 +7263,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "54c78f94c0613bc781f0e4e8ee4cdd599c4a7cd2b248f863493f473d2e4a81a7",
+   "sha256": "98307c51de881d275c5fb06a08b47cbaa974d1b41e65356bd6b617f4a223d011",
    "khớp": [
     {
      "id": "ty_禄存十二宫中皆入庙_03",
@@ -7295,7 +7295,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "c73729c1f575006492509d25d126b1553fa222fb74b26d0b175613983dd82ad7",
+   "sha256": "55089c5056fbac2710b03e6f3f3e529184522be3c49cdb20b3082088bac6aa08",
    "khớp": [
     {
      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_03",
@@ -7328,7 +7328,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "3448b9a50c13809088240a2cad3360433b20d60319959f997eafece23336bbf5",
+   "sha256": "1cfdb2b6f72cdfa279ab95aa499ab7fa30d149d1ded6dd1dc1dac4e162c315ea",
    "khớp": [
     {
      "id": "ty_禄存十二宫中皆入庙_02",
@@ -7359,7 +7359,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "3448b9a50c13809088240a2cad3360433b20d60319959f997eafece23336bbf5",
+   "sha256": "1cfdb2b6f72cdfa279ab95aa499ab7fa30d149d1ded6dd1dc1dac4e162c315ea",
    "khớp": [
     {
      "id": "ty_破军庙子午旺辰戌丑未陷卯酉_01",
@@ -7397,7 +7397,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "5170128493133065bd345827299047b9f274984c271dbb4b3ab170232d098fd7",
+   "sha256": "fde7eb24f308227927cb44efc418f5a4a703f9399e7fd6f5b8e8b76c48faf317",
    "khớp": [
     {
      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_02",
@@ -7428,7 +7428,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "d9ebd75f0e8f8ba453f13815291f77cd54fa5846a128f387f6a5dd7c190370f4",
+   "sha256": "54b8da802e5d2d4b514201e740c93f8815c8156bdbd7ab12b5dc280ca5003111",
    "khớp": [
     {
      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_13",
@@ -7460,7 +7460,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "f7ab201689b05ef51f84cd020e1a04470353e6a1dbbfa890a8768dcac80f6a36",
+   "sha256": "72843725e0b666c288839022273008e57d86654c924cb96ed3b367562e24dcae",
    "khớp": [
     {
      "id": "ty_科权禄_04",
@@ -7499,7 +7499,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "75f6943764b3d5d8e97ec228f893f13c86a93a40fddd536afd1ab74781ee0cde",
+   "sha256": "bb3301edfebc08469e6c8364b006b5f34c757458fb2a8b45d4d27d186e248b94",
    "khớp": [
     {
      "id": "ty_太阴庙亥子丑旺寅酉戌陷卯辰巳_01",
@@ -7533,7 +7533,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "5a5ff809153811150b49c4aa8d8f647ddcc8e38759cee639fe911b341f9047fc",
+   "sha256": "6237a26c05c97031ba4e6ab4c9abf8176b41e8b3047e3273d417181346f130c7",
    "khớp": [
     {
      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_06",
@@ -7567,7 +7567,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "b8ae13222cafa48e8b567e12bea3dfd990e79c050046406f52ad7a4757661e68",
+   "sha256": "2135bd47d5851c285510b67e7f0c2d4d215bca377ffd7e6f9d312fb169b6c731",
    "khớp": [
     {
      "id": "ty_左右文昌位至台辅_01",
@@ -7597,7 +7597,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "b7e4ff332b7a075bf9fd8cf2f76ffa6b19ad3b5232df8d3be212b2ec66940ba0",
+   "sha256": "603f7846feab4338d4cc331ed110d8a9280f78da95da14ff1f8a1b7a46e533ea",
    "khớp": [
     {
      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_10",
@@ -7642,7 +7642,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "0e3fe9b1610f0186dc29f6e98b26c2c8171fbacb2f3d74df98a6fc177c4f7cfc",
+   "sha256": "9ea8843106315df7d4410b711399cb877320a4d0e09267f836f3a625b83918dc",
    "khớp": [
     {
      "id": "ty_文曲庙巳酉丑地申子辰陷寅午戌_01",
@@ -7681,7 +7681,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "0e3fe9b1610f0186dc29f6e98b26c2c8171fbacb2f3d74df98a6fc177c4f7cfc",
+   "sha256": "9ea8843106315df7d4410b711399cb877320a4d0e09267f836f3a625b83918dc",
    "khớp": [
     {
      "id": "ty_文曲庙巳酉丑地申子辰陷寅午戌_03",
@@ -7714,7 +7714,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "e2acbaec2240f0e09111df9ecf3e18fa983df00b70191cae4ef1f58f4dad25be",
+   "sha256": "7e7babac1135be21e2065a1f051a274783b34d3cd1886b8cfd246fa431c44813",
    "khớp": [
     {
      "id": "ty_太阴庙亥子丑旺寅酉戌陷卯辰巳_03",
@@ -7758,7 +7758,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "f9168f801466a24b3eada984b06168e1b9e7a8e5c001bacae2382d9dea4a7a3d",
+   "sha256": "bab1bb3686d87bd8c16169350dacbe840925237ace8452fafa76d0c09f288a58",
    "khớp": [
     {
      "id": "ty_太阳太阴拱照_03",
@@ -7790,7 +7790,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "011c387e24daaead17dd1146f36832341fb865b063fd57f667d174af03c9b1bd",
+   "sha256": "2c0b4a44417a298d1360793c27f7da431aeb2736c53196178c83bf3602cc1419",
    "khớp": [
     {
      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_10",
@@ -7824,7 +7824,7 @@
    "cacNam": [
     2078
    ],
-   "sha256": "afae97e5ff7acb1ac598c2227c3e27c15338e01934b103cab9997ea5e1cfe003",
+   "sha256": "da598b4726873384c79dbeb36bf8bc34c204e80ad252bedf8f972b9e8ca2cf96",
    "khớp": [
     {
      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_09",
@@ -7856,7 +7856,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "83dcb3a49be7c794267082d04934cd28209141732399e80c555060e262cda58d",
+   "sha256": "7f745b7458bd893bf7a84eaa14baf2cda7a3d4dd5defb3e8163f3deada559c41",
    "khớp": [
     {
      "id": "ty_太阴庙亥子丑旺寅酉戌陷卯辰巳_05",
@@ -7890,7 +7890,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "52a8d515c4f55cd4066924bc22896c346577bead933981d5d7acdd41cfcdea02",
+   "sha256": "55a9b83aabe044c139bf7153e7743ee160ebd358705b20b66f9a097076004d0d",
    "khớp": [
     {
      "id": "ty_左右文昌位至台辅_07",
@@ -7931,7 +7931,7 @@
    "cacNam": [
     2070
    ],
-   "sha256": "2e7b3226ce0ba594990cf9f4e56bee200f2ce94c33c5e4f00d0ebe12e9ef5a90",
+   "sha256": "de0c503da68a1e8b877d06be3b6d4c713c690cb5dd03c576de7d7883943fd77e",
    "khớp": [
     {
      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_07",
@@ -7968,7 +7968,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "ea60d57c06eaf7a5a553859be75005404f50d5d9048c6c4473d1371d42a4aeb8",
+   "sha256": "a7945e615e9e6c3eceed6066d9abb96a3365820c3e66ed9ac3d925c274d9bce0",
    "khớp": [
     {
      "id": "ty_禄存十二宫中皆入庙_06",
@@ -8007,7 +8007,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "0ff7c2f2555e036401b93fbdb725272ea60179bcb3c1785863729ffd2f880aef",
+   "sha256": "624063d7925d1520c1a28f0456ca24eccd7cbfd141cdc99d8c8b81b93ef54d62",
    "khớp": [
     {
      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_14",
@@ -8041,7 +8041,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "957070ca741aed2d78dbf845b6f522feeaec87acd942788875d79d29020696d5",
+   "sha256": "6bfe2b26a6dd65f66620d484ca58d993154f7e97d8826976a131168a3b7d6e4f",
    "khớp": [
     {
      "id": "ty_天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷_07",
@@ -8082,7 +8082,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "0874e6fabe362d0386b278f9253c1eae91887037b155c7e288d96c308512cc3e",
+   "sha256": "d6814989538af18edaacdb262a9a0d8af6bc93ba858891b1a13075511b0a3d20",
    "khớp": [
     {
      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_09",
@@ -8120,7 +8120,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "df9f5e22ca04033459d2dd8faaa39c532165e847e058aa9b0cd5bf8ab946cb58",
+   "sha256": "3c576bd9691d9cbb06299dd93cb3a83c397ba157796d3c74b0b584587b9d3bcf",
    "khớp": [
     {
      "id": "ty_天梁庙子午寅卯辰戌旺丑未地酉陷申巳亥_04",
@@ -8152,7 +8152,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "2005abf13b7a59c07bb4be502f4e207fae9cab0a7282e858750d97f195ade162",
+   "sha256": "a4ffa6c84cffd0247bd64c7a33481ada0bd8c5b1d29327d44b8a16a0d55bf5a6",
    "khớp": [
     {
      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_16",
@@ -8193,7 +8193,7 @@
    "cacNam": [
     2054
    ],
-   "sha256": "f53ce887ad89efcfd3ff13263f278288e0a37eee13c82e683120078559e1b712",
+   "sha256": "e5fa91b0dc40e12429835835e2e574bc38bd16dd7556e2b663608ff4548bbbbb",
    "khớp": [
     {
      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_08",
@@ -8235,7 +8235,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "ee229df066449dcba8c597c35f2292662a8e975c6ff59c4eed0f408555b91374",
+   "sha256": "75868bf308d8173763da9954cdb28733c3b3b695ab2fec8c18fb67446fdcaba1",
    "khớp": [
     {
      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_08",
@@ -8269,7 +8269,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "ee229df066449dcba8c597c35f2292662a8e975c6ff59c4eed0f408555b91374",
+   "sha256": "75868bf308d8173763da9954cdb28733c3b3b695ab2fec8c18fb67446fdcaba1",
    "khớp": [
     {
      "id": "ty_天府庙子丑未寅辰戌旺午酉地卯巳申亥无陷_01",
@@ -8310,7 +8310,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "2283cb47cdf3728d9c5df6b835d93a77809093de3bed5c796ebc04c1ee0930b5",
+   "sha256": "2ead3025efba630533065497740b9ab8883d5f0c4ebb271c4a6e56feadce8d3b",
    "khớp": [
     {
      "id": "ty_擎羊庙辰戌丑未陷子午卯酉_17",
@@ -8346,7 +8346,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a8e018d726dae6039b200239d2fb8b03a39cba4c8fece2b8a6e213417cbef31f",
+   "sha256": "29a62c083dfb3b419e2dfed8dc49b6e13a615ea3933ee8ce7c3cc13a07ccfefd",
    "khớp": [
     {
      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_01",
@@ -8379,7 +8379,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a8e018d726dae6039b200239d2fb8b03a39cba4c8fece2b8a6e213417cbef31f",
+   "sha256": "29a62c083dfb3b419e2dfed8dc49b6e13a615ea3933ee8ce7c3cc13a07ccfefd",
    "khớp": [
     {
      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_05",
@@ -8410,7 +8410,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "1a02a6bb1fc8830f58558ea805f32a8601ba3ef6e612a2015737e726f39afa86",
+   "sha256": "f0ab244605ddda235f101d524c6b7e65e976cbcd751e5921b8ab5d820eb52b9a",
    "khớp": [
     {
      "id": "ty_贪狠庙辰戌丑未旺子午陷巳亥_13",
@@ -8441,7 +8441,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "f5e71944f20053b8b673290d6f3e15d82459bb9282fc58d058b6cb4dd470e87b",
+   "sha256": "d42033ea6d3cd4fb85ee7403f9f8d215d1e069092f0cba8da10ea81f782cc07a",
    "khớp": [
     {
      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_06",
@@ -8482,7 +8482,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "9a1f88c1111f4d79f46fe9081cd86e6152ee3741994efc7f38e0fde97ea88b0f",
+   "sha256": "ee938dc68f0a5438bc42920dea5313137852898c5da3970942d612fb6dd48a7e",
    "khớp": [
     {
      "id": "ty_科权禄_10",
@@ -8514,7 +8514,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "ad81f280702fa20dc8fcad1431ce0ec26a01b594b883c48c33fd967e3077c35b",
+   "sha256": "e545c87bb89c8b8fb60bd349d3e5940705c8c33d81446d9657b9c0912a17eda9",
    "khớp": [
     {
      "id": "ty_紫微庙丑未午旺寅申卯酉巳亥平子无陷_01",
@@ -8555,7 +8555,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "af353b8db51806fe5c9e2e54b8b909ae115c7770312aa7a63a8a3f38b1c5b5a5",
+   "sha256": "17b5956ff8d4a93cc8f82a23758560270cb7f7e888dbaf6450e3a851de0baa1e",
    "khớp": [
     {
      "id": "ty_天同庙巳亥旺子申陷午_04",
@@ -8588,7 +8588,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "05d2a7def296bd24b7489ce5d19cd3a014d916241a36525d0b7cac8da40da1f3",
+   "sha256": "62e573d41616c1b38e5290ac2e1b4b9075bfb31d9eb9e0459e6588882f77b843",
    "khớp": [
     {
      "id": "ty_巨门庙寅申卯酉旺子午巳亥陷辰戌_11",
@@ -8623,7 +8623,7 @@
    "cacNam": [
     2047
    ],
-   "sha256": "25a8b114dfbf79b2031f46287441e6a6b33c1dddcd6203e19de49d8e51f5b5c1",
+   "sha256": "6a0fab7bc63ba663f3a7b30838e1743c441f7ab4e27226cc8ed4e9d84b3c1757",
    "khớp": [
     {
      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_10",
@@ -8658,7 +8658,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "62cc0ecffc8b31a291c7660fa22eda9929264a9da84c71bfb96ccd27c73c87cc",
+   "sha256": "79c1b9286da0919f6938f09dee34c345fedba2164851c59397128ee99e131aba",
    "khớp": [
     {
      "id": "ty_廉贞庙寅申利辰戌丑未陷巳亥_08",
@@ -8701,7 +8701,7 @@
    "cacNam": [
     2040
    ],
-   "sha256": "fc041d32aebe2bdfe0e189e5f7ae88e07c72af3cbd3d6bec2c9cbf2b48d9a91f",
+   "sha256": "8913ca9693e20e5bfd1c0d487299fc914072ca560bbf9d72487c0870ec1fd95d",
    "khớp": [
     {
      "id": "ty_七杀庙辰戌丑未寅申旺子午卯酉平巳亥无陷_11",
@@ -8735,7 +8735,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "kc_tap_01",
@@ -8886,7 +8886,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a5f3b79d2de0bc8a8469003d6ef3f4cbe621bbfe30ccbaa4006341441a6d523b",
+   "sha256": "9b53f864252bcc211f3f546871d6e99b80a6730166c2c466a5ecc9f8f674330b",
    "khớp": [
     {
      "id": "kc_tap_04",
@@ -9037,7 +9037,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "8760527634ccc7ab7f7b46e643e45707188e982dae0b8d386ac81ba08baedc54",
+   "sha256": "3074880cf228b337c9c4f4cd94c44abee0d8fce14290552629468835045ccb1d",
    "khớp": [
     {
      "id": "kc_ban_01",
@@ -9067,7 +9067,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "8760527634ccc7ab7f7b46e643e45707188e982dae0b8d386ac81ba08baedc54",
+   "sha256": "3074880cf228b337c9c4f4cd94c44abee0d8fce14290552629468835045ccb1d",
    "khớp": [
     {
      "id": "kc_quy_19",
@@ -9113,7 +9113,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "9adca4b7fa797a1458fef5cad7cd45f74ae92bba8571111740a368331ff977d8",
+   "sha256": "d6dfecaadbf86860dddf33b1841d886fe0f0656c8b02459064c469dddccb5ba7",
    "khớp": [
     {
      "id": "kc_ban_08",
@@ -9143,7 +9143,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "9adca4b7fa797a1458fef5cad7cd45f74ae92bba8571111740a368331ff977d8",
+   "sha256": "d6dfecaadbf86860dddf33b1841d886fe0f0656c8b02459064c469dddccb5ba7",
    "khớp": [
     {
      "id": "kc_quy_13",
@@ -9172,7 +9172,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "9adca4b7fa797a1458fef5cad7cd45f74ae92bba8571111740a368331ff977d8",
+   "sha256": "d6dfecaadbf86860dddf33b1841d886fe0f0656c8b02459064c469dddccb5ba7",
    "khớp": [
     {
      "id": "kc_quy_21",
@@ -9201,7 +9201,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "11eb5448bf34471ba6c6113211e933b44971186e478d8f22d8fdb156e9a67a2a",
+   "sha256": "4f41a30115fd172a64486280d80d256a6ed66b340f56684da90b642bcbdb11b9",
    "khớp": [
     {
      "id": "kc_ban_07",
@@ -9232,7 +9232,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "3e50d82b6a98c6ea76ad3dc1ddc518790e1b01ce0f236e21aab96fac70dd7f80",
+   "sha256": "f80f88b83abfcdebabb85ede2d099752430a87dcd30a2553683a2a3eba1ec7e2",
    "khớp": [
     {
      "id": "kc_ban_04",
@@ -9272,7 +9272,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "3e50d82b6a98c6ea76ad3dc1ddc518790e1b01ce0f236e21aab96fac70dd7f80",
+   "sha256": "f80f88b83abfcdebabb85ede2d099752430a87dcd30a2553683a2a3eba1ec7e2",
    "khớp": [
     {
      "id": "kc_quy_09",
@@ -9301,7 +9301,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "7789ca8354c45406e6371d99a0698a9c5161b7ea1d60f3fcffac4e5dd97242c2",
+   "sha256": "72168fdff57530322c049f73bb4318d48216813f7477c71ec01273e7c1ee0d79",
    "khớp": [
     {
      "id": "cg_03",
@@ -9330,7 +9330,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "c1167733a41bcabca7d392e448e1b6d4239c98904a633b1fbae0b256c2e0ed53",
+   "sha256": "7b7c282e0c35a22ba1e419b038a272bf88910220b0e084db64e6bd505f608620",
    "khớp": [
     {
      "id": "cg_04",
@@ -9359,7 +9359,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "b0d3a194611453cc6c67aa29216ae4a224ff5739b1089b35e742d260fc32711f",
+   "sha256": "45e2fd92e302a9ccc54e5783d5821296f2cf5a20fb7d73c5ac020b945a34bef0",
    "khớp": [
     {
      "id": "kc_phu_02",
@@ -9390,7 +9390,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "7f55f126782bb0d684b20522a87c4eb31c931607184c96f91a5f598bf1836866",
+   "sha256": "33770321a51fdd3e69bee41ec01d0d6ba47d92b64aa10bd76d4e5faafaa6a7f5",
    "khớp": [
     {
      "id": "cg_07",
@@ -9419,7 +9419,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "7f55f126782bb0d684b20522a87c4eb31c931607184c96f91a5f598bf1836866",
+   "sha256": "33770321a51fdd3e69bee41ec01d0d6ba47d92b64aa10bd76d4e5faafaa6a7f5",
    "khớp": [
     {
      "id": "kc_quy_18",
@@ -9448,7 +9448,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "a36b46df7656af9c09d7ba33ccbfabc6658b3564a938c7e3eaf84923a31c32f5",
+   "sha256": "5b26905a6867e662f2f996c158e4c4284abbd17e03f5a7c48cb8f74f8b0be67f",
    "khớp": [
     {
      "id": "kc_quy_14",
@@ -9486,7 +9486,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "87f8d16fd367241c6bc1e9f6556118e0cc01af23629d2f74edbebec1b0b5e6a6",
+   "sha256": "3ee42253c11cd3ab9966514fef733e0af4e0332146151a2e01340ddfdc31ca1e",
    "khớp": [
     {
      "id": "kc_ban_05",
@@ -9533,7 +9533,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "87f8d16fd367241c6bc1e9f6556118e0cc01af23629d2f74edbebec1b0b5e6a6",
+   "sha256": "3ee42253c11cd3ab9966514fef733e0af4e0332146151a2e01340ddfdc31ca1e",
    "khớp": [
     {
      "id": "kc_quy_23",
@@ -9563,7 +9563,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "dd0471d7478477aabefc9d085d1a238f03d80a2fdf4f3e38c5ab12c7e32094fa",
+   "sha256": "60bec550d60d443f347ba00e3fdc8606bd2770c40c0da313e1527a50ab30e756",
    "khớp": [
     {
      "id": "kc_quy_02",
@@ -9594,7 +9594,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "dd0471d7478477aabefc9d085d1a238f03d80a2fdf4f3e38c5ab12c7e32094fa",
+   "sha256": "60bec550d60d443f347ba00e3fdc8606bd2770c40c0da313e1527a50ab30e756",
    "khớp": [
     {
      "id": "kc_quy_03",
@@ -9623,7 +9623,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "2612f6345602fffa212f83b7823df12bab393598fe7aa37708e630f9adb792d0",
+   "sha256": "ddcf7e32d41270dcad90a664d12877a86090c80e8d03558fbd6f16396ea1965f",
    "khớp": [
     {
      "id": "cg_06",
@@ -9652,7 +9652,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "ada77b5791577afa7f5b9dcf96c84e7e7d67db75f11a8fab5f0819aba2f40ad5",
+   "sha256": "8c3648fd1433310b404f56a0ee23971f3e171bee0e24bf2c218d03cc874bcb34",
    "khớp": [
     {
      "id": "kc_quy_27",
@@ -9682,7 +9682,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "bc66532641d2fb260d110d97ec81a48c2808c1a89fcffe759ee3909a313012fa",
+   "sha256": "5f937d3faca0bb79dc5fafe361815c693b1cc34ad56245c418156010223eefad",
    "khớp": [
     {
      "id": "kc_quy_07",
@@ -9714,7 +9714,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "1203db615ecbde1b9275532c996071efe2983acd4e21551ffbb6b8cb000e83f9",
+   "sha256": "cdcd2938dc250036bb89eff72486ceb95757c6f5423c84bed37d743a32879287",
    "khớp": [
     {
      "id": "kc_ban_03",
@@ -9744,7 +9744,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "54c78f94c0613bc781f0e4e8ee4cdd599c4a7cd2b248f863493f473d2e4a81a7",
+   "sha256": "98307c51de881d275c5fb06a08b47cbaa974d1b41e65356bd6b617f4a223d011",
    "khớp": [
     {
      "id": "kc_quy_25",
@@ -9774,7 +9774,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "54c78f94c0613bc781f0e4e8ee4cdd599c4a7cd2b248f863493f473d2e4a81a7",
+   "sha256": "98307c51de881d275c5fb06a08b47cbaa974d1b41e65356bd6b617f4a223d011",
    "khớp": [
     {
      "id": "kc_tap_03",
@@ -9937,7 +9937,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "6d8da3e876b9b17b44da2c4eec8271fc052793d37eccb05877031d50e2cb9f13",
+   "sha256": "c4bda0e317d3f5bed626ebb5fab75b2eeddbf20005a20266aaca90bd9af22cdb",
    "khớp": [
     {
      "id": "cg_05",
@@ -9966,7 +9966,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "3448b9a50c13809088240a2cad3360433b20d60319959f997eafece23336bbf5",
+   "sha256": "1cfdb2b6f72cdfa279ab95aa499ab7fa30d149d1ded6dd1dc1dac4e162c315ea",
    "khớp": [
     {
      "id": "cg_01",
@@ -9996,7 +9996,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "5170128493133065bd345827299047b9f274984c271dbb4b3ab170232d098fd7",
+   "sha256": "fde7eb24f308227927cb44efc418f5a4a703f9399e7fd6f5b8e8b76c48faf317",
    "khớp": [
     {
      "id": "kc_ban_02",
@@ -10027,7 +10027,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "75f6943764b3d5d8e97ec228f893f13c86a93a40fddd536afd1ab74781ee0cde",
+   "sha256": "bb3301edfebc08469e6c8364b006b5f34c757458fb2a8b45d4d27d186e248b94",
    "khớp": [
     {
      "id": "kc_ban_06",
@@ -10056,7 +10056,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "75f6943764b3d5d8e97ec228f893f13c86a93a40fddd536afd1ab74781ee0cde",
+   "sha256": "bb3301edfebc08469e6c8364b006b5f34c757458fb2a8b45d4d27d186e248b94",
    "khớp": [
     {
      "id": "kc_quy_04",
@@ -10085,7 +10085,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "57010b2894632cce7117ef89b40b227c4c45b3ab623bef8f8b014ad9176694bb",
+   "sha256": "3e5f4ca5dbba013ef6cf8dada6a3f837dcb48a13a3b4ce702a06bfd6f2f5572a",
    "khớp": [
     {
      "id": "kc_quy_16",
@@ -10115,7 +10115,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "5a5ff809153811150b49c4aa8d8f647ddcc8e38759cee639fe911b341f9047fc",
+   "sha256": "6237a26c05c97031ba4e6ab4c9abf8176b41e8b3047e3273d417181346f130c7",
    "khớp": [
     {
      "id": "kc_quy_12",
@@ -10176,7 +10176,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "daab7eaf198274b9fbe7669b5c8d2101ec7d8223400856fcb23b9a2e14f0aadf",
+   "sha256": "a5e34231a6849e664adfa9a76c5f35b0fbe8d57127535ec73078b7b0334c858f",
    "khớp": [
     {
      "id": "kc_quy_24",
@@ -10245,7 +10245,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "40e38f73681e58acb79863f99c32bafb13c07e41ffeb9141ebdfa639f07a9352",
+   "sha256": "b9e893e14ac5225836faf5d79fe46f5eea462a46bfadba4580e0aa299cdfa3d1",
    "khớp": [
     {
      "id": "kc_phu_05",
@@ -10274,7 +10274,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "eb5cd46edeeee3f592af41f7791d9460bd3050b6cb943b2b2cade81f12ce6757",
+   "sha256": "c8456304cbfc5f3df316fa1953743529cf75b9574d46eef07c793e2e603abc5c",
    "khớp": [
     {
      "id": "kc_phu_06",
@@ -10303,7 +10303,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "8413a11965463d2d33c03cae915eafd7574e6cd59aab8b9924e804383c03d2f5",
+   "sha256": "af72e0b9548e4363bc73320616a52210c075b1c30e35e24956da3da93cf7a545",
    "khớp": [
     {
      "id": "cg_02",
@@ -10332,7 +10332,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "8413a11965463d2d33c03cae915eafd7574e6cd59aab8b9924e804383c03d2f5",
+   "sha256": "af72e0b9548e4363bc73320616a52210c075b1c30e35e24956da3da93cf7a545",
    "khớp": [
     {
      "id": "kc_quy_01",
@@ -10363,7 +10363,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "8413a11965463d2d33c03cae915eafd7574e6cd59aab8b9924e804383c03d2f5",
+   "sha256": "af72e0b9548e4363bc73320616a52210c075b1c30e35e24956da3da93cf7a545",
    "khớp": [
     {
      "id": "kc_quy_22",
@@ -10392,7 +10392,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "61c6aa5f8a952cfe8c7758add3359a1f19e27f13fa971aea67f0dad45020e42a",
+   "sha256": "d326bef366f3cc46112c5c18e7a81bd75f202f4cb54628239d12ef49bab255d2",
    "khớp": [
     {
      "id": "kc_quy_15",
@@ -10421,7 +10421,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "866b978ae517e0ea6ec7c97102aebbd0766322a3985a3b566600b8eb1a28d2ca",
+   "sha256": "cb709c6855829602b0f2b91f323b79ba8d110422ae1ca9a90e2244fc1d7de323",
    "khớp": [
     {
      "id": "kc_quy_26",
@@ -10451,7 +10451,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "84f61679e852c52ac0b12f64f7e60c32b3cb930977434d1e98e0e1bb43554fdf",
+   "sha256": "b43abfbb6c5ed2ed330633667de3252bd9f824873159f84f7cae4077ebc4b799",
    "khớp": [
     {
      "id": "kc_quy_20",
@@ -10480,7 +10480,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "170da9d655c597870e971ee8c18cd5ad5233b998f6ca6da97c897060870dcd19",
+   "sha256": "4210ef32f7f5edf6e5f984049ca2eb418734b9bb05211e7398c197367ed2316c",
    "khớp": [
     {
      "id": "kc_quy_05",
@@ -10510,7 +10510,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "5fceaac57540a867e2d1ebcb1e173b74157a040fdeca70f62b9a50b04bfd51cc",
+   "sha256": "c0f4389143a7f78587b55fcd879502486f3be2d6105a356c5b05d881044b022a",
    "khớp": [
     {
      "id": "kc_phu_03",
@@ -10540,7 +10540,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "ac0532e3da0ceed07032e44d73fcb317d793cefe24518b445595135601183ef6",
+   "sha256": "cd4adb732d2605c2c16cec3fe4d8bc57f0000860f4ba0c671c5edf0d8cda7e64",
    "khớp": [
     {
      "id": "kc_quy_17",
@@ -10551,6 +10551,45 @@
       "[Mệnh] độ sáng Tham Lang + Hỏa Tinh tại Mệnh: Tham Lang độ sáng Miếu ∈ Miếu, Vượng (đúng); Hỏa Tinh độ sáng Miếu ∈ Miếu, Vượng (đúng) → đúng"
      ],
      "trangThai": "khớp"
+    }
+   ]
+  },
+  "kc_quy_10": {
+   "loai": "cach",
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1998,
+     "month": 10,
+     "day": 9
+    },
+    "hour": 9,
+    "minute": 58,
+    "gender": "nu",
+    "tz": 7
+   },
+   "cacNam": [],
+   "sha256": "096df14ffda7dd872c9533162a1169ba94ed4ab1314a521088c32649a155fc2f",
+   "khớp": [
+    {
+     "id": "kc_quy_10",
+     "nhom": "G.cach",
+     "chuDe": "Cách cục Mã đầu đới kiếm (马头带剑) — Định quý cục: Đầu Mã đeo kiếm — nghĩa là Thiên Mã có Kình Dương là như vậy, không phải cách ở cung Ngọ",
+     "dieuKien": [
+      "[Mệnh] trong Thiên Đồng + Tham Lang tại Mệnh: có Tham Lang (thiếu: Thiên Đồng) → đúng",
+      "[Mệnh] trong Kình Dương + Đà La tại Mệnh: có Kình Dương (thiếu: Đà La) → đúng",
+      "[Mệnh] chi Mệnh ở Ngọ: thuộc Ngọ → đúng",
+      "[Mệnh] can năm sinh nhắc: Bính, Mậu — lá số Mậu (khớp)"
+     ],
+     "trangThai": "khớp",
+     "bienThe": [
+      {
+       "moTa": "dị bản HUNG (nguyên văn tham khảo — chưa máy hóa: bản in không có chú điều kiện trong layer tải được): 骨髓赋 \"马头带剑，非夭折则主刑伤\" — chú 《捷览》: \"羊刃在午守命，卯次之，酉又次之，为羊落陷地\"",
+       "dung": null,
+       "ketQua": []
+      }
+     ],
+     "ghiChu": "Đợt 12 — dị bản CÁT: Mệnh ở Ngọ có (Thiên Đồng+Thái Âm HOẶC Tham Lang) + Kình/Đà, can năm Bính|Mậu (《全書》万历刻本 SDZJ0170 卷五 诗诀 + chú 太微赋; nghiên cứu: docs/tham-khao/tu-vi-cach-cuc-nguon-dot9.json kc_quy_10 — phần đọc \"mâu thuẫn không dò\" cũ giữ nguyên đó làm lịch sử biến thể)."
     }
    ]
   },
@@ -10569,7 +10608,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "76eac1220ffa2ae093af8186c8807f9f39455c4f4b8078f7693bff58a8063087",
+   "sha256": "19ece8965e48bf4f09e59742fa2f8f6b6b5168d1d3c09e993e76f9074800e58b",
    "khớp": [
     {
      "id": "kc_quy_08",
@@ -10607,7 +10646,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "605a09908c943f593614c8793789dad90483ccf6e8453e04f22ed2b3de6087c7",
+   "sha256": "bbbc5c5d266685c6202a220f30a49850da8c93e158120063e9ef061b12137687",
    "khớp": [
     {
      "id": "kc_quy_06",
@@ -10636,7 +10675,7 @@
     "tz": 7
    },
    "cacNam": [],
-   "sha256": "62c00c84f95e7517421a55f525ed250a63e4da160e3ebebb6bba42f695b0f7f0",
+   "sha256": "30ed88721b0c4285cc26a0649fe8b2a5650faf71d57a47b36db1bd9d30b9018e",
    "khớp": [
     {
      "id": "kc_quy_11",

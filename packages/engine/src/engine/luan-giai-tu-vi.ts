@@ -21,6 +21,7 @@ import { CAN, CHI } from './rules';
 import type { CungTuVi, LaSoTuVi, LuuNienTuViKetQua } from '../tu-vi/types';
 import { luuNienTuVi } from '../tu-vi/luu-nien';
 import { GIAO_KHOA } from '../tu-vi/giao-khoa'; // đợt 11 — giáo khoa bổ ngữ cảnh (hiển thị, không tính)
+import { luanHanDaiHan } from '../tu-vi/luan-han-quan-3-danh-gia'; // đợt 12 — máy hóa 行限宫歌 + 所忌诀 theo đại hạn
 import tuViLuanJson from '../../data/tu-vi/luan-giai.json';
 import { buildLuanDot7 } from './luan-giai-tu-vi-dot7';
 import type { DoanGocDot7 } from './luan-giai-tu-vi-dot7';
@@ -746,5 +747,8 @@ export function buildLuanGiaiTuVi(lsv: LaSoTuVi, cacNam: number[] = []): LuanGia
     },
     // đợt 11 — giáo khoa bổ ngữ cảnh từng cung (xemtuong-style: dạy trước, luận sau); dữ liệu tĩnh từ data
     giaoKhoa: GIAO_KHOA,
+    // đợt 12 — máy hóa 行限宫歌 + 所忌诀 của 卷三 theo ĐẠI HẠN: mỗi đại hạn ghép đúng các đoạn ánh xạ
+    // theo chi cung (36 đoạn nêu tường minh cung; phần mơ hồ của bản thảo nằm trong boQua của data)
+    luanHanDaiHan: luanHanDaiHan(lsv),
   };
 }

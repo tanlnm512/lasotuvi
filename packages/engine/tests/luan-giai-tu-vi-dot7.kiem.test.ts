@@ -144,16 +144,36 @@ describe('Đợt 7 — tính chất độc lập với oracle', () => {
     expect(Object.keys(kq.nam)).toEqual(['1983', '1984', '2029']);
   });
 
-  it('cách cục: 55 đoạn = 45 cách dò + 7 bài thơ + 3 cách không dò (8 cách 定杂局 chuyển sang cachHan — xem ở từng đại hạn); nam 1990 Ngọ khớp Phủ Tướng triều viên; nữ 1985 khớp Tả Hữu triều viên + Tham Lang ngộ Hỏa + Tài dữ Tù cừu + Văn tinh ám củng', () => {
+  it('cách cục: 55 đoạn = 46 cách dò + 7 bài thơ + 2 cách không dò (8 cách 定杂局 chuyển sang cachHan — xem ở từng đại hạn; đợt 12 kc_quy_10 sang dò được); nam 1990 Ngọ khớp Phủ Tướng triều viên; nữ 1985 khớp Tả Hữu triều viên + Tham Lang ngộ Hỏa + Tài dữ Tù cừu + Văn tinh ám củng', () => {
     const kq = buildLuanDot7(buildLaSoTuVi(mau.input), []);
     expect(kq.cachCuc.length).toBe(55);
     const dem = { 'khớp': 0, 'không khớp': 0, 'không dò': 0 };
     for (const d of kq.cachCuc) if (d.trangThai) dem[d.trangThai]++;
-    expect(dem).toEqual({ 'khớp': 1, 'không khớp': 51, 'không dò': 3 });
+    expect(dem).toEqual({ 'khớp': 1, 'không khớp': 52, 'không dò': 2 });
     const kn = buildLuanDot7(buildLaSoTuVi(mauNu.input), []);
     expect(kn.cachCuc.filter((d) => d.trangThai === 'khớp').map((d) => d.id).sort()).toEqual(['cg_03', 'cg_03_t', 'cg_07', 'cg_07_t', 'kc_ban_05', 'kc_quy_21']);
     // mỗi cách không dò đều ghi lý do
     for (const d of kq.cachCuc.filter((x) => x.trangThai === 'không dò')) expect(d.dieuKien?.[0]).toMatch(/^không dò: .+/);
+  });
+
+  it('kc_quy_10 Mã đầu đới kiếm (đợt 12 — dị bản CÁT 马头带箭): Mệnh Ngọ có (Thiên Đồng+Thái Âm hoặc Tham Lang) + Kình/Đà + can năm Bính|Mậu thì khớp; lá can Canh không khớp; dị bản HUNG in kèm bt chưa máy hóa', () => {
+    // lá mẫu thật (âm lịch 1986-01-01 16:00 nam — Bính Dần): Mệnh Ngọ có Thiên Đồng, Thái Âm + Kình Dương
+    const kq = buildLuanDot7(buildLaSoTuVi({ calendar: 'am', date: { year: 1986, month: 1, day: 1 }, hour: 16, minute: 0, gender: 'nam', tz: 7 }), []);
+    const d = kq.cachCuc.find((x) => x.id === 'kc_quy_10');
+    expect(d?.trangThai).toBe('khớp');
+    expect(d?.dieuKien?.join(' ')).toContain('trong Thiên Đồng + Tham Lang tại Mệnh: có Thiên Đồng');
+    expect(d?.dieuKien?.join(' ')).toContain('trong Kình Dương + Đà La tại Mệnh: có Kình Dương');
+    expect(d?.dieuKien?.join(' ')).toContain('chi Mệnh ở Ngọ');
+    expect(d?.dieuKien?.join(' ')).toContain('can năm sinh nhắc: Bính, Mậu — lá số Bính (khớp)');
+    expect(d?.bienThe?.[0]?.dung).toBeNull(); // dị bản HUNG chỉ in nguyên văn, không kiểm
+    // lá mẫu nhánh Tham Lang (âm 1998-10-09 09:58 nữ — Mậu Dần, lá mẫu phủ trong phu-cach.json)
+    const k2 = buildLuanDot7(buildLaSoTuVi({ calendar: 'am', date: { year: 1998, month: 10, day: 9 }, hour: 9, minute: 58, gender: 'nu', tz: 7 }), []);
+    expect(k2.cachCuc.find((x) => x.id === 'kc_quy_10')?.trangThai).toBe('khớp');
+    // lá mẫu nam 1990 (Canh Ngọ) — can không thuộc 丙戊 → không khớp
+    const k3 = buildLuanDot7(buildLaSoTuVi(mau.input), []);
+    const d3 = k3.cachCuc.find((x) => x.id === 'kc_quy_10');
+    expect(d3?.trangThai).toBe('không khớp');
+    expect(d3?.dieuKien?.join(' ')).toContain('can năm sinh nhắc: Bính, Mậu — lá số Canh (không khớp)');
   });
 
   it('tham khảo: 1 câu ngũ hành + 84 câu phú nam (17 câu phú nữ) + 23 đoạn luận người + 10 đoạn thập đẳng luận', () => {

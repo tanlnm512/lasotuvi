@@ -149,7 +149,7 @@ describe('đợt 9 — mỗi khẳng định chungMinh trong bảng luật đề
     // cách cục không dò vì cấu trúc / đọc lại vì cấu trúc phải kèm bằng chứng
     for (const id of ['kc_phu_01', 'kc_phu_04', 'kc_ban_05', 'kc_quy_07', 'kc_quy_27'])
       expect((DATA.cachRule[id]?.chungMinh ?? []).length, `cách ${id} thiếu chungMinh`).toBeGreaterThan(0);
-    expect(Object.keys(DATA.cachRule).filter(id => DATA.cachRule[id]?.khongDo).sort()).toEqual(['kc_phu_01', 'kc_phu_04', 'kc_quy_10']);
+    expect(Object.keys(DATA.cachRule).filter(id => DATA.cachRule[id]?.khongDo).sort()).toEqual(['kc_phu_01', 'kc_phu_04']); // kc_quy_10: đợt 12 máy hóa dị bản CÁT → có dk
   });
 
   for (const { id, cm } of CAC_CHUNG_MINH) {
@@ -360,8 +360,8 @@ describe('đợt 9 — lá mẫu phủ TỪNG cách cục có điều kiện (te
     ...Object.entries(DATA.cachHanRule).map(([id, r]) => ({ id, r, loai: 'cachHan' as const })),
   ].filter(x => (x.r.dk?.length ?? 0) > 0);
 
-  it('mọi cách có điều kiện đều có đúng một lá mẫu, không thiếu / thừa; 45 cách của lá số + 3 cách của đại hạn', () => {
-    expect(CACH_CO_DK.filter(x => x.loai === 'cachCuc')).toHaveLength(45);
+  it('mọi cách có điều kiện đều có đúng một lá mẫu, không thiếu / thừa; 46 cách của lá số + 3 cách của đại hạn', () => {
+    expect(CACH_CO_DK.filter(x => x.loai === 'cachCuc')).toHaveLength(46);
     expect(CACH_CO_DK.filter(x => x.loai === 'cachHan')).toHaveLength(3);
     expect(Object.keys(PHU_CACH.mau).sort()).toEqual(CACH_CO_DK.map(x => x.id).sort());
   });
@@ -386,10 +386,10 @@ describe('đợt 9 — trên 276 lá mẫu phủ, bản TS trùng khớp TUYỆT
   };
   const sha = (x: unknown) => createHash('sha256').update(chuanHoa(x)).digest('hex');
 
-  it('đáp án ghi trên đúng data hiện tại (sha256) — đổi data thì chạy lại scripts/tu-vi-luan-dot7-phu-snapshot.py; đủ 228 câu + 48 cách', () => {
+  it('đáp án ghi trên đúng data hiện tại (sha256) — đổi data thì chạy lại scripts/tu-vi-luan-dot7-phu-snapshot.py; đủ 228 câu + 49 cách', () => {
     expect(DAP_AN.sha256Data).toBe(createHash('sha256').update(readFileSync(fileURLToPath(new URL('../data/tu-vi/luan-giai-dot7.json', import.meta.url)))).digest('hex'));
     expect(Object.values(DAP_AN.mau).filter(m => m.loai === 'cau')).toHaveLength(228);
-    expect(Object.values(DAP_AN.mau).filter(m => m.loai === 'cach')).toHaveLength(48);
+    expect(Object.values(DAP_AN.mau).filter(m => m.loai === 'cach')).toHaveLength(49);
   });
 
   for (const [id, m] of Object.entries(DAP_AN.mau)) {

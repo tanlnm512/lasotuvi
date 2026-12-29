@@ -67,6 +67,16 @@ export { khuyenNghiCuaDoan, type ToneKhuyenNghi } from '../tu-vi/khuyen-nghi';
 export { GIAO_KHOA, XEP_HANG_SAO, giaoKhoaCung, type GiaoKhoaCung } from '../tu-vi/giao-khoa'; // đợt 11 — giáo khoa bổ ngữ cảnh
 export { LUAN_HAN_QUAN_3, luanHanThamKhao, type DoanLuanHan } from '../tu-vi/luan-han-quan-3'; // đợt 11 — luận hạn 《全書》卷三 (tham khảo) // đợt 11 — bảng mẫu câu khuyến nghị theo tone + nhóm chủ đề (mẫu do người lập bảng đặt, xem ghi chú METHOD-HEURISTIC trong module)
 export {
+  luanHanDaiHan,
+  LUAN_HAN_DANH_GIA,
+  LUAN_HAN_BO_QUA,
+  LUAN_HAN_GHI_CHU_BO_QUO,
+  type DoanHanDanhGia,
+  type HanDanhGia,
+  type DongDanhGia,
+  type DongBoQua,
+} from '../tu-vi/luan-han-quan-3-danh-gia'; // đợt 12 — máy hóa luận hạn 卷三 (行限宫歌 + 所忌诀) theo đại hạn
+export {
   dauQuanCuaNam,
   anLuuTinhViet,
   viTriLuuDaiHan,

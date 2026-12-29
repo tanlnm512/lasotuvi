@@ -233,7 +233,8 @@
    "Cung thứ 12 của sách là 相貌宮 (Tướng Mạo) — hệ hiện đại đặt tại cung này là 父母 (Phụ Mẫu); engine giữ đúng tên sách.",
    "起紫微例 chép \"安紫逆數，一宮安一星假\" — chữ 假 của bản in (IN 245 cùng chữ) là lỗi khắc của 宮; thí dụ kèm câu (\"如人命寅年生，從未一起子，順數至酉，起紫逆布虛，貴、印倣此\") chỉ có trong bản in, bản Đạo Tạng đứt sau \"如人命寅年生\".",
    "起小運例 chép \"陰男陽女，從命宮身，數\" (ĐT 259 = IN 275) — chữ 身 thừa giữa câu, đọc là \"從命宮起數\"; engine đọc theo nghĩa này.",
-   "Mục 九凶星入廟例 tiêu đề 九 nhưng chỉ liệt kê 8 sao (刑異刃杖虛哭毛姚); không có sao thứ chín để bổ — engine ghi đúng 8."
+   "Mục 九凶星入廟例 tiêu đề 九 nhưng chỉ liệt kê 8 sao (刑異刃杖虛哭毛姚); không có sao thứ chín để bổ — engine ghi đúng 8.",
+   "起大限例 \"陰男陰女，從命宮順數…；陰男陽女，從申宮逆數\" (DT 255 = IN 271; bản Kanripo KR5h0055 dòng 289–290 cũng chép 「從申宫逆數」 — grep cả file KHÔNG có 身宫 ở câu này): bản collated 十八飛星策天紫微斗數（精校本） đọc 「阴男、阳女 身宫起，地支逆行」 — 身宫 thay 申宫 (nguồn: https://www.aizhanxing.com/wiki/eastern/cetian-methods.html, báo cáo hunt đợt 12 nhóm 1); 白话导读 của https://www.asklingshu.com/classics/books/zw_daozang_xudaozang/zw_daozang_xudaozang__w001__u004 cũng nghi 「申宫」 là 音讹 của 命宫/身宫. Engine GIỮ theo nguyên văn hai bản chép (陰男陽女 khởi từ cung 申) — chỉ ghi biến thể, KHÔNG đổi logic tính đại hạn."
   ]
  }
 }

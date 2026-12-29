@@ -16,7 +16,7 @@
   2026,
   2040
  ],
- "sha256Data": "46ed046d5adaf8fce84c5c96ffde0aa4595bf43db83967950d282889d814cb9b",
+ "sha256Data": "33323b9952609b57ea68007518c76d3b27acda2ccb682791033e59a6dd88c63b",
  "laSoTomTat": {
   "namCanChi": "Ất Hợi",
   "cuc": "Hỏa Lục",
@@ -614,11 +614,14 @@
    {
     "id": "kc_quy_10",
     "nhom": "G.cach",
-    "chuDe": "Cách cục Mã đầu đới kiếm (马头带剑) — Định quý cục: không dò",
+    "chuDe": "Cách cục Mã đầu đới kiếm (马头带剑) — Định quý cục: Đầu Mã đeo kiếm — nghĩa là Thiên Mã có Kình Dương là như vậy, không phải cách ở cung Ngọ",
     "dieuKien": [
-     "không dò: Sách in \"谓马有刃是也不是居午格\"; 《捷览》 chép \"谓马前有刃是也，不是刃居午\". Các nguồn KHÁC NHAU về cả tính chất lẫn điều kiện: (1) 注 太微赋 \"马头带剑，非夭折则主刑伤\" — \"羊刃在午守命，卯次之，酉又次之\" = cách HÙNG; (2) 注 \"马头带箭，镇卫边疆\" — \"午宫安命，遇有天同贪狼擎羊，丙戊生人\" = cách CÁT; (3) 墨谷 tách hai tên: 馬頭帶箭 (cát) và 馬頭帶劍 (hung: 命在午，擎羊单守); (4) \"马前\" (cung nào) không nguồn nào định nghĩa — xem docs/tham-khao/tu-vi-cach-cuc-nguon-dot9.json (kc_quy_10). Engine không tự chọn."
+     "[Mệnh] trong Thiên Đồng + Tham Lang tại Mệnh: không có → sai",
+     "[Mệnh] trong Kình Dương + Đà La tại Mệnh: không có → sai",
+     "[Mệnh] chi Mệnh ở Tý: không thuộc Ngọ → sai",
+     "[Mệnh] can năm sinh nhắc: Bính, Mậu — lá số Ất (không khớp)"
     ],
-    "trangThai": "không dò"
+    "trangThai": "không khớp"
    },
    {
     "id": "kc_quy_11",

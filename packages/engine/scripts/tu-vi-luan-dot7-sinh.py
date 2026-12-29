@@ -23,7 +23,12 @@ Mỗi cách của 卷一 (定富局/定贵局/定贫贱局/定杂局 + 论…格
 Tên sao 'Hóa Lộc'/'Hóa Quyền'/'Hóa Khoa'/'Hóa Kỵ' = sao đang mang hóa ấy.
 Đợt 9 (28/12/2026): 17 cách trước đây "không dò" (见前批注 / Không Vong / 日月反背) nay có định nghĩa CÓ NGUỒN trong 《紫微斗数捷览》
 (docs/tham-khao/tu-vi-cach-cuc-nguon-dot9.json); cách có thêm `bt` (biến thể: mức độ theo can năm, thêm sao — kiểm tại cung khớp, in kèm,
-không làm đổi trạng thái khớp) và `ghiChu`. Cách không dò: kc_quy_10 (nguồn mâu thuẫn), kc_phu_01 / kc_phu_04 (sách định nghĩa ra cấu hình không thể xảy ra
+không làm đổi trạng thái khớp) và `ghiChu`.
+Đợt 12 (29/12/2026): kc_quy_10 (马头带剑) chuyển sang dò được — dị bản CÁT 《新锓希夷陈先生紫微斗数全书》万历刻本 (识典古籍 SDZJ0170, tải ở
+docs/tham-khao/raw/nguon-dot12/shidianguji.com) 卷五 诗诀·天同 "同贪羊陀居午位，丙戊镇御边疆" (viết đúng 丙戊; đọc «同贪» = 天同太阴 HOẶC 贪狼,
+«羊陀» = một trong 擎羊/陀罗 theo chú 太微赋 — 捷览 卷五 / 福山堂; trước đây ghi "không dò" vì nguồn mâu thuẫn, phần đọc cũ giữ trong nghiên cứu làm lịch sử biến thể);
+dị bản HUNG (骨髓赋 "马头带剑，非夭折则主刑伤" — bản in không có chú điều kiện trong layer tải được) ghi `bt`.
+Cách không dò: kc_phu_01 / kc_phu_04 (sách định nghĩa ra cấu hình không thể xảy ra
 theo phép an sao — kèm chungMinh); kc_ban_05 / kc_quy_07 / kc_quy_27 đọc lại theo nguồn khác và kèm chungMinh của cách đọc nguyên văn.
 """
 import importlib.util
@@ -114,6 +119,17 @@ CACH = {
                   'them': '"马前" (cung trước 天马) cổ thư không giải thích — engine theo cách đọc của 墨谷: 禄存/化禄, 天马, 天相 cùng ở Mệnh. '
                           'iztro dẫn "天相禄马交驰，不落空亡，更坐生乡，可为贵论" — câu này KHÔNG có trong bản 全書 zh.wikisource.'},
     'kc_quy_09': {'tenViet': 'Tọa quý hướng quý', 'cung': ['Mệnh'], 'dk': [_trong('Thiên Khôi', 'Thiên Việt'), _tup('Thiên Khôi', 'Thiên Việt')]},
+    # 马头带剑 — đợt 12 máy hóa dị bản CÁT (trước đây "không dò" vì nguồn mâu thuẫn): 《全書》万历刻本 (识典古籍 SDZJ0170) 卷五 诗诀·天同
+    # "同贪羊陀居午位，丙戊镇御边疆" (bản khắc viết đúng 丙戊; 卷三 chép 丙戌 — lỗi in) + chú 太微赋 (捷览 卷五 / 福山堂): "午宫安命，天同太阴或贪狼坐命，
+    # 丙戊年生人擎羊同宫，逢之化吉…富贵皆可许也". "同贪" = một trong 天同/贪狼 (天同 không bao giờ cùng cung 贪狼 — câu 卷三 ty_天同…02 của bảng luật
+    # kèm chungMinh; 天同 ở 午 thì luôn đi với 太阴); "羊陀" = một trong 擎羊/陀罗 (can 丙|戊 thì 禄存在 巳 → 擎羊 an đúng ở 午; 陀罗 luôn hai cung
+    # quanh 禄存 nên không bao giờ ở 午). Dị bản HUNG của 骨髓赋 không có chú điều kiện trong layer tải được → ghi `bt`, không máy hóa.
+    'kc_quy_10': {'tenViet': 'Mã đầu đới kiếm (Định quý cục — dị bản CÁT)', 'cung': ['Mệnh'],
+                  'dk': [T(['天同', '贪狼']), T('羊陀'), CHI('午'), CAN('丙戊')],
+                  'bt': [BT('dị bản HUNG (nguyên văn tham khảo — chưa máy hóa: bản in không có chú điều kiện trong layer tải được): 骨髓赋 "马头带剑，非夭折则主刑伤"'
+                            ' — chú 《捷览》: "羊刃在午守命，卯次之，酉又次之，为羊落陷地"')],
+                  'ghiChu': 'Đợt 12 — dị bản CÁT: Mệnh ở Ngọ có (Thiên Đồng+Thái Âm HOẶC Tham Lang) + Kình/Đà, can năm Bính|Mậu '
+                            '(《全書》万历刻本 SDZJ0170 卷五 诗诀 + chú 太微赋; nghiên cứu: ' + _CK + ' kc_quy_10 — phần đọc "mâu thuẫn không dò" cũ giữ nguyên đó làm lịch sử biến thể).'},
     'kc_quy_15': {'tenViet': 'Hình Tù giáp Ấn', 'cung': ['Mệnh', 'Thân'],
                   'dk': [_trong('Thiên Hình', 'Liêm Trinh', tat_ca=True)]},
     'kc_quy_17': {'tenViet': 'Tham Hỏa tương phùng', 'cung': ['Mệnh'],
@@ -228,12 +244,9 @@ CACH = {
               'them': '三合照身命 — engine lấy tam phương tứ chính của cung Mệnh.'},
 }
 
-# cách KHÔNG dò được — lý do ghi nguyên văn (đợt 9: cách sách định nghĩa ra cấu hình KHÔNG THỂ xảy ra theo phép an sao, hoặc các nguồn mâu thuẫn)
+# cách KHÔNG dò được — lý do ghi nguyên văn (đợt 9: cách sách định nghĩa ra cấu hình KHÔNG THỂ xảy ra theo phép an sao;
+# kc_quy_10 đã chuyển sang CACH ở đợt 12 — dị bản CÁT, xem nghiên cứu)
 KHONG_DO = {
-    'kc_quy_10': ('Sách in "谓马有刃是也不是居午格"; 《捷览》 chép "谓马前有刃是也，不是刃居午". Các nguồn KHÁC NHAU về cả tính chất lẫn điều kiện: '
-                  '(1) 注 太微赋 "马头带剑，非夭折则主刑伤" — "羊刃在午守命，卯次之，酉又次之" = cách HÙNG; (2) 注 "马头带箭，镇卫边疆" — "午宫安命，遇有天同贪狼擎羊，丙戊生人" = cách CÁT; '
-                  '(3) 墨谷 tách hai tên: 馬頭帶箭 (cát) và 馬頭帶劍 (hung: 命在午，擎羊单守); (4) "马前" (cung nào) không nguồn nào định nghĩa — '
-                  'xem ' + _CK + ' (kc_quy_10). Engine không tự chọn.'),
     'kc_phu_01': ('"相守命武梁来夹" = Thiên Tướng giữ Mệnh, Vũ Khúc và Thiên Lương giáp hai bên — KHÔNG THỂ xảy ra theo phép an sao của chính sách: 天梁 luôn ở cung '
                   'NGAY SAU 天相 (không bao giờ ở bên kia) và 武曲 không bao giờ ở cung kề 天相 (chứng minh chungMinh: khongKhe + sauMotCung — test kiểm trên 12 bộ sắp xếp). '
                   'Không tìm được chú cổ / bản khác định nghĩa lại (dushu.com chỉ có 刑囚夹印).'),
@@ -344,7 +357,7 @@ QUY_UOC_DOT7 = [
         'Mệnh: lấy câu "X安命" của 得地合格诀 và 失陷破格诀 theo địa chi của cung Mệnh. Mỗi vế: vị trí từng sao được nhắc (ở Mệnh / tam phương tứ chính của Mệnh kèm tên cung / ngoài tam phương tứ chính kèm tên cung / không có trong lá số); can năm sinh được nhắc so với can năm sinh của lá số. Chỉ đối chiếu để người đọc tự luận, không gắn nhãn khớp/không khớp.',
         'Sao ở chi (得地富贵论/失陷贫贱论): với mỗi cung, một vế được ÁP khi vế nêu đúng địa chi của cung VÀ trong các sao được nhắc có ít nhất một sao đang ở cung ấy; chỉ in các vế áp được, và nếu cung chỉ có một phần số sao của vế thì ghi rõ các sao còn thiếu. Vế kế thừa chi/sao của vế trước (câu thơ nén chữ) được đánh dấu.',
         'Lưu niên: Thái Tuế của năm đến cung nào thì lấy 3 khối của chi ấy trong 论太岁小限…: khối 1 (nhập miếu hóa cát), khối 2 (bất nhập miếu hóa hung), khối 3 (danh sách sao cát/hung của năm). Mỗi vế KHỚP khi cung năm có ít nhất một sao được nhắc VÀ can năm sinh của lá số thuộc danh sách can (vế không nêu sao thì chỉ cần can; không nêu can thì chỉ cần sao); thiếu sao nào thì ghi rõ. Khối 3: báo sao của danh sách cát và danh sách hung đang ở cung năm.',
-        'Cách cục: 31 cách có định nghĩa diễn được thành điều kiện cơ học (sao ở cung — một trong hay cả nhóm; sao giáp hai bên = nằm ở hai cung kề, mỗi bên một; tam phương tứ chính; cung đối; địa chi; độ sáng; Thân cung) được dò trên lá số, kết quả khớp/không khớp kèm diễn giải từng điều kiện. Cách ghi ở Mệnh, Thân (身命) chỉ cần MỘT trong hai cung thoả. Điều kiện độ sáng chỉ xét các sao trong danh sách có mặt ở cung. 17 cách khác sách không cho định nghĩa kiểm được ("见前批注" không có trong bản Wikisource, dùng Không Vong mà engine không tính) nên KHÔNG dò và ghi lý do; 8 cách 定杂局 là cách của ĐẠI HẠN, từ đợt 8 đánh giá tại từng đại hạn (xem dưới). Tam phương tứ chính = cung đó + hai cung tam hợp + cung đối.',
+        'Cách cục: 46 cách có định nghĩa diễn được thành điều kiện cơ học (sao ở cung — một trong hay cả nhóm; sao giáp hai bên = nằm ở hai cung kề, mỗi bên một; tam phương tứ chính; cung đối; địa chi; độ sáng; Thân cung; đợt 9 dùng đúng bộ predicate của bảng luật; đợt 12 thêm kc_quy_10 dị bản CÁT) được dò trên lá số, kết quả khớp/không khớp kèm diễn giải từng điều kiện. Cách ghi ở Mệnh, Thân (身命) chỉ cần MỘT trong hai cung thoả. Điều kiện độ sáng chỉ xét các sao trong danh sách có mặt ở cung. 2 cách còn lại sách định nghĩa ra cấu hình KHÔNG THỂ xảy ra theo phép an sao (kc_phu_01 / kc_phu_04 — kèm chungMinh) nên KHÔNG dò và ghi lý do; 8 cách 定杂局 là cách của ĐẠI HẠN, từ đợt 8 đánh giá tại từng đại hạn (xem dưới). Tam phương tứ chính = cung đó + hai cung tam hợp + cung đối.',
         '论诸星同垣: 263 câu có phân tích dạng câu. 21 câu "đơn giản" (chỉ gồm tên sao + động từ + kết luận, không có độ sáng/giới/hạn/cung/động từ vị trí như 夹冲拱朝…, VÀ phần chú của sách không nêu điều kiện nào khác) có từ hai cụm sao trở lên (hoặc một cụm kèm địa chi hoặc can năm sinh) được TỰ GHÉP như đợt 7: cụm đầu câu (một trong các sao của cụm) phải ở cung đang xét, mỗi cụm còn lại phải có ít nhất một sao trong cung đó hoặc tam phương tứ chính; chi và can năm sinh nhắc tới (nếu có) phải khớp. Cụm tắt như 昌曲/左右/羊陀 = "một trong hai"; tên viết đủ như 文昌文曲 = mỗi sao một cụm. Toàn bộ câu của mục sao có trong lá số in ra để tham khảo (câu có luật thì ghi nơi khớp).',
     '斗数骨髓赋 / 女命骨髓赋 (theo giới), 论人…, 十等论, câu ngũ hành: chỉ in ra để tham khảo, kèm đối chiếu "sao được nhắc có ở Mệnh/tam phương tứ chính hay không"; câu ngũ hành đối chiếu ngũ hành của CỤC với địa chi Mệnh theo hướng bát quái (坎 Tý, 离 Ngọ, 震 Mão, 巽 Tỵ–Hợi, 艮 Sửu–Mùi, 兑 Dậu). Engine không lấy câu nào từ các mục này để kết luận.',
     'Đợt 8 — BẢNG LUẬT ĐIỀU KIỆN của 论诸星同垣: 225 câu có điều kiện được diễn thành LUẬT do người lập (đọc từng câu 7 chữ và phần chú của sách — ghi trong phanTich.luat của từng đoạn), còn chương trình KIỂM PHỦ từng chữ của câu: mỗi chữ phải là token sao/can/chi được một điều kiện nhắc tới, phần kết luận được liệt kê tường minh, hoặc từ điều kiện buộc luật phải có đúng loại điều kiện — không câu nào bỏ sót điều kiện mà không ai biết. 17 câu KHÔNG DÒ vì sách không cho định nghĩa kiểm được (sinh ngày hay đêm, 空亡 không rõ là Tuần Không hay Không Vong, 绝地 theo ngũ hành của sao, "见前批注" mà bản in không có chú, chú mâu thuẫn, mộ/bại/tuyệt theo nạp âm mà engine chưa tính) — lý do ghi trong data. Câu nêu tên cung thì luật chỉ xét ở cung ấy (Mệnh/Thân/Thiên Di/Tài Bạch…), câu không nêu thì mọi cung. Khi khớp, engine in từng điều kiện kèm diễn giải và các biến thể ✓/✗.',

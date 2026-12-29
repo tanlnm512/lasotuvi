@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Đợt 9 — "đáp án" của bản tham chiếu Python cho TOÀN BỘ lá mẫu phủ (228 câu luật + 48 cách cục): mỗi lá mẫu trong
+"""Đợt 9 — "đáp án" của bản tham chiếu Python cho TOÀN BỘ lá mẫu phủ (228 câu luật + 49 cách cục — đợt 12 thêm kc_quy_10): mỗi lá mẫu trong
 tests/fixtures/luan-giai-dot7/phu-luat.json và phu-cach.json được dựng lại bằng engine (một lần, scripts/tu-vi-luan-dot7-phu-laso.ts),
 cho qua bản tham chiếu tu-vi-luan-dot7-oracle.py, rồi ghi:
   · sha256 của chuỗi JSON chuẩn hoá (key sắp xếp) của các mục phụ thuộc bảng luật / cách cục: toHopLuat · hanLuat · luuLuat · demLuat · cachCuc · cachHan

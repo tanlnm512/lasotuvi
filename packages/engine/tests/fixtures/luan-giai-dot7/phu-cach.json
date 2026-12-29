@@ -676,6 +676,21 @@
    },
    "vi": "(cách của lá số)"
   },
+  "kc_quy_10": {
+   "input": {
+    "calendar": "am",
+    "date": {
+     "year": 1998,
+     "month": 10,
+     "day": 9
+    },
+    "hour": 9,
+    "minute": 58,
+    "gender": "nu",
+    "tz": 7
+   },
+   "vi": "(cách của lá số)"
+  },
   "kc_quy_08": {
    "input": {
     "calendar": "am",

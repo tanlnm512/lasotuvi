@@ -1,3 +1,5 @@
+import type { HanDanhGia } from '../tu-vi/luan-han-quan-3-danh-gia';
+
 export type Gender = 'nam' | 'nu';
 export type Calendar = 'duong' | 'am';
 
@@ -416,6 +418,9 @@ export interface LuanGiaiTuVi {
     sach2: DoanTuVi[];
     quyUoc: string[];
   };
-  /** Đợt 11 — giáo khoa bổ ngữ cảnh (data/tu-vi/giao-khoa.json): ý nghĩa + nguyên tắc từng cung, KHÔNG tham gia tính */
-  giaoKhoa?: Record<string, { yNghia: string[]; nguyenTacHai?: string[]; dich?: string[]; [k: string]: unknown }>;
+  /** Đợt 11 — giáo khoa bổ ngữ cảnh (data/tu-vi/giao-khoa.json): ý nghĩa + nguyên tắc từng cung, KHÔNG tham gia tính.
+   *  (Đợt 12: bỏ `[k: string]: unknown` — giao diện GiaoKhoaCung của module giáo khoa không có chữ chỉ mục nên phép gán `giaoKhoa: GIAO_KHOA` ở luan-giai-tu-vi.ts từng lỗi TS2322 từ đợt 11, tsc -p packages/engine không qua) */
+  giaoKhoa?: Record<string, { yNghia: string[]; nguyenTacHai?: string[]; dich?: string[] }>;
+  /** Đợt 12 — máy hóa 行限宫歌 + 所忌诀 (卷三) theo ĐẠI HẠN: mỗi đại hạn ghép đúng các đoạn ánh xạ theo chi cung (xem src/tu-vi/luan-han-quan-3-danh-gia.ts) */
+  luanHanDaiHan?: HanDanhGia[];
 }
