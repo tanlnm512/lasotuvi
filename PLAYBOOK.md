@@ -75,6 +75,8 @@ Cảnh báo riêng của quy trình này
 - Lô dịch phải dịch xong HẾT trước khi `--sinh`; không "để trống dịch rồi điền sau".
 - Tên sao trong bản dịch phải là tên đầy đủ của engine ("Cự Môn", không "Cự") — bước chuẩn hóa chỉ xử lý chuỗi không mơ hồ; phần còn lại phiên chính đọc.
 - Generator đợt 8B `bo-sung-tu-vi-luan-dot8-dao.py` cũng **không cờ vẫn ghi lại** file nghiên cứu; `--gop-dich` ghi luôn (chưa có cờ chặn) — chỉ chạy khi định ghi thật. Sửa bản dịch 8B: hiệu đính thẳng `dich`/`ghiChu` theo id trong file nghiên cứu (không có bảng SUA riêng) rồi `--sinh`.
+- Đợt 10: sửa `van-thang-luan.json` → sửa bảng quyTắc/coThu trong `bo-sung-van-thang-luan.py` rồi chạy lại; sửa `phong-thuy-nam.json` → sửa `phong-thuy-nam.py` rồi chạy lại (KHÔNG sửa data tay). Sửa luận tháng Tử Vi/phong thủy engine: `src/tu-vi/luu-thang-luan.ts` / `src/engine/phong-thuy-nam.ts`.
+- Đợt 11: sửa giáo khoa → sửa trích trong `bo-sung-giao-khoa-dot11.py` rồi chạy lại; sửa luận hạn 卷三 → `tu-vi-dot11-luan-han.py` (dich nhúng trong cutter); sửa khuyến nghị → bảng mẫu trong `src/tu-vi/khuyen-nghi.ts` (METHOD-HEURISTIC — chỉ sửa mẫu, không trích cổ thư).
 - Nhóm `sach2` (đoạn `dz9_*`, đợt 9): sửa bản dịch / ghi chú thẳng `dich` / `ghiChu` theo id trong `docs/tham-khao/tu-vi-dot9-sach2-con-lai.json` rồi chạy `bo-sung-tu-vi-dot9-sach2.py` (chạy lại được) → `tu-vi-luan-dot8-dao-snapshot.py` → test. Ghi chú phải là khóa `ghiChu` — bản TS chỉ gắn khóa này. `tu-vi-dot9-gop-dich.py` chỉ dùng để nạp lô dịch: nó ghi đè `dich`/`ghiChu` theo lô, đừng chạy sau khi đã sửa tay file nghiên cứu.
 - Thêm file data mới thì test khóa danh sách file (`tu-vi-full.test.ts`, `cacFile`) đỏ — cập nhật tên file trong test **có chủ ý**, đồng thời sửa số "file data" ở HANDBOOK §1.5.
 

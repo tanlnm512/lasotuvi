@@ -64,6 +64,10 @@ Repo là **npm workspaces**; từ 28/12/2026 dùng git — remote `https://githu
 | `engine/than-cuong-nhuoc.ts` · `dung-than.ts` · `vuong-tuong.ts` | nhỏ | Thân cường/nhược (điểm), Dụng thần (METHOD-HEURISTIC), Vượng tướng hưu tù tử |
 | `engine/luan-giai.ts` | 523 | Luận giải Tử Bình từ bảng ý nghĩa + tương tác: `buildLuanGiai(chart)`, `buildTuSu(chart)`, `demThapThan`, `phatHienToHop`, `tuongTacGiuaCacChi`, `tuongTacCacCan` |
 | `engine/luan-giai-van-nam.ts` | 1488 | **Đợt 5** — máy thực thi 32 quy tắc luận đại vận/lưu niên (`buildLuanGiaiVanNam(chart)`, `VAN_NAM_LUAN`) |
+| `engine/luan-giai-van-thang.ts` | — | **Đợt 10** — luận vận tháng: 12 tháng theo 12 TIẾT (`buildLuanVanThang(chart, nam)`, `VAN_THANG_LUAN`, ranh giới tiết lunar-typescript, can tháng ngũ hổ) |
+| `engine/phong-thuy-nam.ts` | — | **Đợt 10** — phong thủy năm (`phongThuyNam(nam)`, `phongThuyNamCaNhan(nam, namAmSinh, gioiTinhNam)` — Thái Tuế/Tuế Phá/Tam Sát + Cửu Tinh năm + Mệnh quẻ Bát Trạch) |
+| `tu-vi/luu-thang-luan.ts` | — | **Đợt 10** — luận 12 lưu tháng Tử Vi (`luanLuuThangTuVi(lsv, nam, tuyChinh?)` — cung gốc + sao + tứ hóa theo can tháng) |
+| `tu-vi/giao-khoa.ts` · `tu-vi/luan-han-quan-3.ts` · `tu-vi/khuyen-nghi.ts` | — | **Đợt 11** — giáo khoa bổ ngữ (`GIAO_KHOA` 13 cung) · luận hạn 卷三 THAM KHẢO 90 đoạn (`luanHanThamKhao()`) · khuyến nghị theo tone + nhóm chủ đề (METHOD-HEURISTIC) |
 | `engine/luan-giai-tu-vi.ts` | 746 | **Đợt 6** — tra 550 đoạn 《紫微斗數全書》 (`buildLuanGiaiTuVi(lsv, cacNam)`, `TU_VI_LUAN`); từ đợt 7 GHÉP thêm kết quả đợt 7; đợt 8 nối luật theo cung / luật hạn + 8 cách của hạn vào đại hạn / luật lưu vào lưu niên (dựng ngữ cảnh `luuNienTuVi` cho từng năm) và gắn sách thứ hai (`dot8Dao`) |
 | `engine/luan-giai-tu-vi-dot7.ts` | 1614 | **Đợt 7 + 8** — phép đối chiếu 539 đoạn phần còn lại (`buildLuanDot7(lsv, cacNam, luuTheoNam)`), là bản port 1:1 của oracle Python: mục cũ (đợt 7) + mục H (đánh giá bảng luật điều kiện: `dg`, `danhGiaLuat`, `toHopLuat`) + mục I (`dgHan`, `cachHan`) |
 | `engine/luan-giai-tu-vi-dot8-dao.ts` | 157 | **Đợt 8B** — sách thứ hai 《紫微斗數》續道藏本, phần theo GIỜ SINH (`buildLuanDot8Dao(lsv)`), port 1:1 của `tu-vi-luan-dot8-dao-oracle.py` |
@@ -87,6 +91,8 @@ Repo là **npm workspaces**; từ 28/12/2026 dùng git — remote `https://githu
 | Lớp | Data | Engine | Nội dung |
 |---|---|---|---|
 | Đợt 5 — luận đại vận + lưu niên (Tử Bình) | `data/rules/van-nam-luan.json`: `quyUoc` (9), `theoTuoi`, `coThu` (73 đoạn: `ten, nguon, trich, dich`), `quyTac` (32: 26 `data` + 6 `heuristic`; mỗi quy tắc `id, nhom, ten, loai, tone, coThu, chuDe, params, khoa`) | `engine/luan-giai-van-nam.ts` | Quan hệ vận/năm ↔ tứ trụ gốc (xung, hợp, tam hội, tam hợp, lục hại, lục hình, thiên khắc, tam hội Kình Đà…), nhãn `tone`, đoạn dẫn cổ thư |
+| Đợt 10 — vận tháng (Tử Bình) | `data/rules/van-thang-luan.json`: `coThu` (25 trích, assert đúng dòng), `quyTac` (9: 7 heuristic + 2 data) | `engine/luan-giai-van-thang.ts` | 12 tháng theo tiết khí; quy tắc tam hợp/xung/hợp năm, trùng/xung trụ tháng sinh, xung trụ ngày, 戟鋒煞逐月旺干, thập thần + dụng thần can tháng |
+| Đợt 11 — giáo khoa + luận hạn 卷三 | `data/tu-vi/giao-khoa.json` (13 cung: yNghia 37 câu giáo trình + nguyenTacHai 卷二) · `data/tu-vi/luan-han-quan-3.json` (6 chương/90 đoạn) · `data/phong-thuy/phong-thuy-nam.json` (đợt 10) | `tu-vi/giao-khoa.ts` · `tu-vi/luan-han-quan-3.ts` | giáo khoa BỔ NGỮ CẢNH (không tính); luận hạn THAM KHẢO (không đánh giá) |
 | Đợt 6 — luận giải Tử Vi | `data/tu-vi/luan-giai.json`: `quyUoc`, `nguon`, `anhXaSao` (39 khoá Hán → tên engine), `anhXaHoa`, `anhXaCung`, `anhXaChi`, `mauChuDe`, `doan` (550) | `engine/luan-giai-tu-vi.ts` | Văn Mệnh 35 sao (`M.van`), câu theo nhóm địa chi 95 (`M.chi`), "sao ở cung" 255 + 8 câu chung (`C`, `C.chung`), hỏi–đáp 57 (`H`), sao trong hạn / nam mệnh / nữ mệnh / Mệnh (`M.han` 33, `M.nam` 25, `M.nu` 22, `M.menh` 3, `M.menh_han` 1), bài hạn chung + kỵ + cách cát (`L`, `L.anSao`, `L.kyCat`); `quyUoc` 13 câu, `mauChuDe` 12 khoá |
 | Đợt 7 — bổ sung Tử Vi | `data/tu-vi/luan-giai-dot7.json`: `quyUoc` (nay 14), `nguon`, `anhXaSao/Hoa/Chi/Can`, `quaiChi`, `mauChuDe`, `khoiViet`, `khoiNeo`, `cachRule` (nay 48), `doan` (539, mỗi đoạn có `phanTich`) | `engine/luan-giai-tu-vi-dot7.ts` | Mệnh theo chi, sao ở chi, lưu niên theo chi Thái Tuế, cách cục (31 dò + 17 không dò), câu 论诸星同垣 tự ghép (21 câu), tham khảo |
 | Đợt 8 — bảng luật điều kiện + cách của hạn | cùng file `luan-giai-dot7.json`, thêm trong mỗi câu 论诸星同垣: `phanTich.luat` {`cung`, `nguCanh`, `dk`, `bt`, `vong`, `kl`, `ghiChu` hoặc `nd`}; gốc file: `loaiSao` (7 danh mục), `loaiSaoViet`, `vongViet`, `cachHanRule` (8), `mauChuDe.cachHan` | `engine/luan-giai-tu-vi-dot7.ts` (mục H, I) | 225 câu có luật (212 luận cung / 6 luật hạn / 7 luật lưu) đánh giá thành đoạn **khớp** kèm từng dòng điều kiện, kết luận, biến thể; 17 câu không dò (lý do); 8 cách 定杂局 của từng đại hạn (2 dò / 6 không dò) |
@@ -177,7 +183,10 @@ Quy ước đặt tên: `X.test.ts` = test theo hợp đồng/luận giải; **`
 | `POST /api/chart` | `{calendar, date{year,month,day,leap?}, hour, minute, gender, tz, loai?, tuyChinh?}` | `Chart` (Tử Bình) hoặc `LaSoTuVi` |
 | `POST /api/bao-cao-nam` | `{input, nam}` | `{chart, baoCao}` |
 | `POST /api/van-nam` | `{input}` (luôn Tử Bình) | `{vanNam}` — 8 đại vận + 80 năm |
-| `POST /api/tu-vi/luu-nien` | `{input, nam, tuyChinh?, them?{ngayAm, thangAm, nhuan?, gio?}}` | `{luuNien, luuNgay?}` |
+| `POST /api/tu-vi/luu-nien` | `{input, nam, tuyChinh?, them?{ngayAm, thangAm, nhuan?, gio?}}` | `{luuNien, luuThangLuan? (đợt 10 — luận 12 lưu tháng), luanHanThamKhao (đợt 11 — 90 đoạn 卷三), luuNgay?}` |
+| `POST /api/van-thang` | `{input, nam}` (luôn Tử Bình) | `{vanThang}` — 12 tháng theo tiết khí (đợt 10) |
+| `POST /api/phong-thuy-nam` | `{nam, input?}` (input → bản cá nhân mệnh quẻ) | `{phongThuy}` — hướng năm + Cửu Tinh + cá nhân (đợt 10) |
+| `POST /api/tu-vi/luan-giai` | `{input, tuyChinh?, nam?}` | `{luanGiaiTuVi}` — đợt 11 thêm `giaoKhoa` (13 cung) |
 | `POST /api/tu-vi/luan-giai` | `{input, tuyChinh?, nam?}` (thiếu `nam` → năm hiện tại) | `{luanGiaiTuVi}` (≈ 0,8 MB kèm đợt 7–8: 539 đoạn + câu khớp của bảng luật + 8 cách của hạn + sách thứ hai) |
 | `GET /api/kinh-dich/danh-muc` | — | `{que, truyen, nguonTrang}` |
 | `GET /api/kinh-dich/que?so=N` | — | `tuLieuQue(so)` |
@@ -191,6 +200,9 @@ BE chỉ là lớp bọc mỏng: mọi tính toán ở engine; **BE không tự 
 |---|---|---|
 | (không cờ) · `--luan` | lá Tử Bình; `--luan` thêm luận giải + tự sự | gốc là chính `Chart` (`luanGiai`, `tuSu` nằm ở gốc) |
 | `--van-nam [--van-nam-nam <năm>]` | luận đại vận + lưu niên | `{chart, vanNam}` |
+| `--van-thang <năm>` | luận vận tháng 12 tháng theo tiết khí (đợt 10) | `{chart, vanThang}` |
+| `--phong-thuy <năm>` | hướng năm + Cửu Tinh + cá nhân theo lá (đợt 10) | `{chart, phongThuy}` |
+| `--tu-vi --luu-nien <năm>` | (đợt 10/11) JSON `luuNien.luuThangLuan` + văn bản 'Luận lưu tháng' 1 dòng/tháng | `luuNien` |
 | `--baocao <năm>` | khải luận năm | `{chart, baoCao}` |
 | `--que <1-64>` · `--truyen <id>` | quẻ (cùng `tuLieuQue`), một truyện Thập Dực | `{que, queTu, haoTu, thoan, vanNgon}` · danh sách chương |
 | `--tu-vi` | lá số Tử Vi đủ sao + đại hạn | `laSo` |
