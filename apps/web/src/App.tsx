@@ -16,6 +16,7 @@ import { InputForm, chuanHoaInput, type FormState } from './components/InputForm
 import { TuSu } from './components/TuSu';
 import { TuTru } from './components/TuTru';
 import { ThanSat } from './components/ThanSat';
+import { TomTatLaSo } from './components/TomTatLaSo';
 import { TuViChart } from './components/TuViChart';
 import { TuViLuanGiaiView } from './components/TuViLuanGiaiView';
 import { VanMay } from './components/VanMay';
@@ -268,7 +269,11 @@ export default function App() {
               </div>
             </div>
           </section>
-          <TuViChart lsv={chart} onDoiTuyChinh={doiTuyChinhTuVi} />
+          {/* Đợt 14 — tóm tắt đầu tab cũng cho lá Tử Vi: bullet cách cục khớp + Mệnh theo địa chi từ luanGiaiTuVi.dot7
+              (bullet Tử Bình — verdict/vượng tượng/cảnh báo — lá này không có nên tự ẩn) */}
+          <TomTatLaSo chart={chart} luanGiaiTuVi={luanGiaiTuVi} />
+          {/* Đợt 14 — truyền luận giải Tử Vi để tô gờ kết luận trên cung + cờ hiện nút 📖 điều hướng (chỉ khi luận giải đã nạp) */}
+          <TuViChart lsv={chart} onDoiTuyChinh={doiTuyChinhTuVi} luanGiaiTuVi={luanGiaiTuVi} coLuanGiai={luanGiaiTuVi !== null} />
           <TuViLuanGiaiView
             luanGiai={luanGiaiTuVi}
             loi={loiLuanGiaiTuVi}
@@ -297,6 +302,9 @@ export default function App() {
               </div>
             </div>
           </section>
+          {/* Đợt 14 — tóm tắt "đọc 10 giây" đặt đầu tab Lập lá số của Tử Bình, trước Tứ Trụ
+              (luanGiaiTuVi luôn null ở nhánh này vì chỉ nạp cho lá Tử Vi → bullet dot7 tự ẩn) */}
+          <TomTatLaSo chart={chart} luanGiaiTuVi={luanGiaiTuVi} />
           <TuTru chart={chart} />
           <ThanSat chart={chart} />
           <TuSu chart={chart} />

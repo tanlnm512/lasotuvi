@@ -13,5 +13,12 @@ export default defineConfig({
     proxy: {
       '/api': 'http://localhost:8787',
     },
+    // preview (vite build + preview): cùng proxy để bản production kiểm được qua BE thật
+    preview: {
+      port: 4173,
+      proxy: {
+        '/api': 'http://localhost:8787',
+      },
+    },
   },
 });

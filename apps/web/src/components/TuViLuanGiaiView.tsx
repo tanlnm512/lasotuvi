@@ -12,6 +12,7 @@ import type {
   TrangThaiLuanTuVi,
 } from '@tu-binh/engine';
 import type { GiaoKhoaTuVi } from '../api';
+import { chiLuanGiaiId } from './TuViChart'; // đợt 14 — anchor điều hướng lá ↔ luận giải (cùng quy ước với nút 📖 trên lá)
 
 /** Chip của một sao trong luận giải: tên + độ sáng + hóa (độ sáng/hóa chỉ hiện khi bảng cổ thư có) */
 function ChipSao({ s }: { s: SaoOLuanGiai }): ReactElement {
@@ -137,11 +138,12 @@ function GiaoKhoaCungKhoc({
   );
 }
 
-/** Một cung trong "Mười hai cung" — Mệnh và Thân mở sẵn; đợt 11: khối giáo khoa trước phần luận của mỗi cung */
+/** Một cung trong "Mười hai cung" — Mệnh và Thân mở sẵn; đợt 11: khối giáo khoa trước phần luận của mỗi cung;
+ *  đợt 14: kèm id anchor (lg-cung-…không dấu) để nút 📖 trên lá số Tử Vi cuộn tới */
 function CungKhoc({ cung, giaoKhoa }: { cung: LuanGiaiCungTuVi; giaoKhoa?: GiaoKhoaTuVi | null }): ReactElement {
   const moSan = cung.laMenh || cung.laThan;
   return (
-    <details className="tvl-cung" open={moSan}>
+    <details className="tvl-cung" id={chiLuanGiaiId(cung.chi)} open={moSan}>
       <summary>
         <strong>{cung.tenCung}</strong>
         <span>

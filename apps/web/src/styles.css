@@ -278,7 +278,7 @@ input[type='number'] {
 .tru-thap-than {
   font-size: 0.8rem;
   color: var(--bien);
-  font-weight: 600;
+  font-weight: 700;
   margin: 2px 0 6px;
 }
 
@@ -523,7 +523,7 @@ h3 {
 .tv-cung-sao {
   font-family: 'Noto Serif', serif;
   font-weight: 600;
-  line-height: 1.45;
+  line-height: 1.6; /* đợt 14 — line-height thoáng hơn cho tên sao cỡ lớn */
 }
 
 .tv-vo-tinh {
@@ -1239,8 +1239,15 @@ h3 {
 .tvl-cach > summary strong { margin-right: 6px; }
 .tvl-the-nhom { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0 0 6px; }
 
-/* Đợt 8 — kết luận, biến thể và ghi chú của câu khớp theo bảng luật điều kiện */
-.tvl-ket-luan { margin: 4px 0 0; font-size: 0.84rem; }
+/* Đợt 8 — kết luận, biến thể và ghi chú của câu khớp theo bảng luật điều kiện (đợt 14: tách kết luận thành thẻ con nền nhạt) */
+.tvl-ket-luan {
+  margin: 6px 0 2px;
+  padding: 6px 10px;
+  font-size: 0.84rem;
+  background: var(--giay-dam);
+  border-left: 3px solid var(--vang);
+  border-radius: 4px;
+}
 .tvl-bien-the { margin: 4px 0 0; padding-left: 18px; font-size: 0.82rem; color: var(--ink-nhat); }
 .tvl-bien-the-dau { display: inline-block; width: 18px; font-weight: 700; }
 .tvl-bien-the--dung .tvl-bien-the-dau { color: #2e7d32; }
@@ -1308,4 +1315,122 @@ h3 {
   padding: 8px 12px;
   font-size: 0.86rem;
   color: #7a6414;
+}
+
+/* ---- Đợt 14 — trình bày lá số + luận giải cho người đọc dễ ---- */
+
+/* Màu ngũ hành (A.3, B.1) — tái dùng cho tên sao (tv-sao), can/chi/tàng can (tru-*).
+   Đặt SAU các rule cũ để thắng cùng độ đặc hiệu; Kim "trắng/ngà" không đọc được trên nền giấy → dùng ngà đậm */
+.tv-hanh--kim { color: #857a66; }
+.tv-hanh--moc { color: #2e7d32; }
+.tv-hanh--thuy { color: #1f5fa4; }
+.tv-hanh--hoa { color: #a63d2f; }
+.tv-hanh--tho { color: #9a6b1f; }
+
+/* Badge tứ hóa tròn nhỏ trước tên sao (A.1): Lộc xanh lá, Quyền đỏ, Khoa xanh dương, Kỵ đen/nâu đậm */
+.tv-sao .tv-hoa {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  margin-right: 2px;
+  border-radius: 50%;
+  font-family: 'Noto Serif', serif;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1;
+  color: #fff;
+  vertical-align: 1px;
+}
+.tv-hoa--loc { background: #2e7d32; }
+.tv-hoa--quyen { background: #b3261e; }
+.tv-hoa--khoa { background: #1f5fa4; }
+.tv-hoa--ky { background: #3e3630; }
+
+/* Ký hiệu độ sáng 1 chữ sau tên chính tinh (A.2): đắc/vượng/miếu xanh đậm, hãm đỏ nhạt, mức giữa xám */
+.tv-dosang {
+  display: inline-block;
+  margin-left: 3px;
+  font-family: 'Noto Sans', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+}
+.tv-dosang--tot { color: #1b662b; }
+.tv-dosang--giua { color: #8a8175; }
+.tv-dosang--ham { color: #c86b5a; }
+
+/* Tên sao trong cung (E): cỡ +1 so với chữ cung (0.82rem), chính tinh đậm hơn */
+.tv-sao { font-size: 0.92rem; }
+.tv-sao--chinh { font-size: 0.95rem; font-weight: 700; }
+
+/* Gờ trái 3px của cung theo kết luận đối chiếu (A.4) — chỉ khi App truyền luanGiaiTuVi;
+   cung Mệnh giữ viền đỏ riêng (rule cũ .tv-cung.cung-menh đặc hiệu hơn) */
+.tv-cung--hung { border-left: 3px solid #b3261e; }
+.tv-cung--cat { border-left: 3px solid #2e7d32; }
+.tv-cung--trung { border-left: 3px solid var(--duong-vien); }
+
+/* Nút 📖 điều hướng lá ↔ luận giải (D) — gắn ngay sau tên cung */
+.tv-cung-ten { display: inline-flex; align-items: center; gap: 3px; }
+.tv-link-lg {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 11px;
+  line-height: 1;
+  padding: 0 2px;
+  opacity: 0.65;
+}
+.tv-link-lg:hover { opacity: 1; }
+/* Tô sáng khối luận giải 2 giây sau khi bấm 📖 trên lá */
+.lg-highlight { animation: lg-sang 2s ease; }
+@keyframes lg-sang {
+  0%, 55% { background: #fbe9bd; box-shadow: inset 0 0 0 2px var(--vang); }
+  100% { background: #fffdf8; }
+}
+
+/* Tứ trụ (B): badge DỤNG + trường sinh nhật can + phân cấp tàng can */
+.tru { position: relative; } /* để badge DỤNG nằm góc ô trụ */
+.tru-badge-dung {
+  position: absolute;
+  top: 5px;
+  right: 7px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--do);
+  color: #fff;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+.tru-ts-nhat { font-size: 10.5px; color: #8a8175; margin-top: 1px; }
+.tang-can--chinh { font-size: 1.02rem; font-weight: 700; } /* chính khí đậm */
+.tang-can--phu { font-size: 0.8rem; font-weight: 400; opacity: 0.72; } /* phụ khí nhạt */
+
+/* Khối "Tóm tắt lá số" (C) — đầu tab Lập lá số của Tử Bình */
+.tt-tom-tat > summary { cursor: pointer; }
+.tt-tom-tat > summary h2 { margin-bottom: 4px; }
+.tt-ghi-chu { margin: 0 0 10px; font-size: 0.8rem; }
+.tt-dan {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 0.88rem;
+}
+.tt-dong { padding-left: 8px; border-left: 3px solid var(--duong-vien); }
+.tt-dong--hung { border-left-color: #b3261e; }
+.tt-dong--cat { border-left-color: #2e7d32; }
+.tt-nguon {
+  display: inline-block;
+  margin-right: 6px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--giay-dam);
+  color: var(--ink-nhat);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  vertical-align: 1px;
 }

@@ -1,5 +1,6 @@
 import type { Chart, Pillar } from '@tu-binh/engine';
 import { satTaiTru } from './ThanSat';
+import { lopHanh } from './TuViChart'; // đợt 14 — cùng bảng màu ngũ hành .tv-hanh--* với lá số Tử Vi
 
 const TRU = [
   { key: 'nien', label: 'Niên trụ', sub: 'Gốc rễ · tổ tiên' },
@@ -8,16 +9,41 @@ const TRU = [
   { key: 'thoi', label: 'Thời trụ', sub: 'Con cháu · hậu vận' },
 ] as const;
 
+/** Ngũ hành của 10 thiên can và 12 địa chi (bảng kinh điển) — tô màu tên trụ (đợt 14) */
+const HANH_CAN: Record<string, string> = {
+  Giáp: 'Mộc', Ất: 'Mộc', Bính: 'Hỏa', Đinh: 'Hỏa', Mậu: 'Thổ', Kỷ: 'Thổ',
+  Canh: 'Kim', Tân: 'Kim', Nhâm: 'Thủy', Quý: 'Thủy',
+};
+const HANH_CHI: Record<string, string> = {
+  Tý: 'Thủy', Sửu: 'Thổ', Dần: 'Mộc', Mão: 'Mộc', Thìn: 'Thổ', Tỵ: 'Hỏa',
+  Ngọ: 'Hỏa', Mùi: 'Thổ', Thân: 'Kim', Dậu: 'Kim', Tuất: 'Thổ', Hợi: 'Thủy',
+};
+
 function CotTru({ chart, p, k }: { chart: Chart; p: Pillar; k: keyof Chart['tuTru'] }) {
   const sat = satTaiTru(chart, k);
+  // Đợt 14 — badge DỤNG: trụ có can hoặc tàng can mang hành dụng thần
+  const hanhDung = chart.dungThan?.dungThan;
+  const coDungThan = !!hanhDung && (HANH_CAN[p.can] === hanhDung || p.tangCan.some((tc) => HANH_CAN[tc] === hanhDung));
+  // Đợt 14 — trường sinh của NHẬT can tại chi trụ này (khác "Trường sinh" của can trụ); thiếu dữ liệu → ẩn
+  const tsNhat = chart.nhatCanTruongSinh?.[p.chi];
   return (
     <div className="tru">
-      <div className="tru-can">{p.can}</div>
+      {coDungThan && hanhDung && (
+        <span className="tru-badge-dung" title={`Trụ chứa hành ${hanhDung} (can hoặc tàng can) — hành Dụng thần của lá số`}>
+          DỤNG
+        </span>
+      )}
+      <div className={`tru-can ${lopHanh(HANH_CAN[p.can])}`}>{p.can}</div>
       <div className="tru-thap-than">{p.thapThan}</div>
-      <div className="tru-chi">{p.chi}</div>
+      <div className={`tru-chi ${lopHanh(HANH_CHI[p.chi])}`}>{p.chi}</div>
+      {tsNhat && (
+        <div className="tru-ts-nhat" title={`12 cung trường sinh của nhật can ${chart.tuTru.nhat.can} tại chi ${p.chi}`}>
+          Nhật can: {tsNhat}
+        </div>
+      )}
       <div className="tru-tang">
         {p.tangCan.map((tc, i) => (
-          <span key={tc + i} className="tang-can">
+          <span key={tc + i} className={`tang-can ${lopHanh(HANH_CAN[tc])} ${i === 0 ? 'tang-can--chinh' : 'tang-can--phu'}`}>
             {tc}
             <em>{p.thapThanTangCan[i]}</em>
           </span>

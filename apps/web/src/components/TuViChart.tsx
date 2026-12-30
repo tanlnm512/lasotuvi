@@ -1,6 +1,8 @@
-import { useRef, useState } from 'react';
-import type { CheDoThangNhuan, KieuLuuThang, LaSoTuVi, LuuNienTuViKetQua, NhomSao, SaoTatCa, TuyChinhTuVi } from '@tu-binh/engine';
+import { Fragment, useRef, useState } from 'react';
+import type { CheDoThangNhuan, KieuLuuThang, LaSoTuVi, LuanGiaiTuVi, LuuNienTuViKetQua, NhomSao, SaoTatCa, TuyChinhTuVi } from '@tu-binh/engine';
 import { layLuuNienTuVi, type KetQuaLuuNgay, type LuanHanThamKhaoMuc, type LuuThangLuanMuc, type ThemLuuNgay } from '../api';
+// Bảng ngũ hành của sao (data/tu-vi/ngu-hanh-sao.json) — engine chưa re-export `cacHanhCuaSao` qua @tu-binh/engine nên web đọc thẳng JSON
+import nguHanhSaoJson from '../../../../packages/engine/data/tu-vi/ngu-hanh-sao.json';
 
 /**
  * Lá số Tử Vi bố trí 4×4 kiểu truyền thống: 12 cung quanh rìa,
@@ -16,7 +18,7 @@ const CHI_VI_TRI: Record<string, [number, number]> = {
 
 const NAM_HIEN_TAI = new Date().getFullYear();
 
-/** Các nhóm sao hiển thị trong cung (tứ hóa hiện dạng nhãn "(Hóa …)" ngay trên sao; vòng 12 cung có dòng riêng) */
+/** Các nhóm sao hiển thị trong cung (tứ hóa hiện badge tròn trước tên sao — đợt 14; vòng 12 cung có dòng riêng) */
 const NHOM_TRONG_CUNG: Array<{ nhom: NhomSao; nhan: string; cls: string }> = [
   { nhom: 'chính tinh', nhan: '', cls: 'chinh-tinh' },
   { nhom: 'phụ tinh', nhan: 'phụ tinh', cls: 'phu-tinh' },
@@ -24,9 +26,80 @@ const NHOM_TRONG_CUNG: Array<{ nhom: NhomSao; nhan: string; cls: string }> = [
   { nhom: 'tạp quỹ', nhan: 'tạp quỹ', cls: 'tap-quy' },
 ];
 
+// ─── Đợt 14 — trình bày lá số cho người đọc dễ: màu ngũ hành tên sao, badge tứ hóa, ký hiệu độ sáng ───
+
+/** Bảng ngũ hành của sao (ngu-hanh-sao.json, đợt 9); sao có nhiều hành (vd Thiên Đồng Thủy/Kim) dùng hành ĐẦU */
+const BANG_NGU_HANH_SAO = (nguHanhSaoJson as { theoSao?: Record<string, { cacHanh?: string[] }> }).theoSao ?? {};
+const hanhCuaSao = (ten: string): string | undefined => BANG_NGU_HANH_SAO[ten]?.cacHanh?.[0];
+
+/** Hành → hậu tố class màu (.tv-hanh--* trong styles.css) — TuTru tái dùng cho can/chi/tàng can */
+const MA_HANH: Record<string, string> = { Kim: 'kim', Mộc: 'moc', Thủy: 'thuy', Hỏa: 'hoa', Thổ: 'tho' };
+export const lopHanh = (hanh?: string): string => (hanh && MA_HANH[hanh] ? `tv-hanh--${MA_HANH[hanh]}` : '');
+
+/** Tứ hóa → badge tròn 1 chữ Hán trước tên sao + class màu; tooltip ghi rõ hóa gì theo can năm */
+const BADGE_HOA: Record<string, { lop: string; chu: string }> = {
+  Lộc: { lop: 'loc', chu: '禄' },
+  Quyền: { lop: 'quyen', chu: '权' },
+  Khoa: { lop: 'khoa', chu: '科' },
+  Kỵ: { lop: 'ky', chu: '忌' },
+};
+
+/** 7 mức độ sáng (do-sang.json muc): ký tự tắt sau tên chính tinh + màu + câu giải nghĩa cho tooltip */
+const KY_HIEU_DO_SANG: Record<string, { ky: string; lop: 'tot' | 'giua' | 'ham'; yNghia: string }> = {
+  Miếu: { ky: 'M', lop: 'tot', yNghia: 'mức sáng nhất — sao tỏ rõ và phát huy mạnh nhất bản chất (tốt càng tốt, xấu càng dữ)' },
+  Vượng: { ky: 'V', lop: 'tot', yNghia: 'mức sáng thứ hai — sao mạnh, phát huy tốt' },
+  Đắc: { ky: 'Đ', lop: 'tot', yNghia: 'đắc địa — sao thuận ý, phát huy được tài năng' },
+  Lợi: { ky: 'L', lop: 'giua', yNghia: 'còn lợi — sao khá, công năng vừa phải' },
+  Bình: { ky: 'P', lop: 'giua', yNghia: 'bình hòa — sao trung bình, không mạnh không yếu' },
+  Bất: { ky: 'N', lop: 'giua', yNghia: 'bất đắc địa — sao yếu, phát huy kém' },
+  Hãm: { ky: 'H', lop: 'ham', yNghia: 'lạc hãm — mức yếu nhất, sao mất sáng' },
+};
+
+/** Anchor không dấu của chi cho điều hướng lá ↔ luận giải (id khối cung trong TuViLuanGiaiView);
+ *  Tý và Tỵ bỏ dấu đều thành "Ty" nên Tỵ nhận hậu tố -2 để khỏi trùng id */
+const CHI_ANCHOR: Record<string, string> = {
+  Tý: 'Ty', Sửu: 'Suu', Dần: 'Dan', Mão: 'Mao', Thìn: 'Thin', Tỵ: 'Ty-2',
+  Ngọ: 'Ngo', Mùi: 'Mui', Thân: 'Than', Dậu: 'Dau', Tuất: 'Tuat', Hợi: 'Hoi',
+};
+export function chiLuanGiaiId(chi: string): string {
+  return `lg-cung-${CHI_ANCHOR[chi] ?? chi}`;
+}
+
+/** Gờ kết luận từng cung từ luận giải đã nạp: có đoạn 'không khớp' → hung (đỏ), chỉ có 'khớp' → cát (xanh), còn lại trung (xám) */
+function gopTrangThaiCung(luanGiaiTuVi: LuanGiaiTuVi | null | undefined): Map<string, 'hung' | 'cat' | 'trung'> {
+  const kq = new Map<string, 'hung' | 'cat' | 'trung'>();
+  if (!luanGiaiTuVi?.cacCung) return kq;
+  for (const c of luanGiaiTuVi.cacCung) {
+    const tt = [...c.doan, ...(c.doanDot7 ?? [])].map((d) => d.trangThai);
+    kq.set(c.chi, tt.includes('không khớp') ? 'hung' : tt.includes('khớp') ? 'cat' : 'trung');
+  }
+  return kq;
+}
+
+/** Một sao trong cung (đợt 14): tên tô màu theo ngũ hành + badge tứ hóa tròn trước tên +
+ *  ký hiệu độ sáng 1 chữ sau tên (CHỈ chính tinh; sao ngoài bảng độ sáng thì không có ký hiệu) */
+function SaoTrongCung({ s, canNam, chinhTinh }: { s: SaoTatCa; canNam: string; chinhTinh: boolean }) {
+  const hoa = s.hoa ? BADGE_HOA[s.hoa] : undefined;
+  const ds = chinhTinh && s.doSang ? KY_HIEU_DO_SANG[s.doSang] : undefined;
+  return (
+    <span className={`tv-sao${chinhTinh ? ' tv-sao--chinh' : ''} ${lopHanh(hanhCuaSao(s.ten))}`}>
+      {hoa && (
+        <span className={`tv-hoa tv-hoa--${hoa.lop}`} lang="zh" title={`Hóa ${s.hoa} (${hoa.chu}) theo can năm ${canNam} — ${s.ten}`}>
+          {hoa.chu}
+        </span>
+      )}
+      {s.ten}
+      {ds && (
+        <span className={`tv-dosang tv-dosang--${ds.lop}`} title={`${s.doSang} — ${ds.yNghia} (bảng 7 mức độ sáng 庙旺得利益平陷 của cổ thư)`}>
+          {ds.ky}
+        </span>
+      )}
+      {!chinhTinh && s.doSang ? ` · ${s.doSang}` : ''}
+    </span>
+  );
+}
+
 const tenSao = (s: SaoTatCa) => (s.hoa ? `${s.ten} (Hóa ${s.hoa})` : s.ten);
-/** Tên sao kèm độ sáng (chỉ sao có trong bảng 庙旺 của cổ thư — 14 chính tinh + Văn Xương/Văn Khúc/Hỏa/Linh/Kình/Đà/Lộc Tồn) */
-const tenSaoSang = (s: SaoTatCa) => (s.doSang ? `${tenSao(s)} · ${s.doSang}` : tenSao(s));
 const tenChu = (c: LaSoTuVi['menhChu']) => `${c.ten}${c.viTri.length ? ` (${c.viTri.join(', ')})` : ''}`;
 /** Chuỗi sao chính tháng lưu (tên + độ sáng khi có) và tứ hóa của tháng lưu — cho khối "Luận lưu tháng" */
 const chuoiSaoChinhThang = (t: LuuThangLuanMuc) => t.saoChinh.map((s) => (s.doSang ? `${s.ten} (${s.doSang})` : s.ten)).join(', ');
@@ -41,10 +114,38 @@ const TEN_LUU_THANG: Array<{ kieu: KieuLuuThang; nhan: string }> = [
 ];
 const TEN_THANG = ['Giêng', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', 'Chạp'];
 
-export function TuViChart({ lsv, onDoiTuyChinh }: { lsv: LaSoTuVi; onDoiTuyChinh?: (tc: TuyChinhTuVi) => Promise<void> }) {
+export function TuViChart({
+  lsv,
+  onDoiTuyChinh,
+  luanGiaiTuVi,
+  coLuanGiai,
+}: {
+  lsv: LaSoTuVi;
+  onDoiTuyChinh?: (tc: TuyChinhTuVi) => Promise<void>;
+  /** Luận giải Tử Vi đã nạp (đợt 14 — App truyền); có thì viền trái cung tô theo kết luận khớp/hung của cung đó */
+  luanGiaiTuVi?: LuanGiaiTuVi | null;
+  /** Trang có phần luận giải Tử Vi (App truyền khi luanGiai đã nạp) → hiện nút 📖 điều hướng tới luận giải cung */
+  coLuanGiai?: boolean;
+}) {
   // tùy chọn đã dùng để lập lá số này (BE echo lại trong input)
   const tuyChinh: TuyChinhTuVi = (lsv.input as LaSoTuVi['input'] & { tuyChinh?: TuyChinhTuVi }).tuyChinh ?? {};
   const cungTheoChi = new Map(lsv.cung12.map((c) => [c.chi, c]));
+  const canNam = lsv.namCanChi.split(' ')[0]; // can năm — dùng cho tooltip badge tứ hóa
+  const gocCung = gopTrangThaiCung(luanGiaiTuVi); // rỗng khi chưa truyền luanGiaiTuVi → cung không có gờ màu
+  const boHienLuong = useRef<number | undefined>(undefined); // setTimeout gỡ class highlight 2 giây
+
+  /** Nút 📖 trên cung → mở khối luận giải của cung đó, cuộn tới + tô sáng 2 giây (đợt 14) */
+  function moLuanGiaiCung(chi: string) {
+    const el = document.getElementById(chiLuanGiaiId(chi));
+    if (!el) return; // luận giải chưa nạp hoặc lỗi → không cuộn
+    if (el instanceof HTMLDetailsElement && !el.open) el.open = true;
+    el.classList.remove('lg-highlight');
+    void el.offsetWidth; // ép reflow để chạy lại animation nếu bấm liên tiếp
+    el.classList.add('lg-highlight');
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (boHienLuong.current !== undefined) window.clearTimeout(boHienLuong.current);
+    boHienLuong.current = window.setTimeout(() => el.classList.remove('lg-highlight'), 2000);
+  }
   // Mệnh chủ có 2 cách tra (chi năm sinh theo Toàn Tập QNB ↔ chi cung Mệnh theo cổ thư Toàn Thư); lá số mang cả hai
   const [menhChuTheo, setMenhChuTheo] = useState<'macDinh' | 'khac'>('macDinh');
   const menhChuHien = menhChuTheo === 'macDinh' || !lsv.menhChu.phuongAnKhac ? lsv.menhChu : { ...lsv.menhChu, ...lsv.menhChu.phuongAnKhac, viTri: lsv.viTriSaoTatCa[lsv.menhChu.phuongAnKhac.ten] ?? [] };
@@ -322,10 +423,25 @@ export function TuViChart({ lsv, onDoiTuyChinh }: { lsv: LaSoTuVi; onDoiTuyChinh
             })!;
             const cung = cungTheoChi.get(chi)!;
             const laLuuMenh = luuNien?.luuMenhChi === chi;
+            // Đợt 14 — gờ kết luận (chỉ khi luanGiaiTuVi đã nạp): hung đỏ / cát xanh / trung hoặc không có đoạn → xám
+            const goc = luanGiaiTuVi ? gocCung.get(chi) ?? 'trung' : undefined;
             return (
-              <div key={chi} className={`tv-cung ${cung.cuThan ? 'cu-than' : ''} ${cung.tenCung === 'Mệnh' ? 'cung-menh' : ''} ${laLuuMenh ? 'luu-menh' : ''} ${luuNien?.tieuHan?.chi === chi ? 'tieu-han' : ''} ${thangHien?.chi === chi ? 'luu-thang' : ''} ${luuNien?.luuDaiHan?.chi === chi ? 'luu-dai-han' : ''} ${luuNgay?.luuNhat === chi ? 'luu-ngay' : ''} ${luuNgay?.luuThoi === chi ? 'luu-gio' : ''}`}>
+              <div key={chi} className={`tv-cung ${cung.cuThan ? 'cu-than' : ''} ${cung.tenCung === 'Mệnh' ? 'cung-menh' : ''} ${laLuuMenh ? 'luu-menh' : ''} ${luuNien?.tieuHan?.chi === chi ? 'tieu-han' : ''} ${thangHien?.chi === chi ? 'luu-thang' : ''} ${luuNien?.luuDaiHan?.chi === chi ? 'luu-dai-han' : ''} ${luuNgay?.luuNhat === chi ? 'luu-ngay' : ''} ${luuNgay?.luuThoi === chi ? 'luu-gio' : ''} ${goc ? `tv-cung--${goc}` : ''}`}>
                 <div className="tv-cung-head">
-                  <span className="tv-cung-ten">{cung.tenCung}</span>
+                  <span className="tv-cung-ten">
+                    {cung.tenCung}
+                    {coLuanGiai && (
+                      <button
+                        type="button"
+                        className="tv-link-lg"
+                        aria-label={`Xem luận giải cung ${cung.tenCung} (${cung.chi})`}
+                        title={`Xem luận giải cung ${cung.tenCung} ở khối "Luận giải Tử Vi Đẩu Số" bên dưới`}
+                        onClick={() => moLuanGiaiCung(chi)}
+                      >
+                        📖
+                      </button>
+                    )}
+                  </span>
                   <span className="tv-cung-chi">{cung.can} {cung.chi}</span>
                 </div>
                 {luuCungTheoChi.has(chi) && <div className="tv-luu-cung">{luuCungTheoChi.get(chi)}</div>}
@@ -333,7 +449,12 @@ export function TuViChart({ lsv, onDoiTuyChinh }: { lsv: LaSoTuVi; onDoiTuyChinh
                   {cung.sao.length > 0 ? (
                     NHOM_TRONG_CUNG.filter((n) => n.nhom === 'chính tinh').map((n) => (
                       <div key={n.nhom} className={`tv-nhom ${n.cls}`}>
-                        {cung.saoTatCa.filter((s) => s.nhom === n.nhom).map(tenSaoSang).join(', ')}
+                        {cung.saoTatCa.filter((s) => s.nhom === n.nhom).map((s, i) => (
+                          <Fragment key={s.ten}>
+                            {i > 0 && ', '}
+                            <SaoTrongCung s={s} canNam={canNam} chinhTinh />
+                          </Fragment>
+                        ))}
                       </div>
                     ))
                   ) : (
@@ -343,7 +464,13 @@ export function TuViChart({ lsv, onDoiTuyChinh }: { lsv: LaSoTuVi; onDoiTuyChinh
                     const ds = cung.saoTatCa.filter((s) => s.nhom === n.nhom);
                     return ds.length ? (
                       <div key={n.nhom} className={`tv-nhom ${n.cls}`}>
-                        <span className="tv-nhom-nhan">{n.nhan}:</span> {ds.map(n.nhom === 'phụ tinh' ? tenSaoSang : tenSao).join(', ')}
+                        <span className="tv-nhom-nhan">{n.nhan}:</span>{' '}
+                        {ds.map((s, i) => (
+                          <Fragment key={s.ten}>
+                            {i > 0 && ', '}
+                            <SaoTrongCung s={s} canNam={canNam} chinhTinh={false} />
+                          </Fragment>
+                        ))}
                       </div>
                     ) : null;
                   })}
