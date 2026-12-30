@@ -31,6 +31,8 @@ tu-binh/
                         #   tu-vi-luan-dot7-phu-luat.ts (quét 6.000 lá phủ 228 câu + 48 cách) · tu-vi-luan-dot7-phu-snapshot.py (đáp án 276 lá phủ) ·
                         #   tu-vi-dot9-cat-con-lai.py + tu-vi-dot9-gop-dich.py + bo-sung-tu-vi-dot9-sach2.py (phần còn lại sách thứ hai: 1334 đoạn)
                         #   đợt 10: bo-sung-van-thang-luan.py (vận tháng) + phong-thuy-nam.py (data phong thủy năm) — đợt 11: bo-sung-giao-khoa-dot11.py + tu-vi-dot11-luan-han.py (giáo khoa + luận hạn 卷三)
+                        #   đợt 12: quet-bi-mat.py (quét bí mật cây + lịch sử) + bo-sung-luan-han-danh-gia.py (máy hóa luận hạn đại hạn) + tu-vi-dot12-kim-tinh.py (bộ bảng 2 Kim Tỉnh)
+                        #   đợt 12b PWA: apps/web/public/{manifest.webmanifest, sw.js, icon.svg} — cài lên màn hình chính, offline shell (/api luôn mạng)
                         #   kiem-tai-lieu.py (chỉ đọc: kiểm mọi đường dẫn/cờ lệnh/route trong HANDBOOK.md + PLAYBOOK.md + AGENTS.md còn tồn tại)
 ├── apps/
 │   ├── be/            # @tu-binh/be  — API node:http (GET /health, GET /api/la-so/loai, POST /api/chart)
