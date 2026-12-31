@@ -247,14 +247,16 @@ const server = createServer(async (req, res) => {
   if (req.method === 'POST' && req.url === '/api/tu-vi/bai-luan') {
     try {
       const body = await readBody(req);
-      // body: { input: LaSoInput (trường `loai` nếu gửi kèm sẽ bị bỏ qua — endpoint này luôn lập lá Tử Vi), tuyChinh?: TuyChinhTuVi, tuNam?: number (năm ĐẦU của 12 năm lưu niên; thiếu → năm hiện tại) }
-      const { input, tuyChinh, tuNam } = JSON.parse(body) as { input: LaSoInput; tuyChinh?: TuyChinhTuVi; tuNam?: number };
+      // body: { input: LaSoInput (trường `loai` nếu gửi kèm sẽ bị bỏ qua — endpoint này luôn lập lá Tử Vi), tuyChinh?: TuyChinhTuVi, tuNam?: number (năm ĐẦU cửa sổ lưu niên; thiếu → năm hiện tại), soNam?: number (số năm lưu niên 1–120; thiếu → 12; đợt 15c — web xin 49 kiểu cochoc) }
+      const { input, tuyChinh, tuNam, soNam } = JSON.parse(body) as { input: LaSoInput; tuyChinh?: TuyChinhTuVi; tuNam?: number; soNam?: number };
       kiemLaSoInput(input);
       if (tuNam !== undefined && (!Number.isInteger(tuNam) || tuNam < 1900 || tuNam > 2100)) throw new Error('tuNam phải là số nguyên từ 1900 đến 2100');
+      if (soNam !== undefined && (!Number.isInteger(soNam) || soNam < 1 || soNam > 120)) throw new Error('soNam phải là số nguyên từ 1 đến 120');
+      const soNamDung = soNam ?? 12;
       const lsv = buildLaSoTuVi(input, tuyChinh);
       const namDau = tuNam ?? new Date().getFullYear();
-      const cacNam = [...Array(12)].map((_, i) => namDau + i); // pool lưu niên đủ 12 năm liên tiếp — hợp đồng của buildBaiLuanTuVi
-      sendJson(res, 200, { baiLuan: buildBaiLuanTuVi(lsv, buildLuanGiaiTuVi(lsv, cacNam)) });
+      const cacNam = [...Array(soNamDung)].map((_, i) => namDau + i); // pool lưu niên đủ số năm liên tiếp — hợp đồng của buildBaiLuanTuVi
+      sendJson(res, 200, { baiLuan: buildBaiLuanTuVi(lsv, buildLuanGiaiTuVi(lsv, cacNam), { luuNienToiDa: soNamDung }) });
     } catch (e) {
       sendJson(res, 400, { error: (e as Error).message });
     }

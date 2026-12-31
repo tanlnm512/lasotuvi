@@ -161,6 +161,20 @@ describe('đợt 15 — bài luận Tử Vi (composer chọn + xếp mảnh lu�
     expect(buildBaiLuanTuVi(A.lsv, A.lg, { luuNienToiDa: 5 }).luuNien.length).toBe(5);
   });
 
+  it('đợt 15c — cửa sổ lưu niên rộng (kiểu cochoc): lg 20 năm → bl giữ 20; luuNienToiDa cắt đúng; năm tăng dần không trùng', () => {
+    const cacNam20 = [...Array(20)].map((_, i) => A.lsv.namAmSinh + i);
+    const lg20 = buildLuanGiaiTuVi(A.lsv, cacNam20);
+    expect(lg20.luuNien.length).toBe(20);
+    const bl20 = buildBaiLuanTuVi(A.lsv, lg20, { luuNienToiDa: 20 });
+    expect(bl20.luuNien.length).toBe(20);
+    expect(bl20.luuNien.map((n) => n.nam)).toEqual(cacNam20); // đúng thứ tự, đủ 20 năm riêng biệt
+    // mặc định (không opts) vẫn cắt còn 12 dù pool có 20 năm
+    expect(buildBaiLuanTuVi(A.lsv, lg20).luuNien.length).toBe(12);
+    // mọi năm đều qua khử trùng + caps
+    kiemCaps('(a) lg20', bl20);
+    kiemKhuTrung('(a) lg20', A.lsv, lg20, bl20);
+  });
+
   it('lá (a): quy ước (có dòng METHOD-HEURISTIC + dòng miễn gộp 4 nhóm khung), khaiQuat ≥ 5, cấu trúc chương', () => {
     const bl = A.bl;
     expect(bl.quyUoc.length).toBeGreaterThan(0);

@@ -192,7 +192,7 @@ Quy ước đặt tên: `X.test.ts` = test theo hợp đồng/luận giải; **`
 | `POST /api/phong-thuy-nam` | `{nam, input?}` (input → bản cá nhân mệnh quẻ) | `{phongThuy}` — hướng năm + Cửu Tinh + cá nhân (đợt 10) |
 | `POST /api/tu-vi/luan-giai` | `{input, tuyChinh?, nam?}` | `{luanGiaiTuVi}` — đợt 11 thêm `giaoKhoa` (13 cung) |
 | `POST /api/tu-vi/luan-giai` | `{input, tuyChinh?, nam?}` (thiếu `nam` → năm hiện tại) | `{luanGiaiTuVi}` (≈ 0,8 MB kèm đợt 7–8: 539 đoạn + câu khớp của bảng luật + 8 cách của hạn + sách thứ hai) |
-| `POST /api/tu-vi/bai-luan` | `{input, tuyChinh?, tuNam?}` (`tuNam` = năm ĐẦU của cửa sổ 12 năm lưu niên, 1900–2100; thiếu → năm hiện tại) | `{baiLuan}` — đợt 15: build luanGiai với 12 năm rồi `buildBaiLuanTuVi` |
+| `POST /api/tu-vi/bai-luan` | `{input, tuyChinh?, tuNam?, soNam?}` (`tuNam` = năm ĐẦU cửa sổ lưu niên, 1900–2100; `soNam` = số năm 1–120, thiếu → 12; web xin 49 kiểu cochoc) | `{baiLuan}` — build luanGiai với cửa sổ năm rồi `buildBaiLuanTuVi(lsv, lg, {luuNienToiDa: soNam})` |
 | `GET /api/kinh-dich/danh-muc` | — | `{que, truyen, nguonTrang}` |
 | `GET /api/kinh-dich/que?so=N` | — | `tuLieuQue(so)` |
 | `GET /api/kinh-dich/truyen?id=…` | — | `{id, ten, chuong}` |
@@ -216,7 +216,7 @@ BE chỉ là lớp bọc mỏng: mọi tính toán ở engine; **BE không tự 
 | `--luu-ngay <ngày/tháng âm> [--luu-gio <0-23>] [--luu-nhuan]` | lưu ngày / lưu giờ (cùng `--luu-nien`; thiếu giờ → chỉ lưu ngày) | `luuNgay` |
 | `--luu-thang <kieu>` | cách tính lưu tháng | trong `luuNien` |
 | `--luan-giai [--luan-giai-nam <năm>]` | luận giải Tử Vi (đợt 6 + 7 + 8 + sách thứ hai; thiếu năm → năm hiện tại; tự bật `--tu-vi`) | `luanGiaiTuVi` (gốc `{laSo, luanGiaiTuVi}`) |
-| `--bai-luan` | bài luận Tử Vi (đợt 15 — quy ước + khái quát + chương chủ đề + đại hạn kèm 卷三 + 12 năm lưu niên; tự bật `--tu-vi`; cùng `--luan-giai-nam` thì năm đó là ĐẦU cửa sổ 12 năm và hai phần dùng chung một build) | `baiLuanTuVi` (gốc `{laSo, luanGiaiTuVi, baiLuanTuVi}`) |
+| `--bai-luan [--bai-luan-so-nam <1-120>]` | bài luận Tử Vi (đợt 15 — quy ước + khái quát + chương chủ đề + đại hạn kèm 卷三 + lưu niên; tự bật `--tu-vi`; số năm cửa sổ theo `--bai-luan-so-nam`, thiếu → 12; cùng `--luan-giai-nam` thì năm đó là ĐẦU cửa sổ và hai phần dùng chung một build) | `baiLuanTuVi` (gốc `{laSo, luanGiaiTuVi, baiLuanTuVi}`) |
 
 **Web — `apps/web/src/`** (Vite + React + TS; chỉ import *type* từ engine, mọi tính toán qua BE; dev server lắng nghe `[::1]:5173` → mở `http://localhost:5173`).
 `App.tsx` giữ state: `the` (tab `la-so` | `kinh-dich`), `chart`, `danhMuc`, `baoCao`, `vanNam`, `luanGiaiTuVi`, `baiLuanTuVi` (đợt 15) (+ cờ lỗi/đang tải). `api.ts` = 10 hàm gọi BE (`layDanhMucLaSo`, `layLaSo`, `layBaoCaoNam`, `layVanNam`, `layLuuNienTuVi`, `layLuanGiaiTuVi`, `layBaiLuanTuVi`, `layDanhMucKinhDich`, `layTuLieuQue`, `layTruyenDocLap`). Components: `InputForm` (biểu mẫu, chọn loại lá số) · `TuTru` · `ThanSat` (nhãn mức `capDo` ở `NHAN_CAP`) · `VanMay` · `TuSu` · `LuanGiai` · `VanNamView` · `BaoCaoNamView` · `TomTatLaSo` (tóm tắt đợt 14) · `BaiLuanTuViView` (bài luận đợt 15 — toggle 2 chế độ, chip đối chiếu/cùng ý, đại hạn + vận năm) · `TuViChart` (bảng 12 cung + tùy chọn + lưu niên) · `TuViLuanGiaiView` (luận giải đợt 6 + 7 + 8: kết luận / biến thể / ghi chú của câu khớp, luật theo cung, luật hạn + 8 cách của hạn, sách thứ hai) · `KinhDichView`. CSS một file `styles.css` (tiền tố class: `vn-` chung, `tvl-` luận giải Tử Vi, `tv-` lá Tử Vi, `tt-` tóm tắt, `bl-` bài luận, `bc-` báo cáo năm).

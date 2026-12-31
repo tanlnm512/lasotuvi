@@ -31,6 +31,9 @@ type The = 'la-so' | 'kinh-dich';
 
 const NAM_HIEN_TAI = new Date().getFullYear();
 
+/** Số năm lưu niên của khối Bài luận (đợt 15c) — 49 năm như catalog của cochoc */
+const SO_NAM_BAI_LUAN = 49;
+
 export default function App() {
   const [the, setThe] = useState<The>('la-so');
   const [soQueXem, setSoQueXem] = useState(1);
@@ -46,7 +49,8 @@ export default function App() {
   const [luanGiaiTuVi, setLuanGiaiTuVi] = useState<LuanGiaiTuVi | null>(null);
   const [loiLuanGiaiTuVi, setLoiLuanGiaiTuVi] = useState<string | null>(null);
   const [dangTaiLuanGiaiTuVi, setDangTaiLuanGiaiTuVi] = useState(false);
-  // Bài luận Tử Vi (đợt 15) — máy chọn + xếp các mảnh luận có nguồn; chỉ nạp cho lá Tử Vi, lỗi thì bỏ im lặng
+  // Bài luận Tử Vi (đợt 15) — máy chọn + xếp các mảnh luận có nguồn; chỉ nạp cho lá Tử Vi, lỗi thì bỏ im lặng;
+  // đợt 15c: xin 49 năm lưu niên từ năm mốc (kiểu catalog cochoc — mảnh theo chi + lưu hóa nên năm cách nhau 12 chi vẫn khác nhau phần can)
   const [baiLuanTuVi, setBaiLuanTuVi] = useState<BaiLuanTuVi | null>(null);
   // Giáo khoa theo tên cung (đợt 11) — BE chưa có khóa `giaoKhoa` trong response thì null, khối giáo khoa tự ẩn
   const [giaoKhoa, setGiaoKhoa] = useState<GiaoKhoaTuVi | null>(null);
@@ -117,8 +121,9 @@ export default function App() {
             if (ma !== maYeuCau.current) return;
             setLoiLuanGiaiTuVi((e as Error).message);
           });
-        // Bài luận "đọc 5 phút" (đợt 15) — máy chọn + xếp các mảnh luận có nguồn; lỗi thì bỏ im lặng (ẩn khối)
-        layBaiLuanTuVi({ ...input, loai: 'tu-vi' })
+        // Bài luận "đọc 5 phút" (đợt 15) — máy chọn + xếp các mảnh luận có nguồn; lỗi thì bỏ im lặng (ẩn khối);
+        // đợt 15c: xin 49 năm lưu niên từ năm hiện tại (kiểu cochoc)
+        layBaiLuanTuVi({ ...input, loai: 'tu-vi' }, undefined, undefined, SO_NAM_BAI_LUAN)
           .then((kq) => {
             if (ma !== maYeuCau.current) return;
             setBaiLuanTuVi(kq);
@@ -160,8 +165,8 @@ export default function App() {
           if (ma !== maYeuCau.current) return;
           setLoiLuanGiaiTuVi((e as Error).message);
         });
-      // Bài luận cũng phụ thuộc tùy chọn (trệt lộ/không vong đổi điều kiện đối chiếu) → lập lại (đợt 15)
-      layBaiLuanTuVi(chart.input, tc)
+      // Bài luận cũng phụ thuộc tùy chọn (trệt lộ/không vong đổi điều kiện đối chiếu) → lập lại (đợt 15; 49 năm — đợt 15c)
+      layBaiLuanTuVi(chart.input, tc, undefined, SO_NAM_BAI_LUAN)
         .then((kq) => {
           if (ma !== maYeuCau.current) return;
           setBaiLuanTuVi(kq);
@@ -198,8 +203,8 @@ export default function App() {
       .finally(() => {
         if (ma === maYeuCau.current) setDangTaiLuanGiaiTuVi(false);
       });
-    // Bài luận dựng lại quanh năm mốc mới (`tuNam` = năm lưu niên người dùng chọn) — đợt 15
-    layBaiLuanTuVi(chart.input, tuyChinh, nam)
+    // Bài luận dựng lại quanh năm mốc mới (`tuNam` = năm lưu niên người dùng chọn) — đợt 15; 49 năm — đợt 15c
+    layBaiLuanTuVi(chart.input, tuyChinh, nam, SO_NAM_BAI_LUAN)
       .then((kq) => {
         if (ma !== maYeuCau.current) return;
         setBaiLuanTuVi(kq);

@@ -57,6 +57,8 @@ interface Args {
   luanGiaiNam?: number;
   /** --bai-luan: in thêm "BÀI LUẬN TỬ VI" (đợt 15 — máy chọn + xếp câu có nguồn) sau lá số Tử Vi (thiếu --tu-vi thì tự bật) */
   baiLuan: boolean;
+  /** --bai-luan-so-nam <1-120>: số năm lưu niên của bài luận (đợt 15c; thiếu → 12; cùng --bai-luan) */
+  baiLuanSoNam?: number;
   /** --phi-tinh: in thêm lá số 十八飛星 (Thập Bát Phi Tinh) — cùng --tu-vi */
   phiTinh?: boolean;
 }
@@ -71,7 +73,7 @@ function usage(): string {
             --truyen <he-tu-thuong|he-tu-ha|tu-quai|thuyet-quai|tap-quai> (in một truyện Thập Dực)
             --tu-vi (lá số Tử Vi Đẩu Số: đủ sao, tứ hóa, đại hạn, lưu đại hạn) [--thang-nhuan theo-so-thang|nua-thang|thang-sau] [--triet-lo] [--phi-tinh (in thêm lá số 十八飛星 — Thập Bát Phi Tinh, data/tu-vi/thap-bat-phi-tinh.json)] [--luu-nien <năm> [--luu-thang dau-quan|tieu-han-nguoc|tieu-han-thuan|tieu-han] [--luu-ngay <ngày/tháng âm> [--luu-gio <giờ>] [--luu-nhuan]]
             --luan-giai (in thêm "LUẬN GIẢI TỬ VI (《紫微斗數全書》)": đối chiếu tên sao, Mệnh, 12 cung, đại hạn, lưu niên — ngầm bật --tu-vi) [--luan-giai-nam <năm> (1900-2100: luận lưu niên năm đó; thiếu → năm hiện tại)]
-            --bai-luan (in thêm "BÀI LUẬN TỬ VI (đợt 15 — máy chọn + xếp câu có nguồn)": quy ước chọn, khái quát lá, chương chủ đề, đại hạn kèm 卷三, 12 năm lưu niên — ngầm bật --tu-vi)
+            --bai-luan (in thêm "BÀI LUẬN TỬ VI (đợt 15 — máy chọn + xếp câu có nguồn)": quy ước chọn, khái quát lá, chương chủ đề, đại hạn kèm 卷三, 12 năm lưu niên — ngầm bật --tu-vi) [--bai-luan-so-nam <1-120> (số năm lưu niên; thiếu → 12; web mặc định 49 kiểu cochoc)]
             --van-nam (in thêm "Luận đại vận & lưu niên": nhãn quan hệ vận/năm ↔ tứ trụ gốc, đoạn luanGiai có nguồn, bảng 10 năm) [--van-nam-nam <năm> (chỉ in chi tiết đoạn luanGiai của năm đó)]
             --van-thang <năm> (1900-2100: luận vận tháng của năm đó — 12 tháng theo 12 tiết Lập Xuân → Tiểu Hàn, can tháng ngũ hổ độn, mỗi tháng các đoạn quy tắc có nguồn)
             --phong-thuy <năm> (1900-2100: hướng năm — Thái Tuế, Tuế Phá, Tam Sát, 伏兵/大禍, 歲德/歲德合, Tài/Hỷ/Phúc thần, Cửu Tinh năm + mệnh quẻ cá nhân theo người nhập)
@@ -121,6 +123,10 @@ function parseArgs(argv: string[]): Args {
       args.luanGiai = true;
     } else if (a === '--bai-luan') {
       args.baiLuan = true;
+    } else if (a === '--bai-luan-so-nam') {
+      const v = Number(argv[++i]);
+      if (!Number.isInteger(v) || v < 1 || v > 120) throw new Error(`--bai-luan-so-nam cần số năm (1-120)\n${usage()}`);
+      args.baiLuanSoNam = v;
     } else if (a === '--luan-giai-nam') {
       const v = Number(argv[++i]);
       if (!Number.isInteger(v) || v < 1900 || v > 2100) throw new Error(`--luan-giai-nam cần năm (1900-2100)\n${usage()}`);
@@ -180,6 +186,7 @@ function parseArgs(argv: string[]): Args {
   if (args.luanGiai) args.tuVi = true;
   // --bai-luan cũng luôn tính trên lá số Tử Vi (pool mảnh lấy từ kết quả luận giải)
   if (args.baiLuan) args.tuVi = true;
+  if (args.baiLuanSoNam !== undefined && !args.baiLuan) throw new Error(`--bai-luan-so-nam chỉ dùng cùng --bai-luan\n${usage()}`);
   if (args.vanNamNam && !args.vanNam) throw new Error(`--van-nam-nam chỉ dùng cùng --van-nam\n${usage()}`);
   if (args.luuNien && !args.tuVi) throw new Error(`--luu-nien chỉ dùng cùng --tu-vi\n${usage()}`);
   if (args.phiTinh && !args.tuVi) throw new Error(`--phi-tinh chỉ dùng cùng --tu-vi\n${usage()}`);
@@ -770,13 +777,15 @@ function main(): void {
           })()
       : undefined;
     // thiếu --luan-giai-nam → luận lưu niên năm hiện tại (như BE và web);
-    // đợt 15 — --bai-luan cần pool lưu niên đủ 12 năm liên tiếp (hợp đồng của buildBaiLuanTuVi) → cùng một
-    // build cho cả hai phần, không tính 2 lần (--luan-giai-nam nếu có là năm ĐẦU của cửa sổ 12 năm)
+    // đợt 15 — --bai-luan cần pool lưu niên đủ số năm liên tiếp (hợp đồng của buildBaiLuanTuVi) → cùng một
+    // build cho cả hai phần, không tính 2 lần (--luan-giai-nam nếu có là năm ĐẦU của cửa sổ; đợt 15c: số năm
+    // của cửa sổ theo --bai-luan-so-nam, mặc định 12)
     const namDauLg = args.luanGiaiNam ?? new Date().getFullYear();
+    const soNamLg = args.baiLuanSoNam ?? 12;
     const lg = args.luanGiai || args.baiLuan
-      ? buildLuanGiaiTuVi(lsv, args.baiLuan ? [...Array(12)].map((_, i) => namDauLg + i) : [namDauLg])
+      ? buildLuanGiaiTuVi(lsv, args.baiLuan ? [...Array(soNamLg)].map((_, i) => namDauLg + i) : [namDauLg])
       : undefined;
-    const bl = args.baiLuan && lg ? buildBaiLuanTuVi(lsv, lg) : undefined;
+    const bl = args.baiLuan && lg ? buildBaiLuanTuVi(lsv, lg, { luuNienToiDa: soNamLg }) : undefined;
     const pt = args.phiTinh ? buildLaSoPhiTinh(lsv) : undefined;
     if (args.json) {
       // --luan-giai/--bai-luan: { laSo, luanGiaiTuVi, baiLuanTuVi }; khi dùng thêm cờ cũ (--luu-nien/--luu-ngay) thì in kèm kết quả đó

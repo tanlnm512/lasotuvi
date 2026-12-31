@@ -70,7 +70,7 @@ npm run cli -- --solar "1990-12-05 10:30" --gender nam --baocao 2027  # + khải
 npm run cli -- --solar "1990-12-05 10:30" --gender nam --van-nam                 # + luận giải 8 đại vận và từng năm trong vận (32 quy tắc / 110 trường hợp, dẫn cổ thư)
 npm run cli -- --solar "1990-12-05 10:30" --gender nam --van-nam --van-nam-nam 2027  # in luận giải chi tiết của năm 2027
 npm run cli -- --solar "1990-12-05 10:30" --gender nam --luan-giai --luan-giai-nam 2027  # + luận giải Tử Vi (Mệnh, 12 cung, đại hạn, lưu niên 2027 — trích 《紫微斗數全書》; kèm bổ sung đợt 7: sao ở chi, cách cục, luận theo sao; đợt 8: bảng luật điều kiện 论诸星同垣 theo cung/hạn/lưu, 8 cách của đại hạn, sách thứ hai luận theo giờ sinh)
-npm run cli -- --solar "1990-12-05 10:30" --gender nam --bai-luan   # + BÀI LUẬN Tử Vi (đợt 15: máy chọn + xếp câu có nguồn — quy ước, khái quát, chương chủ đề, đại hạn kèm 卷三, 12 năm lưu niên)
+npm run cli -- --solar "1990-12-05 10:30" --gender nam --bai-luan   # + BÀI LUẬN Tử Vi (đợt 15: máy chọn + xếp câu có nguồn — quy ước, khái quát, chương chủ đề, đại hạn kèm 卷三, 12 năm lưu niên; --bai-luan-so-nam 49 mở rộng cửa sổ kiểu cochoc)
 npm run cli -- --solar "1990-12-05 10:30" --gender nam --luan --que 14 --truyen tu-quai  # + quẻ, Thập Dực
 npm run cli -- --solar "1990-12-05 10:30" --gender nam --tu-vi --luu-nien 2027              # lá số Tử Vi đủ sao + lưu niên (tiểu hạn, lưu diệu, lưu tháng, lưu tinh)
 npm run cli -- --solar "1990-12-05 10:30" --gender nam --tu-vi --triet-lo --luu-nien 2027 --luu-thang tieu-han-nguoc  # + Triệt Lộ/Không Vong (cổ thư), lưu tháng theo Chương 9

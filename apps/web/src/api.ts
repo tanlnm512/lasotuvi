@@ -249,12 +249,13 @@ export async function layLuanGiaiTuVi(input: LaSoInput, tuyChinh?: TuyChinhTuVi,
 }
 
 /** Bài luận Tử Vi (đợt 15): máy CHỌN + XẾP các mảnh luận CÓ SẢN của buildLuanGiaiTuVi, không sinh câu mới;
- *  `tuNam` = năm lưu niên mốc (BE dựng `cacNam` quanh năm đó). BE trả `{ baiLuan }` — unwrap như layVanNam */
-export async function layBaiLuanTuVi(input: LaSoInput, tuyChinh?: TuyChinhTuVi, tuNam?: number): Promise<BaiLuanTuVi> {
+ *  `tuNam` = năm ĐẦU cửa sổ lưu niên, `soNam` = số năm (1–120, thiếu → 12; web mặc định xin 49 kiểu cochoc — đợt 15c).
+ *  BE trả `{ baiLuan }` — unwrap như layVanNam */
+export async function layBaiLuanTuVi(input: LaSoInput, tuyChinh?: TuyChinhTuVi, tuNam?: number, soNam?: number): Promise<BaiLuanTuVi> {
   const res = await fetch('/api/tu-vi/bai-luan', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ input, tuyChinh, tuNam }),
+    body: JSON.stringify({ input, tuyChinh, tuNam, soNam }),
   });
   const data = await res.json();
   if (!res.ok) throw new Error((data as { error?: string }).error ?? `Lỗi máy chủ (${res.status})`);
