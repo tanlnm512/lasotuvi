@@ -4,7 +4,7 @@
 > Người mới (hoặc một phiên làm việc mới) chỉ cần hai file này + `SOURCES.md` khi cần nguồn; không phải đọc lại code.
 > Chốt ngày 28/12/2026 (sau đợt 9). Con số đếm (test, file, kích thước) là của thời điểm đó — cách đếm lại ghi ở từng mục.
 > Tài liệu này có thể lỗi thời. Sau khi đổi code/data chạy `python3 -I packages/engine/scripts/kiem-tai-lieu.py` — kiểm mọi đường dẫn, cờ lệnh, route, tên hàm ghi ở đây còn tồn tại (Phụ lục B).
-> Tính đến 31/12/2026 (sau đợt 15): engine ≈ 12.100 dòng TS (52 file), 56 file data JSON (28 + 20 + 6 + 1 phong-thuy + 1 kim-tinh), 40 file test / 1267 test, 36 script Python ở `scripts/` (+ 9 trong `scripts/tu-vi-luan-kiem-tra/`) + 7 script TS.
+> Tính đến 31/12/2026 (sau đợt 15): engine ≈ 12.100 dòng TS (52 file), 56 file data JSON (28 + 20 + 6 + 1 phong-thuy + 1 kim-tinh), 40 file test / 1268 test, 36 script Python ở `scripts/` (+ 9 trong `scripts/tu-vi-luan-kiem-tra/`) + 7 script TS.
 
 ---
 
@@ -18,7 +18,7 @@
 4. **Phương pháp có tham số/trường phái phải dán nhãn** `METHOD-HEURISTIC` (trường `methodFlag` hoặc `loai: 'heuristic'`), câu văn phải chứa chữ "heuristic".
 5. **Thuật ngữ do user chốt: 吉 → "cát", 凶 → "hung"**, không dùng "tốt/xấu" (có test khóa). Bản dịch cổ thư luôn là **"dịch tham khảo"**, không phải bản dịch xuất bản.
 6. **Engine không tự viết lời luận.** Với luận giải (đợt 5–8), engine chỉ tra đúng đoạn cổ thư cho đúng sao/cung/năm rồi điền tên vào mẫu chủ đề; khi sách không cho định nghĩa kiểm được thì **không dò và ghi lý do**, không suy diễn. Bảng luật điều kiện đợt 8 (225 câu 论诸星同垣) do NGƯỜI LẬP đọc từng câu + chú của sách mà viết, máy chỉ thi hành và **in từng dòng điều kiện** để người đọc đối chiếu lại.
-7. **Năm lớp kiểm phải xanh trước khi coi là xong**: `npm run typecheck` (0 lỗi) · `npx vitest run --root packages/engine` (1267/1267) · `npm run verify` (16/16) · `python3 -I packages/engine/scripts/ra-soat-nguon.py` (LỖI 0) · `python3 -I packages/engine/scripts/quet-bi-mat.py` (SẠCH — đợt 12, quét bí mật cây + toàn lịch sử git).
+7. **Năm lớp kiểm phải xanh trước khi coi là xong**: `npm run typecheck` (0 lỗi) · `npx vitest run --root packages/engine` (1268/1268) · `npm run verify` (16/16) · `python3 -I packages/engine/scripts/ra-soat-nguon.py` (LỖI 0) · `python3 -I packages/engine/scripts/quet-bi-mat.py` (SẠCH — đợt 12, quét bí mật cây + toàn lịch sử git).
 8. **Mobile tạm hoãn** theo lệnh của user (`apps/mobile/` chỉ là placeholder) — không tự khởi động.
 9. Chia việc: phần khối lượng lớn (dịch, code theo hợp đồng) giao cho sub-agent **GLM-5.3-Flash** (`flash-worker` / `flash-analyst`), **phiên chính (GLM-5.4) phải tự kiểm lại** trước khi báo xong (cách kiểm: `PLAYBOOK.md` P9).
 
@@ -158,7 +158,7 @@ Python luôn chạy với `python3 -I`. Mọi script đều **idempotent** (ch�
 
 Các mục kiểm của `ra-soat-nguon.py` (thứ tự trong file, cũng là thứ tự dòng trong bảng thống kê): A1 cổ thư thần sát · A2 cổ thư web · B nguồn Việt thần sát · C data thần sát · D Tử Vi khẩu quyết · E nghiên cứu các đợt · F iztro · G Kinh Dịch · H URL · H2 sha256 · **J luận vận/năm (đợt 5)** · **K luận Tử Vi (đợt 6)** · **K2 luận Tử Vi đợt 7** · **K3 luận Tử Vi đợt 8** (bảng luật: chạy lại `ap_dung` trên data và so với `phanTich.luat` đã lưu; từng câu có luật / không dò; tên sao / chi / can / cung của luật; điều kiện cần ngữ cảnh năm lưu chỉ ở luật lưu; danh mục loại sao; đủ 8 cách của hạn và tách khỏi cách cục; có lá mẫu khớp phép giáp đối xứng; sách thứ hai: trích đúng dòng, sha256, revid, bản dịch, data = file nghiên cứu, đáp án oracle còn khớp data).
 
-### 1.7 Tests — `packages/engine/tests/` (40 file, 1267 test)
+### 1.7 Tests — `packages/engine/tests/` (40 file, 1268 test)
 
 Chạy: `npx vitest run --root packages/engine [file…]` (toàn bộ ≈ 80 giây; chậm nhất là `tu-vi-dot3` ≈ 80 s và `tu-vi-dot2` ≈ 30 s vì đối chiếu iztro hàng nghìn lá). Vitest KHÔNG kiểm kiểu → luôn chạy thêm `npm run typecheck`.
 

@@ -34,4 +34,4 @@ python3 -I packages/engine/scripts/quet-bi-mat.py               # SẠCH (đợt
 npx vitest run --root packages/engine                            # tất cả pass (≈ 85 giây)
 ```
 
-Đọc dòng kết quả in ra (`cmd | tail` làm mất exit code). Chốt 31/12/2026 (sau đợt 15): 1267 test / 40 file.
+Đọc dòng kết quả in ra (`cmd | tail` làm mất exit code). Chốt 31/12/2026 (sau đợt 15c): 1268 test / 40 file.
