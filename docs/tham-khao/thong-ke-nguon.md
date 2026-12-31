@@ -114,7 +114,7 @@ Tổng 202 nguồn trên 13 site · 138 trang đã tải làm bằng chứng · 
 - `sao-tap-quy.json`: 50 mục — 50 có khẩu quyết, 50 có nguồn văn bản, 40 có dẫn iztro.
 - `sao-theo-cuc.json`: 14 mục — 14 có khẩu quyết, 14 có nguồn văn bản, 14 có dẫn iztro.
 - `sao-vong-12-cung.json`: 48 mục — 48 có khẩu quyết, 48 có nguồn văn bản, 48 có dẫn iztro.
-- `thai-vat-kim-tinh.json`: methodFlag, nguon, quyUoc, do, bangNguyenVan.
+- `thai-vat-kim-tinh.json`: methodFlag, nguon, quyUoc, do, theoChiTran, boQua, bangNguyenVan.
 - `thang-nhuan.json`: timKiem, cheDoMacDinh, cheDo, quyUocThangNhuan, gioTyMuon, boSungDot3.
 - `thap-bat-phi-tinh.json`: 23 mục — 0 có khẩu quyết, 0 có nguồn văn bản, 0 có dẫn iztro.
 - `tieu-han-luu-dieu.json`: tieuHan, luuDieu, luuTinhViet.
