@@ -147,6 +147,8 @@ function lapManh(m: ManhNguon, cungNguon: number): ManhBaiLuan {
     vanBan: d.vanBan,
     ...(d.ketLuan !== undefined ? { ketLuan: d.ketLuan } : {}),
     ...(d.trangThai !== undefined ? { trangThai: d.trangThai } : {}),
+    ...(d.dieuKien !== undefined ? { dieuKien: d.dieuKien } : {}),
+    ...(d.bienThe !== undefined ? { bienThe: d.bienThe } : {}),
     trich: d.trich,
     nguon: d.nguon,
     dong: d.dong,

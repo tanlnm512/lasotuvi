@@ -439,6 +439,10 @@ export interface ManhBaiLuan {
   ketLuan?: string;
   /** Giữ nguyên nếu mảnh gốc có — trạng thái đối chiếu cơ học (mảnh đợt 7–8) để UI in nhãn "đã đối chiếu" */
   trangThai?: TrangThaiLuanTuVi;
+  /** Giữ nguyên nếu mảnh gốc có — từng vế điều kiện đối chiếu cơ học (in trong khối bung để người đọc đối chiếu lại) */
+  dieuKien?: string[];
+  /** Giữ nguyên nếu mảnh gốc có — biến thể của câu luật (dung true/false/null khi sách không cho điều kiện) */
+  bienThe?: Array<{ moTa: string; dung: boolean | null; ketQua: string[] }>;
   trich: string;
   nguon: string;
   dong: number;

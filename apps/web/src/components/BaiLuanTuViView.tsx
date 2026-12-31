@@ -26,6 +26,27 @@ function ManhKhoc({ m }: { m: ManhBaiLuan }): ReactElement {
           <p lang="zh" className="tvl-van-ban">
             {m.trich}
           </p>
+          {m.dieuKien && m.dieuKien.length > 0 && (
+            <div className="tvl-dieu-kien-khung">
+              <div className="tvl-dieu-kien-tieu-de">Đối chiếu vế điều kiện (tự động)</div>
+              <ul className="tvl-dieu-kien">
+                {m.dieuKien.map((dk, i) => (
+                  <li key={i}>{dk}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+          {m.bienThe && m.bienThe.length > 0 && (
+            <ul className="tvl-bien-the">
+              {m.bienThe.map((bt, i) => (
+                <li key={i} className={bt.dung === true ? 'tvl-bien-the--dung' : bt.dung === false ? 'tvl-bien-the--sai' : 'tvl-bien-the--khong'}>
+                  <span className="tvl-bien-the-dau">{bt.dung === true ? '✓' : bt.dung === false ? '✗' : '·'}</span>
+                  {bt.moTa}
+                  {bt.ketQua.length > 0 && <span className="tvl-bien-the-kq"> — {bt.ketQua.join(' · ')}</span>}
+                </li>
+              ))}
+            </ul>
+          )}
           <div className="vn-nguon-lead">
             {m.nguon} (dòng {m.dong})
           </div>

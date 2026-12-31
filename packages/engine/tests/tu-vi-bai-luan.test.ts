@@ -237,6 +237,11 @@ describe('đợt 15 — bài luận Tử Vi (composer chọn + xếp mảnh lu�
     // mảnh đợt 7–8 giữ nguyên trạng thái đối chiếu để UI in nhãn "đã đối chiếu"
     expect(dd.trangThai).toBeUndefined(); // menhChi không có đối chiếu
     expect(banThan.cacManh.find((m) => m.id === 'dc_03')?.trangThai).toBe('khớp');
+    // mảnh nghẹn kiểu "见前批注" (kc_quy_19) phải mang theo đối chiếu + biến thể để khối bung tự chứa đủ nội dung
+    const kc = banThan.cacManh.find((m) => m.id === 'kc_quy_19');
+    if (kc === undefined) throw new Error('kc_quy_19 phải nằm trong ban-than');
+    expect((kc.dieuKien ?? []).length).toBeGreaterThan(0);
+    expect((kc.bienThe ?? []).length).toBeGreaterThan(0);
   });
 
   it('tone: ketLuan chứa 吉 → cat, chứa 凶 → hung, còn lại trung — trên toàn output lá (a)', () => {

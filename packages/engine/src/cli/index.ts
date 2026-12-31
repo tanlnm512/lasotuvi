@@ -542,6 +542,11 @@ function inManhBaiLuan(L: string[], m: ManhBaiLuan): void {
   if (m.cungNguon > 1) nhan.push(`(cùng ý: ${m.cungNguon} nguồn)`);
   L.push(`  · ${m.chuDe}`);
   for (const dong of m.vanBan.split('\n')) L.push(`    ${dong}`);
+  for (const dk of m.dieuKien ?? []) L.push(`    đối chiếu: ${dk}`);
+  for (const bt of m.bienThe ?? []) {
+    const dau = bt.dung === true ? '✓' : bt.dung === false ? '✗' : '·';
+    L.push(bt.ketQua.length > 0 ? `    biến thể ${dau} ${bt.moTa} — ${bt.ketQua.join(' · ')}` : `    biến thể ${dau} ${bt.moTa} (sách không cho điều kiện kiểm)`);
+  }
   L.push(`    nguồn: ${m.nguon} (dòng ${m.dong})${nhan.length ? ` ${nhan.join(' ')}` : ''}`);
 }
 
