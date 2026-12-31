@@ -31,7 +31,7 @@ npm run typecheck                                                # 0 lỗi
 npm run verify                                                   # 16/16 fixtures
 python3 -I packages/engine/scripts/ra-soat-nguon.py | tail -4     # LỖI 0
 python3 -I packages/engine/scripts/quet-bi-mat.py               # SẠCH (đợt 12 — quét bí mật cây + lịch sử)
-npx vitest run --root packages/engine                            # tất cả pass (≈ 80 giây)
+npx vitest run --root packages/engine                            # tất cả pass (≈ 85 giây)
 ```
 
-Đọc dòng kết quả in ra (`cmd | tail` làm mất exit code). Chốt 29/12/2026 (sau đợt 12): 1250 test / 39 file.
+Đọc dòng kết quả in ra (`cmd | tail` làm mất exit code). Chốt 31/12/2026 (sau đợt 15): 1267 test / 40 file.
