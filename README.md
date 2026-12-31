@@ -9,7 +9,7 @@ tu-binh/
 │       ├── src/       #   mã nguồn engine + CLI
 │       ├── data/       #   rules/ (bảng quy tắc Tử Bình, thần sát, Mệnh cung, Thai tức/Thân cung), tu-vi/ (bảng an Tử Vi),
 │       │               #   kinh-dich/ (64 quẻ + hào từ + Thập Dực) — mọi file JSON có trường "source"
-│       ├── tests/     #   1250 test (39 file) + vectors.json (16 fixtures kiểm chứng độc lập) + fixtures/luan-giai-dot7/ (12 đáp án oracle đợt 7–8) + fixtures/luan-giai-dot8-dao/ (12 đáp án oracle đợt 8B)
+│       ├── tests/     #   1267 test (40 file) + vectors.json (16 fixtures kiểm chứng độc lập) + fixtures/luan-giai-dot7/ (12 đáp án oracle đợt 7–8) + fixtures/luan-giai-dot8-dao/ (12 đáp án oracle đợt 8B)
 │       └── scripts/   #   verify-vectors.ts (suy diễn độc lập JDN + Độn), lay-thap-duc.ts (lấy/đối chiếu
                         #   chữ Hán Kinh Dịch từ Wikisource), sinh-than-sat.py (sinh than-sat.json từ cổ thư + nguồn Việt),
                         #   bo-sung-tu-vi-dot2.py / bo-sung-tu-vi-dot3.py (nạp nguồn có đối chiếu cho data Tử Vi),
@@ -70,6 +70,7 @@ npm run cli -- --solar "1990-12-05 10:30" --gender nam --baocao 2027  # + khải
 npm run cli -- --solar "1990-12-05 10:30" --gender nam --van-nam                 # + luận giải 8 đại vận và từng năm trong vận (32 quy tắc / 110 trường hợp, dẫn cổ thư)
 npm run cli -- --solar "1990-12-05 10:30" --gender nam --van-nam --van-nam-nam 2027  # in luận giải chi tiết của năm 2027
 npm run cli -- --solar "1990-12-05 10:30" --gender nam --luan-giai --luan-giai-nam 2027  # + luận giải Tử Vi (Mệnh, 12 cung, đại hạn, lưu niên 2027 — trích 《紫微斗數全書》; kèm bổ sung đợt 7: sao ở chi, cách cục, luận theo sao; đợt 8: bảng luật điều kiện 论诸星同垣 theo cung/hạn/lưu, 8 cách của đại hạn, sách thứ hai luận theo giờ sinh)
+npm run cli -- --solar "1990-12-05 10:30" --gender nam --bai-luan   # + BÀI LUẬN Tử Vi (đợt 15: máy chọn + xếp câu có nguồn — quy ước, khái quát, chương chủ đề, đại hạn kèm 卷三, 12 năm lưu niên)
 npm run cli -- --solar "1990-12-05 10:30" --gender nam --luan --que 14 --truyen tu-quai  # + quẻ, Thập Dực
 npm run cli -- --solar "1990-12-05 10:30" --gender nam --tu-vi --luu-nien 2027              # lá số Tử Vi đủ sao + lưu niên (tiểu hạn, lưu diệu, lưu tháng, lưu tinh)
 npm run cli -- --solar "1990-12-05 10:30" --gender nam --tu-vi --triet-lo --luu-nien 2027 --luu-thang tieu-han-nguoc  # + Triệt Lộ/Không Vong (cổ thư), lưu tháng theo Chương 9
@@ -114,6 +115,8 @@ curl -s -X POST localhost:8787/api/tu-vi/luan-giai -H 'Content-Type: application
   -d '{"input":{...như trên..., "loai":"tu-vi"},"nam":2027}'   # luận giải Tử Vi: Mệnh, 12 cung, 12 đại hạn, lưu niên 2027 (trích 《紫微斗數全書》) → {luanGiaiTuVi}
                                                                 #   + đợt 7: doanDot7 theo cung/năm, dot7 {menhChi, cachCuc, thamKhao, thamKhaoSao}, quyUocDot7
                                                                 #   + đợt 8: doanDot7 có thêm câu khớp của bảng luật điều kiện (ketLuan/bienThe/ghiChu); daiHan[].doanDot7 + cachDot7 (8 cách của hạn); dot7.demLuat; dot8Dao
+curl -s -X POST localhost:8787/api/tu-vi/bai-luan -H 'Content-Type: application/json' \
+  -d '{"input":{...như trên..., "loai":"tu-vi"},"tuNam":2026}'   # bài luận Tử Vi (đợt 15): máy chọn + xếp câu có nguồn, 12 năm lưu niên từ tuNam → {baiLuan}
 curl -s -X POST localhost:8787/api/tu-vi/luu-nien -H 'Content-Type: application/json' \
   -d '{"input":{...như trên...},"nam":2027,"tuyChinh":{"luuThang":"dau-quan"}}'  # lưu niên Tử Vi (12 cung lưu, 2 vòng, tiểu hạn, lưu đại hạn, lưu diệu, lưu tứ hóa, Đấu quân + 12 lưu tháng, lưu tinh Việt)
 curl -s -X POST localhost:8787/api/tu-vi/luu-nien -H 'Content-Type: application/json' \

@@ -1434,3 +1434,114 @@ h3 {
   letter-spacing: 0.04em;
   vertical-align: 1px;
 }
+
+/* ---- Đợt 15 — khối "Bài luận" của lá Tử Vi (.bl-) — trình bày mảnh luận máy chọn + xếp ---- */
+.bl-khoi > summary { cursor: pointer; }
+.bl-khoi > summary h2 { margin-bottom: 4px; }
+
+/* Hai nút chuyển chế độ xem: theo chủ đề / theo 12 cung */
+.bl-che-do { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; }
+.bl-nut {
+  border: 1px solid var(--duong-vien);
+  border-radius: 999px;
+  background: #fffdf8;
+  color: var(--ink-nhat);
+  font-size: 0.78rem;
+  padding: 3px 14px;
+  cursor: pointer;
+}
+.bl-nut:hover { border-color: var(--vang); color: var(--ink); }
+.bl-nut--chon { background: var(--do); border-color: var(--do); color: #fff; }
+
+/* Dữ kiện tĩnh khai quát từ lá số (không kèm lời luận) */
+.bl-khai-quat {
+  margin: 0 0 14px;
+  padding: 8px 12px;
+  background: var(--giay-dam);
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+.bl-khai-quat-dong { display: flex; flex-wrap: wrap; gap: 10px; padding: 1px 0; }
+.bl-khai-quat dt { min-width: 9em; font-weight: 600; color: var(--ink-nhat); }
+.bl-khai-quat dd { margin: 0; }
+
+/* Một chương (chủ đề hoặc cung) — mở sẵn, đếm số mảnh bên cạnh tên */
+.bl-chuong {
+  border: 1px solid var(--duong-vien);
+  border-radius: 8px;
+  margin: 10px 0;
+  background: #fffdf8;
+}
+.bl-chuong > summary { padding: 8px 12px; cursor: pointer; }
+.bl-chuong > summary:hover { background: var(--giay-dam); }
+.bl-chuong > summary h3 { display: inline; margin: 0; font-size: 0.98rem; }
+.bl-chuong-than { padding: 2px 12px 8px; border-top: 1px dashed var(--duong-vien); }
+.bl-dem {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 0 7px;
+  border-radius: 999px;
+  background: var(--giay-dam);
+  color: var(--ink-nhat);
+  font-size: 0.68rem;
+  font-weight: 700;
+  vertical-align: 1px;
+}
+
+/* Một mảnh luận: thanh trái màu theo tone (tái dùng tt-dong--cat/hung của Tóm tắt; trung giữ viền nhạt) */
+.bl-manh {
+  margin: 8px 0;
+  padding-left: 10px;
+  border-left: 3px solid var(--duong-vien);
+}
+.bl-manh-dau { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; margin: 0 0 2px; }
+.bl-tone { font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.bl-tone--cat { color: #2e7d32; }
+.bl-tone--hung { color: #b3261e; }
+.bl-manh-van { margin: 0 0 4px; font-size: 0.88rem; }
+
+/* Một đại hạn 10 năm — khuôn giống .tvl-cung (▸/▾ + nền giấy khi rê) */
+.bl-van {
+  border: 1px dashed var(--duong-vien);
+  border-radius: 8px;
+  padding: 4px 12px;
+  margin: 8px 0;
+  background: #fffdf8;
+}
+.bl-van > summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px;
+  padding: 6px 0;
+  cursor: pointer;
+  font-weight: 600;
+}
+.bl-van > summary::before { content: '▸'; color: var(--ink-nhat); }
+.bl-van[open] > summary::before { content: '▾'; }
+.bl-van > summary:hover { background: var(--giay-dam); }
+
+/* Đoạn 卷三 行限宫歌/所忌诀 khớp vận: chữ Hán in bằng phông serif đậm màu son */
+.bl-han3-dong { margin: 4px 0; font-size: 0.84rem; }
+.bl-han3-dong code { font-size: 0.95rem; color: var(--do); }
+
+/* Một năm lưu niên: heading nhỏ + các mảnh của năm */
+.bl-nam { margin: 10px 0 14px; padding-left: 12px; border-left: 1px solid var(--duong-vien); }
+.bl-nam-dau {
+  margin: 0 0 4px;
+  font-family: 'Noto Serif', serif;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--do);
+}
+
+/* Quy ước chọn & điểm ưu tiên — mặc định ĐÓNG */
+.bl-quy-uoc {
+  margin: 12px 0 0;
+  padding: 8px 12px;
+  border: 1px dashed var(--duong-vien);
+  border-radius: 8px;
+  font-size: 0.82rem;
+}
+.bl-quy-uoc summary { cursor: pointer; font-weight: 600; color: var(--ink-nhat); }
+.bl-quy-uoc ul { margin: 8px 0 0; padding-left: 18px; }

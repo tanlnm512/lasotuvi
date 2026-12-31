@@ -32,7 +32,7 @@
    npm run typecheck                                                # kết thúc sạch, 0 lỗi
    npm run verify                                                   # 16/16 fixtures pass
    python3 -I packages/engine/scripts/ra-soat-nguon.py | tail -4     # LỖI 0 (đồng thời ghi lại docs/tham-khao/thong-ke-nguon.md)
-   npx vitest run --root packages/engine                            # 521 passed · 28 file (≈ 80 giây)
+   npx vitest run --root packages/engine                            # 1267 passed · 40 file (≈ 85 giây)
    python3 -I packages/engine/scripts/kiem-tai-lieu.py               # KIỂM TÀI LIỆU: 0 LỖI (handbook/playbook còn đúng với code)
    ```
 
@@ -308,6 +308,7 @@ npx tsx packages/engine/src/cli/index.ts --solar "1990-12-05 10:30" --gender nam
 npx tsx packages/engine/src/cli/index.ts --solar "1990-12-05 10:30" --gender nam --van-nam --van-nam-nam 2027
 npx tsx packages/engine/src/cli/index.ts --solar "1990-12-05 10:30" --gender nam --tu-vi --luu-nien 2027
 npx tsx packages/engine/src/cli/index.ts --solar "1990-12-05 10:30" --gender nam --luan-giai --luan-giai-nam 2028
+npx tsx packages/engine/src/cli/index.ts --solar "1990-12-05 10:30" --gender nam --bai-luan   # đợt 15: bài luận Tử Vi (máy chọn + xếp câu có nguồn)
 npx tsx packages/engine/src/cli/index.ts --solar "1990-12-05 10:30" --gender nam --tu-vi --json > /tmp/la-so.json     # đầu vào của oracle
 npx tsx packages/engine/src/cli/index.ts --lunar "2023-02-04 10:30" --leap --gender nam --tu-vi --thang-nhuan thang-sau
 npx tsx packages/engine/src/cli/index.ts --solar "1990-05-15 14:30" --gender nam --que 14 --truyen tu-quai

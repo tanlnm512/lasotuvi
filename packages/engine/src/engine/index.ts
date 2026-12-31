@@ -76,6 +76,7 @@ export {
   type DongDanhGia,
   type DongBoQua,
 } from '../tu-vi/luan-han-quan-3-danh-gia'; // đợt 12 — máy hóa luận hạn 卷三 (行限宫歌 + 所忌诀) theo đại hạn
+export { buildBaiLuanTuVi } from '../tu-vi/bai-luan'; // đợt 15 — bài luận Tử Vi: composer chọn + xếp mảnh luận có sẵn (kiểu BaiLuanTuVi… đã xuất qua `export * from './types'` ở trên)
 export {
   dauQuanCuaNam,
   anLuuTinhViet,

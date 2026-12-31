@@ -1,4 +1,5 @@
 import type {
+  BaiLuanTuVi,
   BaoCaoNam,
   Chart,
   ChartInput,
@@ -245,6 +246,19 @@ export async function layLuanGiaiTuVi(input: LaSoInput, tuyChinh?: TuyChinhTuVi,
   // Phòng hộ đợt 11: BE có thể đặt `giaoKhoa` ở gốc response hoặc trong luanGiaiTuVi — đọc cả hai chỗ, thiếu thì undefined
   const raw = data as { luanGiaiTuVi: LuanGiaiTuVi & { giaoKhoa?: GiaoKhoaTuVi }; giaoKhoa?: GiaoKhoaTuVi };
   return { luanGiaiTuVi: raw.luanGiaiTuVi, giaoKhoa: raw.giaoKhoa ?? raw.luanGiaiTuVi?.giaoKhoa };
+}
+
+/** Bài luận Tử Vi (đợt 15): máy CHỌN + XẾP các mảnh luận CÓ SẢN của buildLuanGiaiTuVi, không sinh câu mới;
+ *  `tuNam` = năm lưu niên mốc (BE dựng `cacNam` quanh năm đó). BE trả `{ baiLuan }` — unwrap như layVanNam */
+export async function layBaiLuanTuVi(input: LaSoInput, tuyChinh?: TuyChinhTuVi, tuNam?: number): Promise<BaiLuanTuVi> {
+  const res = await fetch('/api/tu-vi/bai-luan', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ input, tuyChinh, tuNam }),
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error((data as { error?: string }).error ?? `Lỗi máy chủ (${res.status})`);
+  return (data as { baiLuan: BaiLuanTuVi }).baiLuan;
 }
 
 export interface DanhMucKinhDich {

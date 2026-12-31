@@ -1,10 +1,10 @@
 import type { ChartInput, Chart } from '../engine';
 import {
-  buildChart, buildBaoCaoNam, buildLuanGiaiVanNam, buildLuanGiaiTuVi, buildLaSoTuVi, luuNienTuVi, luanLuuThangTuVi, luuNhatLuuThoi, thangLuuCuaNgay, CAC_KIEU_LUU_THANG, CHE_DO_THANG_NHUAN, DAU_QUAN, LUU_NHAT_LUU_THOI, THU_TU_12_CUNG,
+  buildChart, buildBaoCaoNam, buildLuanGiaiVanNam, buildLuanGiaiTuVi, buildLaSoTuVi, buildBaiLuanTuVi, luuNienTuVi, luanLuuThangTuVi, luuNhatLuuThoi, thangLuuCuaNgay, CAC_KIEU_LUU_THANG, CHE_DO_THANG_NHUAN, DAU_QUAN, LUU_NHAT_LUU_THOI, THU_TU_12_CUNG,
   buildLaSoPhiTinh, buildLuanVanThang, phongThuyNamCaNhan,
   type CheDoThangNhuan, type KieuLuuThang, type LaSoTuVi, type LuuNienTuViKetQua, type LaSoPhiTinh,
   type LuanGiaiVanNam, type DoanVanNam, type LuanGiaiTuVi, type DoanTuVi, type SaoOLuanGiai, type ThamKhaoSaoTuVi,
-  type VanThangKetQua, type PhongThuyNamKetQua, type ThangLuan,
+  type VanThangKetQua, type PhongThuyNamKetQua, type ThangLuan, type BaiLuanTuVi, type ManhBaiLuan,
 } from '../engine';
 import {
   queTheoSo,
@@ -55,6 +55,8 @@ interface Args {
   luanGiai: boolean;
   /** --luan-giai-nam <năm>: lưu niên trong phần luận giải Tử Vi (cùng --luan-giai) */
   luanGiaiNam?: number;
+  /** --bai-luan: in thêm "BÀI LUẬN TỬ VI" (đợt 15 — máy chọn + xếp câu có nguồn) sau lá số Tử Vi (thiếu --tu-vi thì tự bật) */
+  baiLuan: boolean;
   /** --phi-tinh: in thêm lá số 十八飛星 (Thập Bát Phi Tinh) — cùng --tu-vi */
   phiTinh?: boolean;
 }
@@ -69,6 +71,7 @@ function usage(): string {
             --truyen <he-tu-thuong|he-tu-ha|tu-quai|thuyet-quai|tap-quai> (in một truyện Thập Dực)
             --tu-vi (lá số Tử Vi Đẩu Số: đủ sao, tứ hóa, đại hạn, lưu đại hạn) [--thang-nhuan theo-so-thang|nua-thang|thang-sau] [--triet-lo] [--phi-tinh (in thêm lá số 十八飛星 — Thập Bát Phi Tinh, data/tu-vi/thap-bat-phi-tinh.json)] [--luu-nien <năm> [--luu-thang dau-quan|tieu-han-nguoc|tieu-han-thuan|tieu-han] [--luu-ngay <ngày/tháng âm> [--luu-gio <giờ>] [--luu-nhuan]]
             --luan-giai (in thêm "LUẬN GIẢI TỬ VI (《紫微斗數全書》)": đối chiếu tên sao, Mệnh, 12 cung, đại hạn, lưu niên — ngầm bật --tu-vi) [--luan-giai-nam <năm> (1900-2100: luận lưu niên năm đó; thiếu → năm hiện tại)]
+            --bai-luan (in thêm "BÀI LUẬN TỬ VI (đợt 15 — máy chọn + xếp câu có nguồn)": quy ước chọn, khái quát lá, chương chủ đề, đại hạn kèm 卷三, 12 năm lưu niên — ngầm bật --tu-vi)
             --van-nam (in thêm "Luận đại vận & lưu niên": nhãn quan hệ vận/năm ↔ tứ trụ gốc, đoạn luanGiai có nguồn, bảng 10 năm) [--van-nam-nam <năm> (chỉ in chi tiết đoạn luanGiai của năm đó)]
             --van-thang <năm> (1900-2100: luận vận tháng của năm đó — 12 tháng theo 12 tiết Lập Xuân → Tiểu Hàn, can tháng ngũ hổ độn, mỗi tháng các đoạn quy tắc có nguồn)
             --phong-thuy <năm> (1900-2100: hướng năm — Thái Tuế, Tuế Phá, Tam Sát, 伏兵/大禍, 歲德/歲德合, Tài/Hỷ/Phúc thần, Cửu Tinh năm + mệnh quẻ cá nhân theo người nhập)
@@ -76,7 +79,7 @@ function usage(): string {
 }
 
 function parseArgs(argv: string[]): Args {
-  const args: Args = { leap: false, gender: 'nam', tz: 7, json: false, luan: false, tuVi: false, vanNam: false, luanGiai: false };
+  const args: Args = { leap: false, gender: 'nam', tz: 7, json: false, luan: false, tuVi: false, vanNam: false, luanGiai: false, baiLuan: false };
   // --luu-gio/--luu-nhuan có thể đứng TRƯỚC --luu-ngay: giữ tạm, kiểm quan hệ & ghép vào luuNgay ở khối quan hệ cờ sau vòng parse
   let luuGioTruoc: number | undefined;
   let luuNhuanTruoc = false;
@@ -116,6 +119,8 @@ function parseArgs(argv: string[]): Args {
       args.phongThuy = v;
     } else if (a === '--luan-giai') {
       args.luanGiai = true;
+    } else if (a === '--bai-luan') {
+      args.baiLuan = true;
     } else if (a === '--luan-giai-nam') {
       const v = Number(argv[++i]);
       if (!Number.isInteger(v) || v < 1900 || v > 2100) throw new Error(`--luan-giai-nam cần năm (1900-2100)\n${usage()}`);
@@ -173,6 +178,8 @@ function parseArgs(argv: string[]): Args {
   if (args.luanGiaiNam && !args.luanGiai) throw new Error(`--luan-giai-nam chỉ dùng cùng --luan-giai\n${usage()}`);
   // --luan-giai luôn tính trên lá số Tử Vi: thiếu --tu-vi thì tự bật
   if (args.luanGiai) args.tuVi = true;
+  // --bai-luan cũng luôn tính trên lá số Tử Vi (pool mảnh lấy từ kết quả luận giải)
+  if (args.baiLuan) args.tuVi = true;
   if (args.vanNamNam && !args.vanNam) throw new Error(`--van-nam-nam chỉ dùng cùng --van-nam\n${usage()}`);
   if (args.luuNien && !args.tuVi) throw new Error(`--luu-nien chỉ dùng cùng --tu-vi\n${usage()}`);
   if (args.phiTinh && !args.tuVi) throw new Error(`--phi-tinh chỉ dùng cùng --tu-vi\n${usage()}`);
@@ -525,6 +532,54 @@ function formatLuanGiaiTuVi(lg: LuanGiaiTuVi): string {
   return L.join('\n');
 }
 
+/** Đợt 15 — một mảnh bài luận: dòng tiêu đề chủ đề, nội dung (giữ nguyên xuống dòng), dòng nguồn thu gọn
+ *  kèm nhãn trạng thái đối chiếu máy, tone cát/hung và số nguồn bị gộp khi khử trùng */
+function inManhBaiLuan(L: string[], m: ManhBaiLuan): void {
+  const nhan: string[] = [];
+  if (m.trangThai === 'khớp') nhan.push('[đã đối chiếu máy]');
+  if (m.tone === 'hung') nhan.push('[hung]');
+  else if (m.tone === 'cat') nhan.push('[cát]');
+  if (m.cungNguon > 1) nhan.push(`(cùng ý: ${m.cungNguon} nguồn)`);
+  L.push(`  · ${m.chuDe}`);
+  for (const dong of m.vanBan.split('\n')) L.push(`    ${dong}`);
+  L.push(`    nguồn: ${m.nguon} (dòng ${m.dong})${nhan.length ? ` ${nhan.join(' ')}` : ''}`);
+}
+
+/** Đợt 15 — bài luận Tử Vi: quy ước chọn, khái quát lá, các chương chủ đề, 12 đại hạn (kèm 卷三),
+ *  lưu niên; chế độ theo cung chỉ có trong JSON (khóa theoCung) nên ở văn bản chỉ ghi chú một dòng */
+function formatBaiLuanTuVi(bl: BaiLuanTuVi): string {
+  const L: string[] = ['═════ BÀI LUẬN TỬ VI (đợt 15 — máy chọn + xếp câu có nguồn) ═════'];
+  L.push('');
+  L.push('Quy ước chọn (máy chỉ chọn + xếp, không sinh câu):');
+  for (const q of bl.quyUoc) L.push(`  • ${q}`);
+  L.push('');
+  L.push('Khái quát:');
+  for (const k of bl.khaiQuat) L.push(`  ${k.ten}: ${k.giaTri}`);
+  L.push('');
+  L.push('Chương chủ đề:');
+  for (const c of bl.chuDe) {
+    L.push(`■ ${c.ten}`);
+    if (c.cacManh.length === 0) L.push('  (không có câu nào được chọn)');
+    for (const m of c.cacManh) inManhBaiLuan(L, m);
+  }
+  L.push('');
+  L.push('Chế độ theo cung: xem --json (khóa theoCung)');
+  L.push('');
+  L.push('Mười hai đại hạn:');
+  for (const v of bl.daiHan) {
+    L.push(`■ Đại hạn ${v.tuoiBatDau}–${v.tuoiKetThuc} tuổi — ${v.tenCung} (${v.chiCung})`);
+    for (const m of v.cacManh) inManhBaiLuan(L, m);
+    for (const q of v.luanHanQuan3) L.push(`  - [卷三] ${q.chuHan} — ${q.dich} [${q.tone === 'cat' ? 'cát' : q.tone}]`);
+  }
+  L.push('');
+  L.push('Lưu niên:');
+  for (const n of bl.luuNien) {
+    L.push(`■ Vận năm ${n.nam} ${n.canChi} (tuổi ${n.tuoi}) — Thái Tuế ở ${n.tenCung}/${n.chiCung}`);
+    for (const m of n.cacManh) inManhBaiLuan(L, m);
+  }
+  return L.join('\n');
+}
+
 const NHOM_SAO: Array<{ nhom: LaSoTuVi['cung12'][number]['saoTatCa'][number]['nhom']; nhan: string }> = [
   { nhom: 'chính tinh', nhan: 'chính tinh' },
   { nhom: 'lộc-quyền-khoa-kỵ', nhan: 'tứ hóa' },
@@ -709,16 +764,23 @@ function main(): void {
             return { luuNhat: kq.luuNhat, luuThoi: kq.luuThoi, cachTinh: kq.cachTinh };
           })()
       : undefined;
-    // thiếu --luan-giai-nam → luận lưu niên năm hiện tại (như BE và web)
-    const lg = args.luanGiai ? buildLuanGiaiTuVi(lsv, [args.luanGiaiNam ?? new Date().getFullYear()]) : undefined;
+    // thiếu --luan-giai-nam → luận lưu niên năm hiện tại (như BE và web);
+    // đợt 15 — --bai-luan cần pool lưu niên đủ 12 năm liên tiếp (hợp đồng của buildBaiLuanTuVi) → cùng một
+    // build cho cả hai phần, không tính 2 lần (--luan-giai-nam nếu có là năm ĐẦU của cửa sổ 12 năm)
+    const namDauLg = args.luanGiaiNam ?? new Date().getFullYear();
+    const lg = args.luanGiai || args.baiLuan
+      ? buildLuanGiaiTuVi(lsv, args.baiLuan ? [...Array(12)].map((_, i) => namDauLg + i) : [namDauLg])
+      : undefined;
+    const bl = args.baiLuan && lg ? buildBaiLuanTuVi(lsv, lg) : undefined;
     const pt = args.phiTinh ? buildLaSoPhiTinh(lsv) : undefined;
     if (args.json) {
-      // --luan-giai: { laSo, luanGiaiTuVi }; khi dùng thêm cờ cũ (--luu-nien/--luu-ngay) thì in kèm kết quả đó
-      if (lg) console.log(JSON.stringify({ laSo: lsv, luanGiaiTuVi: lg, ...(luuNienKq ? { luuNien: luuNienKq } : {}), ...(luuNgay ? { luuNgay: { ...luuNgay, ...luuNgayKq } } : {}), ...(pt ? { phiTinh: pt } : {}) }, null, 2));
+      // --luan-giai/--bai-luan: { laSo, luanGiaiTuVi, baiLuanTuVi }; khi dùng thêm cờ cũ (--luu-nien/--luu-ngay) thì in kèm kết quả đó
+      if (lg) console.log(JSON.stringify({ laSo: lsv, luanGiaiTuVi: lg, ...(bl ? { baiLuanTuVi: bl } : {}), ...(luuNienKq ? { luuNien: luuNienKq } : {}), ...(luuNgay ? { luuNgay: { ...luuNgay, ...luuNgayKq } } : {}), ...(pt ? { phiTinh: pt } : {}) }, null, 2));
       else console.log(JSON.stringify({ laSo: lsv, luuNien: luuNienKq, luuNgay: luuNgay && { ...luuNgay, ...luuNgayKq }, ...(pt ? { phiTinh: pt } : {}) }, null, 2));
     } else {
       console.log(formatTuVi(lsv, ln, luuNgay, thangLuan));
-      if (lg) console.log(formatLuanGiaiTuVi(lg));
+      if (args.luanGiai && lg) console.log(formatLuanGiaiTuVi(lg));
+      if (bl) console.log(formatBaiLuanTuVi(bl));
       if (pt) console.log(formatPhiTinh(pt));
     }
     return;

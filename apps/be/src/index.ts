@@ -4,6 +4,7 @@ import {
   buildBaoCaoNam,
   buildLuanGiaiVanNam,
   buildLuanGiaiTuVi,
+  buildBaiLuanTuVi,
   buildLaSoTuVi,
   buildLaSoPhiTinh,
   buildChart,
@@ -242,6 +243,24 @@ const server = createServer(async (req, res) => {
     return;
   }
 
+  // Bài luận Tử Vi (đợt 15): máy chọn + xếp các câu cổ thư CÓ SẢN của luận giải — không sinh câu mới
+  if (req.method === 'POST' && req.url === '/api/tu-vi/bai-luan') {
+    try {
+      const body = await readBody(req);
+      // body: { input: LaSoInput (trường `loai` nếu gửi kèm sẽ bị bỏ qua — endpoint này luôn lập lá Tử Vi), tuyChinh?: TuyChinhTuVi, tuNam?: number (năm ĐẦU của 12 năm lưu niên; thiếu → năm hiện tại) }
+      const { input, tuyChinh, tuNam } = JSON.parse(body) as { input: LaSoInput; tuyChinh?: TuyChinhTuVi; tuNam?: number };
+      kiemLaSoInput(input);
+      if (tuNam !== undefined && (!Number.isInteger(tuNam) || tuNam < 1900 || tuNam > 2100)) throw new Error('tuNam phải là số nguyên từ 1900 đến 2100');
+      const lsv = buildLaSoTuVi(input, tuyChinh);
+      const namDau = tuNam ?? new Date().getFullYear();
+      const cacNam = [...Array(12)].map((_, i) => namDau + i); // pool lưu niên đủ 12 năm liên tiếp — hợp đồng của buildBaiLuanTuVi
+      sendJson(res, 200, { baiLuan: buildBaiLuanTuVi(lsv, buildLuanGiaiTuVi(lsv, cacNam)) });
+    } catch (e) {
+      sendJson(res, 400, { error: (e as Error).message });
+    }
+    return;
+  }
+
   // Kinh Dịch: danh mục 64 quẻ + 5 truyện độc lập (cho bộ chọn của trang tra cứu)
   if (req.method === 'GET' && duongDan(req.url) === '/api/kinh-dich/danh-muc') {
     sendJson(res, 200, {
@@ -281,7 +300,7 @@ const server = createServer(async (req, res) => {
   sendJson(res, 404, {
     error:
       'Không tìm thấy endpoint. Dùng GET /health, GET /api/la-so/loai, GET /api/kinh-dich/danh-muc, GET /api/kinh-dich/que?so=N, GET /api/kinh-dich/truyen?id=…, ' +
-      'POST /api/chart, POST /api/bao-cao-nam, POST /api/tu-vi/luu-nien, POST /api/tu-vi/luan-giai, POST /api/tu-vi/phi-tinh, POST /api/van-nam, POST /api/van-thang hoặc POST /api/phong-thuy-nam.',
+      'POST /api/chart, POST /api/bao-cao-nam, POST /api/tu-vi/luu-nien, POST /api/tu-vi/luan-giai, POST /api/tu-vi/bai-luan, POST /api/tu-vi/phi-tinh, POST /api/van-nam, POST /api/van-thang hoặc POST /api/phong-thuy-nam.',
   });
 });
 
@@ -289,5 +308,5 @@ server.listen(PORT, () => {
   console.log(`Tu Binh BE đang chạy tại http://localhost:${PORT}`);
   console.log('  GET  /health · /api/la-so/loai · /api/kinh-dich/danh-muc · /api/kinh-dich/que?so=N · /api/kinh-dich/truyen?id=…');
   console.log('  POST /api/chart, POST /api/van-nam, POST /api/van-thang, POST /api/phong-thuy-nam  (body: ChartInput JSON của @tu-binh/engine)');
-  console.log('  POST /api/bao-cao-nam · POST /api/tu-vi/luu-nien · POST /api/tu-vi/luan-giai · POST /api/tu-vi/phi-tinh');
+  console.log('  POST /api/bao-cao-nam · POST /api/tu-vi/luu-nien · POST /api/tu-vi/luan-giai · POST /api/tu-vi/bai-luan · POST /api/tu-vi/phi-tinh');
 });

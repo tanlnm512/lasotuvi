@@ -424,3 +424,75 @@ export interface LuanGiaiTuVi {
   /** Đợt 12 — máy hóa 行限宫歌 + 所忌诀 (卷三) theo ĐẠI HẠN: mỗi đại hạn ghép đúng các đoạn ánh xạ theo chi cung (xem src/tu-vi/luan-han-quan-3-danh-gia.ts) */
   luanHanDaiHan?: HanDanhGia[];
 }
+
+// ==================== ĐỢT 15 — BÀI LUẬN TỬ VI (composer CHỌN + XẾP mảnh luận có sẵn — xem src/tu-vi/bai-luan.ts) ====================
+
+/** Tone của một mảnh bài luận — suy từ ketLuan chữ Hán của câu gốc: 吉 → cát, 凶 → hung, còn lại trung */
+export type ToneBaiLuan = 'cat' | 'hung' | 'trung';
+
+/** Một mảnh bài luận = một câu cổ thư CÓ SẢN của buildLuanGiaiTuVi mà máy chọn và xếp (không sinh câu mới) */
+export interface ManhBaiLuan {
+  id: string;
+  chuDe: string;
+  vanBan: string;
+  /** Giữ nguyên nếu mảnh gốc có (kết luận của bảng luật 论诸星同垣 đợt 8) */
+  ketLuan?: string;
+  /** Giữ nguyên nếu mảnh gốc có — trạng thái đối chiếu cơ học (mảnh đợt 7–8) để UI in nhãn "đã đối chiếu" */
+  trangThai?: TrangThaiLuanTuVi;
+  trich: string;
+  nguon: string;
+  dong: number;
+  /** Chi cung của mảnh (pool bản mệnh: chi cung; đại hạn: chiCung vận; lưu niên: chiCung năm) */
+  cungChi?: string;
+  nhom: string;
+  /** Số mảnh cùng key bị gộp vào khi khử trùng (≥ 1) */
+  cungNguon: number;
+  tone: ToneBaiLuan;
+  /** Điểm ưu tiên của quy ước chọn — in trong quyUoc để người đọc đối chiếu lại */
+  uuTien: number;
+  ghiChu?: string;
+}
+
+/** Một chương bài luận: nhóm mảnh theo cách xem */
+export interface ChuongBaiLuan {
+  key: string;
+  ten: string;
+  cacManh: ManhBaiLuan[];
+}
+
+/** Bài luận của một đại hạn 10 năm */
+export interface DaiHanBaiLuan {
+  tuoiBatDau: number;
+  tuoiKetThuc: number;
+  tenCung: string;
+  chiCung: string;
+  /** Chọn từ doan + doanDot7 + cachDot7 (chỉ trangThai 'khớp') của vận — tối đa 8 mảnh */
+  cacManh: ManhBaiLuan[];
+  /** Đoạn 卷三 行限宫歌/所忌诀 khớp vận (luanHanDaiHan) — tối đa 2, tone giữ nguyên của data đợt 12 */
+  luanHanQuan3: Array<{ id: string; chuHan: string; dich: string; tone: ToneBaiLuan }>;
+}
+
+/** Bài luận của một năm lưu niên */
+export interface LuuNienBaiLuan {
+  nam: number;
+  canChi: string;
+  tuoi: number;
+  tenCung: string;
+  chiCung: string;
+  /** Chọn từ doan + doanDot7 của năm — tối đa 5 mảnh */
+  cacManh: ManhBaiLuan[];
+}
+
+/** Kết quả lớp bài luận Tử Vi — máy chỉ CHỌN và XẾP các mảnh luận có nguồn, quy ước in từng dòng trong quyUoc */
+export interface BaiLuanTuVi {
+  /** Quy ước chọn in rõ + nhãn METHOD-HEURISTIC */
+  quyUoc: string[];
+  /** Dữ kiện tĩnh của lá (lấy thẳng từ LaSoTuVi — không kèm lời luận); trường lá thiếu thì bỏ mục đó */
+  khaiQuat: Array<{ ten: string; giaTri: string }>;
+  /** Chế độ "chủ đề": các chương cố định (ban-than, su-nghiep, tai-loc, gia-dao, suc-khoe, xa-hoi, luu-y) */
+  chuDe: ChuongBaiLuan[];
+  /** Chế độ "theo cung": 12 chương đúng thứ tự cacCung — CÙNG pool mảnh đã chọn của bản mệnh, chỉ khác cách nhóm */
+  theoCung: ChuongBaiLuan[];
+  daiHan: DaiHanBaiLuan[];
+  luuNien: LuuNienBaiLuan[];
+}

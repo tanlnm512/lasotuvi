@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
-import type { Chart, LaSoInput, LaSoTuVi, LoaiLaSoInfo, LuanGiaiTuVi, LuanGiaiVanNam, TuyChinhTuVi } from '@tu-binh/engine';
+import type { BaiLuanTuVi, Chart, LaSoInput, LaSoTuVi, LoaiLaSoInfo, LuanGiaiTuVi, LuanGiaiVanNam, TuyChinhTuVi } from '@tu-binh/engine';
 import {
+  layBaiLuanTuVi,
   layBaoCaoNam,
   layDanhMucLaSo,
   layLaSo,
@@ -12,6 +13,7 @@ import {
   type GiaoKhoaTuVi,
 } from './api';
 import { BaoCaoNamView } from './components/BaoCaoNamView';
+import { BaiLuanTuViView } from './components/BaiLuanTuViView';
 import { InputForm, chuanHoaInput, type FormState } from './components/InputForm';
 import { TuSu } from './components/TuSu';
 import { TuTru } from './components/TuTru';
@@ -44,6 +46,8 @@ export default function App() {
   const [luanGiaiTuVi, setLuanGiaiTuVi] = useState<LuanGiaiTuVi | null>(null);
   const [loiLuanGiaiTuVi, setLoiLuanGiaiTuVi] = useState<string | null>(null);
   const [dangTaiLuanGiaiTuVi, setDangTaiLuanGiaiTuVi] = useState(false);
+  // Bài luận Tử Vi (đợt 15) — máy chọn + xếp các mảnh luận có nguồn; chỉ nạp cho lá Tử Vi, lỗi thì bỏ im lặng
+  const [baiLuanTuVi, setBaiLuanTuVi] = useState<BaiLuanTuVi | null>(null);
   // Giáo khoa theo tên cung (đợt 11) — BE chưa có khóa `giaoKhoa` trong response thì null, khối giáo khoa tự ẩn
   const [giaoKhoa, setGiaoKhoa] = useState<GiaoKhoaTuVi | null>(null);
   // Phong thủy năm (年神方位) — chỉ nạp khi người dùng mở khối trong tab Lập lá số
@@ -73,6 +77,7 @@ export default function App() {
     setLuanGiaiTuVi(null);
     setLoiLuanGiaiTuVi(null);
     setGiaoKhoa(null);
+    setBaiLuanTuVi(null);
     setPtnMo(false);
     setPtn(null);
     setLoiPtn(null);
@@ -112,6 +117,15 @@ export default function App() {
             if (ma !== maYeuCau.current) return;
             setLoiLuanGiaiTuVi((e as Error).message);
           });
+        // Bài luận "đọc 5 phút" (đợt 15) — máy chọn + xếp các mảnh luận có nguồn; lỗi thì bỏ im lặng (ẩn khối)
+        layBaiLuanTuVi({ ...input, loai: 'tu-vi' })
+          .then((kq) => {
+            if (ma !== maYeuCau.current) return;
+            setBaiLuanTuVi(kq);
+          })
+          .catch(() => {
+            if (ma === maYeuCau.current) setBaiLuanTuVi(null);
+          });
       }
     } catch (e) {
       if (ma !== maYeuCau.current) return;
@@ -135,6 +149,7 @@ export default function App() {
       setLuanGiaiTuVi(null);
       setLoiLuanGiaiTuVi(null);
       setGiaoKhoa(null);
+      setBaiLuanTuVi(null);
       layLuanGiaiTuVi(chart.input, tc)
         .then((kq) => {
           if (ma !== maYeuCau.current) return;
@@ -144,6 +159,15 @@ export default function App() {
         .catch((e) => {
           if (ma !== maYeuCau.current) return;
           setLoiLuanGiaiTuVi((e as Error).message);
+        });
+      // Bài luận cũng phụ thuộc tùy chọn (trệt lộ/không vong đổi điều kiện đối chiếu) → lập lại (đợt 15)
+      layBaiLuanTuVi(chart.input, tc)
+        .then((kq) => {
+          if (ma !== maYeuCau.current) return;
+          setBaiLuanTuVi(kq);
+        })
+        .catch(() => {
+          if (ma === maYeuCau.current) setBaiLuanTuVi(null);
         });
     } catch (e) {
       if (ma !== maYeuCau.current) return;
@@ -160,6 +184,7 @@ export default function App() {
     const tuyChinh = (chart.input as LaSoTuVi['input'] & { tuyChinh?: TuyChinhTuVi }).tuyChinh;
     setDangTaiLuanGiaiTuVi(true);
     setLoiLuanGiaiTuVi(null);
+    setBaiLuanTuVi(null);
     layLuanGiaiTuVi(chart.input, tuyChinh, nam)
       .then((kq) => {
         if (ma !== maYeuCau.current) return;
@@ -172,6 +197,15 @@ export default function App() {
       })
       .finally(() => {
         if (ma === maYeuCau.current) setDangTaiLuanGiaiTuVi(false);
+      });
+    // Bài luận dựng lại quanh năm mốc mới (`tuNam` = năm lưu niên người dùng chọn) — đợt 15
+    layBaiLuanTuVi(chart.input, tuyChinh, nam)
+      .then((kq) => {
+        if (ma !== maYeuCau.current) return;
+        setBaiLuanTuVi(kq);
+      })
+      .catch(() => {
+        if (ma === maYeuCau.current) setBaiLuanTuVi(null);
       });
   }
 
@@ -272,6 +306,8 @@ export default function App() {
           {/* Đợt 14 — tóm tắt đầu tab cũng cho lá Tử Vi: bullet cách cục khớp + Mệnh theo địa chi từ luanGiaiTuVi.dot7
               (bullet Tử Bình — verdict/vượng tượng/cảnh báo — lá này không có nên tự ẩn) */}
           <TomTatLaSo chart={chart} luanGiaiTuVi={luanGiaiTuVi} />
+          {/* Đợt 15 — bài luận "đọc 5 phút" ngay sau tóm tắt; BE trả xong mới hiện (nạp nền sau lá số) */}
+          {baiLuanTuVi !== null && <BaiLuanTuViView baiLuan={baiLuanTuVi} />}
           {/* Đợt 14 — truyền luận giải Tử Vi để tô gờ kết luận trên cung + cờ hiện nút 📖 điều hướng (chỉ khi luận giải đã nạp) */}
           <TuViChart lsv={chart} onDoiTuyChinh={doiTuyChinhTuVi} luanGiaiTuVi={luanGiaiTuVi} coLuanGiai={luanGiaiTuVi !== null} />
           <TuViLuanGiaiView
